@@ -4,6 +4,18 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-11-29-recheck　保留の確かめ直し
+
+- モデル: (不明)　/　候補 1件
+
+**Geminiが打った検索の言葉**: (この回は記録なし)
+
+**出てきた候補**
+
+- UK Government's Sovereign AI Fund → 出資 → Agon(2026-11-23)【合格】
+
+記録ファイル: inbox/gemini/2026-11-29-recheck.json
+
 ## 2026-11-29-2　Accelの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
 
 - モデル: gemini-2.5-flash　/　候補 10件
@@ -28,16 +40,16 @@ GeminiアプリやNotebookLMの履歴には出ないため、ここに残して�
 
 **出てきた候補**
 
-- Accel → 出資 → Marlowe AI(2026-11-23)
-- Accel → 出資 → SE3(2026-11-19)
-- Accel → 出資 → Dreamteam(2026-11-16)
-- Accel → 出資 → Arda Industries(2026-10-20)
-- Accel → 出資 → Armadin(2026-10)
-- Accel → 出資 → Cognition(2026-09)
-- Accel → ファンドレイズ → (2026-08-12)
-- Accel → ファンドレイズ → (2026-04-21)
-- Accel → 出資 → Legora(2026-03)
-- Accel → 出資 → Mind Robotics(2026-03)
+- Accel → 出資 → Marlowe AI(2026-11-23)【除外】
+- Accel → 出資 → SE3(2026-11-19)【除外】
+- Accel → 出資 → Dreamteam(2026-11-16)【除外】
+- Accel → 出資 → Arda Industries(2026-10-20)【除外】
+- Accel → 出資 → Armadin(2026-10)【除外】
+- Accel → 出資 → Cognition(2026-09)【除外】
+- Accel → ファンドレイズ → (2026-08-12)【合格】
+- Accel → ファンドレイズ → (2026-04-21)【合格】
+- Accel → 出資 → Legora(2026-03)【除外】
+- Accel → 出資 → Mind Robotics(2026-03)【除外】
 
 記録ファイル: inbox/gemini/2026-11-29-2.json / 2026-11-29-2.md
 
