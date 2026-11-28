@@ -8,7 +8,15 @@
    "2026-11-25"
   ]
  },
- "saved_at": "2026-11-28T08:15:29+09:00",
+ "hkex": {
+  "ok": true,
+  "rows": 500
+ },
+ "sgx": {
+  "ok": false,
+  "why": "SGXのデータ元 api.sgx.com に接続できない(2026/11/21: 環境の許可は通ったが、SGX側が自動の取得を断る(Access Denied)。許可の問題ではない): HTTP Error 403: Forbidden"
+ },
+ "saved_at": "2026-11-29T07:30:37+09:00",
  "n_candidates": 0,
  "n_verified": 0,
  "n_rejected": 0,
