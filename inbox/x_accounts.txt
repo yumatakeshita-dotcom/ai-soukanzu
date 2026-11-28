@@ -236,3 +236,15 @@
 @verge | deep,moves | 米テック報道。AI動向
 @ElevenLabs | money,deep | 音声AIの注目企業公式
 @Sansan_Inc | deep,money | 日本の上場IT企業。AI投資
+
+# --- 自動で追加 (2026-11-29) --- x_check.py で表示名と自己紹介を確認
+@ASMLcompany | money,deep | 半導体装置ASML公式
+@Qualcomm | money,deep | 半導体Qualcomm公式
+@Arm | money,deep | 半導体設計Arm公式
+@intel | money,moves | 半導体Intel公式
+@Samsung | money,deep | Samsung電子公式
+@StabilityAI | money,moves | 画像生成AI企業公式
+@runwayml | money,deep | 動画生成AI企業公式
+@arstechnica | deep,moves | 米テック報道媒体
+@natfriedman | vc,moves | 元GitHub CEO・AI投資家
+@danielgross | vc,moves | AI投資家・起業家
