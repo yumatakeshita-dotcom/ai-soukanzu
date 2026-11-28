@@ -4,6 +4,70 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-11-29-2　Accelの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- Accel investments November 2025 November 2026
+- Accel partners November 2025 November 2026
+- Accel hires November 2025 November 2026
+- Accel new fund 2026
+- Accel latest portfolio companies 2026
+- Accel management changes 2026
+
+**見たページ**
+
+- [pitchbook.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhYXoU_zD-LQ7PiAPRzo6ZvJV1kZctfbaU2VfRFZaB2aRomwhn200eQWhb028urRXc8Hzj5l8noAh-z1-ijU9OmXQWHtNNC0HZOe-cdvHv2VGv5nyZ3Yc5tT2xOWubv0SQAmGRXtbQRTZqiw==)
+- [accel.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1XlkeT-0ijS6kd-0usSiJ-6rxQvmBCcWZxudNh8kiIyqUlvPNVsFw4XFOvQ-Umu5RWbhJLBEWZorHJJC9GZ4DHGCLg5LUyklsHC_HFOIa387DwGmOoo8doGdvny1SSQ==)
+- [casrai.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_8O2jbOaOxKtJ0R10gQG4g4sldIp4mKsPezNUtt8bD1mDc8IRvahZ_dPiXWG2ij2bibKXf8G16-eIVQtvKSOdBRCCTc7McH7Y5vfhl-Pi7ercLA8EZbwZVHPC9_PNN6Sl5tgp68ToT0H_cnm95ULEB8zPCYtvGdOW5aXtDLvKuxG-BuQmfVMVDf_p)
+- [eqvista.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8q1FadUnMr07WqBwIElcHsryH8GrFRa4bXk-Mg2u1xtWAjH-pBQf6apD1Lhn5_NPoAGnfCgAVBKg5Fvw9eTpPjmL2ALV3J1xafOHPg7fJlK-Pp-5FiP_3zmlHEMFT7fGbRY_pR4C2cshCz3oKJvvz)
+- [fundmomentum.vc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ZLfbEVV9GVFPum3UAwSoWOExsBxWRfj_BkMnQmofecigl6IcxYglKW_f6g628Bm442geZQ-4Xto2uubmwxLGsqTWTnS7us0Z72AThaKvYp1Mapzrh9P4RJwizFv8a9zvkLEmS8ELCJ418aUE0x4bVLJOzx_j4c6aMPW2BS5vb72I1lm0v8HASdVnQlt1)
+- [fundmomentum.vc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZbQAaIbxWkjxHlDIonUl_0Tz5IEwLtlu6bkES1njpfnpkAnd1ahGijFJg4q7EuC4lZttVoSIzIIVBuyIMlsehZJUdrV7vTiqbWwR7tShk-7dAht7fSXv7ubx_BJx5Ig1jtLj67EfyeWoIQGQQoyj872unJUl_WrnxMoVMCnogYVMH)
+
+**出てきた候補**
+
+- Accel → 出資 → Marlowe AI(2026-11-23)
+- Accel → 出資 → SE3(2026-11-19)
+- Accel → 出資 → Dreamteam(2026-11-16)
+- Accel → 出資 → Arda Industries(2026-10-20)
+- Accel → 出資 → Armadin(2026-10)
+- Accel → 出資 → Cognition(2026-09)
+- Accel → ファンドレイズ → (2026-08-12)
+- Accel → ファンドレイズ → (2026-04-21)
+- Accel → 出資 → Legora(2026-03)
+- Accel → 出資 → Mind Robotics(2026-03)
+
+記録ファイル: inbox/gemini/2026-11-29-2.json / 2026-11-29-2.md
+
+## 2026-11-29　直近1週間のVC・投資会社のAI分野の大型案件と、新しいファンド
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- AI venture capital investment November 22-29 2026
+- AI startup funding November 22-29 2026
+- new AI fund launch November 22-29 2026
+- Anthropic IPO November 2026 official announcement
+- Nvidia CEO Jensen Huang resignation appointment November 2026 official
+
+**出てきた候補**
+
+- Anthropic → 上場 → Nasdaq Global Select Market(2026-11-20)【除外】
+- Advanced Micro Devices → 出資 → Anthropic(2026-11-20)【除外】
+- Broadcom Inc. → 出資 → Anthropic(2026-11-20)【除外】
+- NVIDIA → 退任 → (2026-11-11)【除外】
+- NVIDIA → 就任 → (2026-11-11)【除外】
+- NVIDIA → 就任 → (2026-11-11)【除外】
+- Creandum → 新しいファンド → Creandum Fund VIII(2026-11)【除外】
+- Evertrue Capital → 新しいファンド → Debut Fund(2026-11)【合格】
+- 欧州連合 (EU) → 新しいファンド設立提案 → Sovereign Tech Equity Fund (STEF)(2026-11-25)【合格】
+- UK Government's Sovereign AI Fund → 出資 → Agon(2026-11-23)【保留】
+
+記録ファイル: inbox/gemini/2026-11-29.json / 2026-11-29.md
+
 ## 2026-11-28-recheck　保留の確かめ直し
 
 - モデル: (不明)　/　候補 1件
