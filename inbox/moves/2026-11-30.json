@@ -1,0 +1,87 @@
+{
+ "date": "2026-11-30",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Stuart Bowers",
+   "name_ja": "スチュアート・バワーズ",
+   "from": "Apple",
+   "to": "Google",
+   "role": "Gemini の開発(Apple では Siri の幹部、元自動運転プロジェクト責任者)",
+   "date": "2026-01-30",
+   "note": "Bloomberg報道(匿名の関係者)。AppleのSiri幹部がGoogleでGeminiに携わる。GIGAZINE記事の本文で確認",
+   "backfill": true,
+   "src": [
+    [
+     "GIGAZINE(2026-02-02、Bloomberg 2026-01-30の報道を紹介)",
+     "https://gigazine.net/gsc_news/en/20260202-apple-ai-researcher-left/"
+    ],
+    [
+     "AppleInsider(2026-01-30)",
+     "https://appleinsider.com/articles/26/01/30/some-ai-researchers-have-left-apple-but-that-wont-affect-siris-big-upgrade"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Yu Haoxuan",
+   "name_ja": "",
+   "from": "Apple",
+   "to": "Meta",
+   "role": "AI研究者",
+   "date": "2026-01-30",
+   "note": "Bloomberg報道(匿名の関係者)。同時期にWang Bailinも Meta へ。役職は報道に記載なし",
+   "backfill": true,
+   "src": [
+    [
+     "GIGAZINE(2026-02-02、Bloomberg 2026-01-30の報道を紹介)",
+     "https://gigazine.net/gsc_news/en/20260202-apple-ai-researcher-left/"
+    ],
+    [
+     "AppleInsider(2026-01-30)",
+     "https://appleinsider.com/articles/26/01/30/some-ai-researchers-have-left-apple-but-that-wont-affect-siris-big-upgrade"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Wang Jirui",
+   "name_ja": "",
+   "from": "Apple",
+   "to": "Google DeepMind",
+   "role": "AI研究者(中核モデルの開発)",
+   "date": "2026-01-30",
+   "note": "Bloomberg報道(匿名の関係者)。Apple機能を支えるモデル開発に携わる",
+   "backfill": true,
+   "src": [
+    [
+     "GIGAZINE(2026-02-02、Bloomberg 2026-01-30の報道を紹介)",
+     "https://gigazine.net/gsc_news/en/20260202-apple-ai-researcher-left/"
+    ],
+    [
+     "AppleInsider(2026-01-30)",
+     "https://appleinsider.com/articles/26/01/30/some-ai-researchers-have-left-apple-but-that-wont-affect-siris-big-upgrade"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Shimokawa Makita (下川眞樹太, 英語表記は未確認)",
+   "name_ja": "下川 眞樹太",
+   "from": "日本電気(NEC)",
+   "to": "日本たばこ産業(JT)",
+   "role": "取締役(社外取締役候補予定者・2027-03-24の株主総会で決議予定)",
+   "date": "2026-11-27",
+   "note": "適時開示で確認。NEC顧問から。就任は株主総会の決議後(予定)",
+   "src": [
+    [
+     "適時開示(日本たばこ産業 2026-11-27)",
+     "https://www.release.tdnet.info/inbs/140120261127587472.pdf"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ],
+ "notes": "過去48時間(11/28-30)のAI企業・半導体企業の新しい移籍報道は見つからず(検索結果は2026年1〜8月の既出が中心)。さかのぼり2026-01: AppleのAI人材流出(Bloomberg 1/30)からバワーズ氏ら3件。Giannandrea・Ke Yang・Subramanya等は既出。Kavukcuoglu(DeepMind)は本文未確認のため見送り。IR: TDnet 472件・HKEX 500件を確認、役員人事2件(サントリーBF・JT)のうちAI関連なしだがJTの社外取締役候補(NEC顧問)のみ記録、サントリーBFは同グループ内の異動で除外。SGXは接続不可(403)。YouTube・Xは今回新規の移籍発表を確認できず。Xの対象アカウントから記事経由で確かめた投稿は0件。",
+ "backfill_month": "2026-01"
+}
