@@ -300,6 +300,56 @@
    ],
    "confidence": "公式",
    "checked": "2026-11-27"
+  },
+  {
+   "id": "2026-11-24-anthropic-install-artifact-as-app",
+   "company": "Anthropic",
+   "kind": "新機能",
+   "date": "2026-11-24",
+   "title_en": "Turn artifacts into Mac and Windows apps",
+   "title_ja": "Claude、アーティファクトをMac・Windowsのアプリとして入れられる「Install as app」を追加(ベータ)",
+   "translation_ja": "今日から、Claudeのアーティファクトを使って、デスクトップアプリを作り、動かし、共有できます。「Install as app」機能は、Mac・Windows版Claudeでベータとして順次提供されます。アーティファクトをアプリとして入れると、専用のアイコンがつき、Claudeの中ではなく専用のウィンドウで開きます。",
+   "what_ja": "作ったアーティファクトを、普通のアプリのように専用アイコン・専用ウィンドウで開けます。アプリはClaudeとコネクタを使え、元のアーティファクトを直すと自動で更新されます。通知やメニューバー(Windowsはタスクトレイ)への表示などは、アプリごとに許可を選びます。パソコン全体へのフル権限は、自分(Team・Enterpriseは同じ組織の人)が作ったアプリにだけ付けられ、Anthropicはアプリの審査をしないと公式に書かれています。アプリからClaudeへの依頼は、利用プランの上限に数えられます。ドキュメント・スライド・スプレッドシートなどは入れられません。",
+   "howto": [
+    "Claudeにアプリを説明して作ってもらい、アーティファクトとして試す",
+    "共有メニューから「Install as app」を選ぶ",
+    "事前にMac・Windows版Claudeを更新しておく(ヘルプでは6.28899.0以降)"
+   ],
+   "howto_note": "全プランでベータ。Enterpriseは管理者が先にオンにする必要があります。Linux・Web・モバイルは対象外。",
+   "sources": [
+    [
+     "Claude: Turn artifacts into Mac and Windows apps(2026/11/24)",
+     "https://claude.com/resources/articles/install-as-app"
+    ],
+    [
+     "Claude Help Center: Install an artifact as an app",
+     "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "2026-11-24-anthropic-skills-over-mcp",
+   "company": "Anthropic",
+   "kind": "新機能",
+   "date": "2026-11-24",
+   "title_en": "MCP servers can now ship skills, run tasks, and more with Claude",
+   "title_ja": "Claude、MCPサーバーが「スキル」を持てるように。長い作業(Tasks)と確認の質問(Elicitation)は正式提供",
+   "translation_ja": "Skills over MCP がClaudeで公開ベータになり、MCPサーバーがツールと一緒にスキルを提供できるようになります。あわせて、より長く対話的な作業をサーバーに任せる手段として、TasksとElicitationを正式提供(GA)にし、File Uploadsは近日提供します。",
+   "what_ja": "Skills over MCP(公開ベータ): サーバーがツールに加えて手順書(スキル)を持てます。Tasks(正式提供): 時間のかかる作業をサーバーが裏で進め、Claudeは別の作業を続けて結果を後で受け取れます。Elicitation(正式提供): 支払いや削除などの前に、サーバーが作業を止めて利用者に確認の入力を求められます。File Uploads(近日提供): PDF・表・画像をそのままサーバーに渡せるようになります。TasksとElicitationはClaudeとClaude CodeのPro・Max・Ultraで正式提供、Team・Enterpriseは順次です。",
+   "howto": [
+    "未確認(サーバー提供側の機能で、利用者向けの手順は公式記事に書かれていません)"
+   ],
+   "howto_note": "これはMCPサーバーを作る側向けの機能で、利用者側の操作手順は公式記事には書かれていません(未確認)。",
+   "sources": [
+    [
+     "Claude: MCP servers can now ship skills, run tasks, and more with Claude(2026/11/24)",
+     "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-29"
   }
  ]
 }
