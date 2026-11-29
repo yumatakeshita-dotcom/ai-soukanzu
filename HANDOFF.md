@@ -42,6 +42,8 @@
 - 2026-11-26: 本体の見た目を台帳・紙の資料風に作り直し(site/index.html のCSSとフォントだけ)。ブランチ design/ledger-redesign、下書きPR #142。マージは未実施(ユーザーの「マージして」待ち)。確認: npm run check OK
 - scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
 
+- 2026-11-29: 時価総額1〜9位(Apple・NVIDIA・Microsoft・Amazon・Alphabet・Tesla・Broadcom・Meta)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)に足した。足りなかった取締役は新しい人物として追加(NVIDIA5人・Microsoft1人・Tesla4人・Broadcom6人・Meta12人)。出典は `*_proxy`(開示)。PR #145・#147(Lilly・SpaceX)の上に積んだ。残り: 12位以降(Walmart・JPMorganなど)。MicrosoftのホフマンとジョンストンはMicrosoftの2026年の委任状の候補者一覧になく、NVIDIAのノラ・ジョンソンも5/12の委任状にない(現職かは未確認、手を付けていない)
+
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)
