@@ -4,6 +4,45 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-11-30-3　AI企業・半導体企業の創業者や経営者が、本人または公式に語った愛用品・決まった服装・使っている道具(例: スティーブ・ジョブズ風の黒いタートルネック以外で。ジェンスン・ファンの革ジャケット、ザッカーバーグのグレーTシャツ、アルトマン、リサ・スー、イーロン・マスク、サティア・ナデラ、ダリオ・アモデイ等)。各件に出典URL。資金調達や買収の話は不要
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- Jensen Huang resigns Nvidia November 2026
+- Nvidia CEO change November 2026
+- Jensen Huang steps down from Nvidia 2026 official announcement
+- Mark Zuckerberg gray t-shirt official statement
+- Mark Zuckerberg why I wear the same t-shirt
+- Mark Zuckerberg personal style
+- AI semiconductor investments Q4 2026
+- major AI startup funding rounds November 2026
+- semiconductor industry partnerships Q4 2026
+- prominent AI researchers move companies 2026
+- OpenAI Anthropic Google DeepMind personnel changes 2026
+- Microsoft AI partnerships November 2026
+- Satya Nadella personal items clothing
+- Elon Musk clothing style
+- Lisa Su AMD personal style
+- Sam Altman clothing
+- Dario Amodei clothing
+
+**出てきた候補**
+
+- NVIDIA → 退任 → (2026-11-12)
+- NVIDIA → 就任 → (2026-11-12)
+- NVIDIA → 就任 → (2026-11-12)
+- NVIDIA → 就任 → (2026-11-23)
+- NVIDIA → 役職変更 → (2026-11-23)
+- NVIDIA → 愛用品/決まった服装 → (2026-07-19)
+- Meta → 決まった服装 → (2014-11-08)
+- xAI → 決まった服装 → (2026-05-13)
+- OpenAI → 決まった服装 → (2026-05-13)
+- Anthropic → 決まった服装/使っている道具 → (2026-05-13)
+
+記録ファイル: inbox/gemini/2026-11-30-3.json / 2026-11-30-3.md
+
 ## 2026-11-30-2　ソフトバンクの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
 
 - モデル: gemini-2.5-flash　/　候補 10件
