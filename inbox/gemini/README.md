@@ -21,16 +21,16 @@ GeminiアプリやNotebookLMの履歴には出ないため、ここに残して�
 
 **出てきた候補**
 
-- SoftBank Group Corp. → 就任 → (2026-12-01)
-- SoftBank Group Corp. → 出資 → OpenAI(2026-10-01)
-- SoftBank Group Corp. → 出資 → OpenAI(2025-12-26)
-- SoftBank Corp. → 提携 → Sierra(2026-07-13)
-- SoftBank Group Corp. → 出資 → AIデータセンター（フランス）(2026-05-31)
-- SoftBank Group Corp. → 買収 → ABB Ltd's Robotics Business(2025-10-08)
-- SoftBank Corp. → 吸収合併 → SB Technology Corp.(2026-04-01)
-- SoftBank Corp. → 就任 → (2026-06-23)
-- SoftBank Corp. → 就任 → (2026-06-23)
-- SoftBank Corp. → 就任 → (2026-04-01)
+- SoftBank Group Corp. → 就任 → (2026-12-01)【除外】
+- SoftBank Group Corp. → 出資 → OpenAI(2026-10-01)【除外】
+- SoftBank Group Corp. → 出資 → OpenAI(2025-12-26)【除外】
+- SoftBank Corp. → 提携 → Sierra(2026-07-13)【合格】
+- SoftBank Group Corp. → 出資 → AIデータセンター（フランス）(2026-05-31)【除外】
+- SoftBank Group Corp. → 買収 → ABB Ltd's Robotics Business(2025-10-08)【除外】
+- SoftBank Corp. → 吸収合併 → SB Technology Corp.(2026-04-01)【除外】
+- SoftBank Corp. → 就任 → (2026-06-23)【除外】
+- SoftBank Corp. → 就任 → (2026-06-23)【除外】
+- SoftBank Corp. → 就任 → (2026-04-01)【除外】
 
 記録ファイル: inbox/gemini/2026-11-30-2.json / 2026-11-30-2.md
 
