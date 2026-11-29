@@ -81,7 +81,7 @@ const INVSRC=[
  ['Lightspeed','Safe Superintelligence',['iv_ssit'],'2025年4月の20億ドルで出資者と報道(報道ベース)','2026/11/21'],
  ['Nvidia','Safe Superintelligence',['iv_ssit'],'2025年4月の20億ドルで出資者と報道(報道ベース)','2026/11/21'],
  ['Sequoia Capital','Safe Superintelligence',['iv_ssit'],'2025年4月の20億ドルで出資者と報道(報道ベース)','2026/11/21'],
- ['SpaceX','Cursor (Anysphere)',['v_sxcur1','v_sxcur2'],'買収の合併契約(2026/6/16)と完了(2026/8/14)をSEC 8-Kで確認','2026/11/22'],
+ ['SpaceX','Cursor (Anysphere)',['v_sxcur1','v_sxcur2','v_sxq3cur'],'買収の合併契約(2026/6/16)と完了(2026/8/14)をSEC 8-Kで、企業価値600億ドルを10-Q(2026/10/22)で確認','2026/11/22'],
  ['BlackRock','Meta',['v_metaproxy'],'5%超の株主(クラスA株の7.2%)をMeta株主総会の招集通知で確認','2026/11/22'],
  ['Nvidia','ElevenLabs',['iv_el2'],'NVIDIA(NVentures)の出資は公式で確認(2026年5月)。金額の5億ドルはシリーズD全体の額で、NVIDIAの出資額は非公表','2026/11/23'],
  ['BlackRock','ElevenLabs',['iv_el2'],'2026年5月に新しい出資者として公式で確認','2026/11/23'],
@@ -90,6 +90,9 @@ const INVSRC=[
  ['ICONIQ','ElevenLabs',['iv_el1'],'シリーズDに参加','2026/11/23'],
  ['Meta','Scale AI',['iv_scale'],'Metaの出資と評価額290億ドル超は公式で確認(2025年6月)。約49%・約143億ドルは報道ベース','2026/11/23'],
  ['Nvidia','Thinking Machines Lab',['iv_tmlnv'],'NVIDIAの大型出資をThinking Machines Lab自身の発表で確認(2026年3月)。金額は非公表','2026/11/23'],
+ ['Nvidia','Mercor',['v_mercord'],'シリーズD(2026/11/10)に参加。NVIDIAの出資額は非公表(ラウンドは7.5億ドル・評価額200億ドル)','2026/11/29'],
+ ['Salesforce','Mercor',['v_mercord'],'シリーズD(2026/11/10)に参加。出資額は非公表','2026/11/29'],
+ ['Nvidia','Fireworks AI',['v_fwd'],'シリーズD(2026/7/16、15億ドル)に既存の出資者として参加。NVIDIAの出資額は非公表','2026/11/29'],
  /*MONEY_SRC_START*/
   ['Crosspoint Capital','Kindo',['im_23adc9a8'],'3,000万ドル(会社発表。累計5,760万ドル) 2026/11/12','2026/11/21'],
  ['Forgepoint Capital','Kindo',['im_23adc9a8'],'3,000万ドル(会社発表。累計5,760万ドル) 2026/11/12','2026/11/21'],
