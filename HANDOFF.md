@@ -42,6 +42,8 @@
 - 2026-11-26: 本体の見た目を台帳・紙の資料風に作り直し(site/index.html のCSSとフォントだけ)。ブランチ design/ledger-redesign、下書きPR #142。マージは未実施(ユーザーの「マージして」待ち)。確認: npm run check OK
 - scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
 
+- 2026-11-29: Anthropic上場前後の株主を目論見書(424B4)で確認。私募7社の金額・Amazon/Googleの持ち分を `site/data/investsrc.js`(出典キー v_ant424・開示)に足した。事実カードと整理メモは `posts/research/2026-12-02_anthropic-holders/`。共有リンクのアーティファクトに investsrc.js の公開が必要
+
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)
