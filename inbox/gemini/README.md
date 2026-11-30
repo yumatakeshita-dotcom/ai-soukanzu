@@ -4,6 +4,19 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-12-01-recheck　保留の確かめ直し
+
+- モデル: (不明)　/　候補 2件
+
+**Geminiが打った検索の言葉**: (この回は記録なし)
+
+**出てきた候補**
+
+- AMD → 就任 → (2026-11-16)【合格】
+- AMD → 買収 → World Labs(2026-11-16)【除外】
+
+記録ファイル: inbox/gemini/2026-12-01-recheck.json
+
 ## 2026-12-01-2　Khosla Venturesの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
 
 - モデル: gemini-2.5-flash　/　候補 10件
@@ -22,16 +35,16 @@ GeminiアプリやNotebookLMの履歴には出ないため、ここに残して�
 
 **出てきた候補**
 
-- Khosla Ventures → 新規ファンドの募集 → (2026-07)
-- Khosla Ventures → 出資 → Coframe(2026-11-09)
-- Khosla Ventures → 出資 → Sabi(2026-10)
-- Khosla Ventures → Chief of Staffの募集 → (2026-10-16)
-- Khosla Ventures → 出資 → Norm Ai(2026-07)
-- Khosla Ventures (Vinod Khoslaが主導) → 買収 → Seattle Seahawks(2026-07)
-- Khosla Ventures → 出資 → General Intuition(2026-06)
-- Khosla Ventures → 出資 → Scaled Cognition(2026-06)
-- Khosla Ventures → 出資 → Glydways(2026-04-14)
-- Khosla Ventures → 出資 → Waabi(2026-01-28)
+- Khosla Ventures → 新規ファンドの募集 → (2026-07)【除外】
+- Khosla Ventures → 出資 → Coframe(2026-11-09)【除外】
+- Khosla Ventures → 出資 → Sabi(2026-10)【除外】
+- Khosla Ventures → Chief of Staffの募集 → (2026-10-16)【除外】
+- Khosla Ventures → 出資 → Norm Ai(2026-07)【除外】
+- Khosla Ventures (Vinod Khoslaが主導) → 買収 → Seattle Seahawks(2026-07)【除外】
+- Khosla Ventures → 出資 → General Intuition(2026-06)【除外】
+- Khosla Ventures → 出資 → Scaled Cognition(2026-06)【除外】
+- Khosla Ventures → 出資 → Glydways(2026-04-14)【除外】
+- Khosla Ventures → 出資 → Waabi(2026-01-28)【除外】
 
 記録ファイル: inbox/gemini/2026-12-01-2.json / 2026-12-01-2.md
 
