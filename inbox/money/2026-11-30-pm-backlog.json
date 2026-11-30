@@ -1,0 +1,38 @@
+{
+ "date": "2026-11-30",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "Fidelity Management & Research(主導)・Atreides Management(主導)・Tiger Global・Valor Equity Partners・1789 Capital・Altimeter・Alpha Wave・Benchmark",
+   "to": "Cerebras",
+   "kind": "出資",
+   "amount": "$11億(Series G・評価額 $81億)",
+   "date": "2025-09-30",
+   "note": "AI半導体のCerebrasの調達。主導はFidelityとAtreides。Citigroup・Barclaysが販売代理。 過去の動画・番組(20VC)の手がかりから探し、公式リリースを開いて確認。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Cerebras 公式リリース(Business Wire、2025/9/30)", "https://www.businesswire.com/news/home/20250930667206/en/Cerebras-Systems-Raises-$1.1-Billion-Series-G-at-$8.1-Billion-Valuation"]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  },
+  {
+   "from": "Accel(主導)・20VC・byFounders・Creandum・Hummingbird Ventures・Visionaries Club",
+   "to": "Lovable",
+   "kind": "出資",
+   "amount": "$2億(Series A・評価額 $18億)",
+   "date": "2025-07-17",
+   "note": "スウェーデンのAIコーディングLovableの調達。主導はAccel。創業8か月でユニコーンに。 過去の動画・番組(20VC)の手がかりから探し、Crunchbase Newsの記事を開き、ほかの複数の報道の要約とも一致を確認。会社の公式発表は開けず報道ベース。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Crunchbase News(2025/7/17、TechCrunch報道を引用)", "https://news.crunchbase.com/ai/vibe-coding-startup-lovable-unicorn-status/"],
+    ["Yahoo Finance(2025/7)", "https://finance.yahoo.com/news/lovable-becomes-unicorn-200m-series-121121833.html"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
