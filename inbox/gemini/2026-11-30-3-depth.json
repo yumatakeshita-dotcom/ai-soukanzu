@@ -1,39 +1,11 @@
 {
  "date": "2026-11-30",
  "kind": "gemini",
- "topic": "AI企業・半導体企業の創業者や経営者が、本人または公式に語った愛用品・決まった服装・使っている道具(例: スティーブ・ジョブズ風の黒いタートルネック以外で。ジェンスン・ファンの革ジャケット、ザッカーバーグのグレーTシャツ、アルトマン、リサ・スー、イーロン・マスク、サティア・ナデラ、ダリオ・アモデイ等)。各件に出典URL。資金調達や買収の話は不要",
  "topic": "Cognition AI (Devin, Windsurf) funding investors executives acquisitions partnerships",
  "model": "gemini-2.5-flash",
  "checked": "ストア未作成のため、名前の照らし合わせだけ",
  "items": [
   {
-   "会社名": "NVIDIA",
-   "関係": "退任",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-11-12",
-   "出典URL": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-   "確かさ": "公式",
-   "備考": "",
-   "人物": "Jensen Huang",
-   "役職": "CEO",
-   "移籍元": "NVIDIA",
-   "src": [
-    [
-     "NVIDIA Announcement",
-     "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-    ]
-   ],
-   "既存の名前": [
-    "NVIDIA"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJNzzmz8f6mwlXJVMcRIgdB2fvzYU6Qd7GD7jYnGqbAH5WntUjampFnq8LPeXOGRzsejKzt8QoTruXDZFkbuyoAXsMoY3iHbbnOnsoGVXMfKLKRybT4lSO7lDy7V5vXQ3cdWZxPWWk06lM2Lz4xnp4FIsKE55MmRo_YzfNPQ==",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "NVIDIA Announces CEO Transition | NVIDIA Newsroom",
-    "状態": "ok",
-    "載っていた名前": [
-     "NVIDIA"
    "会社名": "Cognition AI",
    "関係": "出資",
    "相手": "Andreessen Horowitz, Accel",
@@ -61,88 +33,6 @@
    }
   },
   {
-   "会社名": "NVIDIA",
-   "関係": "就任",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-11-12",
-   "出典URL": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-   "確かさ": "公式",
-   "備考": "暫定CEO",
-   "人物": "Colette Kress",
-   "役職": "Interim CEO",
-   "移籍先": "NVIDIA",
-   "src": [
-    [
-     "NVIDIA Announcement",
-     "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-    ]
-   ],
-   "既存の名前": [
-    "NVIDIA"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJNzzmz8f6mwlXJVMcRIgdB2fvzYU6Qd7GD7jYnGqbAH5WntUjampFnq8LPeXOGRzsejKzt8QoTruXDZFkbuyoAXsMoY3iHbbnOnsoGVXMfKLKRybT4lSO7lDy7V5vXQ3cdWZxPWWk06lM2Lz4xnp4FIsKE55MmRo_YzfNPQ==",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "NVIDIA Announces CEO Transition | NVIDIA Newsroom",
-    "状態": "ok",
-    "載っていた名前": [
-     "NVIDIA"
-    ]
-   }
-  },
-  {
-   "会社名": "NVIDIA",
-   "関係": "就任",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-11-12",
-   "出典URL": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-   "確かさ": "公式",
-   "備考": "初代取締役会長",
-   "人物": "Harvey C. Jones",
-   "役職": "Chair of the Board",
-   "移籍先": "NVIDIA",
-   "src": [
-    [
-     "NVIDIA Announcement",
-     "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-    ]
-   ],
-   "既存の名前": [
-    "NVIDIA"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJNzzmz8f6mwlXJVMcRIgdB2fvzYU6Qd7GD7jYnGqbAH5WntUjampFnq8LPeXOGRzsejKzt8QoTruXDZFkbuyoAXsMoY3iHbbnOnsoGVXMfKLKRybT4lSO7lDy7V5vXQ3cdWZxPWWk06lM2Lz4xnp4FIsKE55MmRo_YzfNPQ==",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "NVIDIA Announces CEO Transition | NVIDIA Newsroom",
-    "状態": "ok",
-    "載っていた名前": [
-     "NVIDIA"
-    ]
-   }
-  },
-  {
-   "会社名": "NVIDIA",
-   "関係": "就任",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-11-23",
-   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBwVjhDCMdcq2bDEJKGrFzfVVRxrxhwdbmuUo_LLAn84meYkWoeFrbkh0J_MjmrsnfGU6sC8lLaIc_7wmDTSGEn-r2wQVMvC3C4vivcHDUK2SiYRkMkkAL2tqCZNEGZ46MTYaKOHVnS9gKDYbO9KLOh4P5T_pAsOACtPbPtNciQ9rZaGYJ_EdsT21XfHLmc7m3u4sk6nIytryDzb-kq6YWkZz72GPlQ",
-   "確かさ": "公式",
-   "備考": "社長兼CEO兼取締役",
-   "人物": "Jensen Huang",
-   "役職": "President and CEO and Board Director",
-   "移籍先": "NVIDIA",
-   "src": [
-    [
-     "NVIDIA Newsroom",
-     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBwVjhDCMdcq2bDEJKGrFzfVVRxrxhwdbmuUo_LLAn84meYkWoeFrbkh0J_MjmrsnfGU6sC8lLaIc_7wmDTSGEn-r2wQVMvC3C4vivcHDUK2SiYRkMkkAL2tqCZNEGZ46MTYaKOHVnS9gKDYbO9KLOh4P5T_pAsOACtPbPtNciQ9rZaGYJ_EdsT21XfHLmc7m3u4sk6nIytryDzb-kq6YWkZz72GPlQ"
-    ]
-   ],
-   "既存の名前": [
-    "NVIDIA"
-   ],
    "会社名": "Cognition AI",
    "関係": "買収",
    "相手": "Corridor",
@@ -187,27 +77,6 @@
    }
   },
   {
-   "会社名": "NVIDIA",
-   "関係": "役職変更",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-11-23",
-   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBwVjhDCMdcq2bDEJKGrFzfVVRxrxhwdbmuUo_LLAn84meYkWoeFrbkh0J_MjmrsnfGU6sC8lLaIc_7wmDTSGEn-r2wQVMvC3C4vivcHDUK2SiYRkMkkAL2tqCZNEGZ46MTYaKOHVnS9gKDYbO9KLOh4P5T_pAsOACtPbPtNciQ9rZaGYJ_EdsT21XfHLmc7m3u4sk6nIytryDzb-kq6YWkZz72GPlQ",
-   "確かさ": "公式",
-   "備考": "暫定CEOからCFOに復帰",
-   "人物": "Colette Kress",
-   "役職": "CFO",
-   "移籍元": "NVIDIA (Interim CEO)",
-   "移籍先": "NVIDIA (CFO)",
-   "src": [
-    [
-     "NVIDIA Newsroom",
-     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBwVjhDCMdcq2bDEJKGrFzfVVRxrxhwdbmuUo_LLAn84meYkWoeFrbkh0J_MjmrsnfGU6sC8lLaIc_7wmDTSGEn-r2wQVMvC3C4vivcHDUK2SiYRkMkkAL2tqCZNEGZ46MTYaKOHVnS9gKDYbO9KLOh4P5T_pAsOACtPbPtNciQ9rZaGYJ_EdsT21XfHLmc7m3u4sk6nIytryDzb-kq6YWkZz72GPlQ"
-    ]
-   ],
-   "既存の名前": [
-    "NVIDIA"
-   ],
    "会社名": "Cognition AI",
    "関係": "就任",
    "相手": "",
@@ -255,56 +124,6 @@
    }
   },
   {
-   "会社名": "NVIDIA",
-   "関係": "愛用品/決まった服装",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-07-19",
-   "出典URL": "https://hypebeast.com/2026/11/nvidia-reinstates-jensen-huang-as-ceo-announcement",
-   "確かさ": "報道",
-   "備考": "レザージャケットのオークション",
-   "src": [
-    [
-     "Hypebeast",
-     "https://hypebeast.com/2026/11/nvidia-reinstates-jensen-huang-as-ceo-announcement"
-    ]
-   ],
-   "既存の名前": [
-    "NVIDIA"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjyuJgv3HwKyJcEni_HJeSYNwxnEAhMPNPE5AWLGhQaz_erP6zH7EBs9W9XKq4MSiQf_1iYO59Ef-4aP6Tf9m8zoJ-uhYBgbUpaV040VXkHyKSbDHT8CA-uFitEirT-tnmhyUv9-0N7QhIbNyy5avGyyHIMKy1F1SBs9cbymcqO8I4-x_KkbczTr4O",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "HTTP 202",
-    "状態": "名前なし",
-    "載っていた名前": []
-   }
-  },
-  {
-   "会社名": "Meta",
-   "関係": "決まった服装",
-   "相手": "",
-   "金額": "",
-   "日付": "2014-11-08",
-   "出典URL": "https://www.independent.co.uk/news/business/news/mark-zuckerberg-i-don-t-like-spending-time-on-frivolous-decisions-such-as-clothes-or-what-to-make-for-breakfast-9846827.html",
-   "確かさ": "本人の発言",
-   "備考": "意思決定疲れを減らすため",
-   "src": [
-    [
-     "The Independent",
-     "https://www.independent.co.uk/news/business/news/mark-zuckerberg-i-don-t-like-spending-time-on-frivolous-decisions-such-as-clothes-or-what-to-make-for-breakfast-9846827.html"
-    ]
-   ],
-   "既存の名前": [
-    "Meta"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd6yR36IgcUJ2M4aC5OpbLFalBRUe05T-714iMToLs4tFDIcwWg5soDnuGRzKU0sAs5asD4eSeMLvcqxRBQwGetrDS9hdh1OKeH0Eu6Bs66YsGjzdQGX2QKupRVgAEhUW-fq-23wnlR5SfaQJZuyrilUVRFjvChYxypQG0a9F8uZDlA7gkAI7NPobWIiT8uUheDaUTg6CHnGEzmr5hf8jmiCYVLXvTQJBIjhKiJjrkucvQ2GgQlRKBcBSFRis2IEb_NzrDjn-g4-17pA4oipUca-LSSwiLx8mfdPP9jLYJDBXFqW6cW897",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "Mark Zuckerberg on why he wears that same T-shirt every day ",
-    "状態": "ok",
-    "載っていた名前": [
-     "Meta"
    "会社名": "Cognition AI",
    "関係": "提携",
    "相手": "MongoDB",
@@ -378,126 +197,6 @@
    }
   },
   {
-   "会社名": "xAI",
-   "関係": "決まった服装",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-05-13",
-   "出典URL": "https://codeculture.store/blogs/tech-personalities/elon-musk-outfit",
-   "確かさ": "報道",
-   "備考": "ダークまたはグラフィックTシャツ、黒いジーンズ、ブーツ、時には革ジャケット",
-   "src": [
-    [
-     "Code Culture",
-     "https://codeculture.store/blogs/tech-personalities/elon-musk-outfit"
-    ]
-   ],
-   "既存の名前": [
-    "xAI"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZuXhjwqiRnGOOoLS9LWSg8EfX4MrAxUgSw5uZYBZyjHhUpRFsAyXWfdD823R1DpkJBDusacn2QlVpt8hDPwJkgz6DY3Z7ZIqOdfbqgUES168m3tTV_ctnMhnq0GuT6Q7-dJooeKNlTA620v3UZDeImHKI8AyV1Z2X3kO4en8=",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "Elon Musk Outfit: What He Wears, per GQ (and How to Copy It)",
-    "状態": "名前なし",
-    "載っていた名前": []
-   }
-  },
-  {
-   "会社名": "OpenAI",
-   "関係": "決まった服装",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-05-13",
-   "出典URL": "https://codeculture.store/blogs/tech-personalities/sam-altman-outfit",
-   "確かさ": "本人の発言",
-   "備考": "グレーまたはグリーンのセーター、ジーンズ、スニーカー。意思決定を減らすため",
-   "src": [
-    [
-     "Code Culture",
-     "https://codeculture.store/blogs/tech-personalities/sam-altman-outfit"
-    ]
-   ],
-   "既存の名前": [
-    "OpenAI"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU-YL-wYzaeDDMs_EixXKHvqXgY3AE7jPlfzKqdnNf9obYJxDftN3O3LDVACg_8C6DkQhi8ahGfbYpCDhegpeEsIZRre7Xa9A-JqSpimttwcBhRNzzs6L5hrD3sNrH6zqn8wReCKyRJdm3kr3s_x5cAVhEfc7YBphUH4dBf_sy",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "Sam Altman Outfit: Sweaters, Jeans and Sneakers, Dated &ndas",
-    "状態": "名前なし",
-    "載っていた名前": []
-   }
-  },
-  {
-   "会社名": "Anthropic",
-   "関係": "決まった服装/使っている道具",
-   "相手": "",
-   "金額": "",
-   "日付": "2026-05-13",
-   "出典URL": "https://codeculture.store/blogs/tech-personalities/dario-amodei-outfit",
-   "確かさ": "報道",
-   "備考": "ダークなカーディガンまたはVネックセーター、丸いメガネ",
-   "src": [
-    [
-     "Code Culture",
-     "https://codeculture.store/blogs/tech-personalities/dario-amodei-outfit"
-    ]
-   ],
-   "既存の名前": [
-    "Anthropic"
-   ],
-   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFxPVWwCL5SzbYOPI2g9cpfCjDsd9mibcZ-ZzNKa7U8dMvUGUrAR_2Kd8ilgs-ACTuWZ_xGBe5HD7ZQCWuRrx0KWCXdQUgQINimxVZUi1JwPfY9gVbcc3BuRFKQ8Y4-gvaFers2Pfa-4WoxZ4QjKddhWBT_nDgFbzD_JWkbXGv8DQ=",
-   "URL確認": {
-    "検索で見たサイト": false,
-    "詳細": "Dario Amodei Outfit: Cardigan, Glasses and Dress Code &ndash",
-    "状態": "名前なし",
-    "載っていた名前": []
-   }
-  }
- ],
- "grounding": [],
- "grounding_resolved": [],
- "process": {
-  "queries": [
-   "Jensen Huang resigns Nvidia November 2026",
-   "Nvidia CEO change November 2026",
-   "Jensen Huang steps down from Nvidia 2026 official announcement",
-   "Mark Zuckerberg gray t-shirt official statement",
-   "Mark Zuckerberg why I wear the same t-shirt",
-   "Mark Zuckerberg personal style",
-   "AI semiconductor investments Q4 2026",
-   "major AI startup funding rounds November 2026",
-   "semiconductor industry partnerships Q4 2026",
-   "prominent AI researchers move companies 2026",
-   "OpenAI Anthropic Google DeepMind personnel changes 2026",
-   "Microsoft AI partnerships November 2026",
-   "Satya Nadella personal items clothing",
-   "Elon Musk clothing style",
-   "Lisa Su AMD personal style",
-   "Sam Altman clothing",
-   "Dario Amodei clothing"
-  ],
-  "sources": [],
-  "supports": [],
-  "usage": {
-   "promptTokenCount": 2667,
-   "candidatesTokenCount": 3035,
-   "totalTokenCount": 136575,
-   "promptTokensDetails": [
-    {
-     "modality": "TEXT",
-     "tokenCount": 2667
-    }
-   ],
-   "toolUsePromptTokenCount": 124155,
-   "toolUsePromptTokensDetails": [
-    {
-     "modality": "TEXT",
-     "tokenCount": 124155
-    }
-   ],
-   "thoughtsTokenCount": 6718,
    "会社名": "Cognition AI",
    "関係": "提携",
    "相手": "Infosys",
