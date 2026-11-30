@@ -350,6 +350,30 @@
    ],
    "confidence": "公式",
    "checked": "2026-11-29"
+  },
+  {
+   "id": "2026-10-29-mistral-large-4-open-weights",
+   "company": "Mistral AI",
+   "kind": "新モデル",
+   "date": "2026-10-29",
+   "title_en": "Mistral Large 4 (Le Chonk) is now open weight",
+   "title_ja": "Mistral Large 4(愛称Le Chonk)の重みを公開。コードとサイバー防御に強い1兆パラメータのモデル",
+   "translation_ja": "今月初めに、主力の1兆パラメータ・ネイティブマルチモーダルのモデル Mistral Large 4 を公開プレビューで出しました。本日、改良版の重み(ウェイト)を公開します。コーディングと防御向けサイバーセキュリティで大きく改善し、推論の効率も上がりました。",
+   "what_ja": "公式発表によると、1兆パラメータのマルチモーダルモデルで、重みが公開されました。推論モードは低・中・高(標準は高)の3つ。Mistral自社の発表では、CognitionのFrontierCode 2.0で19.7%(オープンウェイトで首位)、Terminal-Bench 4.0で41%(プレビューから13ポイント上昇)、Artificial AnalysisのCoding Agent Indexで48%(GLM-5.3と同程度でトークン使用量は47%少ない)、Cyber Indexで51%、悪意あるサイバー依頼の拒否率は平均96.6%としています。これらはMistral自身が書いた数字で、第三者の検証は未確認です。",
+   "howto": [
+    "Mistral Studio または Mistral API、OpenRouter で試す",
+    "自前で動かすなら Hugging Face から重みをダウンロードし、vLLM または SGLang で動かす",
+    "モデルカードとライセンスを先に確認する(ライセンスの中身はここでは未確認)"
+   ],
+   "howto_note": "公式ページの手順どおり。ライセンス条件と必要なGPU規模は未確認です。",
+   "sources": [
+    [
+     "Mistral AI: Mistral Large 4 (Le Chonk) is now open weight(2026/10/29)",
+     "https://mistral.ai/news/mistral-large-4-oss/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-30"
   }
  ]
 }
