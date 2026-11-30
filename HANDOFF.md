@@ -45,6 +45,7 @@
 - scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
 
 - 2026-11-29: Anthropic上場前後の株主を目論見書(424B4)で確認。私募7社の金額・Amazon/Googleの持ち分を `site/data/investsrc.js`(出典キー v_ant424・開示)に足した。事実カードと整理メモは `posts/research/2026-12-02_anthropic-holders/`。共有リンクのアーティファクトに investsrc.js の公開が必要
+- 2026-11-29: 時価総額1〜9位(Apple・NVIDIA・Microsoft・Amazon・Alphabet・Tesla・Broadcom・Meta)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)に足した。足りなかった取締役は新しい人物として追加(NVIDIA5人・Microsoft1人・Tesla4人・Broadcom6人・Meta12人)。出典は `*_proxy`(開示)。PR #145・#147(Lilly・SpaceX)の上に積んだ。残り: 12位以降(Walmart・JPMorganなど)。MicrosoftのホフマンとジョンストンはMicrosoftの2026年の委任状の候補者一覧になく、NVIDIAのノラ・ジョンソンも5/12の委任状にない(現職かは未確認、手を付けていない)
 
 ## 最終更新
 - 日時：2026-11-26
