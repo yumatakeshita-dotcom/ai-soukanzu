@@ -17,6 +17,57 @@ GeminiアプリやNotebookLMの履歴には出ないため、ここに残して�
 
 記録ファイル: inbox/gemini/2026-12-01-recheck.json
 
+## 2026-12-01-3　相関図にいるAI企業・半導体企業の創業者や経営者(例: ジェンスン・フアン、リサ・スー、ダリオ・アモデイ、デミス・ハサビス、孫正義、サティア・ナデラ、スンダー・ピチャイ、イーロン・マスク)が、本人が公の場で挙げた愛読書・影響を受けた本や映画・作品。本人の発言が出典にあるもの。すでに有名すぎるものより、あまり知られていない1冊を優先
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- AI semiconductor investment partnership "November 2026"
+- AI company acquisition "November 2026"
+- semiconductor deal "November 2026"
+- OpenAI partnership investment "November 2026"
+- Anthropic partnership investment "November 2026"
+- Nvidia partnership deal "November 2026"
+- AMD partnership deal "November 2026"
+- TSMC new factory investment "November 2026"
+- Samsung semiconductor investment "November 2026"
+- SoftBank AI investment "November 2026"
+- Microsoft AI partnership "November 2026"
+- xAI funding round "November 2026"
+- Mistral AI partnership "November 2026"
+- 韓国 AI企業 投資 "2026年11月"
+- インド AIスタートアップ 資金調達 "2026年11月"
+- 中東 AI データセンター 投資 "2026年11月"
+- 中国 AI 半導体 提携 "2026年11月"
+- 欧州 AI スタートアップ 資金調達 "2026年11月"
+- AI executive hiring "November 2026"
+- semiconductor executive change "November 2026"
+- Google DeepMind partnership "November 2026"
+- Jenssen Huang book influence
+- Lisa Su book influence
+- Dario Amodei book influence
+- Demis Hassabis book influence
+- Masayoshi Son book influence
+- Satya Nadella book influence
+- Sundar Pichai book influence
+- Elon Musk book influence
+
+**出てきた候補**
+
+- onsemi → 買収 → Ferric, Inc.(2026-11-02)
+- Nvidia → 提携 → SK Telecom, Rebellions(2026-11-09)
+- Deutsche Telekom → 出資 → Mistral AI(2026-11-19)
+- TSMC → 出資 → Anthropic(2026-11-10)
+- Nvidia → 提携 → Crusoe, Highrise AI, Nebius, SDS AI(2026-11-30)
+- SoftBank Group → 出資 → Sarawak AI compute campus (Grab, PETROSとの共同開発)(2026-11-09)
+- SoftBank Group → 投資の減損 → 米国AIデータセンター投資ポートフォリオ(2026-11-11)
+- Samsung → 投資 → 半導体先進パッケージング施設 (韓国・温陽)(2026-11-12)
+- Samsung → 投資 → 半導体製造工場 (米国テキサス州テイラー)(2026-11)
+- Workday → 買収 → C1.ai(2026-11-23)
+
+記録ファイル: inbox/gemini/2026-12-01-3.json / 2026-12-01-3.md
+
 ## 2026-12-01-2　Khosla Venturesの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
 
 - モデル: gemini-2.5-flash　/　候補 10件
