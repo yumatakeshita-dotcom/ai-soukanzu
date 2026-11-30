@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/11/29 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/11/30 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -114,6 +114,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>『重みの公開』とは、モデルの中身をダウンロードして自分のサーバーで動かせるようにすることです。Mistralは、コーディングで公開モデルの中では最高だと述べ、Cognition社のテスト(FrontierCode 2.0)で19.7%と首位としています(Mistral自身の紹介)。ヨーロッパで一から学習したため、『出どころがはっきりした自前AI』を求める企業・国向けだと説明しています。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>手軽に試す: Mistral Studio、Mistral API、またはOpenRouterで使える(公式)</li><li>自分で動かす: Hugging Faceから重みをダウンロードし、vLLMまたはSGLangで動かす(公式)</li><li>コード作業: 『Vibe Code』で、機能追加やバグ修正を任せて試せる(公式)</li><li>ライセンスは『Mistral Ecosystem Open-Weight』(改変MIT)。自由に使えるが、AIをサービスとして他社に提供する事業者は別の商用ライセンスが必要(公式)</li></ol><p class="note">1兆パラメータの大きなモデルなので、自前で動かすには大きな計算機が要ります(これは一般的な目安で、公式の記載ではありません)。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://mistral.ai/news/mistral-large-4-oss/" rel="noopener" target="_blank">Mistral公式発表(2026/10/29)</a></div>
+</article>
+<article class="card" data-co="Mistral AI">
+<div class="meta"><span class="co">Mistral AI</span><span class="kind">新モデル</span><span>2026-10-29</span><span class="cf cf-公式">公式</span></div>
+<h2>Mistral Large 4(愛称Le Chonk)の重みを公開。コードとサイバー防御に強い1兆パラメータのモデル</h2><p class="en">Mistral Large 4 (Le Chonk) is now open weight</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>今月初めに、主力の1兆パラメータ・ネイティブマルチモーダルのモデル Mistral Large 4 を公開プレビューで出しました。本日、改良版の重み(ウェイト)を公開します。コーディングと防御向けサイバーセキュリティで大きく改善し、推論の効率も上がりました。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>公式発表によると、1兆パラメータのマルチモーダルモデルで、重みが公開されました。推論モードは低・中・高(標準は高)の3つ。Mistral自社の発表では、CognitionのFrontierCode 2.0で19.7%(オープンウェイトで首位)、Terminal-Bench 4.0で41%(プレビューから13ポイント上昇)、Artificial AnalysisのCoding Agent Indexで48%(GLM-5.3と同程度でトークン使用量は47%少ない)、Cyber Indexで51%、悪意あるサイバー依頼の拒否率は平均96.6%としています。これらはMistral自身が書いた数字で、第三者の検証は未確認です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Mistral Studio または Mistral API、OpenRouter で試す</li><li>自前で動かすなら Hugging Face から重みをダウンロードし、vLLM または SGLang で動かす</li><li>モデルカードとライセンスを先に確認する(ライセンスの中身はここでは未確認)</li></ol><p class="note">公式ページの手順どおり。ライセンス条件と必要なGPU規模は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://mistral.ai/news/mistral-large-4-oss/" rel="noopener" target="_blank">Mistral AI: Mistral Large 4 (Le Chonk) is now open weight(2026/10/29)</a></div>
 </article>
 <article class="card" data-co="xAI(SpaceXAI)">
 <div class="meta"><span class="co">xAI(SpaceXAI)</span><span class="kind">新モデル</span><span>2026-09-21</span><span class="cf cf-公式">公式</span></div>
