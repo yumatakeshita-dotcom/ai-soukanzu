@@ -236,6 +236,35 @@ function frCmpWeak(r,year){
   if(r.n&&r.rep===r.n)W.push('入退社の記録がすべて報道ベースです(公式・本人では未確認)');
   return {W,S};
 }
+
+// ----- 出資・資金調達の動き(2026年12月1日に追加): 入退社比較のカードに並べる。相関図の出資の線で出典を確かめたものだけを手で書いた(足すだけ)。金額は出典どおり、報道ベースは cf:'r' -----
+// 1件 = [日付表示, 並べ替え用日付, 内容, 出典キー(DS), 確かさ(o公式 f開示 r報道 ''自動)]。会社は入退社比較と同じキー。
+const FR_FUND={
+ anthropic:[
+  ['2026年11月20日','2026-11-20','上場と同時の私募で、IT・半導体の7社が議決権なし株を取得(総額260億ドル)。Google約100億・Nvidia約100億・AMD約25億・Broadcom約10億・Micron約10億・TSMC約5億ドル、ほかにMicrosoft',['v_ant424'],'f'],
+  ['2025年11月','2025-11','Microsoftが最大50億ドル、Nvidiaが最大100億ドルの出資を約束',['iv_msnv','v_ant424'],'o'],
+  ['2025年9月2日','2025-09-02','シリーズF 130億ドル(評価額1,830億ドル)。ICONIQ・Fidelity・Lightspeedなどが参加',['fl_1hvoy0r','fl_1497dsb'],''],
+  ['2023年9月','2023-09','Amazonが最大40億ドルを出資',['iv_amz23'],'o']],
+ openai:[
+  ['2026年2月','2026-02','Amazon 500億・Nvidia 300億・ソフトバンク 300億ドルの出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2025年12月11日','2025-12-11','Disneyが10億ドルを株式で出資(Sora向けにキャラクター200超を3年間ライセンス。発表時点の条件つき)',['fl_t92x9v','fl_1fe46fr'],'o'],
+  ['2025年10月','2025-10','会社の再編後、Microsoftの持ち分は約27%(希薄化後・転換後)',['v_msopbc'],'o']],
+ xai:[
+  ['2026年1月6日','2026-01-06','シリーズE 200億ドル(目標150億ドルを上回った)。Nvidia・Cisco・Valor・QIA・Fidelity・MGXなど。評価額は会社が非公表',['fl_mgkyly','fl_tr4v8w'],'o'],
+  ['2025年7月','2025-07','SpaceXが20億ドルを出資(500億ドルの調達の一部、報道ベース)',['fl_wmigpe'],'r'],
+  ['2024年12月','2024-12','シリーズCにNvidiaなどが戦略的な出資者として参加(金額はこの画面に記録なし)',['iv_xaic'],'o']],
+ gdm:[
+  ['2014年','2014','Googleが買収。自社で外部から資金を調達した記録はこの画面にありません',[],'']],
+ nvidia:[
+  ['2026年11月17日','2026-11-17','ロボットAIのGenesis AIに5億ドルのシリーズA(評価額35億ドル)に参加',['fl_3pt0ao'],'o'],
+  ['2026年2月','2026-02','OpenAIに300億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2025年11月','2025-11','Anthropicに最大100億ドルの出資を約束',['iv_msnv','v_ant424'],'o']]
+};
+function frFundHtml(k,esc){
+  const L=FR_FUND[k];if(!L)return '';
+  const who=k==='nvidia'?'出資した主な先(新しい順)':'出資・資金調達の動き(新しい順)';
+  return `<h4>${who}</h4><ul class="fc-fund">${L.map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[2])}${r[3].length&&typeof dealSrcHtml==='function'?`<br><small>出典: ${dealSrcHtml(r[3])}</small>`:(r[4]&&typeof cfBadge==='function'?cfBadge(r[4]):'')}</li>`).join('')}</ul>`;
+}
 function frRenderCmp(){
   const Y=['2026','2025','all'],yl={2026:'2026年',2025:'2025年',all:'全期間'};
   const R=frCmpData(frCmpYear).filter(r=>r.n).sort((a,b)=>b.n-a.n);
@@ -252,6 +281,7 @@ function frRenderCmp(){
   .fc-bar{height:8px;border-radius:4px;margin:3px 0;min-width:2px}
   .fc-card h4{margin:8px 0 3px;font-size:13px}
   .fc-card ul{margin:0;padding-left:1.1em;font-size:12.5px;line-height:1.55}
+  .fc-fund li{margin:0 0 4px}
   .fc-w{font-size:12.5px;margin:6px 0 0;padding:6px 8px;border-radius:6px;background:var(--bg)}
   .fc-w b{font-size:12px}
   </style>
@@ -262,10 +292,11 @@ function frRenderCmp(){
    <div class="fc-nums"><span class="fc-in"><b>${r.inn.length}</b> <small>入った人</small></span><span class="fc-out"><b>${r.out.length}</b> <small>出た人</small></span><span><b>${r.net>0?'+':''}${r.net}</b> <small>差し引き</small></span></div>
    <div class="fc-bar" style="width:${r.inn.length*100/max}%;background:var(--active)" title="入った人"></div><div class="fc-bar" style="width:${r.out.length*100/max}%;background:var(--left,var(--conflict))" title="出た人"></div>
    <h4>入った主な人</h4><ul>${plist(r.inn,'from')}</ul><h4>出た主な人</h4><ul>${plist(r.out,'to')}</ul>
+   ${frFundHtml(r.k,esc)}
    ${w.W.length?`<div class="fc-w"><b>弱み(記録から)</b><ul>${w.W.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
    ${w.S.length?`<div class="fc-w"><b>強み(記録から)</b><ul>${w.S.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
    <p style="margin:8px 0 0"><a href="#" data-xt="${esc(r.k)}">${esc(r.name)}の幹部の年表を見る ▸</a> <small class="meta">記録: ${esc(r.asof)}時点</small></p></div>`}).join('')}</div>
-  <p class="note">元データは「幹部の年表」です(公式・開示・本人・報道の印つき)。一覧の人数と、会社ごとの相関図の「出身」「移籍先」を数えた「会社のランキング」は、数え方が違うため一致しません。</p>`;
+  <p class="note">入退社の元データは「幹部の年表」、出資・資金調達は相関図の出資の線で出典を確かめたものを手で並べています(新しい調達は順次足します)。一覧の人数と、会社ごとの相関図の「出身」「移籍先」を数えた「会社のランキング」は、数え方が違うため一致しません。</p>`;
   FEEDEL.querySelectorAll('button[data-cy]').forEach(b=>b.addEventListener('click',()=>{frCmpYear=b.dataset.cy;frRender()}));
   FEEDEL.querySelectorAll('a[data-xt]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();showExecTl(a.dataset.xt);window.scrollTo(0,0)}));
   frWire();
