@@ -258,11 +258,28 @@ const FR_FUND={
  nvidia:[
   ['2026年11月17日','2026-11-17','ロボットAIのGenesis AIに5億ドルのシリーズA(評価額35億ドル)に参加',['fl_3pt0ao'],'o'],
   ['2026年2月','2026-02','OpenAIに300億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
-  ['2025年11月','2025-11','Anthropicに最大100億ドルの出資を約束',['iv_msnv','v_ant424'],'o']]
+  ['2025年11月','2025-11','Anthropicに最大100億ドルの出資を約束',['iv_msnv','v_ant424'],'o']],
+ msft:[
+  ['2026年11月20日','2026-11-20','AnthropicのIPOと同時の私募(IT・半導体7社で総額260億ドル)に参加。Microsoft分の金額はこの画面に記録なし',['v_ant424','fl_8rwrn7'],''],
+  ['2025年11月','2025-11','Anthropicに最大50億ドルの出資を約束',['iv_msnv','v_ant424'],'o'],
+  ['2025年10月','2025-10','OpenAIの再編後の持ち分は約27%(希薄化後・転換後)',['v_msopbc'],'o']],
+ google:[
+  ['2026年11月20日','2026-11-20','AnthropicのIPOと同時の私募で約100億ドルを出資。2026年3月の契約には最大200億ドルの追加枠があり、今回の分を引いて残り100億ドル',['v_ant424'],'f'],
+  ['2026年11月17日','2026-11-17','Isomorphic LabsのシリーズC 50億ドルにAlphabet・GVなどが参加(評価額は非公表)',['fl_ky1dci','im_c15b4591'],''],
+  ['2025年11月13日','2025-11-13','Cursor(Anysphere)のシリーズD 23億ドルにNvidiaとともに新たに参加',['fl_t7rrut','fl_1f2yoex'],'o']],
+ amazon:[
+  ['2026年2月','2026-02','OpenAIに500億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2024年10月16日','2024-10-16','原子炉のX-energyが調達した約5億ドルの中心の出資者(Amazonの基金)',['pw_xe','v_xe'],''],
+  ['2023年9月25日','2023-09-25','Anthropicに最大40億ドルを出資',['iv_amz23'],'o']],
+ softbank:[
+  ['2026年2月','2026-02','OpenAIに300億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2025年11月5日','2025-11-05','OpenAIと日本向けの合弁会社「SB OAI Japan」を設立(出資額はこの画面に記録なし)',['sboai'],'o']]
 };
+const FR_INV=[['msft','Microsoft'],['google','Google(Alphabet)'],['amazon','Amazon'],['softbank','ソフトバンクグループ']];
+
 function frFundHtml(k,esc){
   const L=FR_FUND[k];if(!L)return '';
-  const who=k==='nvidia'?'出資した主な先(新しい順)':'出資・資金調達の動き(新しい順)';
+  const who=(k==='nvidia'||FR_INV.some(x=>x[0]===k))?'出資した主な先(新しい順)':'出資・資金調達の動き(新しい順)';
   return `<h4>${who}</h4><ul class="fc-fund">${L.map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[2])}${r[3].length&&typeof dealSrcHtml==='function'?`<br><small>出典: ${dealSrcHtml(r[3])}</small>`:(r[4]&&typeof cfBadge==='function'?cfBadge(r[4]):'')}</li>`).join('')}</ul>`;
 }
 function frRenderCmp(){
@@ -296,6 +313,9 @@ function frRenderCmp(){
    ${w.W.length?`<div class="fc-w"><b>弱み(記録から)</b><ul>${w.W.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
    ${w.S.length?`<div class="fc-w"><b>強み(記録から)</b><ul>${w.S.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
    <p style="margin:8px 0 0"><a href="#" data-xt="${esc(r.k)}">${esc(r.name)}の幹部の年表を見る ▸</a> <small class="meta">記録: ${esc(r.asof)}時点</small></p></div>`}).join('')}</div>
+  <h3 style="margin:18px 0 6px;font-size:15px">出資する側の動き</h3>
+  <p style="font-size:13px;color:var(--muted);margin:0 0 10px;max-width:72ch">AI企業に大きく出資している会社です。幹部の年表がないため入退社の数は出さず、出資した先だけを並べています。出典で確かめられたものだけで、報道だけのものは印を付けています。</p>
+  <div class="fc-grid">${FR_INV.map(([k,n])=>`<div class="fc-card"><h3>${esc(n)}</h3>${frFundHtml(k,esc)}</div>`).join('')}</div>
   <p class="note">入退社の元データは「幹部の年表」、出資・資金調達は相関図の出資の線で出典を確かめたものを手で並べています(新しい調達は順次足します)。一覧の人数と、会社ごとの相関図の「出身」「移籍先」を数えた「会社のランキング」は、数え方が違うため一致しません。</p>`;
   FEEDEL.querySelectorAll('button[data-cy]').forEach(b=>b.addEventListener('click',()=>{frCmpYear=b.dataset.cy;frRender()}));
   FEEDEL.querySelectorAll('a[data-xt]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();showExecTl(a.dataset.xt);window.scrollTo(0,0)}));
