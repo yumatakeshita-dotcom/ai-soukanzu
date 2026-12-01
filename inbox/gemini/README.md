@@ -18,14 +18,14 @@ GeminiアプリやNotebookLMの履歴には出ないため、ここに残して�
 
 **出てきた候補**
 
-- Founders Fund → ファンド設立 → Founders Fund Growth IV(2026-05-01)
-- Founders Fund → 出資 (ファンドへのコミットメント) → Founders Fund Growth IV(2026-05-01)
-- Founders Fund → 出資 → Anthropic(2026-05)
-- Founders Fund → 出資 → Anduril Industries(2025)
-- Founders Fund → 出資 → Anduril Industries(2026-05-04)
-- Founders Fund → 出資 (リードインベスター) → Netic(2025-Q4)
-- Founders Fund → 出資 (リードインベスター) → Trade Republic(2025-Q4)
-- Founders Fund → 出口 (投資回収) → SpaceX(2026-06)
+- Founders Fund → ファンド設立 → Founders Fund Growth IV(2026-05-01)【合格】
+- Founders Fund → 出資 (ファンドへのコミットメント) → Founders Fund Growth IV(2026-05-01)【合格】
+- Founders Fund → 出資 → Anthropic(2026-05)【除外】
+- Founders Fund → 出資 → Anduril Industries(2025)【除外】
+- Founders Fund → 出資 → Anduril Industries(2026-05-04)【除外】
+- Founders Fund → 出資 (リードインベスター) → Netic(2025-Q4)【除外】
+- Founders Fund → 出資 (リードインベスター) → Trade Republic(2025-Q4)【除外】
+- Founders Fund → 出口 (投資回収) → SpaceX(2026-06)【除外】
 
 記録ファイル: inbox/gemini/2026-12-02-2.json / 2026-12-02-2.md
 
