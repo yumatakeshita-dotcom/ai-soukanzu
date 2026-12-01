@@ -20,13 +20,37 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/11/30 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/01 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="Mistral AI">
+<div class="meta"><span class="co">Mistral AI</span><span class="kind">新モデル</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
+<h2>Mistral Multimodal Embed(愛称Clipstral)を公開。画像・動画・多言語の文章を同じ空間に変換する12億パラメータの重み公開モデル</h2><p class="en">Introducing Mistral Multimodal Embed (Clipstral)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>本日、Mistral Multimodal Embed(愛称Clipstral)を公開します。画像、動画、多言語の文章を、ひとつの共通の埋め込み空間に変換する、重みを公開したモデルです。12億パラメータで、4Bまでの重み公開のマルチモーダルモデルの中で、画像・動画の検索性能が最も高いとしています。画像や動画は元の解像度と縦横比のまま、文章は長さを問わず処理できます。重みと推論コードは Hugging Face で Apache 2.0 ライセンスのもと、技術報告書とともに公開されています。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>画像・動画・文章を同じ「意味の空間」に置くことで、文章や画像で、大量の画像・動画の中から似たものを探せるようになります(検索・分類・重複の除去)。公式発表によると、パラメータは約12.4億(画像用4.09億・動画用0.5億・文章用7.83億)。14個の公開モデルと37の評価で比べ、これより小さい公開モデルでは画像・動画の検索と分類の両方でこれを上回るものはない、としています。画像検索の平均は80.2%(R@1)。これらはMistral自社の評価で、第三者の検証は未確認です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Face から重みと推論コードをダウンロードする(Apache 2.0)</li><li>技術報告書を読んで、画像・動画・文章を同じ空間に変換する使い方を確かめる</li></ol><p class="note">公式ページに書かれている範囲です。具体的なコマンドやモデルのページ名は公式ページ本文では確認できていません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://mistral.ai/news/mistral-multimodal-embed/" rel="noopener" target="_blank">Mistral AI: Introducing Mistral Multimodal Embed(2026/11/30)</a></div>
+</article>
+<article class="card" data-co="Ai2">
+<div class="meta"><span class="co">Ai2</span><span class="kind">新モデル</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
+<h2>Ai2が小さな完全オープンのモデル群Olmicroを公開。2.75億〜27億パラメータの5サイズ</h2><p class="en">Introducing Olmicro: Small, efficient hybrid models built in the open</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>本日、Olmicroを公開します。2.75億から27億パラメータまで、5つの完全オープンな基盤言語モデルのセットです。研究や実験向けで、少ない計算資源でも現代的な言語モデルを調べ、調整できるようにします。5サイズすべてが最大64Kトークンの文脈に対応し、ハイブリッド構造により長い入力に必要なメモリを減らします。5つのモデル、途中のチェックポイント、学習データ、コード、評価結果をすべて公開します。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Ai2の発表によると、構造は回帰型のGated DeltaNet層80%と通常のアテンション層20%のハイブリッドです。最大の2.7Bは、5つの課題群の平均が56.5で、SmolLM3 3Bの56.7とほぼ同じですが、学習に使ったトークンは半分以下(5.27兆対11.2兆)としています。読解・質問応答では68.6(SmolLM3 3Bは67.8)。6万5千トークンでの文脈メモリは約1.55GiBで、同等の通常構造の約5分の1と推定しています。数字はAi2自身の評価・推定で、第三者の検証は未確認です。「Beyond the Model」週間の4つの公開の最初のものです。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>公式ブログのリンクから、モデル(Hugging Face)・コード・技術報告書を開く</li><li>研究用の基盤モデルなので、使うには追加の学習(後付けの調整)が前提</li></ol><p class="note">公式の記事に書かれている範囲です。具体的な実行手順は記事本文では未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/allenai/olmicro" rel="noopener" target="_blank">Ai2(Hugging Face Blog): Introducing Olmicro(2026/11/30)</a></div>
+</article>
+<article class="card" data-co="IBM">
+<div class="meta"><span class="co">IBM</span><span class="kind">新モデル</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
+<h2>IBMがGranite Docling V2を公開。ページを1回で構造つきの文書に変える小型モデル(2Bと500M)</h2><p class="en">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>本日、IBMのDoclingチームは Granite Docling V2 を公開します。どんなページでも1回の処理で、すべての要素を元の位置のまま、構造のある文書に変える、2つのコンパクトな公開モデルです。2Bモデルは最も正確で、10のベンチマークで最高の精度と最良のページレイアウトを出します。500Mモデルは精度がそれに近く、GPU1枚で毎秒18.49ページを処理します。どちらもApache 2.0ライセンスで公開されています。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>表・数式・コード・リスト・画像・読む順序をそのまま保った形(DocLang。IBM、NVIDIA、Red Hatなどの作業部会が作った公開形式)で出力し、Doclingを使ってMarkdown・HTML・JSONに変換できます。検索・RAG・エージェント向けです。公式発表では、10のベンチマークで精度と速度の最前線になったとしています。数字はIBM自身の評価で、第三者の検証は未確認です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Face Transformers、vLLM、Apple siliconならMLX-VLM、またはDoclingで動かす</li><li>公式のGranite Docling V2 Playgroundで試す</li></ol><p class="note">公式の記事に書かれている方法です。具体的なコマンドは記事本文では未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" rel="noopener" target="_blank">IBM Granite(Hugging Face Blog): Granite Docling V2(2026/11/30)</a></div>
+</article>
 <article class="card" data-co="Perplexity">
 <div class="meta"><span class="co">Perplexity</span><span class="kind">新機能</span><span>2026-11-25</span><span class="cf cf-公式">公式</span></div>
 <h2>Perplexity Proに、エージェント「Computer」の毎週の利用枠が付く</h2><p class="en">Perplexity Pro now includes weekly Computer usage</p>
