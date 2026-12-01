@@ -195,3 +195,10 @@
 {"at": "2026-12-01T01:11:13+00:00", "model": "gemini-2.5-flash", "result": "503", "in": null, "out": null}
 {"at": "2026-12-01T01:12:08+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2690, "out": 299}
 {"at": "2026-12-01T01:12:25+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 1579, "out": 193}
+{"at": "2026-12-01T07:09:11+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2928, "out": 77}
+{"at": "2026-12-01T07:09:34+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2916, "out": 98}
+{"at": "2026-12-01T07:09:55+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2645, "out": 238}
+{"at": "2026-12-01T07:09:55+00:00", "model": "gemini-2.5-flash", "result": "429", "in": null, "out": null}
+{"at": "2026-12-01T07:12:30+00:00", "model": "gemini-flash-latest", "result": "503", "in": null, "out": null}
+{"at": "2026-12-01T07:12:56+00:00", "model": "gemini-flash-latest", "result": "503", "in": null, "out": null}
+{"at": "2026-12-01T07:13:56+00:00", "model": "-", "result": "cap", "in": null, "out": null}
