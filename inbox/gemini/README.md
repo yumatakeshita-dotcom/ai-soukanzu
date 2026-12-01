@@ -4,6 +4,68 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-12-02-3　AI企業・半導体企業の社名・サービス名の由来(NVIDIA=invidia、Groq=groktという語、Perplexity、Cerebras、Cohere、Databricks、Snowflake、Stability AI など)。公式ブログ・創業者の発言・Wikipediaなど公に語られた由来のみ
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- NVIDIA investment November 2026
+- NVIDIA partnership November 2026
+- NVIDIA acquisition November 2026
+- NVIDIA new deals December 2026
+- Groq funding November 2026
+- Perplexity AI investment November 2026
+- Cerebras Systems partnership November 2026
+- Cohere investment November 2026
+- Databricks acquisition November 2026
+- Snowflake partnership November 2026
+- Stability AI funding November 2026
+- OpenAI new investment November 2026
+- Anthropic new deal November 2026
+- Mistral AI funding November 2026
+- AI semiconductor funding rounds November 2026
+- NVIDIA semiconductor smuggling investigation November 2026
+- Jensen Huang comments November 2026
+
+**見たページ**
+
+- [kucoin.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEIm3OHcMaULY1488jkLJ18D-9wWMoRwix0ivxmX9mM7PBlhnvLUEVUIv3DwQHKZ_tT9Aw3Z5POD28WWwyOMNTNIVtLjZ0H2SmwgYIesY6r6W5S6QHrbLQaaHgPhJ6v3cX3YKU7oG-FdlkVEk0lk4gVHalY_JQolhE8OXIcOTiKRl-fRilLNyvHiBlxASm3AcsPI1GtD9RwNsYjrAv4BtOVg==)
+- [rootdata.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbR_LBmtCbZ5nCWslAMdjneiG0aM7QkdOQiZIrS3Hb8NyNwxE9Wxr5XWoWvaZxFDmAqirOfzISusULO-7gZJ8drJK3wo5duyfBNTw7AUVCM31SIWtgHVaHnaQ4hDiOGA==)
+- [emergent.sh](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc-gsmkrlOUFP3unfbRaTgMIAQD4WpwzJh4t4AxpHjmwNAlRcPu_JTA-xFJMm_L03pFSqWfOHWyIWyiUFoh7Gs4K2uOxoZ2Pj-Z7JmEnp3CuZomm3xQrYE-IVQ5npI-7dpNoX3zlcYjSiEYP1OgqPlYD8X)
+- [emergent.sh](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIew6fJLUGyoxEji2TWVA_Q2kZ6bjCHnWuRb_j8tjWhgzHuJ9d9TqEufWFGJ8Iny0vjiiOl4EFBY_yaAVo4x8cFph5TgRDzeoJjhAF-HKjuoDxWRftICN-OMcVifADq1Z4aYT_sTYUO1VL7RiwebZnqxXTpcqdm_-S07WMxabj4A==)
+- [electronicsforyou.biz](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNS_H_GdMvCgaTEfxdc8C0FHr62zk6l8nuUqzgJvsVkKAQvtjHRZa4bGIxjIg3fwZn_8wEUi3vFjg-kb_-A8FX_uEHM5FsBSKAnwKG6JIywIUGArKz4ZHWEiIFCmRmjPZASuGc-OJ8ZlAODHjUadozI699kr98yS9tzVD-OG8yLJQKE12VD_ZMR72_blk4uCiEJj2AleCWMqAWO2JltVl_bVRwC8DNFw20wHIJd6Zx)
+- [slator.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk_t-_wha8Yf-_4gGqfuZvIJXOhPaenI5ejQvcNtox3Dc67qLY6ibZAjhnIr3fbTfm8FPmCw6zz7b51XUeVAI-KDbfkGrMWBkPfqIKztiIXqS56OcWqUoakmCDkLulXt2lI1Kn)
+- [iblnews.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB8fQkN2_m28ZAQRBJ4qzYsRG_A3yYX9QsuDgFKd_w80q-kVutywEVS94qLTtrSohtbYHHTnvzbi5ZRm3LS8tFH8y7qxT8yEDNTxsP0wtNXql5T3PK9tT0xdePqm814o5hubVE8JOqfM5b1G7ECikRb3q53B61Txb4T41G24_8Tw5mO32ents54hzpclFC4B8ehzuPBx9Vamv7elyCjhsJrafcdBAJQb49CSgzEn6SjkJO)
+- [betakit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd2STzfntx7f8llxV64fuuZ6-yqmTu7hPs2rvVlhCC4dDVlNg1WUxk21hw78uKppGWxAo4BSO8cr3nyghpKhG3VW_UQG9csrdnhBZ9G_yeRHRr_j2-F-jUKSQD-hVzZO0YMinz4u9Jl3GH2iLpnPWWwKj7PFKi8zaaGBpIilb7frY3Bmw=)
+- [shattered.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuDI-6xo_cKfioJoqr3xYwky7wAue4424Ic2dUhBQdo3ER6jwxWGzwIXPBLpR0OclvohHG_-CgS7e9Xq1-s9BfH8_nQhnOfVdHq7-whlnCyJe3PJ59xyTU6XzF6VXXyk8RDdWQ8TPQ7Zb-Mc-EDoVy8WjAyYKAJCPWBh6oqJAHLcqJKiGeUQz8O8te-x6xlDNs)
+- [aventure.vc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBK-RRzwaGofyxuM_l4TpBKySpabsNAVwlhmyklWxK3CyECHl1tB3j5OxIQGB0EDtmDqQvwIwYJ-ZL6VmpP0iRBXmXMlRxCIw7Ms4ADKFK22EjZEaj4F94bCTGV8-iAwfHUnJ0Xgshf5Znr3TVmK4Iqr9oSZN2iUc2kHqGeOMhRbXFLUVEOkzEcGVexzpwAZ8cjum6S3ZA0-tEzYLF)
+- [siliconangle.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsd3RXNrZCEK6lrlefBOSaJU4ezP3lQjZt_B7k5hUmpfwrBFTXSqMu156cr-B67gvtpu2rP-l7CG5S1EVscu6J33QVHrjqqjwWqy4ooK0_pUfdTY_ageTxjskIUKoPNM3Fc8K0UnGlqKTp2a3HwXmULaYTSci9tX2C79xVxADrILJuezsIh3S-Yw7orayST8QQBfV9YD8tDLGf1_K_gg==)
+- [techcrunch.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ8YvqaxMQN1NICZ8D9N7nCXMZHMFSn96ajluekoouFBu3ZmKh7NizU4zK6Gc-AvSV2nCfYrS4jhv4P3vvz1szmcuWb0naz87rUGz_TgJuw3TZV5b2AFpco-e1YQJ_ctSY4aaUN7vMiLX14nd1Ql17FzKBC1ZJJ8s9yT4d8XM1aLnXfMtoZJnjhXiMf3G2Fp-pUcHUspb7Kyc-EAfzXePmdixwnc2jLCOAY3A3)
+- [fundz.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEqjDi1WGyjE2HovJ1Vr0GcxQCFq2lMF8ZOmdfNUjZu4c5ePRy0927mrIsxgIWQdz3m4Wx0bQt7VjNFdd9z5AVd7XfXUgA3bUZTIYH0ituV8tf1wC6YdA91uRwFM5yXbN4iiIttUzRnxP8Dm6WJrlA5lE=)
+- [readsignal.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNnS-RoVAUyOGwO9Iod_Sz0DEqCtdVqXep47_TrPFH65WrHG8XXt8XmgfEqcMIQSLvoAk1hbeyjHG5X_3Ii-E0-krpGXgpgAIUib0-hJksB8cbY4INQrjZo7y7UIAI0ZaaVIkAGbKnPOB3VSALhn6nX-t-hGRksmXxW8eg0tcdcQYKKTlT7_sk7mBk38U3fKcy)
+- [techfundingnews.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE23OKi4YUYQvT7CUywjaFv7Zjd8ptwTWsK31dGfbmBAi3r9b2N66oTP5u8u1b_ail-1hOYucuVneKou2DZm4Zqd4a1Xh4W0wXyPxfCYgRr7ZfWUCr1jK28jSsLCuyxCiTJLK4c_Nmm5we7js5vvv3d9AuQGNIuz-rP_H39iljfwbXPgUxN25qFmrK3j51YKYDYnCOQqq65KWqsI63RukmySDH2aXDCX_KRqbUonH251QMEMRr13mE=)
+- [superpowerdaily.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExTr4qHod70jBDklOmjCwyfho_FBQ5Kz-AxPQYogwu4z09NmcxYrrrHArCmNdNKGN6DWDU_YN4YoxP_cJGe-EdjQnkJfgWbHShQcd8f9xSoBQKwEA-ypzD6-67-XqAN3JimQQCmle0IOIwkaIiVb2syrrEEYNWWoxOSWnjPizLjU42diY853OvcIoECgyhi4wzxauqs1dzKMLJH5qHT9zeMzy09_Xp9kwD0RKc2ME=)
+- [aa.com.tr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNYriBp-sE9qb5jlMMpIGxz1PUjfWE9K1zBcB9u77kpcVYK6kwE0dTxvagU_LNrSzx9fgMqgAO3xf633-3-MqbQHUZ5NHoh73XquFSaQ_fQ8SgmFQIbT87_rU4FORhVNFxhAH6e7TVpCtWmLrklJJyAbN44p5quJ19RYcfXLaAa_dmBo_FsiI9GdgSkwukyp_GD9_Dv82C3qazKdOJI3PszQeXrRJnCs22WQ_-VHjohA==)
+- [cryptobriefing.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKxENOWs88LccYiP4D-mc1MXIVhYJVuojIIV5Bd8ylg2H-UQ-jD0U_60jHKLXfTYaIsl22dIiuGfP2JUzIWiBYdWKGd7AJ7UAGuhftwFqpdv99yMlSaT8EtEMhCR-QeODDu7WuAwi1F618LMuRPxfAktC1p4jfS0933MUEXjFq)
+- [heritage.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK37QFngHLoK-nThTFC7Gjdvdufsn43WKiNdWqswvvPlgpC6A4dQsTs5w1eVdhFLCB3JH4rlwno5DqDacms5hvzMr5S1A0kY8unOIE2UjSsksmN2vQpQWFrO7cXUMPJLgLDS6b4CFr7cXXnVE2w2tSVo_cHc7vqrrZnvCNhosERXVxArOJCKJNiu2VqSqHYx5zNBQPDRXTAmP3gfwMvhsSf2Zu)
+- [everything-pr.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8cH8KcJ5K5wRPzNmOpkJM5KjXVlwiiqdggtIMY4oJMtB5me5crM2aHlXvMd1ms9qqIk76wGwFU-K-mZ8zSE2UKQ3rPdAOwbRdFmPrW-MfwIyP_isgGFErpzeLlpA0UAlFJ3h3_6_TSq1XB9S9cg==)
+
+**出てきた候補**
+
+- Groq → 資金調達 (Series Bラウンド) → 複数の投資家(2026-11)
+- NVIDIA → 提携 (製造・パッケージング) → Amkor Technology, Foxconn, Siliconware Precision Industries (SPIL), Taiwan Semiconductor Manufacturing Company (TSMC)(2026-11-18)
+- Cohere → 資金調達 (Series Eラウンド) → Schwarz Group (リード), Bell Ventures, Bullhound Capital, Inovia Capital, NVIDIA, Prosperity7 Ventures, カナダ政府 他(2026-10-29)
+- OpenAI → 資金調達 → 複数の投資家(2026-11-06)
+- NVIDIA → 提携 (AIコンピューティングシステム開発) → SK Telecom, Rebellions(2026-11-09)
+- NVIDIA → 買収 (交渉中) → Inception(2026-11-19)
+- NVIDIA → 退任/就任 → (2026-11)
+- Anthropic → 上場 (IPO) → 株式市場 (Nasdaq: ANT)(2026-11-18)
+- NVIDIA → 提携 (AI推論ワークロード) → Cerebras Systems(2026-12-01)
+- NVIDIA → 提携 (軌道上データセンター向けAIシステム) → SpaceX(2026-12-01)
+
+記録ファイル: inbox/gemini/2026-12-02-3.json / 2026-12-02-3.md
+
 ## 2026-12-02-2　Founders Fundの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
 
 - モデル: gemini-2.5-flash　/　候補 8件
