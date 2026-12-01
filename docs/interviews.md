@@ -22,3 +22,9 @@
 
 ## 毎日の自動更新(案)
 毎朝の動画・音声の確認の最後に `interviews_build.py --verify` を動かし、`data/interviews_data.js` を共有リンクにも公開する(finds.js と同じ扱い)。
+
+## 2026/12/02 の拡大(PR #161のあと)
+- 名簿: 手書き10人+自動100人(`inbox/interviews/roster_auto.json`。相関図の人物の英語名が、毎日のYouTube・ポッドキャストの題名に出る人を多い順に。足すだけ・消さない。会社名などの誤りは `interviews_build.py` の `NOT_PERSON` に足す)。同姓同名は題名だけでは見分けられない
+- 説明文での確認(印「説明文で確認」): 題名に名前がなくても、毎日の記録の説明文に本人名と出演の言葉(guest・joins・interview など)が近くにあれば「本人が話す」に昇格。なお、YouTubeの各動画ページは取得を断られやすいため、説明文は記録済みのものだけ使う
+- 人物カード(`showProfile`)に「本人のインタビュー・講演 N件を見る」の導線
+- 自動更新: `scripts/media_digest.py` の最後(毎朝の動画・音声の回)で `interviews_build.py --verify` を動かす。`site/data/interviews_data.js` は共有リンクにも公開が必要

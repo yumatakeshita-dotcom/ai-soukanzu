@@ -39050,7 +39050,7 @@ function showProfile(en){
   const cats=[...new Set(P.tl.map(r=>r[1]))];
   PROFEL.innerHTML=`<div><button type="button" id="pfback">← 戻る</button></div>
   <div class="pf-head">${face}<div style="flex:1;min-width:240px"><h2>${esc(P.jp)}</h2><div class="en">${esc(en)} / ${esc(P.tag)}</div>
-   <p style="margin:6px 0 0">${esc(P.summary)}</p>${phc}</div></div>
+   <p style="margin:6px 0 0">${esc(P.summary)}</p>${phc}${(typeof ivwCount==='function'&&ivwCount(en))?`<p style="margin:8px 0 0"><a href="#" id="pfivw">本人のインタビュー・講演 ${ivwCount(en)}件を見る</a></p>`:''}</div></div>
   <div class="pf-sec"><h3>生まれ・基本情報</h3><div class="pf-grid"><div><b>生年月日</b>${esc(P.born[0])}</div><div><b>出生地</b>${esc(P.born[1])}</div>${P.facts.map(f=>`<div style="grid-column:1/-1"><b>${esc(f[0])}</b>${esc(f[1])}</div>`).join('')}</div></div>
   ${P.tl.length?`<div class="pf-sec"><h3>${P.auto?'図に載っている範囲の歩み(年表)':'これまでの歩み(年表)'}</h3><div class="pf-filter" id="pffilter"><button type="button" data-c="" aria-pressed="true">すべて</button>${cats.map(c=>`<button type="button" data-c="${c}" aria-pressed="false">${c}</button>`).join('')}</div>
    <ul class="pf-tl" id="pftl">${P.tl.map(r=>`<li data-c="${r[1]}" style="--c:var(${PCOL[r[1]]||'--muted'})"><span class="y">${r[0]}</span><span class="t">${r[1]}</span>${lk(r[2])}</li>`).join('')}</ul></div>`:''}
@@ -39064,6 +39064,7 @@ function showProfile(en){
   <div class="pf-sec"><h3>つながりを見る</h3><div class="links">${PERSONAL[en]?`<a href="#" id="pfperson">${esc(P.jp)}の人物相関図(家族・友人・仕事仲間)</a>`:''}${P.links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join('')}</div></div>`;
   PROFEL.querySelectorAll('a[data-k]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();ctrail=[];build(a.dataset.k)}));
   PROFEL.querySelectorAll('a[data-org]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();showOrg(a.dataset.org,en)}));
+  {const iv=document.getElementById('pfivw');if(iv)iv.addEventListener('click',ev=>{ev.preventDefault();const k=ivwKeyOf(en);if(k){showInterviews(k);window.scrollTo(0,0)}})}
   document.getElementById('pfback').addEventListener('click',()=>{if(profBack==='__rank__')showRank();else if(profBack==='__uni__')showUnicorns();else build(profBack&&COMPANIES[profBack]?profBack:'openai')});
   PROFEL.querySelectorAll('#pffilter button').forEach(b=>b.addEventListener('click',()=>{
     PROFEL.querySelectorAll('#pffilter button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));

@@ -6,7 +6,7 @@ inbox/media/日付.md と 日付.json に足す。これは候補の手がかり
 確かめる人(Claude)が、出典を開いて名前・日付・数字を確かめてから inbox/moves・money に足す。
   python3 scripts/media_digest.py [--days 3]
 """
-import jst
+import sys, jst
 import argparse, datetime, glob, json, os, re, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -80,3 +80,10 @@ def main(days=3):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--days", type=int, default=3)
     main(ap.parse_args().days)
+    # インタビュー集(site/data/interviews_data.js)も同じ回で作り直す。失敗しても手がかりのまとめは止めない
+    try:
+        import subprocess
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "interviews_build.py"), "--verify"], cwd=ROOT, capture_output=True, text=True, timeout=240)
+        print("インタビュー集:", "更新" if r.returncode == 0 else "失敗 " + r.stderr[-200:])
+    except Exception as e:
+        print("インタビュー集: 失敗", e)
