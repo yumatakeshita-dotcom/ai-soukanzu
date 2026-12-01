@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-02",
+ "kind": "gemini",
+ "topic": "直近3日の計算資源(GPU・データセンター・電力・メモリ)の大型契約と提携",
+ "model": "gemini-2.5-flash",
+ "checked": "ストア未作成のため、名前の照らし合わせだけ",
+ "items": [
+  {
+   "会社名": "イオレ",
+   "関係": "買収",
+   "相手": "WOODMAN株式会社",
+   "金額": "",
+   "日付": "2026-11-30",
+   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiHgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g==",
+   "確かさ": "公式",
+   "備考": "株式交換による完全子会社化。GPUサーバーの調達・販売からデータセンター開発・電力確保・冷却・運用まで一貫提供体制を構築し、AIインフラ事業を強化する目的。",
+   "src": [
+    [
+     "PR TIMES",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiHgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g=="
+    ]
+   ],
+   "既存の名前": [],
+   "URL確認": {
+    "検索で見たサイト": true,
+    "状態": "エラー",
+    "詳細": "HTTP 404(ページが無い)"
+   }
+  },
+  {
+   "会社名": "イオレ",
+   "関係": "就任",
+   "相手": "WOODMAN株式会社",
+   "金額": "",
+   "日付": "2026-11-30",
+   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiHgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g==",
+   "確かさ": "公式",
+   "備考": "WOODMAN株式会社の完全子会社化に伴い、イオレ代表取締役社長 兼 CEOが就任。",
+   "人物": "瀧野 諭吾",
+   "役職": "取締役会長",
+   "移籍元": "イオレ",
+   "移籍先": "WOODMAN株式会社",
+   "src": [
+    [
+     "PR TIMES",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiHgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g=="
+    ]
+   ],
+   "既存の名前": [],
+   "URL確認": {
+    "検索で見たサイト": true,
+    "状態": "エラー",
+    "詳細": "HTTP 404(ページが無い)"
+   }
+  },
+  {
+   "会社名": "NVIDIA",
+   "関係": "提携",
+   "相手": "Cerebras Systems",
+   "金額": "",
+   "日付": "2026-12-01",
+   "出典URL": "https://xenospectrum.com/cerebras-nvidia-disaggregated-ai-inference/",
+   "確かさ": "報道",
+   "備考": "AIエージェント向けの「分離型推論（Disaggregated Inference）」に関する複数年の提携。NVIDIAのGB300 NVL72ラックとCerebrasのCS-3チップでAI推論を分業。",
+   "src": [
+    [
+     "Impress Watch",
+     "https://xenospectrum.com/cerebras-nvidia-disaggregated-ai-inference/"
+    ]
+   ],
+   "既存の名前": [
+    "NVIDIA"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8JSVNhg-ESjAxgGu5ThwnVcjZc8K-s_YM9CGwHhw_BuemShN6ko2Wqq3I6NLNnydpir1a1ObglA__OGZlFsYZQ9ZZ7PqK5rSJ5vXZWgmp-dmR4T2AEV9k9v_VhBOP3qoDizgX-GDaXeP5OwkDmb3g-HJeIQhuLlpFHbt5C4=",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "詳細": "NVIDIAとCerebrasが異例の提携、GPUと巨大ウェハースケールチップでAI推論を分業 | XenoSpectr",
+    "状態": "ok",
+    "載っていた名前": [
+     "NVIDIA",
+     "Cerebras Systems"
+    ]
+   }
+  },
+  {
+   "会社名": "NVIDIA",
+   "関係": "規制強化",
+   "相手": "米国外のAI特化型クラウド事業者",
+   "金額": "",
+   "日付": "2026-12-01",
+   "出典URL": "https://www.watch.impress.co.jp/docs/news/2160848.html",
+   "確かさ": "報道",
+   "備考": "GPUの個体と設置場所を確認するツール「Fleet Intelligence」の利用を義務化し、先端AI半導体の輸出管理体制を強化。",
+   "src": [
+    [
+     "Impress Watch",
+     "https://www.watch.impress.co.jp/docs/news/2160848.html"
+    ]
+   ],
+   "既存の名前": [
+    "NVIDIA"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOEN42WUkSXDHkHb2PgyM4H9Wxu5FzFjky_MpKP4nwmPkoUlTX1McNRLOyqIm4XtytQEPeYQ7zxTpaEeSvFJ8a99WmGNrIPPzUXzA6RMpiFoWCjOXED2FZOc3IYLlmo2U8RsrqE0LAVieYvrFseilV",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "NVIDIA、米国外のAIクラウドにGPUの所在地確認ツールを義務化 - Impress Watch",
+    "状態": "ok",
+    "載っていた名前": [
+     "NVIDIA",
+     "米国外のAI特化型クラウド事業者"
+    ]
+   }
+  },
+  {
+   "会社名": "CoreWeave",
+   "関係": "取引",
+   "相手": "金融機関団",
+   "金額": "43億ドル",
+   "日付": "2026-11-30",
+   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg3Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd",
+   "確かさ": "報道",
+   "備考": "Meta Platformsとのコンピューティング契約を支えるGPUおよび関連インフラの取得・設置費用を賄うため、6年物タームローンで約43億ドルの調達を目指している。",
+   "src": [
+    [
+     "Investing.com",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg3Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd"
+    ]
+   ],
+   "既存の名前": [
+    "CoreWeave"
+   ],
+   "URL確認": {
+    "検索で見たサイト": true,
+    "状態": "エラー",
+    "詳細": "HTTP 404(ページが無い)"
+   }
+  },
+  {
+   "会社名": "川崎地質",
+   "関係": "業務提携",
+   "相手": "日本エコシステム",
+   "金額": "",
+   "日付": "2026-11-30",
+   "出典URL": "https://s.kabutan.jp/news/n202612010452/",
+   "確かさ": "報道",
+   "備考": "地下データセンター事業に関する業務提携。",
+   "src": [
+    [
+     "株探",
+     "https://s.kabutan.jp/news/n202612010452/"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_kBWU0hzROeePuLi7ZhgZlDDTo6As-m1xDNv7PkfyAo872EtwKCtVA7ZopUTNdhIulzxaDeJOk2A4fOPXqF8Yu3EvvgyXE_ZHsT12YbNZ5SQ7MdIuc0Ls4n7zKJMLdlZKw==",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "川崎地質が続急伸、エコシステムと地下データセンター事業に関し業務提携 - 株探",
+    "状態": "ok",
+    "載っていた名前": [
+     "川崎地質",
+     "日本エコシステム"
+    ]
+   }
+  },
+  {
+   "会社名": "Microchip Technology",
+   "関係": "事業分離",
+   "相手": "PMC Solutions Inc.",
+   "金額": "",
+   "日付": "2026-11-29",
+   "出典URL": "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html",
+   "確かさ": "報道",
+   "備考": "データセンターソリューション事業部（DCS）を新会社「PMC Solutions Inc.」として分離し、今後12～18カ月以内の新規株式公開（IPO）を目指す。",
+   "src": [
+    [
+     "EE Times Japan",
+     "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "uPMCvցAMicrochip27N4Ƀf[^Z^[ƕF12`18JȓIPOڎw - EE Times Japan",
+    "状態": "ok",
+    "載っていた名前": [
+     "Microchip Technology",
+     "PMC Solutions Inc."
+    ]
+   }
+  },
+  {
+   "会社名": "PMC Solutions Inc.",
+   "関係": "就任",
+   "相手": "",
+   "金額": "",
+   "日付": "2026-11-29",
+   "出典URL": "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html",
+   "確かさ": "報道",
+   "備考": "Microchip Technologyのデータセンターソリューション事業部（DCS）分離に伴いCEOに就任。",
+   "人物": "Brian McCarson",
+   "役職": "CEO",
+   "移籍元": "Microchip Technology",
+   "移籍先": "PMC Solutions Inc.",
+   "src": [
+    [
+     "EE Times Japan",
+     "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "uPMCvցAMicrochip27N4Ƀf[^Z^[ƕF12`18JȓIPOڎw - EE Times Japan",
+    "状態": "ok",
+    "載っていた名前": [
+     "PMC Solutions Inc."
+    ]
+   }
+  },
+  {
+   "会社名": "Preferred Networks (PFN)",
+   "関係": "協業",
+   "相手": "Starlight Engine株式会社",
+   "金額": "",
+   "日付": "2026-11-30",
+   "出典URL": "https://prtimes.jp/main/html/rd/p/000000020.000152790.html",
+   "確かさ": "公式",
+   "備考": "トカマク型統合実証プラント「FAST」によるフュージョンエネルギーの発電実証に向け、物理シミュレーションとAIを融合し、発電プラント設計AI技術の構築で協業。",
+   "src": [
+    [
+     "PR TIMES",
+     "https://prtimes.jp/main/html/rd/p/000000020.000152790.html"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyF5Kyyx2vRuTpfvZwqyZ_rm77CEqLKVS6QDFr5ofAI6EiARVg__ryo_V4qob7Th3DTHEKp5LStNXNyVP_reSz5snwJgTFTdO9zTlEslRk6iCtZTyJXa6grNASXOvKDfzEBeGPGjrdF6bCcVbbm6CPk0dvQ==",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "詳細": "PFNとStarlight Engine、トカマク型統合実証プラント「FAST」によるフュージョンエネルギーの発電実証に",
+    "状態": "ok",
+    "載っていた名前": [
+     "Preferred Networks",
+     "Starlight Engine株式会社"
+    ]
+   }
+  },
+  {
+   "会社名": "SpaceX",
+   "関係": "取引",
+   "相手": "Bloom Energy",
+   "金額": "",
+   "日付": "2026-11-30",
+   "出典URL": "https://www.mk.co.kr/jp/stock/12223086",
+   "確かさ": "報道",
+   "備考": "米テキサス州に建設を計画するAIデータセンターに、約4.3GW規模のブルーム・エナジー製燃料電池を設置する計画。",
+   "src": [
+    [
+     "MK",
+     "https://www.mk.co.kr/jp/stock/12223086"
+    ]
+   ],
+   "既存の名前": [
+    "SpaceX"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MswwSq7KQNLw5Oxh6PHv0-MXg0L8h3ORoMWRg1h_6kVV9Avi5n5_LN_faR2XfNc2FWk3EGDKNCmP2yECHRGLp73LU9F7SQwt1EcVR0n0KVw_EgIikwCXYIdlOdEaUCE=",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "詳細": "スペースX発の追い風、AI電力・インフラ株に息吹 - MK",
+    "状態": "名前なし",
+    "載っていた名前": []
+   }
+  }
+ ],
+ "grounding": [
+  [
+   "prtimes.jp",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiGgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g=="
+  ],
+  [
+   "xenospectrum.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8JSVNhg-ESjAxgGu5ThwnVcjZc8K-s_YM9CGwHhw_BuemShN6ko2Wqq3I6NLNnydpir1a1ObglA__OGZlFsYZQ9ZZ7PqK5rSJ5vXZWgmp-dmR4T2AEV9k9v_VhBOP3qoDizgX-GDaXeP5OwkDmb3g-HJeIQhuLlpFHbt5C4="
+  ],
+  [
+   "impress.co.jp",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOEN42WUkSXDHkHb2PgyM4H9Wxu5FzFjky_MpKP4nwmPkoUlTX1McNRLOyqIm4XtytQEPeYQ7zxTpaEeSvFJ8a99WmGNrIPPzUXzA6RMpiFoWCjOXED2FZOc3IYLlmo2U8RsrqE0LAVieYvrFseilV"
+  ],
+  [
+   "gigazine.net",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZObqUVAjdepg0syOfFFv9vBVgMB8qoz8sHI6gKTTD7pAnvucGniXdb_uj15N23gRoI36TECGkBbXS4CzqY5jLA95QsEQVCLlWmqfi7LNXyF-Mqrq7sDIeROMI3T5rgWkybX6XURIuSvi3qOU0rxIa-wyq3E-ezR3u5qG7"
+  ],
+  [
+   "xenospectrum.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa21Ft-bQdV5rz35m550HKF58oInZIRUy47dmqbgfGedGq4Ry9JkUPlNPvhFZmrg2HCfLzAFT-Dj9J9oBgKI2nHabmAUrg3qQPugKDOVh_bbXKayjtSYMlykgelj9fZYsNyzXFOwb_tsoLrVd-gLEYxrY1X9oTDA=="
+  ],
+  [
+   "investing.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg7Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd"
+  ],
+  [
+   "kabutan.jp",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_kBWU0hzROeePuLi7ZhgZlDDTo6As-m1xDNv7PkfyAo872EtwKCtVA7ZopUTNdhIulzxaDeJOk2A4fOPXqF8Yu3EvvgyXE_ZHsT12YbNZ5SQ7MdIuc0Ls4n7zKJMLdlZKw=="
+  ],
+  [
+   "itmedia.co.jp",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U="
+  ],
+  [
+   "prtimes.jp",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyF5Kyyx2vRuTpfvZwqyZ_rm77CEqLKVS6QDFr5ofAI6EiARVg__ryo_V4qob7Th3DTHEKp5LStNXNyVP_reSz5snwJgTFTdO9zTlEslRk6iCtZTyJXa6grNASXOvKDfzEBeGPGjrdF6bCcVbbm6CPk0dvQ=="
+  ],
+  [
+   "mk.co.kr",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MswwSq7KQNLw5Oxh6PHv0-MXg0L8h3ORoMWRg1h_6kVV9Avi5n5_LN_faR2XfNc2FWk3EGDKNCmP2yECHRGLp73LU9F7SQwt1EcVR0n0KVw_EgIikwCXYIdlOdEaUCE="
+  ]
+ ],
+ "grounding_resolved": [
+  "https://prtimes.jp/main/html/rd/p/000000337.000030850.html",
+  "https://xenospectrum.com/cerebras-nvidia-disaggregated-ai-inference/",
+  "https://www.watch.impress.co.jp/docs/news/2160848.html",
+  "https://gigazine.net/news/20261201-nvidia-expand-security-program/",
+  "https://xenospectrum.com/nvidia-gpu-tracking-export-controls/",
+  "https://jp.investing.com/news/stock-market-news/article-1773312",
+  "https://s.kabutan.jp/news/n202612010452/",
+  "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html",
+  "https://prtimes.jp/main/html/rd/p/000000020.000152790.html",
+  "https://www.mk.co.kr/jp/stock/12223086"
+ ],
+ "process": {
+  "queries": [
+   "AI企業 半導体企業 計算資源 大型契約 2026年11月29日 2026年11月30日 2026年12月1日",
+   "GPU 契約 2026年11月29日 2026年11月30日 2026年12月1日",
+   "データセンター 提携 2026年11月29日 2026年11月30日 2026年12月1日",
+   "電力供給 AI 契約 2026年11月29日 2026年11月30日 2026年12月1日",
+   "メモリ 半導体 供給契約 2026年11月29日 2026年11月30日 2026年12月1日",
+   "NVIDIA 提携 2026年11月29日 2026年11月30日 2026年12月1日",
+   "AMD 契約 2026年11月29日 2026年11月30日 2026年12月1日",
+   "Microsoft AI データセンター 2026年11月29日 2026年11月30日 2026年12月1日",
+   "Google Cloud GPU 2026年11月29日 2026年11月30日 2026年12月1日",
+   "AWS AI 計算資源 2026年11月29日 2026年11月30日 2026年12月1日"
+  ],
+  "sources": [
+   [
+    "prtimes.jp",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiGgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g=="
+   ],
+   [
+    "xenospectrum.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8JSVNhg-ESjAxgGu5ThwnVcjZc8K-s_YM9CGwHhw_BuemShN6ko2Wqq3I6NLNnydpir1a1ObglA__OGZlFsYZQ9ZZ7PqK5rSJ5vXZWgmp-dmR4T2AEV9k9v_VhBOP3qoDizgX-GDaXeP5OwkDmb3g-HJeIQhuLlpFHbt5C4="
+   ],
+   [
+    "impress.co.jp",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOEN42WUkSXDHkHb2PgyM4H9Wxu5FzFjky_MpKP4nwmPkoUlTX1McNRLOyqIm4XtytQEPeYQ7zxTpaEeSvFJ8a99WmGNrIPPzUXzA6RMpiFoWCjOXED2FZOc3IYLlmo2U8RsrqE0LAVieYvrFseilV"
+   ],
+   [
+    "gigazine.net",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZObqUVAjdepg0syOfFFv9vBVgMB8qoz8sHI6gKTTD7pAnvucGniXdb_uj15N23gRoI36TECGkBbXS4CzqY5jLA95QsEQVCLlWmqfi7LNXyF-Mqrq7sDIeROMI3T5rgWkybX6XURIuSvi3qOU0rxIa-wyq3E-ezR3u5qG7"
+   ],
+   [
+    "xenospectrum.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa21Ft-bQdV5rz35m550HKF58oInZIRUy47dmqbgfGedGq4Ry9JkUPlNPvhFZmrg2HCfLzAFT-Dj9J9oBgKI2nHabmAUrg3qQPugKDOVh_bbXKayjtSYMlykgelj9fZYsNyzXFOwb_tsoLrVd-gLEYxrY1X9oTDA=="
+   ],
+   [
+    "investing.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg7Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd"
+   ],
+   [
+    "kabutan.jp",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_kBWU0hzROeePuLi7ZhgZlDDTo6As-m1xDNv7PkfyAo872EtwKCtVA7ZopUTNdhIulzxaDeJOk2A4fOPXqF8Yu3EvvgyXE_ZHsT12YbNZ5SQ7MdIuc0Ls4n7zKJMLdlZKw=="
+   ],
+   [
+    "itmedia.co.jp",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U="
+   ],
+   [
+    "prtimes.jp",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyF5Kyyx2vRuTpfvZwqyZ_rm77CEqLKVS6QDFr5ofAI6EiARVg__ryo_V4qob7Th3DTHEKp5LStNXNyVP_reSz5snwJgTFTdO9zTlEslRk6iCtZTyJXa6grNASXOvKDfzEBeGPGjrdF6bCcVbbm6CPk0dvQ=="
+   ],
+   [
+    "mk.co.kr",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MswwSq7KQNLw5Oxh6PHv0-MXg0L8h3ORoMWRg1h_6kVV9Avi5n5_LN_faR2XfNc2FWk3EGDKNCmP2yECHRGLp73LU9F7SQwt1EcVR0n0KVw_EgIikwCXYIdlOdEaUCE="
+   ]
+  ],
+  "supports": [
+   {
+    "text": "GPUサーバーの調達・販売からデータセンター開発・電力確保・冷却・運用まで一貫提供体制を構築し、AIインフラ事業を強化する目的。",
+    "idx": [
+     0
+    ]
+   },
+   {
+    "text": "\",\n      \"人物\": \"\",\n      \"役職\": \"\",\n      \"移籍元\": \"\",\n      \"移籍先\": \"\"\n    },\n    {\n      \"会社名\": \"イオレ\",\n      \"関係\": \"就任\",\n      \"相手\": \"WOODMAN株式会社\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-30\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiHgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g==\",\n      \"出典名\": \"PR TIMES\",\n      \"確かさ\": \"公式\",\n      \"備考\": \"WOODMAN株式会社の完全子会社化に伴い、イオレ代表取締役社長 兼 CEOが就任。",
+    "idx": [
+     0
+    ]
+   },
+   {
+    "text": "NVIDIAのGB300 NVL72ラックとCerebrasのCS-3チップでAI推論を分業。",
+    "idx": [
+     1
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"NVIDIA\",\n      \"関係\": \"規制強化\",\n      \"相手\": \"米国外のAI特化型クラウド事業者\",\n      \"金額\": \"\",\n      \"日付\": \"2026-12-01\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOEN42WUkSXDHkHb2PgyM4H9Wxu5FzFjky_MpKP4nwmPkoUlTX1McNRLOyqIm4XtytQEPeYQ7zxTpaEeSvFJ8a99WmGNrIPPzUXzA6RMpiFoWCjOXED2FZOc3IYLlmo2U8RsrqE0LAVieYvrFseilV\",\n      \"出典名\": \"Impress Watch\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"GPUの個体と設置場所を確認するツール「Fleet Intelligence」の利用を義務化し、先端AI半導体の輸出管理体制を強化。",
+    "idx": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"CoreWeave\",\n      \"関係\": \"取引\",\n      \"相手\": \"金融機関団\",\n      \"金額\": \"43億ドル\",\n      \"日付\": \"2026-11-30\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg3Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd\",\n      \"出典名\": \"Investing.com\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"Meta Platformsとのコンピューティング契約を支えるGPUおよび関連インフラの取得・設置費用を賄うため、6年物タームローンで約43億ドルの調達を目指している。",
+    "idx": [
+     5
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"川崎地質\",\n      \"関係\": \"業務提携\",\n      \"相手\": \"日本エコシステム\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-30\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_kBWU0hzROeePuLi7ZhgZlDDTo6As-m1xDNv7PkfyAo872EtwKCtVA7ZopUTNdhIulzxaDeJOk2A4fOPXqF8Yu3EvvgyXE_ZHsT12YbNZ5SQ7MdIuc0Ls4n7zKJMLdlZKw==\",\n      \"出典名\": \"株探\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"地下データセンター事業に関する業務提携。",
+    "idx": [
+     6
+    ]
+   },
+   {
+    "text": "として分離し、今後12～18カ月以内の新規株式公開（IPO）を目指す。",
+    "idx": [
+     7
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"PMC Solutions Inc.\",\n      \"関係\": \"就任\",\n      \"相手\": \"\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-29\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U=\",\n      \"出典名\": \"EE Times Japan\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"Microchip Technologyのデータセンターソリューション事業部（DCS）分離に伴いCEOに就任。",
+    "idx": [
+     7
+    ]
+   },
+   {
+    "text": "\",\n      \"人物\": \"Brian McCarson\",\n      \"役職\": \"CEO\",\n      \"移籍元\": \"Microchip Technology\",\n      \"移籍先\": \"PMC Solutions Inc.\"\n    },\n    {\n      \"会社名\": \"Preferred Networks (PFN)\",\n      \"関係\": \"協業\",\n      \"相手\": \"Starlight Engine株式会社\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-30\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyF5Kyyx2vRuTpfvZwqyZ_rm77CEqLKVS6QDFr5ofAI6EiARVg__ryo_V4qob7Th3DTHEKp5LStNXNyVP_reSz5snwJgTFTdO9zTlEslRk6iCtZTyJXa6grNASXOvKDfzEBeGPGjrdF6bCcVbbm6CPk0dvQ==\",\n      \"出典名\": \"PR TIMES\",\n      \"確かさ\": \"公式\",\n      \"備考\": \"トカマク型統合実証プラント「FAST」によるフュージョンエネルギーの発電実証に向け、物理シミュレーションとAIを融合し、発電プラント設計AI技術の構築で協業。",
+    "idx": [
+     8
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"SpaceX\",\n      \"関係\": \"取引\",\n      \"相手\": \"Bloom Energy\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-30\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MswwSq7KQNLw5Oxh6PHv0-MXg0L8h3ORoMWRg1h_6kVV9Avi5n5_LN_faR2XfNc2FWk3EGDKNCmP2yECHRGLp73LU9F7SQwt1EcVR0n0KVw_EgIikwCXYIdlOdEaUCE=\",\n      \"出典名\": \"MK\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"米テキサス州に建設を計画するAIデータセンターに、約4.3GW規模のブルーム・エナジー製燃料電池を設置する計画。",
+    "idx": [
+     9
+    ]
+   }
+  ],
+  "usage": {
+   "promptTokenCount": 2603,
+   "candidatesTokenCount": 3136,
+   "totalTokenCount": 16392,
+   "cachedContentTokenCount": 346,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2603
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 346
+    }
+   ],
+   "toolUsePromptTokenCount": 4145,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 4145
+    }
+   ],
+   "thoughtsTokenCount": 6508,
+   "serviceTier": "standard"
+  }
+ }
+}

@@ -4,6 +4,76 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-12-02-2　Founders Fundの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
+
+- モデル: gemini-2.5-flash　/　候補 8件
+
+**Geminiが打った検索の言葉**
+
+- Founders Fund investments 2025-12-02 to 2026-12-02
+- Founders Fund new hires 2025-12-02 to 2026-12-02
+- Founders Fund exits 2025-12-02 to 2026-12-02
+- Founders Fund promotions 2025-12-02 to 2026-12-02
+- Founders Fund portfolio companies funding 2025-12-02 to 2026-12-02
+
+**出てきた候補**
+
+- Founders Fund → ファンド設立 → Founders Fund Growth IV(2026-05-01)
+- Founders Fund → 出資 (ファンドへのコミットメント) → Founders Fund Growth IV(2026-05-01)
+- Founders Fund → 出資 → Anthropic(2026-05)
+- Founders Fund → 出資 → Anduril Industries(2025)
+- Founders Fund → 出資 → Anduril Industries(2026-05-04)
+- Founders Fund → 出資 (リードインベスター) → Netic(2025-Q4)
+- Founders Fund → 出資 (リードインベスター) → Trade Republic(2025-Q4)
+- Founders Fund → 出口 (投資回収) → SpaceX(2026-06)
+
+記録ファイル: inbox/gemini/2026-12-02-2.json / 2026-12-02-2.md
+
+## 2026-12-02　直近3日の計算資源(GPU・データセンター・電力・メモリ)の大型契約と提携
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- AI企業 半導体企業 計算資源 大型契約 2026年11月29日 2026年11月30日 2026年12月1日
+- GPU 契約 2026年11月29日 2026年11月30日 2026年12月1日
+- データセンター 提携 2026年11月29日 2026年11月30日 2026年12月1日
+- 電力供給 AI 契約 2026年11月29日 2026年11月30日 2026年12月1日
+- メモリ 半導体 供給契約 2026年11月29日 2026年11月30日 2026年12月1日
+- NVIDIA 提携 2026年11月29日 2026年11月30日 2026年12月1日
+- AMD 契約 2026年11月29日 2026年11月30日 2026年12月1日
+- Microsoft AI データセンター 2026年11月29日 2026年11月30日 2026年12月1日
+- Google Cloud GPU 2026年11月29日 2026年11月30日 2026年12月1日
+- AWS AI 計算資源 2026年11月29日 2026年11月30日 2026年12月1日
+
+**見たページ**
+
+- [prtimes.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiGgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g==)
+- [xenospectrum.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8JSVNhg-ESjAxgGu5ThwnVcjZc8K-s_YM9CGwHhw_BuemShN6ko2Wqq3I6NLNnydpir1a1ObglA__OGZlFsYZQ9ZZ7PqK5rSJ5vXZWgmp-dmR4T2AEV9k9v_VhBOP3qoDizgX-GDaXeP5OwkDmb3g-HJeIQhuLlpFHbt5C4=)
+- [impress.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOEN42WUkSXDHkHb2PgyM4H9Wxu5FzFjky_MpKP4nwmPkoUlTX1McNRLOyqIm4XtytQEPeYQ7zxTpaEeSvFJ8a99WmGNrIPPzUXzA6RMpiFoWCjOXED2FZOc3IYLlmo2U8RsrqE0LAVieYvrFseilV)
+- [gigazine.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZObqUVAjdepg0syOfFFv9vBVgMB8qoz8sHI6gKTTD7pAnvucGniXdb_uj15N23gRoI36TECGkBbXS4CzqY5jLA95QsEQVCLlWmqfi7LNXyF-Mqrq7sDIeROMI3T5rgWkybX6XURIuSvi3qOU0rxIa-wyq3E-ezR3u5qG7)
+- [xenospectrum.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa21Ft-bQdV5rz35m550HKF58oInZIRUy47dmqbgfGedGq4Ry9JkUPlNPvhFZmrg2HCfLzAFT-Dj9J9oBgKI2nHabmAUrg3qQPugKDOVh_bbXKayjtSYMlykgelj9fZYsNyzXFOwb_tsoLrVd-gLEYxrY1X9oTDA==)
+- [investing.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg7Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd)
+- [kabutan.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_kBWU0hzROeePuLi7ZhgZlDDTo6As-m1xDNv7PkfyAo872EtwKCtVA7ZopUTNdhIulzxaDeJOk2A4fOPXqF8Yu3EvvgyXE_ZHsT12YbNZ5SQ7MdIuc0Ls4n7zKJMLdlZKw==)
+- [itmedia.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U=)
+- [prtimes.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyF5Kyyx2vRuTpfvZwqyZ_rm77CEqLKVS6QDFr5ofAI6EiARVg__ryo_V4qob7Th3DTHEKp5LStNXNyVP_reSz5snwJgTFTdO9zTlEslRk6iCtZTyJXa6grNASXOvKDfzEBeGPGjrdF6bCcVbbm6CPk0dvQ==)
+- [mk.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MswwSq7KQNLw5Oxh6PHv0-MXg0L8h3ORoMWRg1h_6kVV9Avi5n5_LN_faR2XfNc2FWk3EGDKNCmP2yECHRGLp73LU9F7SQwt1EcVR0n0KVw_EgIikwCXYIdlOdEaUCE=)
+
+**出てきた候補**
+
+- イオレ → 買収 → WOODMAN株式会社(2026-11-30)【合格】
+- イオレ → 就任 → WOODMAN株式会社(2026-11-30)【合格】
+- NVIDIA → 提携 → Cerebras Systems(2026-12-01)【除外】
+- NVIDIA → 規制強化 → 米国外のAI特化型クラウド事業者(2026-12-01)【合格】
+- CoreWeave → 取引 → 金融機関団(2026-11-30)【除外】
+- 川崎地質 → 業務提携 → 日本エコシステム(2026-11-30)【合格】
+- Microchip Technology → 事業分離 → PMC Solutions Inc.(2026-11-29)【合格】
+- PMC Solutions Inc. → 就任 → (2026-11-29)【合格】
+- Preferred Networks (PFN) → 協業 → Starlight Engine株式会社(2026-11-30)【除外】
+- SpaceX → 取引 → Bloom Energy(2026-11-30)【除外】
+
+記録ファイル: inbox/gemini/2026-12-02.json / 2026-12-02.md
+
 ## 2026-12-01-recheck　保留の確かめ直し
 
 - モデル: (不明)　/　候補 2件

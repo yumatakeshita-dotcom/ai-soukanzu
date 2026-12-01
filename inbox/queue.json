@@ -1273,10 +1273,18 @@
    "reason": "重要度ランキング7位(つながり19・直近の動き2・ニュース3)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 7,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-12-02",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-12-02-2.md",
+     "note": "Geminiの候補8件",
+     "items": 8
+    }
+   ],
    "added": "2026-11-21"
   },
   {
