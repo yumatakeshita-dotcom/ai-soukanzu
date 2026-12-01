@@ -272,3 +272,15 @@
 @SmartHR_jp | money,deep | 日本の注目スタートアップ公式
 @freee_jp | money,deep | 日本の上場SaaS企業公式
 @JPX_official | money,deep | 日本取引所グループ公式。上場情報
+
+# --- 自動で追加 (2026-12-02) --- x_check.py で表示名と自己紹介を確認
+@cognition | money,moves | AIエンジニアDevin開発元公式
+@harvey | money,deep | 法務特化AI企業Harvey公式
+@LambdaAPI | money,deep | AIクラウド企業Lambda公式
+@tbpn | deep,vc | テック業界の毎日番組。経営者登場
+@NEA | vc,money | 大手VC NEA公式
+@anysphere | money,moves | Cursor開発元Anysphere公式
+@togethercompute | money,deep | AI推論基盤Together AI公式
+@pitdesi | vc,deep | 初期投資家。AI・資金調達に詳しい
+@stratechery | deep | テック戦略の分析メディア
+@TheRundownAI | deep,moves | AI最新ニュース配信。購読者多数
