@@ -1,0 +1,443 @@
+{
+ "date": "2026-11-30",
+ "kind": "gemini",
+ "topic": "直近3日のAI企業・半導体企業の大型の資金調達と買収(世界)",
+ "model": "gemini-2.5-flash",
+ "checked": "ストア未作成のため、名前の照らし合わせだけ",
+ "items": [
+  {
+   "会社名": "ON Semiconductor",
+   "関係": "買収",
+   "相手": "Ferric",
+   "金額": "$600 million",
+   "日付": "2026-11-29",
+   "出典URL": "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang",
+   "確かさ": "報道",
+   "備考": "AIデータセンター向け電力供給技術を強化するため",
+   "src": [
+    [
+     "Pluang",
+     "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGb1UiKwCmvCcjX07XVV1lLcDEo_STBqu5Z1JhvwU0Eu88urCz_0vA6R_XO7j-fdadqAMr9Y9lH68cVrmZ8ZwsW47Saj6JqD60wZI33z_A1GLLsMfhDJJxHbu_7WClXDhdKO04_DZBi6Pb6HoZZouPert-0D1mOtSSGsp9N0Q1qYNof36CENRV_yPYcfxEmpGvePs24m_4cZ9",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "状態": "エラー",
+    "詳細": "HTTP 403"
+   }
+  },
+  {
+   "会社名": "Qnity Electronics",
+   "関係": "買収",
+   "相手": "Meridian Adhesives Group (electronics business)",
+   "金額": "$840 million",
+   "日付": "2026-11-27",
+   "出典URL": "https://evertiq.com/news/2026-11-27-qnity-to-acquire-meridians-electronics-business-for-840-million",
+   "確かさ": "報道",
+   "備考": "半導体バリューチェーン向けの電子機器事業",
+   "src": [
+    [
+     "Evertiq",
+     "https://evertiq.com/news/2026-11-27-qnity-to-acquire-meridians-electronics-business-for-840-million"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmOdBem47qipWqkBfbKVB1FSAZCzzDfYGJg_hz3UGsvqnBh1nATRnVVh0HaL5A3kxectuQCBkH66jMe4qzEQl1WR_djY_S0lPjArviOefIo5CeCZYsd-Ckc1ZfybsNi38LhVXUAlsObKuenh-u94tBdSHMSgpmHdT_NAzLxHImZJa8GHxUbtddvsvA-9emrdnj0mvKqsEVDmDUtRYd",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "Qnity to acquire Meridian’s electronics business for $840 mi",
+    "状態": "ok",
+    "載っていた名前": [
+     "Qnity Electronics",
+     "Meridian Adhesives Group"
+    ]
+   }
+  },
+  {
+   "会社名": "Wuxi Yingwei Innovation Technology Development",
+   "関係": "出資",
+   "相手": "Chengtong Shengai (主導), Suzhou Venture Capital, Yizhuang Guotou, Jiantou Investment, Liang Venture Capitalなど",
+   "金額": "$150 million",
+   "日付": "2026-11-29",
+   "出典URL": "https://dealroom.co/news/176899-china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips/",
+   "確かさ": "報道",
+   "備考": "エッジAIチップ企業によるシリーズC資金調達",
+   "src": [
+    [
+     "Dealroom News",
+     "https://dealroom.co/news/176899-china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips/"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBcYYtZQPYCqCJ7xAxO7pFEGp5mZC9WDMBIDQvSbutXI6N6LsT1T3LE-Rmn4QgpFFDt3cwxWn3HSLaUSifwAOWUnPw_taqw7lL7gPnUsJN4jYuo-O6fu8Y-Dx4uFTolH80dbjFVrgbSf65e0pw1sWv7Ke0Xh3UptvYKGkqRkIcR8xF1o-C0-GyFsGqvyOwis89yAai7W_geiFkqC4=",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "詳細": "China&#039;s Yingwei Innovation raises $150M Series C for ed",
+    "状態": "ok",
+    "載っていた名前": [
+     "Wuxi Yingwei Innovation Technology Development",
+     "Chengtong Shengai",
+     "Suzhou Venture Capital",
+     "Yizhuang Guotou",
+     "Jiantou Investment"
+    ]
+   }
+  },
+  {
+   "会社名": "Appaloosa LP",
+   "関係": "出資",
+   "相手": "Taiwan Semiconductor Manufacturing Company (TSMC)",
+   "金額": "$718.5 million",
+   "日付": "2026-11-29",
+   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Mh3RVdkL5K137rA6QEdUVNq4C9JEqiv2pSgLUcDm1teIQ2jEEmMAWX3_PCMm2PE3In8nfY9pwR5_rrqNeZBtzSJYF0y_oEh4Pwo4zSK6SVyF4nc47QYsG--dmKsMXwYMDGmpSd0HkHK6PO41wjIvF1PFR2U7t-g_hp155a7pb2AChXgv4Rehl7BTD4uRG6yKXJc_Y4vyqL8VwKI90RITkvaSmmrNB9vzN5jUzJCSe-0mHg9C9nKPBJk9QV5uPs03KUckdixA3PZvLAQRQFDQ",
+   "確かさ": "報道",
+   "備考": "第3四半期に新規株式取得。ポートフォリオの約9.5%を占める",
+   "src": [
+    [
+     "MarketBeat",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Mh3RVdkL5K137rA6QEdUVNq4C9JEqiv2pSgLUcDm1teIQ2jEEmMAWX3_PCMm2PE3In8nfY9pwR5_rrqNeZBtzSJYF0y_oEh4Pwo4zSK6SVyF4nc47QYsG--dmKsMXwYMDGmpSd0HkHK6PO41wjIvF1PFR2U7t-g_hp155a7pb2AChXgv4Rehl7BTD4uRG6yKXJc_Y4vyqL8VwKI90RITkvaSmmrNB9vzN5jUzJCSe-0mHg9C9nKPBJk9QV5uPs03KUckdixA3PZvLAQRQFDQ"
+    ]
+   ],
+   "既存の名前": [],
+   "URL確認": {
+    "検索で見たサイト": true,
+    "状態": "エラー",
+    "詳細": "HTTP 404(ページが無い)"
+   }
+  },
+  {
+   "会社名": "Shanghai Fudan Microelectronics Group",
+   "関係": "出資",
+   "相手": "産業ファンド (名称不明)",
+   "金額": "ファンド総額 $184.9 million (自己コミットメント $41.3 million)",
+   "日付": "2026-11-26",
+   "出典URL": "https://aimagazine.com/news/ai-executive-appointments-in-november-2026",
+   "確かさ": "報道",
+   "備考": "航空宇宙、集積回路、関連分野の主要企業を対象とした産業ファンドを設立",
+   "src": [
+    [
+     "Dealroom News",
+     "https://aimagazine.com/news/ai-executive-appointments-in-november-2026"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj_I5gHt84VIx3pMFmIRqZ9_RGZibcVdP3E1cHcs9_O12L8WRe_cWr4OvwVBDByCdq_3l2WFXuIt1GnVtRYMDW5AN6PynVhAtkHaZCa9LLjzD-jt4BhX6eX98SsMFC-WCPmhVhKVYcvjV4NBYnb7bWJoNzll4EyN46lQvutzCYJg==",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "PayPal and AMD: AI Executive Appointments in November 2026 |",
+    "状態": "名前なし",
+    "載っていた名前": []
+   }
+  },
+  {
+   "会社名": "nextesy",
+   "関係": "出資",
+   "相手": "Swisscom Ventures (主導) など",
+   "金額": "€9.48 million ($10.4 million)",
+   "日付": "2026-11-27",
+   "出典URL": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+   "確かさ": "報道",
+   "備考": "ビジネス管理をAIエージェントで自動化するAIスタートアップのシードラウンド",
+   "src": [
+    [
+     "EU-Startups",
+     "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeSPltWpaSBqK0CCWaDY-fS5rqYET6DuNhiFxoliG1eNcYylyUanV6DUgTvZ6_Uv2jE6ULwU_hc8WeWCige5N6Ht5-OLIrAL4ebrXqe-7WvaNhL0jLsstndSAqXUk_HTVb9JvCjXbubXc2ejtQnkXwu6PAJ1gcfa8Du_6JzdUutdSq4OnSK4p-1C_D0VySVpvuaPcr5EU5NOwHcz86Kxvx3-uQ6xTGDK7kCIJn7cejrwHk9wBFhnBv7Fj2wxs-8u5cTYkD",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "Zurich-based nextesy raises €9.48 million to put business ad",
+    "状態": "ok",
+    "載っていた名前": [
+     "nextesy"
+    ]
+   }
+  },
+  {
+   "会社名": "TEMC",
+   "関係": "買収",
+   "相手": "A-TECH Solution",
+   "金額": "14 billion won (増資の価値)",
+   "日付": "2026-11-27",
+   "出典URL": "https://www.thelec.net/news/articleView.html?idxno=15983",
+   "確かさ": "報道",
+   "備考": "半導体ウェーハ再生会社の支配的株式取得を目指す",
+   "src": [
+    [
+     "The Elec Inc.",
+     "https://www.thelec.net/news/articleView.html?idxno=15983"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDVmbh3IOCtoZCP4Zc0hyw3IeQAl_2rQ1etkXG95edaydPNB7-JPkUVwVhDNyp3DW9p0r1cnZNecTM0zX-2J3Ykhvy2lPwu0ptTa3f5AkV4ljguUru00Ygu5xr5VBWoPO1qiAryNvFak1Y-FUBXXCisWo=",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "詳細": "TEMC Seeks Control of A-TECH Solution < Supply Chain < 기사본문 ",
+    "状態": "ok",
+    "載っていた名前": [
+     "TEMC",
+     "A-TECH Solution"
+    ]
+   }
+  },
+  {
+   "会社名": "Workday",
+   "関係": "買収",
+   "相手": "C1.ai",
+   "金額": "",
+   "日付": "2026-11-27",
+   "出典URL": "https://blog.workday.com/en-us/workday-expands-ai-governance-with-c1-ai-and-honeydew.html",
+   "確かさ": "公式",
+   "備考": "AIガバナンス強化のため買収を完了",
+   "src": [
+    [
+     "Workday",
+     "https://blog.workday.com/en-us/workday-expands-ai-governance-with-c1-ai-and-honeydew.html"
+    ]
+   ],
+   "既存の名前": [
+    "Workday"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgpvCiBQiy6g66jDU1Aa1rLCcdoumoAjM47mG20OrNz2A9JlLI59eV456CnB2-XIDHfUrg1zAdVowSmZdfy5EclAK0deqwpov7O444qB7IyP1gMJcIz_pq54Kb6tPbaDcJpasYT9TGYa1ps7b3lw1g3aeRXjhsademCS5k7ORXK29M6CSIiARYCZB4coTK_pJTyMo=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "Workday Expands AI Governance With C1.ai and Honeydew | Work",
+    "状態": "ok",
+    "載っていた名前": [
+     "Workday",
+     "C1.ai"
+    ]
+   }
+  },
+  {
+   "会社名": "Alphabet",
+   "関係": "提携",
+   "相手": "Blue Origin",
+   "金額": "",
+   "日付": "2026-11-29",
+   "出典URL": "https://pluang.com/en/news-feed/alphabet-gunakan-blue-origin-luncurkan-satelit-ai-bersaing-dengan-spacex",
+   "確かさ": "報道",
+   "備考": "AI搭載Suncatcher衛星の打ち上げで提携、2029年初頭に打ち上げ予定",
+   "src": [
+    [
+     "Pluang",
+     "https://pluang.com/en/news-feed/alphabet-gunakan-blue-origin-luncurkan-satelit-ai-bersaing-dengan-spacex"
+    ]
+   ],
+   "既存の名前": [
+    "Alphabet"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeUd30DshuZ3uiS0nOC66BxS7F_f1kOnB-8_DhUzAnejuP5wdJ6ThV-O9cWIxTcLC0FUSSTUTbH_lOzGdMHMrD79fYM79GPz5khUhtF8pIZatNCyLfjecf50LIj4IXAvUWzhQzC52ULVym0bvPXTUR8dGZsNy889aU0ARvsicZrH5gPh45Ps70N3av9LX6gwzTJETEKQ7ZoMUEoGKZXSlDjzA=",
+   "URL確認": {
+    "検索で見たサイト": true,
+    "状態": "エラー",
+    "詳細": "HTTP 403"
+   }
+  },
+  {
+   "会社名": "PayPal",
+   "関係": "就任",
+   "相手": "",
+   "金額": "",
+   "日付": "2026-11-27",
+   "出典URL": "https://aimagazine.com/news/ai-executive-appointments-in-november-2026",
+   "確かさ": "報道",
+   "備考": "",
+   "人物": "Juan Rio",
+   "役職": "EVP of AI, Business Transformation and Operations",
+   "移籍元": "Brightstar.AI",
+   "移籍先": "PayPal",
+   "src": [
+    [
+     "AI Magazine",
+     "https://aimagazine.com/news/ai-executive-appointments-in-november-2026"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj_I5gHt84VIx3pMFmIRqZ9_RGZibcVdP3E1cHcs9_O12L8WRe_cWr4OvwVBDByCdq_3l2WFXuIt1GnVtRYMDW5AN6PynVhAtkHaZCa9LLjzD-jt4BhX6eX98SsMFC-WCPmhVhKVYcvjV4NBYnb7bWJoNzll4EyN46lQvutzCYJg==",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "PayPal and AMD: AI Executive Appointments in November 2026 |",
+    "状態": "ok",
+    "載っていた名前": [
+     "PayPal"
+    ]
+   }
+  }
+ ],
+ "grounding": [
+  [
+   "pluang.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGb1UiKwCmvCcjX07XVV1lLcDEo_STBqu5Z1JhvwU0Eu88urCz_0vA6R_XO7j-fdadqAMr9Y9lH68cVrmZ8ZwsW47Saj6JqD60wZI33z_A1GLLsMfhDJJxHbu_7WClXDhdKO04_DZBi6Pb6HoZZouPert-0D1mOtSSGsp9N0Q1qYNof36CENRV_yPYcfxEmpGvePs24m_4cZ9"
+  ],
+  [
+   "pluang.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy17Qa2Hzpm4yFMecChkWrWa09woOdWSItYIRWmx5VxzFHDwTN7R9y-pajlyJi60v3cRgM6JwKlopePkHnjZO48JP2OLRLL7yij2VlzD3WoFy5GIWbWpoJRlpM5txJ1kuvnSZcRC4Z4ELtRmU4tr0H0MbKLlzFI7IOxOKHoeQ5EQ6eD-EIToovLV5ej3TpMMSZo--CViJofTSjKS8="
+  ],
+  [
+   "marketbeat.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Mh3RVdkL5K137rA6QEdUVNq4C9JEqiv2pSgLUcDm1teIQ2jEEmMAWX3_PCMm2PE3In8nfY9pwR5_rrqNeZBtzSJYF0y_oEh4Pwo4zSK6SVyF4nc47QYsG--dmKsMXwYMDGmpSd0HkHK6PO41wjIvF1PFR2U7t-g_hp155a7pb2AChXgv4Rehl7BTD4uRG6yKXJc_Y4vyqL8VwKI90RITkvaSmmrNB9vzN5jUzJCSe-0mHg9C9nKPBJk9QV5uPs03KUckdixA3PZvLAQRQFDq"
+  ],
+  [
+   "dealroom.co",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8VthCI3qo0rU8yW-6BEIjsbK9lVlNXe4AMSQPyZ3DzQ4IFlGap8-ppvSAqUvBJd3WCrFpndEOfrZmI4ay2tEH1lhpfYfXe8cg_rw4_FtPtjkH2TmrI0-7QA-v4wSHo1IZnPFqHpRsmFARf2hT3W_ABB3U4qQLvuIwTBGxK4jwkhKfK6AFJmHjN3M6BDjDBSCc"
+  ],
+  [
+   "thelec.net",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDVmbh3IOCtoZCP4Zc0hyw3IeQAl_2rQ1etkXG95edaydPNB7-JPkUVwVhDNyp3DW9p0r1cnZNecTM0zX-2J3Ykhvy2lPwu0ptTa3f5AkV4ljguUru00Ygu5xr5VBWoPO1qiAryNvFak1Y-FUBXXCisWo="
+  ],
+  [
+   "workday.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgpvCiBQiy6g66jDU1Aa1rLCcdoumoAjM47mG20OrNz2A9JlLI59eV456CnB2-XIDHfUrg1zAdVowSmZdfy5EclAK0deqwpov7O444qB7IyP1gMJcIz_pq54Kb6tPbaDcJpasYT9TGYa1ps7b3lw1g3aeRXjhsademCS5k7ORXK29M6CSIiARYCZB4coTK_pJTyMo="
+  ],
+  [
+   "pluang.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeUd30DshuZ3uiS0nOC66BxS7F_f1kOnB-8_DhUzAnejuP5wdJ6ThV-O9cWIxTcLC0FUSSTUTbH_lOzGdMHMrD79fYM79GPz5khUhtF8pIZatNCyLfjecf50LIj4IXAvUWzhQzC52ULVym0bvPXTUR8dGZsNy889aU0ARvsicZrH5gPh45Ps70N3av9LX6gwzTJETEKQ7ZoMUEoGKZXSlDjzA="
+  ]
+ ],
+ "grounding_resolved": [
+  "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang",
+  "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang-2",
+  "https://www.marketbeat.com/instant-alerts/filing-taiwan-semiconductor-manufacturing-company-ltd-tsm-shares-newly-acquired-by-appaloosa-lp-2026-11-29/",
+  "https://dealroom.co/news/176661-shanghai-fudan-backs-202m-fund-for-chips-and-aerospace/",
+  "https://www.thelec.net/news/articleView.html?idxno=15983",
+  "https://blog.workday.com/en-us/workday-expands-ai-governance-with-c1-ai-and-honeydew.html",
+  "https://pluang.com/en/news-feed/alphabet-gunakan-blue-origin-luncurkan-satelit-ai-bersaing-dengan-spacex"
+ ],
+ "process": {
+  "queries": [
+   "AI company funding November 27 2026",
+   "AI company funding November 28 2026",
+   "AI company funding November 29 2026",
+   "AI company funding November 30 2026",
+   "semiconductor company funding November 27 2026",
+   "semiconductor company funding November 28 2026",
+   "semiconductor company funding November 29 2026",
+   "semiconductor company funding November 30 2026",
+   "AI company acquisition November 27 2026",
+   "AI company acquisition November 28 2026",
+   "AI company acquisition November 29 2026",
+   "AI company acquisition November 30 2026",
+   "semiconductor company acquisition November 27 2026",
+   "semiconductor company acquisition November 28 2026",
+   "semiconductor company acquisition November 29 2026",
+   "semiconductor company acquisition November 30 2026",
+   "AI company partnership November 27 2026",
+   "AI company partnership November 28 2026",
+   "AI company partnership November 29 2026",
+   "AI company partnership November 30 2026",
+   "semiconductor company partnership November 27 2026",
+   "semiconductor company partnership November 28 2026",
+   "semiconductor company partnership November 29 2026",
+   "semiconductor company partnership November 30 2026",
+   "AI executive appointments November 27 2026",
+   "AI executive appointments November 28 2026",
+   "AI executive appointments November 29 2026",
+   "AI executive appointments November 30 2026",
+   "semiconductor executive appointments November 27 2026",
+   "semiconductor executive appointments November 28 2026",
+   "semiconductor executive appointments November 29 2026",
+   "semiconductor executive appointments November 30 2026"
+  ],
+  "sources": [
+   [
+    "pluang.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGb1UiKwCmvCcjX07XVV1lLcDEo_STBqu5Z1JhvwU0Eu88urCz_0vA6R_XO7j-fdadqAMr9Y9lH68cVrmZ8ZwsW47Saj6JqD60wZI33z_A1GLLsMfhDJJxHbu_7WClXDhdKO04_DZBi6Pb6HoZZouPert-0D1mOtSSGsp9N0Q1qYNof36CENRV_yPYcfxEmpGvePs24m_4cZ9"
+   ],
+   [
+    "pluang.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy17Qa2Hzpm4yFMecChkWrWa09woOdWSItYIRWmx5VxzFHDwTN7R9y-pajlyJi60v3cRgM6JwKlopePkHnjZO48JP2OLRLL7yij2VlzD3WoFy5GIWbWpoJRlpM5txJ1kuvnSZcRC4Z4ELtRmU4tr0H0MbKLlzFI7IOxOKHoeQ5EQ6eD-EIToovLV5ej3TpMMSZo--CViJofTSjKS8="
+   ],
+   [
+    "marketbeat.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2Mh3RVdkL5K137rA6QEdUVNq4C9JEqiv2pSgLUcDm1teIQ2jEEmMAWX3_PCMm2PE3In8nfY9pwR5_rrqNeZBtzSJYF0y_oEh4Pwo4zSK6SVyF4nc47QYsG--dmKsMXwYMDGmpSd0HkHK6PO41wjIvF1PFR2U7t-g_hp155a7pb2AChXgv4Rehl7BTD4uRG6yKXJc_Y4vyqL8VwKI90RITkvaSmmrNB9vzN5jUzJCSe-0mHg9C9nKPBJk9QV5uPs03KUckdixA3PZvLAQRQFDq"
+   ],
+   [
+    "dealroom.co",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8VthCI3qo0rU8yW-6BEIjsbK9lVlNXe4AMSQPyZ3DzQ4IFlGap8-ppvSAqUvBJd3WCrFpndEOfrZmI4ay2tEH1lhpfYfXe8cg_rw4_FtPtjkH2TmrI0-7QA-v4wSHo1IZnPFqHpRsmFARf2hT3W_ABB3U4qQLvuIwTBGxK4jwkhKfK6AFJmHjN3M6BDjDBSCc"
+   ],
+   [
+    "thelec.net",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDVmbh3IOCtoZCP4Zc0hyw3IeQAl_2rQ1etkXG95edaydPNB7-JPkUVwVhDNyp3DW9p0r1cnZNecTM0zX-2J3Ykhvy2lPwu0ptTa3f5AkV4ljguUru00Ygu5xr5VBWoPO1qiAryNvFak1Y-FUBXXCisWo="
+   ],
+   [
+    "workday.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgpvCiBQiy6g66jDU1Aa1rLCcdoumoAjM47mG20OrNz2A9JlLI59eV456CnB2-XIDHfUrg1zAdVowSmZdfy5EclAK0deqwpov7O444qB7IyP1gMJcIz_pq54Kb6tPbaDcJpasYT9TGYa1ps7b3lw1g3aeRXjhsademCS5k7ORXK29M6CSIiARYCZB4coTK_pJTyMo="
+   ],
+   [
+    "pluang.com",
+    "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeUd30DshuZ3uiS0nOC66BxS7F_f1kOnB-8_DhUzAnejuP5wdJ6ThV-O9cWIxTcLC0FUSSTUTbH_lOzGdMHMrD79fYM79GPz5khUhtF8pIZatNCyLfjecf50LIj4IXAvUWzhQzC52ULVym0bvPXTUR8dGZsNy889aU0ARvsicZrH5gPh45Ps70N3av9LX6gwzTJETEKQ7ZoMUEoGKZXSlDjzA="
+   ]
+  ],
+  "supports": [
+   {
+    "text": "```json\n{\n  \"items\": [\n    {\n      \"会社名\": \"ON Semiconductor\",\n      \"関係\": \"買収\",\n      \"相手\": \"Ferric\",\n      \"金額\": \"$600 million\",\n      \"日付\": \"2026-11-29\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGb1UiKwCmvCcjX07XVV1lLcDEo_STBqu5Z1JhvwU0Eu88urCz_0vA6R_XO7j-fdadqAMr9Y9lH68cVrmZ8ZwsW47Saj6JqD60wZI33z_A1GLLsMfhDJJxHbu_7WClXDhdKO04_DZBi6Pb6HoZZouPert-0D1mOtSSGsp9N0Q1qYNof36CENRV_yPYcfxEmpGvePs24m_4cZ9\",\n      \"出典名\": \"Pluang\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"AIデータセンター向け電力供給技術を強化するため",
+    "idx": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "ポートフォリオの約9.5%を占める",
+    "idx": [
+     2
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"Shanghai Fudan Microelectronics Group\",\n      \"関係\": \"出資\",\n      \"相手\": \"産業ファンド (名称不明)\",\n      \"金額\": \"ファンド総額 $184.9 million (自己コミットメント $41.3 million)\",\n      \"日付\": \"2026-11-26\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj_I5gHt84VIx3pMFmIRqZ9_RGZibcVdP3E1cHcs9_O12L8WRe_cWr4OvwVBDByCdq_3l2WFXuIt1GnVtRYMDW5AN6PynVhAtkHaZCa9LLjzD-jt4BhX6eX98SsMFC-WCPmhVhKVYcvjV4NBYnb7bWJoNzll4EyN46lQvutzCYJg==\",\n      \"出典名\": \"Dealroom News\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"航空宇宙、集積回路、関連分野の主要企業を対象とした産業ファンドを設立",
+    "idx": [
+     3
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"nextesy\",\n      \"関係\": \"出資\",\n      \"相手\": \"Swisscom Ventures (主導) など\",\n      \"金額\": \"€9.48 million ($10.4 million)\",\n      \"日付\": \"2026-11-27\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeSPltWpaSBqK0CCWaDY-fS5rqYET6DuNhiFxoliG1eNcYylyUanV6DUgTvZ6_Uv2jE6ULwU_hc8WeWCige5N6Ht5-OLIrAL4ebrXqe-7WvaNhL0jLsstndSAqXUk_HTVb9JvCjXbubXc2ejtQnkXwu6PAJ1gcfa8Du_6JzdUutdSq4OnSK4p-1C_D0VySVpvuaPcr5EU5NOwHcz86Kxvx3-uQ6xTGDK7kCIJn7cejrwHk9wBFhnBv7Fj2wxs-8u5cTYkD\",\n      \"出典名\": \"EU-Startups\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"ビジネス管理をAIエージェントで自動化するAIスタートアップのシードラウンド\"\n    },\n    {\n      \"会社名\": \"TEMC\",\n      \"関係\": \"買収\",\n      \"相手\": \"A-TECH Solution\",\n      \"金額\": \"14 billion won (増資の価値)\",\n      \"日付\": \"2026-11-27\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDVmbh3IOCtoZCP4Zc0hyw3IeQAl_2rQ1etkXG95edaydPNB7-JPkUVwVhDNyp3DW9p0r1cnZNecTM0zX-2J3Ykhvy2lPwu0ptTa3f5AkV4ljguUru00Ygu5xr5VBWoPO1qiAryNvFak1Y-FUBXXCisWo=\",\n      \"出典名\": \"The Elec Inc.\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"半導体ウェーハ再生会社の支配的株式取得を目指す",
+    "idx": [
+     4
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"Workday\",\n      \"関係\": \"買収\",\n      \"相手\": \"C1.ai\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-27\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgpvCiBQiy6g66jDU1Aa1rLCcdoumoAjM47mG20OrNz2A9JlLI59eV456CnB2-XIDHfUrg1zAdVowSmZdfy5EclAK0deqwpov7O444qB7IyP1gMJcIz_pq54Kb6tPbaDcJpasYT9TGYa1ps7b3lw1g3aeRXjhsademCS5k7ORXK29M6CSIiARYCZB4coTK_pJTyMo=\",\n      \"出典名\": \"Workday\",\n      \"確かさ\": \"公式\",\n      \"備考\": \"AIガバナンス強化のため買収を完了",
+    "idx": [
+     5
+    ]
+   },
+   {
+    "text": "\"\n    },\n    {\n      \"会社名\": \"Alphabet\",\n      \"関係\": \"提携\",\n      \"相手\": \"Blue Origin\",\n      \"金額\": \"\",\n      \"日付\": \"2026-11-29\",\n      \"出典URL\": \"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeUd30DshuZ3uiS0nOC66BxS7F_f1kOnB-8_DhUzAnejuP5wdJ6ThV-O9cWIxTcLC0FUSSTUTbH_lOzGdMHMrD79fYM79GPz5khUhtF8pIZatNCyLfjecf50LIj4IXAvUWzhQzC52ULVym0bvPXTUR8dGZsNy889aU0ARvsicZrH5gPh45Ps70N3av9LX6gwzTJETEKQ7ZoMUEoGKZXSlDjzA=\",\n      \"出典名\": \"Pluang\",\n      \"確かさ\": \"報道\",\n      \"備考\": \"AI搭載Suncatcher衛星の打ち上げで提携、2029年初頭に打ち上げ予定",
+    "idx": [
+     6
+    ]
+   }
+  ],
+  "usage": {
+   "promptTokenCount": 2578,
+   "candidatesTokenCount": 3426,
+   "totalTokenCount": 14004,
+   "cachedContentTokenCount": 294,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2578
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 294
+    }
+   ],
+   "toolUsePromptTokenCount": 3458,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3458
+    }
+   ],
+   "thoughtsTokenCount": 4542,
+   "serviceTier": "standard"
+  }
+ }
+}
