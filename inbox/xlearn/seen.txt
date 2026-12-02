@@ -16,6 +16,9 @@ https://aws.amazon.com/ai/build-ai-agents/?nc2=h_dsc_ex_s2
 https://aws.amazon.com/bedrock/?nc2=h_prod_fs_br
 https://aws.amazon.com/blogs/aws/20-years-in-the-aws-cloud-how-time-flies/
 https://aws.amazon.com/blogs/aws/amazon-s3-tables-now-offer-managed-migration-of-apache-hive-tables-to-apache-iceberg/
+https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/
+https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
 https://aws.amazon.com/blogs/aws/aws-lambda-now-supports-gpu-instances-for-event-functions-on-lambda-managed-instances/
 https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/
 https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/
@@ -31,6 +34,7 @@ https://aws.amazon.com/blogs/aws/category/compute/amazon-elastic-container-servi
 https://aws.amazon.com/blogs/aws/category/compute/amazon-kubernetes-service/
 https://aws.amazon.com/blogs/aws/category/developer-tools/aws-fault-injection-service-fis/
 https://aws.amazon.com/blogs/aws/category/messaging/amazon-simple-notification-service-sns/
+https://aws.amazon.com/blogs/aws/category/security-identity-compliance/
 https://aws.amazon.com/blogs/aws/category/security-identity-compliance/aws-identity-and-access-management-iam/
 https://aws.amazon.com/blogs/aws/category/security-identity-compliance/aws-key-management-service/
 https://aws.amazon.com/blogs/aws/category/security-identity-compliance/aws-security-token-service/
@@ -79,6 +83,7 @@ https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/
 https://blogs.nvidia.com/blog/ai-recycling-startups/
 https://blogs.nvidia.com/blog/ai-semiconductor-fabs/
 https://blogs.nvidia.com/blog/alpamayo-2-super-open-model-now-available/
+https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/
 https://blogs.nvidia.com/blog/category/corporate/nvidia-life/
 https://blogs.nvidia.com/blog/childrens-hospital-open-source-ai-cardiac-care/
 https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/
@@ -89,6 +94,7 @@ https://blogs.nvidia.com/blog/eclypsium-trusted-safe-secure-ai-infrastructure/
 https://blogs.nvidia.com/blog/egypt-africa-ai-ecosystem/
 https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/
 https://blogs.nvidia.com/blog/geforce-now-thursday-call-of-duty-modern-warfare-4/
+https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/
 https://blogs.nvidia.com/blog/geforce-now-thursday-hogwarts-legacy-dlss-5/
 https://blogs.nvidia.com/blog/geforce-now-thursday-phantom-blade-zero/
 https://blogs.nvidia.com/blog/geforce-now-thursday-warhammer-dawn-of-war-iv-coming/
@@ -118,6 +124,7 @@ https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/
 https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/
 https://blogs.nvidia.com/blog/uk-air-pollution-research-earth-2/
 https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/
+https://blogs.nvidia.com/gtc-washington-dc-2026-news/
 https://blogs.nvidia.com/sc26-news/
 https://cohere.com/blog/agent-sprawl
 https://cohere.com/blog/ai-for-utilities-requires-capability-and-control
@@ -151,6 +158,7 @@ https://cohere.com/blog/the-future-of-work-debate-has-an-evidence-problem
 https://cohere.com/blog/transcribe
 https://cohere.com/blog/transcribe-arabic
 https://cohere.com/blog/video-intelligence-preview
+https://cohere.com/blog/what-is-an-agent-harness
 https://cohere.com/blog/who-gets-to-build-the-frontier-for-ai
 https://cohere.com/command
 https://cohere.com/compass
@@ -192,6 +200,7 @@ https://cursor.com/changelog/voice-chat
 https://cursor.com/en-US/security
 https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls
 https://docs.x.ai/developers/advanced-api-usage/troubleshooting-reasoning
+https://docs.x.ai/developers/advanced-api-usage/troubleshooting-tool-call-ids
 https://docs.x.ai/developers/migration/imagine-image-quality-nov-2
 https://docs.x.ai/developers/migration/may-15-retirement
 https://docs.x.ai/developers/model-capabilities/audio/voice
@@ -214,6 +223,7 @@ https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-gith
 https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/
 https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/
 https://github.blog/ai-and-ml/github-copilot/marketing-ops-as-code-automating-events-from-planning-to-follow-up-on-github/
+https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
 https://github.blog/ai-and-ml/github-copilot/project-hydrafusion-frontier-quality-via-multi-model-orchestration/
 https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/
 https://github.blog/ai-and-ml/github-copilot/secret-protection-must-scale-with-software/
@@ -221,13 +231,16 @@ https://github.blog/ai-and-ml/github-copilot/when-chat-is-the-wrong-ui/
 https://github.blog/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/
 https://github.blog/ai-and-ml/llms/unlocking-the-power-of-unstructured-data-with-rag/
 https://github.blog/ai-and-ml/should-you-read-the-code-is-rag-dead-and-did-skills-kill-mcp/
+https://github.blog/author/alejandro-carderera/
 https://github.blog/author/alejandrocarderera/
 https://github.blog/developer-skills/programming-languages-and-frameworks/
 https://github.blog/engineering/architecture-optimization/
 https://github.blog/engineering/how-we-use-github-to-be-more-productive-collaborative-and-secure/
 https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/
+https://github.blog/enterprise-software/secure-software-development/
 https://github.blog/security/application-security/ai-powered-fuzzing-with-the-github-security-lab-taskflow-agent/
 https://huggingface.co/blog/3d-lora-finetuning
+https://huggingface.co/blog/Arm/edge-ai-in-wonderland
 https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time
 https://huggingface.co/blog/FINAL-Bench/a-model-you-downloaded-backdoored-one-trigger-word
 https://huggingface.co/blog/FINAL-Bench/ai-model-hacking-hackathon-safe-ai-is-built-by-eve
@@ -249,6 +262,8 @@ https://huggingface.co/blog/StudioJadu/sentinels-h3-lora
 https://huggingface.co/blog/XijieGong/loop-behind-rethinking-where-extra-loops-pay-off-i
 https://huggingface.co/blog/Zyphra/zonos3-mini
 https://huggingface.co/blog/agentic-evals
+https://huggingface.co/blog/allenai/dr-tulu2
+https://huggingface.co/blog/allenai/olmicro
 https://huggingface.co/blog/allenai/robotrack
 https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents
 https://huggingface.co/blog/allenai/xybench
@@ -261,12 +276,17 @@ https://huggingface.co/blog/ggml-org/llama-cpp-v1
 https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
 https://huggingface.co/blog/harness-adapters-at-scale
 https://huggingface.co/blog/harness-hub/harness-adapters
+https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
 https://huggingface.co/blog/huggingface/train-agents
+https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2
 https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite
 https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga
+https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
 https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse
 https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
 https://huggingface.co/blog/inkling2mini
+https://huggingface.co/blog/jeffboudier/open-model-cyber-defense
 https://huggingface.co/blog/kandinskylab/kvae-3
 https://huggingface.co/blog/knowledgator/modernelectra
 https://huggingface.co/blog/litert-community/djemma-at-gemma-hackathon
@@ -277,6 +297,7 @@ https://huggingface.co/blog/lucidml/gta-in-a-neural-network-an-open-world-model-
 https://huggingface.co/blog/moe-expert-streaming
 https://huggingface.co/blog/not-lain/kv-caching
 https://huggingface.co/blog/nutrientdocs/recapture
+https://huggingface.co/blog/nvidia/autofa
 https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin
 https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance
 https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place
@@ -285,6 +306,7 @@ https://huggingface.co/blog/qvac/botpsy
 https://huggingface.co/blog/rumble-2-flash
 https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1
 https://huggingface.co/blog/sensenova/roborsi
+https://huggingface.co/blog/t-tech/t-decision-1
 https://huggingface.co/blog/training-swarms
 https://huggingface.co/blog/video-trainium3
 https://machinelearning.apple.com/research/?domain=Computer%20Vision
@@ -370,6 +392,7 @@ https://mistral.ai/news/mistral-large/
 https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/
 https://mistral.ai/news/mistral-medium-3/
 https://mistral.ai/news/mistral-moderation/
+https://mistral.ai/news/mistral-multimodal-embed/
 https://mistral.ai/news/mistral-nemo/
 https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/
 https://mistral.ai/news/mistral-ocr-3/
@@ -403,6 +426,7 @@ https://mistral.ai/news/vibe-agent/
 https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/
 https://mistral.ai/news/voxtral-3/
 https://mistral.ai/news/voxtral-transcribe-2/
+https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
 https://mistral.ai/news/voxtral-tts/
 https://mistral.ai/news/voxtral/
 https://mistral.ai/news/workflows/
@@ -412,6 +436,7 @@ https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-c
 https://news.microsoft.com/source/canada/features/ai/kinaxis-supply-chain/
 https://news.microsoft.com/source/emea/features/a-concrete-vision-saint-gobain-and-microsoft-discovery-build-for-the-future/
 https://news.microsoft.com/source/emea/features/before-the-ambulance-arrives-how-ai-is-helping-the-nhs-rethink-patient-care/
+https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/
 https://news.microsoft.com/source/emea/features/how-kier-groups-louisa-finlay-is-using-copilot-to-drive-safety-and-productivity-in-the-construction-industry/
 https://news.microsoft.com/source/emea/features/missed-a-lecture-this-ai-agent-at-bar-ilan-university-helps-students-catch-up/
 https://news.microsoft.com/source/features/ai/a-former-marine-had-an-idea-to-help-fellow-veterans-ai-helped-him-build-it/
@@ -429,6 +454,8 @@ https://openai.com/index/introducing-medchembench/
 https://openai.com/index/introducing-shirudo/
 https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/
 https://openai.com/index/managing-frontier-ai-risk/
+https://openai.com/index/openai-aws-reinvent-2026/
+https://openai.com/index/people-must-remain-in-control-of-the-future/
 https://openai.com/index/perplexity-and-intelligence/
 https://openai.com/index/research-acceleration-jagged-frontier/
 https://openai.com/index/searching-for-distant-planets-with-astra/
@@ -451,10 +478,13 @@ https://openrouter.ai/blog/insights/is-jevons-paradox-holding/
 https://openrouter.ai/blog/insights/llm-quantization/
 https://openrouter.ai/blog/insights/mcp-vs-cli-vs-skills/
 https://openrouter.ai/blog/insights/self-hosted-llm-vs-api/
+https://openrouter.ai/blog/insights/what-is-an-agent-harness/
 https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/
 https://openrouter.ai/blog/tutorials/can-claude-generate-images/
+https://openrouter.ai/blog/tutorials/context-rot/
 https://openrouter.ai/blog/tutorials/how-to-benchmark-llms/
 https://openrouter.ai/blog/tutorials/llm-api-rate-limits/
+https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/
 https://openrouter.ai/blog/tutorials/reranking-rag/
 https://stability.ai/community-license-agreement
 https://stability.ai/news-updates/brand-studio-by-stability-ai-creative-production-platform-for-brands
@@ -514,9 +544,14 @@ https://www.databricks.com/
 https://www.databricks.com/blog/agentic-cdp-data-modeling-data-foundation
 https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries
 https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming
+https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert
 https://www.databricks.com/blog/bulk-migrate-your-dashboards-aibi-genie-code
 https://www.databricks.com/blog/category/databricks-ai
+https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi
 https://www.databricks.com/blog/customerlake-conversions
+https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-bring-exploitation-prediction-security
+https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards
+https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights
 https://www.databricks.com/blog/genie-one-accuracy-why-curated-agents-need-governed-context
 https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer
 https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks
@@ -524,8 +559,11 @@ https://www.databricks.com/blog/interactive-databricks-reference-architectures-a
 https://www.databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics
 https://www.databricks.com/blog/introducing-genie-migrate-serverless
 https://www.databricks.com/blog/introducing-unity-gateway-insights
+https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills
 https://www.databricks.com/blog/postgresql-19-available-lakebase
+https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact
 https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture
+https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch
 https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents
 https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026
 https://www.databricks.com/blog/why-postgresql-19-shipped-late
@@ -564,6 +602,7 @@ https://www.databricks.com/solutions/industries/healthcare-and-life-sciences
 https://www.databricks.com/university
 https://www.perplexity.ai/hub/blog/ai-data-enrichment
 https://www.perplexity.ai/hub/blog/ai-memory
+https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome
 https://www.perplexity.ai/hub/blog/context-api-extracts-full-context-from-any-web-page
 https://www.perplexity.ai/hub/blog/context-compaction
 https://www.perplexity.ai/hub/blog/context-rot
@@ -573,6 +612,7 @@ https://www.perplexity.ai/hub/blog/internal-search
 https://www.perplexity.ai/hub/blog/introducing-computer-multiagent
 https://www.perplexity.ai/hub/blog/introducing-orchestrator
 https://www.perplexity.ai/hub/blog/introducing-perplexity-frontier-research
+https://www.perplexity.ai/hub/blog/mcp-vs-skills
 https://www.perplexity.ai/hub/blog/orchestration-layer
 https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference
 https://www.perplexity.ai/hub/blog/perplexity-decider

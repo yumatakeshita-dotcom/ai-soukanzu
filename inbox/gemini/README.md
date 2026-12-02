@@ -4,6 +4,344 @@ Gemini API で調べたときに、Geminiが**自分で打った検索の言葉*
 GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。
 見やすい版: inbox/gemini/history.html(共有リンクにも公開)
 
+## 2026-12-02-3　AI企業・半導体企業の社名・サービス名の由来(NVIDIA=invidia、Groq=groktという語、Perplexity、Cerebras、Cohere、Databricks、Snowflake、Stability AI など)。公式ブログ・創業者の発言・Wikipediaなど公に語られた由来のみ
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- NVIDIA investment November 2026
+- NVIDIA partnership November 2026
+- NVIDIA acquisition November 2026
+- NVIDIA new deals December 2026
+- Groq funding November 2026
+- Perplexity AI investment November 2026
+- Cerebras Systems partnership November 2026
+- Cohere investment November 2026
+- Databricks acquisition November 2026
+- Snowflake partnership November 2026
+- Stability AI funding November 2026
+- OpenAI new investment November 2026
+- Anthropic new deal November 2026
+- Mistral AI funding November 2026
+- AI semiconductor funding rounds November 2026
+- NVIDIA semiconductor smuggling investigation November 2026
+- Jensen Huang comments November 2026
+
+**見たページ**
+
+- [kucoin.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEIm3OHcMaULY1488jkLJ18D-9wWMoRwix0ivxmX9mM7PBlhnvLUEVUIv3DwQHKZ_tT9Aw3Z5POD28WWwyOMNTNIVtLjZ0H2SmwgYIesY6r6W5S6QHrbLQaaHgPhJ6v3cX3YKU7oG-FdlkVEk0lk4gVHalY_JQolhE8OXIcOTiKRl-fRilLNyvHiBlxASm3AcsPI1GtD9RwNsYjrAv4BtOVg==)
+- [rootdata.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbR_LBmtCbZ5nCWslAMdjneiG0aM7QkdOQiZIrS3Hb8NyNwxE9Wxr5XWoWvaZxFDmAqirOfzISusULO-7gZJ8drJK3wo5duyfBNTw7AUVCM31SIWtgHVaHnaQ4hDiOGA==)
+- [emergent.sh](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc-gsmkrlOUFP3unfbRaTgMIAQD4WpwzJh4t4AxpHjmwNAlRcPu_JTA-xFJMm_L03pFSqWfOHWyIWyiUFoh7Gs4K2uOxoZ2Pj-Z7JmEnp3CuZomm3xQrYE-IVQ5npI-7dpNoX3zlcYjSiEYP1OgqPlYD8X)
+- [emergent.sh](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIew6fJLUGyoxEji2TWVA_Q2kZ6bjCHnWuRb_j8tjWhgzHuJ9d9TqEufWFGJ8Iny0vjiiOl4EFBY_yaAVo4x8cFph5TgRDzeoJjhAF-HKjuoDxWRftICN-OMcVifADq1Z4aYT_sTYUO1VL7RiwebZnqxXTpcqdm_-S07WMxabj4A==)
+- [electronicsforyou.biz](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNS_H_GdMvCgaTEfxdc8C0FHr62zk6l8nuUqzgJvsVkKAQvtjHRZa4bGIxjIg3fwZn_8wEUi3vFjg-kb_-A8FX_uEHM5FsBSKAnwKG6JIywIUGArKz4ZHWEiIFCmRmjPZASuGc-OJ8ZlAODHjUadozI699kr98yS9tzVD-OG8yLJQKE12VD_ZMR72_blk4uCiEJj2AleCWMqAWO2JltVl_bVRwC8DNFw20wHIJd6Zx)
+- [slator.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk_t-_wha8Yf-_4gGqfuZvIJXOhPaenI5ejQvcNtox3Dc67qLY6ibZAjhnIr3fbTfm8FPmCw6zz7b51XUeVAI-KDbfkGrMWBkPfqIKztiIXqS56OcWqUoakmCDkLulXt2lI1Kn)
+- [iblnews.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB8fQkN2_m28ZAQRBJ4qzYsRG_A3yYX9QsuDgFKd_w80q-kVutywEVS94qLTtrSohtbYHHTnvzbi5ZRm3LS8tFH8y7qxT8yEDNTxsP0wtNXql5T3PK9tT0xdePqm814o5hubVE8JOqfM5b1G7ECikRb3q53B61Txb4T41G24_8Tw5mO32ents54hzpclFC4B8ehzuPBx9Vamv7elyCjhsJrafcdBAJQb49CSgzEn6SjkJO)
+- [betakit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd2STzfntx7f8llxV64fuuZ6-yqmTu7hPs2rvVlhCC4dDVlNg1WUxk21hw78uKppGWxAo4BSO8cr3nyghpKhG3VW_UQG9csrdnhBZ9G_yeRHRr_j2-F-jUKSQD-hVzZO0YMinz4u9Jl3GH2iLpnPWWwKj7PFKi8zaaGBpIilb7frY3Bmw=)
+- [shattered.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuDI-6xo_cKfioJoqr3xYwky7wAue4424Ic2dUhBQdo3ER6jwxWGzwIXPBLpR0OclvohHG_-CgS7e9Xq1-s9BfH8_nQhnOfVdHq7-whlnCyJe3PJ59xyTU6XzF6VXXyk8RDdWQ8TPQ7Zb-Mc-EDoVy8WjAyYKAJCPWBh6oqJAHLcqJKiGeUQz8O8te-x6xlDNs)
+- [aventure.vc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBK-RRzwaGofyxuM_l4TpBKySpabsNAVwlhmyklWxK3CyECHl1tB3j5OxIQGB0EDtmDqQvwIwYJ-ZL6VmpP0iRBXmXMlRxCIw7Ms4ADKFK22EjZEaj4F94bCTGV8-iAwfHUnJ0Xgshf5Znr3TVmK4Iqr9oSZN2iUc2kHqGeOMhRbXFLUVEOkzEcGVexzpwAZ8cjum6S3ZA0-tEzYLF)
+- [siliconangle.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsd3RXNrZCEK6lrlefBOSaJU4ezP3lQjZt_B7k5hUmpfwrBFTXSqMu156cr-B67gvtpu2rP-l7CG5S1EVscu6J33QVHrjqqjwWqy4ooK0_pUfdTY_ageTxjskIUKoPNM3Fc8K0UnGlqKTp2a3HwXmULaYTSci9tX2C79xVxADrILJuezsIh3S-Yw7orayST8QQBfV9YD8tDLGf1_K_gg==)
+- [techcrunch.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ8YvqaxMQN1NICZ8D9N7nCXMZHMFSn96ajluekoouFBu3ZmKh7NizU4zK6Gc-AvSV2nCfYrS4jhv4P3vvz1szmcuWb0naz87rUGz_TgJuw3TZV5b2AFpco-e1YQJ_ctSY4aaUN7vMiLX14nd1Ql17FzKBC1ZJJ8s9yT4d8XM1aLnXfMtoZJnjhXiMf3G2Fp-pUcHUspb7Kyc-EAfzXePmdixwnc2jLCOAY3A3)
+- [fundz.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEqjDi1WGyjE2HovJ1Vr0GcxQCFq2lMF8ZOmdfNUjZu4c5ePRy0927mrIsxgIWQdz3m4Wx0bQt7VjNFdd9z5AVd7XfXUgA3bUZTIYH0ituV8tf1wC6YdA91uRwFM5yXbN4iiIttUzRnxP8Dm6WJrlA5lE=)
+- [readsignal.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNnS-RoVAUyOGwO9Iod_Sz0DEqCtdVqXep47_TrPFH65WrHG8XXt8XmgfEqcMIQSLvoAk1hbeyjHG5X_3Ii-E0-krpGXgpgAIUib0-hJksB8cbY4INQrjZo7y7UIAI0ZaaVIkAGbKnPOB3VSALhn6nX-t-hGRksmXxW8eg0tcdcQYKKTlT7_sk7mBk38U3fKcy)
+- [techfundingnews.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE23OKi4YUYQvT7CUywjaFv7Zjd8ptwTWsK31dGfbmBAi3r9b2N66oTP5u8u1b_ail-1hOYucuVneKou2DZm4Zqd4a1Xh4W0wXyPxfCYgRr7ZfWUCr1jK28jSsLCuyxCiTJLK4c_Nmm5we7js5vvv3d9AuQGNIuz-rP_H39iljfwbXPgUxN25qFmrK3j51YKYDYnCOQqq65KWqsI63RukmySDH2aXDCX_KRqbUonH251QMEMRr13mE=)
+- [superpowerdaily.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExTr4qHod70jBDklOmjCwyfho_FBQ5Kz-AxPQYogwu4z09NmcxYrrrHArCmNdNKGN6DWDU_YN4YoxP_cJGe-EdjQnkJfgWbHShQcd8f9xSoBQKwEA-ypzD6-67-XqAN3JimQQCmle0IOIwkaIiVb2syrrEEYNWWoxOSWnjPizLjU42diY853OvcIoECgyhi4wzxauqs1dzKMLJH5qHT9zeMzy09_Xp9kwD0RKc2ME=)
+- [aa.com.tr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNYriBp-sE9qb5jlMMpIGxz1PUjfWE9K1zBcB9u77kpcVYK6kwE0dTxvagU_LNrSzx9fgMqgAO3xf633-3-MqbQHUZ5NHoh73XquFSaQ_fQ8SgmFQIbT87_rU4FORhVNFxhAH6e7TVpCtWmLrklJJyAbN44p5quJ19RYcfXLaAa_dmBo_FsiI9GdgSkwukyp_GD9_Dv82C3qazKdOJI3PszQeXrRJnCs22WQ_-VHjohA==)
+- [cryptobriefing.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKxENOWs88LccYiP4D-mc1MXIVhYJVuojIIV5Bd8ylg2H-UQ-jD0U_60jHKLXfTYaIsl22dIiuGfP2JUzIWiBYdWKGd7AJ7UAGuhftwFqpdv99yMlSaT8EtEMhCR-QeODDu7WuAwi1F618LMuRPxfAktC1p4jfS0933MUEXjFq)
+- [heritage.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK37QFngHLoK-nThTFC7Gjdvdufsn43WKiNdWqswvvPlgpC6A4dQsTs5w1eVdhFLCB3JH4rlwno5DqDacms5hvzMr5S1A0kY8unOIE2UjSsksmN2vQpQWFrO7cXUMPJLgLDS6b4CFr7cXXnVE2w2tSVo_cHc7vqrrZnvCNhosERXVxArOJCKJNiu2VqSqHYx5zNBQPDRXTAmP3gfwMvhsSf2Zu)
+- [everything-pr.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8cH8KcJ5K5wRPzNmOpkJM5KjXVlwiiqdggtIMY4oJMtB5me5crM2aHlXvMd1ms9qqIk76wGwFU-K-mZ8zSE2UKQ3rPdAOwbRdFmPrW-MfwIyP_isgGFErpzeLlpA0UAlFJ3h3_6_TSq1XB9S9cg==)
+
+**出てきた候補**
+
+- Groq → 資金調達 (Series Bラウンド) → 複数の投資家(2026-11)
+- NVIDIA → 提携 (製造・パッケージング) → Amkor Technology, Foxconn, Siliconware Precision Industries (SPIL), Taiwan Semiconductor Manufacturing Company (TSMC)(2026-11-18)
+- Cohere → 資金調達 (Series Eラウンド) → Schwarz Group (リード), Bell Ventures, Bullhound Capital, Inovia Capital, NVIDIA, Prosperity7 Ventures, カナダ政府 他(2026-10-29)
+- OpenAI → 資金調達 → 複数の投資家(2026-11-06)
+- NVIDIA → 提携 (AIコンピューティングシステム開発) → SK Telecom, Rebellions(2026-11-09)
+- NVIDIA → 買収 (交渉中) → Inception(2026-11-19)
+- NVIDIA → 退任/就任 → (2026-11)
+- Anthropic → 上場 (IPO) → 株式市場 (Nasdaq: ANT)(2026-11-18)
+- NVIDIA → 提携 (AI推論ワークロード) → Cerebras Systems(2026-12-01)
+- NVIDIA → 提携 (軌道上データセンター向けAIシステム) → SpaceX(2026-12-01)
+
+記録ファイル: inbox/gemini/2026-12-02-3.json / 2026-12-02-3.md
+
+## 2026-12-02-2　Founders Fundの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
+
+- モデル: gemini-2.5-flash　/　候補 8件
+
+**Geminiが打った検索の言葉**
+
+- Founders Fund investments 2025-12-02 to 2026-12-02
+- Founders Fund new hires 2025-12-02 to 2026-12-02
+- Founders Fund exits 2025-12-02 to 2026-12-02
+- Founders Fund promotions 2025-12-02 to 2026-12-02
+- Founders Fund portfolio companies funding 2025-12-02 to 2026-12-02
+
+**出てきた候補**
+
+- Founders Fund → ファンド設立 → Founders Fund Growth IV(2026-05-01)【合格】
+- Founders Fund → 出資 (ファンドへのコミットメント) → Founders Fund Growth IV(2026-05-01)【合格】
+- Founders Fund → 出資 → Anthropic(2026-05)【除外】
+- Founders Fund → 出資 → Anduril Industries(2025)【除外】
+- Founders Fund → 出資 → Anduril Industries(2026-05-04)【除外】
+- Founders Fund → 出資 (リードインベスター) → Netic(2025-Q4)【除外】
+- Founders Fund → 出資 (リードインベスター) → Trade Republic(2025-Q4)【除外】
+- Founders Fund → 出口 (投資回収) → SpaceX(2026-06)【除外】
+
+記録ファイル: inbox/gemini/2026-12-02-2.json / 2026-12-02-2.md
+
+## 2026-12-02　直近3日の計算資源(GPU・データセンター・電力・メモリ)の大型契約と提携
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- AI企業 半導体企業 計算資源 大型契約 2026年11月29日 2026年11月30日 2026年12月1日
+- GPU 契約 2026年11月29日 2026年11月30日 2026年12月1日
+- データセンター 提携 2026年11月29日 2026年11月30日 2026年12月1日
+- 電力供給 AI 契約 2026年11月29日 2026年11月30日 2026年12月1日
+- メモリ 半導体 供給契約 2026年11月29日 2026年11月30日 2026年12月1日
+- NVIDIA 提携 2026年11月29日 2026年11月30日 2026年12月1日
+- AMD 契約 2026年11月29日 2026年11月30日 2026年12月1日
+- Microsoft AI データセンター 2026年11月29日 2026年11月30日 2026年12月1日
+- Google Cloud GPU 2026年11月29日 2026年11月30日 2026年12月1日
+- AWS AI 計算資源 2026年11月29日 2026年11月30日 2026年12月1日
+
+**見たページ**
+
+- [prtimes.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1WGGwwmsjHgd7lTBnVONzQUm4FX9J2eOXIo7eNuiGgrtzU-m5vwbkvrPGpxc5avsupYjXLWfblpMPVCLZJmG0u1Z2pSuxdTL-JhkZK3l_5sLEX_-u4Yjblk9diB-B45IZt5GAoSumJG-3Pko70CCBEgZA7g==)
+- [xenospectrum.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi8JSVNhg-ESjAxgGu5ThwnVcjZc8K-s_YM9CGwHhw_BuemShN6ko2Wqq3I6NLNnydpir1a1ObglA__OGZlFsYZQ9ZZ7PqK5rSJ5vXZWgmp-dmR4T2AEV9k9v_VhBOP3qoDizgX-GDaXeP5OwkDmb3g-HJeIQhuLlpFHbt5C4=)
+- [impress.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOEN42WUkSXDHkHb2PgyM4H9Wxu5FzFjky_MpKP4nwmPkoUlTX1McNRLOyqIm4XtytQEPeYQ7zxTpaEeSvFJ8a99WmGNrIPPzUXzA6RMpiFoWCjOXED2FZOc3IYLlmo2U8RsrqE0LAVieYvrFseilV)
+- [gigazine.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZObqUVAjdepg0syOfFFv9vBVgMB8qoz8sHI6gKTTD7pAnvucGniXdb_uj15N23gRoI36TECGkBbXS4CzqY5jLA95QsEQVCLlWmqfi7LNXyF-Mqrq7sDIeROMI3T5rgWkybX6XURIuSvi3qOU0rxIa-wyq3E-ezR3u5qG7)
+- [xenospectrum.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa21Ft-bQdV5rz35m550HKF58oInZIRUy47dmqbgfGedGq4Ry9JkUPlNPvhFZmrg2HCfLzAFT-Dj9J9oBgKI2nHabmAUrg3qQPugKDOVh_bbXKayjtSYMlykgelj9fZYsNyzXFOwb_tsoLrVd-gLEYxrY1X9oTDA==)
+- [investing.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XXPFzr2VbOPqYQ8OsFu0vBfdmiHB4xUOXZrQrkxMyy8RGNCNNNgbNwrD9gzKuoANfOLRU2d08ErhtBOSdtIhk3L-KjAl1xg7Ni6BRITqyVGvBMroFsyYYY_ybd20kFyWwdYp7u4SjbqaBunqC-ZbjMFTgYIRu0Sd)
+- [kabutan.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_kBWU0hzROeePuLi7ZhgZlDDTo6As-m1xDNv7PkfyAo872EtwKCtVA7ZopUTNdhIulzxaDeJOk2A4fOPXqF8Yu3EvvgyXE_ZHsT12YbNZ5SQ7MdIuc0Ls4n7zKJMLdlZKw==)
+- [itmedia.co.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbkggxla_hbX7wvj_dmpyF6cI5fjMGWucr7jF8e_U73ohIJ07vVIztBWatsmW4V2DZxRC7pG4xfXYQlGZ1jyxNNpsZtvZXxvY1tdgsAA_2txAEOVFgHVEieBry7K-J4l9r4CUJQM8Nc-sv0yOvObEykNMKs8bxW5U=)
+- [prtimes.jp](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpyF5Kyyx2vRuTpfvZwqyZ_rm77CEqLKVS6QDFr5ofAI6EiARVg__ryo_V4qob7Th3DTHEKp5LStNXNyVP_reSz5snwJgTFTdO9zTlEslRk6iCtZTyJXa6grNASXOvKDfzEBeGPGjrdF6bCcVbbm6CPk0dvQ==)
+- [mk.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MswwSq7KQNLw5Oxh6PHv0-MXg0L8h3ORoMWRg1h_6kVV9Avi5n5_LN_faR2XfNc2FWk3EGDKNCmP2yECHRGLp73LU9F7SQwt1EcVR0n0KVw_EgIikwCXYIdlOdEaUCE=)
+
+**出てきた候補**
+
+- イオレ → 買収 → WOODMAN株式会社(2026-11-30)【合格】
+- イオレ → 就任 → WOODMAN株式会社(2026-11-30)【合格】
+- NVIDIA → 提携 → Cerebras Systems(2026-12-01)【除外】
+- NVIDIA → 規制強化 → 米国外のAI特化型クラウド事業者(2026-12-01)【合格】
+- CoreWeave → 取引 → 金融機関団(2026-11-30)【除外】
+- 川崎地質 → 業務提携 → 日本エコシステム(2026-11-30)【合格】
+- Microchip Technology → 事業分離 → PMC Solutions Inc.(2026-11-29)【合格】
+- PMC Solutions Inc. → 就任 → (2026-11-29)【合格】
+- Preferred Networks (PFN) → 協業 → Starlight Engine株式会社(2026-11-30)【除外】
+- SpaceX → 取引 → Bloom Energy(2026-11-30)【除外】
+
+記録ファイル: inbox/gemini/2026-12-02.json / 2026-12-02.md
+
+## 2026-12-01-recheck　保留の確かめ直し
+
+- モデル: (不明)　/　候補 2件
+
+**Geminiが打った検索の言葉**: (この回は記録なし)
+
+**出てきた候補**
+
+- AMD → 就任 → (2026-11-16)【合格】
+- AMD → 買収 → World Labs(2026-11-16)【除外】
+
+記録ファイル: inbox/gemini/2026-12-01-recheck.json
+
+## 2026-12-01-3　相関図にいるAI企業・半導体企業の創業者や経営者(例: ジェンスン・フアン、リサ・スー、ダリオ・アモデイ、デミス・ハサビス、孫正義、サティア・ナデラ、スンダー・ピチャイ、イーロン・マスク)が、本人が公の場で挙げた愛読書・影響を受けた本や映画・作品。本人の発言が出典にあるもの。すでに有名すぎるものより、あまり知られていない1冊を優先
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- AI semiconductor investment partnership "November 2026"
+- AI company acquisition "November 2026"
+- semiconductor deal "November 2026"
+- OpenAI partnership investment "November 2026"
+- Anthropic partnership investment "November 2026"
+- Nvidia partnership deal "November 2026"
+- AMD partnership deal "November 2026"
+- TSMC new factory investment "November 2026"
+- Samsung semiconductor investment "November 2026"
+- SoftBank AI investment "November 2026"
+- Microsoft AI partnership "November 2026"
+- xAI funding round "November 2026"
+- Mistral AI partnership "November 2026"
+- 韓国 AI企業 投資 "2026年11月"
+- インド AIスタートアップ 資金調達 "2026年11月"
+- 中東 AI データセンター 投資 "2026年11月"
+- 中国 AI 半導体 提携 "2026年11月"
+- 欧州 AI スタートアップ 資金調達 "2026年11月"
+- AI executive hiring "November 2026"
+- semiconductor executive change "November 2026"
+- Google DeepMind partnership "November 2026"
+- Jenssen Huang book influence
+- Lisa Su book influence
+- Dario Amodei book influence
+- Demis Hassabis book influence
+- Masayoshi Son book influence
+- Satya Nadella book influence
+- Sundar Pichai book influence
+- Elon Musk book influence
+
+**出てきた候補**
+
+- onsemi → 買収 → Ferric, Inc.(2026-11-02)
+- Nvidia → 提携 → SK Telecom, Rebellions(2026-11-09)
+- Deutsche Telekom → 出資 → Mistral AI(2026-11-19)
+- TSMC → 出資 → Anthropic(2026-11-10)
+- Nvidia → 提携 → Crusoe, Highrise AI, Nebius, SDS AI(2026-11-30)
+- SoftBank Group → 出資 → Sarawak AI compute campus (Grab, PETROSとの共同開発)(2026-11-09)
+- SoftBank Group → 投資の減損 → 米国AIデータセンター投資ポートフォリオ(2026-11-11)
+- Samsung → 投資 → 半導体先進パッケージング施設 (韓国・温陽)(2026-11-12)
+- Samsung → 投資 → 半導体製造工場 (米国テキサス州テイラー)(2026-11)
+- Workday → 買収 → C1.ai(2026-11-23)
+
+記録ファイル: inbox/gemini/2026-12-01-3.json / 2026-12-01-3.md
+
+## 2026-12-01-2　Khosla Venturesの経営陣・主要研究者の入社・退社・就任と、主な出資・提携(直近1年。公式発表・本人の投稿・SEC書類など出典のあるもの)
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- Khosla Ventures investments 2025-2026
+- Khosla Ventures partnerships 2025-2026
+- Khosla Ventures new hires 2025-2026
+- Khosla Ventures leadership changes 2025-2026
+- Khosla Ventures portfolio exits 2025-2026
+- Khosla Ventures SEC filings 2025-2026
+- Khosla Ventures annual report 2025
+- Khosla Ventures recent news
+- Khosla Ventures funding rounds 2025-2026
+
+**出てきた候補**
+
+- Khosla Ventures → 新規ファンドの募集 → (2026-07)【除外】
+- Khosla Ventures → 出資 → Coframe(2026-11-09)【除外】
+- Khosla Ventures → 出資 → Sabi(2026-10)【除外】
+- Khosla Ventures → Chief of Staffの募集 → (2026-10-16)【除外】
+- Khosla Ventures → 出資 → Norm Ai(2026-07)【除外】
+- Khosla Ventures (Vinod Khoslaが主導) → 買収 → Seattle Seahawks(2026-07)【除外】
+- Khosla Ventures → 出資 → General Intuition(2026-06)【除外】
+- Khosla Ventures → 出資 → Scaled Cognition(2026-06)【除外】
+- Khosla Ventures → 出資 → Glydways(2026-04-14)【除外】
+- Khosla Ventures → 出資 → Waabi(2026-01-28)【除外】
+
+記録ファイル: inbox/gemini/2026-12-01-2.json / 2026-12-01-2.md
+
+## 2026-12-01　直近3日のAI企業・半導体企業の経営陣・主要研究者の移籍・就任・退任
+
+- モデル: gemini-2.5-flash　/　候補 5件
+
+**Geminiが打った検索の言葉**
+
+- AI企業 経営陣 移籍 2026-11-28..2026-12-01
+- 半導体企業 経営陣 移籍 2026-11-28..2026-12-01
+- AIスタートアップ 役員 就任 2026-11-28..2026-12-01
+- 半導体業界 人事 2026-11-28..2026-12-01
+- AI Chief Scientist new hire 2026-11-28..2026-12-01 OR OR
+- 半導体企業 幹部 異動 2026-11-28..2026-12-01 公式発表
+- OpenAI 人事 2026-11-28..2026-12-01
+- NVIDIA 人事 2026-11-28..2026-12-01
+- Mistral AI 人事 2026-11-28..2026-12-01
+- Sakana AI 役員 2026-11-28..2026-12-01
+
+**出てきた候補**
+
+- AMD → 就任 → (2026-11-27)【保留】
+- AMD → 買収 → World Labs(2026-11-27)【除外】
+- Etisalat → 就任 → (2026-11-27)【保留】
+- Capital One → 就任 → (2026-11-27)【保留】
+- Eptura → 就任 → (2026-11-27)【保留】
+
+記録ファイル: inbox/gemini/2026-12-01.json / 2026-12-01.md
+
+## 2026-11-30-4　Figure AI funding rounds investors executives partnerships acquisitions
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- Figure AI funding rounds 2025 2026
+- Figure AI investors 2025 2026
+- Figure AI partnerships 2025 2026
+- Figure AI executives 2025 2026
+- Figure AI acquisitions 2025 2026
+- Figure AI newsroom
+- Figure AI official announcements
+- Hark AI funding round May 2026
+- Hark AI $700 million funding
+- Brett Adcock Hark funding
+
+**見たページ**
+
+- [intelcapital.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ac1utNBGD7q3NZ8aed4vbMjE8lD-fHiqxDoVVfUmlvpxeIKRrfNybpoC77lrfpa1Bp9pqnishymyQj3J0HAOn668f5q0AzLxMxfKzcLCq1xKBSSn9LoIWlVVCRfGRpGj7Zmbb5LKIbWFAVhpZZk9onbEzp_nJrD0qNYergwsuRnNkA==)
+- [indiatimes.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHazquUluqPgnxRCtKFC7UFhL9dDm0LuktyzY8W6Ghi_2I68VdJGxCfVwqK4uZnpJBiPxXA_llJhz5P7ifADmayQIws7YaNJbuP5QB7zLhrm8BaDRlo43596-jzw5N_IvsBF2sgs34fcLl9CtjpqtgubswUpk7-pc9jWop3ZCFQiQwR55EUY5Pcu5fOdJPA9lOzZeMPM1nbo89kK6rf9lUBJhWI-hfhwY_aOkCpjbT3JzNpxrkcmNGeox7JCDRqP55WZdhEK-kYBMr4cv3ePN-d29sE)
+- [techcrunch.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2h5PRYhkkCbjBlpCXzuQGtbePLhK0kBwdcoONm_QQELZS1MDqzTCemIq1KZr-MzebCDDY_B2sJLOSMyDBEwY-QQzFr3nDZASEBZWLIK2movDWr18-Llbh_beXPyxFAEolwJlv5-W5V3-PdjCjJmgae4JDQkC72qqSbol6UqSlSvFhrIShDtbNYwkASFHztPPM0kcL6WJjpEDxmDDuaE0=)
+- [businesswire.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEweE1YXz9treoynwhVpXYqLYa09GW_RqDyFIDrcnpyBwiIUPjkdeM8ho6C-1vLkRNPTyh0jW8ep0eK5rUJTfJR0MQKOkiJ3xSz4R3qaokxxAJUQDmcSSlXlaBE-cS2n1umm0tiCcibut0zE6b7Jsi3KhyeqL2xkjl_IEI2h12vYlUfMH7ORU-WsxlSdVFI2-nO8_unZJHURbsRtzOmVynAf_3uoQ==)
+- [multiples.vc](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Appvum_F_1I68y4duvO6QOmgybN_wLs2_pQRoB0bT6o6uXCrTcHZkliyu5uAPhV6gug5k0hGa3LGXPZI44rW5pC6f2cWFWni0q_wq4qzXfUbGNeysxFConvVWfvZicqO)
+
+**出てきた候補**
+
+- Figure AI → 出資/提携 → Nscale(2026-09-03)
+- Figure AI → 取引 → Catalyst Brands(2026-05-26)
+- Figure AI → 提携終了 → OpenAI(2025-01)
+- Figure AI → 出資 → Parkway Venture Capital、Brookfield Asset Management、NVIDIA、Intel Capital、Microsoft、OpenAI Startup Fund、Bezos Expeditions (Jeff Bezos)(2025-09-16)
+- Figure AI → 提携 → Brookfield Asset Management(2025-09-17)
+- Hark → 創設・CEO就任 → Figure AI(2025-後半)
+- Hark → 出資 → Parkway Venture Capital、NVIDIA、Align Ventures、AMD Ventures、ARK Invest、Brookfield、Greycroft、Intel Capital、Prime Movers Lab、Qualcomm Ventures、Salesforce Ventures、Tamarack Global(2026-05-21)
+- Figure AI → 提携状況の変更 → BMW(2026-10)
+- Figure AI → 退任 → (2024)
+- Figure AI → プロジェクト開始 → (2026-08-25)
+
+記録ファイル: inbox/gemini/2026-11-30-4.json / 2026-11-30-4.md
+
+## 2026-11-30-3-depth　Cognition AI (Devin, Windsurf) funding investors executives acquisitions partnerships
+
+- モデル: gemini-2.5-flash　/　候補 10件
+
+**Geminiが打った検索の言葉**
+
+- Cognition AI funding rounds
+- Cognition AI investors
+- Devin AI funding
+- Cognition AI executives leadership team
+- Cognition AI acquisitions
+- Cognition AI partnerships
+- Cognition AI newsroom
+- Cognition AI official announcements
+- Cognition AI Series A funding
+- Cognition AI Series B funding
+
+**見たページ**
+
+- [cognition.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELdRYB7lfoDmd2z1x14vpPRoR9G84lE2O6rFbK84CPavjHJuU4EkVJ0_4VscOytC1nB_Ju9XFdEIy0PVLU3N1avKhDTYF9BMw5UCpYzn0cQnVUSjrZMH7pPFo8F14=)
+- [dealroom.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgUpVKd5rBREUuQ2kiZ3IZmBZ1Jl5EK2lMB0xuZ0TC51xPddhaUbwGtjZTjPQvc8SZQ7OSWZG8jrsCzcMP2DUzicOnSY_ySlMapml_2Th5GIa8ZngUV6lyk60hJCT1fOrpcV5nXaetwNX-md6r6fstAjWWUlw2VPK0T91KAs0mRoiMogyDSBY8wr3ZLCkyScJW8hoh0558Cw==)
+- [tradersunion.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH-nmDGpEthZJiRa-RT8HxqeHNefTBf-N3imQt1VMCmCrhCR_-7NFCipwDe4PrpYBucICKUk2rM4EWEHAYiYVwXxdeq9k0HhYghAkZ_VVe-UIkE8TsPwwSUem_DfsiAfNoJf0637bjPML2zXlo6FIPShQBnmyiaqVBmpbYf1rDYTJcyUIvqXpVzv-FnckgOEnqWfwjQQNiVQ==)
+- [sacra.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTxMTYlRoWhmT-0DU2EryIJjEQ3E1Bs_6zyKtELbznX_NabnAjpTmzWV0LRGEY81aVA0Y83tVt06xOMqLG9_xbkOJlnk_EgzT3Kc9SGUjwbunH4fgeUPO4A9ZAH6Y=)
+- [cognition.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFRAI94bdIQ2MOrIrmbrW_717V6EHy0zpRIs2mN7HmtrjrfnSI49cBBMYx4pdn8nPfNdaH-pDNehhDZuuvYO4gtovAtfjdAqtbYkKi2OkkCQztRoQ=)
+- [explainx.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt3msmRoXsqm__diecji7HhzFP-f6OWheFPq1XnaY_88o0ux_rQb6azJg13jFoWxCkUwBnxdJApIfN7dO_Kl8hSmb7vlkp6ysJcinBUOi6qMlvzSMTJqiUalF13T6CYFc-zahSlo-FiuTES_cppWWyBv-zZpN3jy8bb8760h9H7S6ERmNZ25-yRtd4-2Us_EVuEZvhOLw=)
+- [techcrunch.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTofF0NkoXNC5pNjZpHG2LWRRAVCxc4eNEWmknQxsJ1Wfj_3EfSU0yZXYLIw7rznkZOaUhFZ1LKtG56zUQA7cA2niiWqH1OBNdhrZdvdRIdBETMa4w1ZMEWNUrx5dJp1I161f0W1BgOieMXasd3UCcZ0OKlMQOgBCrLnXKEd1aaM7-arLX59c6BacDFHvnz-Gu5UXHR2GLCPvNJ_PV)
+- [infosys.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRZlfAueqs-jCeKIhVV7-siniRM4J1_jh60oYKoa6vG-UWZK0UBdubxzNqhTdxS4Vp11ZCqOZ1L6wHdxLGaYpTERBhB_1bB6ZYS_0aXQ2iwVeWpypxMqeNvKSA7tJ4NRoeyEapVpXQLIMmZLLfJheFwuFnualauVC1KO_O60Tweu09MhM6jF2chkKUemc_D66sfdJrgdz1k-S96H4l)
+- [cognizant.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCSpcPsUTHqxM1nsAV2t8Mo-JsHiQPAv3HIVuDjNZ5to__oVVRUe0IcPkkUCzshBQRuELolDhrVjUGTnBXOv-0gP6W8ZphKIfMT6R6Ofi4L-PeX_h1JCBxqdKX9Pinxk2CuxStGgXSZEd1Wj0kmq1eJtGbQ5CNvNz3hbVq5d1qCDLPPjZkf6fg0dori24BVk6t-gMZF4VAMPKOacM7dDZVR2ZwZNMOP3I8CMBt8FmKv_sVYo4HarMdGdB6hrLs-5Mpkvt5K60cWBL9rhmTwCuE2Azxcw1LITlucEAv9tio-6M=)
+
+**出てきた候補**
+
+- Cognition AI → 出資 → Andreessen Horowitz, Accel(2026-09-08)
+- Cognition AI → 買収 → Corridor(2026-10-30)
+- Cognition AI → 提携 → McKinsey & Company(2026-11-16)
+- Cognition AI → 就任 → (2026-09-29)
+- Cognition AI → 提携 → AWS(2026-11-24以前)
+- Cognition AI → 提携 → MongoDB(2026-09-30)
+- Cognition AI → 買収 → The Interaction Company (Poke)(2026-07-23)
+- Cognition AI → 出資 → Lux Capital, General Catalyst, 8VC(2026-05-27)
+- Cognition AI → 提携 → Infosys(2026-01-07)
+- Cognition AI → 提携 → Cognizant(2026-01-28)
+
+記録ファイル: inbox/gemini/2026-11-30-3-depth.json / 2026-11-30-3-depth.md
+
 ## 2026-11-30-3　AI企業・半導体企業の創業者や経営者が、本人または公式に語った愛用品・決まった服装・使っている道具(例: スティーブ・ジョブズ風の黒いタートルネック以外で。ジェンスン・ファンの革ジャケット、ザッカーバーグのグレーTシャツ、アルトマン、リサ・スー、イーロン・マスク、サティア・ナデラ、ダリオ・アモデイ等)。各件に出典URL。資金調達や買収の話は不要
 
 - モデル: gemini-2.5-flash　/　候補 10件

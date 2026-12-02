@@ -2,6 +2,7 @@
 // 人の出入りが多い会社を並べる。データは持たず、開いたときに各社の図(DATA)の「出身」「移籍先」の線と、
 // 調査タスク(引き抜き)が足した人の動き(finds.js の FINDLINKS。各社の図に入っている)から数える。
 // 同じ人の同じ移籍が2社の図に出てくるときは1件にまとめる。
+let frCmpYear='2026';
 let frSort='in',frPeriod='all',frQ='',frRows=null,frMoves=null,frView='co',frPair=null;
 function frKey(id,name){
   if(id&&COMPANIES[id])return id;
@@ -109,6 +110,7 @@ function frRender(){
   const from=P[frPeriod][0];
   const moves=frMoves.filter(m=>!from||m.y>=from);
   if(frView==='pair')return frRenderPair(moves,P);
+  if(frView==='cmp')return frRenderCmp();
   let rows=frAgg(moves);
   const S={in:(a,b)=>b.i-a.i||b.net-a.net,out:(a,b)=>b.o-a.o||a.net-b.net,net:(a,b)=>b.net-a.net||b.i-a.i,loss:(a,b)=>a.net-b.net||b.o-a.o};
   rows.sort(S[frSort]);
@@ -149,7 +151,7 @@ function frRender(){
 }
 
 // ----- 2社のあいだの流れ(2026年11月18日に追加): 2社を選ぶと、両方向の移籍と人の一覧、営業の話題の例を出す。下に、よくある移籍ルートの一覧 -----
-function frTabs(){return `<div class="frbar" role="group" aria-label="見かた"><span class="meta">見かた</span><button type="button" data-v="co" aria-pressed="${frView==='co'}">会社のランキング</button><button type="button" data-v="pair" aria-pressed="${frView==='pair'}">2社のあいだの流れ</button></div>`}
+function frTabs(){return `<div class="frbar" role="group" aria-label="見かた"><span class="meta">見かた</span><button type="button" data-v="co" aria-pressed="${frView==='co'}">会社のランキング</button><button type="button" data-v="pair" aria-pressed="${frView==='pair'}">2社のあいだの流れ</button><button type="button" data-v="cmp" aria-pressed="${frView==='cmp'}">主要AI企業の入退社比較</button></div>`}
 function frWire(){
   FEEDEL.querySelectorAll('.frbar button[data-v]').forEach(b=>b.addEventListener('click',()=>{frView=b.dataset.v;frRender()}));
   FEEDEL.querySelectorAll('a[data-pa]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();frView='pair';frPair={a:a.dataset.pa,b:a.dataset.pb};frRender();window.scrollTo(0,0)}));
@@ -207,4 +209,115 @@ function frBetween(codeA,nameA,codeB,nameB){
   const a=frKeyOf(codeA,nameA),b=frKeyOf(codeB,nameB);if(a===b)return {ab:[],ba:[]};
   const srt=l=>l.sort((x,y)=>(y.y||0)-(x.y||0));
   return {ab:srt(frMoves.filter(m=>m.a===a&&m.b===b)),ba:srt(frMoves.filter(m=>m.a===b&&m.b===a))};
+}
+
+
+// ----- 主要AI企業の入退社比較(2026年12月1日に追加): 幹部の年表(EXECTL・EXECTL_AUTO)の「入社」「退社」を会社ごとに数えて並べる。データは持たない -----
+// 幹部級・話題になった人の記録だけなので、会社の人数全体の増減ではない。
+function frCmpName(t){return String(t||'').replace(/[((].*$/,'').trim()}
+function frCmpData(year){
+  const A=(typeof EXECTL_AUTO!=='undefined')?EXECTL_AUTO:{};
+  return Object.keys(EXECTL).map(k=>{
+    const D=EXECTL[k],all=D.ev.concat(A[k]||[]).filter(e=>year==='all'||e.d.slice(0,4)===year);
+    const inn=all.filter(e=>e.t==='in').sort((a,b)=>a.d<b.d?1:-1),out=all.filter(e=>e.t==='out').sort((a,b)=>a.d<b.d?1:-1);
+    const cnt=(L,f)=>{const c={};L.forEach(e=>{const n=frCmpName(e[f]);if(n&&n!=='未発表')c[n]=(c[n]||0)+1});return Object.entries(c).sort((x,y)=>y[1]-x[1])};
+    return {k,name:D.name,asof:D.asof,inn,out,net:inn.length-out.length,to:cnt(out,'to'),from:cnt(inn,'from'),rep:all.filter(e=>(e.t==='in'||e.t==='out')&&e.cf==='r').length,n:inn.length+out.length};
+  });
+}
+function frCmpWeak(r,year){
+  const W=[],S=[];const yl=year==='all'?'全期間':year+'年';
+  if(r.out.length>r.inn.length)W.push(`${yl}は出た人(${r.out.length})が入った人(${r.inn.length})を上回っています`);
+  else if(r.inn.length>r.out.length)S.push(`${yl}は入った人(${r.inn.length})が出た人(${r.out.length})を上回っています`);
+  else if(r.n)S.push(`${yl}は入った人と出た人が同数(${r.inn.length})です`);
+  const top=r.to.find(x=>x[1]>=2);if(top)W.push(`出た人のうち${top[1]}人が「${top[0]}」へ移っています`);
+  const fr=r.from.find(x=>x[1]>=2);if(fr)S.push(`入った人のうち${fr[1]}人が「${fr[0]}」から来ています`);
+  const roles=r.out.filter(e=>/責任者|CEO|CTO|CFO|COO|社長|共同創業者|VP|長|リード|Chief/.test(e.role||'')).slice(0,3).map(e=>e.p);
+  if(roles.length)W.push(`責任者・共同創業者級で出た人: ${roles.join('、')}`);
+  if(r.n&&r.rep===r.n)W.push('入退社の記録がすべて報道ベースです(公式・本人では未確認)');
+  return {W,S};
+}
+
+// ----- 出資・資金調達の動き(2026年12月1日に追加): 入退社比較のカードに並べる。相関図の出資の線で出典を確かめたものだけを手で書いた(足すだけ)。金額は出典どおり、報道ベースは cf:'r' -----
+// 1件 = [日付表示, 並べ替え用日付, 内容, 出典キー(DS), 確かさ(o公式 f開示 r報道 ''自動)]。会社は入退社比較と同じキー。
+const FR_FUND={
+ anthropic:[
+  ['2026年11月20日','2026-11-20','上場と同時の私募で、IT・半導体の7社が議決権なし株を取得(総額260億ドル)。Google約100億・Nvidia約100億・AMD約25億・Broadcom約10億・Micron約10億・TSMC約5億ドル、ほかにMicrosoft',['v_ant424'],'f'],
+  ['2025年11月','2025-11','Microsoftが最大50億ドル、Nvidiaが最大100億ドルの出資を約束',['iv_msnv','v_ant424'],'o'],
+  ['2025年9月2日','2025-09-02','シリーズF 130億ドル(評価額1,830億ドル)。ICONIQ・Fidelity・Lightspeedなどが参加',['fl_1hvoy0r','fl_1497dsb'],''],
+  ['2023年9月','2023-09','Amazonが最大40億ドルを出資',['iv_amz23'],'o']],
+ openai:[
+  ['2026年2月','2026-02','Amazon 500億・Nvidia 300億・ソフトバンク 300億ドルの出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2025年12月11日','2025-12-11','Disneyが10億ドルを株式で出資(Sora向けにキャラクター200超を3年間ライセンス。発表時点の条件つき)',['fl_t92x9v','fl_1fe46fr'],'o'],
+  ['2025年10月','2025-10','会社の再編後、Microsoftの持ち分は約27%(希薄化後・転換後)',['v_msopbc'],'o']],
+ xai:[
+  ['2026年1月6日','2026-01-06','シリーズE 200億ドル(目標150億ドルを上回った)。Nvidia・Cisco・Valor・QIA・Fidelity・MGXなど。評価額は会社が非公表',['fl_mgkyly','fl_tr4v8w'],'o'],
+  ['2025年7月','2025-07','SpaceXが20億ドルを出資(500億ドルの調達の一部、報道ベース)',['fl_wmigpe'],'r'],
+  ['2024年12月','2024-12','シリーズCにNvidiaなどが戦略的な出資者として参加(金額はこの画面に記録なし)',['iv_xaic'],'o']],
+ gdm:[
+  ['2014年','2014','Googleが買収。自社で外部から資金を調達した記録はこの画面にありません',[],'']],
+ nvidia:[
+  ['2026年11月17日','2026-11-17','ロボットAIのGenesis AIに5億ドルのシリーズA(評価額35億ドル)に参加',['fl_3pt0ao'],'o'],
+  ['2026年2月','2026-02','OpenAIに300億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2025年11月','2025-11','Anthropicに最大100億ドルの出資を約束',['iv_msnv','v_ant424'],'o']],
+ msft:[
+  ['2026年11月20日','2026-11-20','AnthropicのIPOと同時の私募(IT・半導体7社で総額260億ドル)に参加。Microsoft分の金額はこの画面に記録なし',['v_ant424','fl_8rwrn7'],''],
+  ['2025年11月','2025-11','Anthropicに最大50億ドルの出資を約束',['iv_msnv','v_ant424'],'o'],
+  ['2025年10月','2025-10','OpenAIの再編後の持ち分は約27%(希薄化後・転換後)',['v_msopbc'],'o']],
+ google:[
+  ['2026年11月20日','2026-11-20','AnthropicのIPOと同時の私募で約100億ドルを出資。2026年3月の契約には最大200億ドルの追加枠があり、今回の分を引いて残り100億ドル',['v_ant424'],'f'],
+  ['2026年11月17日','2026-11-17','Isomorphic LabsのシリーズC 50億ドルにAlphabet・GVなどが参加(評価額は非公表)',['fl_ky1dci','im_c15b4591'],''],
+  ['2025年11月13日','2025-11-13','Cursor(Anysphere)のシリーズD 23億ドルにNvidiaとともに新たに参加',['fl_t7rrut','fl_1f2yoex'],'o']],
+ amazon:[
+  ['2026年2月','2026-02','OpenAIに500億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2024年10月16日','2024-10-16','原子炉のX-energyが調達した約5億ドルの中心の出資者(Amazonの基金)',['pw_xe','v_xe'],''],
+  ['2023年9月25日','2023-09-25','Anthropicに最大40億ドルを出資',['iv_amz23'],'o']],
+ softbank:[
+  ['2026年2月','2026-02','OpenAIに300億ドルを出資(OpenAIの発表)',['v_oai110'],'o'],
+  ['2025年11月5日','2025-11-05','OpenAIと日本向けの合弁会社「SB OAI Japan」を設立(出資額はこの画面に記録なし)',['sboai'],'o']]
+};
+const FR_INV=[['msft','Microsoft'],['google','Google(Alphabet)'],['amazon','Amazon'],['softbank','ソフトバンクグループ']];
+
+function frFundHtml(k,esc){
+  const L=FR_FUND[k];if(!L)return '';
+  const who=(k==='nvidia'||FR_INV.some(x=>x[0]===k))?'出資した主な先(新しい順)':'出資・資金調達の動き(新しい順)';
+  return `<h4>${who}</h4><ul class="fc-fund">${L.map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[2])}${r[3].length&&typeof dealSrcHtml==='function'?`<br><small>出典: ${dealSrcHtml(r[3])}</small>`:(r[4]&&typeof cfBadge==='function'?cfBadge(r[4]):'')}</li>`).join('')}</ul>`;
+}
+function frRenderCmp(){
+  const Y=['2026','2025','all'],yl={2026:'2026年',2025:'2025年',all:'全期間'};
+  const R=frCmpData(frCmpYear).filter(r=>r.n).sort((a,b)=>b.n-a.n);
+  const max=Math.max(1,...R.map(r=>Math.max(r.inn.length,r.out.length)));
+  const esc=frEsc;
+  const plist=(L,side)=>L.slice(0,5).map(e=>`<li><b>${esc(e.p)}</b>${e.role?` <small class="meta">${esc(String(e.role).slice(0,40))}</small>`:''} <span class="meta">${esc(e.d.slice(0,7).replace('-','/'))}${side==='to'&&e.to?' → '+esc(frCmpName(e.to)):''}${side==='from'&&e.from?' ← '+esc(frCmpName(e.from)):''}</span> ${typeof cfBadge==='function'?cfBadge(e.cf):''}</li>`).join('')||'<li class="meta">記録なし</li>';
+  FEEDEL.innerHTML=`${FR_CSS}<style>
+  .fc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:0 0 14px}
+  .fc-card{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:12px 14px;min-width:0}
+  .fc-card h3{margin:0 0 6px;font-size:16px}
+  .fc-nums{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin:0 0 6px}
+  .fc-nums b{font-size:24px;font-variant-numeric:tabular-nums}.fc-nums small{color:var(--muted);font-size:12px}
+  .fc-in b{color:var(--active)}.fc-out b{color:var(--conflict)}
+  .fc-bar{height:8px;border-radius:4px;margin:3px 0;min-width:2px}
+  .fc-card h4{margin:8px 0 3px;font-size:13px}
+  .fc-card ul{margin:0;padding-left:1.1em;font-size:12.5px;line-height:1.55}
+  .fc-fund li{margin:0 0 4px}
+  .fc-w{font-size:12.5px;margin:6px 0 0;padding:6px 8px;border-radius:6px;background:var(--bg)}
+  .fc-w b{font-size:12px}
+  </style>
+  ${frTabs()}
+  <p style="font-size:13px;color:var(--muted);margin:0 0 10px;max-width:72ch">「幹部の年表」に記録した入社・退社を、会社ごとに数えて並べました。数えているのは幹部級と話題になった人だけで、会社全体の人数の増減ではありません。「弱み」「強み」は記録の数字から自動で書いた文で、会社の評価ではありません。</p>
+  <div class="frbar" role="group" aria-label="期間"><span class="meta">期間</span>${Y.map(v=>`<button type="button" data-cy="${v}" aria-pressed="${frCmpYear===v}">${yl[v]}</button>`).join('')}</div>
+  <div class="fc-grid">${R.map(r=>{const w=frCmpWeak(r,frCmpYear);return `<div class="fc-card"><h3>${esc(r.name)}</h3>
+   <div class="fc-nums"><span class="fc-in"><b>${r.inn.length}</b> <small>入った人</small></span><span class="fc-out"><b>${r.out.length}</b> <small>出た人</small></span><span><b>${r.net>0?'+':''}${r.net}</b> <small>差し引き</small></span></div>
+   <div class="fc-bar" style="width:${r.inn.length*100/max}%;background:var(--active)" title="入った人"></div><div class="fc-bar" style="width:${r.out.length*100/max}%;background:var(--left,var(--conflict))" title="出た人"></div>
+   <h4>入った主な人</h4><ul>${plist(r.inn,'from')}</ul><h4>出た主な人</h4><ul>${plist(r.out,'to')}</ul>
+   ${frFundHtml(r.k,esc)}
+   ${w.W.length?`<div class="fc-w"><b>弱み(記録から)</b><ul>${w.W.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+   ${w.S.length?`<div class="fc-w"><b>強み(記録から)</b><ul>${w.S.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`:''}
+   <p style="margin:8px 0 0"><a href="#" data-xt="${esc(r.k)}">${esc(r.name)}の幹部の年表を見る ▸</a> <small class="meta">記録: ${esc(r.asof)}時点</small></p></div>`}).join('')}</div>
+  <h3 style="margin:18px 0 6px;font-size:15px">出資する側の動き</h3>
+  <p style="font-size:13px;color:var(--muted);margin:0 0 10px;max-width:72ch">AI企業に大きく出資している会社です。幹部の年表がないため入退社の数は出さず、出資した先だけを並べています。出典で確かめられたものだけで、報道だけのものは印を付けています。</p>
+  <div class="fc-grid">${FR_INV.map(([k,n])=>`<div class="fc-card"><h3>${esc(n)}</h3>${frFundHtml(k,esc)}</div>`).join('')}</div>
+  <p class="note">入退社の元データは「幹部の年表」、出資・資金調達は相関図の出資の線で出典を確かめたものを手で並べています(新しい調達は順次足します)。一覧の人数と、会社ごとの相関図の「出身」「移籍先」を数えた「会社のランキング」は、数え方が違うため一致しません。</p>`;
+  FEEDEL.querySelectorAll('button[data-cy]').forEach(b=>b.addEventListener('click',()=>{frCmpYear=b.dataset.cy;frRender()}));
+  FEEDEL.querySelectorAll('a[data-xt]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();showExecTl(a.dataset.xt);window.scrollTo(0,0)}));
+  frWire();
 }

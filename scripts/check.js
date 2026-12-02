@@ -8,6 +8,8 @@ const PAGES=[
  ['index.html#flow',"showFlowRank();frMoves=frCollect();frRender();document.querySelector('.frl details').open=true;document.querySelector('.frbar button[data-s=net]').click();document.querySelector('.frbar button[data-p=y1]').click();document.querySelector('.frbar button[data-v=pair]').click();document.getElementById('frsw').click();document.querySelector('.frpr a[data-pa]').click()"],
  ['index.html',"showExecTl('openai');document.querySelector('[data-t=out]').click();document.querySelector('[data-y=\"2026\"]').click();showExecTl('anthropic');document.querySelector('[data-t=all]').click();showExecTl('xai');showExecTl('gdm');showExecTl('nvidia')"],
  ['index.html#fun',"showFun();document.querySelector('[data-fc=book]').click();document.querySelector('[data-fc=quote]').click();document.querySelector('[data-fc=name]').click();document.getElementById('fnq').value='goo';document.getElementById('fnq').dispatchEvent(new Event('input'))"],
+ ['index.html#interview',"showInterviews();document.querySelector('[data-ip=huang]').click();document.querySelector('[data-ik=v]').click();document.querySelector('[data-ip=musk]').click();document.querySelector('[data-ik=\"\"]').click();document.getElementById('ivq').value='lex';document.getElementById('ivq').dispatchEvent(new Event('input'));const sl=document.getElementById('ivsel');sl.value=sl.options[1].value;sl.dispatchEvent(new Event('change'))"],
+ ['index.html#interview',"showProfile('Sam Altman');document.getElementById('pfivw').click()"],
  ['index.html#musk',"showMuskCommon()"],
  ['agents/index.html',"document.querySelector('#bar button[data-g=\"運営係\"]').click()"],
  ['credits.html',"document.getElementById('q').value='musk';document.getElementById('q').dispatchEvent(new Event('input'))"],['lab/route.html',''],['lab/stop.html',''],['lab/money.html',''],['lab/moves.html',''],['lab/cards.html',"document.getElementById('ten').click()"],['lab/sports.html',''],['legal/terms.html',''],['legal/privacy.html',''],['legal/tokushoho.html',''],['legal/contact.html','']
@@ -15,7 +17,7 @@ const PAGES=[
 const {spawnSync}=require('child_process');
 const seo=spawnSync('python3',[require('path').join(__dirname,'seo.py'),'--check'],{encoding:'utf8'});
 console.log((seo.status===0?'OK  ':'NG  ')+'共有カード用 meta(seo.py --check)'+(seo.status===0?'':'\n'+seo.stdout+'→ python3 scripts/seo.py で直せます'));
-(async()=>{const srv=await start(8123);const b=await chromium.launch();let bad=seo.status===0?0:1;
+(async()=>{const srv=await start(8123);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});let bad=seo.status===0?0:1;
  for(const [p,act] of PAGES){for(const w of [1280,390]){const pg=await b.newPage({viewport:{width:w,height:900}});const errs=[];
   pg.on('pageerror',e=>errs.push(e.message));
   await pg.goto('http://localhost:8123/'+p,{waitUntil:'load',timeout:120000});await pg.waitForTimeout(1500);
