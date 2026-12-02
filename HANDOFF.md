@@ -16,6 +16,7 @@
 - 11/24: 係ごとの量と頻度を見直し(PR)。週次の件数ページ(site/agents/weekly.html、scripts/agent_weekly.py)を追加。0件が続く5係は頻度を下げ・探し方をゆるめた(旧版は止めただけ)。詳細 docs/agent_tuning_2026-11-24.md
 - 11/24(PR #125〜127の上に積んだ分): TDnetの提携は、表題が長くても本文の「提携先の概要」から相手を読めるようにした(試験 scripts/test_tdnet_body.py、34件で誤り0)。HKEXは scripts/hkex_scan.py を新設し、全社ぶんの出資・買収・提携を本文で確かめたものだけ inbox/money/日付-hkex.json に自動で足す(ir_watch.py の最後に自動で動く。試験 scripts/test_hkex_scan.py)。詳しくは docs/ir_watch.md
 
+- 11/24: 経歴が薄い有名人物の一覧(scripts/person_thin.py)と、確かめた経歴を各図に足す道具(scripts/person_fill.py)を追加。28人を足した。宿題リストに「薄い人物」を足した。詳しくは docs/people_thin.md。PRはマージ待ち
 - 11/24: 投稿の深掘りリサーチを段階式にした(scripts/deep_post.py、docs/deep_research.md)。12/1 xAI創業メンバーの回を作り直し: posts/research/2026-12-01_xai-founders/(事実カード69枚・出典35本)、X用 posts/drafts/2026-12-01_deep.md。v3(2026-12-01.md)は消していない。毎晩20:30の下書き係の手順を3日分けに書き換えた
 
 ## 次にやること（優先順）
@@ -44,6 +45,7 @@
 - inbox/watchdog/ の記録で、毎朝の係が動いたか分かる
 
 ## 変更したファイル（直近）
+- scripts/person_thin.py, scripts/person_fill.py, scripts/research_queue.py, docs/people_thin.md, inbox/people_thin/, scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
 - scripts/deep_post.py, docs/deep_research.md, posts/research/, posts/drafts/2026-12-01_deep.md, CLAUDE.md, HANDOFF.md
 - 2026-11-26: 本体の見た目を台帳・紙の資料風に作り直し(site/index.html のCSSとフォントだけ)。ブランチ design/ledger-redesign、下書きPR #142。マージは未実施(ユーザーの「マージして」待ち)。確認: npm run check OK
 - scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
