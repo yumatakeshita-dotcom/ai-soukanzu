@@ -1,0 +1,453 @@
+{
+ "date": "2026-12-01",
+ "source": "inbox/gemini/2026-12-01-2.json",
+ "results": [
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "新規ファンドの募集",
+    "相手": "",
+    "金額": "5500000000ドル (目標額)",
+    "日付": "2026-07",
+    "出典URL": "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/",
+    "確かさ": "報道",
+    "備考": "シード、アーリーステージ、オポチュニティファンドの合計目標額",
+    "src": [
+     [
+      "Tech Funding News",
+      "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "Coframe",
+    "金額": "",
+    "日付": "2026-11-09",
+    "出典URL": "https://www.seedforge.com/investor/khosla-ventures",
+    "確かさ": "報道",
+    "備考": "シリーズAラウンド、ラウンドサイズ約2500万ドル",
+    "src": [
+     [
+      "SeedForge",
+      "https://www.seedforge.com/investor/khosla-ventures"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://seedforge.com/investor/khosla-ventures"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "Sabi",
+    "金額": "50000000ドル",
+    "日付": "2026-10",
+    "出典URL": "https://howtopitch.com/khosla-ventures/",
+    "確かさ": "報道",
+    "備考": "シードラウンド",
+    "src": [
+     [
+      "How to Pitch Khosla Ventures",
+      "https://howtopitch.com/khosla-ventures/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://howtopitch.com/khosla-ventures/"
+    },
+    "dup": "「Khosla Ventures」と「Sabi」の組み合わせがすでにある(site/data/vcnews.js、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)",
+    "重なり: 「Khosla Ventures」と「Sabi」の組み合わせがすでにある(site/data/vcnews.js、近い日付あり)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "Chief of Staffの募集",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-10-16",
+    "出典URL": "https://www.businessinsider.com/vinod-khosla-is-hiring-a-chief-of-staff-expect-12-hour-days-2026-10",
+    "確かさ": "報道",
+    "備考": "Vinod Khosla氏がXで募集を発表",
+    "人物": "Vinod Khosla",
+    "役職": "Founder",
+    "移籍先": "Khosla Ventures",
+    "src": [
+     [
+      "Business Insider",
+      "https://www.businessinsider.com/vinod-khosla-is-hiring-a-chief-of-staff-expect-12-hour-days-2026-10"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://www.businessinsider.com/vinod-khosla-is-hiring-a-chief-of-staff-expect-12-hour-days-2026-10"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "Norm Ai",
+    "金額": "120000000ドル",
+    "日付": "2026-07",
+    "出典URL": "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/",
+    "確かさ": "報道",
+    "備考": "リーガルAIスタートアップのラウンドを主導、評価額12億ドル",
+    "src": [
+     [
+      "Tech Funding News",
+      "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures (Vinod Khoslaが主導)",
+    "関係": "買収",
+    "相手": "Seattle Seahawks",
+    "金額": "9600000000ドル",
+    "日付": "2026-07",
+    "出典URL": "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/",
+    "確かさ": "報道",
+    "備考": "Vinod Khosla氏が投資家グループを主導",
+    "人物": "Vinod Khosla",
+    "役職": "Founder",
+    "移籍先": "Seattle Seahawks",
+    "src": [
+     [
+      "Mobility Makers",
+      "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/"
+     ]
+    ],
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "General Intuition",
+    "金額": "320000000ドル",
+    "日付": "2026-06",
+    "出典URL": "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/",
+    "確かさ": "報道",
+    "備考": "シリーズAラウンド",
+    "src": [
+     [
+      "Tech Funding News",
+      "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://techfundingnews.com/khosla-ventures-targets-largest-fund-ever-at-5-5b-with-most-going-to-early-stage-ai-startups/"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "Scaled Cognition",
+    "金額": "100000000ドル",
+    "日付": "2026-06",
+    "出典URL": "https://howtopitch.com/khosla-ventures/",
+    "確かさ": "報道",
+    "備考": "シリーズAラウンド",
+    "src": [
+     [
+      "How to Pitch Khosla Ventures",
+      "https://howtopitch.com/khosla-ventures/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://howtopitch.com/khosla-ventures/"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "Glydways",
+    "金額": "170000000ドル",
+    "日付": "2026-04-14",
+    "出典URL": "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/",
+    "確かさ": "報道",
+    "備考": "鈴木自動車、ACS Groupと共同でシリーズCラウンドを主導",
+    "src": [
+     [
+      "Mobility Makers",
+      "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/"
+    },
+    "dup": "「Khosla Ventures」の同じころ(2026-04-14)の同じ種類の出来事がすでにある(site/data/vcnews.js)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)",
+    "重なり: 「Khosla Ventures」の同じころ(2026-04-14)の同じ種類の出来事がすでにある(site/data/vcnews.js)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Khosla Ventures",
+    "関係": "出資",
+    "相手": "Waabi",
+    "金額": "750000000ドル",
+    "日付": "2026-01-28",
+    "出典URL": "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/",
+    "確かさ": "報道",
+    "備考": "G2 Venture Partnersと共同でシリーズCラウンドを主導",
+    "src": [
+     [
+      "Mobility Makers",
+      "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/"
+     ]
+    ],
+    "既存の名前": [
+     "Khosla Ventures"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://mobilitymakers.co/khosla-ventures-mobility-investments-2026/"
+    },
+    "dup": "「Khosla Ventures」の同じころ(2026-01-28)の同じ種類の出来事がすでにある(site/data/vcnews.js)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)",
+    "重なり: 「Khosla Ventures」の同じころ(2026-01-28)の同じ種類の出来事がすでにある(site/data/vcnews.js)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  }
+ ]
+}

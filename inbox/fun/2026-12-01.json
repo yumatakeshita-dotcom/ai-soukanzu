@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-01",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "book",
+   "p": "サム・アルトマン(OpenAI)",
+   "en": "Sam Altman",
+   "t": "いちばん好きな1冊を選ぶなら、デイビッド・ドイッチュの『無限の始まり』",
+   "note": "インタビューで「1冊だけ選ぶならこれ」と答えたと、OfficeChaiが伝えている。AIがある世界でも人のやることはなくならない、という前向きな見方が最初の40〜50ページにある、と話した。",
+   "y": "2026",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/01",
+   "src": [
+    [
+     "OfficeChai",
+     "https://officechai.com/stories/the-favourite-author-of-both-sam-altman-naval-ravikant-david-deutsch/"
+    ]
+   ],
+   "works": [
+    [
+     "The Beginning of Infinity",
+     "David Deutsch"
+    ]
+   ],
+   "link": "openai"
+  },
+  {
+   "cat": "book",
+   "p": "スンダー・ピチャイ(Google)",
+   "en": "Sundar Pichai",
+   "t": "ダボス会議で薦めた1冊は、遺伝子の歴史を描いた『The Gene』",
+   "note": "2018年1月のダボス会議で、世界経済フォーラムが各リーダーに本を聞いた企画。ピチャイは「この1年に読んだ本」から、シッダールタ・ムカジーの『The Gene』を挙げた。",
+   "y": "2018",
+   "cf": "r",
+   "chk": "s",
+   "asof": "2026/12/01",
+   "src": [
+    [
+     "世界経済フォーラム(2018)",
+     "https://www.weforum.org/stories/economic-growth/book-recommendations-davos-2018/"
+    ]
+   ],
+   "works": [
+    [
+     "The Gene: An Intimate History",
+     "Siddhartha Mukherjee"
+    ]
+   ],
+   "link": "google"
+  }
+ ],
+ "notes": "火=book。Geminiを1回使ったが、結果が提携・出資の話ばかりで欄に合わず不採用(inbox/gemini/に記録だけ残る)。WebSearchで補った。外したもの: リサ・スーのChip War(まとめサイトだけで本人の出典なし)。ピチャイのWEFページはクラウドから403で開けず、検索結果の本文で確認(chk=s)。"
+}

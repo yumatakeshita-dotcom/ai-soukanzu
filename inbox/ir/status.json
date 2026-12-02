@@ -1,23 +1,16 @@
 {
  "tdnet": {
   "ok": true,
-  "rows": 284,
+  "rows": 687,
   "days": [
-   "2026-11-24",
-   "2026-11-23",
-   "2026-11-20"
+   "2026-12-02",
+   "2026-12-01",
+   "2026-11-30"
   ]
  },
- "hkex": {
-  "ok": true,
-  "rows": 401
- },
- "sgx": {
-  "ok": false,
-  "why": "SGXのデータ元 api.sgx.com に接続できない(2026/11/21: 環境の許可は通ったが、SGX側が自動の取得を断る(Access Denied)。許可の問題ではない): HTTP Error 403: Forbidden"
- },
- "saved_at": "2026-11-24T07:29:53+09:00",
+ "saved_at": "2026-12-02T08:15:05+09:00",
  "n_candidates": 1,
  "n_verified": 0,
- "n_rejected": 1
+ "n_rejected": 0,
+ "n_retry_waiting": 1
 }

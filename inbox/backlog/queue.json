@@ -65,10 +65,10 @@
    ],
    "desc": "(0:00) Gavin Baker joins the show! (0:30) Andrej Karpathy joins Anthropic; hypergrowth and profitability (12:42) Why Americans have turned on AI, anti-human perception (27:22) Trump pulls AI EO, US-China AI relationship, dystopian AI layoffs (45:19) SpaceX S-1 tear down! Breaking down the three major businesses and the case for a $2T valuation (1:11:22) Nvidia smashes earnings but stock falls, why",
    "id": "01cbe4fc6e",
-   "note": "",
+   "note": "すでにある(Karpathy→Anthropic。inbox/movesにあり。5/19、TechCrunch・Axios等で確認)",
    "published": "2026-05-22",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "SpaceX's $2T Case, Nvidia's Shock Selloff, America Turns on AI, Trump Pulls AI Order, Bond Crisis?",
    "url": "https://allinchamathjason.libsyn.com/spacexs-2t-case-nvidias-shock-selloff-america-turns-on-ai-trump-pulls-ai-order-bond-crisis",
    "words": [
@@ -189,15 +189,32 @@
    ],
    "desc": "What comes after vibe coding? Maybe vibe researching. OpenAI’s Chief Scientist, Jakub Pachocki, and Chief Research Officer, Mark Chen, join a16z general partners Anjney Midha and Sarah Wang to go deep on GPT-5—how they fused fast replies with long-horizon reasoning, how they measure progress once benchmarks saturate, and why reinforcement learning keeps surprising skeptics. They explore agentic sy",
    "id": "0537a1d865",
-   "note": "",
+   "note": "研究の対談で、人の動き・出資ではない",
    "published": "2025-09-25",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "From Vibe Coding to Vibe Researching: OpenAI’s Mark Chen and Jakub Pachocki",
    "url": "https://a16z.simplecast.com/episodes/from-vibe-coding-to-vibe-researching-openais-mark-chen-and-jakub-pachocki-zbD4hi4V",
    "words": [
     "hire",
     "join"
+   ]
+  },
+  "05aec3ab95": {
+   "companies": [
+    "NVIDIA"
+   ],
+   "desc": "If an AI buys your plane ticket, it shouldn’t come back with a new car. Red Hat’s Chris Wright explains why AI agents need clear limits.",
+   "id": "05aec3ab95",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-23",
+   "source": "NVIDIA",
+   "status": "todo",
+   "title": "Tomorrow on the NVIDIA AI Podcast.",
+   "url": "https://www.youtube.com/watch?v=oF2xi9BaHco",
+   "words": [
+    "buys"
    ]
   },
   "05e7c68ff0": {
@@ -298,10 +315,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (00:14) - OpenAI Acquires TBPN (21:42) - Artemis II Reactions (30:29) - The One-Man $1B Company (41:50) - Timeline Reactions (46:39) - Best Quarter for Big Deals Ever (54:26) - Private Credit's Evangelist Under Fire (01:03:47) - Apple at 50 (01:24:48) - Marc Lore, an American entrepreneur and investor, is renowned for founding Diapers.com and Jet.com",
    "id": "075a361eef",
-   "note": "",
+   "note": "すでにある(OpenAIによるTBPN買収。inbox/moneyにあり。公式・複数報道で2026/4/2を確認)",
    "published": "2026-04-02",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "OpenAI Acquires TBPN",
    "url": "https://share.transistor.fm/s/74e8cee3",
    "words": [
@@ -460,10 +477,10 @@
    ],
    "desc": "(0:00) Bestie intros! (1:32) New AI regulatory proposal: DeepMind's Demis Hassabis proposes FINRA-type body (20:01) Stripe, Block, and Advent offer $53B to acquire PayPal (37:51) Apple sues OpenAI, alleging stolen trade secrets (42:49) Grok Build data leak, AI data privacy, Tokenmaxxing update, Mira Murati's new model (59:53) NY bans datacenters, becoming first state to enact a moratorium (1:22:57",
    "id": "093b7890b1",
-   "note": "",
+   "note": "PayPal提案を確認(Block参加は未確認)",
    "published": "2026-07-18",
    "source": "All-In",
-   "status": "todo",
+   "status": "done",
    "title": "Can the AI Industry Regulate Itself? Stripe Wants PayPal, China Catches Up, NY Bans Datacenters",
    "url": "https://allinchamathjason.libsyn.com/can-the-ai-industry-regulate-itself-stripe-wants-paypal-china-catches-up-ny-bans-datacenters",
    "words": [
@@ -715,6 +732,23 @@
     "joins"
    ]
   },
+  "0db0de159b": {
+   "companies": [
+    "AWS"
+   ],
+   "desc": "【Sponsored by KDDIアイレット】 注目すべき企業やプロジェクトのトップランナーを招き、キーワードをもとに掘り下げていく番組「& questions」。 今回は、「日本企業がぶつかりがちなAI活用の壁と乗り越え方とは？」をテーマに、KDDIアイレット 社長の髙木秀悟さん、AWSジャパン 常務執行役員の堤浩幸さんに話を聞きました。 ▼「KDDIアイレット」の詳細はこちら https://bit.ly/4zAuYm1 ▼ 目次 00:00 ダイジェスト 00:53 オープニング 04:23 AI活用を阻む壁 21:24 実装アプローチ 30:32 視聴者へのメッセージ ▼出演者情報 髙木秀悟｜KDDIアイレット 社長 1997年第二電電(現KDDI)入社。エンタープライズ部門などを牽引し、2026年4月から現職。 堤 浩幸｜AWSジャパン 常務執行役員 エンタープライズ事業統括本",
+   "id": "0db0de159b",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-27",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【AIエージェント導入済はわずか7.1%】日本企業がぶつかるAI活用の壁と乗り越え方／経営者が使わない会社は定着しない／AI活用はスピードが命／100点ではなく80点で始めよ",
+   "url": "https://www.youtube.com/watch?v=bjf4zi_Mmuw",
+   "words": [
+    "入社"
+   ]
+  },
   "0deff53554": {
    "companies": [
     "Amazon",
@@ -744,10 +778,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. This week, we do our 2026 predictions in an abbreviated holiday-time episode. Here's what we cover: 1) Meta buys Manus 2) Is the Manus deal an enterprise play? 3) What Meta could do with consumer AI agents 4) Why consumer AI agents are a good advertising strategy for Meta 5) Instagram head Adam Mosseri addresses AI ",
    "id": "0e4efac9b7",
-   "note": "",
+   "note": "Meta→Manusはすでに inbox にある",
    "published": "2026-01-02",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Meta's AI Agent Plan, Grok's Perversion, Prison Of Financial Mediocrity",
    "url": "",
    "words": [
@@ -883,10 +917,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Black Friday secrets 2) Google may sell its TPUs to Meta and financial institutions 3) Nvidia sends an antsy tweet 4) How does Google's TPU stack up next to NVIDIA's GPUs 5) Could Google package the TPU with cloud services? 6) NVIDIA responds to the criticism 7) HSBC on how much OpenAI needs to earn to ",
    "id": "120adce57e",
-   "note": "",
+   "note": "動きではない(雑談・年間まとめ・インタビュー)",
    "published": "2025-11-28",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "NVIDIA Panic Mode?, OpenAI’s Funding Hole, Ilya’s Mystery Revenue Plan",
    "url": "",
    "words": [
@@ -901,10 +935,10 @@
    ],
    "desc": "Jack Neel speaks with Amjad Masad, CEO at Replit, about how AI is making it easier than ever to build and ship software without a technical background. They discuss Replit's rise from a browser-based coding tool to a platform generating $250 million in annual revenue, why Masad turned down a $1 billion acquisition offer, and his case for why AI represents empowerment rather than existential risk. ",
    "id": "12b68f3d82",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-04-15",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get Wrong About AI",
    "url": "https://a16z.simplecast.com/episodes/replits-ceo-on-vibe-coding-wealth-building-and-what-most-people-get-wrong-about-ai-YIXmaTPH",
    "words": [
@@ -971,10 +1005,10 @@
    ],
    "desc": "Nick Frosst is a Canadian AI researcher and entrepreneur, best known as co-founder of Cohere, the enterprise-focused LLM. Cohere has raised over $900 million, most recently a $500 million round, bringing its valuation to $6.8 billion. Under his leadership, Cohere hit $100M in ARR. Prior to founding Cohere, Nick was a researcher at Google Brain and a protégé of Geoffrey Hinton. AGENDA: 00:00 – Bigg",
    "id": "1450fdd75a",
-   "note": "",
+   "note": "Cohere 2025/8 億調達を公式で確認し追加",
    "published": "2025-09-01",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Cohere Founder on How Cohere Compete with OpenAI and Anthropic $BNs | Why Counties Should Fund Their Own Models & the Need for Model Sovereignty | How Sam Altman Has Done a Disservice to AI with Nick Frosst",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-cohere-founder-on-how-cohere-compete-with-openai-and-anthropic-bns-why-counties-should-fund-their-own-models-the-need-for-model-sovereignty-how-sam-altman-has-done-a-disservice-to-ai-with-nick-frosst",
    "words": [
@@ -1041,14 +1075,31 @@
    ],
    "desc": "(00:35) - Cracks Form in Meta's Acquisition of Scale AI (23:40) - Tesla's Master Plan 4 (36:08) - Ken Griffin Builds Next-Gen Financial Powerhouse (01:07:45) - Advanced AI Blows Up Startup Bills (01:20:36) - Podcast Gold Rush Rocks Media Industry (01:26:54) - Timeline Reactions (01:37:08) - Andrea Hernández, founder of Snaxshot, discusses the evolution of non-alcoholic beverages, noting the initia",
    "id": "15e45735d0",
-   "note": "",
+   "note": "Meta–Scale AIは相関図にすでにある",
    "published": "2025-09-02",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Meta–Scale AI Deal Tensions, Ken Griffin’s Next-Gen Finance Empire | Arielle Zuckerberg, Mike Maples, Andrea Hernández, Farooq Malik & Charles Yoo-Naut",
    "url": "https://share.transistor.fm/s/f1f0fc67",
    "words": [
     "acquisition"
+   ]
+  },
+  "1636a02b97": {
+   "companies": [
+    "amazon"
+   ],
+   "desc": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26kkdz5n&redirect=https://pivotmedia.co.jp/movie/15332 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?path=movie/15332&dis",
+   "id": "1636a02b97",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-25",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【中国はなぜ怒るのか？垂秀夫・前駐中国大使に聞く】APEC、高市外交の評価／中国の非礼をどう見るか？／怒りは戦略／中国の土俵に乗るな／米中露と力の時代／日本のナラティブを語れ／米中AI戦争の行方",
+   "url": "https://www.youtube.com/watch?v=oEW1S4zR2xA",
+   "words": [
+    "就任"
    ]
   },
   "1716089653": {
@@ -1112,10 +1163,10 @@
    ],
    "desc": "Caitlin Kalinowski was most recently at OpenAI helping build their robotics and hardware teams from scratch. Prior to that, she was head of AR glasses and VR hardware at Meta, where she led the teams building every generation of the Quest, Rift, and Orion, and was Meta’s first consumer electronics hire. Before this, she was technical lead on MacBook Air and Mac Pro at Apple, and helped engineer th",
    "id": "17a7906d79",
-   "note": "",
+   "note": "すでにある(Kalinowskiの退社。inbox/movesにあり。3/7、NPR・Fortune等で確認)",
    "published": "2026-05-17",
    "source": "Lenny's Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Why we’re at the beginning of the AI hardware boom | Caitlin Kalinowski (ex–OpenAI, Meta, Apple)",
    "url": "https://www.lennysnewsletter.com/p/why-were-at-the-beginning-of-the",
    "words": [
@@ -1348,10 +1399,10 @@
    ],
    "desc": "(01:47) - Anduril Laptop (17:16) - Apple Unveils New Macbook Pro (21:12) - 𝕏 Timeline Reactions (22:54) - OpenAI Announces Three New Discoveries (36:51) - Anthropic Founders Can Name Secret Successors (39:23) - China's AI Bubble is Already Bursting (43:34) - AI Startup Dating Show Goes Viral (47:57) - DoorDash + Instacart (54:24) - Harley-Davidson's Electric Motorcycle Stalls (59:57) - Miles Arnon",
    "id": "1c356ae409",
-   "note": "",
+   "note": "動きではない(番組の話題一覧)",
    "published": "2026-10-27",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Anduril Laptop, DoorDash + Instacart, Gavin Baker Joins | Miles Arnone, Rahul Sengottuvelu",
    "url": "https://share.transistor.fm/s/0bc5367e",
    "words": [
@@ -1369,10 +1420,10 @@
    ],
    "desc": "Box CEO Aaron Levie is back for our weekly discussion of the latest tech news. We cover: 1) OpenAi's Windsurf deal falls through 2) Is OpenAI okay? 3) What percentage of all AI spend goes to coding? 4) Google's AI code play 5) Grok 4 is out 6) Does Grok show the scaling laws are still in effect? 7) Would Box work with Grok? 8) NVIDIA hits $4 trillion 9) Are we in an AI bubble? 10) Should Tim Cook ",
    "id": "1c3e8a2087",
-   "note": "",
+   "note": "出典URLなし。Windsurf取引は別に既出の可能性",
    "published": "2025-07-12",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "unverified",
    "title": "OpenAI’s Windsurf Crash, Grok’s Wild Week, Replace Tim Cook? — With Aaron Levie",
    "url": "",
    "words": [
@@ -1398,6 +1449,23 @@
    "url": "",
    "words": [
     "joins"
+   ]
+  },
+  "1c41b4c32f": {
+   "companies": [
+    "エヌビディア"
+   ],
+   "desc": "※AIによる自動音声でお伝えします。 アメリカの半導体大手エヌビディアのジェンスン・フアン前CEOの不倫相手で、中国のスパイ疑惑がある女性が、親族らの関連企業を通じて中国の軍事企業とつながりを持っていたと、ニューヨーク・タイムズは20日報じました。中国人女性のアリス・フアン氏の妹や夫とされる男性の関与する企業が一時期、大手電子機器メーカーとデータセンター関連企業に共同出資していました。このメーカーは、レーダーやミサイルシステムの部品を製造する軍事企業を傘下に持っていて、データセンター関連企業は、複数の軍事企業にサービスを提供していたということです。 #エヌビディア #ジェンスンフアン #アリスフアン #中国軍事企業 仕事や投資に役立つ経済メディア『テレ東BIZ』。 WBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実 ▼▼「テレ東BIZ」はこちら▼▼ https://txb",
+   "id": "1c41b4c32f",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-21",
+   "source": "テレ東BIZ",
+   "status": "todo",
+   "title": "中国軍事企業とつながりか エヌビディア問題の女性",
+   "url": "https://www.youtube.com/watch?v=dUlKb0yRjrk",
+   "words": [
+    "出資"
    ]
   },
   "1c8afdde6b": {
@@ -1441,10 +1509,10 @@
    ],
    "desc": "Our favorite moments from today's show, in under 30 minutes. TBPN.com is made possible by: Ramp - https://ramp.com Figma - https://figma.com Vanta - https://vanta.com Linear - https://linear.app Eight Sleep - https://eightsleep.com/tbpn Wander - https://wander.com/tbpn Public - https://public.com AdQuick - https://adquick.com Bezel - https://getbezel.com Numeral - https://www.numeralhq.com Polymar",
    "id": "1d0daa3076",
-   "note": "",
+   "note": "Giannandrea退任・Subramanya就任は inbox/moves と finds.js にすでにある。Netflix–WBDはAI外",
    "published": "2025-12-05",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Netflix Acquires Warner Brothers, Apple’s Leadership Shakeup, SpaceX Prepares For IPO | Diet TBPN",
    "url": "https://share.transistor.fm/s/2c7b96a0",
    "words": [
@@ -1477,10 +1545,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in under 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya N",
    "id": "1daa96fbda",
-   "note": "",
+   "note": "すでにある(Manus・Groq)",
    "published": "2026-01-05",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Dan Wang's Annual Letter, Meta Acquires Manus, Nvidia's $20B Groq Deal | Diet TBPN",
    "url": "https://share.transistor.fm/s/536b99dd",
    "words": [
@@ -1869,10 +1937,10 @@
    ],
    "desc": "Chase Lochmiller is the Co-founder and CEO of Crusoe. Crusoe builds and powers the data centres that companies use to train and run AI. It has raised approximately $6.4 billion in equity, including its latest $3.9 billion Series F at a $30.9 billion valuation. Its backers include NVIDIA, Founders Fund, Gavin Baker's Atreides Management, Mubadala Capital and Valor Equity Partners. AGENDA: 04:40 Wha",
    "id": "27d2919db9",
-   "note": "",
+   "note": "Crusoeの$39億調達を複数報道で確認して追加",
    "published": "2026-10-03",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: The Future of Datacentres: What You Need to Know | Why Everyone Gets GPU Depreciation and AI's Energy Costs Wrong | Who Really Makes Money From AI & Why Most Moats Don't Exist with Chase Lochmiller",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-the-future-of-datacentres-what-you-need-to-know-why-everyone-gets-gpu-depreciation-and-ais-energy-costs-wrong-who-really-makes-money-from-ai-why-most-moats-dont-exist-with-chase-lochmiller",
    "words": [
@@ -1943,10 +2011,10 @@
    ],
    "desc": "AGENDA: 05:02 Anthropic's $10 Billion Fundraise 07:54 Has Claude Code Beaten Cursor Already 15:54 OpenAI Could Still Go to Zero 26:33 Andreessen Horowitz's $15 Billion Fundraise 45:16 The Middle is Dead: Boutique vs. Large Platforms in Venture 50:01 The Future of Venture Capital 01:08:06 The Impact of Wealth Taxes on the Industry",
    "id": "28c5e42f56",
-   "note": "",
+   "note": "a16z $150億調達を追加。AnthropicのSeries G $300億はすでにある",
    "published": "2026-01-15",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Anthropic's $10BN Fundraise: Have They Beaten Cursor Already | a16z's $15BN Fundraise: Is the Middle Dead in VC Today? | How OpenAI Could Go to Zero and ElevenLabs at $11BN: Buy or Not?",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropics-10bn-fundraise-have-they-beaten-cursor-already-a16zs-15bn-fundraise-is-the-middle-dead-in-vc-today-how-openai-could-go-to-zero-and-elevenlabs-at-11bn-buy-or-not",
    "words": [
@@ -2063,10 +2131,10 @@
    ],
    "desc": "AGENDA: 04:00 OpenAI Cuts Valuation to $1.25 Trillion as Fundraise Shrinks 08:00 Google Loses $500 Billion as AI Stocks Sell Off 10:00 Anthropic's Growth Slows as AI Price War Intensifies 27:00 DoorDash Buys Instacart for $17 Billion 33:00 Kalshi Raises $1 Billion at $40 Billion Despite Legal Threats 41:00 Cognition Eyes $80 Billion as Baseten Hits $30 Billion and Serval $3 Billion 51:00 AI Law Fi",
    "id": "299b00d5dc",
-   "note": "",
+   "note": "DoorDash/Instacart(開示)を足した。OpenAI評価額引き下げ等は報道の見出しのみで未確認",
    "published": "2026-11-05",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: OpenAI Cuts Valuation to $1.25TRN | Public Market Meltdown: GOOG Loses $500BN in 12 Hours | DoorDash Buys Instacart for $17BN | Kalshi Raises $1BN and Cognition Eyes $80BN Valuation",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-openai-cuts-valuation-to-125trn-public-market-meltdown-goog-loses-500bn-in-12-hours-doordash-buys-instacart-for-17bn-kalshi-raises-1bn-and-cognition-eyes-80bn-valuation",
    "words": [
@@ -2118,10 +2186,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in under 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya N",
    "id": "2a299b9f9d",
-   "note": "",
+   "note": "OpenAI評価額$7,500億は交渉中の報道のみ。成立を確認できず",
    "published": "2025-12-18",
    "source": "TBPN",
-   "status": "todo",
+   "status": "unverified",
    "title": "OpenAI Sets Sights on $750B Valuation, Warner Brothers Questions Paramount’s Funding, The 2025 Model Wars In Review | Diet TBPN",
    "url": "https://share.transistor.fm/s/429a2ff2",
    "words": [
@@ -2170,10 +2238,10 @@
    ],
    "desc": "Join us for the Big Technology AI Summit on June, 18, 2026. Get your tickets here: summit.bigtechnology.com.... Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Satya Nadella criticizing his OpenAI partnership 2) Did Microsoft play the OpenAI deal right? 3) AI native vs. bold on debate 4) Which big tech company will rank No. 1 in AI? 5) Bill Ackman bu",
    "id": "2b1769e1bd",
-   "note": "",
+   "note": "動きではない(雑談の話題)",
    "published": "2026-05-15",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Satya Nadella’s OpenAI Concerns, Google’s Next AI Model, The AI Monet Prank",
    "url": "",
    "words": [
@@ -2356,10 +2424,10 @@
    ],
    "desc": "(01:34) - Apple Goes Full Throttle on F1 (18:43) - Meme Stocks Are Back (37:27) - Amazon's New Wearable AI Device (56:53) - Timeline (01:19:54) - Christina Cacioppo is the founder and CEO of Vanta, a trust management platform that automates security and compliance processes for businesses. She discusses Vanta's recent $150 million Series D funding round, which increased the company's valuation to ",
    "id": "2e9346981f",
-   "note": "",
+   "note": "Vanta Series D .5億は説明文のみ。今回は確認せず",
    "published": "2025-07-23",
    "source": "TBPN",
-   "status": "todo",
+   "status": "unverified",
    "title": "Apple Goes Full Throttle on F1, Meme Stocks Make a Comeback, Amazon's New Wearable AI Device | Christina Cacioppo, Deena Shakir, Davide Asnaghi, Ylan Richard",
    "url": "https://share.transistor.fm/s/421c1711",
    "words": [
@@ -2407,10 +2475,10 @@
    ],
    "desc": "Chris Degnan is the former Chief Revenue Officer at Snowflake, where he was instrumental in scaling the company from less than $1M in ARR to over $3B in annual revenue. He joined as the first sales hires and built Snowflake's go-to-market engine from scratch, growing the team from to more than 6,000 globally. Under his leadership, Snowflake became one of the fastest-growing enterprise software com",
    "id": "2ef41535ee",
-   "note": "",
+   "note": "動きではない(元Snowflake幹部のインタビュー)",
    "published": "2025-10-10",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20Sales: Scaling Snowflake from $0-$3BN in ARR | Snowflake vs Databricks: My Biggest Lessons | Why Customer Success is BS and What Replaces It with Chris Chris Degnan",
    "url": "https://thetwentyminutevc.libsyn.com/20sales-scaling-snowflake-from-0-3bn-in-arr-snowflake-vs-databricks-my-biggest-lessons-why-customer-success-is-bs-and-what-replaces-it-with-chris-chris-degnan",
    "words": [
@@ -2427,10 +2495,10 @@
    ],
    "desc": "(01:16) - 𝕏 Timeline Reactions (16:37) - Cami Clark's Anthropic Influence (31:35) - South Korea Cracks Down on ETF Frenzy (37:58) - Flying Tesla Roadster (56:42) - Mansion Section (01:07:50) - 𝕏 Timeline Reactions (01:16:30) - Gen Z Makes Pickle Flavor Explode (01:22:12) - Gen Z Fashion Takes a Hit (01:24:24) - CalTech Builds a \"Fraud Squad\" (01:28:39) - Bezos Buys into Liverpool (01:30:38) - 𝕏 Ti",
    "id": "2f4ab7ddcc",
-   "note": "",
+   "note": "すでにある(SpaceXのCursor買収完了は inbox 済み)",
    "published": "2026-08-14",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Cursor Acquisition Closes, Bezos x Liverpool, Flying Roadster, Car Week, Gen Z Trends & More",
    "url": "https://share.transistor.fm/s/0181c123",
    "words": [
@@ -2466,10 +2534,10 @@
    ],
    "desc": "Despite being one of the most valuable companies in the world, OpenAI is still technically a nonprofit. That’s what set the stage for the dramatic board coup in 2023 that briefly ousted Sam Altman as CEO. And now, OpenAI is trying to shake this nonprofit structure so it can raise even more money and, eventually, go public. There’s a lot at stake here, and not just for OpenAI. Links: OpenAI abandon",
    "id": "31ce517534",
-   "note": "",
+   "note": "OpenAI構造の解説回で、新しい動きではない",
    "published": "2025-09-04",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "The quest to keep OpenAI honest",
    "url": "",
    "words": [
@@ -2599,10 +2667,10 @@
    ],
    "desc": "Mike Mignano is a General Partner at Union Square Ventures, one of the most iconic venture firms in the world, whose investments include Coinbase, Stripe, Etsy, Twilio, Cloudflare. Before joining USV, Mike was a Partner at Lightspeed, where he backed breakout AI companies including Granola and Suno. Prior to investing, he co-founded Anchor, acquired by Spotify. AGENDA: 00:00 Is Fear of Failure the",
    "id": "344e2df069",
-   "note": "",
+   "note": "具体的な移籍・出資・買収ではない(ゲスト紹介・議論の話題)",
    "published": "2026-07-06",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Why Now is the Time for the Application Layer | Why OpenAI & Anthropic Won't Win the App Layer | Why Startups Should be TokenMaxxing | Why VCs Should Reduce Weighting on Price & Ownership in an Age of AI with Mike Mignano, USV",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-why-now-is-the-time-for-the-application-layer-why-openai-anthropic-wont-win-the-app-layer-why-startups-should-be-tokenmaxxing-why-vcs-should-reduce-weighting-on-price-ownership-in-an-age-of-ai-with-mike-mignano-usv",
    "words": [
@@ -2684,10 +2752,10 @@
    ],
    "desc": "(00:13) - OpenAI's Atlas Browser (12:53) - OpenAI Locks in Massive Chip Partnerships (27:33) - 𝕏 Timeline Reactions (57:02) - Palmer Luckey is an American entrepreneur and inventor best known as the founder of ModRetro and Anduril Industries, pioneering work that spans retro technology design and cutting-edge defense systems. (01:45:51) - Brian Armstrong, co-founder and CEO of Coinbase, discusses ",
    "id": "35575ede4d",
-   "note": "",
+   "note": "動きではない(ゲスト出演・OpenAI Atlas等の話題)",
    "published": "2025-10-21",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Palmer Luckey, Brian Armstrong, & Brian Chesky LIVE | OpenAI Joins the Browser Race, AWS Outage Aftermath",
    "url": "https://share.transistor.fm/s/2ebb9c48",
    "words": [
@@ -2760,10 +2828,10 @@
    ],
    "desc": "Maor Shlomo is the Founder and CEO of Base44, the AI building platform that Maor built from idea to $80M acquisition by Wix, in just 8 months. Today the company serves millions of users and will hit $50M ARR by the end of the year. Before Base44, Maor was the Co-Founder and CTO of Explorium. AGENDA: 00:05 – 00:10: How Vibe Coding is Going to Kill Salesforce and SaaS 00:13 – 00:15: Do Vibe Coding p",
    "id": "3616281732",
-   "note": "",
+   "note": "Wix→Base44 買収を公式・SECで確認し追加",
    "published": "2025-11-24",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Base44's Maor Shlomo on How Vibe Coding Will Kill SaaS and Salesforce | Why it is BS that Vibe Coding Platforms Do Not Have Defensibility and Bad Margins | Why He Worries About Google, Not Replit and Lovable | Why Long Anthropic, Not OpenAI?",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-base44s-maor-shlomo-on-how-vibe-coding-will-kill-saas-and-salesforce-why-it-is-bs-that-vibe-coding-platforms-do-not-have-defensibility-and-bad-margins-why-he-worries-about-google-not-replit-and-lovable-why-long-anthropic-not-openai",
    "words": [
@@ -2827,10 +2895,10 @@
    "desc": "",
    "id": "371ad988a1",
    "newnames": [],
-   "note": "",
+   "note": "すでにある(AMD×World Labs・Desai・Bessemer は inbox 済み)",
    "published": "2026-10-25",
    "source": "20VC with Harry Stebbings",
-   "status": "todo",
+   "status": "checked",
    "title": "AMD Buys Fei-Fei Li's World Labs for $8.2B | Meta Poaches MongoDB's CEO | Bessemer Raises $5.75B",
    "url": "https://www.youtube.com/watch?v=UNH5YtuK5UE",
    "words": [
@@ -2878,10 +2946,10 @@
    ],
    "desc": "(00:15) - Tim Cook Retires (19:43) - Howie Liu, co-founder and CEO of Airtable, discusses his journey from learning programming in high school to founding Etacts, which was acquired by Salesforce, and eventually establishing Airtable to democratize software creation. He emphasizes the importance of building a product that is significantly better than existing options, highlighting Airtable's evolu",
    "id": "3800591432",
-   "note": "",
+   "note": "すでにある(Tim Cook退任・Ternus)",
    "published": "2026-04-21",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Tim Cook Retires, Mark Gurman Joins, Images 2.0 | Howie Liu, Scott Stevenson, Alex Wiltschko, Spiros Xanthos, Carolina Aguilar, Jake Jurewicz",
    "url": "https://share.transistor.fm/s/d5e38cc9",
    "words": [
@@ -2953,10 +3021,10 @@
    ],
    "desc": "Walter Goodwin is the founder and CEO of Fractile, the British chipmaker taking on Nvidia in the race to make AI models answer faster. Fractile has raised $940M, including a $720M Series C that valued the company at $7.5BN. Thrive, Founders Fund, Lightspeed and Redpoint led the latest round. ----------------------------------------------- Timestamps: 00:00 Intro 02:03 Can a Chip Company Win Withou",
    "id": "39ea69c19b",
-   "note": "",
+   "note": "すでにある(Fractile $720M Series Cは inbox/money 2026-11-18 に既出。評価額は報道で$7B)",
    "published": "2026-11-14",
    "source": "20VC with Harry Stebbings",
-   "status": "todo",
+   "status": "checked",
    "title": "The AI Compute Crisis: Why We Need Thousands of Times More Computing Power | Fractile Founder",
    "url": "https://www.youtube.com/watch?v=UZ8eYaAf08M",
    "words": [
@@ -3019,10 +3087,10 @@
    ],
    "desc": "Winston Weinberg is the CEO and Co-Founder of Harvey, the leading professional services platform engineered with AI for law, tax, and finance. Winston has raised over $980M for Harvey from Sequoia, a16z, GV, Elad Gil and more with a last round price of $9.2BN post-money. Before founding Harvey in August 2022, Winston was an attorney at O'Melveny & Myers LLP, specializing in antitrust and securitie",
    "id": "3bf1ecc0dd",
-   "note": "",
+   "note": "Harvey調達はすでに inbox にある",
    "published": "2026-01-19",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: How Model Performance is Plateauing | Two Key Rules for Effective Deal-Making | Company Building Lessons from Keith Rabois, Brian Halligan and Pat Grady | Why Enterprise AI Adoption is Years Off with Harvey CEO Winston Weinberg",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-how-model-performance-is-plateauing-two-key-rules-for-effective-deal-making-company-building-lessons-from-keith-rabois-brian-halligan-and-pat-grady-why-enterprise-ai-adoption-is-years-off-withharvey-ceo-winston-weinberg",
    "words": [
@@ -3063,6 +3131,27 @@
     "joins"
    ]
   },
+  "3c576c22b3": {
+   "companies": [
+    "CoreWeave",
+    "Thrive"
+   ],
+   "desc": "Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies price, finance and hedge GPU capacity—bringing the tools of commodity markets to AI infrastructure. Kush is just 23 years old and has raised funding from some of the best in the world including Andreessen Horowitz, Thrive Capital and BoxGroup. Timestamps: 01:06 Meeting Kush and His Ea",
+   "id": "3c576c22b3",
+   "newnames": [
+    "Bavaria"
+   ],
+   "note": "Ornn $33M を inbox/money/2026-11-30-backlog.json に追加(主導の表記が報道で分かれるため報道ベース)",
+   "published": "2026-11-21",
+   "source": "20VC with Harry Stebbings",
+   "status": "done",
+   "title": "Why Neo-Clouds are Great Businesses & The State of Compute with Kush Bavaria, Co-Founder @ Ornn",
+   "url": "https://www.youtube.com/watch?v=3ZkDiDrxDeY",
+   "words": [
+    "funding",
+    "raised"
+   ]
+  },
   "3c5d289d27": {
    "companies": [
     "Replit",
@@ -3089,10 +3178,10 @@
    ],
    "desc": "AGENDA: 00:00:00 — Private Markets Are \"F***ing Done\" & The Shift to Heavy CapEx 00:00:46 — Anthropic Files to Go Public 00:04:59 — Will the Anthropic IPO Break the Startup Ecosystem? 00:06:22 — The \"Billion-Dollar Position\" Era: VCs Reset Their Expectations 00:18:11 — The Trillion-Dollar Cash Grab: Google, SpaceX, and OpenAI Rush the Queue 00:23:15 — Is the SaaS Apocalypse Over? Bouncing Off the ",
    "id": "3c67a3a75a",
-   "note": "",
+   "note": "Cognition B調達は未確認",
    "published": "2026-06-04",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Anthropic Files to Go Public | Token Budgeting Panic Hits Corporate America | Cognition Raises $1BN at $26BN Valuation | Apollo Warns PE Software Returns Will be Disastrous | The 9-9-6 Work Ethic: Performative Theatre or Startup Reality?",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropic-files-to-go-public-token-budgeting-panic-hits-corporate-america-cognition-raises-1bn-at-26bn-valuation-apollo-warns-pe-software-returns-will-be-disastrous-the-9-9-6-work-ethic-performative-theatre-or-startup-reality",
    "words": [
@@ -3217,6 +3306,23 @@
     "join"
    ]
   },
+  "3f22fed0bf": {
+   "companies": [
+    "Nvidia"
+   ],
+   "desc": "On Black Friday, Shopify President Harley Finkelstein gives us a live look at purchases around the globe and AI shopping tools as holiday shopping kicks into high gear. On the ground at a mall in New Jersey, CNBC’s Dominic Chu covers the brick-and-mortar side of the shopping weekend; analysts are expecting this to be the biggest in person shopping day since before the pandemic. Then, media watcher",
+   "id": "3f22fed0bf",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-27",
+   "source": "CNBC Television",
+   "status": "todo",
+   "title": "Squawk Pod: Black Friday with Shopify president Harley Finkelstein - 11/27/26 | Audio Only",
+   "url": "https://www.youtube.com/watch?v=VJAO8tFGibI",
+   "words": [
+    "acquire"
+   ]
+  },
   "4033cfc1f1": {
    "companies": [
     "Apple"
@@ -3256,10 +3362,10 @@
    ],
    "desc": "(00:00) - produce production-quality marketing videos scripted, generated, and edited by a multi-agent AI system in about 72 hours. Their work has already seen traction: one of their launch videos reportedly hit over 1 million views, and they average hundreds of thousands of organic views across their campaigns. (01:23) - Will AWS Buy TPUs From Google? (20:51) - 𝕏 Timeline Reactions (46:33) - Harj",
    "id": "40b3a6e125",
-   "note": "",
+   "note": "動きではない(YC Demo Day・番組)",
    "published": "2025-12-03",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "🟠 YC Demo Day, Paul Graham Joins, Will AWS Buy TPUs From Google? | Harj Taggar, Paul Graham & Jessica Livingston, Richard Wang, Philip Ho, Ali Attar, Kurush Dubash & More",
    "url": "https://share.transistor.fm/s/f5a5d0cf",
    "words": [
@@ -3276,10 +3382,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "40db89c016",
-   "note": "",
+   "note": "Bending Spoons×Airtableはすでにinbox(11/23)にある",
    "published": "2026-08-04",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Bending Spoons Buys Airtable, OpenAI Hits Back at Apple Over Lawsuit, Spider-Man Ads in BMWs | Diet TBPN",
    "url": "https://share.transistor.fm/s/1bfdc068",
    "words": [
@@ -3385,10 +3491,10 @@
    ],
    "desc": "AGENDA: 00:00 - ANTHROPIC VS. THE PENTAGON: The Billion Dollar Supply Chain War 07:11 - B2B PANIC: Why Leading Companies Are Losing Deals to OpenAI 12:19 - THE ANTHROPIC ENDGAME: Will Claude Eclipse ChatGPT? 17:39 - THE DATA CENTER ARMS RACE: Is the AI Hype Cycle Finally Dead? 24:43 - 24/7 PERSISTENT AI: Why You'll Soon Need Data Centers in Space 30:37 - THE DEATH OF THE JUNIOR: Why Entry-Level Jo",
    "id": "430e6e5777",
-   "note": "",
+   "note": "動きではない(論評回)",
    "published": "2026-03-12",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Anthropic vs The Pentagon: Who Wins | The Ultimate Stock Picks: What to Buy | The Data Centre Arms Race: Is the Capex War Stalling | The Era of Public Company Deceleration is Dead",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropic-vs-the-pentagon-who-wins-the-ultimate-stock-picks-what-to-buy-the-data-centre-arms-race-is-the-capex-war-stalling-the-era-of-public-company-deceleration-is-dead",
    "words": [
@@ -3445,6 +3551,24 @@
     "joins"
    ]
   },
+  "43915aed74": {
+   "companies": [
+    "OpenAI",
+    "a16z"
+   ],
+   "desc": "What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16z’s Jay Rughani and Jorge Conde to discuss how AI and thousands of parallel agents could reshape drug discovery and development. They trace OpenAI’s life sciences work from scientific reasoning to the acquisition of Orchestra Bio, and how agents could search biological data, manage ",
+   "id": "43915aed74",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-23",
+   "source": "The a16z Show",
+   "status": "todo",
+   "title": "The One-Person Biotech | OpenAI Life Sciences",
+   "url": "https://a16z.simplecast.com/episodes/the-one-person-biotech-openai-life-sciences-TrZddFUB",
+   "words": [
+    "acquisition"
+   ]
+  },
   "43d42e5511": {
    "companies": [
     "Altman",
@@ -3488,10 +3612,10 @@
    ],
    "desc": "Hakuro Matsuda さんをゲストに迎えて、Apple, メモリ、AI, Kindle, ポイ活などについて話しました。 Show Notes Why parts of California have been so cold — and how long it will last US could ask tourists for five-year social media history before entry John Giannandrea to retire from Apple Apple is planning to use a custom version of Google Gemini for Apple Intelligence Meta poaches Apple design exec Alan Dye to lead new creative stu",
    "id": "44b85f4c6f",
-   "note": "",
+   "note": "Alan Dye(Apple→Meta)はすでに相関図(movelab)にある",
    "published": "2025-12-15",
    "source": "Rebuild",
-   "status": "todo",
+   "status": "checked",
    "title": "418: Just Figure Out What's Next (hak)",
    "url": "https://rebuild.fm/418/",
    "words": [
@@ -3507,14 +3631,34 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "44bbec5ce0",
-   "note": "",
+   "note": "すでにある(ジェンスン・フアンのCEO退任は幹部の年表に済み)",
    "published": "2026-11-12",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Jensen Huang Resigns as NVIDIA CEO | Diet TBPN",
    "url": "https://share.transistor.fm/s/7253c528",
    "words": [
     "resigns"
+   ]
+  },
+  "44efdac280": {
+   "companies": [
+    "Amazon",
+    "Google",
+    "OpenAI",
+    "アンソロピック"
+   ],
+   "desc": "▼番組のフル視聴はこちらから https://npx.me/s/eimjt5k8 ▼10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 ------------------------------------------------------------- AIバブルのど真ん中で、「富の爆発」が起きました。Anthropicが米国史上最大の調達額でナスダックに上場し、一夜にして時価総額200兆円超の巨大企業が誕生。創業メンバー「神セブン」は1人当たり3兆円超の資産を手にし、社員の半数以上がミリオネアになったとも報じられています。そして、その裏で笑いが止まらない「本当の勝ち組」の存在…。全産業を飲み込む「みかじめ料」シナリオから、広がるAI格差まで、歴史的上場の悲喜こもごもを掘り下げます。 👉️公開収録のお知らせ 「週刊ジョーホー番組」の公開収録を、2026年",
+   "id": "44efdac280",
+   "newnames": [],
+   "note": "動きではない(解説番組。Anthropic上場は計算資源の1枚資料にすでにある)",
+   "published": "2026-11-21",
+   "source": "NewsPicks",
+   "status": "checked",
+   "title": "【株式上場】アンソロピック社員たちは「上級国民」になった（AI/IPO/OpenAI/Amazon/Google/ダリオ・アモデイ/解説：後藤直義、森川潤）",
+   "url": "https://www.youtube.com/watch?v=zWM8MZnK8jo",
+   "words": [
+    "調達"
    ]
   },
   "452df3e60a": {
@@ -3525,10 +3669,10 @@
    ],
    "desc": "(00:27) - Windsurf Chaos Aftermath Breakdown (15:17) - Dwarkesh Patel Article Breakdown (27:17) - NVIDIA Back in China After Trump Meeting (30:20) - Zak Kukoff, a recurring guest on the show, discusses the U.S. government's recent decision to allow Nvidia to resume exports of its H20 AI chips to China, following previous restrictions that had significantly impacted Nvidia's revenue. He highlights ",
    "id": "452df3e60a",
-   "note": "",
+   "note": "すでにある(Windsurfの件は inbox/money にあり、NVIDIAのH20輸出は動きではない)",
    "published": "2025-07-15",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Windsurf Chaos Aftermath, NVIDIA Back in China, Richard Mille Deep Dive, Apple Buying $500M in Rare Earth Magnets | Zak Kukoff, Brian Venturo, Tyler Cowen, Austin Hughes, Kris Fredrickson, Dick Lucas",
    "url": "https://share.transistor.fm/s/a796f12f",
    "words": [
@@ -3560,10 +3704,10 @@
    ],
    "desc": "(0:00) Bestie intros!: Friedberg for Governor of California? (2:25) Anthropic's generational run (15:45) OpenAI: getting focused or panic mode? (36:56) AI valuation impacts, moats, and disruption (43:58) Liquidity speaker announcements, the 100x AI moment (50:35) Two landmark social media verdicts against Meta (1:12:46) Sacks and Friedberg join PCAST! Follow the besties: https://x.com/chamath http",
    "id": "45a769c134",
-   "note": "",
+   "note": "動きではない(インタビュー・解説・複数話題のまとめ。新しい移籍・出資・買収の手がかりなし)",
    "published": "2026-03-27",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic's Generational Run, OpenAI Panics, AI Moats, Meta Loses Lawsuits",
    "url": "https://allinchamathjason.libsyn.com/anthropics-generational-run-openai-panics-ai-moats-meta-loses-lawsuits",
    "words": [
@@ -3614,10 +3758,10 @@
    ],
    "desc": "Ev Randle is a General Partner @ Benchmark, one of the best funds in venture capital. In their latest fund, they have Mercor ($10BN valuation), Sierra ($10BN valuation), Firework ($4BN valuation), Legora ($2Bn valuation) and Langchain ($1.4Bn valuation). To put this in multiples on invested capital, that is a 60x, two 30x and two 20x. Before Benchmark, Ev was a Partner @ Kleiner Perkins and before",
    "id": "46be404c3c",
-   "note": "",
+   "note": "動きではない(Benchmark GPのインタビュー回)",
    "published": "2025-11-10",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Benchmark's Newest General Partner Ev Randle on Why Margins Matter Less in AI | Why Mega Funds Will Not Produce Good Returns | OpenAI vs Anthropic: What Happens and Who Wins Coding | Investing Lessons from Peter Thiel and Mamoon Hamid",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-benchmarks-newest-general-partner-ev-randle-on-why-margins-matter-less-in-ai-why-mega-funds-will-not-produce-good-returns-openai-vs-anthropic-what-happens-and-who-wins-coding-investing-lessons-from-peter-thiel-and-mamoon-hamid",
    "words": [
@@ -3793,6 +3937,25 @@
     "joins"
    ]
   },
+  "4a2664baa4": {
+   "companies": [
+    "Nvidia"
+   ],
+   "desc": "Paul Meeks, Freedom Capital Markets head of technology research, joins 'The Exchange' to talk why he is still bullish on Nvidia at this level.",
+   "id": "4a2664baa4",
+   "newnames": [
+    "Meeks"
+   ],
+   "note": "",
+   "published": "2026-11-27",
+   "source": "CNBC Television",
+   "status": "todo",
+   "title": "I would buy Nvidia 'with both hands,' says Freedom Capital Markets' Paul Meeks",
+   "url": "https://www.youtube.com/watch?v=03X4bvM8Ijo",
+   "words": [
+    "buy"
+   ]
+  },
   "4a98c559bf": {
    "companies": [
     "Anthropic",
@@ -3803,10 +3966,10 @@
    ],
    "desc": "AGENDA: 00:00 NVIDIA Launches a Three-Deal Blitz Across the AI Stack 04:31 NVIDIA's $12BN Poolside Deal Exposes Frontier AI's Capital Wall 15:39 NVIDIA Moves to Back Mercor at $20BN and Perplexity at $30BN 26:55 OpenAI Confirms 2027 IPO as Anthropic Seizes the Lead 40:42 Hugging Face Draws $13BN Takeover Interest as Open Models Boom 44:56 Citadel Cashes Out 80% of Its Leopold Aschenbrenner AI Trad",
    "id": "4a98c559bf",
-   "note": "",
+   "note": "Poolside確認。Mercor・Perplexityは未成立/未確認",
    "published": "2026-08-27",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: NVIDIA Bonanza: Buys Poolside & Invests in Mercor and Perplexity | Anthropic's $30TRN Revenue Assumption & OpenAI Confirms IPO | Why Customer Service, Defence and Robotics are Overinflated",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-nvidia-bonanza-buys-poolside-invests-in-mercor-and-perplexity-anthropics-30trn-revenue-assumption-openai-confirms-ipo-why-customer-service-defence-and-robotics-are-overinflated",
    "words": [
@@ -3878,10 +4041,10 @@
    ],
    "desc": "Alex Mashrabov is the Founder and CEO of Higgsfield, the third fastest scaling company to $1BN in ARR behind OpenAI and Anthropic. Reports suggest their latest funding round could place an $8BN valuation on the company. Prior to Higgsfield, Alex sold his prior company to Snap Inc for $166M. Alex was a competitive programmer as a kid, reaching third best in the world. AGENDA: 00:00 The Programming ",
    "id": "4c16285ee2",
-   "note": "",
+   "note": "Higgsfieldの$80億評価額は『報道によると』で、公式・複数報道で未確認",
    "published": "2026-09-28",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: $1BN ARR in 18 Months; The Untold Story of Higgsfield | Spending $4M Per Month on Models | Why Moats in AI are BS | Scaling a Content Team to 150 People with Alex Mashrabov",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-1bn-arr-in-18-months-the-untold-story-of-higgsfield-spending-4m-per-month-on-models-why-moats-in-ai-are-bs-scaling-a-content-team-to-150-people-with-alex-mashrabov",
    "words": [
@@ -3951,10 +4114,10 @@
    ],
    "desc": "Agenda: 00:00 – The Worst IPO Mis-Pricing Ever: What Really Happened at Figma 02:30 – Fidelity vs Founders: How Important is Fidelity When Going Public 07:00 – Why Founders Secretly Want a Pop, Even If It Makes Them Look Stupid 10:15 – The Truth Behind the $3B Figma \"Left on the Table\" 14:00 – Direct Listings vs IPOs: Should Figma Have Gone Direct 23:00 – CEO Compensation is Broken, Brian Halligan",
    "id": "4db0423a46",
-   "note": "",
+   "note": "Figma IPO等の複数話題の回。Cognition調達は2026/11/21に既出、$15BNの数字は確認できず",
    "published": "2025-08-07",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Figma's 250% Pop - The Greatest IPO Mispricing Ever | Meta and Microsoft Blowout Quarters: Broken Down | Cognition Raises at $15BN and Ramp at $22BN | CRV Downsizing and What It Means for LPs and GPs",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-figmas-250-pop-the-greatest-ipo-mispricing-ever-meta-and-microsoft-blowout-quarters-broken-down-cognition-raises-at-15bn-and-ramp-at-22bn-crv-downsizing-and-what-it-means-for-lps-and-gps",
    "words": [
@@ -4139,10 +4302,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (00:51) - Anthropic Hits $380B Valuation (06:08) - Become Unsloppable (23:27) - 𝕏 Timeline Reactions (45:08) - WSJ Mansion Section (58:20) - Martin Shkreli, an American investor and former pharmaceutical executive, gained notoriety for significantly increasing the price of the drug Daraprim and was later convicted of securities fraud. In the conversa",
    "id": "4fab3930d5",
-   "note": "",
+   "note": "Anthropic評価額$3800億はすでにある",
    "published": "2026-02-13",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic Hits $380B Valuation, Become Unsloppable, WSJ Mansion Section | Martin Shkreli, Connor Hayes, Alex Bouzari, Brett Adcock",
    "url": "https://share.transistor.fm/s/6f630a09",
    "words": [
@@ -4267,10 +4430,10 @@
    ],
    "desc": "AGENDA: 04:35 Anthropic's $2 Trillion IPO Delayed. Cracks in the AI Boom? 10:30 OpenAI Faces $278 Billion Cash Burn. Out of Money by 2028? 12:55 Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival? 17:05 Amazon Blocks AI Shopping Agents. Shopify Welcomes Them. 24:10 ChatGPT Inventor Launches Jev. Vercel's Fastest Launch Ever. 34:15 A $40 Million Seed Round. Is Traditional Seed Investing Dead? 39:0",
    "id": "52ee8a43a1",
-   "note": "",
+   "note": "話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要",
    "published": "2026-09-24",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Sounds the AI Bubble Alarm | Factory Triples Its Valuation to $5 Billion | Keith Rabois vs Airwallex: Who is Right? | Crusoe's $3.9 Billion Round. Is the Data Centre Trade Overheating?",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-metas-muse-hits-no-1-chatgpt-finally-has-a-rival-menlo-sounds-the-ai-bubble-alarm-factory-triples-its-valuation-to-5-billion-keith-rabois-vs-airwallex-who-is-right-crusoes-39-billion-round-is-the-data-centre-trade-overheating",
    "words": [
@@ -4318,10 +4481,10 @@
    ],
    "desc": "Superintelligence, at least in an academic sense, has already been achieved. But Misha Laskin thinks that the next step towards artificial superintelligence, or ASI, should look both more user and problem-focused. ReflectionAI co-founder and CEO Misha Laskin joins Sarah Guo to introduce Asimov, their new code comprehension agent built on reinforcement learning (RL). Misha talks about creating tool",
    "id": "540c4d9f9e",
-   "note": "",
+   "note": "動きではない(製品Asimovの紹介回)",
    "published": "2025-07-17",
    "source": "No Priors",
-   "status": "todo",
+   "status": "checked",
    "title": "Asimov: Building An Omniscient RL Oracle with ReflectionAI’s Misha Laskin",
    "url": "",
    "words": [
@@ -4485,10 +4648,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "5575584eee",
-   "note": "",
+   "note": "具体的な動きなし(中国の買収ラッシュ一般論)",
    "published": "2026-01-23",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "China’s acquisition spree, TikTok reaches U.S survival deal, Tech Giants hit by spying | Diet TBPN",
    "url": "https://share.transistor.fm/s/afe0cdd1",
    "words": [
@@ -4537,10 +4700,10 @@
    ],
    "desc": "Money has been flowing into the AI space, with billions pouring into GPU clusters, data centers, gas turbines, and the infrastructure needed to train and deploy bigger and bigger models. So what comes next? On this episode, we speak with James van Geelen, founder of Citrini Research. We talk to him about his latest field trip to one of OpenAI's new massive Stargate data centers in Abilene, Texas. ",
    "id": "5620962c1a",
-   "note": "",
+   "note": "具体的な出資・移籍ではない(インタビュー回)",
    "published": "2025-10-06",
    "source": "Odd Lots (Bloomberg)",
-   "status": "todo",
+   "status": "checked",
    "title": "James van Geelen on the Next Phase of the AI Buildout",
    "url": "https://omny.fm/shows/odd-lots/james-van-geelen-on-the-next-phase-of-the-ai-buildout",
    "words": [
@@ -4573,10 +4736,10 @@
    ],
    "desc": "Lin Qiao is the Co-Founder and CEO of Fireworks AI, the leading specialized intelligence and AI inference platform that last week raised $1.5BN at a whopping $17BN valuation. With just 200 people, the company has hit $1BN in ARR and expects to hit $2BN before the end of the year. Prior to Fireworks, Lin spent several years at Meta including on the founding team of PyTorch. AGENDA: 00:07 — Why Did ",
    "id": "570102178a",
-   "note": "",
+   "note": "Fireworks $15億 Series D($17.5B)入れた",
    "published": "2026-07-20",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Are OpenAI and Anthropic Overvalued? The Open-Source AI Reality | How Token Costs Will Fall 10x And Usage Will Explode 100x | The Future Is Not One AGI; It's Millions of Specialised Models with Lin Qiao, Founder and CEO @ Fireworks",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-are-openai-and-anthropic-overvalued-the-open-source-ai-reality-how-token-costs-will-fall-10x-and-usage-will-explode-100x-the-future-is-not-one-agi-its-millions-of-specialised-models-with-lin-qiao-founder-and-ceo-fireworks",
    "words": [
@@ -4591,10 +4754,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (03:37) - Clawdbot Rebrands to Moltbot (45:55) - Meta Announces $6B Corning Deal (48:45) - Meta To Test Premium Subscription Plans (56:29) - Ramp's New Super Bowl Ad (59:20) - Timeline Reactions (01:14:30) - Jamie Cuffe, founder and CEO of Pace, an AI operations partner for leading insurers, announced the company's $10 million Series A funding led by",
    "id": "5764ee6a1e",
-   "note": "",
+   "note": "Meta→Corning最大$60億(Meta公式)を追加。Pace $10M Series Aは日付・主導者を確認できず除外",
    "published": "2026-01-27",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "Clawdbot Creator Peter Steinberger Joins, Meta's Premium Subscription Plans | Jamie Cuffe, Ben Lerer, Lucas Atkins, Bridgit Mendler, Jeff Miller, Aaron Frank",
    "url": "https://share.transistor.fm/s/36f8b869",
    "words": [
@@ -4633,10 +4796,10 @@
    ],
    "desc": "AGENDA: 00:00 $45B Floods into Anthropic from Google & Amazon 05:10 OpenAI Misses Growth Targets — Is This a Real Problem? 08:40 The Rise of AI Agents: Why Humans No Longer Pick Models 12:05 \"Compute ≠ Revenue\": The First Crack in the AI Business Model 20:30 China Blocks $2B Manus Deal — AI Cold War Escalates 34:10 Why Google May Be the Biggest Winner in AI Infrastructure 41:50 The Death of SaaS? ",
    "id": "5825b1ba65",
-   "note": "",
+   "note": "Manusはすでにある。Anthropic 5Bは報道と数字が合わない(Google最大0B+Amazon最大5B)ので足さない",
    "published": "2026-04-30",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Anthropic Raises $45BN but Falls Short on Compute | OpenAI Crushes with GPT5.5 and Codex: Back in the Game? | China Blocks Manus $2BN Deal to Meta | Thoma Bravo Hand Back Medallia Keys to Creditors | Why Google is a Bigger Buy Than Ever Before",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropic-raises-45bn-but-falls-short-on-compute-openai-crushes-with-gpt55-and-codex-back-in-the-game-china-blocks-manus-2bn-deal-to-meta-thoma-bravo-hand-back-medallia-keys-to-creditors-why-google-is-a-bigger-buy-than-ever-before",
    "words": [
@@ -4669,10 +4832,10 @@
    ],
    "desc": "(00:32) - xAI's $20B Series E (13:36) - 𝕏 Timeline Reactions (25:34) - Semafor's $30M Funding (31:19) - 𝕏 Timeline Reactions (53:37) - The Decline of the American Technology Industry (01:10:07) - Boston Biotech Bubble Bursts (01:14:46) - OpenAI Launches ChatGPT Health (01:27:36) - Vincenzo Landino, founder and managing director of Business of Speed, a motorsport-focused marketing consultancy, disc",
    "id": "5903de06f0",
-   "note": "",
+   "note": "xAI Series E はすでに inbox にある(2026-11-22)",
    "published": "2026-01-07",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "xAI’s $20B Raise, Semafor’s $30M Round, America’s Tech Decline | Ravi Gupta & Pat Grady, Vincenzo Landino, Nigel Vaz, Ben Smith, Jacob Rintamaki",
    "url": "https://share.transistor.fm/s/fb09bd95",
    "words": [
@@ -4705,10 +4868,10 @@
    ],
    "desc": "Amjad Masad is the Co-Founder and CEO of Replit, one of the leading \"vibe-coding\" platforms. Under his leadership, Replit has raised a total of $922 million in funding, recently raising at a whopping $9 billion valuation. Replit has over 50 million registered users and is used by employees at 85% of Fortune 500 companies. Replit's revenue jumped from $10 million to $100 million in nine months, and",
    "id": "593a777557",
-   "note": "",
+   "note": "Replit調達は既にinboxにある",
    "published": "2026-04-25",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20Product: Replit CEO on Why Coding Models Are Plateauing | Why the SaaS Apocalypse is Justified: Will Incumbents Be Replaced? | Why IDEs Are Dead and Do PMs Survive the Next 3-5 Years with Amjad Masad",
    "url": "https://thetwentyminutevc.libsyn.com/20product-replit-ceo-on-why-coding-models-are-plateauing-why-the-saas-apocalypse-is-justified-will-incumbents-be-replaced-why-ides-are-dead-and-do-pms-survive-the-next-3-5-years-with-amjad-masad",
    "words": [
@@ -4742,10 +4905,10 @@
    ],
    "desc": "Ranjan Roy from Margins and Alex Stamos from Cognition are back for our weekly discussion of the latest tech news. We cover: 1) Is Sundar Pichai team product or team model? 2) Google's attempt to build a unified assistant 3) Which Google teams get priority? 4) Sundar's cloud allocation between Google Cloud and AI Research 5) Will Google Cloud Platform overtake Azure? 6) Meta Stock falls on worries",
    "id": "59dccff4b4",
-   "note": "",
+   "note": "動きではない(週次の雑談回)",
    "published": "2026-10-23",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Google’s Potential, AI Money Spigot Shutting?, PHP Bug & Cybersecurity’s “Black October”",
    "url": "",
    "words": [
@@ -4849,10 +5012,10 @@
    ],
    "desc": "Martin Casado is a General Partner @ a16z where he leads the firms $1.25BN infrastructure fund. At a16z, Martin has led investments in companies like Cursor, dbt Labs, and Fivetran to name a few. Before joining a16z, he co-founded Nicira, acquired by VMware for $1.26B. At VMware, he served as CTO of Networking. Widely regarded as a visionary in enterprise infrastructure, Martin has helped shape th",
    "id": "5bd7b27674",
-   "note": "",
+   "note": "a16zのCasadoのインタビュー。新しい動きではない",
    "published": "2025-07-28",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: a16z's Martin Casado on Anthropic vs OpenAI: Where Value Accrues | Cursor vs Replit vs Lovable: Who Wins and Who Loses | The One Sin in AI Investing | Why Open Source is a National Security Risk with China",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-a16zs-martin-casado-on-anthropic-vs-openai-where-value-accrues-cursor-vs-replit-vs-lovable-who-wins-and-who-loses-the-one-sin-in-ai-investing-why-open-source-is-a-national-security-risk-with-china",
    "words": [
@@ -4902,10 +5065,10 @@
    ],
    "desc": "Agenda: 00:00 – Did Jason Just Kill Replit? 03:45 – Why Claude Lies To You and Cannot Be Trusted 06:50 – You Cannot Trust Agents. Period. 10:20 – Why Windsurf Was Dead Without Claude 12:30 – Cursor vs. Lovable: What's the Better Bet? 14:40 – Should You Still Invest in Cursor at $28B? 18:05 – Would You Bet on Anthropic at $100B or OpenAI at $300B? 24:15 – Inside OpenAI's Secret Weapon: The Calvin F",
    "id": "5cd7a09b09",
-   "note": "",
+   "note": "Lovable B調達の公式確認まで至らず(本回では未検索)",
    "published": "2025-07-24",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Lovable Raises at $2BN & Hits $100M ARR | Is Cursor Worth $28BN at $1BN in ARR | How Do All Providers Deal with Anthropic Dependency Risk | Are Seed Funds F******: Have Mega Funds Won | Figma IPO Breakdown: Where Does it Price?",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-lovable-raises-at-2bn-hits-100m-arr-is-cursor-worth-28bn-at-1bn-in-arr-how-do-all-providers-deal-with-anthropic-dependency-risk-are-seed-funds-f-have-mega-funds-won-figma-ipo-breakdown-where-does-it-price",
    "words": [
@@ -4960,6 +5123,24 @@
    "url": "",
    "words": [
     "joins"
+   ]
+  },
+  "5e663100e2": {
+   "companies": [
+    "Jensen",
+    "Nvidia"
+   ],
+   "desc": "Jason Lemkin (Founder, SaaStr) on why Jensen leaving Nvidia was the better situation",
+   "id": "5e663100e2",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-27",
+   "source": "20VC with Harry Stebbings",
+   "status": "todo",
+   "title": "Why Nvidia Needed Jensen to Step Down",
+   "url": "https://www.youtube.com/watch?v=t85E7CrXZpc",
+   "words": [
+    "step down"
    ]
   },
   "5efbbbf1f0": {
@@ -5073,10 +5254,10 @@
    ],
    "desc": "(02:08) - Hank Green Is Absolutely Right (17:03) - Astra Ends Math (21:50) - 1 Person $1M Companies (40:33) - 𝕏 Timeline Reactions (51:52) - Meta Faces an AI Timing Problem (57:45) - 𝕏 Timeline Reactions (01:03:31) - John Gruber, a technology writer and founder of Daring Fireball, discusses Apple’s response to rising component costs, its move toward lower-priced products and leasing, and its delay",
    "id": "608850cda4",
-   "note": "",
+   "note": "具体的な移籍・出資・買収ではない(ゲスト紹介・議論の話題)",
    "published": "2026-08-03",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Astra Ends Math, 1 Person $1M Companies, Hank Green Is Absolutely Right | John Gruber, Shaun Maguire & Isaiah Taylor, Justin Lopas, Beau Gaston, Ron Arel",
    "url": "https://share.transistor.fm/s/0b7ccbeb",
    "words": [
@@ -5161,10 +5342,10 @@
    ],
    "desc": "Our favorite moments from today's show, in under 30 minutes. TBPN.com is made possible by: Ramp - https://ramp.com Figma - https://figma.com Vanta - https://vanta.com Linear - https://linear.app Eight Sleep - https://eightsleep.com/tbpn Wander - https://wander.com/tbpn Public - https://public.com AdQuick - https://adquick.com Bezel - https://getbezel.com Numeral - https://www.numeralhq.com Polymar",
    "id": "654bb61e2d",
-   "note": "",
+   "note": "Ricursive シード$3,500万を公式で確認して追加",
    "published": "2025-12-03",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "Will AWS Buy Google’s TPUs, Remembering Claude The Gator, Ricursive Raises $35M | Diet TBPN",
    "url": "https://share.transistor.fm/s/24fd95a2",
    "words": [
@@ -5181,10 +5362,10 @@
    ],
    "desc": "AGENDA: 00:04 – Was GPT-5 the Biggest AI Letdown Yet? 00:17 – Is OpenAI's Real Target Anthropic's $6B Revenue? 00:22 – Why Anthropic Might Secretly Be Worried 00:28 – The Hidden Business Strategy Behind OpenAI's \"Underwhelming\" Launch 00:32 – Should Perplexity Really Try to Buy Chrome for $34.5B? 00:35 – The $3B N8N Deal: Genius Bet or Bubble FOMO? 00:38 – Why Datadog's Best Quarter Ever Still Tan",
    "id": "65e94dea28",
-   "note": "",
+   "note": "n8n B・Perplexity Chrome入札の本回確認は未了",
    "published": "2025-08-14",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir & Shopify Crush Earnings | Monday & Datadog Perform But Hit Hard by Wall St | Should Perplexity Buy Chrome for $34.5BN |",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-gpt5-sam-altmans-masterplan-or-a-gift-to-anthropic-palantir-shopify-crush-earnings-monday-datadog-perform-but-hit-hard-by-wall-st-should-perplexity-buy-chrome-for-345bn",
    "words": [
@@ -5356,10 +5537,10 @@
    ],
    "desc": "AGENDA: 04:30 Groq Acquired by NVIDIA for $20BN: The Breakdown 17:13 Meta's $2BN Acquisition of Manus: Did They Sell Too Early 36:04 OpenAI's Stock-Based Compensation Strategy 47:42 Will AI Replace Venture Capitalists 56:13 Navan Trading at 4x ARR: Who is Good Enough to Go Public? 01:09:46 The Rise of Invisible Unemployment 01:14:21 The Future of Work and Education in an AI-Driven World",
    "id": "68ad3e77df",
-   "note": "",
+   "note": "すでにある(Groq/Manus は11/21に追加済み)",
    "published": "2026-01-08",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Groq's $20BN NVIDIA Acquisition | Manus Acquired by Meta for $2BN | Why Sam Altman Does Not Care About Dilution | Navan Trading at 4x ARR & Why Going Public Does Not Make Sense Anymore | The Rise of Invisible Unemployment and Labour Markets in 2026",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-groqs-20bn-nvidia-acquisition-manus-acquired-by-meta-for-2bn-why-sam-altman-does-not-care-about-dilution-navan-trading-at-4x-arr-why-going-public-does-not-make-sense-anymore-the-rise-of-invisible-unemployment-and-labour-markets-in-2026",
    "words": [
@@ -5376,10 +5557,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "68e2ccc6cc",
-   "note": "",
+   "note": "AI企業の動きではない(NovartisのExcellergy買収。3/27確認済みだがAI外)",
    "published": "2026-03-27",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Novartis Buys Excellergy for $2B, Anthropic Vs. Pentagon, The Mansion Section | Diet TBPN",
    "url": "https://share.transistor.fm/s/bebdd4a0",
    "words": [
@@ -5429,10 +5610,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) What happened at Davos 2) OpenAI’s planned $50 billion funding round 3) Does the money set expectations too high for OpenAI? 4) Will OpenAI ever turn a profit? 5)) How many funding rounds does OpenAI have left? 6) Does OpenAI’s shrinking lead bode poorly for its inevitable IPO 7) OpenAI introduces ads t",
    "id": "6961902d22",
-   "note": "",
+   "note": "OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない",
    "published": "2026-01-23",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "unverified",
    "title": "OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI Wearable Pin",
    "url": "",
    "words": [
@@ -5532,10 +5713,10 @@
    ],
    "desc": "(01:38) - TML Inkling (11:31) - 𝕏 Timeline Reactions (15:15) - California Forever? (17:27) - TSMC Capex (18:32) - Everett Randle is a general partner at Benchmark, where he invests in AI, enterprise software, and frontier technology companies. Before joining Benchmark, he was a partner at Kleiner Perkins and previously invested at Founders Fund, BOND, and Vista Equity Partners, backing companies i",
    "id": "6b0e160ed3",
-   "note": "",
+   "note": "具体的な移籍・出資・買収ではない(ゲスト紹介・議論の話題)",
    "published": "2026-07-16",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "TML Inkling, California Forever?, TSMC Capex | David Baszucki, Everett Randle, Eric Glyman, Jordan Black",
    "url": "https://share.transistor.fm/s/39bf1d0a",
    "words": [
@@ -5599,10 +5780,10 @@
    ],
    "desc": "Shiv Rao is the CEO and Co-Founder of Abridge, a leader in generative AI for healthcare. The company reached a $5.3 billion valuation following a $300 million funding round with investors including Jensen Huang, Henry Kravis, USV, Bessemer Venture Partners and Elad Gill. A practicing cardiologist, Shiv has scaled the company to 450 employees and partnered with major health systems like Emory and Y",
    "id": "6d638183c8",
-   "note": "",
+   "note": "Abridge調達の日付・額の報道が未確認",
    "published": "2026-05-16",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Lessons from Jensen Huang on \"Founder Mode\" | How to Know if OpenAI or Anthropic Will Kill your Company | How USV Liking Music Made Them $1BN on an Investment | The Five Year Desert to Product Market Fit & a $5.3BN Valuation with Shiv Rao @ Abridge",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-lessons-from-jensen-huang-on-founder-mode-how-to-know-if-openai-or-anthropic-will-kill-your-company-how-usv-liking-music-made-them-1bn-on-an-investment-the-five-year-desert-to-product-market-fit-a-53bn-valuation-with-shiv-rao-abridge",
    "words": [
@@ -5776,10 +5957,10 @@
    ],
    "desc": "(0:00) Jensen Huang joins the show! (0:26) Acquiring Groq and the inference explosion (8:53) Decision making at the world's most valuable company (10:47) Physical AI's $50T market, OpenClaw's future, the new operating system for modern AI computing (16:38) AI's PR crisis, refuting doomer narratives, Anthropic's comms mistakes (20:48) Revenue capacity, token allocation for employees, Karpathy's aut",
    "id": "7058e24c28",
-   "note": "",
+   "note": "動きではない(雑談・年間まとめ・インタビュー)",
    "published": "2026-03-19",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "Jensen Huang LIVE: Nvidia's Future, Physical AI, Rise of the Agent, Inference Explosion, AI PR Crisis",
    "url": "https://allinchamathjason.libsyn.com/jensen-huang-live-nvidias-future-physical-ai-rise-of-the-agent-inference-explosion-ai-pr-crisis",
    "words": [
@@ -5809,10 +5990,10 @@
    ],
    "desc": "Andrew Feldman is Co-Founder & CEO of Cerebras, building the world's fastest AI inference and training. Cerebras recently closed a $1.1BN Series G round at an $8.1 billion valuation, backed by top names including Fidelity, Atreides, Tiger Global, Valor Equity and 1789 Capital. Under his leadership, they've leapfrogged GPU limits in inference, operate at trillions of tokens per month, and are filin",
    "id": "70c97b3549",
-   "note": "",
+   "note": "Cerebras Series G を公式リリースで確認し inbox/money に追加",
    "published": "2025-10-06",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Cerebras CEO on Why Raise $1BN and Delay the IPO | NVIDIA Showing Signs They Are Worried About Growth | Concentration of Value in Mag7: Will the AI Train Come to a Halt | Can the US Supply the Energy for AI with Andrew Feldman",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-cerebras-ceo-on-why-raise-1bn-and-delay-the-ipo-nvidia-showing-signs-they-are-worried-about-growth-concentration-of-value-in-mag7-will-the-ai-train-come-to-a-halt-can-the-us-supply-the-energy-for-ai-with-andrew-feldman",
    "words": [
@@ -5850,10 +6031,10 @@
    ],
    "desc": "Anish Acharya is a General Partner at Andreessen Horowitz (a16z), where he leads consumer and fintech investing at Series A. He serves on the boards of standout portfolio companies including Deel, Mosaic, Clutch, Titan, and HappyRobot and has led early bets in companies like Runway and Carbonated. Before a16z, he founded and exited two startups—Snowball (acquired by Credit Karma) and SocialDeck (a",
    "id": "71560fa8ec",
-   "note": "",
+   "note": "動きではない(ゲスト紹介・議論)",
    "published": "2026-02-09",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Is SaaS Dead in a World of AI | Do Margins Matter Anymore | Is Triple, Triple, Double, Double Dead Today? | Who Wins the Dev Market: Cursor or Claude Code | Why We Are Not in an AI Bubble with Anish Acharya @ a16z",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-is-saas-dead-in-a-world-of-ai-do-margins-matter-anymore-is-triple-triple-double-double-dead-today-who-wins-the-dev-market-cursor-or-claude-code-why-we-are-not-in-an-ai-bubble-with-anish-acharya-a16z",
    "words": [
@@ -5901,10 +6082,10 @@
    ],
    "desc": "Brendan Foody is the Founder and CEO @ Mercor, one of the leading data providers to the largest labs on the planet including OpenAI. In the last two years, Brendan has scaled the company to $1.5BN in ARR and a valuation of $10BN. AGENDA: True or False: Mercor lost Meta and OpenAI as a customer with the hack? Mercor has been poaching competitor talent, paying them millions? Mercor revenue is not re",
    "id": "725519a42c",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-06-01",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Mercor CEO on Why Application Layer Companies Have No Defensibility, The Model is the Product | Token Spend Will Exceed Headcount Spend in 5 Years | The True Cost of Hiring AI Researchers in the Valley Today with Brendan Foody",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-mercor-ceo-on-why-application-layer-companies-have-no-defensibility-the-model-is-the-product-token-spend-will-exceed-headcount-spend-in-5-years-the-true-cost-of-hiring-ai-researchers-in-the-valley-today-with-brendan-foody",
    "words": [
@@ -6010,10 +6191,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "741602705c",
-   "note": "",
+   "note": "Capital One→Brex買収を追加(公式発表)",
    "published": "2026-01-22",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "Capital One Acquires Brex for $5B, Davos’s $500M business, Apple’s Siri rebuild | Diet TBPN",
    "url": "https://share.transistor.fm/s/80cb668a",
    "words": [
@@ -6027,10 +6208,10 @@
    ],
    "desc": "(01:05) - SpaceX Rips (08:00) - Andrew Lee, co-founder of Firebase (acquired by Google in 2014), discusses his latest venture, Tasklet, an AI agent platform that integrates with various work tools to automate workflows. He highlights Tasklet's rapid growth, achieving a $7 million run rate, and its ability to dynamically generate integrations using AI, enabling connections to both public and intern",
    "id": "741f340bb5",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-06-16",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "YC Demo Day Lightning Round, New Snap AR Glasses, SpaceX Rips | Garry Tan, Andrew Lee, Stamatios Floratos, Hugo Frisk, Efraín Torres, Russell Smith, Payton Case, Akshay Trikha, Diana Hu, Harj Taggar, Connor Hayes, Luke Burgis, Anda Gansca",
    "url": "https://share.transistor.fm/s/233fa238",
    "words": [
@@ -6084,10 +6265,10 @@
    ],
    "desc": "AGENDA: 04:20 Thrive and OpenAI Partnership 07:14 Databricks Raising $5BN at $134BN Valuation: Cheap or Not? 17:39 Eventbrite Acquired by Bending Spoons for $500M 21:39 Pagerduty's $1BN Market Cap, Just 2x Revenue 26:59 The TAM Trap: Why SaaS Is Like Japan 37:42 Lessons from Companies Hitting $100M ARR 44:57 The Future of Labour Markets is F****** 52:10 The Importance of Compounding in Investments",
    "id": "7564f911fe",
-   "note": "",
+   "note": "Databricks Series L・Eventbrite買収を追加(Thrive提携はすでにある)",
    "published": "2025-12-04",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Thrive & OpenAI Partnership | Eventbrite Acquired for $500M | Databricks Raising $5BN at $134BN Valuation: Cheap or Not? | Why SaaS is Like Japan and The TAM Trap in Software",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-thrive-openai-partnership-eventbrite-acquired-for-500m-databricks-raising-5bn-at-134bn-valuation-cheap-or-not-why-saas-is-like-japan-and-the-tam-trap-in-software",
    "words": [
@@ -6103,14 +6284,32 @@
    ],
    "desc": "(04:11) - Apple Unveils iPhone 17 Lineup (40:36) - OpenAI & Oracle Strike $300B Cloud Pact (52:44) - Timeline Reactions (01:12:51) - Josh Machiz, recently appointed as Chief Marketing Officer at Lightspeed Venture Partners, brings a wealth of experience from his previous roles as Partner at Redpoint Ventures and Chief Digital Officer at Nasdaq. In his conversation, he discusses his excitement abou",
    "id": "757b50f95d",
-   "note": "",
+   "note": "OpenAI–Oracle $300B契約は相関図・inboxにすでにある",
    "published": "2025-09-11",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Apple Unveils iPhone 17 Lineup, OpenAI & Oracle's $300B Cloud Pact | Nico Rosberg, Josh Machiz, Nir Zicherman, Amjad Masad, Alex Mashrabov, Stefan Cohen, Rohan Kodialam, Timothy Luchini, Marc Boroditsky, Michael Tannenbaum",
    "url": "https://share.transistor.fm/s/86553f57",
    "words": [
     "appointed"
+   ]
+  },
+  "75c380bb03": {
+   "companies": [
+    "NVIDIA",
+    "TSMC"
+   ],
+   "desc": "収録日：11月24日 14:00 ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26dqisol&redirect=https://pivotmedia.co.jp/movie/15328 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?pat",
+   "id": "75c380bb03",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-25",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【AI相場は半導体の実需を見よ】NVIDIA騒動でもハードの需要は揺るがない／フアンCEOのフレンドリーさと脇の甘さ／シンガポールウォッシングの実態／台湾企業“毎月10日“に見る市場動向",
+   "url": "https://www.youtube.com/watch?v=yqZlxgsqL-A",
+   "words": [
+    "入社"
    ]
   },
   "75d55c0284": {
@@ -6136,10 +6335,10 @@
    ],
    "desc": "Mati Staniszewski is the Co-Founder and CEO of ElevenLabs, the world's leading AI voice platform. Since launching in 2022, ElevenLabs has raised over $350M, most recently at a $3.3BN valuation, making it one of Europe's fastest AI unicorns. The company counts Andreessen Horowitz, Nat Friedman, Daniel Gross, and Sequoia Capital among its backers. Today, Mati announces that the company has hit a sta",
    "id": "75dcd424c3",
-   "note": "",
+   "note": "ElevenLabsの調達はすでに inbox にある",
    "published": "2025-09-08",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: ElevenLabs Hits $200M ARR: The Untold Story of Europe's Fastest Growing AI Startup | The Real Cost of AI from Talent to Data Centres | How US VCs are in a Different League to Europeans | The Future of Foundation Models with Mati Staniszewski",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-elevenlabs-hits-200m-arr-the-untold-story-of-europes-fastest-growing-ai-startup-the-real-cost-of-ai-from-talent-to-data-centres-how-us-vcs-are-in-a-different-league-to-europeans-the-future-of-foundation-models-with-mati-staniszewski",
    "words": [
@@ -6154,10 +6353,10 @@
    ],
    "desc": "Today, let’s talk about the looming AI monetization cliff, and whether some of the biggest companies in space can become real, profitable businesses before they careen right off it. My guest today is Hayden Field, who’s our senior AI reporter here at The Verge. She’s been keeping close tabs on both Anthropic and OpenAI, and how these two companies, both slate to go public this year, tell us a whol",
    "id": "75e3994208",
-   "note": "",
+   "note": "動きではない(インタビュー・解説・複数話題のまとめ。新しい移籍・出資・買収の手がかりなし)",
    "published": "2026-04-09",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "The AI industry's existential race for profits",
    "url": "",
    "words": [
@@ -6267,10 +6466,10 @@
    ],
    "desc": "(0:00) Bestie intros: Brad Gerstner fills in for Friedberg! (2:58) OpenAI vs Anthropic IPOs: Why it matters who goes first, what they learned from the SpaceX IPO, the unlimited TAM of intelligence (27:39) The open source decision, Meta's new model, Zuck's price war, AI duopoly (54:29) CCP considering putting export controls on Chinese models, is open source ending in China? (1:03:09) Trump Account",
    "id": "782a2af5db",
-   "note": "",
+   "note": "具体的な移籍・出資・買収ではない(ゲスト紹介・議論の話題)",
    "published": "2026-07-11",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "More Trillion Dollar IPOs, Anthropic $3T, Zuck's Price War, China Ends Open Source?, Trump Accounts",
    "url": "https://allinchamathjason.libsyn.com/more-trillion-dollar-ipos-anthropic-3t-zucks-price-war-china-ends-open-source-trump-accounts",
    "words": [
@@ -6391,10 +6590,10 @@
    ],
    "desc": "AGENDA: 04:00 Anthropic Files S-1 Ahead of $2TRN IPO 14:50 Microsoft Offers Buyouts to 60,000 Employees 20:45 Zuckerberg Taps Equity Markets for $95 Billion AI Spending Spree 23:00 DeepSeek Raises $15 Billion as Chinese AI Faces US Backlash 34:45 OpenAI and Wiz Uncover Decade-Old Security Flaws 37:05 Instinct's Rumoured $30 Billion Valuation Divides the Panel 45:30 Invest Committee: Put 20% of the",
    "id": "7a28621898",
-   "note": "",
+   "note": "Instinct 0B調達は噂段階。確認できず",
    "published": "2026-10-29",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 Billion Fundraise | Microsoft Laysoff 27,000 While Meta Taps Equity Markets for $95 Billion Capex Spending Spree",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropic-files-s1-ahead-of-2trn-ipo-instincts-rumoured-30-billion-fundraise-microsoft-laysoff-27000-while-meta-taps-equity-markets-for-95-billion-capex-spending-spree",
    "words": [
@@ -6849,10 +7048,10 @@
    ],
    "desc": "(0:00) Jensen Huang joins The Besties! (1:39) Thoughts on Dario's blog, Frontier Labs calling to slow down AI, and Doomer psychology (9:58) Sensible AI regulation and RSI (16:05) Hugging Face acquisition, future of Open Source, and the race with China (22:58) President Trump calls in live to discuss the Doomer Hoax (31:29) The AI boom and Nvidia's capital allocation strategy (40:21) Nvidia's Open ",
    "id": "8646a44a4a",
-   "note": "",
+   "note": "すでにある(NVIDIAのHugging Face買収は inbox 済み)",
    "published": "2026-09-14",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "Jensen Huang: The Doomer Hoax, Superintelligence Is Here, and The Future of AI (ft. President Trump)",
    "url": "https://allinchamathjason.libsyn.com/jensen-huang-the-doomer-hoax-superintelligence-is-here-and-the-future-of-ai-ft-president-trump",
    "words": [
@@ -6869,10 +7068,10 @@
    ],
    "desc": "Agenda: 00:00 – Databricks hits $100B: Bubble or just the beginning? 03:15 – Is Databricks actually undervalued at 25x revenue? 07:40 – Are we on the verge of the biggest IPO wave ever? 11:30 – Can Andreessen's Databricks bet return $30B+? 18:10 – Who really gets rich when mega-unicorns IPO? 19:30 – Is the return of Chamath's SPACs the ultimate bubble signal? 28:00 – Should OpenAI staff be cashing",
    "id": "8662d3c6e7",
-   "note": "",
+   "note": "Databricks Series K(公式)を足した",
    "published": "2025-08-21",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Databricks at $100BN | Chamath's SPAC Revival: Peak Mania? | OpenAI Staff Cash Out Billions & Sam Altman Will Spend Trillions | CoreWeave's $11B Debt Bet & Nubank's $2.5B Profit Shocker",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-databricks-at-100bn-chamaths-spac-revival-peak-mania-openai-staff-cash-out-billions-sam-altman-will-spend-trillions-coreweaves-11b-debt-bet-nubanks-25b-profit-shocker",
    "words": [
@@ -7087,10 +7286,10 @@
    ],
    "desc": "(00:25) - 2025 in Review (17:34) - TikTok's $50B Profit (22:34) - 𝕏 Timeline Reactions (24:27) - Michael Truell & Merrill Lutsky, co-founder and CEO of Anysphere, leads the company behind Cursor, an AI-powered code editor that has rapidly gained prominence in the software development industry. In the conversation, Truell discusses the integration of Graphite and Cursor, emphasizing their shared vi",
    "id": "8a04cd9c02",
-   "note": "",
+   "note": "Cursor→Graphite買収(公式ブログ+報道)",
    "published": "2025-12-19",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "2025 in Review, Cursor Acquires Graphite, TikTok's $50B Profit | Michael Truell & Merrill Lutsky, Pranav Myana, Anna Goldie, Edward Mehr",
    "url": "https://share.transistor.fm/s/b019ebca",
    "words": [
@@ -7117,6 +7316,26 @@
     "raised"
    ]
   },
+  "8af6d1df23": {
+   "companies": [
+    "Altman",
+    "Microsoft",
+    "Stripe",
+    "Zuckerberg"
+   ],
+   "desc": "Sign up for TBPN’s daily newsletter at TBPN.com Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zucke",
+   "id": "8af6d1df23",
+   "newnames": [],
+   "note": "Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す",
+   "published": "2026-11-25",
+   "source": "TBPN",
+   "status": "unverified",
+   "title": "Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Code Red | Diet TBPN",
+   "url": "https://www.youtube.com/watch?v=ix7nHk-ACjk",
+   "words": [
+    "valuation"
+   ]
+  },
   "8b0e657827": {
    "companies": [
     "Musk",
@@ -7126,10 +7345,10 @@
    ],
    "desc": "(00:26) - OpenAI Product Roadmap (35:47) - OpenAI to Pay Oracle $30B Per Year (39:41) - Stargate Hits Early Struggles (46:53) - Musk Allies to Raise $12B for xAI (56:23) - Intern Cam Live from Tesla Diner (01:05:50) - Anatoly Yakovenko, co-founder and CEO of Solana Labs, discusses the inception and evolution of Solana, emphasizing its design for high-performance and scalability to support global f",
    "id": "8b0e657827",
-   "note": "",
+   "note": "Musk側近のxAI 20億調達は説明文の1行のみで、日付・出資者が確かめられず",
    "published": "2025-07-22",
    "source": "TBPN",
-   "status": "todo",
+   "status": "unverified",
    "title": "OpenAI's New CEO of Applications Shares Optimistic Memo, Stargate Hits Early Struggles, P&G Pays Unilever $10M in Spying Case | Anatoly Yakovenko, Aaron Levie, Neil Parikh & Daniel Cahn, Jan Sramek, Nathaniel Manning, Chris Andrew",
    "url": "https://share.transistor.fm/s/38b06681",
    "words": [
@@ -7162,10 +7381,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "8b6bf2bb5e",
-   "note": "",
+   "note": "DeepSeekは既にinbox。Apple-Intelは未確認",
    "published": "2026-05-08",
    "source": "TBPN",
-   "status": "todo",
+   "status": "unverified",
    "title": "Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuation | Diet TBPN",
    "url": "https://share.transistor.fm/s/db989c6c",
    "words": [
@@ -7211,10 +7430,10 @@
    ],
    "desc": "(0:00) Bestie intros! (1:53) EA acquired for $55B in biggest LBO ever, why PE is in trouble (17:42) IPO market, SPAC 2.0 (27:41) The AI rollup opportunity (36:01) Sacks joins the show! (38:27) OpenAI and Meta launch short-form video apps: \"AI Slop\" or the future of content? (45:04) Open source AI: DeepSeek's new model, pressure on US AI industry (1:05:11) State AI regulation frenzy: States' rights",
    "id": "8bdeae0788",
-   "note": "",
+   "note": "EAの買収はAI・半導体の相関図と無関係。他は複数話題のまとめ回",
    "published": "2025-10-03",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "Biggest LBO Ever, SPAC 2.0, Open Source AI Models, State AI Regulation Frenzy",
    "url": "https://allinchamathjason.libsyn.com/biggest-lbo-ever-spac-20-open-source-ai-models-state-ai-regulation-frenzy",
    "words": [
@@ -7338,10 +7557,10 @@
    ],
    "desc": "AGENDA: 04:20 Billion-Dollar Bets or Nothing: Why VCs Are Rejecting Fast-Growing Startups 13:20 CoreWeave Sell-Off Sparks Fears of Cracks in AI Boom 18:50 Anthropic's IPO Valuation Could Fall From $2 TRN to $1.5 TRN 32:10 Modal Raises $750M at a $15.75B Valuation as Inference Booms 35:50 Town at $1B, Anduril at $90B: Have Startup Valuations Lost Touch? 42:15 Berkshire Hathaway Doubles Down on Bend",
    "id": "8d890df438",
-   "note": "",
+   "note": "Modal・DoorDash/Instacartを足した",
    "published": "2026-10-22",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Trillion or Bust: The New VC Game | Coreweave Sell-Off Creates Panic | Town at $1B, Anduril at $90B: Revenue Multiples Out of Control | General Atlantic Eyes IPO & Modal Raises $750M at $15.75B",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-trillion-or-bust-the-new-vc-game-coreweave-sell-off-creates-panic-town-at-1b-anduril-at-90b-revenue-multiples-out-of-control-general-atlantic-eyes-ipo-modal-raises-750m-at-1575b",
    "words": [
@@ -7365,6 +7584,23 @@
    "words": [
     "join",
     "joins"
+   ]
+  },
+  "8dcd2e782a": {
+   "companies": [
+    "NVIDIA"
+   ],
+   "desc": "26日12:00〜の生配信でNVIDIA フアンCEOが電撃復帰しマーケットがどう動くのか？今後の動向をWSJ日本版 編集長の西山誠慈氏、丸紅経済研究所の阿部賢介氏に伺います。 通知をONにしてお待ちください🔔 ＜ゲスト＞ 西山誠慈｜WSJ日本版 編集長 ロイター通信社で英文記者や編集者を18年間務めた後、2011年にウォール・ストリート・ジャーナルへ。経済政策報道を統括し、金融緩和などの発信を主導。2014年12月より同紙日本版の編集長を務めている。 阿部賢介｜丸紅経済研究所・上席主任研究員 専門は米国政治経済、アジアを中心とする米国外交。丸紅入社後、金属部門を経て2016年に丸紅経済研究所。16から17年米国・戦略国際問題研究所（CSIS）出向。21年から現職。合計６年間ワシントンに赴任した経験を持つ。 ＜サムネイル＞ 写真：ロイター/アフロ #NVIDIA #フアンCEO #AI株 ",
+   "id": "8dcd2e782a",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-25",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【26日(木)12:00~生配信】NVIDIAフアンCEO復帰でマーケットはどう動く／決算超えでも戻らぬ株価の正体／トランプ政権の異例介入／米中ロ首脳会談後のAI覇権争い／FRB利上げと円相場",
+   "url": "https://www.youtube.com/watch?v=-XosIIXizOY",
+   "words": [
+    "入社"
    ]
   },
   "8e0b726a3d": {
@@ -7612,6 +7848,51 @@
     "joins"
    ]
   },
+  "92985011d0": {
+   "companies": [
+    "CoreWeave",
+    "Thrive"
+   ],
+   "desc": "Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies price, finance and hedge GPU capacity—bringing the tools of commodity markets to AI infrastructure. Kush is just 23 years old and has raised funding from some of the best in the world including Andreessen Horowitz, Thrive Capital and BoxGroup. AGENDA: 05:00 Building a Viral Sports Bet",
+   "id": "92985011d0",
+   "newnames": [
+    "Bavaria"
+   ],
+   "note": "すでにある(3c576c22b3と同じOrnnの回)",
+   "published": "2026-11-21",
+   "source": "20VC",
+   "status": "checked",
+   "title": "20VC: The State of Compute: What Everyone Needs to Know | Why Neo-Clouds are Great Businesses | What Everyone Is Missing About GPU Prices? | How AI Infrastructure Investors Will Win with Kush Bavaria, Co-Founder @ Ornn",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-the-state-of-compute-what-everyone-needs-to-know-why-neo-clouds-are-great-businesses-what-everyone-is-missing-about-gpu-prices-how-ai-infrastructure-investors-will-win-with-kush-bavaria-co-founder-ornn",
+   "words": [
+    "funding",
+    "raised"
+   ]
+  },
+  "92a3572436": {
+   "companies": [
+    "Amazon",
+    "Microsoft",
+    "Stripe"
+   ],
+   "desc": "(03:47) - The Boomer Put (19:01) - Stripe @ $200b (23:45) - CrowdStrike to Buy ZScaler (28:04) - Iowa Braces For Controlled Blast (30:36) - Microsoft Declares Code Red (32:57) - 𝕏 Timeline Reactions (45:42) - Jason Buechel, CEO of Whole Foods Market and Amazon Worldwide Grocery Stores, discusses his path from a food-focused upbringing and technology career to leading Amazon’s grocery business. He ",
+   "id": "92a3572436",
+   "newnames": [
+    "Boomer",
+    "Buechel",
+    "Rapaport"
+   ],
+   "note": "CrowdStrike→Zscaler買収(SEC 8-K)を追加。Stripe@$200Bは検索で裏づけなし(2026/2は$159B)。",
+   "published": "2026-11-24",
+   "source": "TBPN",
+   "status": "done",
+   "title": "The Boomer Put, Stripe @ $200B, Microsoft Code Red | John Tesh, Jason Buechel, Brian Halligan, Owen Rapaport & John Harris",
+   "url": "https://share.transistor.fm/s/a149a9dd",
+   "words": [
+    "acquisition",
+    "buy"
+   ]
+  },
   "92a7fdafe5": {
    "companies": [
     "Google",
@@ -7638,10 +7919,10 @@
    ],
    "desc": "Matan Grinberg is the Founder and CEO @ Factory, an AI research lab, bringing autonomy to software engineering. Matan has raised over $220M for the company from the likes of Sequoia, Khosla, NEA, Evantic and 20VC. Last round valued the company at a whopping $1.5BN. AGENDA: 00:00 – Why AI Means Everyone Will Become a Builder 04:55 – Will AI Finally Break the 200-Year GDP Growth Ceiling? 06:45 – The",
    "id": "92bfb4f083",
-   "note": "",
+   "note": "Factory Series C 登録",
    "published": "2026-06-13",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Who Wins the Model War: OpenAI, Anthropic or Open-Source | Token Maxing, AI Hangovers & The Coming ROI Reckoning | Labour Displacement Fears are BS & Overblown | From Physicist to Sequoia Founder with Matan Grinberg, Founder @ Factory",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-who-wins-the-model-war-openai-anthropic-or-open-source-token-maxing-ai-hangovers-the-coming-roi-reckoning-labour-displacement-fears-are-bs-overblown-from-physicist-to-sequoia-founder-with-matan-grinberg-founder-factory",
    "words": [
@@ -7656,10 +7937,10 @@
    ],
    "desc": "AGENDA: 00:00 Coinbase Slashes AI Spend 50%—Is the AI Token Bubble Bursting? 12:55 Anthropic Warns Open Source Could Destroy the AI Business Model 18:10 Dario Escalates the AI War with China & Open-Source 22:00 Should the US Ban Chinese AI Models? 33:15 Microsoft's AI Strategy Is Breaking Down 38:00 Kalshi's $40B Valuation Signals a New Consumer Gold Rush 41:15 Has SpaceX Frozen the AI IPO Market?",
    "id": "92f26d161d",
-   "note": "",
+   "note": "動きではない(複数話題のまとめ回)",
    "published": "2026-07-02",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Dario and Anthropic Declare War on Open-Source | Coinbase Slash AI Spend by 50% | Kalshi's $40BN Valuation and Impending IPO | Bending Spoons: Smartest IPO of 2026 and the Year for SaaS Roll-Ups",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-dario-and-anthropic-declare-war-on-open-source-coinbase-slash-ai-spend-by-50-kalshis-40bn-valuation-and-impending-ipo-bending-spoons-smartest-ipo-of-2026-and-the-year-for-saas-roll-ups",
    "words": [
@@ -7697,10 +7978,10 @@
    ],
    "desc": "Musk v Altman was nominally about OpenAI's conversion to a for-profit entity, and how it went about that change. But really, the suit seems mostly to have been about Elon Musk being mad at Sam Altman — or at OpenAI, for being successful without him — and wanting him punished in some way. Verge reporter Liz Lopatto spent the last month covering the trial, in all its chaos, and joins Decoder to ask:",
    "id": "93f0aded37",
-   "note": "",
+   "note": "動きではない(インタビュー・解説・複数話題のまとめ。新しい移籍・出資・買収の手がかりなし)",
    "published": "2026-05-21",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "Musk v Altman: Much ado about nothing",
    "url": "",
    "words": [
@@ -7750,10 +8031,10 @@
    ],
    "desc": "Aravind Srinivas is the Founder and CEO of Perplexity, one of the fastest-growing AI companies in the world. Since the start of the year, Perplexity has tripled revenue to well over $500M in ARR. Aravind has raised over $1BN for the company with reported valuations reaching $20BN. AGENDA: 05:40 – \"Perplexity Changed Google More Than Any PM Ever Has\" 10:15 – Why Search Is Not the Future of AI 13:05",
    "id": "9550cb5bd9",
-   "note": "",
+   "note": "すでにある(Perplexityの調達)",
    "published": "2026-06-15",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Micron Will Be More Valuable Than Meta | How Export Controls Helped Not Hurt China | Power is the Bottleneck to AI | Why Dario Has Done a Disservice to AI with his Labour Replacement Messaging with Aravind Srinivas, Founder @ Perplexity",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-micron-will-be-more-valuable-than-meta-how-export-controls-helped-not-hurt-china-power-is-the-bottleneck-to-ai-why-dario-has-done-a-disservice-to-ai-with-his-labour-replacement-messaging-with-aravind-srinivas-founder-perplexity",
    "words": [
@@ -7768,10 +8049,10 @@
    ],
    "desc": "AGENDA: 03:55 Anthropic Security Product Wipes Billions Off Public Markets 11:17 Do Agents Turn SaaS Incumbents into Valueless Databases 22:07 Anthropic Secondary Sale Makes Hundreds Decamillionaires 23:20 Citrini Research Piece: Everything You Need To Know 26:04 Will DoorDash Be Replaced by Agents 34:22 Will \"Ghost GDP\" Soften Consumer Spending Power 42:46 Why No Public Company Has Created a Good",
    "id": "9553f37189",
-   "note": "",
+   "note": "Jack Altman→Benchmark GP(2026/2/17)を追加",
    "published": "2026-02-26",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Anthropic Wipes Billions Off Markets | Citrini Research: The Ultimate Breakdown: Agents, \"Ghost GDP\", Consumer Spend etc. | Figma Earnings Beat & Four Public Stocks to Buy | Jack Altman Joins Benchmark",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropic-wipes-billions-off-markets-citrini-research-the-ultimate-breakdown-agents-ghost-gdp-consumer-spend-etc-figma-earnings-beat-four-public-stocks-to-buy-jack-altman-joins-benchmark",
    "words": [
@@ -7921,6 +8202,24 @@
     "joins"
    ]
   },
+  "9775277bd5": {
+   "companies": [
+    "NVIDIA",
+    "ソニー"
+   ],
+   "desc": "収録日：11月26日 12:15 ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26yk6du9&redirect=https://pivotmedia.co.jp/movie/15341 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?pat",
+   "id": "9775277bd5",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-26",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【NVIDIA問題は泥沼化する トランプ暴走の代償】対中タカ派の逆襲／司法長官の問題／お友達取締役会／ラトニック親子の財テク／バンスvsルビオ／議会で超党派の追及／刑事訴追vs刑事告発／メディアの役割",
+   "url": "https://www.youtube.com/watch?v=q7T6glgNyzQ",
+   "words": [
+    "入社"
+   ]
+  },
   "97ed4a36f7": {
    "companies": [
     "Nvidia",
@@ -7948,10 +8247,10 @@
    ],
    "desc": "AGENDA: 03:48 Founder of the Year 2025 06:58 Product of the Year 10:05 Fund of the Year 20:52 Breakout Companies of 2025: Who Made the Biggest Impact? 26:57 Biggest Surprises of 2025 32:57 Predictions for 2026: Top Performing Tech Stocks of the Year 35:25 B2B Stocks to Watch 38:31 Why Salesforce Could Be the Buy of 2026 47:11 Google, Meta, Apple, NVIDIA, Microsoft: Buy One, Short One 55:38 IPO Spe",
    "id": "986fc8ec8a",
-   "note": "",
+   "note": "動きではない(雑談・年間まとめ・インタビュー)",
    "published": "2025-12-22",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC's Big Fat Quiz of the Year: Founder, Fund and Breakout Company of 2025 | Predictions for 2026: The Company to Buy, The Biggest Short | Why Salesforce Could Win 2026 and The Tailwinds NVIDIA Will Face",
    "url": "https://thetwentyminutevc.libsyn.com/20vcs-big-fat-quiz-of-the-year-founder-fund-and-breakout-company-of-2025-predictions-for-2026-the-company-to-buy-the-biggest-short-why-salesforce-could-win-2026-and-the-tailwinds-nvidia-will-face",
    "words": [
@@ -7965,10 +8264,10 @@
    ],
    "desc": "Anton Osika is the Co-Founder and CEO @ Lovable, the fastest growing company on the planet. In just 7 months, they have scaled from $0 to $120M in ARR. They have raised over $200M in funding from some of the best including Accel, Creandum and 20VC. Their latest round priced the company at a whopping $2BN. Agenda for Today: 00:00 – Is AI an Arms Race… Or Just a Talent War? 03:45 – How Does Anton Co",
    "id": "988fb750b9",
-   "note": "",
+   "note": "Lovable Series A を報道(Crunchbase等)で確認し追加。公式は未確認で報道ベース",
    "published": "2025-08-18",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Lovable CEO Anton Osika on $120M in ARR in 7 Months | The Honest Truth About Defensibility and Unit Economics for AI Startups | The State of Foundation Models: Long Grok, Short OpenAI, Why | Replit vs Lovable vs Bolt: What Happens",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-lovable-ceo-anton-osika-on-120m-in-arr-in-7-months-the-honest-truth-about-defensibility-and-unit-economics-for-ai-startups-the-state-of-foundation-models-long-grok-short-openai-why-replit-vs-lovable-vs-bolt-what-happens",
    "words": [
@@ -8093,10 +8392,10 @@
    ],
    "desc": "Demis Hassabis is the CEO of Google DeepMind. He joined Big Technology Podcast in early 2025 discuss the cutting edge of AI and where the research is heading. In this conversation, we cover the path to artificial general intelligence, how long it will take to get there, how to build world models, whether AIs can be creative, and how AIs are trying to deceive researchers. Stay tuned for the second ",
    "id": "9deb9c22c0",
-   "note": "",
+   "note": "具体的な動きではない(インタビュー回)",
    "published": "2025-12-31",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Best of Big Technology: Demis Hassabis On AGI, Deceptive AIs, Building a Virtual Cell",
    "url": "",
    "words": [
@@ -8113,10 +8412,10 @@
    ],
    "desc": "AGENDA: 00:00 Jensen Huang Declares AGI Has Arrived 04:05 Instinct and GrokBot Ignite the AI Assistant War 13:32 OpenAI's GPT Astra Redefines What AGI Means 26:00 GPT Astra and Fable 5.1 Accelerate the Model Race 30:38 OpenAI's Chief Scientist Calls for Enforced AI Safety Limits 40:50 Tesla Launches Cybercabs as Travis Kalanick Returns to Robotaxis 45:55 Index Pulls Out of Town Deal Following Inst",
    "id": "9e057bc2f4",
-   "note": "",
+   "note": "Index/Town・Anthropic/Descartesの報道を本回では確認できず",
    "published": "2026-09-10",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 Accelerate the Model Race | Tesla Launches Cybercabs | Index Pulls Out of Town & Anthropic Pulls From Descartes Acquisition",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-declares-agi-has-arrived-gpt-astra-and-fable-51-accelerate-the-model-race-tesla-launches-cybercabs-index-pulls-out-of-town-anthropic-pulls-from-descartes-acquisition",
    "words": [
@@ -8245,10 +8544,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Can Zuck and Elon buy their way into the AI race? 2) Will scaling laws turn AI progress over to the biggest tech 3) Grok's new AI avatars - Rudy and Ani 4) Grok's Ani AI bot gets steamy quickly 5) Why AI companies are counting on companion/love bots 6) The backlash to Aqui-Hire-Sitions after Windsurf, S",
    "id": "a00012be4b",
-   "note": "",
+   "note": "動きではない(週次の雑談回。具体的な移籍・出資の名前なし)",
    "published": "2025-07-18",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Grok's AI Lovebot, Aqui-Hire-Sition Backlash, OpenAI's ChatGPT Agent Debuts",
    "url": "",
    "words": [
@@ -8345,10 +8644,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "a14baa4dbd",
-   "note": "",
+   "note": "OpenAIのTorch買収はすでに相関図(acq.js)にある",
    "published": "2026-01-13",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Siri needs an App, OpenAI Acquires health startup Torch, Claude Cowork reactions | Diet TBPN",
    "url": "https://share.transistor.fm/s/07f644c1",
    "words": [
@@ -8394,10 +8693,10 @@
    ],
    "desc": "This is Casey Newton, founder and editor of the Platformer newsletter and cohost of the Hard Fork podcast. I’ll be guest hosting the next few episodes of Decoder while Nilay is out on parental leave. For the next three weeks, I’ll be talking to leaders in the productivity space about what they’re building, and how they can help us get things done. My guest today: Michael Truell, the CEO of Anysphe",
    "id": "a230be86c7",
-   "note": "",
+   "note": "対談の紹介のみで具体的な動きの記述なし",
    "published": "2025-08-04",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "Why tech is racing to adopt AI coding",
    "url": "",
    "words": [
@@ -8413,10 +8712,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "a24d2182b6",
-   "note": "",
+   "note": "OpenAI→TBPN買収はすでに inbox にある(再確認:4/2公式・CNBC一致)",
    "published": "2026-04-02",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Open AI Acquires TBPN, Artemis II, The AI-Built $1.8B Company | Diet TBPN",
    "url": "https://share.transistor.fm/s/b1ccc167",
    "words": [
@@ -8592,10 +8891,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "a45cf03af3",
-   "note": "",
+   "note": "Alphabet $80B調達(同日の別手がかりとして確認)",
    "published": "2026-06-02",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "Google Raises $80B, Confidential IPO 101, OpenAI Expands Codex | Diet TBPN",
    "url": "https://share.transistor.fm/s/ae0a0300",
    "words": [
@@ -8713,6 +9012,25 @@
     "joins"
    ]
   },
+  "a5926a7cdf": {
+   "companies": [
+    "Anthropic",
+    "Jensen",
+    "Nvidia"
+   ],
+   "desc": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Matt Murphy is a Partner at Menlo Ventures and one of the leading enterprise and AI investors of the last two decades, with investments including Anthropic, Carta, Benchling, Harness, OpenRouter, Skild AI and more. -------------------",
+   "id": "a5926a7cdf",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-26",
+   "source": "20VC with Harry Stebbings",
+   "status": "todo",
+   "title": "Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & Mailchimp Acquisitions",
+   "url": "https://www.youtube.com/watch?v=UGSSg8vv8vg",
+   "words": [
+    "valuation"
+   ]
+  },
   "a5b030b1e6": {
    "companies": [
     "Amazon",
@@ -8805,10 +9123,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Google's Gemini may power Siri 2) Google gets to keep Chrome and Android 3) Google can keep paying Apple for distribution 4) Is generative AI enough rationale to allow the market to decide Google's fate? 5) Google's Nano Banana image creator goes viral 6) Google's stock is up 47% in the past year and st",
    "id": "a697f5e8ba",
-   "note": "",
+   "note": "動きではない(Google/Siriの雑談回)",
    "published": "2025-09-05",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Google’s Best Week Ever, AI’s Rising Costs, Putin and Xi’s Immortality Quest",
    "url": "",
    "words": [
@@ -8900,10 +9218,10 @@
    ],
    "desc": "(0:00) Bestie intros: Travis Kalanick joins the show! (0:42) Mamdani taxes the rich: new pied-à-terre tax coming to NYC (11:23) OpenAI's identity crisis: Leaked memo, enterprise pivot, Anhropic valuation flip (27:28) Big Tech's compute dominance: How will this impact frontier labs? (33:53) Allbirds stock up over 400% on AI pivot, and what's behind the datacenter disaster? (54:37) The Price is Wron",
    "id": "a7f2020111",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-04-17",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "OpenAI's Identity Crisis, Datacenter Wars, Market Up on Iran News, Mamdani's First Tax, Swalwell Out",
    "url": "https://allinchamathjason.libsyn.com/openais-identity-crisis-datacenter-wars-market-up-on-iran-news-mamdanis-first-tax-swalwell-out",
    "words": [
@@ -8976,10 +9294,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Why the AI industry needs to get to AGI to make the investments pay off 2) The diverging tracks between AI model improvement and investing in scaling 3) Why the LLM craze may delay the path to AGI 4) So what is all this compute for? 5) OpenAI's $1 trillion infrastructure investment 6) The increasing pre",
    "id": "a9ce88d118",
-   "note": "",
+   "note": "具体的な動きではない(議論回)",
    "published": "2025-10-10",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "AGI or Bust, OpenAI’s $1 Trillion Gamble, Apple’s Next CEO?",
    "url": "",
    "words": [
@@ -9153,6 +9471,24 @@
     "buy"
    ]
   },
+  "ad8a39e5e5": {
+   "companies": [
+    "Jensen",
+    "apple"
+   ],
+   "desc": "Sign up for TBPN’s daily newsletter at TBPN.com Follow TBPN: https://TBPN.com https://x.com/tbpn https://open.spotify.com/show/2L6WMqY3GUPCGBD0dX6p00?si=674252d53acf4231 https://podcasts.apple.com/us/podcast/technology-brothers/id1772360235 https://www.youtube.com/@TBPNLive",
+   "id": "ad8a39e5e5",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-24",
+   "source": "TBPN",
+   "status": "todo",
+   "title": "Has Jensen's Leather Jacket Resigned?",
+   "url": "https://www.youtube.com/watch?v=8zA7C3cqISw",
+   "words": [
+    "resigned"
+   ]
+  },
   "adc9271824": {
    "companies": [
     "Google",
@@ -9162,10 +9498,10 @@
    ],
    "desc": "AGENDA: 05:00 Canva's Growth Gets Slashed as AI Costs Explode 20:00 The Great Software Reset: Why 2026 Will Punish AI Hesitancy 29:00 Canva's Valuation Reality Check—and the LP Liquidity Trap 35:00 Google's AI Brain Drain: Jeff Dean Leaves, Demis Steps Back 43:00 Why Google Can't Afford to Cure Alzheimer's 50:00 The Data-Centre Revolt: Can AI Survive the Political Backlash? 55:00 Elon Musk's $55BN",
    "id": "adc9271824",
-   "note": "",
+   "note": "Jeff Dean退社は同日分で入れた",
    "published": "2026-08-13",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Canva Slashes Growth: How Much is it Really Worth | Demis Hassabis and Jeff Dean: Talent Exodus at Google | Revolut's $50BN CEO Pay Package | Elon Musk's $55BN Terrafab",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-canva-slashes-growth-how-much-is-it-really-worth-demis-hassabis-and-jeff-dean-talent-exodus-at-google-revoluts-50bn-ceo-pay-package-elon-musks-55bn-terrafab",
    "words": [
@@ -9182,10 +9518,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Mythos is back 2) OpenAI releases GPT-5.6 to a small group 3) Should the government pick winners? 4) Is this a blessing to open source AI? 5) Is the gating of frontier models bad for these companies businesses? 6) Frontier lab customers are finding cheaper ways to do business 7) There's a bunch of overb",
    "id": "adda710a53",
-   "note": "",
+   "note": "動きではない",
    "published": "2026-06-27",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic’s Mythos is Back, OpenAI Releases GPT 5.6, Apple’s Price Increases",
    "url": "",
    "words": [
@@ -9216,10 +9552,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We're also joined by Steven Adler, ex-OpenAI safety researcher and author of Clear-Eyed AI on Substack. We cover: 1) The Viral \"Something Big Is Happening\" essay 2) What the essay got wrong about recursive self-improving AI 3) Where the essay was right about the pace of change 4) Are we ready for the repercussions o",
    "id": "aea0186725",
-   "note": "",
+   "note": "Anthropic $300億 Series G(2026/2/12)は2026-11-23-backlogなどですでにある",
    "published": "2026-02-13",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Is Something Big Happening?, AI Safety Apocalypse, Anthropic Raises $30 Billion",
    "url": "",
    "words": [
@@ -9478,10 +9814,10 @@
    ],
    "desc": "らんぶるさんをゲストに迎えて、DHH, エージェント、Meta Muse, Dots, Grok Bot, Jev などについて話しました。 スポンサー: アーキテクチャ Conference 2026 Show Notes ｺｯｶﾗSaaS Daring Fireball Akamai shares jump more than 20% on $11.6B Anthropic computing deal Rails World 2026 Opening Keynote - DHH Lex Fridman Podcast #501: DHH When AI writes almost all code, what happens to software engineering? HEY Pixel 11 finally makes voice typing understand how ",
    "id": "b4315b7ca2",
-   "note": "",
+   "note": "動きではない(ポッドキャストの話題一覧)",
    "published": "2026-10-05",
    "source": "Rebuild",
-   "status": "todo",
+   "status": "checked",
    "title": "433: That Meeting Was So Jev (らんぶる)",
    "url": "https://rebuild.fm/433/",
    "words": [
@@ -9577,10 +9913,10 @@
    ],
    "desc": "(0:00) Disgraziad Corner: The most disgraceful things of the week! (3:10) Elon on X's new algorithm, why there has been so much Sydney Sweeney content lately (11:35) Creating Grokipedia: Wikipedia's failures, the future of information on the internet, confirmation bias (24:52) Three years of X: Looking back on the Twitter acquisition and how it changed free speech on the internet (42:49) Tesla vot",
    "id": "b68e5ae005",
-   "note": "",
+   "note": "動きではない(マスク氏の対談)",
    "published": "2025-10-31",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "Elon Musk: OpenAI Betrayal, His Future at Tesla, and the Next Big Thing - Grokipedia",
    "url": "https://allinchamathjason.libsyn.com/elon-musk-3-years-of-x-openai-lawsuit-inside-twitter-hq-grokipedia-the-future-of-everything",
    "words": [
@@ -9662,10 +9998,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (02:40) - How Davos Makes Half a Billion in Revenue (10:42) - 𝕏 Timeline Reactions (31:18) - Private-Credit Investors Cash Out (34:20) - 𝕏 Timeline Reactions (45:08) - Apple to Rebuild Siri (59:51) - Keller Rinaudo Cliffton, CEO and co-founder of Zipline, announced the company's recent $600 million funding round, elevating its valuation to $7.6 billi",
    "id": "b8d6da5790",
-   "note": "",
+   "note": "Zipline・Brexはすでに inbox にある",
    "published": "2026-01-22",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Davos Prints Cash, Private Credit Exits, Capital One Acquires Brex | Cathie Wood, Keller Cliffton, Jake Cooper, Joe Weisenthal, Coldhealing, Pedro Franceschi, Delian Asparouhov",
    "url": "https://share.transistor.fm/s/cdae8a66",
    "words": [
@@ -9867,10 +10203,10 @@
    ],
    "desc": "(00:11) - Eli Lilly Hits $1T Valuation (11:24) - Adobe to Buy Semrush for $1.9B (15:27) - Guide to the AI Barnyard (44:13) - AMD Chief Challenges Nvidia Dominance (57:13) - WSJ Mansion Section (01:04:30) - Has AI Ruined the Em Dash? (01:14:36) - 𝕏 Timeline Reactions (01:52:42) - Julia Steinberg, General Manager of Books and editor at Arena Magazine, discusses the upcoming release of Arena's Issue ",
    "id": "baa39c958b",
-   "note": "",
+   "note": "Adobe–Semrush買収は site/data/acq.js にすでにある",
    "published": "2025-11-21",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Guide to the AI Barnyard, Eli Lilly Hits $1T Valuation, Has AI Ruined the Em Dash? | Julia Steinberg, Bobby Ghoshal",
    "url": "https://share.transistor.fm/s/a93fc822",
    "words": [
@@ -10054,10 +10390,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (02:08) - What China Actually Imports from the West (11:58) - Sony and TCL Form Alliance (17:08) - 𝕏 Timeline Reactions (21:19) - TikTok Deal (31:41) - Tech Giants Hit by Spying (34:36) - 𝕏 Timeline Reactions (43:02) - Google and Epic Games Settle (46:21) - Crypto Prepares for Quantum Threats (49:20) - 𝕏 Timeline Reactions (01:00:34) - Tuhin Srivasta",
    "id": "bdd646a97f",
-   "note": "",
+   "note": "具体的な動きなし(一般論)",
    "published": "2026-01-23",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "China's Acquisition Spree, TikTok's Survival Deal, Intel Slips | Tuhin Srivastava, Bryce Strauss, Max Spero, Russ d'Sa",
    "url": "https://share.transistor.fm/s/6f2a778c",
    "words": [
@@ -10082,6 +10418,28 @@
    "url": "",
    "words": [
     "joins"
+   ]
+  },
+  "be4f009f6d": {
+   "companies": [
+    "Altman",
+    "Microsoft",
+    "Stripe",
+    "Zuckerberg"
+   ],
+   "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
+   "id": "be4f009f6d",
+   "newnames": [
+    "Boomer"
+   ],
+   "note": "Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない",
+   "published": "2026-11-24",
+   "source": "TBPN",
+   "status": "unverified",
+   "title": "Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Code Red | Diet TBPN",
+   "url": "https://share.transistor.fm/s/5bbe6ac9",
+   "words": [
+    "valuation"
    ]
   },
   "beeae6bd7c": {
@@ -10119,6 +10477,25 @@
     "joins"
    ]
   },
+  "c0966e2e11": {
+   "companies": [
+    "OpenAI",
+    "a16z"
+   ],
+   "desc": "What happens when scientists are no longer limited by human attention? OpenAI’s Joy Jiao and Ashoka Rajendra join a16z’s Jay Rughani and Jorge Conde to discuss how AI and thousands of parallel agents could reshape drug discovery and development. They trace OpenAI’s life sciences work from scientific reasoning to the acquisition of Orchestra Bio, and how agents could search biological data, manage ",
+   "id": "c0966e2e11",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-23",
+   "source": "a16z",
+   "status": "todo",
+   "title": "Why OpenAI Acquired a Biotech Startup",
+   "url": "https://www.youtube.com/watch?v=RwYz8XhZiu0",
+   "words": [
+    "acquired",
+    "acquisition"
+   ]
+  },
   "c203680956": {
    "companies": [
     "OpenAI"
@@ -10145,10 +10522,10 @@
    ],
    "desc": "AGENDA: 03:47 Sequoia exits London and ends its scout program 14:46 Nvidia board opens inquiry into Jensen Huang 21:51 Nasdaq 100 sheds $2.5T in one day 24:13 Anthropic targets $1T IPO valuation at $70–$78 a share 34:16 Revolut hits $115B, Zipline triples to $21.5B, fal doubles to $16B 40:47 Fireworks AI suffers two breaches in 30 days 45:41 Dialpad buys Ada for $400M in stock 50:35 Cloudflare rev",
    "id": "c2226ea9c0",
-   "note": "",
+   "note": "Zipline・fal・Dialpad/Adaを確認し足した。Sequoia英国撤退は出資ではない。Revolutは未確認",
    "published": "2026-11-12",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Jensen Huang Investigation: What Happens Now | Sequoia Leave London, Close Scout Program and End Evergreen Fund | NASDAQ Loses $2.5TRN in 24 hours | Anthropic targets $1.4TRN IPO valuation",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-investigation-what-happens-now-sequoia-leave-london-close-scout-program-and-end-evergreen-fund-nasdaq-loses-25trn-in-24-hours-anthropic-targets-14trn-ipo-valuation",
    "words": [
@@ -10375,10 +10752,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Alex's profile of Anthropic CEO Dario Amodei + extra reporting 2) Are Anthropic's convictions earnest or marketing? 3) Where does Anthropic fit in the broader AI landscape 4) Will one AI company 'win it all' 5) Anthropic is raising at a new, $170 billion valuation 6) OpenAI hits 700 million ChatGPT user",
    "id": "c6118d78cc",
-   "note": "",
+   "note": "動きではない(Anthropic評価額は雑談回の話題。2025/08の報道ベースで日付・出資者が不明)",
    "published": "2025-08-01",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic’s Potential, AI Video Gets Crazy, Market Bubble Approaching?",
    "url": "",
    "words": [
@@ -10396,14 +10773,31 @@
    ],
    "desc": "AGENDA: 05:00 Washington Just Put Frontier AI on a Leash 06:30 Sam Altman's Wild 5% Government Stake Idea 19:00 The AI Funding Bubble: Why Founders No Longer Fear Dilution 28:00 Alex Karp's Brutal Warning: Enterprises Don't Trust Frontier AI 33:00 Meta's Shock Pivot: Has Zuck Accidentally Built the Next CoreWeave? 41:00 Nvidia's Dangerous New Game: \"Compute Now, Pay Later\" 45:00 Anthropic & DeepSe",
    "id": "c63997d43f",
-   "note": "",
+   "note": "複数話題のまとめ回。具体的な動きの特定なし",
    "published": "2026-07-09",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Sam Altman Offers Trump 5% of OpenAI: Fool or Genius? | Alex Karp Sounds the Alarm: Enterprises Fear Frontier Models & Questionable ROI of AI | The Rise of Chinese Open Source: Deepseek Building Own Chips",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-sam-altman-offers-trump-5-of-openai-fool-or-genius-alex-karp-sounds-the-alarm-enterprises-fear-frontier-models-questionable-roi-of-ai-the-rise-of-chinese-open-source-deepseek-building-own-chips",
    "words": [
     "funding"
+   ]
+  },
+  "c66fc91908": {
+   "companies": [
+    "エヌビディア"
+   ],
+   "desc": "25日12:00〜生配信でデータセンター利用の規制によりAI需要が崩壊しようとしている東南アジアで今何が起きているのか？ シンガポール在住の投資家である蛯原健氏に解説していただきました。 ＜ゲスト＞ 蛯原健｜リブライトパートナーズ 社長 1994年横浜国大卒、日本合同ファイナンス（現ジャフコ）入社。一貫してベンチャー投資に従事。2008年リブライトパートナーズ設立。10年シンガポール拠点を新設、インドや東南アジアで投資活動を展開。日本証券アナリスト協会認定アナリスト。 ＜目次＞ 00:00 フアン氏電撃復帰の裏側 02:47 東南アジアのDC建設熱狂 08:31 中国AIが狙うASEAN迂回 17:23 バイトダンスとオラクルの蜜月 24:25 米規制発動と相次ぐ契約解除 31:01 地政学で読み解く米中対立 38:01 計算資源の争奪戦と日本の勝機 45:47 エヌビディア銀行の信用リス",
+   "id": "c66fc91908",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-25",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【AIバブル崩壊は東南アジアから始まるのか？】東南アジアのAIデータセンタ建設大ブーム／中国AI計算能力の25％は東南アジア／AI規制でどう変わるか？／ビックテックはさらに強くなる／3つのシナリオ",
+   "url": "https://www.youtube.com/watch?v=mimVa3CNe4o",
+   "words": [
+    "入社"
    ]
   },
   "c72c145003": {
@@ -10416,10 +10810,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in under 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya N",
    "id": "c72c145003",
-   "note": "",
+   "note": "a16z 5Bはファンド組成(11/21のmediaに既出)",
    "published": "2026-01-09",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "AI Needs a Steve Jobs, Meta’s Nuclear Powerplants, a16z raises $15B | Diet TBPN",
    "url": "https://share.transistor.fm/s/bb9cec8d",
    "words": [
@@ -10537,10 +10931,10 @@
    ],
    "desc": "(00:36) - Windsurf's Wild Weekend (04:50) - Cognition to Acquire Windsurf (13:06) - Timeline Reactions to Windsurf Deal Collapse (26:43) - Windsurf Timeline of Events Breakdown (57:40) - Zuck's New AI Data Supercluster (01:10:53) - Space X Invests $2B into xAI (01:19:39) - Casey Neistat Joins ModRetro (01:21:10) - Timeline (01:30:01) - Jeff Huber, a seasoned technology executive and entrepreneur, ",
    "id": "ca51624a2a",
-   "note": "",
+   "note": "SpaceXのxAI出資(報道ベース)を足した",
    "published": "2025-07-14",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "Windsurf's Wild Weekend, SpaceX Invests $2B into xAI, Zuck's AI Data Supercluster | Jeff Huber, Scott Wu & Jeff Wang, Carl Pei, Garrett McCurrach",
    "url": "https://share.transistor.fm/s/f032bc92",
    "words": [
@@ -10593,10 +10987,10 @@
    ],
    "desc": "(0:00) Bestie intros! (2:41) The New Oligarchs, America's incoming politburo, and learned helplessness (14:18) SpaceX's record breaking IPO, $60B Cursor acquisition, and trillionaire reactions (33:34) Behind the scenes of Anthropic's Fable ban (1:01:18) Claude psychoanalyzes its creator, Dario Amodei (1:14:31) Iran War MOU and the market impact Apply for Summit 2026: https://allin.com/events Follo",
    "id": "cc2fe5b124",
-   "note": "",
+   "note": "SpaceX×Cursor買収・Alphabet調達を確認",
    "published": "2026-06-19",
    "source": "All-In",
-   "status": "todo",
+   "status": "done",
    "title": "World's First Trillionaire, Anthropic Fable Banned, The New Oligarchs, Iran Peace Deal",
    "url": "https://allinchamathjason.libsyn.com/worlds-first-trillionaire-anthropic-fable-banned-the-new-oligarchs-iran-peace-deal",
    "words": [
@@ -10643,10 +11037,10 @@
    ],
    "desc": "(04:18) - AGI in 2035 (21:28) - SoftBank’s OpenAI Windfall (27:42) - Buffett Goes Quiet (40:08) - 𝕏 Timeline Reactions (01:25:49) - Casey Handmer is a physicist-engineer and entrepreneur who earned a PhD in theoretical physics from California Institute of Technology (Caltech) and worked at Jet Propulsion Laboratory before founding Terraform Industries to build large-scale systems that convert sunl",
    "id": "ccbb0c732b",
-   "note": "",
+   "note": "SoftBankのNvidia全売却を money に追加(2026/12/1)",
    "published": "2025-11-11",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "AGI in 2035, SoftBank Sells Nvidia, Buffett Goes Quiet | Casey Handmer, Growing Daniel, JD Ross, Scott Shapiro, Laurence Allen",
    "url": "https://share.transistor.fm/s/103f5346",
    "words": [
@@ -10728,10 +11122,10 @@
    ],
    "desc": "(0:00) Bill Maris joins the Besties! (0:33) Four critical lessons from a career in technology (5:58) Building Google Ventures with data and machine learning (9:51) Why small VC funds beat big ones on average (14:36) OpenAI's valuation problem and the AI price war (19:09) AI's \"Atari Stage\": what comes next? (25:23) VC's broken incentives and the future of deep tech Thanks to our partners for makin",
    "id": "cd7f0da48e",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-06-09",
    "source": "All-In",
-   "status": "todo",
+   "status": "checked",
    "title": "Bill Maris: How Google Could Crush AI Competitors, Why Small Funds Win, and AI's Atari Stage",
    "url": "https://allinchamathjason.libsyn.com/bill-maris-how-google-could-crush-ai-competitors-why-small-funds-win-and-ais-atari-stage",
    "words": [
@@ -10767,10 +11161,10 @@
    ],
    "desc": "Demis Hassabis, co-founder and CEO of Google DeepMind and 2024 Nobel laureate in chemistry for AlphaFold, joins Sequoia partner Konstantine Buhler at AI Ascent 2026 for a wide-ranging conversation about the path to AGI and what comes after. He explains why he believes AGI is achievable by 2030, why drug discovery could collapse from ten years to days, and why we should think of information, not ma",
    "id": "cddb93210d",
-   "note": "",
+   "note": "動きではない(インタビュー・解説・複数話題のまとめ。新しい移籍・出資・買収の手がかりなし)",
    "published": "2026-04-30",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "Demis Hassabis on Building DeepMind, AlphaFold, and the Final Stretch to AGI",
    "url": "",
    "words": [
@@ -10842,10 +11236,10 @@
    ],
    "desc": "Benjamin Mann is a co-founder of Anthropic, an AI startup dedicated to building aligned, safety-first AI systems. Prior to Anthropic, Ben was one of the architects of GPT-3 at OpenAI. He left OpenAI driven by the mission to ensure that AI benefits humanity. In this episode, Ben opens up about the accelerating progress in AI and the urgent need to steer it responsibly. In this conversation, we disc",
    "id": "ce9a403890",
-   "note": "",
+   "note": "動きではない(Benjamin Mannのインタビュー。Anthropic共同創業の経歴は既存)",
    "published": "2025-07-20",
    "source": "Lenny's Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic co-founder on quitting OpenAI, AGI predictions, $100M talent wars, 20% unemployment, and the nightmare scenarios keeping him up at night | Ben Mann",
    "url": "https://www.lennysnewsletter.com/p/anthropic-co-founder-benjamin-mann",
    "words": [
@@ -11003,6 +11397,24 @@
     "joins"
    ]
   },
+  "d14168147c": {
+   "companies": [
+    "Jensen",
+    "Nvidia"
+   ],
+   "desc": "Dan Ives, Partner and Senior Managing Director at Yorkville Ives & Co., and Steve Sosnick, Interactive Brokers chief strategist, join 'Power Lunch' to discuss Jensen Huang's reinstatement as Nvidia CEO and its impact on the markets.",
+   "id": "d14168147c",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-23",
+   "source": "CNBC Television",
+   "status": "todo",
+   "title": "Dan Ives: Shareholder activism was the groundswell to bringing Jensen Huang back",
+   "url": "https://www.youtube.com/watch?v=DaYx5j0uAgQ",
+   "words": [
+    "joins(役職)"
+   ]
+  },
   "d1ad39cd1a": {
    "companies": [
     "Microsoft",
@@ -11046,10 +11458,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) Sam Altman says ChatGPT will start to have erotic chats with interested adults 2) Also, more sycophancy? 3) Is sycophancy the lost love language 4) Is erotic ChatGPT good for OpenAI’s business? 5) Is erotic ChatGPT a sign that AGI is actually far away? 6) OpenAI’s latest business metrics revealed 7) Goo",
    "id": "d237c3357b",
-   "note": "",
+   "note": "動きではない(雑談・年間まとめ・インタビュー)",
    "published": "2025-10-17",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Erotic ChatGPT, Zuck’s Apple Assault, AI’s Sameness Problem",
    "url": "",
    "words": [
@@ -11204,10 +11616,10 @@
    ],
    "desc": "Jacob Lauritzen serves as the CTO at Legora , the fastest growing B2B enterprise company in history; hitting $100 million in ARR in just 18 months . Legora boasts a valuation of $5.6BN and has raised a total of $866 million in funding. Legora's investors include the likes of Accel, Benchmark, and Bessemer Venture Partners , alongside strategic tech giants NVIDIA (NVentures) and Salesforce Ventures",
    "id": "d5268746a1",
-   "note": "",
+   "note": "具体的な移籍・出資・買収ではない(ゲスト紹介・議論の話題)",
    "published": "2026-06-06",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20Product: Inside Legora's Tech Stack: Why Token Maxing is Failing Enterprise Startups with Jacob Lauritzen, CTO @ Legora",
    "url": "https://thetwentyminutevc.libsyn.com/20productinside-legoras-tech-stack-why-token-maxing-is-failing-enterprise-startups-with-jacob-lauritzen-cto-legora",
    "words": [
@@ -11274,10 +11686,10 @@
    ],
    "desc": "Naveen Rao is cofounder and CEO of Unconventional AI, an AI chip startup building analog computing systems designed specifically for intelligence. Previously, Naveen led AI at Databricks and founded two successful companies: Mosaic (cloud computing) and Nervana (AI accelerators, acquired by Intel). In this episode, a16z’s Matt Bornstein sits down with Naveen at NeurIPS to discuss why 80 years of d",
    "id": "d75f130814",
-   "note": "",
+   "note": "Unconventional AI の75Mシードを money に追加(2026/12/1)",
    "published": "2025-12-08",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "done",
    "title": "The 80-Year Bet: Why Naveen Rao Is Rebuilding the Computer from Scratch",
    "url": "https://a16z.simplecast.com/episodes/the-80-year-bet-why-naveen-rao-is-rebuilding-the-computer-from-scratch-wLonZe7I",
    "words": [
@@ -11305,6 +11717,24 @@
     "acquiring",
     "raises",
     "valuation"
+   ]
+  },
+  "d823b3324c": {
+   "companies": [
+    "amazon"
+   ],
+   "desc": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26kr1fpu&redirect=https://pivotmedia.co.jp/movie/15330 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?path=movie/15330&dis",
+   "id": "d823b3324c",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-27",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【AI時代の言論危機】言論空間A、B、Cとは？／国家と生成AIによる支配／全てが週刊文春化／意見を支配する力／政治家のメディア化／言論空間Xの可能性／司会者の哲学／台本なしで話す／YouTubeが最強",
+   "url": "https://www.youtube.com/watch?v=xCrxA8MUL-8",
+   "words": [
+    "入社",
+    "就任"
    ]
   },
   "d92f8d832b": {
@@ -11360,6 +11790,31 @@
    "url": "https://share.transistor.fm/s/b99b9555",
    "words": [
     "acquires"
+   ]
+  },
+  "dac7f4af72": {
+   "companies": [
+    "Anthropic",
+    "Jensen",
+    "Mistral",
+    "Nvidia",
+    "a16z"
+   ],
+   "desc": "Anjney Midha is one of Anthropic's earliest angel investors, backing the company in its founding round in 2021. Previously a General Partner at Andreessen Horowitz, he led investments in Mistral and Black Forest Labs. He was also an early angel investor in ElevenLabs and remains a Venture Partner at a16z. AGENDA: 05:00 Can America Power the AI Boom—or Is China Already Too Far Ahead? 18:00 Will Tra",
+   "id": "dac7f4af72",
+   "newnames": [
+    "Uninvestable",
+    "Tranched",
+    "Anjney"
+   ],
+   "note": "動きではない(Anjney Midhaは2021年のAnthropic創業時の天使投資家という紹介。日付・金額なし)",
+   "published": "2026-11-23",
+   "source": "20VC",
+   "status": "checked",
+   "title": "20VC: Nvidia Without Jensen: Is Anthropic the Real Winner? | \"Fire the Bankers\": Why Most VCs Won't Survive AI | Why the Inference Layer is Uninvestable and Tranched Rounds Should Be Banned with Anjney Midha",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-nvidia-without-jensen-is-anthropic-the-real-winner-fire-the-bankers-why-most-vcs-wont-survive-ai-why-the-inference-layer-is-uninvestable-and-tranched-rounds-should-be-banned-with-anjney-midha",
+   "words": [
+    "funding"
    ]
   },
   "dadd228d9a": {
@@ -11418,10 +11873,10 @@
    ],
    "desc": "Zach Lloyd is the Founder and CEO of Warp, the next-generation developer terminal reinventing how engineers build and collaborate. Warp has raised over $70M from top-tier investors including Sequoia Capital, GV, Dylan Field, and Elad Gil. Before founding Warp, Zach was Principal Engineer at Google, where he led development of Google Docs, and later served as CTO at Time. He's one of the most respe",
    "id": "dbac916a15",
-   "note": "",
+   "note": "動きではない(Warp CEOのインタビュー)",
    "published": "2025-10-17",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: The Startup Adding $1M ARR Every Week | Competing Against OpenAI's Codex and Claude Code: Who Wins | Why Gemini is Failing and GPT-5 Is Winning | Do Margins Matter in a World of AI | The Ugly Truth About AI Coding with Zach Lloyd, Warp",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-the-startup-adding-1m-arr-every-week-competing-against-openais-codex-and-claude-code-who-wins-why-gemini-is-failing-and-gpt-5-is-winning-do-margins-matter-in-a-world-of-ai-the-ugly-truth-about-ai-coding-with-zach-lloyd-warp",
    "words": [
@@ -11455,10 +11910,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "dc40d31d2c",
-   "note": "",
+   "note": "OpenAIの大型調達はすでにある(finds・media2)",
    "published": "2026-03-02",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic v. DoW, Paramount wins WB, OpenAI raises $100B | Diet TBPN",
    "url": "https://share.transistor.fm/s/86147188",
    "words": [
@@ -11571,10 +12026,10 @@
    ],
    "desc": "Andrew Dudum is the Founder and CEO of Hims, the company reshaping consumers relationship to healthcare. It has been a rocky ride over the last 6 months, the company is down 66%, their market cap today is $4.3BN on $2.3BN of revenue. They just bought their largest international competitor, Eucalyptus for $1.5BN. AGENDA: 00:00 — Why Being Public Is Better Than Private 02:50 — My Advice to The Colli",
    "id": "dddd6afc3b",
-   "note": "",
+   "note": "Hims→Eucalyptus買収 $11.5億(SEC 8-K)。動画の$15億は不一致",
    "published": "2026-04-04",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Hims & Hers: $4.3BN Market Cap on $2.3BN of Revenue: The Comeback | Why Being Public is 10x Better | The Death of the \"Strategy\" Hire | Why Performance Marketing is Worse than Brand Marketing with Andrew Dudum",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-hims-hers-43bn-market-cap-on-23bn-of-revenue-the-comeback-why-being-public-is-10x-better-the-death-of-the-strategy-hire-why-performance-marketing-is-worse-than-brand-marketing-with-andrew-dudum",
    "words": [
@@ -11817,6 +12272,26 @@
     "joins"
    ]
   },
+  "e40dca7206": {
+   "companies": [
+    "Jensen",
+    "Nvidia"
+   ],
+   "desc": "Alex Kantrowitz is the host of Big Technology Podcast. Today he joins for a solo episode covering the return of Jensen Huang as CEO of Nvidia. Tune in to hear what Jensen's comeback means for Nvidia, U.S. AI, China AI, and why' the story isn't anywhere close to over. (Sorry for the sirens, a car crashed in front of my studio just before we started recording) Learn more about your ad choices. Visit",
+   "id": "e40dca7206",
+   "newnames": [
+    "Shocking"
+   ],
+   "note": "",
+   "published": "2026-11-23",
+   "source": "Big Technology Podcast",
+   "status": "todo",
+   "title": "The Shocking Return of Jensen Huang",
+   "url": "",
+   "words": [
+    "joins(役職)"
+   ]
+  },
   "e4105b2549": {
    "companies": [
     "Altman",
@@ -11825,10 +12300,10 @@
    ],
    "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
    "id": "e4105b2549",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-05-01",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "AI Profits Surge, $70B Capex Surge Raises Investor Concerns, Automated Skin Exams | Diet TBPN",
    "url": "https://share.transistor.fm/s/0c12dfab",
    "words": [
@@ -11914,10 +12389,10 @@
    ],
    "desc": "AGENDA: 00:00 – Google Loses Two AI Legends as Anthropic Wins the Talent War 14:45 – China's $50B DeepSeek Bet Changes the AI Power Balance 27:15 – AI's Memory Crisis Has Begun — Apple Warns of a '100-Year Flood' 30:00 – Wall Street Finally Asks the $725 Billion Question: Who Pays for AI? 41:00 – We Built an AI Finance VP... and It's Better Than Humans 46:30 – The Death of Moats? Why Founders Shou",
    "id": "e5a133b33b",
-   "note": "",
+   "note": "Jeff Dean退社を確認",
    "published": "2026-06-25",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Deepseek Raises $50BN | Wall St's $725BN AI Question | The Rise of Open Source & How it Threatens OpenAI & Anthropic | OpenAI Builds it's Own Chip: Jalapeno | The Death of Moats & The New AI Software Winners",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-deepseek-raises-50bn-wall-sts-725bn-ai-question-the-rise-of-open-source-how-it-threatens-openai-anthropic-openai-builds-its-own-chip-jalapeno-the-death-of-moats-the-new-ai-software-winners",
    "words": [
@@ -12236,10 +12711,10 @@
    ],
    "desc": "AGENDA: 00:05:11 — Anthropic freezes secondary sales, requiring board approval for all transfers. 00:10:45 — Why Anthropic is buying capacity from Elon Musk. 00:15:35 — Anthropic's massive $200B revenue commit to Google. 00:18:55 — Goldman Sachs predicts a 24x surge in token consumption driven by agents. 00:31:05 — Will AI labs eat the app layer? The threat to Legal and CX verticals. 00:37:55 — Sa",
    "id": "ea8494a982",
-   "note": "",
+   "note": "すでにある(AnthropicがSpaceXのColossus 1を借りる契約。2026/5/6、本体にあり。条件は非公開)",
    "published": "2026-05-14",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Anthropic Buys Compute From Elon & Commits $200BN to Google | Cerebras IPO: The Breakdown | Ramp's $40BN Latest Valuation | Hubspot Tanks, Monday Rockets: WTF is Happening in Public Markets",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anthropic-buys-compute-from-elon-commits-200bn-to-google-cerebras-ipo-the-breakdown-ramps-40bn-latest-valuation-hubspot-tanks-monday-rockets-wtf-is-happening-in-public-markets",
    "words": [
@@ -12327,10 +12802,10 @@
    ],
    "desc": "This is our full interview with Tae Kim, author of The NVIDIA Way. We discuss how Jensen Huang's resignation could reshape NVIDIA's future, who could replace him as CEO, how Congress could close loopholes allowing Chinese companies to access American AI chips, why the gap between American and Chinese AI models could widen, Anthropic's upcoming IPO, and why demand for AI compute remains strong desp",
    "id": "eec7f7b728",
-   "note": "",
+   "note": "すでにある(11/12のJensen Huang退任は幹部の年表にある)",
    "published": "2026-11-13",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "NVIDIA Won’t Be the Same Without Jensen Huang — Tae Kim",
    "url": "https://share.transistor.fm/s/6f9b7193",
    "words": [
@@ -12362,10 +12837,10 @@
    ],
    "desc": "AGENDA: 03:40 Dario Calls to \"Pace the Frontier\" 11:30 Why the Fed Will Raid Anthropic if Needed 21:50 Meta Launches Muse to Take On Instinct 28:30 Instinct Raising $1BN at $10BN—Would You Invest? 39:55 Miro Sells for $1.35BN After a $17.5BN Valuation 47:45 Could Sam Bankman-Fried Win His Freedom? 51:25 WordPress Power Struggle: Matt Mullenweg Ousted, Then Returns 1:01:20 Mistral Raises €3BN in Eu",
    "id": "f09de09ab7",
-   "note": "",
+   "note": "すでにある(Mistral €30億は inbox 済み)",
    "published": "2026-09-17",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Why \"Pacing the Frontier\" is BS | Instinct Raising $1BN at $10BN & Meta Launches Muse | Miro Sells for $1.35BN After a $17.5BN Valuation | Mistral Raises €3BN & Could Sam Bankman-Fried Win His Freedom?",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-why-pacing-the-frontier-is-bs-instinct-raising-1bn-at-10bn-meta-launches-muse-miro-sells-for-135bn-after-a-175bn-valuation-mistral-raises-3bn-could-sam-bankman-fried-win-his-freedom",
    "words": [
@@ -12382,10 +12857,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (01:49) - The Lawyer Who Beat Meta and Google (15:44) - The Social Media Addiction Placebo Controlled Trial (32:54) - Revisiting The Jetsons (42:16) - What I Hate Most About Hotel Room Tech (48:37) - Sysco to Acquire Restaurant Depot (51:08) - Office Chair Racing (01:00:08) - Tae Kim, a financial analyst and founder of the newsletter \"Key Context,\" d",
    "id": "f0b68ad378",
-   "note": "",
+   "note": "動きではない(インタビュー・解説・複数話題のまとめ。新しい移籍・出資・買収の手がかりなし)",
    "published": "2026-03-30",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "The Lawyer Who Beat Meta and Google, Revisiting The Jetsons, Japan Twitter | Tae Kim, Logan Bartlett, Sam Stephenson, Ben Broca, Brett Adcock, Andrei Serban",
    "url": "https://share.transistor.fm/s/af6292bd",
    "words": [
@@ -12438,10 +12913,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) SpaceX's massive IPO 2) What SpaceX's success means for its AI competitors, OpenAI and Anthropic 3) Is SpaceX's outsized valuation a feature, not a bug? 4) Goldman Sachs eats Big Bang burritos 5) Anthropic's flubbed Fable rollout 6) Does the gaffe mean Anthropic really believes in the power of Mythos? 7",
    "id": "f13f69cc91",
-   "note": "",
+   "note": "具体的な動きなし(議論・紹介のみ)",
    "published": "2026-06-12",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "SpaceX’s IPO Triumph, Anthropic’s Fable Fumble, OpenAI’s Price War",
    "url": "",
    "words": [
@@ -12588,10 +13063,10 @@
    ],
    "desc": "Tarek Mansour is the Co-Founder and CEO @ Kalshi, the leader in the world of prediction markets. Just last week, they announced their $1BN raise at an $11BN valuation. In total, they have raised $1.59BN from some of the best, including Sequoia, a16z, General Catalyst, IVP, Meritech, and more. They also last week announced exclusive partnerships with CNN and CNBC, marking their move into mainstream",
    "id": "f3a39f073e",
-   "note": "",
+   "note": "Kalshi Series E を公式で確認して追加",
    "published": "2025-12-08",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: Kalshi's $1BN Raise, the Polymarket Feud, and the Battle to Replace Traditional Media",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-kalshis-1bn-raise-the-polymarket-feud-and-the-battle-to-replace-traditional-media",
    "words": [
@@ -12811,10 +13286,10 @@
    ],
    "desc": "Arthur Mensch is the Co-Founder and CEO @ Mistral, the last remaining hope for frontier intelligence in Europe. Mistral has raised approximately $7.5BN, including debt, and reached a valuation above $24BN. Previously a researcher at Google DeepMind, Arthur co-authored the landmark Chinchilla research, showing how smaller, better-trained AI models could outperform much larger rivals. --------------",
    "id": "f975a273c7",
-   "note": "",
+   "note": "Mistral CEOのインタビュー。新しい動きではない",
    "published": "2026-11-09",
    "source": "20VC with Harry Stebbings",
-   "status": "todo",
+   "status": "checked",
    "title": "Mistral CEO: Why OpenAI & Anthropic Will Come for Your Business | Are Chinese Models Truly Safe?",
    "url": "https://www.youtube.com/watch?v=KotQbLX8pOw",
    "words": [
@@ -12983,15 +13458,32 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (01:37) - Dimon’s Take on Apple Card (23:11) - VC Winter Deepens (27:47) - Trump’s Greenland Play (41:07) - 𝕏 Timeline Reactions (56:51) - Anthropic Raises $10B (01:02:44) - 𝕏 Timeline Reactions (01:27:31) - Delian Asparouhov, a Partner at Founders Fund and Co-Founder of Varda Space Industries, discusses the K-shaped distribution in venture capital, ",
    "id": "fdd5abc915",
-   "note": "",
+   "note": "Anthropic $100億はターム・シート段階の報道で、のちの Series G $300億(すでにある)に置き換わった",
    "published": "2026-01-08",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Dimon’s Take on Apple Card, Trump’s Greenland Play, VC Winter Deepens | Josh Wolfe, Delian Asparouhov, Arun Gupta, Julie Bush, Winston Weinberg, Yotam Segev",
    "url": "https://share.transistor.fm/s/e1cc6fd4",
    "words": [
     "funding",
     "raises"
+   ]
+  },
+  "fdeff699ee": {
+   "companies": [
+    "NVIDIA"
+   ],
+   "desc": "収録日：11月25日 17:40 ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26kynffe&redirect=https://pivotmedia.co.jp/movie/15336 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?pat",
+   "id": "fdeff699ee",
+   "newnames": [],
+   "note": "",
+   "published": "2026-11-26",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【NVIDIAフアンCEO電撃復帰の理由】トランプ直接介入の裏側／株価30%急落で政権が動いた？／対中迂回輸出規制と公聴会の行方／AI開発競争が絶対に止まらない理由／経済安保の専門家が速報解説",
+   "url": "https://www.youtube.com/watch?v=KDi2oCzbinw",
+   "words": [
+    "就任"
    ]
   },
   "fe2d445535": {
