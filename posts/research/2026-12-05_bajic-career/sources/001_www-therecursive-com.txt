@@ -1,0 +1,76 @@
+https://www.therecursive.com/taalas-acquisition-amd-ai-silicon/
+
+Inside AMD’s $2.9B Deal for CEE Co-Founded Taalas With Its Sole European Investor 
+ Inside AMD’s $2.9B Deal for CEE Co-Founded Taalas With Its Sole European Investor
+ By acquiring Toronto-based, CEE-founded startup Taalas, AMD is making a bold wager that the future of AI inference lies in hardwiring single models directly into silicon, trading general-purpose flexibility for unprecedented speed and efficiency.
+ Interview AI M&A AMD AI Chip Taalas montenegro Serbia Bosnia & Herzegovina 
+ by
+ Ana Marija Kostanic 
+ November 23, 2026 ∙ 6 min read 
+ Share 
+ Written by 
+ Ana Marija Kostanic
+ Ana Marija is the Editor-in-Chief of The Recursive, driving editorial strategy and operative processes, from daily coverage to yearly reports. She has been working in media industry as tech journalist and editor for 10 years.
+ Editor’s Choice 
+ “Until We’ve Achieved Our Goals in Ukraine, We Are Not Leaving”
+ Lovable’s Vladimir Arustamian on Why AI Won’t Make Startup Success Any Easier
+ Fuckup Nights Sofia Vol. 4
+ Advanced Micro Devices (AMD) has completed the acquisition of Taalas, a Toronto-based AI inference chip startup founded in 2023 by Ljubisa Bajic, Lejla Bajic, and Drago Ignjatovic , a team with deep roots in advanced chip design. Since it went out of stealth three years ago, Taalas raised more than $200 milllion in funding. 
+ The transaction, which includes cash and stock, has been completed in November 2026 following the initial August 2026 announcement. While the exact final price remains officialy unconfirmed, the deal is currently valued at approximately $2.9 billion . Around $1.4 billion of the total purchase price is contingent, with the remainder structured as non-contingent consideration.
+ This could mark one of the biggest exits so far this year, globally . And what is especially interesting, regional Fifth Quarter Ventures is the only European fund that invested in them during their journey. Following the exit, with 5QV’s General Partner Tihomir Bajić , we had the opporunity to talk about Taalas solution, their leap of faith, and investing in hardware.
+ Why was Taalas so important to AMD?
+ The acquisition of Taalas brings a radically different approach to AI inference into the semiconductor giant’s portfolio. Rather than building a programmable accelerator that loads various models, Taalas physically etches a specific AI model into the silicon itself . This method bypasses the memory bottlenecks that have made memory so scarce and expensive across the global technology industry.
+ In a nutshell, this transaction highlights a growing trend in the semiconductor sector where extreme hardware specialisation provides the key to sustainable scaling. As inference overtakes training as the primary workload in data centres, enterprise companies are actively looking for ways to cut costs and boost operational speed . By integrating this new technology into its accelerator roadmap, alongside AMD Instinct GPUs and Helios rack-scale systems, the company aims to offer a heterogeneous compute platform.
+ “ AMD is building a full-stack AI platform that gives customers the flexibility to deploy the right compute solutions for every AI workload. Taalas’ technology and world-class engineering team strengthen our AI portfolio by delivering differentiated inference performance and efficiency," commented Vamsi Boppana , senior vice president of the Artificial Intelligence Group at AMD in the first August announcement .
+ So, with this deal, AMD acquires a disruptive hardware design logic , but also significantly expands its engineering footprint in Canada . Those following this field already know the founding team of Taalas from their past ventures...
+ From stealth in 2023, to exit in 2026
+ Before launching Taalas, co-founder and CEO, Ljubiša Bajić had already built an extensive career in chip architecture. In 2016 , he co-founded the AI chip unicorn Tenstorrent and served as its CEO and CTO. At Tenstorrent, he managed the work on programmable AI accelerators before stepping back in early 2023 to hand leadership over to industry legend Jim Keller. 
+ When Bajić set out to start Taalas in August/September 2023 , he assembled a core leadership team from his trusted circle from Tenstorrent: Lejla Bajić (Co-founder & COO), his wife and a former senior engineering manager at AMD/ATI; and Drago Ignjatović (Co-founder & CTO), a former senior design engineer at AMD.
+ Tihomir Bajić (Fifth Quarter Ventures), first met Ljubiša Bajić in 2020 through the organization Serbian Entrepreneurs while Bajić was still leading Tenstorrent. 
+ “ When Ljubiša started exploring the Taalas idea in 2023, he shared it with me early. Our view was simple: if this approach can work, this is the best team in the world to make it happen ,” shared Tihomir, noting he also encouraged Ljubiša earlier to open Tenstorrent's R&D office for in Belgrade, as he did.
+ Taalas operated quietly out of Toronto after its 2023 inception , until March 2024 , when it officially emerged to announce $50 million (€47 million) in funding across two rounds led by Pierre Lamond and Quiet Capital.
+ As their HC1 demonstrator was getting polished, and their bet on this new approach more known, they started raising for Series A. They closed a major $169 million round in February 2026, from investors including Fidelity, Quiet Capital, Fifth Quarter Ventures, and Pierre Lamond.
+ Fifth Quarter Ventures wasn’t operational in that time to join Taalas’s seed round, but Taalas specifically reopened their Series A so Fifth Quarter could participate. 5QV established their first fund in December 2023, with reported size of ~ €17,6 million. When they invested, Taalas main solution design only existed on paper, but “ it was ahead of tapeout and before the HC1 chip provided a proof point ”, shared Tihomir. 
+ “We were backing the thesis and the team, not a working product.” Backing the extreme specialisation thesis
+ The primary appeal of Taalas lies in its ability to eliminate the constant shuttling of data between processors and memory components . Mainstream inference processors repeatedly read model weights from high-bandwidth memory for every token generated, which consumes massive amounts of power and strictly limits speed. 
+ The Taalas approach permanently hardwires the network structure and weights directly into mask-ROM transistors on the chip. Their first test demonstrator, the HC1 , built on a six-nanometre manufacturing process , successfully ran Meta’s Llama 3.1 8B model at roughly 17,000 tokens per second per user, drawing only about 200 watts of power.
+ Many doubted the hard-wiring a single model into a chip is the best idea , since models change every few months. What convinced investors it wasn’t? Tihomir explains this is where the investment argument cascaded for them:
+ “ Ljubiša’s core bet was that model architectures were converging. Models change, but the underlying architecture changes far more slowly. Inference is where most AI compute spend seemed to be heading, and inference rewards speed and cost per token above generality. Many production workloads run one model at scale for long periods, which is exactly where a model-specific chip wins. If it could be done, we expected 100-1000x improvements in tokens per second , cost and power. A gain of that size justifies giving up flexibility . The real technical risk was whether Taalas could shorten the path from model to silicon enough to keep pace with new models. That was the risk we underwrote.” 5QV expected, if the team proved their approach, it would ripple across the industry. “ AI silicon is splitting into a spectrum of specialization , and Taalas tested the most extreme form of that specialization thesis ," Tihomir elaborated, stating the trajectories of different ventures in the field.
+ “If it worked, every major chipmaker would have to take a position, build it or buy it. That made a strategic outcome plausible early on, though the timing was faster than anyone could plan for.” 💡 Tenstorrent (2016): Builds programmable AI chips, trading peak hardwired efficiency for full adaptability across evolving models.
+Cerebras (2015): Builds massive wafer-scale processors with huge on-chip SRAM, trading standard chip form factors and low system costs to eliminate off-chip memory bottlenecks.
+Groq (2016): Builds deterministic, SRAM-only inference processors (LPUs), trading per-chip memory capacity for ultra-low latency.
+Etched (2022): Builds transformer-only ASICs, trading compatibility with future AI architectures for extreme token throughput.
+Taalas (2023): Hardwires a single AI model’s weights directly into silicon, trading away all model flexibility (requiring a chip respin for updates) for maximum speed and lowest power cost. “Hardware founders notice who understands their work”
+ The acquisition of Taalas signals a profound maturation in how the hardware industry approaches AI inference economics. Instead of relying solely on general-purpose hardware to solve every computational problem, major players are embracing heterogeneous systems where stable, high-value workloads get their own dedicated silicon.
+ If AMD can successfully industrialise this cycle at global scale, the time penalty for hardwiring models could become a rounding error against the massive power savings. Also, their approach might prove that the memory wall bottleneck is not an insurmountable physical law, but rather a flexible design choice that can be engineered away.
+ That being said, for investors, every deep-tech hardware investment is a hard bet, especially at an early stage. Tihomir shares a straightfoward advice for any who would like to try: Back teams that have shipped hardware before. 
+ “ Execution risk dominates, and experience compresses it . Underwrite one clear, testable technical bet, not a roadmap of many. Invest with enough technical depth to evaluate the thesis yourself. Hardware founders notice who understands their work, and that affects who they let into rounds. Be patient and be early. Capital needs and timelines look worse than software at the start, but outcomes like Taalas, under three years from founding to a $2.9B exit, show the upside can come faster than assumed.” 
+ And last, but not least, Tihomir also highlights the broader regional implication of the founders’ success. “The Adriatic region and its diaspora now have a deep bench in chip design and systems engineering, and repeat founders are emerging from it.” 
+ Share 
+ Newer post 
+ British-Ukrainian Pai Defence Raises €4.58M to Expand Drone Detection in Ukraine
+ Older post 
+ The New Economics of Custom Software: Christo Peev’s Industrial AI Bet
+ Member discussion
+ You might also like 
+ SCV's Tatjana Zabasu Mikuž On Filtering AI Wrappers Ahead of Fund IV 
+ by
+ Ana Marija Kostanic 
+ Germany's Economic Envoy in Sofia: Bulgaria Has the Wind, Now It Needs the Turbines 
+ by
+ Yoana Stanislavova 
+ Who Gets to Make the Call as a B2B Tech Company Grows? 
+ by
+ Lenka Vranová 
+ The New Economics of Custom Software: Christo Peev’s Industrial AI Bet 
+ by
+ Livia Rusu 
+ Lovable’s Vladimir Arustamian on Why AI Won’t Make Startup Success Any Easier 
+ by
+ Teodora Atanasova 
+ You’ve successfully subscribed to The Recursive 
+ Welcome back! You’ve successfully signed in. 
+ Great! You’ve successfully signed up. 
+ Success! Your email is updated. 
+ Your link has expired 
+ Success! Check your email for magic link to sign-in.

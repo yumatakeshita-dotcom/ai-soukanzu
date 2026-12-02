@@ -1,0 +1,98 @@
+# 分からない点の一覧(2026-12-04_brookfield-ai-partners)
+
+作った日: 2026-12-02。上の「自動」は `deep_post.py gaps` が作り直す。下の「手で足した問い」は残る。
+
+## 自動(83件)
+
+- [ ] Bloom Energy: 「前職」の事実カードが無い
+- [ ] Bloom Energy: 「入社」の事実カードが無い
+- [ ] Bloom Energy: 「役割」の事実カードが無い
+- [ ] Bloom Energy: 「退社」の事実カードが無い
+- [ ] Bloom Energy: 「行き先」の事実カードが無い
+- [ ] Brett Adcock: 「前職」の事実カードが無い
+- [ ] Brett Adcock: 「入社」の事実カードが無い
+- [ ] Brett Adcock: 「役割」の事実カードが無い
+- [ ] Brett Adcock: 「退社」の事実カードが無い
+- [ ] Brett Adcock: 「行き先」の事実カードが無い
+- [ ] Brookfield: 「前職」の事実カードが無い
+- [ ] Brookfield: 「入社」の事実カードが無い
+- [ ] Brookfield: 「役割」の事実カードが無い
+- [ ] Brookfield: 「退社」の事実カードが無い
+- [ ] Brookfield: 「行き先」の事実カードが無い
+- [ ] Bruce Flatt: 「前職」の事実カードが無い
+- [ ] Bruce Flatt: 「入社」の事実カードが無い
+- [ ] Bruce Flatt: 「役割」の事実カードが無い
+- [ ] Bruce Flatt: 「退社」の事実カードが無い
+- [ ] Bruce Flatt: 「行き先」の事実カードが無い
+- [ ] Cameco: 「前職」の事実カードが無い
+- [ ] Cameco: 「入社」の事実カードが無い
+- [ ] Cameco: 「役割」の事実カードが無い
+- [ ] Cameco: 「退社」の事実カードが無い
+- [ ] Cameco: 「行き先」の事実カードが無い
+- [ ] Figure AI: 「前職」の事実カードが無い
+- [ ] Figure AI: 「入社」の事実カードが無い
+- [ ] Figure AI: 「役割」の事実カードが無い
+- [ ] Figure AI: 「退社」の事実カードが無い
+- [ ] Figure AI: 「行き先」の事実カードが無い
+- [ ] Google: 「前職」の事実カードが無い
+- [ ] Google: 「入社」の事実カードが無い
+- [ ] Google: 「役割」の事実カードが無い
+- [ ] Google: 「退社」の事実カードが無い
+- [ ] Google: 「行き先」の事実カードが無い
+- [ ] Haejin Lee: 「前職」の事実カードが無い
+- [ ] Haejin Lee: 「入社」の事実カードが無い
+- [ ] Haejin Lee: 「役割」の事実カードが無い
+- [ ] Haejin Lee: 「退社」の事実カードが無い
+- [ ] Haejin Lee: 「行き先」の事実カードが無い
+- [ ] Jensen Huang: 「前職」の事実カードが無い
+- [ ] Jensen Huang: 「入社」の事実カードが無い
+- [ ] Jensen Huang: 「役割」の事実カードが無い
+- [ ] Jensen Huang: 「退社」の事実カードが無い
+- [ ] Jensen Huang: 「行き先」の事実カードが無い
+- [ ] Kuwait Investment Authority: 「前職」の事実カードが無い
+- [ ] Kuwait Investment Authority: 「入社」の事実カードが無い
+- [ ] Kuwait Investment Authority: 「役割」の事実カードが無い
+- [ ] Kuwait Investment Authority: 「退社」の事実カードが無い
+- [ ] Kuwait Investment Authority: 「行き先」の事実カードが無い
+- [ ] NAVER: 「前職」の事実カードが無い
+- [ ] NAVER: 「入社」の事実カードが無い
+- [ ] NAVER: 「役割」の事実カードが無い
+- [ ] NAVER: 「退社」の事実カードが無い
+- [ ] NAVER: 「行き先」の事実カードが無い
+- [ ] Nvidia: 「前職」の事実カードが無い
+- [ ] Nvidia: 「入社」の事実カードが無い
+- [ ] Nvidia: 「役割」の事実カードが無い
+- [ ] Nvidia: 「退社」の事実カードが無い
+- [ ] Nvidia: 「行き先」の事実カードが無い
+- [ ] Qai: 「前職」の事実カードが無い
+- [ ] Qai: 「入社」の事実カードが無い
+- [ ] Qai: 「役割」の事実カードが無い
+- [ ] Qai: 「退社」の事実カードが無い
+- [ ] Qai: 「行き先」の事実カードが無い
+- [ ] Sikander Rashid: 「前職」の事実カードが無い
+- [ ] Sikander Rashid: 「入社」の事実カードが無い
+- [ ] Sikander Rashid: 「役割」の事実カードが無い
+- [ ] Sikander Rashid: 「退社」の事実カードが無い
+- [ ] Sikander Rashid: 「行き先」の事実カードが無い
+- [ ] Stewart Upson: 「前職」の事実カードが無い
+- [ ] Stewart Upson: 「入社」の事実カードが無い
+- [ ] Stewart Upson: 「役割」の事実カードが無い
+- [ ] Stewart Upson: 「退社」の事実カードが無い
+- [ ] Stewart Upson: 「行き先」の事実カードが無い
+- [ ] Westinghouse: 「前職」の事実カードが無い
+- [ ] Westinghouse: 「入社」の事実カードが無い
+- [ ] Westinghouse: 「役割」の事実カードが無い
+- [ ] Westinghouse: 「退社」の事実カードが無い
+- [ ] Westinghouse: 「行き先」の事実カードが無い
+- [ ] F010: 検索結果の要約だけで本文を読んでいない → 本文(WebFetch・ブラウザ)で確かめる
+- [ ] F016: 食い違い「食い違い:取得の時期(公式発表は2022年10月の提携、WNNは2023年11月に取得と記す)」→ どちらが正しいか一次資料で
+- [ ] F020: 食い違い「食い違い:発表日(Brookfield公式リリースは2026-07-27、報道の一部は7月24〜25日と記す)」→ どちらが正しいか一次資料で
+
+## 手で足した問い
+- 
+- [ ] (12/2夜 追記) 人ごとの自動の問い(前職・入社など)は、この記事では使わない。登場する人は発言者としてだけ出し、経歴は書かない
+- [ ] (12/2夜 追記) 金額の「強さ」を案件ごとに分ける: Bloom=「最大50億ドルの枠組み」(その後、決算説明で250億ドルに拡大と報道だけ)、Qai=合弁200億ドル(出資比率は未公表)、NAVER=7月は条件書→10月にNAVERが契約を発表(Brookfield側の公式確認は未読)、米国原子炉=800億ドル「以上」(拘束力のある条件書)、BAIIF=目標100億ドルのうち50億ドルが約束済み
+- [ ] (12/2夜 追記) Bloomの枠が250億ドルに広がった件は、Commercial Observerの1本だけ(会社の公式・決算書類は未確認)
+- [ ] (12/2夜 追記) BAIIFのその後の出資の約束額(第3四半期の決算の数字が報道で食い違う)。確かな数字は「50億ドルの初回クローズ」まで
+- [ ] (12/2夜 追記) クウェート投資庁(KIA)側の公式発表。Brookfield側の発表だけで、KIAの金額は非公表
+- [ ] (12/2夜 追記) 相関図に足す線の候補: Brookfield→Nvidia/NAVER/Figure AI/Bloom/Qai/Google(出典は上のカードの公式ページ)
