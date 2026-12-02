@@ -1,0 +1,73 @@
+{
+ "date": "2026-11-29",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "from": "Atreides Management・Index Ventures・TCV(主導)、Evantic・Lightspeed・NVIDIA(既存)",
+   "to": "Fireworks AI",
+   "kind": "出資",
+   "amount": "$15億(シリーズD・評価額 $175億)",
+   "date": "2026-07-16",
+   "note": "AI推論基盤のFireworksが年間売上10億ドル超と発表。動画の説明の「$17B」は報道・公式の$17.5Bと異なるため後者を採用。 過去の動画・番組(TBPN・20VC・All-In)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "CNBC(2026/07/16)",
+     "https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html"
+    ],
+    [
+     "SiliconANGLE(2026/07/16)",
+     "https://siliconangle.com/2026/07/16/ai-infrastructure-startup-fireworks-closes-1-5b-round-17-5b-valuation/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "SpaceX",
+   "to": "Cursor(Anysphere)",
+   "kind": "買収",
+   "amount": "$600億(全株式取引)",
+   "date": "2026-06-16",
+   "note": "SpaceXがCursorの運営会社Anysphereを買収すると発表。4月に$600億で買う権利を得ていた経緯あり。完了時期は報道で割れる(GovConWireは2026年第3四半期見込み、Wikipediaは8/14完了)ため、完了は未確認。 過去の動画・番組(TBPN・20VC・All-In)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "CNBC(2026/06/16)",
+     "https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html"
+    ],
+    [
+     "Bloomberg(2026/06/16)",
+     "https://www.bloomberg.com/news/articles/2026-06-16/spacex-cements-60-billion-deal-to-take-over-ai-startup-cursor"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Berkshire Hathaway ほか(公募・市場売り出し)",
+   "to": "Alphabet(Google)",
+   "kind": "出資",
+   "amount": "株式調達 約$800億→最終 $847.5億(うちBerkshireへの私募 $100億)",
+   "date": "2026-06-01",
+   "note": "AIインフラ投資のための株式調達。6/1に$800億で発表、6/2に$847.5億へ増額。金額は発表時と確定額で異なる。 過去の動画・番組(TBPN・20VC・All-In)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026/06/01)",
+     "https://techcrunch.com/2026/06/01/alphabet-plans-to-raise-80-billion-to-pay-for-ai-buildout/"
+    ],
+    [
+     "SEC 8-K(Alphabet)",
+     "https://www.sec.gov/Archives/edgar/data/0001652044/000119312526257724/d83560dex991.htm"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
