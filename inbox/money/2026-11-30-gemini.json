@@ -1,0 +1,79 @@
+{
+ "date": "2026-11-30",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Wuxi Yingwei Innovation Technology Development",
+   "to": "Chengtong Shengai (主導), Suzhou Venture Capital, Yizhuang Guotou, Jiantou Investment, Liang Venture Capitalなど",
+   "kind": "出資",
+   "amount": "$150 million",
+   "date": "2026-11-29",
+   "note": "エッジAIチップ企業によるシリーズC資金調達(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Dealroom News",
+     "https://dealroom.co/news/176899-china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "Appaloosa LP",
+   "to": "Taiwan Semiconductor Manufacturing Company (TSMC)",
+   "kind": "出資",
+   "amount": "$718.5 million",
+   "date": "2026-11-29",
+   "note": "第3四半期に新規株式取得。ポートフォリオの約9.5%を占める(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "www.marketbeat.com",
+     "https://www.marketbeat.com/instant-alerts/filing-taiwan-semiconductor-manufacturing-company-ltd-tsm-shares-newly-acquired-by-appaloosa-lp-2026-11-29/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "TEMC",
+   "to": "A-TECH Solution",
+   "kind": "買収",
+   "amount": "14 billion won (増資の価値)",
+   "date": "2026-11-27",
+   "note": "半導体ウェーハ再生会社の支配的株式取得を目指す(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "The Elec Inc.",
+     "https://www.thelec.net/news/articleView.html?idxno=15983"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "Workday",
+   "to": "C1.ai",
+   "kind": "買収",
+   "amount": "",
+   "date": "2026-11-27",
+   "note": "AIガバナンス強化のため買収を完了(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Workday",
+     "https://blog.workday.com/en-us/workday-expands-ai-governance-with-c1-ai-and-honeydew.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-11-30.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}

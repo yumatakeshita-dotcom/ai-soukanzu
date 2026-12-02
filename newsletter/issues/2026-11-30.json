@@ -1,0 +1,1321 @@
+{
+ "no": 3,
+ "date": "2026-11-30",
+ "start": "2026-11-23",
+ "end": "2026-11-29",
+ "lead": "- 今週いちばん大きな動きは、CrowdStrikeがZscalerを約439億ドルで買収する正式契約です。全株式交換で、完了は2028会計年度後半の見込み、株主と規制当局の承認が条件です(SEC書類で確認)。\n- お金の流れでは、中国のエッジAIチップ会社Yingweiが1.5億ドルのシリーズC(報道ベース)、xAIの共同創設者3名が新会社Epochalを設立し創設者の一人が自己資金1億ドルを投入(報道ベース)、EUがAI・量子向けに500億ユーロの新ファンドを検討(報道ベース)と報じられました。\n- 日本に関係する動きでは、カカクコムへの公開買付けで、Kamgras 1が買付条件を変更したと適時開示で確認できました。医師向けAIのニヒンメディアが約5.2億円を調達(報道ベース)、JTの社外取締役候補にNEC顧問の下川眞樹太氏が開示されました。",
+ "feature": null,
+ "sections": {
+  "updates": [],
+  "money": [
+   {
+    "d": "2026-11-29",
+    "t": "Wuxi Yingwei Innovation Technology Development → Chengtong Shengai (主導), Suzhou Venture Capital, Yizhuang Guotou, Jiantou Investment, Liang Venture Capitalなど(出資 $150 million)",
+    "x": "エッジAIチップ企業によるシリーズC資金調達(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "Dealroom News",
+      "https://dealroom.co/news/176899-china-s-yingwei-innovation-raises-150m-series-c-for-edge-ai-chips/"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-29",
+    "t": "Appaloosa LP → Taiwan Semiconductor Manufacturing Company (TSMC)(出資 $718.5 million)",
+    "x": "第3四半期に新規株式取得。ポートフォリオの約9.5%を占める(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "www.marketbeat.com",
+      "https://www.marketbeat.com/instant-alerts/filing-taiwan-semiconductor-manufacturing-company-ltd-tsm-shares-newly-acquired-by-appaloosa-lp-2026-11-29/"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "(Incorporated in the Cayman Islands with limited liability) → Suanchou(買収)",
+    "x": "QIDIAN GUOFENGのHKEXの発表「VOLUNTARY ANNOUNCEMENT - MEMORANDUM OF UNDERSTANDING IN RELATION TO PO」で確認(2026-11-27。PDFを開いて証券コード・日付・相手の名前・AI関連の語を照合)。覚書(MOU)の段階で、実行は未確定。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "HKEX QIDIAN GUOFENGの開示(2026-11-27)",
+      "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700474.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "Kamgras 1 → 当(買収 3,008円(開示書類の「取得価格」))",
+    "x": "カカクコムの適時開示「（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一」で確認(TDnet(日本)、2026-11-27。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet(日本) カカクコムの開示(2026-11-27)",
+      "https://www.release.tdnet.info/inbs/140120261126587255.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "TEMC → A-TECH Solution(買収 14 billion won (増資の価値))",
+    "x": "半導体ウェーハ再生会社の支配的株式取得を目指す(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "The Elec Inc.",
+      "https://www.thelec.net/news/articleView.html?idxno=15983"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "Workday → C1.ai(買収)",
+    "x": "AIガバナンス強化のため買収を完了(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "Workday",
+      "https://blog.workday.com/en-us/workday-expands-ai-governance-with-c1-ai-and-honeydew.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-11-26",
+    "t": " → Simmtech(資金調達 251.5 million)",
+    "x": "AIサーバー向け基板生産拡大のためのポストIPO転換社債を発行。理事会が承認。(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "Dealroom News",
+      "https://dealroom.co/news/176091-simmtech-raises-223m-to-fund-ai-server-substrate-push/"
+     ]
+    ],
+    "k": "money",
+    "kind": "資金調達"
+   },
+   {
+    "d": "2026-11-26",
+    "t": "Weimob Inc. * → Artificial Intelligence Computing Infrastructure(出資)",
+    "x": "WEIMOB INCのHKEXの発表「VOLUNTARY ANNOUNCEMENT PLAN TO INCREASE INVESTMENT IN ARTIFICIAL INTEL」で確認(2026-11-26。PDFを開いて証券コード・日付・相手の名前・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "HKEX WEIMOB INCの開示(2026-11-26)",
+      "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112600570.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-26",
+    "t": "Kamgras 1 → カカクコム(買収 3,700円(開示書類の「買付け等の価格」))",
+    "x": "カカクコムの適時開示「Kamgras １株式会社による株式会社カカクコム（証券コード：2371）の株券等に対する公開買付けの買付条件等の変更に」で確認(TDnet(日本)、2026-11-26。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet(日本) カカクコムの開示(2026-11-26)",
+      "https://www.release.tdnet.info/inbs/140120261126586534.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-11-26",
+    "t": "デライト・ベンチャーズ → ニヒンメディア(出資 約5.2億円(2社合計・第三者割当・報道ベース))",
+    "x": "医師向け臨床支援AI「MedGen Japan」。SMBC Edgeと同時。金額は報道ベース",
+    "c": "報道",
+    "src": [
+     [
+      "BRIDGE(2026-11)",
+      "https://thebridge.jp/2026/11/nihinmedia-medgen-japan-funding"
+     ],
+     [
+      "KEPPLE(2026-11)",
+      "https://kepple.co.jp/articles/6cvzogmkmq"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-26",
+    "t": "SMBC Edge → ニヒンメディア(出資 約5.2億円(2社合計・第三者割当・報道ベース))",
+    "x": "デライト・ベンチャーズと同時の新規投資家。本文は2媒体で確認、金額は報道ベース",
+    "c": "報道",
+    "src": [
+     [
+      "BRIDGE(2026-11)",
+      "https://thebridge.jp/2026/11/nihinmedia-medgen-japan-funding"
+     ],
+     [
+      "KEPPLE(2026-11)",
+      "https://kepple.co.jp/articles/6cvzogmkmq"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-25",
+    "t": "デジタルガレージ → Riskified Ltd.(包括業務提携・リセラー契約)",
+    "x": "子会社DGビジネステクノロジーが国内唯一のリセラー契約を締結(Gemini調査・自動の確かめを通過)",
+    "c": "公式",
+    "src": [
+     [
+      "PR TIMES (株式会社デジタルガレージ)",
+      "https://prtimes.jp/main/html/rd/p/000000095.000009752.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "包括業務提携・リセラー契約"
+   },
+   {
+    "d": "2026-11-25",
+    "t": "情報戦略テクノロジー → 株式会社ピープルドット, サイバーコマンド株式会社(提携)",
+    "x": "AI時代のサイバーセキュリティとデータガバナンス支援のための3社連携強化(Gemini調査・自動の確かめを通過)",
+    "c": "公式",
+    "src": [
+     [
+      "PR TIMES (株式会社情報戦略テクノロジー)",
+      "https://prtimes.jp/main/html/rd/p/000000101.000024769.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "提携"
+   },
+   {
+    "d": "2026-11-25",
+    "t": "日総工産 → VRデザイン研究所(業務提携)",
+    "x": "Project AI✕RobotsによるフィジカルAI人材の育成推進(Gemini調査・自動の確かめを通過)",
+    "c": "公式",
+    "src": [
+     [
+      "PR TIMES (日総工産株式会社)",
+      "https://prtimes.jp/main/html/rd/p/000000020.000120242.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "業務提携"
+   },
+   {
+    "d": "2026-11-25",
+    "t": " → Marlowe AI(新規設立 277 million)",
+    "x": "AIインフラストラクチャに焦点を当てたスタートアップがシードラウンドで資金調達。評価額は11.5億ドル。(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "Globes English",
+      "https://en.globes.co.il/en/article-susan-brothers-in-next-generation-ai-infrastructure-venture-1001564913"
+     ]
+    ],
+    "k": "money",
+    "kind": "新規設立"
+   },
+   {
+    "d": "2026-11-25",
+    "t": "欧州連合 (EU) → Sovereign Tech Equity Fund (STEF)(新しいファンド設立提案 50 billion)",
+    "x": "AIおよび量子企業への高リスク投資を目的とした新ファンド設立の検討報道 (金額はユーロ)(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "Silicon Republic",
+      "https://www.siliconrepublic.com/business/ft-eu-eyes-e50bn-fund-for-high-risk-investments-in-ai-quantum"
+     ]
+    ],
+    "k": "money",
+    "kind": "新しいファンド設立提案"
+   },
+   {
+    "d": "2026-11-24",
+    "t": "HODL1 → SuperX Industries(提携)",
+    "x": "ＨＯＤＬ１の適時開示「SuperX Industries株式会社との業務提携に関する基本合意書締結のお知らせ」で確認(TDnet、2026-11-24。PDFを開いて会社・相手(表題と本文(定義)で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet ＨＯＤＬ１の開示(2026-11-24)",
+      "https://www.release.tdnet.info/inbs/140120261117581977.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "提携"
+   },
+   {
+    "d": "2026-11-24",
+    "t": " → Epochal(新規設立 100 million)",
+    "x": "xAIの共同創設者3名が設立。創設者の一人Guodong Zhangが自己資金1億ドルを投入と報道。ウェブの過去を再現しAIに未来を予測させることを目指す。(Gemini調査・自動の確かめを通過)",
+    "c": "報道",
+    "src": [
+     [
+      "The Rundown AI",
+      "https://www.therundown.ai/news/epochal-time-portal-ai-forecasting"
+     ]
+    ],
+    "k": "money",
+    "kind": "新規設立"
+   },
+   {
+    "d": "2026-11-23",
+    "t": "UK Government's Sovereign AI Fund → Agon(出資 70 million)",
+    "x": "National Security Strategic Investment Fundと共にSeries Aラウンドに参加(元のGeminiの出典: https(Gemini調査・自動の確かめを通過)",
+    "c": "公式",
+    "src": [
+     [
+      "GOV.UK(英国政府発表)",
+      "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-23",
+    "t": "Zhihu(知乎) → DeepSeek(出資)",
+    "x": "Zhihu(知乎)のHKEXの発表「VOLUNTARY ANNOUNCEMENT THE FUND'S INVESTMENT IN DEEPSEEK」で確認(2026-11-23。PDFを開いて証券コード・日付・相手の名前・AI関連の語を照合)。ファンドを通じた間接の出資(同社のファンドへの持分は一部)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "HKEX Zhihu(知乎)の開示(2026-11-23)",
+      "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301442.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-23",
+    "t": "Hong Kong Zcloud Technology Construction → Shenzhen Yingshuo Cloud Technology(出資)",
+    "x": "ZCLOUD TECH CONのHKEXの発表「VOLUNTARY ANNOUNCEMENT MEMORANDUM OF UNDERSTANDING IN RELATION TO POSS」で確認(2026-11-23。PDFを開いて証券コード・日付・相手の名前・AI関連の語を照合)。表題は相手を「Target Company」とだけ書いており、相手の名前は本文の定義から読んだ(英訳名)。覚書(MOU)の段階で、実行は未確定。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "HKEX ZCLOUD TECH CONの開示(2026-11-23)",
+      "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1123/2026112301346.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-11-23",
+    "t": "CrowdStrike → Zscaler(買収 約$439億(全株式交換・1株=CrowdStrike株1.135株))",
+    "x": "CrowdStrikeがZscalerを買収する正式契約。Zscaler創業者CEOのJay Chaudhryら(約34%保有)が賛成の約束。完了は同社の2028会計年度後半の見込みで、株主・規制当局の承認が条件。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+    "c": "開示",
+    "src": [
+     [
+      "Zscaler 8-K(SEC・2026/11/23)",
+      "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471211/d115803dex991.htm"
+     ],
+     [
+      "Zscaler 425(SEC)",
+      "https://www.sec.gov/Archives/edgar/data/0001713683/000119312526471217/d115803d425.htm"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   }
+  ],
+  "moves": [
+   {
+    "d": "2026-11-27",
+    "t": "下川 眞樹太(Shimokawa Makita (下川眞樹太, 英語表記は未確認)): 日本電気(NEC) → 日本たばこ産業(JT)(取締役(社外取締役候補予定者・2027-03-24の株主総会で決議予定))",
+    "x": "適時開示で確認。NEC顧問から。就任は株主総会の決議後(予定)",
+    "c": "開示",
+    "src": [
+     [
+      "適時開示(日本たばこ産業 2026-11-27)",
+      "https://www.release.tdnet.info/inbs/140120261127587472.pdf"
+     ]
+    ],
+    "k": "moves"
+   }
+  ],
+  "vc": [],
+  "deep": [
+   {
+    "d": "2026-11-27",
+    "t": "Humyn Labs(ヒューミン・ラボ)(Humyn Labs): ロボット・AI向けに、人が働く様子の一人称映像を集めて売る会社",
+    "x": "ロボット学習用データ。Accel主導でシリーズAが合計$47M(報道ベース)。人の移籍は確認できず / 設立 2026 / 本社 インド・ベンガルール(報道により米サンフランシスコ表記もあり) / 人: Manish Agarwal(共同創業者)、Ishank Gupta(共同創業者) / 出資: Accel 株式$26M(ラウンド合計$47M。報道ベース)、Prosus Ventures 非公表、Jump Trading 非公表、Lighthouse Canton $21M(報道ベース)、Trifecta Capital 非公表、BeeGlobal / Finserv Intelligenc",
+    "c": "報道",
+    "src": [
+     [
+      "MediaNama(2026/11/20)",
+      "https://www.medianama.com/2026/11/223-humyn-labs-training-data-physical-ai/"
+     ],
+     [
+      "TechCrunch(2026/11/18)(本文は開けず検索結果のみ)",
+      "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/"
+     ]
+    ],
+    "k": "deep"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "Taalas(タラス)(Taalas): AIモデルを直接チップに焼き込む推論専用チップの会社",
+    "x": "Tenstorrent創業者が興した2社目。AMDが約$2.9Bで買収(一部条件付き、報道ベース) / 設立 2023 / 本社 カナダ・トロント / 人: Ljubisa Bajic(共同創業者・CEO)、Lejla Bajic(共同創業者・COO)、Drago Ignjatovic(共同創業者・CTO) / 出資: Quiet Capital 非公表、Pierre Lamond(Lamond Ventures) 非公表、Fidelity ラウンド$169M、累計約$220M(報道ベース)、Fifth Quarter Ventures(セルビア・ベオグラード) 非公表 / 取引: AMD、M",
+    "c": "報道",
+    "src": [
+     [
+      "The Recursive(2026/11/23)",
+      "https://www.therecursive.com/taalas-acquisition-amd-ai-silicon/"
+     ],
+     [
+      "Tech.eu(2026/11/23)",
+      "https://tech.eu/2026/11/23/amd-acquires-ai-chip-startup-taalas-for-29b-to-advance-ai-inference-technology/"
+     ]
+    ],
+    "k": "deep"
+   },
+   {
+    "d": "2026-11-27",
+    "t": "Poolside(プールサイド)(Poolside): ソフトウェア開発向けの大規模言語モデルを作る会社",
+    "x": "GitHub元CTOが創業。Nvidiaが出資。出資の日付と最新の条件は報道の食い違いあり / 設立 2023 / 本社 米国サンフランシスコ(パリにも拠点) / 人: Jason Warner(共同創業者(Wikipediaでは President、2026年7月の記事では co-CEO))、Eiso Kant(共同創業者・CTO) / 出資: Bain Capital Ventures / DST Global / eBay ほか $500M(報道ベース)、Nvidia 最大$1B・評価額$12B(報道ベース) / 取引: AWS、CoreWeave、米国国防総省・RTX",
+    "c": "報道",
+    "src": [
+     [
+      "Wikipedia: Poolside AI(2026/11/27確認)",
+      "https://en.wikipedia.org/wiki/Poolside_AI"
+     ]
+    ],
+    "k": "deep"
+   }
+  ]
+ },
+ "found": [
+  {
+   "d": "2026-11-20",
+   "t": "Google, NVIDIA, AMD, Broadcom, Micron, Microsoft, TSMC → Anthropic(出資 26 billion)",
+   "x": "AnthropicのIPOと同時に、大手IT・半導体企業7社が合計260億ドルの議決権なし株式をIPO価格で取得。GoogleとNVIDIAはそれぞれ約100億(Gemini調査・自動の確かめを通過)",
+   "c": "報道",
+   "src": [
+    [
+     "The Futurum Group",
+     "https://futurumgroup.com/insights/anthropic-ipo-makes-its-biggest-suppliers-shareholders/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-11-19",
+   "t": "Merck → Isomorphic Labs(提携)",
+   "x": "未公開のがん標的に対するAI駆動型小分子創薬の戦略的共同研究を発表。Isomorphic LabsのAI創薬エンジンとMerckのデータ・経験を組み合わせる。 (Gemini調査・自動の確かめを通過)",
+   "c": "公式",
+   "src": [
+    [
+     "Merck(公式発表)",
+     "https://www.merck.com/?p=3705104"
+    ]
+   ],
+   "k": "money",
+   "kind": "提携"
+  },
+  {
+   "d": "2026-11-18",
+   "t": "Progressive Ventures(米パロアルト) / Progressive Ventures Fund I(1,224万ドル(最終クローズ、報道ベース))",
+   "x": "B2B AI創業者向けの初号ファンドが最終クローズ。8月に締め、11/18に発表。",
+   "c": "報道",
+   "src": [
+    [
+     "GlobeNewswire配信(financialcontent.com, 2026-11-18)",
+     "https://www.financialcontent.com/article/gnwcq-2026-11-18-progressive-ventures-closes-1224-million-fund-i-to-back-b2b-ai-founders-before-demo-day"
+    ],
+    [
+     "Yahoo Finance(2026-11)",
+     "https://finance.yahoo.com/technology/ai/articles/progressive-ventures-closes-12-24-110000383.html"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-11-17",
+   "t": "Giga Energy → 非公表のAIクラウド顧客(支援 10年・約10億ドル・60MW(契約額は報道ベース))",
+   "x": "米テキサス州ハント郡のAIデータセンターを賃貸。稼働は2027年春。本文未確認",
+   "c": "報道",
+   "src": [
+    [
+     "Black Ridge Research(2026-11-17)",
+     "https://www.blackridgeresearch.com/news-releases/giga-energy-signs-usd-1-billion-10-year-lease-for-60-mw-ai-data-center-in-hunt-county-us"
+    ],
+    [
+     "FourWeekMBA",
+     "https://fourweekmba.com/ai-giga-energys-1b-60mw-texas-lease-1-67m-per-mw-a-year/"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "Anthropic → OnePWR(Caterpillar発電機の発注)(支援 約34億ドル・約1.7GW(FT報道ベース。両社は取引条件を未確認))",
+   "x": "ガス発電機の発注を引き継ぎデータセンター電力を確保。本文未確認・数字は報道ベース",
+   "c": "報道",
+   "src": [
+    [
+     "Fortune(2026-11-10)",
+     "https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/"
+    ],
+    [
+     "TechRadar",
+     "https://techradar.com/pro/anthropic-is-spending-usd3-4-billion-on-natural-gas-turbines-to-avoid-the-ai-power-crisis-caterpillar-generators-capable-of-producing-up-to-1-7-gigawatts-of-electricity-could-power-the-next-generation-of-claude"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "Stage 2 Capital(米ボストン) / Venture Fund IV・Catalyst IV(2本合計)(合計1億ドル(クローズ、報道ベース))",
+   "x": "B2B向けAIの初期スタートアップに出資する2本のファンドが合計1億ドルで締め切り。",
+   "c": "公式",
+   "src": [
+    [
+     "PR Newswire(Stage 2 Capital 公式発表, 2026-11-10)",
+     "https://www.prnewswire.com/news-releases/stage-2-capital-closes-100m-and-puts-ai-powered-go-to-market-at-the-center-of-early-stage-venture-302934266.html"
+    ],
+    [
+     "AltAssets(2026-11)",
+     "https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/stage-2-capital-closes-100m-across-two-venture-funds-targeting-early-stage-b2b-ai-companies.html"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "Paradigm(主導)・WCM Investment Management・Layer Global・Valor Equity Partners・Fidelity → Zipline(出資 $15億(評価額 $215億))",
+   "x": "ドローン配送のZiplineの調達。2026年1月の評価額 $76億から約3倍。Walmartとの提携拡大も同時に報じられた。 20VCの手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "The Next Web(2026/11)",
+     "https://thenextweb.com/news/zipline-1-5bn-raise-21-5bn-valuation-walmart-300-drone-sites"
+    ],
+    [
+     "Dealroom(2026/11)",
+     "https://dealroom.co/news/169983-zipline-raises-1-5b-at-21-5b-valuation-to-scale-us-drone-delivery/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-11-05",
+   "t": "Bloom Energy → NTT DATA(支援 900MW(燃料電池。複数拠点の合計・価格非公表・出荷は2027年から))",
+   "x": "NTT DATAのデータセンターに燃料電池を主電源として導入",
+   "c": "公式",
+   "src": [
+    [
+     "NTT DATA公式(2026-11)",
+     "https://www.nttdata.com/en-us/news/2026/11/ntt-data-announces-agreement-with-bloom-energy"
+    ],
+    [
+     "DatacenterDynamics",
+     "https://datacenterdynamics.com/en/news/ntt-data-signs-900mw-fuel-cell-supply-deal-with-bloom-energy"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "Dialpad → Ada(買収 約$4.3億(全株式。報道ベース。CAD約$6億とする報道もあり、公式は金額を非開示))",
+   "x": "法的には合併の形で、実質はDialpadによるAda(カナダの顧客対応AI)の取り込み。Dialpadのクレイグ・ウォーカーが統合後のCEO、AdaのCEOマイク・マーチソンはチーフAIオフィサーに。 20VCの手がかりから探し、公式発表と複数の報道で確認。",
+   "c": "公式",
+   "src": [
+    [
+     "Dialpad公式(2026/11/4)",
+     "https://www.dialpad.com/press/dialpad-and-ada/"
+    ],
+    [
+     "CMSWire(2026/11)",
+     "https://www.cmswire.com/contact-center/dialpad-merges-with-ada-to-forge-agentic-cx-platform/"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-11-03",
+   "t": "Bessemer Venture Partners(主導) → fal(出資 $13億(評価額 $160億))",
+   "x": "生成メディア向けAI推論のfalの調達。Bloomberg報道を引くもので、falの公式発表は確認できず。ラウンドの呼び名(Series Fか延長か)は報道で分かれる。報道ベース。",
+   "c": "報道",
+   "src": [
+    [
+     "SiliconANGLE(2026/11/3)",
+     "https://siliconangle.com/2026/11/03/generative-media-inference-startup-fal-raises-1-3b-at-a-16b-valuation/"
+    ],
+    [
+     "Tech Funding News(2026/11)",
+     "https://techfundingnews.com/fal-1-3b-series-f-16b-valuation-ai-inference/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-11",
+   "t": "Evertrue Capital → Debut Fund(新しいファンド 17 million)",
+   "x": "AIとフィンテック分野に特化(Gemini調査・自動の確かめを通過)",
+   "c": "報道",
+   "src": [
+    [
+     "EverythingStartups",
+     "https://www.everythingstartups.com/new-ai-vc-funds"
+    ]
+   ],
+   "k": "money",
+   "kind": "新しいファンド"
+  },
+  {
+   "d": "2026-10-29",
+   "t": "DoorDash → Instacart(買収 約$170億(1株$65))",
+   "x": "DoorDashがInstacartを買収で合意。完了は2027年末〜2028年前半の見込みで、米独禁当局などの承認待ち。過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "開示",
+   "src": [
+    [
+     "DoorDash 8-K(プレスリリース、2026/10)",
+     "https://www.sec.gov/Archives/edgar/data/0001792789/000179278926000062/proddashex991-pressrelease.htm"
+    ],
+    [
+     "TechCrunch(2026/10/29)",
+     "https://techcrunch.com/2026/10/29/doordash-to-acquire-instacart-for-17b/"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-10-14",
+   "t": "Accel(主導)・Kleiner Perkins・既存投資家 → Modal(出資 $750M(Series D・評価額 $157.5億))",
+   "x": "AI向けクラウドのModalの調達。年間売上の run rate が $10億超。過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "The Next Web(2026/10/14)",
+     "https://thenextweb.com/news/modal-750m-series-d-15-75bn-valuation"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-10-01",
+   "t": "DIG Ventures(英ロンドン) / DIG Ventures Fund III(1億2,000万ドル(クローズ、報道ベース)) LP: Horsley Bridge・Sofina・Granite・米国の大学基金、Slack・Datadog・Supercellなどの創業者",
+   "x": "欧州のAI基盤分野のプレシード・シード向け。約30社に出資予定。",
+   "c": "報道",
+   "src": [
+    [
+     "Tech.eu(2026-10-01)",
+     "https://tech.eu/2026/10/01/dig-ventures-closes-120m-fund-iii-to-back-europes-ai-infrastructure-startups"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-09-17",
+   "t": "Atreides Management・Mubadala Capital・Valor Equity Partners(共同主導)・Founders Fund・NVIDIA・QIA ほか → Crusoe(出資 $39億(Series F 初回クローズ・評価額 $309億))",
+   "x": "AIデータセンターのCrusoeの資金調達。会社の発表では目標 $39億の初回クローズ(最終額は変わりうる)。前回は2025年10月の $13.8億・評価額 $100億。 過去の動画・番組(20VC)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026/9/17)",
+     "https://techcrunch.com/2026/09/17/crusoe-raises-3-9b-to-build-massive-data-centers-and-small-modular-ai-factories/"
+    ],
+    [
+     "SiliconANGLE(2026/9/17)",
+     "https://siliconangle.com/2026/09/17/ai-data-center-builder-crusoe-valued-at-30-9b-in-3-9b-round/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-09-16",
+   "t": "Bain Capital Ventures(米) / Fund XI(16億ドル(クローズ、報道ベース)) LP: 年金基金・大学基金・財団など(個別名は未確認)",
+   "x": "AI・初期向けの11号ファンド。年金基金や大学基金などが出資。",
+   "c": "報道",
+   "src": [
+    [
+     "Alternatives Watch(2026-09-16)",
+     "https://www.alternativeswatch.com/2026/09/16/bain-capital-ventures-bcv-1-6-billion-fund-xi-ai/"
+    ],
+    [
+     "HedgeCo(2026-09)",
+     "https://hedgeco.net/news/?p=95825"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-09-15",
+   "t": "Radical Ventures(カナダ) / Radical Breakouts Fund(10億ドル超(初回クローズ、最終額は未確定・報道ベース)) LP: PSP Investments・CPP Investments・HOOPP・TD銀行・BMOなどカナダの機関投資家7社",
+   "x": "カナダ史上最大のVCファンド。AI後期向け。年金基金などがLP。",
+   "c": "報道",
+   "src": [
+    [
+     "Cantech Letter(2026-09-15)",
+     "https://www.cantechletter.com/newswires/radical-ventures-announces-the-largest-venture-capital-fund-in-canadian-history/"
+    ],
+    [
+     "Unite.AI(2026-09)",
+     "https://www.unite.ai/radical-ventures-secures-over-us-1b-at-first-close-of-late-stage-ai-fund/"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-09-14",
+   "t": "Intrepid Growth Partners / Intrepid Growth Partners AI Fund(初号)(5.25億ドル(クローズ、報道ベース)) LP: Temasek・英国British Business Bankなど80社超(報道ベース)",
+   "x": "AI成長期向けの初号。複数の国の政府系資金がLPとして参加。",
+   "c": "報道",
+   "src": [
+    [
+     "The Next Web(2026-09-14)",
+     "https://thenextweb.com/news/intrepid-growth-partners-525m-ai-fund-state"
+    ],
+    [
+     "Let's Data Science(2026-09)",
+     "https://letsdatascience.com/news/intrepid-growth-partners-closes-525-million-ai-fund-e84a442a"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-09-08",
+   "t": "Mistral AI → Samsung Electronics, EQT-managed Scaleup Europe Fund, PSG Equity (リード投資家), ASML, NVIDIA 他(出資 (Series D) 30億ユーロ (約35.8億ドル))",
+   "x": "調達後の企業評価額は210億ユーロ超 (約243.9億ドル)。(Gemini調査・自動の確かめを通過)",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch",
+     "https://techcrunch.com/2026/09/08/mistral-raises-e3b-as-sovereign-ai-becomes-big-business/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資 (Series D)"
+  },
+  {
+   "d": "2026-08-16",
+   "t": "Stripe → OpenRouter(買収 約$70億超(報道により$7〜8億超でばらつき。当初報道は約$100億))",
+   "x": "2026/7/23に約$100億で交渉と報じられ、8/16にFortuneが$70億超で合意と報道。両社は金額を公表しておらず報道ベース。完了は未確認。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Fortune(2026/8/16)",
+     "https://fortune.com/2026/08/16/stripe-7-billion-deal-ai-firm-openrouter-acquisition/"
+    ],
+    [
+     "TNW",
+     "https://thenextweb.com/news/stripe-openrouter-10-billion-ai-model-marketplace-acquisition"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-08-12",
+   "t": " → Accel(ファンドレイズ 35億ドル)",
+   "x": "4つの早期ステージファンド（グローバル拡張ファンド、米国早期ステージファンド、欧州/イスラエルファンド、インドファンドIX）(Gemini調査・自動の確かめを通過)",
+   "c": "報道",
+   "src": [
+    [
+     "Accel Raises $3.5B Across Four Early-Stage Funds (2026)",
+     "https://fundmomentum.vc/blog/accel-3-5b-four-early-stage-funds-india-europe-us-2026"
+    ]
+   ],
+   "k": "money",
+   "kind": "ファンドレイズ"
+  },
+  {
+   "d": "2026-08-05",
+   "t": "ニキータ・ビア(Nikita Bier): X(プロダクト責任者) → X(アドバイザー)(プロダクト責任者を退き、アドバイザーに)",
+   "x": "約13か月在任。本人がXで発表と報じられた(本人の投稿は未確認)。後任は報道で確認できず。 過去の動画・番組の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "TNW",
+     "https://thenextweb.com/news/nikita-bier-steps-down-x-head-of-product"
+    ],
+    [
+     "Engadget",
+     "https://engadget.com/2231302/x-head-of-product-nikita-bier-leaving-the-company-one-year-after-joining/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-08-05",
+   "t": "ジェフ・ディーン(Jeff Dean): Google(チーフサイエンティスト) → Discovery Loop(共同創業)(Sanjay Ghemawat と共同で創業。Alphabetが出資しクラウドの提携先に)",
+   "x": "27年勤めたGoogleを退社。Oriol Vinyals・Quoc Le も参加と報道。Demis Hassabis の役割変更も同時に発表と報じられた。 過去の動画・番組(20VC・All-In・TBPN)の手がかりから探し、検索結果の複数の報道が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Search Engine Land(2026/8)",
+     "https://searchengineland.com/google-leadership-changes-with-jeff-dean-out-demis-hassabis-role-change-and-more-484387"
+    ],
+    [
+     "DatacenterDynamics",
+     "https://www.datacenterdynamics.com/en/news/google-chief-scientist-jeff-dean-departs-demis-hassabis-steps-down-as-deepmind-ceo/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-08-04",
+   "t": "Bending Spoons → Airtable(買収 企業価値 $12.85億(全額現金。純現金込みの株式価値は約 $22.5億))",
+   "x": "Bending Spoonsの上場後で初の買収。完了は年内の見込みで規制当局の承認が条件(2026/11/23時点の完了は未確認)。 過去の動画・番組の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "開示",
+   "src": [
+    [
+     "Bending Spoons 6-K(SEC)",
+     "https://www.sec.gov/Archives/edgar/data/0002004711/000200471126000009/bsp_ex99-1.htm"
+    ],
+    [
+     "SiliconANGLE(2026/8/4)",
+     "https://siliconangle.com/2026/08/04/bending-spoons-acquire-productivity-software-startup-airtable-1-285b/"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-08",
+   "t": "Nvidia → Poolside(出資 $10億の出資(評価額$120億・出資前)+約$60億のライセンス料(報道ベース))",
+   "x": "手がかりの「$12B deal」は評価額で、取引額ではない点に注意。Poolsideの技術(Model Factory)の非独占ライセンスと100人超の社員がNvidiaのNemotron開発に参加と報道。 過去の動画・番組(20VC・All-In・TBPN)の手がかりから探し、検索結果の複数の報道が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Nvidia開発者フォーラムの報道要約",
+     "https://forums.developer.nvidia.com/t/nvidia-is-reportedly-spending-6-billion-to-build-one-of-the-world-s-most-powerful-open-weight-ai-models/381011/2"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "Citadel → Situational Awareness(上場株の運用分)(買収 上場株の大半(報道ベース。規模は約$160億という報道と、総資産が約$200億→約$100億になったという報道があり不一致))",
+   "x": "AI関連の損失で追加担保を求められた同ファンドが、上場株の大半をCitadelに売却。Anthropic株は手元に残ると報じられた。全て報道ベース。 過去の動画・番組の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Bloomberg Law(2026/7/30)",
+     "https://news.bloomberglaw.com/mergers-and-acquisitions/citadel-buys-bulk-of-situational-awareness-ai-stock-wagers-2"
+    ],
+    [
+     "Semafor(2026/7/30)",
+     "https://www.semafor.com/article/07/30/2026/high-flying-hedge-fund-sells-holdings-to-citadel-after-ai-losses"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-07-29",
+   "t": "中国の国家AI産業投資基金ほか(主導の一部。全投資家は未公表) → Moonshot AI(出資 $35億(評価額 $350億。報道ベース))",
+   "x": "当初目標の$10〜20億を超えて集まったとBloombergが報道。会社の公式発表は確認できず。 過去の動画・番組の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Dealroom(2026/7/29)",
+     "https://dealroom.co/news/141770-moonshot-ai-hits-35b-valuation-on-3-5b-raise-eyes-50b-ahead-of-ipo/"
+    ],
+    [
+     "TechNode(2026/7/30)",
+     "https://technode.com/2026/07/30/moonshot-ai-reportedly-closes-3-5-billion-round-at-35-billion-valuation/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-24",
+   "t": "Brookfield → Naver(出資 最大90億ドル(Nvidiaの10億ドルと合わせ約100億ドル。報道ベース))",
+   "x": "Naverの創業者が7/24のサンフランシスコAIサミットで発表。Brookfieldが独占的な資本パートナー、Nvidiaは10億ドルを出資。世界のAIインフラ事業を広げる狙い。相関図にまだなかった続報(Nvidia→Naverも同じ件)。",
+   "c": "報道",
+   "src": [
+    [
+     "Korea JoongAng Daily(2026-07-25)",
+     "https://www.koreajoongangdaily.com/business/naver-secures-combined-10-billion-investment-from-nvidia-brookfield/12791136"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-23",
+   "t": "Sequoia Capital(主導)・a16z・Jane Street・Diffusion・Argo・SK hynix → Etched(出資 $300M(Series C・評価額 $103億))",
+   "x": "AI推論チップのEtchedが7か月で評価額を約2倍に。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "SiliconANGLE(2026/7/23)",
+     "https://siliconangle.com/2026/07/23/ai-chip-startup-etched-doubles-valuation-10-3b-new-300m-round/"
+    ],
+    [
+     "HPCwire(Etched発表)",
+     "https://www.hpcwire.com/off-the-wire/etched-raises-300m-to-scale-production-of-frontier-scale-inference-hardware/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-22",
+   "t": "a16z(主導)・Bain Capital・Fifth Wall・Uber → Atoms(Travis Kalanick)(出資 $17億(株式))",
+   "x": "KalanickのAtoms(CloudKitchensなどを統合)が調達。Ben Horowitzが取締役に加わる。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026/7/22)",
+     "https://techcrunch.com/2026/07/22/travis-kalanicks-robotics-company-raises-1-7b-led-by-a16z/"
+    ],
+    [
+     "SiliconANGLE(2026/7/23)",
+     "https://siliconangle.com/2026/07/23/industrial-automation-startup-atoms-raises-1-7b-funding/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-16",
+   "t": "Atreides Management・Index Ventures・TCV(主導)、Evantic・Lightspeed・NVIDIA(既存) → Fireworks AI(出資 $15億(シリーズD・評価額 $175億))",
+   "x": "AI推論基盤のFireworksが年間売上10億ドル超と発表。動画の説明の「$17B」は報道・公式の$17.5Bと異なるため後者を採用。 過去の動画・番組(TBPN・20VC・All-In)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "CNBC(2026/07/16)",
+     "https://www.cnbc.com/2026/07/16/fireworks-nvidia-cloud-ai-startup-value.html"
+    ],
+    [
+     "SiliconANGLE(2026/07/16)",
+     "https://siliconangle.com/2026/07/16/ai-infrastructure-startup-fireworks-closes-1-5b-round-17-5b-valuation/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-15",
+   "t": "Stripe・Advent International → PayPal(買収提案 1株$60.50・評価額$530億超(報道ベース・未成立))",
+   "x": "Reuters報道。PayPalは応じておらず合意なし。約$500億の融資確約と報じられた。Blockの参加は確認できず(手がかりの説明にあった Block は外した)。 過去の動画・番組(20VC・All-In・TBPN)の手がかりから探し、検索結果の複数の報道が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Bloomberg Law(Reuters引用,2026/7/15)",
+     "https://news.bloomberglaw.com/business-and-practice/stripe-advent-offer-to-buy-paypal-for-53-billion-reuters-says"
+    ],
+    [
+     "Semafor(2026/7/15)",
+     "https://semafor.com/article/07/15/2026/stripe-and-advent-bid-53b-for-paypal"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収提案"
+  },
+  {
+   "d": "2026-06-16",
+   "t": "SpaceX → Cursor(Anysphere)(買収 $600億(全株式取引))",
+   "x": "SpaceXがCursorの運営会社Anysphereを買収すると発表。4月に$600億で買う権利を得ていた経緯あり。完了時期は報道で割れる(GovConWireは2026年第3四半期見込み、Wikipediaは8/14完了)ため、完了は未確認。 過去の動画・番組(TBPN・20VC・All-In)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "CNBC(2026/06/16)",
+     "https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html"
+    ],
+    [
+     "Bloomberg(2026/06/16)",
+     "https://www.bloomberg.com/news/articles/2026-06-16/spacex-cements-60-billion-deal-to-take-over-ai-startup-cursor"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-06-01",
+   "t": "Berkshire Hathaway ほか(公募・市場売り出し) → Alphabet(Google)(出資 株式調達 約$800億→最終 $847.5億(うちBerkshireへの私募 $100億))",
+   "x": "AIインフラ投資のための株式調達。6/1に$800億で発表、6/2に$847.5億へ増額。金額は発表時と確定額で異なる。 過去の動画・番組(TBPN・20VC・All-In)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026/06/01)",
+     "https://techcrunch.com/2026/06/01/alphabet-plans-to-raise-80-billion-to-pay-for-ai-buildout/"
+    ],
+    [
+     "SEC 8-K(Alphabet)",
+     "https://www.sec.gov/Archives/edgar/data/0001652044/000119312526257724/d83560dex991.htm"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-04-21",
+   "t": " → Accel(ファンドレイズ 50億ドル)",
+   "x": "Leaders Fund V（後期ステージ）と6億5000万ドルのサイドカーファンド(Gemini調査・自動の確かめを通過)",
+   "c": "報道",
+   "src": [
+    [
+     "Accel Raises $5B Leaders Fund V for Late-Stage AI Investments 2026",
+     "https://fundmomentum.vc/blog/accel-5b-leaders-fund-v-ai-late-stage-2026"
+    ]
+   ],
+   "k": "money",
+   "kind": "ファンドレイズ"
+  },
+  {
+   "d": "2026-03-31",
+   "t": "ダグ・レオーネ(Doug Leone): (2022年に退任) → Sequoia Capital(会長)(新設の取締役会会長。再び投資の発掘・主導も行う)",
+   "x": "2022年にRoelof Bothaへ交代して退いた後の復帰。Sequoiaが投資を主導すると確認と報じられた。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "36Kr(2026/3)",
+     "https://eu.36kr.com/en/p/3748135369114116"
+    ],
+    [
+     "TechCrunch(2026/11/4)",
+     "https://techcrunch.com/2026/11/04/sequoia-hits-rewind-undoing-20-years-of-expansion/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-02-26",
+   "t": "Pengchuan Zhang: Meta → OpenAI(研究者(世界シミュレーション・ロボティクス))",
+   "x": "MetaのFAIRで約3.75年。OpenAIへ移ると本人が表明と報道。本文未確認(サイトに接続できず検索結果の要約のみ)",
+   "c": "報道",
+   "src": [
+    [
+     "量子位 QbitAI(2026-02)",
+     "https://www.qbitai.com/2026/02/382657.html"
+    ],
+    [
+     "36Kr(2026-02)",
+     "https://eu.36kr.com/en/p/3698659222023813"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-02-17",
+   "t": "ジャック・アルトマン(Jack Altman): Alt Capital(創業者・Lattice共同創業者) → Benchmark(ジェネラル・パートナー(5人目))",
+   "x": "Benchmarkが発表。Alt Capitalのチーム数人も合流と報じられた。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026/2/17)",
+     "https://techcrunch.com/2026/02/17/jack-altman-joins-benchmark-as-gp/"
+    ],
+    [
+     "Bloomberg(2026/2/17)",
+     "https://www.bloomberg.com/news/articles/2026-02-17/benchmark-hires-jack-altman-sees-recent-ai-bets-surge"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-02-15",
+   "t": "ピーター・シュタインベルガー(Peter Steinberger): OpenClaw(作者) → OpenAI(次世代の個人向けエージェントを担当)",
+   "x": "Sam Altmanが2026/2/15にXで発表。OpenClaw自体は独立した財団のオープンソースとして続く(買収ではなく人の採用と報じられている)。 過去の動画・番組の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Bloomberg(2026/2/15)",
+     "https://www.bloomberg.com/news/articles/2026-02-15/openai-hires-openclaw-ai-agent-developer-peter-steinberg"
+    ],
+    [
+     "Help Net Security(2026/2/16)",
+     "https://www.helpnetsecurity.com/2026/02/16/openclaw-creator-peter-steinberger-joins-openai/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-02-12",
+   "t": "Anthropic の既存・新規投資家(GIC・Coatue が主導) → Anthropic(出資 $300億(Series G・評価額 $3,800億=出資後))",
+   "x": "D.E. Shaw・Dragoneer・Founders Fund・ICONIQ・MGX が共同主導。MicrosoftとNVIDIAの先に発表した出資の一部を含む。 過去の動画・番組の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Anthropic 公式発表(2026/2/12)",
+     "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation"
+    ],
+    [
+     "Bloomberg Law",
+     "https://news.bloomberglaw.com/financial-accounting/anthropic-finalizes-30-billion-funding-at-380-billion-value"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-01-27",
+   "t": "Meta → Corning(提携 最大$60億(2030年まで・上限))",
+   "x": "MetaがAIデータセンター用の光ファイバーケーブルをCorningから買う複数年の契約。金額は「最大」で上限。Corningはノースカロライナ州の工場を増強し、Metaが最初の大口顧客。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Meta 公式ニュースルーム(2026/1/27)",
+     "https://about.fb.com/news/2026/01/meta-6-billion-agreement-corning-support-us-manufacturing/"
+    ],
+    [
+     "Fortune(2026/1/27)",
+     "https://fortune.com/2026/01/27/corning-meta-deal-175-year-old-company-ai-data-center-boom/"
+    ]
+   ],
+   "k": "money",
+   "kind": "提携"
+  },
+  {
+   "d": "2026-01-22",
+   "t": "Capital One → Brex(買収 $51.5億(現金約27.5億+株式約1,060万株))",
+   "x": "Capital Oneが法人カード・経費管理のBrexを買収する契約。完了は2026年中ごろの見込み。創業者CEOのPedro Franceschiは続投。2021年の評価額$123億より大きく低い。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Capital One 公式(2026/1/22)",
+     "https://capitalone.com/about/newsroom/capital-one-to-acquire-brex/"
+    ],
+    [
+     "Nasdaq(公式プレスリリース)",
+     "https://www.nasdaq.com/press-release/capital-one-acquire-brex-2026-01-22"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2026-01-09",
+   "t": "(各LP・投資家) → Andreessen Horowitz(a16z)(出資 $150億超(新ファンド5本、成長ファンド$67.5億が最大))",
+   "x": "a16zが過去最大の資金を新ファンドで調達したと発表。AI・暗号資産・防衛などに投資する。ファンド数や一部の内訳は報道で差がある。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Axios(2026/1/9)",
+     "https://www.axios.com/2026/01/09/andreessen-horowitz-15-billion-for-new-funds"
+    ],
+    [
+     "TechCrunch(2026/1/9)",
+     "https://techcrunch.com/2026/01/09/the-venture-firm-that-ate-silicon-valley"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-12-16",
+   "t": "Insight Partners・Fidelity・J.P. Morgan Asset Management(主導) → Databricks(出資 $40億超(Series L・評価額 $1,340億))",
+   "x": "Databricksが調達を発表。年間売上の run rate は$48億超(前年比55%超増)。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Databricks 公式リリース(2025/12/16)",
+     "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-4-8b-revenue-run-rate-growing-55-year-over-year"
+    ],
+    [
+     "Reuters(Yahoo Finance経由)",
+     "https://finance.yahoo.com/news/data-analytics-firm-databricks-valued-133536194.html"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-12-02",
+   "t": "Paradigm(主導)・Sequoia・a16z・Meritech・IVP・ARK Invest・Anthos・CapitalG・Y Combinator → Kalshi(出資 $10億(Series E・評価額 $110億))",
+   "x": "予測市場Kalshiの調達。10月の$3億・評価額$50億から約2か月で上積み。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Kalshi 公式発表(2025/12/2)",
+     "https://news.kalshi.com/p/kalshi-11-billion-valuation-series-e"
+    ],
+    [
+     "Business Wire(2025/12/2)",
+     "https://www.businesswire.com/news/home/20251202735424/en/Kalshi-Reaches-%2411-Billion-Valuation-as-App-Takes-over-America"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-12-02",
+   "t": "Sequoia Capital(主導) → Ricursive Intelligence(出資 $3,500万(シード・評価額 $7.5億))",
+   "x": "GoogleのAlphaChip出身(Anna Goldie・Azalia Mirhoseini)のAIチップ設計ラボの最初の調達。のちに2026年にLightspeed主導の$3億(Series A)あり。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Ricursive 公式リリース(PR Newswire 2025/12/2)",
+     "https://www.prnewswire.com/news-releases/ricursive-intelligence-launches-frontier-ai-lab-to-transform-semiconductor-design-and-accelerate-path-toward-artificial-superintelligence-302630776.html"
+    ],
+    [
+     "Sequoia 公式記事",
+     "https://sequoiacap.com/article/partnering-with-ricursive-intelligence-a-premier-frontier-lab-pioneering-ai-for-chip-design"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-12-02",
+   "t": "Bending Spoons → Eventbrite(買収 約$5億(全額現金・1株$4.50))",
+   "x": "イベントチケットのEventbriteを非公開化。2026年上期に完了見込みと発表、のち完了の報道。 過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Tech.eu(2025/12/2)",
+     "https://tech.eu/2025/12/02/bending-spoons-to-acquire-eventbrite-in-500m-all-cash-deal"
+    ],
+    [
+     "TicketNews(2026/3・完了)",
+     "https://www.ticketnews.com/2026/03/bending-spoons-finalizes-purchase-of-eventbrite/"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2025-12-01",
+   "t": "ジョン・ジャナンドレア(John Giannandrea): Apple → 退任(2026年春に引退予定)(機械学習・AI戦略の上級副社長(顧問として残り、春に引退))",
+   "x": "Appleが発表。後任のAI責任者にAmar Subramanyaが就任。2026年4月の株式確定で退任と報道",
+   "c": "公式",
+   "src": [
+    [
+     "Apple Newsroom(2025-12-01)",
+     "https://www.apple.com/newsroom/2025/12/john-giannandrea-to-retire-from-apple/"
+    ],
+    [
+     "Complete AI Training(2026-04)",
+     "https://completeaitraining.com/news/apple-ai-chief-john-giannandrea-exits-after-eight-years-as/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2025-11-20",
+   "t": "アーロン・ソーンダース(Aaron Saunders): Boston Dynamics → Google DeepMind(ハードウェア工学担当VP(ロボット))",
+   "x": "ボストン・ダイナミクス元CTO。22年在籍後DeepMindへ。Geminiのロボット制御を進める(報道ベース)",
+   "c": "報道",
+   "src": [
+    [
+     "The Decoder(2025-11)",
+     "https://the-decoder.com/google-deepmind-taps-boston-dynamics-former-cto-to-build-the-android-of-robots/"
+    ],
+    [
+     "WinBuzzer(2025-11-20)",
+     "https://winbuzzer.com/2025/11/20/google-deepmind-hires-former-boston-dynamics-cto-to-lead-android-for-robots-hardware-push-xcxwbn/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2025-08-19",
+   "t": "既存投資家(Series K) → Databricks(出資 評価額 $1000億超(Series K。$10億調達はReuters報道))",
+   "x": "Databricksが Series K のターム・シートを発表。調達額は公式では非開示。過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "公式",
+   "src": [
+    [
+     "Databricks 公式リリース(2025/08/19)",
+     "https://www.databricks.com/company/newsroom/press-releases/databricks-raising-series-k-investment-100-billion-valuation"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-08-14",
+   "t": "Radical Ventures・Inovia Capital(主導)・AMD Ventures ほか → Cohere(出資 $5億(評価額 $68億))",
+   "x": "カナダの企業向けAI、Cohereの調達。オンタリオ州の医療年金(HOOPP)が新規。同時にジョエル・ピノー氏がチーフAIオフィサー、CFOにフランソワ・シャドウィック氏。 過去の動画・番組(20VC)の手がかりから探し、公式発表と複数の報道で確認。",
+   "c": "公式",
+   "src": [
+    [
+     "Cohere公式ブログ(2025/8)",
+     "https://cohere.com/blog/august-2025-funding-round"
+    ],
+    [
+     "Dealroom(2025/8)",
+     "https://dealroom.co/news/112535-cohere-raises-500m-hits-6-8b-valuation-to-expand-enterprise-ai/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-07-13",
+   "t": "SpaceX → xAI(出資 $20億(報道ベース、$50億の調達の一部))",
+   "x": "WSJが報じ、各社が転載。両社は当時コメントせず。報道ベース。過去の動画・番組(20VC・TBPN・Big Technology)の手がかりから探し、WebSearchで複数の報道・公式の一致を確認(本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "Fox Business(WSJ報道の転載、2025/07/13)",
+     "https://www.foxbusiness.com/technology/elon-musks-spacex-invest-2-billion-his-xai-startup-report"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-06-18",
+   "t": "Wix → Base44(買収 初回約$8,000万(現金)+2029年までの追加支払い(公式)。20-Fの購入対価総額は約$9,216万)",
+   "x": "創業者マオル・シュロモ氏が1人で作ったAIアプリ作成サービスをWixが買収。ブランドは維持。 過去の動画・番組(20VC)の手がかりから探し、公式発表と複数の報道で確認。",
+   "c": "公式",
+   "src": [
+    [
+     "Wix公式リリース(GlobeNewswire 2025/6/18)",
+     "https://www.globenewswire.com/news-release/2025/06/18/3101508/0/en/Wix-Further-Expands-into-Vibe-Coding-with-Acquisition-of-Base44-a-Hyper-Growth-Startup-that-Simplifies-Web-and-App-Creation-with-AI.html"
+    ],
+    [
+     "Calcalist(2025/6)",
+     "https://www.calcalistech.com/ctechnews/article/s1iflnlelx"
+    ]
+   ],
+   "k": "money",
+   "kind": "買収"
+  },
+  {
+   "d": "2024-02-20",
+   "t": "Sridhar Ramaswamy: Google (内部) → Google Cloud(CEO, Google Cloud's AI unit)",
+   "x": "内部での再編・昇進(Gemini調査・自動の確かめを通過)",
+   "c": "公式",
+   "src": [
+    [
+     "Google Cloud Blog",
+     "https://cloud.google.com/blog/topics/leadership-growth/sridhar-ramaswamy-leads-google-cloud-ai"
+    ]
+   ],
+   "k": "moves"
+  }
+ ],
+ "counts": {
+  "updates": 0,
+  "money": 22,
+  "moves": 1,
+  "vc": 0,
+  "deep": 3,
+  "found": 54,
+  "edges": 76
+ },
+ "edge_kinds": {
+  "move": 16,
+  "acq": 13,
+  "inv": 40,
+  "deal": 7
+ },
+ "made": "2026-11-30 09:38"
+}

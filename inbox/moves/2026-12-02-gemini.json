@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-02",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "瀧野 諭吾",
+   "name_ja": "",
+   "from": "イオレ",
+   "to": "WOODMAN株式会社",
+   "role": "取締役会長",
+   "date": "2026-11-30",
+   "note": "WOODMAN株式会社の完全子会社化に伴い、イオレ代表取締役社長 兼 CEOが就任。(Gemini調査・自動の確かめを通過)",
+   "src": [
+    [
+     "prtimes.jp",
+     "https://prtimes.jp/main/html/rd/p/000000337.000030850.html"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "gemini"
+  },
+  {
+   "name_en": "Brian McCarson",
+   "name_ja": "",
+   "from": "Microchip Technology",
+   "to": "PMC Solutions Inc.",
+   "role": "CEO",
+   "date": "2026-11-29",
+   "note": "Microchip Technologyのデータセンターソリューション事業部（DCS）分離に伴いCEOに就任。(Gemini調査・自動の確かめを通過)",
+   "src": [
+    [
+     "EE Times Japan",
+     "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-12-02.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}

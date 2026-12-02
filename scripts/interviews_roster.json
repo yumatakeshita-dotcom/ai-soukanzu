@@ -1,0 +1,119 @@
+{
+ "_note": "インタビュー集に載せる人(足すだけ)。aliases は題名に出る名前(英語・日本語)。co は相関図の会社のキー(任意)",
+ "people": [
+  {
+   "k": "altman",
+   "ja": "サム・アルトマン",
+   "en": "Sam Altman",
+   "role": "OpenAI CEO",
+   "co": "openai",
+   "aliases": [
+    "Sam Altman",
+    "サム・アルトマン"
+   ]
+  },
+  {
+   "k": "dario",
+   "ja": "ダリオ・アモデイ",
+   "en": "Dario Amodei",
+   "role": "Anthropic CEO",
+   "co": "anthropic",
+   "aliases": [
+    "Dario Amodei",
+    "ダリオ・アモデイ"
+   ]
+  },
+  {
+   "k": "huang",
+   "ja": "ジェンスン・フアン",
+   "en": "Jensen Huang",
+   "role": "NVIDIA 創業者・CEO",
+   "co": "nvidia",
+   "aliases": [
+    "Jensen Huang",
+    "ジェンスン・フアン",
+    "ジェンセン・ファン"
+   ]
+  },
+  {
+   "k": "musk",
+   "ja": "イーロン・マスク",
+   "en": "Elon Musk",
+   "role": "SpaceX・Tesla・xAI",
+   "co": "xai",
+   "aliases": [
+    "Elon Musk",
+    "イーロン・マスク"
+   ]
+  },
+  {
+   "k": "hassabis",
+   "ja": "デミス・ハサビス",
+   "en": "Demis Hassabis",
+   "role": "Google DeepMind CEO",
+   "co": "gdm",
+   "aliases": [
+    "Demis Hassabis",
+    "デミス・ハサビス"
+   ]
+  },
+  {
+   "k": "nadella",
+   "ja": "サティア・ナデラ",
+   "en": "Satya Nadella",
+   "role": "Microsoft CEO",
+   "co": "microsoft",
+   "aliases": [
+    "Satya Nadella",
+    "Nadella",
+    "サティア・ナデラ"
+   ]
+  },
+  {
+   "k": "karpathy",
+   "ja": "アンドレイ・カルパシー",
+   "en": "Andrej Karpathy",
+   "role": "元OpenAI・元Tesla AI責任者",
+   "aliases": [
+    "Andrej Karpathy",
+    "Karpathy",
+    "アンドレイ・カルパシー"
+   ]
+  },
+  {
+   "k": "zuckerberg",
+   "ja": "マーク・ザッカーバーグ",
+   "en": "Mark Zuckerberg",
+   "role": "Meta CEO",
+   "co": "meta",
+   "aliases": [
+    "Mark Zuckerberg",
+    "Zuckerberg",
+    "マーク・ザッカーバーグ"
+   ]
+  },
+  {
+   "k": "pichai",
+   "ja": "サンダー・ピチャイ",
+   "en": "Sundar Pichai",
+   "role": "Google・Alphabet CEO",
+   "co": "google",
+   "aliases": [
+    "Sundar Pichai",
+    "Pichai",
+    "サンダー・ピチャイ"
+   ]
+  },
+  {
+   "k": "son",
+   "ja": "孫正義",
+   "en": "Masayoshi Son",
+   "role": "ソフトバンクグループ会長兼社長",
+   "aliases": [
+    "Masayoshi Son",
+    "孫正義",
+    "孫社長"
+   ]
+  }
+ ]
+}
