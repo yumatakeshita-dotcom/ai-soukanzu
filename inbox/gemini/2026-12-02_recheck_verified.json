@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-02",
+ "source": "保留のやり直し",
+ "results": [
+  {
+   "item": {
+    "会社名": "Google DeepMind",
+    "関係": "移籍",
+    "相手": "Anthropic",
+    "金額": "",
+    "日付": "2026-06",
+    "出典URL": "https://www.inc.com/georgia-fearn/google-put-one-executive-in-charge-of-gemini-after-eight-prominent-researchers-leave/91385451",
+    "確かさ": "報道",
+    "備考": "",
+    "人物": "John Jumper",
+    "役職": "Scientist",
+    "移籍元": "Google DeepMind",
+    "移籍先": "Anthropic",
+    "既存の名前": [
+     "Google DeepMind",
+     "Anthropic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt0r2qN97ma0XiCc9MuljqdDopy3roZ8yB6ZBqh9xoetKBwV3vzVOJ9HsTMSEWt5bchsjkScg9unSooC2Idxv_CPbo_d55-uQdBHTYVuUCE7b7RDxjDPKJGEPmKO4yciD1peeW1535Q_vJSzijcZYGCwtfo1oC3xrzr8XdZ5bjhV5G0p2d-m7LPZGR6A7jNz2DrJUZv-QuxQdpEtihtYgUUNdZ-Da0d6OTqIX9BwYJW1e2k_cvEUvemg==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 403"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 403,
+     "final": "https://www.inc.com/georgia-fearn/google-put-one-executive-in-charge-of-gemini-after-eight-prominent-researchers-leave/91385451"
+    },
+    "dup": "",
+    "date": [
+     "相関図の同じ組み合わせの日付(2026-11-24)と違う(別の出来事かもしれない)"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-28)",
+    "未確認: クラウドから出典のページにつながらない(HTTP 403)。人が開いて確かめる",
+    "日付: 相関図の同じ組み合わせの日付(2026-11-24)と違う(別の出来事かもしれない)"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Alphabet",
+    "関係": "買収",
+    "相手": "CSM",
+    "金額": "",
+    "日付": "2026-02",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAkgmrgHajV_LxVkyCxmWIapDHb0rSKVCGJz1JlPO_v3a43FDD8FJ8N4ylCYfV0N70b91_0HR_eLipB3lb_ApPs7x1YhB1cpu7O3ZqcrRjwUiI_4JRyVV9H1kWu2bYIZ2KMQurfr8CaMHbrwlTopdEEb8b1olJeRy-cuPSPye4QgsonMd6U8-MEy6yiBZ7FGxV-xIzX-RCMjb7n3wRScGJauo=",
+    "確かさ": "報道",
+    "備考": "AIベースの3Dアセットおよびゲームスクリプト提供企業",
+    "既存の名前": [
+     "Alphabet"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAkgmrgHajV_LxVkyCxmWIapDHb0rSKVCGJz1JlPO_v3a43FDD8FJ8N4ylCYfV0N70b91_0HR_eLipB3lb_ApPs7x1YhB1cpu7O3ZqcrRjwUiI_4JRyVV9H1kWu2bYIZ2KMQurfr8CaMHbrwlTopdEEb8b1olJeRy-cuPSPye4QgsonMd6U8-MEy6yiBZ7FGxV-xIzX-RCMjb7n3wRScGJauo="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-28)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "ON Semiconductor",
+    "関係": "買収",
+    "相手": "Ferric",
+    "金額": "$600 million",
+    "日付": "2026-11-29",
+    "出典URL": "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang",
+    "確かさ": "報道",
+    "備考": "AIデータセンター向け電力供給技術を強化するため",
+    "既存の名前": [],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGb1UiKwCmvCcjX07XVV1lLcDEo_STBqu5Z1JhvwU0Eu88urCz_0vA6R_XO7j-fdadqAMr9Y9lH68cVrmZ8ZwsW47Saj6JqD60wZI33z_A1GLLsMfhDJJxHbu_7WClXDhdKO04_DZBi6Pb6HoZZouPert-0D1mOtSSGsp9N0Q1qYNof36CENRV_yPYcfxEmpGvePs24m_4cZ9",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "状態": "エラー",
+     "詳細": "HTTP 403"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 403,
+     "final": "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(3回目。最初の確かめ: 2026-11-30)",
+    "未確認: クラウドから出典のページにつながらない(HTTP 403)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "AMD",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "World Labsの買収に伴う就任",
+    "人物": "Fei-Fei Li",
+    "役職": "EVP and Chief Scientist",
+    "移籍元": "World Labs (CEO)",
+    "移籍先": "AMD",
+    "既存の名前": [
+     "AMD"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Etisalat",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "",
+    "人物": "Hriday Ravindranath",
+    "役職": "Chief AI and Platform Officer",
+    "移籍元": "Orange Business (Chief Digital & Information Officer)",
+    "移籍先": "Etisalat",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Capital One",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "記事にフルネームの記載なし",
+    "人物": "Kevin",
+    "役職": "Chief Data and AI Officer",
+    "移籍先": "Capital One",
+    "既存の名前": [
+     "Capital One"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Eptura",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "",
+    "人物": "Nuala Larkin",
+    "役職": "Chief AI Officer",
+    "移籍先": "Eptura",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  }
+ ]
+}

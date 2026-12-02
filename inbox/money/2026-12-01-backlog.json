@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-01",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "from": "a16z(主導)・Lightspeed・Lux Capital・DCVC",
+   "to": "Unconventional AI",
+   "kind": "出資",
+   "amount": "$4.75億(シード・評価額 $45億)",
+   "date": "2025-12-08",
+   "note": "元Databricks AI責任者ナヴィーン・ラオ創業のAI向け省電力コンピュータ企業。ラオ本人も$1,000万を同条件で出資。最大$10億まで広げる構想。 過去の動画・番組(a16z)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Yahoo Finance(Unconventional AIが$475Mのシードを確認)",
+     "https://finance.yahoo.com/news/unconventional-ai-confirms-massive-475m-002416708.html"
+    ],
+    [
+     "MIT Sloan Management Review ME",
+     "https://www.mitsloanme.com/article/unconventional-ai-raises-475-million-seed-round-at-4-5-billion-valuation/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "SoftBank",
+   "to": "Nvidia(保有株の全売却)",
+   "kind": "売却",
+   "amount": "約$58.3億(約3,210万株)",
+   "date": "2025-11-11",
+   "note": "ソフトバンクグループが決算で、10月にNvidia株をすべて売ったと開示。OpenAIなどAI投資の資金に充てる。 過去の動画・番組(TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "日本経済新聞(Nikkei Asia 2025/11)",
+     "https://asia.nikkei.com/business/softbank/softbank-sells-entire-nvidia-stake-for-5.8bn-as-openai-drives-profits"
+    ],
+    [
+     "The Japan Times(2025/11/12)",
+     "https://www.japantimes.co.jp/business/2025/11/12/companies/softbank-nvidia-stake/"
+    ],
+    [
+     "Bloomberg(2025/11/11)",
+     "https://www.bloomberg.com/news/articles/2025-11-11/softbank-s-profit-surges-after-boost-from-soaring-ai-valuations"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

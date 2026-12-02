@@ -1,0 +1,108 @@
+https://latent.space/wiki/scott-wu/
+
+Scott Wu — Latent Space Skip to content The AI Engineer publication Search ⌘ K Search Latent Space
+ Filter by type Result type All None Articles Only ⓘ Essays and analysis from Latent Space. AI News Only ⓘ News briefings about AI models, tools, and research. Podcasts Only ⓘ Recorded conversations with AI builders and researchers. Community Only ⓘ Community pages and resources. People Only ⓘ Sourced wiki profiles of people working in AI. Organizations Only ⓘ Sourced wiki profiles of companies and organizations. Topics Only ⓘ Sourced wiki entries explaining AI topics and concepts. Writeups Only ⓘ Grounded explanations linked to original sources. Search mode ? Search tips Keyword matches words; semantic matches meaning and exact titles or names; hybrid combines both. In keyword mode, use quotation marks for exact phrases. Author matches published credits. Year applies to posts; wiki entries have no author or publication year. You can also use author:"Ada" or type:podcast in non-regex searches.
+ Keyword Semantic Hybrid Regex Published Any year 2026 2025 2024 2023 2022 Author Reset filters 
+ Explore articles, conversations, and the wiki.
+ Try a search: context engineering agents retrieval augmented generation Open full search Appearance Light Dark System Subscribe Welcome back ⌄ Signed in with Google Email & account Membership & billing View paid plans Sign out 
+ Menu Browse · People Person · Latent Space wiki Scott Wu
+ Cognition co-founder Scott Wu’s work on Devin centers on AI that executes software tasks, learns from deployment, and leaves humans to decide what to build.
+ As of 2026-09-20 9 sources On this page
+ On this page Scott Wu is Cognition’s co-founder and, as identified in his June 2026 David Senra interview , its CEO. His central bet is that AI should work as a software-engineering coworker: carrying out multi-step tasks in its own environment and returning work for human review. He describes the broader ambition conditionally: if Devin succeeds, it becomes “the way that humans can tell their computers what to do.” [3] [7] 
+ From prototype to useful engineering work
+ Wu introduced Devin in a March 12, 2024 announcement . The team equipped it with a shell, code editor, and browser in a sandboxed compute environment, combining those tools with long-term reasoning and planning. The intended workflow included real-time progress reports, user feedback, and collaboration on design choices—not simply generating a block of code. [4] 
+ Cognition reported that Devin resolved 13.86% of issues end-to-end on a random 25% subset of SWE-bench, a benchmark drawn from real GitHub issues. Devin was unassisted; comparison models were told which files to edit. Those were historical launch results, and Wu later acknowledged that the release was a prototype demonstration rather than an enterprise-ready product. [4] [3] 
+ Wu recalled an early success in which Devin set up MongoDB after the team had repeatedly encountered errors. Instead of asking a chatbot for each next step and manually executing its advice, they let Devin run commands and work through the problem. He said he could not sleep afterward—but also described it as their one success at that point and substantially better than an average run. [3] 
+ Unsuccessful early pilots pushed Wu and the team toward repetitive, scoped tasks , particularly migrations and version upgrades. His reasoning was specific: these jobs contain enough variation to defeat a fixed script, yet offer repeated patterns and tight feedback loops that an agent can use to diagnose and correct mistakes. Broad architecture problems required more context and judgment than the early system could reliably supply. [3] 
+ Wu described a migration at Nubank as the team’s first successful deployment. He and the whole team flew to Brazil, sat with Nubank’s engineers, tried parts of the work manually, and learned what Devin needed to read and understand. They then adapted the agent and its orchestration to that particular task. In his account, getting the first customer working meant nearly building the product for one company. [3] 
+ Model choice, output, and independence
+ In June 2026, Wu explained Devin as a compound model system that selects models for different tasks and subtasks. Investigating a ticket, reproducing a bug, examining logs, debugging, testing, and preparing a change for review impose different demands. Difficult reasoning may warrant the strongest available model; repetitive work may favor speed, cost, and an easily verified answer. He said Devin dynamically chooses among external providers, Cognition’s own models, and open-source models. [3] 
+ Wu connects provider neutrality to customer value: Cognition should help teams choose models and workflows that produce useful results efficiently. He criticized ranking engineers by token consumption, arguing instead for measuring completed work and output. His preference for an independent company is similarly qualified rather than absolute: “We would sell if we thought it was the most ambitious thing to do.” [3] 
+ The Windsurf decision
+ On July 14, 2025, Wu announced a signed definitive agreement to acquire Windsurf . His stated rationale combined Devin’s autonomous agent with Windsurf’s IDE and go-to-market organization. In their July 2026 joint retrospective, Wu and Jeff Wang recalled complementary needs: Cognition sought a go-to-market organization, while Windsurf sought engineering capacity. Their cloud agent and IDE also offered distinct product starting points. [5] [6] 
+ Wu said employee treatment was a priority in structuring the agreement. He credited his work with Jeff Wang and announced financial participation for all Windsurf employees, waived vesting cliffs, and fully accelerated vesting for work to date. These were the deal commitments he published, rather than a promise about subsequent staffing retention. [5] 
+ Human context and the pace of change
+ In his May 2026 Colossus interview , Wu identified accumulated “soft context” as an important remaining human advantage. An engineer may remember why a system was originally designed one way, which bug appeared months earlier, or how a team’s conventions differ from others’. He distinguished retrieving those relevant memories from merely having a large context window, and discussed continual learning—updating model weights from experience—as an active research direction. [7] 
+ Wu’s optimistic vision emphasizes creativity and self-expression. He credits co-founder Walden Yan with the Minecraft analogy of moving from survival mode to creative mode, where people can concentrate on what they want to make. His stated concern is the friction caused by rapid change: unequal access, inadequate preparation, and cyber attackers adopting powerful capabilities faster than defenders. He argues that education and broad access must keep pace with technical progress. [7] 
+ Before Cognition, Wu competed internationally in programming, worked on financial-software performance, and co-founded Lunchclub. That earlier history supplies context for both his engineering experience and the collaborators he later gathered around AI. [8] [7] [9] 
+ Earlier foundations: competitions, Addepar, and Lunchclub
+ Wu won International Olympiad in Informatics gold medals representing the United States in 2012, 2013, and 2014 . The official competition record lists 600 points and rank 1 among 311 contestants in 2014. He recalled that national competitions and training camps also formed a lasting circle of friends, many of whom later joined him in starting Cognition. [8] [7] 
+ Wu recalled working at Addepar on performance engineering and optimization for financial analytics, alongside substantial recruiting work. He then attended Harvard for about two years before dropping out. In summer 2017, he moved to San Francisco to start what became Lunchclub with Vlad Novakovski, whom he had known through Addepar. [7] 
+ According to Wu, the initial scheduling and personal catch-up app gradually shifted toward professional introductions and deciding which new people users should meet. Forbes separately recognized Wu and Hayley Leibson as Lunchclub co-founders in its 2020 Consumer Technology 30 Under 30 list , published in December 2019. Wu recalled leaving Lunchclub in June 2022, following growth and monetization difficulties and a period in which he spent extended time in Louisiana caring for his mother. [7] [9] 
+ Wu subsequently explored ideas with Steven Hao and Andrew He and became increasingly absorbed in AI around ChatGPT’s emergence. He recalled that Sam Altman’s November 17, 2023 firing accelerated plans already underway to start a reasoning-focused lab. The group gathered collaborators in a Burlingame hacker house to experiment. Wu resisted presenting the whole career as predetermined: “I can tell the retroactive version of the story where it was all on purpose, but I don’t think that’s quite the truth.” [7] 
+ Timeline
+ Summer 2017 founding Starts what becomes Lunchclub with Vlad Novakovski 
+In summer 2017, he moved to San Francisco to start what became Lunchclub with Vlad Novakovski, whom he had known through Addepar. [7] 
+ June 2022 role Leaves Lunchclub 
+Wu recalled leaving Lunchclub in June 2022, following growth and monetization difficulties and a period in which he spent extended time in Louisiana caring for his mother. [7] 
+ November 17, 2023 milestone Altman’s firing accelerates plans for a reasoning lab 
+He recalled that Sam Altman’s November 17, 2023 firing accelerated plans already underway to start a reasoning-focused lab. [7] 
+ March 12, 2024 release Introduces Devin 
+Wu introduced Devin in a March 12, 2024 announcement. [4] 
+ July 14, 2025 milestone Announces agreement to acquire Windsurf 
+On July 14, 2025, Wu announced a signed definitive agreement to acquire Windsurf. [5] 
+ June 2026 project Explains Devin’s task-specific model selection 
+In June 2026, Wu explained Devin as a compound model system that selects models for different tasks and subtasks. [3] 
+ Sources
+ 1 ChatGPT Codex: The Missing Manual Accessed 2026-09-20 
+ 2 🕰️ The Oral History of Windsurf (ft. Varun Mohan, Scott Wu, Jeff Wang, Kevin Hou, Anshul R) Accessed 2026-09-20 
+ 3 Scott Wu, Cognition - David Senra Accessed 2026-09-20 
+ 4 Introducing Devin, the first AI software engineer Accessed 2026-09-20 
+ 5 Cognition’s acquisition of Windsurf Accessed 2026-09-20 
+ 6 One Year of Building Together Accessed 2026-09-20 
+ 7 The Wu Tapes: Q&A with Cognition's Scott Wu Accessed 2026-09-20 
+ 8 Scott Wu — International Olympiad in Informatics Statistics Accessed 2026-09-20 
+ 9 Lunchclub: Hayley Leibson, 25, and Scott Wu, 22 — 2020 30 under 30: Consumer Technology Accessed 2026-09-20 
+ Model source and teaching reviews passed. Human editorial review pending. This profile describes the sources as of 2026-09-20.
+ At a glance
+ role Cognition co-founder and CEO (June 2026) [3] project Devin [4] concept Compound model systems [3] education Harvard; left after about two years [7] founder Lunchclub co-founder [7] In Latent Space
+ 0 original posts · 0 writeups
+ 9 sources ↓ × The AI Engineer publication Conversations that move AI forward.
+ Meet the people building it. Then go deeper.
+ Get the newsletters ↓ Mark Zuckerberg Meta Satya Nadella Microsoft Cat Wu Anthropic Boris Cherny Anthropic Diogo Almeida TypeSafe Jeff Dean Google George Hotz tiny corp Noam Brown OpenAI Katelyn Lesse Anthropic Dylan Patel SemiAnalysis Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z Explore ↗ Guests and affiliations at the time of recording. ← → Join Latent Space.
+ Sign in with Google, or get the newsletter by email.
+ Choose your newsletters All newsletters Latent Space 2–3 times a week AI engineering insights and conversations. Browse samples ↗ Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z × From the conversation OpenAI’s road to AGI
+ A conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.
+ Read the story ↗ Watch episode ↗ × From the conversation Claude Code’s next era
+ Thariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.
+ Read the story ↗ Watch episode ↗ × From the conversation Why this time is different
+ Marc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.
+ Read the story ↗ Watch episode ↗ AI for Science 2–3 times a month How AI is changing scientific discovery. Browse samples ↗ Mark Zuckerberg & Priscilla Chan Biohub · CZI Anima Anandkumar Caltech John Platt Google × From the conversation Can AI help cure all disease?
+ Priscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.
+ Read the story ↗ Watch episode ↗ × From the conversation Foundation models for physics
+ Anima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.
+ Read the story ↗ Watch episode ↗ × From the conversation The AI scientist
+ John Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.
+ Read the story ↗ Watch episode ↗ AINews Every weekday The day’s essential AI news. Browse samples ↗ Read sample ↗ MCP Apps Read sample ↗ AI Combinator Read sample ↗ Kimi K2.5 × From the briefing Apps arrive inside Claude
+ Anthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.
+ Read the issue ↗ × From the briefing Sam Altman’s AI Combinator
+ What Sam Altman’s town hall reveals about building startups in the age of AI.
+ Read the issue ↗ × From the briefing Kimi K2.5 raises the open-model bar
+ Moonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.
+ Read the issue ↗ Loading Google sign-in…
+ or subscribe by email Email address Subscribe free Free. Change your preferences or unsubscribe any time.
+ Explore Latent Space Pro → Full weekday AINews by email. Support our work. Choose your newsletters All newsletters Latent Space 2–3 times a week AI engineering insights and conversations. Browse samples ↗ Greg Brockman OpenAI Thariq Shihipar Anthropic Marc Andreessen a16z × From the conversation OpenAI’s road to AGI
+ A conversation with Greg Brockman about OpenAI’s path to AGI, alongside our analysis of GPT-5, Codex, and the shift to agentic coding.
+ Read the story ↗ Watch episode ↗ × From the conversation Claude Code’s next era
+ Thariq Shihipar on Claude Code’s next era: prompts, harnesses, plugins, and agents—and what it takes to keep pace with the frontier.
+ Read the story ↗ Watch episode ↗ × From the conversation Why this time is different
+ Marc Andreessen on the future of the browser, Pi and OpenClaw, and why this wave of AI feels different.
+ Read the story ↗ Watch episode ↗ AI for Science 2–3 times a month How AI is changing scientific discovery. Browse samples ↗ Mark Zuckerberg & Priscilla Chan Biohub · CZI Anima Anandkumar Caltech John Platt Google × From the conversation Can AI help cure all disease?
+ Priscilla Chan and Mark Zuckerberg on Biohub’s plans for frontier AI and virtual biology, and the ambition to cure or prevent disease.
+ Read the story ↗ Watch episode ↗ × From the conversation Foundation models for physics
+ Anima Anandkumar on modeling the physical world, from weather to fusion reactors, and why physics needs more than language models.
+ Read the story ↗ Watch episode ↗ × From the conversation The AI scientist
+ John Platt on automating science, tackling climate change, and how the next generation can contribute in the age of AI.
+ Read the story ↗ Watch episode ↗ AINews Every weekday The day’s essential AI news. Browse samples ↗ Read sample ↗ MCP Apps Read sample ↗ AI Combinator Read sample ↗ Kimi K2.5 × From the briefing Apps arrive inside Claude
+ Anthropic brings interactive apps into Claude with an open MCP standard for richer AI interfaces.
+ Read the issue ↗ × From the briefing Sam Altman’s AI Combinator
+ What Sam Altman’s town hall reveals about building startups in the age of AI.
+ Read the issue ↗ × From the briefing Kimi K2.5 raises the open-model bar
+ Moonshot’s multimodal model brings competitive coding, native image and video understanding, and parallel agents.
+ Read the issue ↗ Uncheck all to create an account without newsletter emails.
+ Finish 
+ Email preferences Subscribe to the newsletter Sign out Sign in to manage preferences Use a different email Help us reach your inbox. We recently moved email providers. Look for Latent Space in your inbox, Spam or Promotions. If we're in Spam, mark the message as “Not spam,” then move it to your inbox. This helps future emails reach you.
+ Keep exploring
+ Discover technical newsletters we recommend, then explore Latent Space membership. Both are optional.
+ Discover newsletters View paid plans 
+ Continue reading Your newsletter choice is optional. How we use your account data .

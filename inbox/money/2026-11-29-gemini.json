@@ -1,0 +1,43 @@
+{
+ "date": "2026-11-29",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Evertrue Capital",
+   "to": "Debut Fund",
+   "kind": "新しいファンド",
+   "amount": "17 million",
+   "date": "2026-11",
+   "note": "AIとフィンテック分野に特化(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "EverythingStartups",
+     "https://www.everythingstartups.com/new-ai-vc-funds"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "欧州連合 (EU)",
+   "to": "Sovereign Tech Equity Fund (STEF)",
+   "kind": "新しいファンド設立提案",
+   "amount": "50 billion",
+   "date": "2026-11-25",
+   "note": "AIおよび量子企業への高リスク投資を目的とした新ファンド設立の検討報道 (金額はユーロ)(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Silicon Republic",
+     "https://www.siliconrepublic.com/business/ft-eu-eyes-e50bn-fund-for-high-risk-investments-in-ai-quantum"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-11-29.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}
