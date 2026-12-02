@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-03",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Radical Ventures・Khosla Ventures(主導)",
+   "to": "Discovery Loop(ジェフ・ディーン共同創業)",
+   "kind": "出資",
+   "amount": "12億ドル(シード。報道ベース。評価額は非公表)",
+   "date": "2026-12-02",
+   "note": "ディーンが12/2に公表。Lightspeed・Kleiner Perkins・Doerr Capital・Alphabetと個人200人超も参加",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "The Next Web(2026-12-02)",
+     "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+    ],
+    [
+     "Reuters経由 CTV News(2026-12-02)",
+     "https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Alphabet",
+   "to": "Discovery Loop(ジェフ・ディーン共同創業)",
+   "kind": "出資",
+   "amount": "金額非公表(12億ドルのシードに参加。報道ベース)",
+   "date": "2026-12-02",
+   "note": "ディーンはGoogleを8月に退社して創業。Alphabetは出資者の1社",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "The Next Web(2026-12-02)",
+     "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "General Catalyst・AMP PBC(主導)",
+   "to": "River AI(イゴール・バブシュキン創業)",
+   "kind": "出資",
+   "amount": "11億ドル(シード+シリーズA。報道ベース。評価額は非公表)",
+   "date": "2026-08-11",
+   "note": "元xAI共同創業者の会社。NVIDIA・AMD Ventures・Y Combinator・Temasekも参加。今回の12/2のYC動画で「10億ドル超・年間売上1億ドル超」と紹介",
+   "quote": "River AI went from 0 to $100M rev in the blink of an eye",
+   "video": "https://www.youtube.com/watch?v=78uR65ljtUU",
+   "src": [
+    [
+     "The Next Web(2026-08-11)",
+     "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+    ],
+    [
+     "X @garrytan(2026-12-02)",
+     "https://x.com/garrytan/status/2128197322295431449"
+    ],
+    [
+     "YC Lightcone 動画説明文(2026-12-02)",
+     "https://www.youtube.com/watch?v=78uR65ljtUU"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "NVIDIA・AMD Ventures",
+   "to": "River AI(イゴール・バブシュキン創業)",
+   "kind": "出資",
+   "amount": "金額非公表(11億ドルのラウンドに戦略出資。報道ベース)",
+   "date": "2026-08-11",
+   "note": "オープンな重みのモデルを自社で育てたい企業向け。NVIDIAは米国のオープンモデル支援の公開書簡にも署名",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "The Next Web(2026-08-11)",
+     "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Amazon",
+   "to": "Decart(最適化ソフト部門と創業者・技術者)",
+   "kind": "買収",
+   "amount": "約75億ドル(Bloombergの報道。Amazonは金額を公表せず)",
+   "date": "2026-11-23",
+   "note": "AIモデルではなく最適化ソフト(DOS)の技術が対象。Trainiumチップ向け。規制当局の承認待ち",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Latin Times(2026-11-28)",
+     "https://www.latintimes.com/amazon-decart-ai-startup-acquisition-nvidia-601901"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "調べた範囲: YouTube4チャンネル(公式RSSの説明文)。字幕は取得できず(やり直しは10分で時間切れ、2本はyt_retry.txtに残す)。見た動画: 新しい11本(YC: He Helped Build Grok…/78uR65ljtUU、Paul Graham/7t-cUDouVkw、Jet Engine/-ieJwYq4j-o、Cheeky Pint: United's biggest bet/yrzHNQeKJQ8、Colin and Samir 5本)=説明文のみ。過去分: AI at Meta 5本、Cheeky Pint 4本(Revolut関連は説明文が空)=説明文のみ、お金の事実なし。動画で拾えたお金の話はYCのRiver AI回(10億ドル超・年間売上1億ドル超は説明文の記述)のみ。ニュース: Discovery Loop(TNW・Reuters/CTV本文確認)、River AI(TNW本文確認。8/11のラウンドで過去に未記録)、Amazon-Decart(Latin Times本文確認、Bloomberg報道の又聞き)。既に記録済みのため除外: Applied Compute、Instinct、Ineffable、Jeff Dean移籍。Xの対象アカウント(money)29件超のうち@garrytanの投稿1件を確認(本人: Garry Tan、2026-12-02)。記事からたどれた投稿は0件。"
+}
