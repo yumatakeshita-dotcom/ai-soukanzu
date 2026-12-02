@@ -1,0 +1,43 @@
+{
+ "date": "2026-11-29",
+ "kind": "money",
+ "items": [
+  {
+   "from": "",
+   "to": "Accel",
+   "kind": "ファンドレイズ",
+   "amount": "35億ドル",
+   "date": "2026-08-12",
+   "note": "4つの早期ステージファンド（グローバル拡張ファンド、米国早期ステージファンド、欧州/イスラエルファンド、インドファンドIX）(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Accel Raises $3.5B Across Four Early-Stage Funds (2026)",
+     "https://fundmomentum.vc/blog/accel-3-5b-four-early-stage-funds-india-europe-us-2026"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "",
+   "to": "Accel",
+   "kind": "ファンドレイズ",
+   "amount": "50億ドル",
+   "date": "2026-04-21",
+   "note": "Leaders Fund V（後期ステージ）と6億5000万ドルのサイドカーファンド(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Accel Raises $5B Leaders Fund V for Late-Stage AI Investments 2026",
+     "https://fundmomentum.vc/blog/accel-5b-leaders-fund-v-ai-late-stage-2026"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-11-29-2.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}

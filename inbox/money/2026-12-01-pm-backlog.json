@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-01",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)午後の回。",
+ "items": [
+  {
+   "from": "Cursor(Anysphere)",
+   "to": "Graphite",
+   "kind": "買収",
+   "amount": "金額非公開(報道:直近評価額$2.9億を大きく上回る)",
+   "date": "2025-12-19",
+   "note": "AIコード編集のCursorが、コードレビューのGraphiteを買収する正式合意を発表。Graphiteは別製品・別チームのまま運営。 過去の動画・番組(TBPN・20VC)の手がかりから探し、公式発表と複数の報道の検索結果で確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Cursor公式ブログ「Graphite is joining Cursor」",
+     "https://cursor.com/blog/graphite"
+    ],
+    [
+     "Tessl(2025/12)",
+     "https://tessl.io/blog/cursor-acquires-graphite-to-bridge-code-creation-and-review"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  },
+  {
+   "from": "Hims & Hers Health",
+   "to": "Eucalyptus",
+   "kind": "買収",
+   "amount": "最大$11.5億(うち約$2.4億が完了時の現金。動画説明の$15億とは合わない)",
+   "date": "2026-02-19",
+   "note": "米Hims & Hersが豪Eucalyptusを買収。2026/6/2に完了と発表。 過去の動画・番組(TBPN・20VC)の手がかりから探し、公式発表と複数の報道の検索結果で確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "SEC 8-K プレスリリース(2026/02/19)",
+     "https://www.sec.gov/Archives/edgar/data/1773751/000177375126000010/a260219_pressreleasexproje.htm"
+    ],
+    [
+     "CNBC(2026/02/19)",
+     "https://www.cnbc.com/2026/02/19/hims-hers-health-to-acquire-australias-eucalyptus-for-up-to-1point15-billion.html"
+    ]
+   ],
+   "confidence": "開示",
+   "via": "backlog"
+  }
+ ]
+}

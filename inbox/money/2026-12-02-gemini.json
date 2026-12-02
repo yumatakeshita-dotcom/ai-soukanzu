@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-02",
+ "kind": "money",
+ "items": [
+  {
+   "from": "イオレ",
+   "to": "WOODMAN株式会社",
+   "kind": "買収",
+   "amount": "",
+   "date": "2026-11-30",
+   "note": "株式交換による完全子会社化。GPUサーバーの調達・販売からデータセンター開発・電力確保・冷却・運用まで一貫提供体制を構築し、AIインフラ事業を強化する目的。(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "prtimes.jp",
+     "https://prtimes.jp/main/html/rd/p/000000337.000030850.html"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "gemini"
+  },
+  {
+   "from": "NVIDIA",
+   "to": "米国外のAI特化型クラウド事業者",
+   "kind": "規制強化",
+   "amount": "",
+   "date": "2026-12-01",
+   "note": "GPUの個体と設置場所を確認するツール「Fleet Intelligence」の利用を義務化し、先端AI半導体の輸出管理体制を強化。(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Impress Watch",
+     "https://www.watch.impress.co.jp/docs/news/2160848.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "川崎地質",
+   "to": "日本エコシステム",
+   "kind": "業務提携",
+   "amount": "",
+   "date": "2026-11-30",
+   "note": "地下データセンター事業に関する業務提携。(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "株探",
+     "https://s.kabutan.jp/news/n202612010452/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "Microchip Technology",
+   "to": "PMC Solutions Inc.",
+   "kind": "事業分離",
+   "amount": "",
+   "date": "2026-11-29",
+   "note": "データセンターソリューション事業部（DCS）を新会社「PMC Solutions Inc.」として分離し、今後12～18カ月以内の新規株式公開（IPO）を目指す(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "EE Times Japan",
+     "https://eetimes.itmedia.co.jp/ee/articles/2611/30/news080.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-12-02.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}
