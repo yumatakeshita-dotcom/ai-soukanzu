@@ -44,3 +44,11 @@ Wikidata・Commons に自由に使える写真が見つからなかった人。�
 ## 作り直し方
 `python3 scripts/make_photo_credits.py` で `site/credits.html` を作り直せる(元データは `photo_licenses.json`)。
 新しい写真を足したときは、Commons のライセンスと作者を確かめてこの一覧にも足す。
+
+## 2026/12/02 追記: イニシャル表示の10人にCommonsの自由な写真があるか再確認
+クラウド環境から commons.wikimedia.org・wikidata.org・upload.wikimedia.org に届くことを確かめた(混むと429が返るので間隔をあけて調べた)。結果は **10人とも自由な写真は見つからず、イニシャル表示のまま**。
+- Wikidata に写真(P18)が付いていない: Katrina Lake(Q48720237)、Max Jaderberg(Q92418766)、Jill Hazelbaker(Q6192865)、Ivan Zhang(Q133848571)、出木場 久征(Q108109656)、峰岸 真澄(Q11476138)
+- Commons の名前検索で本人の写真が出ない: 上の6人、Rony Kahan(同名の別人のみ)、Andrew Macdonald(Uber。同名の別人のみ)、伊藤 博樹・高橋 健太(Boost Capital。同名の別人のみ)
+- 英語版Wikipediaの Katrina Lake のページにも写真なし
+- 分からないまま: Andrew Macdonald(Uber)のWikidata項目は見つからず、日本語版Wikipediaは混雑で確かめられなかった
+Commons に写真が載ったら差し替える(新しい写真は上のとおり photo_licenses.json に足して `python3 scripts/make_photo_credits.py`)。
