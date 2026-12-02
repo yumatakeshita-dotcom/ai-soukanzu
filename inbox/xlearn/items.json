@@ -558,6 +558,30 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-02"
+  },
+  {
+   "id": "2026-11-25-perplexity-pro-weekly-computer",
+   "kind": "新機能",
+   "company": "Perplexity",
+   "date": "2026-11-25",
+   "title_en": "Perplexity Pro now includes weekly Computer usage",
+   "title_ja": "Perplexity Proに、エージェント機能「Computer」の週ごとの利用枠が付く",
+   "translation_ja": "Perplexity公式ブログより:「多くのPro契約者から、Perplexity Computerの利用をProに含めてほしいという声がありました。本日から含まれます。」「これまでProにはエージェント基盤のクレジットも利用枠も含まれていませんでした。今後は、含まれる利用枠が、クレジット残高ではなく週ごとのメーターとして表示されます。」",
+   "what_ja": "有料のPro全プランで、Computer(Perplexityのエージェント機能)を毎週一定量使えるようになりました。使い方の流れは、まず含まれる枠を使い、尽きたらアカウントのクレジットに切り替わり、どちらも無く自動チャージもオフならタスクが止まります。週は最初のComputer利用から7日で、使い切れなかった分は繰り越されません。自動チャージは最初はオフです。含まれる枠だけだと努力レベルは「Light」で動き、上のレベル(最大Ultra)はクレジットがあると使えます。体験用・無料のPro、Max、Enterpriseは従来の扱いのままです。",
+   "howto": [
+    "設定の「Usage and credits」にある「Included in Pro」で、残りの割合とリセット日を見る",
+    "デスクトップまたはスマホで Computer のタスクを実行する(Projectsなどの機能も使える)",
+    "枠が尽きたら、クレジットを買うか、週のリセットを待つ。自動チャージは同じ設定画面でオン・オフできる"
+   ],
+   "howto_note": "枠の具体的な量(何回分か)は公式本文に書かれておらず、未確認です。",
+   "sources": [
+    [
+     "Perplexity公式ブログ(2026/11/25)",
+     "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-26"
   }
  ]
 }
