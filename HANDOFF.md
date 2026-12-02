@@ -55,6 +55,8 @@
 - 2026-11-29: 時価総額1〜9位(Apple・NVIDIA・Microsoft・Amazon・Alphabet・Tesla・Broadcom・Meta)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)に足した。足りなかった取締役は新しい人物として追加(NVIDIA5人・Microsoft1人・Tesla4人・Broadcom6人・Meta12人)。出典は `*_proxy`(開示)。PR #145・#147(Lilly・SpaceX)の上に積んだ。残り: 12位以降(Walmart・JPMorganなど)。MicrosoftのホフマンとジョンストンはMicrosoftの2026年の委任状の候補者一覧になく、NVIDIAのノラ・ジョンソンも5/12の委任状にない(現職かは未確認、手を付けていない)
 - 2026-11-29: 時価総額12〜20位(Walmart・JPMorgan・Berkshire・Micron・AMD・Visa・ExxonMobil・J&J・Mastercard)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)・人物に足した(新しい人物は約85人、既存の人物には経歴だけ追加)。出典は `*_proxy`(開示)。PR #151 の上に積んだ。Visaの委任状は2025/12/8版(次の版はまだ)。マージ後はサイトの確認のみ。残り: 21位以降(AbbVie・Costco・Chevronなど)、会社をまたぐ兼任(Weinbergerは JPM と J&J、Gorskyは Apple・IBM・JPM など)を線にする作業
 
+- 2026-12-03: 12/4 Brookfield回のnote本文(posts/drafts/2026-12-04_note-brookfield.md、約3,600字)を作成。材料カード40枚を出典と1枚ずつ照合し(posts/research/2026-12-04_brookfield-ai-partners/card_check.md)、訂正カードF041〜F044を足した。Bloom枠250億ドルは公式(2026-06-30)で確認済み。verify 0件
+
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)
