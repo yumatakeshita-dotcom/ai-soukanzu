@@ -20,13 +20,37 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/01 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/02 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新機能</span><span>2026-12-01</span><span class="cf cf-公式">公式</span></div>
+<h2>OpenAIとAWSが提携を拡大(サイバー向けモデルをAmazon Bedrockで提供)</h2><p class="en">OpenAI and AWS expand partnership at re:Invent</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>本日、AWSとの取り組みを広げます。Amazon Bedrock上のサイバー向けモデル、対象顧客向けのクレジット、共同のエンジニアリング支援を通じて、企業がサイバー防御を強め、AIを本番運用に乗せられるようにします。対象のAWS顧客は、Daybreak Redで GPT‑6 Cyber、Daybreak Blueで GPT‑6 Sol と GPT‑6 Luna を使えます。GPT‑6.2 Cyber は近日Bedrockに登場します。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>OpenAIの公式発表です。対象のAWS利用企業は、自社アプリの弱点探しや防御の試験のために、サイバー向けモデル(GPT‑6 Cyber、GPT‑6 Sol、GPT‑6 Luna)をAmazon Bedrock上で使えるようになりました。GPT‑6.2 Cyber は近日提供予定です。重要産業の対象顧客には、OpenAIが出す最大2,500万ドルのAWSクレジット(1社5万ドル、2027年3月31日まで)があります。Bedrock Managed Agents for OpenAI は公開プレビューです。AWSとOpenAIの技術者がお客様の環境に入る共同支援の枠組みも始まります。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>対象のAWS顧客は、Daybreak Red(GPT‑6 Cyber)またはDaybreak Blue(GPT‑6 Sol・GPT‑6 Luna)からAmazon Bedrock上で使う</li><li>クレジットは重要産業の対象顧客のみ。対象かどうかは公式ページの案内で確認する</li></ol><p class="note">申し込みの具体的な手順は公式ページ本文に書かれておらず、「Learn more and get started」のリンク先で確認が必要です(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/openai-aws-reinvent-2026/" rel="noopener" target="_blank">OpenAI公式(2026/12/1)</a></div>
+</article>
+<article class="card" data-co="Anthropic">
+<div class="meta"><span class="co">Anthropic</span><span class="kind">新機能</span><span>2026-12-01</span><span class="cf cf-公式">公式</span></div>
+<h2>Claude が Apple Watch に対応(音声で会話)</h2><p class="en">Claude for Apple Watch</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Apple Watch から Claude と音声で会話できるようになりました。Claude for Apple Watch は全プラン(Free、Pro、Max、Ultra、Team、Enterprise)で使えます。Enterpriseプランでは初期設定でオフで、Claude for Intune や一部の組織では使えません。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Anthropic公式のリリースノートに載った新機能です。腕時計から声でClaudeと話せます。Enterpriseでは初期状態でオフです。報道ではwatchOS 26以降・iPhoneアプリの更新が必要とされますが、この公式ページの本文では確認できていません(未確認)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>iPhoneのClaudeアプリを最新にして、サインインする</li><li>対応の手順は公式ヘルプ「Use Claude for Apple Watch」を見る</li></ol><p class="note">動作条件の細部は公式ヘルプ側にあり、今回は開いて確かめていません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://support.claude.com/en/articles/12138966-release-notes" rel="noopener" target="_blank">Claude リリースノート(2026/12/1)</a></div>
+</article>
+<article class="card" data-co="Ai2">
+<div class="meta"><span class="co">Ai2</span><span class="kind">新モデル</span><span>2026-12-01</span><span class="cf cf-公式">公式</span></div>
+<h2>Ai2が「DR Tulu 2」公開(オープンな調査エージェント、4Bサイズ)</h2><p class="en">Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>本日、最先端の完全オープンな調査(DR)エージェント DR Tulu 2 と、その学習環境を自動で作る枠組み DR-Anything を公開します。蒸留なしの40億パラメータだけで、DR-Tulu2-4B は難しい10のベンチマークのうち9つでオープンな調査エージェントの最高水準を更新しました。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Ai2(アレン人工知能研究所)の公式ブログです。調べ物を繰り返しこなす小さなAI(40億パラメータ)で、学習用に本物のウェブ検索ではなく、事前に集めたページを手元で使う疑似環境を使っています。ブログによると、検索の費用は疑似環境で17.52ドル、実際のウェブで4,548ドル。数字はいずれもAi2自身の測定です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>モデル名は DR-Tulu2-4B。Hugging Face の allenai/DR-Tulu2-4B で入手できる</li><li>ブログ内にTech Report・Models・Data・Codeへのリンクがある</li></ol><p class="note">動かし方の細かい手順は今回確かめていません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/allenai/dr-tulu2" rel="noopener" target="_blank">Ai2 公式ブログ(Hugging Face, 2026/12/1)</a></div>
+</article>
 <article class="card" data-co="Mistral AI">
 <div class="meta"><span class="co">Mistral AI</span><span class="kind">新モデル</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
 <h2>Mistral Multimodal Embed(愛称Clipstral)を公開。画像・動画・多言語の文章を同じ空間に変換する12億パラメータの重み公開モデル</h2><p class="en">Introducing Mistral Multimodal Embed (Clipstral)</p>
@@ -50,6 +74,22 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>表・数式・コード・リスト・画像・読む順序をそのまま保った形(DocLang。IBM、NVIDIA、Red Hatなどの作業部会が作った公開形式)で出力し、Doclingを使ってMarkdown・HTML・JSONに変換できます。検索・RAG・エージェント向けです。公式発表では、10のベンチマークで精度と速度の最前線になったとしています。数字はIBM自身の評価で、第三者の検証は未確認です。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>Hugging Face Transformers、vLLM、Apple siliconならMLX-VLM、またはDoclingで動かす</li><li>公式のGranite Docling V2 Playgroundで試す</li></ol><p class="note">公式の記事に書かれている方法です。具体的なコマンドは記事本文では未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" rel="noopener" target="_blank">IBM Granite(Hugging Face Blog): Granite Docling V2(2026/11/30)</a></div>
+</article>
+<article class="card" data-co="Anthropic">
+<div class="meta"><span class="co">Anthropic</span><span class="kind">新機能</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
+<h2>Claudeの新しい「プロジェクト」がTeam・Enterpriseでベータ開始</h2><p class="en">Projects (beta) for Team and Enterprise plans</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>新しいバージョンのプロジェクトが、TeamとEnterpriseプランでベータになりました。ユーザーは関連する作業の流れを1つの会話でClaudeに渡せます。オーナーが組織設定でオンにします。対象のTeam組織では、オーナーが「無効のまま」を選ばない限り、12月9日から順次、初期設定でオンになります。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Anthropic公式のリリースノートです。関連する仕事をひとまとまりで任せられる新しいプロジェクト機能で、Team・Enterprise向けのベータです。使うにはオーナーが組織設定でオンにします。Teamでは12月9日から自動でオンになり始めるので、使いたくない場合はオーナーが「Keep disabled」を選ぶ必要があります。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>組織のオーナーが Organization settings で新しいプロジェクトをオンにする</li><li>手順は公式ヘルプ「Turn on the new version of projects for your Team or Enterprise organization」</li></ol><p class="note">オンにする画面の細かい操作は公式ヘルプ側で、今回は開いていません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://support.claude.com/en/articles/12138966-release-notes" rel="noopener" target="_blank">Claude リリースノート(2026/11/30)</a></div>
+</article>
+<article class="card" data-co="IBM">
+<div class="meta"><span class="co">IBM</span><span class="kind">新モデル</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
+<h2>IBMが「Granite Embedding Vision R2」公開(ページ画像で文書検索)</h2><p class="en">Granite Embedding Vision R2: Fast, Flexible Visual Document Search</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Granite Embedding Vision R2 は、OCR(文字認識)なしでページの画像そのものを検索します。7.48億パラメータの1つのモデルで、高速な単一・複数ベクトル検索や並べ替えができます。H200 1枚で毎秒35.3ページを処理し、試した他の20の検索モデルより速く、8つのベンチマークの平均 nDCG は 0.721 です。Apache 2.0ライセンスです。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>IBMのGraniteチームの公式ブログです。表や図を含むPDFを、文字に直さず画像のまま検索できるモデルです。速度・精度の数字はIBM自身の測定です。ライセンスはApache 2.0で、商用でも使いやすい形です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Face の ibm-granite/granite-embedding-748m-vision-r2 からモデルを入手</li><li>ブログ内の「Try it with your PDFs」でブラウザ上でも試せる</li></ol><p class="note">動かし方の細かい手順は今回確かめていません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2" rel="noopener" target="_blank">IBM Granite 公式ブログ(Hugging Face, 2026/11/30)</a></div>
 </article>
 <article class="card" data-co="Perplexity">
 <div class="meta"><span class="co">Perplexity</span><span class="kind">新機能</span><span>2026-11-25</span><span class="cf cf-公式">公式</span></div>
