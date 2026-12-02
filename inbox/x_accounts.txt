@@ -188,3 +188,99 @@
 @CBinsights | vc,money | 未上場企業データ会社
 @NewsPicks | money,moves | 日本の経済メディア公式
 @NIKKEIxTECH | deep,money | 日経クロステック公式
+
+# --- 自動で追加 (2026-11-25) --- x_check.py で表示名と自己紹介を確認
+@CadeMetz | moves,money | NYT記者。AI企業の動き
+@kaifulee | money,deep | 01.AI CEO・創新工場会長
+@martin_casado | vc,deep | a16zパートナー。AI投資
+@coatuemgmt | vc,money | 投資会社Coatue公式
+@tanayj | vc,money | Wing VC。AI投資の分析
+@DealBook | money,moves | NYTの企業・M&A報道
+@WSJTech | money,moves | WSJ技術報道公式
+@Sifted | money,vc | 欧州スタートアップ報道
+@ycombinator_jp | vc,deep | YCの日本語解説
+@ClementDelangue | money,deep | Hugging Face CEO
+
+# --- 自動で追加 (2026-11-26) --- x_check.py で表示名と自己紹介を確認
+@StrictlyVC | vc,money | VC・創業者ニュース配信
+@AMD | money,deep | 半導体AMD公式
+@cohere | money,deep | AI企業Cohere公式
+@scale_AI | money,moves | AIデータ企業Scale公式
+@CoreWeave | money,deep | AIクラウドCoreWeave公式
+@kevinroose | deep,moves | NYT記者。AI企業を取材
+@lpolovets | vc,money | VCのGP。初期投資の発信
+@TheStalwart | money,deep | Bloomberg。市場とAI投資
+@ELYZA_inc | deep,money | 日本のLLM企業(松尾研発)
+@itmedia_news | deep,money | 日本のITニュース媒体
+
+# --- 自動で追加 (2026-11-27) --- x_check.py で表示名と自己紹介を確認
+@ReutersTech | money,moves | ロイターのテック報道
+@Bloomberg | money,moves | ブルームバーグ公式
+@sarahfrier | moves,deep | Bloomberg。大手テック担当
+@firstround | vc,deep | 初期VC公式(First Round)
+@foundersfund | vc,money | VC公式(Founders Fund)
+@ThriveCapital | vc,money | VC公式。AI大型投資
+@sparkcapital | vc,money | VC公式(Spark Capital)
+@insightpartners | vc,money | 成長投資VC公式
+@CyberAgent_PR | money,deep | サイバーエージェント広報・IR
+@PreferredNetJP | deep,money | PFN日本語公式
+
+# --- 自動で追加 (2026-11-28) --- x_check.py で表示名と自己紹介を確認
+@CNBC | money,moves | 米国の経済・企業報道
+@TheEconomist | money,deep | 英国の経済誌。AI動向
+@SCMPNews | money,deep | 中国・アジアの企業報道
+@technology | money,moves | Bloombergテック報道
+@FortuneMagazine | money,moves | 米経済誌。AI企業の人事
+@SambaNovaAI | money,deep | AI半導体スタートアップ公式
+@WIRED | deep,moves | 米テック誌。AI企業取材
+@verge | deep,moves | 米テック報道。AI動向
+@ElevenLabs | money,deep | 音声AIの注目企業公式
+@Sansan_Inc | deep,money | 日本の上場IT企業。AI投資
+
+# --- 自動で追加 (2026-11-29) --- x_check.py で表示名と自己紹介を確認
+@ASMLcompany | money,deep | 半導体装置ASML公式
+@Qualcomm | money,deep | 半導体Qualcomm公式
+@Arm | money,deep | 半導体設計Arm公式
+@intel | money,moves | 半導体Intel公式
+@Samsung | money,deep | Samsung電子公式
+@StabilityAI | money,moves | 画像生成AI企業公式
+@runwayml | money,deep | 動画生成AI企業公式
+@arstechnica | deep,moves | 米テック報道媒体
+@natfriedman | vc,moves | 元GitHub CEO・AI投資家
+@danielgross | vc,moves | AI投資家・起業家
+
+# --- 自動で追加 (2026-11-30) --- x_check.py で表示名と自己紹介を確認
+@SpaceX | money,deep | SpaceX公式。xAI統合の親会社
+@OpenAINewsroom | money,moves | OpenAI広報公式
+@Kimi_Moonshot | money,deep | 中国AI企業Moonshot公式
+@Figure_robot | money,moves | 人型ロボット企業Figure公式
+@character_ai | money,moves | 対話AI企業公式
+@tenstorrent | money,deep | AI半導体企業公式
+@Etched | money,deep | AI専用チップ新興企業公式
+@bentossell | vc,deep | AI・開発ツール投資家
+@lennysan | deep,moves | プロダクト・採用の発信者
+@mercari_jp | money,deep | メルカリ公式(日本)
+
+# --- 自動で追加 (2026-12-01) --- x_check.py で表示名と自己紹介を確認
+@MikeIsaac | moves,deep | 米テック記者。移籍・資金調達に強い
+@databricks | money,deep | データ+AI企業Databricks公式
+@conviction | vc,moves | AI特化の初期VC公式
+@ArchetypeVC | vc,deep | 初期VC Archetype公式
+@SchmidhuberAI | deep | AI研究者。AI人脈の起点
+@PKSHATech | money,deep | AI企業PKSHA公式(日本)
+@ExaWizards | money,deep | AI企業エクサウィザーズ公式
+@SmartHR_jp | money,deep | 日本の注目スタートアップ公式
+@freee_jp | money,deep | 日本の上場SaaS企業公式
+@JPX_official | money,deep | 日本取引所グループ公式。上場情報
+
+# --- 自動で追加 (2026-12-02) --- x_check.py で表示名と自己紹介を確認
+@cognition | money,moves | AIエンジニアDevin開発元公式
+@harvey | money,deep | 法務特化AI企業Harvey公式
+@LambdaAPI | money,deep | AIクラウド企業Lambda公式
+@tbpn | deep,vc | テック業界の毎日番組。経営者登場
+@NEA | vc,money | 大手VC NEA公式
+@anysphere | money,moves | Cursor開発元Anysphere公式
+@togethercompute | money,deep | AI推論基盤Together AI公式
+@pitdesi | vc,deep | 初期投資家。AI・資金調達に詳しい
+@stratechery | deep | テック戦略の分析メディア
+@TheRundownAI | deep,moves | AI最新ニュース配信。購読者多数

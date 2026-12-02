@@ -1,0 +1,67 @@
+{
+ "items": [
+  {
+   "company": "Anthropic",
+   "title": "Claude Duet (Research Preview Expansion to Japan)",
+   "date": "2026-11-29",
+   "what_en": "Claude Duet is an active personal AI agent, powered by Opus 5.5, designed to extract important information from linked emails and calendars, and continuously perform tasks such as research and document creation within a dedicated cloud environment. Its research preview has expanded to Japan, India, Indonesia, and Brazil.",
+   "how_to_try": "Invitation-only for Pro, Max, and Ultra plan users, available on iOS, Android, and Web.",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDNkeC2AKuE-o58o9HLaYIBOAWYzShJxsjEATF_aepiG-YnxBj2uQqjX3C-p5IZDCzn6HktAnjlAEIt6YDBe52E7knH6PdmsDu5-actAVepN46oLAxsNleD727Di_VZEfZrMbIew=="
+  },
+  {
+   "company": "Anthropic",
+   "title": "Claude Sonnet 5.5 Model Release",
+   "date": "2026-11-30",
+   "what_en": "Claude Sonnet 5.5 is a new AI model that has been released as a replacement for the previous Claude Sonnet 4.5 model.",
+   "how_to_try": "Applications that previously called Claude Sonnet 4.5 must switch to using claude-sonnet-5-5.",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjj4c0VAiAY1mtujQZAigsvTA-ijmM_BE4OdPBv81exa9Nc2MwPgvru_G2rn2Esvx6TDPrUSZS7VZU5IjleMPa7LxYcdjG2nCDSTMTABWq3Csn1NdCNHVHLF6JK6Rkn9Ojy1hmMB_D_X2EeO5gZ9atyMm4rGnk3774-A=="
+  },
+  {
+   "company": "Google DeepMind",
+   "title": "Gemini 4 Neon Model Release",
+   "date": "2026-11-29",
+   "what_en": "Gemini 4 Neon is a new frontier model, part of the Gemini 4 family (which also includes Argon, Carbon, and Hydrogen), and features a 1-million-token context window. Its release was accelerated due to advancements in recursive self-improvement, and it has achieved record daily usage in both the Google Antigravity developer environment and the Gemini consumer app.",
+   "how_to_try": "The model is commercially priced at $3 per million input tokens and $15 per million output tokens, and is accessible through Google AI Studio and Google Antigravity.",
+   "x_post_url": "",
+   "official_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy6dJxGMByeqlVEZGvsHpUlcMjP9T1vXPVvyxNUDYLH7UAWl4frVI2RK-VKVIplRhxjvHNMZvy_r59UtP8f_ZwfyUAgAcWrsjLBhBXeP65onUFXA==",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURbPe4F6EtH-R_mb86DqviKjyy49AbqUgtSzqlkWvIa1ZyO7H5HxQQSm9B1iG6trQ_XBuBFPNxGuPA4zbdEWKCHkCw0QTVBgUA6KP2m1d5jVy3IrCnQYMLCuPErk2g2DUbFPqdx5FmrqSDQbraNqc5Aguak0DNLLCuoD5tR_jpBZdzE3ipDs9lzYsN8mVQheVG73r_EwLjg=="
+  },
+  {
+   "company": "Mistral",
+   "title": "Expanded Enterprise AI Platform with Mistral Large 4 and New Studio Capabilities",
+   "date": "2026-11-30",
+   "what_en": "Mistral has expanded its enterprise AI platform, integrating Mistral Large 4 and new Studio capabilities to support managed agents, workflows, and applications. This enables teams to build and deploy AI solutions across cloud, VPC, and on-premises environments with enhanced control, observability, and evaluation tools. Mistral Large 4 (nicknamed \"Le Chonk\") improves enterprise AI with advanced coding, cybersecurity, and document reasoning.",
+   "how_to_try": "Teams can build and deploy AI solutions across cloud, VPC, and on-premises environments using the platform.",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgNEiKRzISRAheGtEv4mIzPjjoPeyKNgPuE3vaKi3uYSZDuyVxfW6ZD3MU1MaDuzy-G99yqMeVvhWGMRVMww86JakemdIPpNuc_1utDN4WILfg_KS7RI4S85OalSeKrDo=="
+  }
+ ],
+ "grounding": [
+  [
+   "note.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDNkeC2AKuE-o58o9HLaYIBOAWYzShJxsjEATF_aepiG-YnxBj2uQqjX3C-p5IZDCzn6HktAnjlAEIt6YDBe52E7knH6PdmsDu5-actAVepN46oLAxsNleD727Di_VZEfZrMbIew=="
+  ],
+  [
+   "erratums.com",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjj4c0VAiAY1mtujQZAigsvTA-ijmM_BE4OdPBv81exa9Nc2MwPgvru_G2rn2Esvx6TDPrUSZS7VZU5IjleMPa7LxYcdjG2nCDSTMTABWq3Csn1NdCNHVHLF6JK6Rkn9Ojy1hmMB_D_X2EeO5gZ9atyMm4rGnk3774-A=="
+  ],
+  [
+   "deepmind.google",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEy6dJxGMByeqlVEZGvsHpUlcMjP9T1vXPVvyxNUDYLH7UAWl4frVI2RK-VKVIplRhxjvHNMZvy_r59UtP8f_ZwfyUAgAcWrsgLBhBXeP65onUFXA=="
+  ],
+  [
+   "af.net",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFURbPe4F6EtH-R_mb86DqviKjyy49AbqUgtSzqlkWvIa1ZyO7H5HxQQSm9B1iG6trQ_XBuBFPNxGuPA4zbdEWKCHkCw0QTVBgUA6KP2m1d5jVy3IrCnQYMLCuPErk2g2DUbFPqdx5FmrqSDQbraNqc5Aguak0DNLLCuoD5tR_jpBZdzE3ipDs9lzYsN8mVQheVG73r_EwLjg=="
+  ],
+  [
+   "releasebot.io",
+   "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgNEiKRzISRAheGtEv4mIzPjjoPeyKNgPuE3vaKi3uYSZDuyVxfW6ZD3MU1MaDuzy-G99yqMeVvhWGMRVMww86JakemdIPpNuc_1utDN4WILfg_KS7RI4S85OalSeKrDo="
+  ]
+ ],
+ "model": "gemini-2.5-flash"
+}
