@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-02",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "from": "Khosla Ventures(主導)・Sequoia Capital・Blackstone・Insight Partners・NEA",
+   "to": "Factory",
+   "kind": "出資",
+   "amount": "$1.5億(Series C・評価額 $15億)",
+   "date": "2026-04-16",
+   "note": "AIコーディングのFactory(CEO: Matan Grinberg)の調達。Keith Raboisが取締役に就任と報道。 過去の動画・番組(20VC)の手がかりから探し、本人のX投稿と複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Matan GrinbergのX(2026/4)", "https://x.com/matanSF/status/2044821889844228378"],
+    ["TheAIInsider(2026/4/17)", "https://theaiinsider.tech/2026/04/17/factory-raises-150m-at-1-5b-valuation-to-scale-ai-coding-agents-for-enterprises/"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

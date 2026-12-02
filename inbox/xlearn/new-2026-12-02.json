@@ -1,0 +1,135 @@
+{
+ "new": [
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+   "text": "OpenAI and AWS expand partnership at re:Invent Company Dec 1, 2026"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "text": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/t-tech/t-decision-1",
+   "text": "T-Decision-1: Open models for decisions in Russian and English t-tech • about 18 hours ago • 17"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/jeffboudier/open-model-cyber-defense",
+   "text": "Be Ready Before the Attack: A Practical Guide to Self-Hosting an Open Model for Cyber Defense jeffboudier • Jul 20 • 38"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+   "text": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search ibm-granite • 1 day ago • 13"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "text": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments 8 December 1, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "text": "Harness Engineering Through Configuration: What VAKRA Taught CUGA 7 December 1, 2026"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/enterprise-software/secure-software-development/",
+   "text": "Secure software development"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/author/alejandro-carderera/",
+   "text": "Alejandro Carderera de Diego"
+  },
+  {
+   "company": "Mistral",
+   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "text": "Research Voxtral Transcribe 3: Under the hood. Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and real"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome",
+   "text": "Dec 1, 2026 Comet Browser vs. Google Chrome: How they compare, who each is best for, and why you might switch Compare Perplexity's Comet browser and Google Chrome across search, built-in AI assistants"
+  },
+  {
+   "company": "Microsoft",
+   "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+   "text": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot"
+  },
+  {
+   "company": "xAI",
+   "url": "https://docs.x.ai/developers/advanced-api-usage/troubleshooting-tool-call-ids",
+   "text": "Troubleshooting Tool Call IDs"
+  },
+  {
+   "company": "Amazon",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+   "text": "AWS builds for more ambitious agents"
+  },
+  {
+   "company": "Amazon",
+   "url": "https://aws.amazon.com/blogs/aws/category/security-identity-compliance/",
+   "text": "Security, Identity, & Compliance"
+  },
+  {
+   "company": "Amazon",
+   "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+   "text": "AWS is making a higher standard of security possible"
+  },
+  {
+   "company": "Amazon",
+   "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+   "text": "AWS builds new paths from idea to app for developers"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi",
+   "text": "Data Strategy December 1, 2026 cellcentric gets more teams building dashboards with Databricks AI/BI 3 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills",
+   "text": "Platform December 1, 2026 Make your agents experts with Databricks Marketplace skills 5 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert",
+   "text": "Platform December 1, 2026 Aurasell runs millisecond AI sales agents with Lakehouse//RT 8 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch",
+   "text": "Engineering December 1, 2026 Securing Coding Agents with OpenShell and Databricks Lakewatch 8 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards",
+   "text": "Company December 1, 2026 Databricks wins five 2026 AWS Partner of the Year awards 4 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights",
+   "text": "Platform November 30, 2026 Diagnosing serverless job performance: A practitioner's guide to query performance insights 10 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/context-rot/",
+   "text": "Context Rot: Why Your AI Agent Gets Worse in Long Sessions In an AI agent, the session history fills with tool calls, file reads, and logs over dozens of turns, and the model gets worse at using what'"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/",
+   "text": "How to Reduce Token Usage in AI Agents (Measured) An AI agent resends its whole conversation to the model on every step, so a long session's token count and its bill grow with every call. This guide s"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/what-is-an-agent-harness/",
+   "text": "What Is an Agent Harness? How It Works, Explained An agent harness is the software around an AI model that runs the conversation loop, executes tools, manages context, and enforces permissions and lim"
+  }
+ ],
+ "failed": []
+}

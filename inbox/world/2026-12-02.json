@@ -1,0 +1,4 @@
+{"date":"2026-12-02","kind":"world","items":[
+{"type":"更新","country":"オーストラリア","title":"ABN一括データのページ更新日は2026/12/2","detail":"data.gov.auの更新日が前回の2026/4/1から2026/12/2に。新しい版が出た可能性。PCで取り直しを検討。","url":"https://data.gov.au/data/dataset/abn-bulk-extract","license":"CC BY 3.0 AU","src":[["data.gov.au ABN Bulk Extract(2026-12-02確認)","https://data.gov.au/data/dataset/abn-bulk-extract"]],"confidence":"公式"},
+{"type":"更新","country":"台湾","title":"台湾の登記データは商工行政開放平臺のAPIで提供","detail":"基本資料は約162万〜165万筆(支店等含む可能性)、更新は不定時。政府開放授權條款。","url":"https://data.gcis.nat.gov.tw/od/detail?oid=8776818F-EB3C-445F-BE95-AE22577CBEBC","license":"政府資料開放授權條款","src":[["商工行政資料開放平臺(2026-12-02確認)","https://data.gcis.nat.gov.tw/od/detail?oid=8776818F-EB3C-445F-BE95-AE22577CBEBC"]],"confidence":"公式"}
+],"notes":"台湾の最新更新日は『不定時』で日付の記載なし。ニュージーランドは11/18に調査済みで、申請すれば月次の一括データが無料(Companies Office・NZBN)という点は変わらず。新しい国・台豪の注目企業は、日付が確かなものが見つからず0件。"}

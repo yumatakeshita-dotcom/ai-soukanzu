@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-01",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Fei-Fei Li",
+   "name_ja": "",
+   "from": "World Labs (CEO)",
+   "to": "AMD",
+   "role": "EVP and Chief Scientist",
+   "date": "2026-11-16",
+   "note": "World Labsの買収に伴う就任(元のGeminiの出典: https://vertexaisearch.cloud.google.com/groundin(Gemini調査・自動の確かめを通過)",
+   "src": [
+    [
+     "AMD IR(プレスリリース 2026/11/16)",
+     "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-12-01-recheck.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}

@@ -1,0 +1,61 @@
+{
+ "date": "2026-11-30",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "gear",
+   "p": "マーク・ザッカーバーグ(Meta)",
+   "en": "Mark Zuckerberg",
+   "t": "Metaのメガネを、ほぼどこにでもかけていく",
+   "note": "2026年7月のFortuneが、Complexのインタビューでの本人の話として伝えている。「ジェットスキーに乗りながら仕事の電話に出たが、相手には気づかれなかった」と話した。メガネのマイクの位置のおかげだという。",
+   "y": "2026",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/11/30",
+   "src": [
+    [
+     "Fortune(2026/7/5)",
+     "https://www.fortune.com/2026/07/05/mark-zuckerberg-wears-meta-glasses-everywhere-takes-calls-on-jet-ski/"
+    ]
+   ],
+   "link": "meta"
+  },
+  {
+   "cat": "gear",
+   "p": "ティム・クック(Apple)",
+   "en": "Tim Cook",
+   "t": "いちばんよく着けるのは、白いバンドのステンレスのApple Watch",
+   "note": "2015年4月、発売前のApple Watchについて本人がCNBCに話した内容をFortuneが伝えている。「運動のときもつけるし、1日の大半つけている」と話した。ほかのバンドも持っていて、気分で替えるという。",
+   "y": "2015",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/11/30",
+   "src": [
+    [
+     "Fortune(2015/4/10)",
+     "https://fortune.com/2015/04/10/tim-cook-apple-watch/"
+    ]
+   ],
+   "link": "apple"
+  },
+  {
+   "cat": "gear",
+   "p": "ティム・クック(Apple)",
+   "en": "Tim Cook",
+   "t": "1日の流れは「毎日、全部の製品」",
+   "note": "2024年のウォール・ストリート・ジャーナルの取材で本人が話した内容を、PC Gamerが伝えている。朝はiPhoneを確認し、運動はApple Watchで記録しながらAirPodsで音楽を聞き、職場ではMacを使い、出張ではiPad Proを持つという。",
+   "y": "2024",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/11/30",
+   "src": [
+    [
+     "PC Gamer(2024/10/28)",
+     "https://pcgamer.com/hardware/tim-cook-says-his-daily-routine-involves-using-every-apple-product-which-sounds-genuinely-exhausting"
+    ]
+   ],
+   "link": "apple"
+  }
+ ],
+ "notes": "今日の欄=gear(月)。Geminiは1回使用。結果は資金調達の話が中心で愛用品の件はほぼ使えず(codeculture.storeは名前が見つからず不採用、hypebeastも名前なし)。WebSearchで探して出典ページ(Fortune・PC Gamer)を直接開いて確認。外したもの: ザッカーバーグの灰色Tシャツ(fun.jsに既出)、マスク・アルトマンの服装(出典で確認できず)。"
+}

@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-02",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "name",
+   "p": "Groq",
+   "en": "Groq",
+   "t": "社名は、SF作家ハインラインが作った言葉「grok(深く理解する)」をもじったもの",
+   "note": "AIチップ会社Groqの名前について、報道は「ハインラインが作った、何かを理解するという意味の語 grok の言い換え」と書いている。イーロン・マスク氏のxAIのチャットボット「Grok」とは別の会社。",
+   "y": "2016",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/02",
+   "src": [
+    [
+     "Blocks & Files「Grokking Groq's Groqness」(2024/01/23)",
+     "https://blocksandfiles.com/2024/01/23/grokking-groqs-groqness/"
+    ]
+   ]
+  }
+ ],
+ "notes": "今日の欄=社名の由来(水)。Geminiは1回使ったが資金調達の話ばかりで由来の候補は0件。自分でBlocks & Filesを開いてGroqを1件確認。外したもの: NVIDIA(site/data/fun.jsに既出)。"
+}
