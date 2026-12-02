@@ -61,6 +61,18 @@ def parse_age(age, base):
     days = n if u.startswith('day') else n*7 if u.startswith('week') else n*30 if u in ('mo','month') else n*365
     return (base - datetime.timedelta(days=days)).strftime('%Y-%m')
 
+DESC = {}   # URL → 説明文(毎日の確認の記録に入っているものだけ)
+CUE = r'(?:guests?|joins?|joined|sits? down|conversation|interview(?:s|ed)?|talks?|fireside|keynote|speaks?|chat(?:s)? with|appearance)'
+
+def desc_says_speaker(desc, aliases):
+    """説明文の中で、本人の名前の近く(前後80字)に出演を示す言葉があるか"""
+    d = desc or ''
+    for al in aliases:
+        for m in re.finditer(re.escape(al), d, flags=re.I):
+            near = d[max(0, m.start()-80):m.end()+80]
+            if re.search(CUE, near, flags=re.I): return True
+    return False
+
 def load_videos():
     vids = {}
     for f in sorted(glob.glob('inbox/youtube/**/*.json', recursive=True)):
@@ -74,6 +86,7 @@ def load_videos():
             d = v.get('published') or parse_age(v.get('age'), base)
             old = vids.get(v['id'])
             if old and old[0] and not d: continue
+            DESC[v.get('url') or 'https://www.youtube.com/watch?v='+v['id']] = v.get('description') or DESC.get(v.get('url') or '', '')
             vids[v['id']] = (d, v['title'], v.get('channel', ''), 'v', v.get('url') or 'https://www.youtube.com/watch?v='+v['id'])
     return list(vids.values())
 
@@ -104,16 +117,50 @@ def oembed_check(urls):
     if todo: json.dump(cache, open(cp, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     return cache
 
+NOT_PERSON = {'Eli Lilly', 'An Wang', 'Paris Hilton'}   # 会社名・たまたま一致する名前(足すだけ)
+
+def slug(en):
+    return re.sub(r'[^a-z0-9]+', '-', en.lower()).strip('-')
+
+def auto_roster(media, manual, limit=100):
+    """相関図の人物(site/people.json の英語名)のうち、題名に名前が出る人を多い順に最大 limit 人まで名簿に足す。
+    結果は inbox/interviews/roster_auto.json(足すだけ・消さない)。手書きの名簿が先"""
+    path = 'inbox/interviews/roster_auto.json'
+    auto = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else []
+    have = {p['en'] for p in manual} | {p['en'] for p in auto}
+    rows = json.load(open('site/people.json', encoding='utf-8'))['rows']
+    cand = {}
+    for r in rows:
+        en = r[1]
+        if en in have or en in NOT_PERSON or len(en.split()) < 2 or not re.match(r"^[A-Za-z .'-]+$", en): continue
+        cand.setdefault(en, r)
+    cnt = {}
+    lows = [(t.lower(), t, sh) for d, t, sh, k, u in media]
+    for en in cand:
+        e = en.lower()
+        for lt, title, show in lows:
+            if e in lt and classify(title, show, [en]) == 'a': cnt[en] = cnt.get(en, 0) + 1
+    room = max(0, limit - len(auto))
+    for en, n in sorted(cnt.items(), key=lambda x: -x[1])[:room]:
+        r = cand[en]
+        auto.append({'k': slug(en), 'ja': r[2] or en, 'en': en, 'role': (r[4] or '')[:40], 'aliases': [en] + ([r[2]] if r[2] and r[2] != en else [])})
+    json.dump(auto, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    return auto
+
 def main():
     roster = json.load(open('scripts/interviews_roster.json', encoding='utf-8'))['people']
     media = load_videos() + load_podcasts()
+    roster = roster + auto_roster(media, roster)
     rows = []
     for p in roster:
         seen = set()
         for d, title, show, kind, url in media:
             c = classify(title, show, p['aliases'])
+            note = ''
+            if c == 'm' and desc_says_speaker(DESC.get(url, ''), p['aliases']) and show not in NEWS_SHOWS:
+                c, note = 'a', 'd'      # 題名では分からないが、説明文に本人名と出演の言葉がある
             if c and url not in seen:
-                seen.add(url); rows.append([p['k'], d or '', title, show, kind, url, c, ''])
+                seen.add(url); rows.append([p['k'], d or '', title, show, kind, url, c, note])
     # Musk archive
     ma = 'inbox/interviews/musk_archive.json'
     if os.path.exists(ma):
@@ -138,7 +185,7 @@ def main():
         for r in out:
             c = cache.get(r[5])
             if c and c['s'] == 404: continue          # 消えた動画は外す
-            if c and c['s'] == 200: r[7] = 'o'          # 動画の実在と題名を公式 oEmbed で確認
+            if c and c['s'] == 200 and r[7] != 'd': r[7] = 'o'          # 動画の実在と題名を公式 oEmbed で確認
             keep.append(r)
         out[:] = keep
     out.sort(key=lambda r: (r[0], r[6] != 'a', ''.join(reversed(''))), reverse=False)
