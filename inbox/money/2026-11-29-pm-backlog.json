@@ -1,0 +1,33 @@
+{
+ "date": "2026-11-29",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "Atreides Management・Mubadala Capital・Valor Equity Partners(共同主導)・Founders Fund・NVIDIA・QIA ほか",
+   "to": "Crusoe",
+   "kind": "出資",
+   "amount": "$39億(Series F 初回クローズ・評価額 $309億)",
+   "date": "2026-09-17",
+   "note": "AIデータセンターのCrusoeの資金調達。会社の発表では目標 $39億の初回クローズ(最終額は変わりうる)。前回は2025年10月の $13.8億・評価額 $100億。 過去の動画・番組(20VC)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026/9/17)",
+     "https://techcrunch.com/2026/09/17/crusoe-raises-3-9b-to-build-massive-data-centers-and-small-modular-ai-factories/"
+    ],
+    [
+     "SiliconANGLE(2026/9/17)",
+     "https://siliconangle.com/2026/09/17/ai-data-center-builder-crusoe-valued-at-30-9b-in-3-9b-round/"
+    ],
+    [
+     "HPCwire(Crusoeのリリース)",
+     "https://www.hpcwire.com/off-the-wire/crusoe-raises-3-9-billion-series-f-for-its-vertically-integrated-ai-infrastructure-platform"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

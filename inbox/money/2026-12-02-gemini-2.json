@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-02",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Founders Fund",
+   "to": "Founders Fund Growth IV",
+   "kind": "ファンド設立",
+   "amount": "60億ドル",
+   "date": "2026-05-01",
+   "note": "(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Startup Fortune",
+     "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  },
+  {
+   "from": "Founders Fund",
+   "to": "Founders Fund Growth IV",
+   "kind": "出資 (ファンドへのコミットメント)",
+   "amount": "15億ドル",
+   "date": "2026-05-01",
+   "note": "Founders Fundのパートナーと従業員によるコミットメント(Gemini調査・自動の確かめを通過)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Startup Fortune",
+     "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "gemini"
+  }
+ ],
+ "notes": "Gemini調査(inbox/gemini/2026-12-02-2.json)のうち、scripts/gemini_verify.py の確かめを通ったもの"
+}

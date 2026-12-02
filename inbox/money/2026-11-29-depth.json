@@ -1,0 +1,67 @@
+{
+ "date": "2026-11-29",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Andreessen Horowitz・Accel(主導)",
+   "to": "Cognition",
+   "kind": "出資(Series E)",
+   "amount": "20億ドル超(評価額480億ドル)",
+   "date": "2026-09-08",
+   "note": "公式ブログを開いて確認。既存のFounders Fund・General Catalyst・Avenirと、Benchmark・Kleiner Perkins・Greylock・Lightspeed・Altimeter・Bond・T. Rowe Priceなど多数が参加。年間換算売上は5月の4.92億ドルから約9億ドルへ。(深掘り・Gemini候補を出典で確かめて採用)",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Cognition公式 Series E (2026-09-08)", "https://www.cognition.ai/blog/series-e"]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Lux Capital・General Catalyst・8VC",
+   "to": "Cognition",
+   "kind": "出資(Series D)",
+   "amount": "10億ドル(評価額260億ドル、出資前250億ドル)",
+   "date": "2026-05-27",
+   "note": "TechCrunchの記事(URLの題名)を出典に報道ベース。本文はクラウドから開けず、参加者の細部は未確認。Series Eの公式ブログに「5月のラウンド」とあり、ラウンドがあったこと自体は公式側でも確認。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["TechCrunch (2026-05-27)", "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/"],
+    ["Cognition公式 Series E (2026-09-08)", "https://www.cognition.ai/blog/series-e"]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Brookfield",
+   "to": "Figure AI",
+   "kind": "提携・出資(Series Cに参加)",
+   "amount": "",
+   "date": "2025-09-17",
+   "note": "Figure公式ページを開いて確認。人型ロボットの事前学習データ作りとAI基盤づくり、新しい商業現場への展開で組む。BrookfieldはSeries Cにも出資。金額は公式ページに無し。(深掘り・Gemini候補を出典で確かめて採用)",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Figure公式 Brookfieldとの提携 (2025-09-17)", "https://www.figure.ai/news/figure-announces-strategic-partnership-with-brookfield"]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Cathay Innovation・Greycroft・Hiro Capital・HV Capital・Bezos Expeditions(共同主導)",
+   "to": "AMI Labs",
+   "kind": "出資(シード)",
+   "amount": "10.3億ドル(評価額35億ドル)",
+   "date": "2026-03-10",
+   "note": "Silicon Republicの記事を開いて確認(報道ベース)。ほかにToyota Ventures・Temasek・SBVA・Nvidia・Mark Cubanなどが参加。出資後評価額は報道で食い違い(45.3億ドル説、51億ドル説)があり未確認。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Silicon Republic (2026-03-10)", "https://www.siliconrepublic.com/start-ups/yann-lecun-ai-start-up-ami-raises-seed-funding-world-model"]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  }
+ ]
+}

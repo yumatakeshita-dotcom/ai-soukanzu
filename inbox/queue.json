@@ -8,10 +8,18 @@
    "theme": "出典の付いていない人の移籍を、公式発表・本人の投稿・SEC書類・大手報道で確かめて出典を足す対象を探す(OpenAI・Anthropic・Meta・xAI の幹部の入社・退社)",
    "reason": "出典なしの移籍が143件あるため(2026/11/20の集計)",
    "priority": 1,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-22",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-22",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-22-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-20"
   },
   {
@@ -20,10 +28,18 @@
    "theme": "出典の付いていない出資の線(大型の資金調達・評価額)について、公式発表・開示書類・大手報道で確かめられる直近1年の案件を探す(AI企業・半導体企業・AIスタートアップ)",
    "reason": "出資の線6,193本のうち6,131本に出典がないため(2026/11/20の集計)",
    "priority": 2,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-23",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-23",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-23-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-20"
   },
   {
@@ -32,10 +48,18 @@
    "theme": "上位5社(OpenAI・xAI・Anthropic・Meta・SK hynix)以外のAI企業・半導体企業の、経営陣・主要研究者の入社・退社・就任(直近3か月)",
    "reason": "人の動きが上位5社に偏っているため(2026/11/20の集計)",
    "priority": 3,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-25",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-25",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-25-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-20"
   },
   {
@@ -1111,10 +1135,18 @@
    "reason": "重要度ランキング1位(つながり86・直近の動き10・ニュース90)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 1,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-26",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-26",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-26-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1126,10 +1158,18 @@
    "reason": "重要度ランキング2位(つながり47・直近の動き4・ニュース85)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 2,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-27",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-27",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-27-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1141,10 +1181,18 @@
    "reason": "重要度ランキング3位(つながり65・直近の動き2・ニュース17)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 3,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-28",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-28",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-28-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1156,10 +1204,18 @@
    "reason": "重要度ランキング4位(つながり17・直近の動き5・ニュース6)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 4,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-29",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-29",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-29-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1171,10 +1227,18 @@
    "reason": "重要度ランキング5位(つながり59・直近の動き0・ニュース30)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 5,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-30",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-30",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-30-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1186,10 +1250,18 @@
    "reason": "重要度ランキング6位(つながり11・直近の動き2・ニュース13)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 6,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-12-01",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-01",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-12-01-2.md",
+     "note": "Geminiの候補10件",
+     "items": 10
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1201,10 +1273,18 @@
    "reason": "重要度ランキング7位(つながり19・直近の動き2・ニュース3)。よく見られそうな会社を先に確かめる",
    "priority": 10,
    "rank": 7,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-12-02",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-02",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-12-02-2.md",
+     "note": "Geminiの候補8件",
+     "items": 8
+    }
+   ],
    "added": "2026-11-21"
   },
   {
@@ -1480,10 +1560,18 @@
    "theme": "NVIDIAとReflection AIの買収・追加出資の協議(2026/10/11にFTが協議入りと報道、条件未決)が決まったか。公式発表・SEC書類・大手報道で確かめ、決まっていれば出資・買収として足す。決まっていなければ何も足さない",
    "reason": "動画の題名にあった『$30B Reflection deal』は協議の段階で金額も未確認だったため、入れずに見張る(2026/11/21)",
    "priority": 2,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 0,
-   "history": [],
+   "status": "調査済",
+   "last_researched": "2026-11-24",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-11-24",
+     "result": "調査済",
+     "file": "inbox/gemini/2026-11-24-2.md",
+     "note": "Geminiの候補7件",
+     "items": 7
+    }
+   ],
    "added": "2026-11-21"
   }
  ],

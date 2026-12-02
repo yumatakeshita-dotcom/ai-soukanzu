@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-02",
+ "source": "inbox/gemini/2026-12-02-2.json",
+ "results": [
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "ファンド設立",
+    "相手": "Founders Fund Growth IV",
+    "金額": "60億ドル",
+    "日付": "2026-05-01",
+    "出典URL": "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/",
+    "確かさ": "報道",
+    "備考": "",
+    "src": [
+     [
+      "Startup Fortune",
+      "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhyORPhPsMK8UClTZaP411C2PDGJb8K2pVACnBb2x4CoAgTxLjhx5T-e6OLe99jNukMLGRZrZIN86IwV8EVpqzw-1R0mY8UTLxnf2s2Ihg7Nq7ZZw_H19xWJ5afvUXNHRfuO9K_97xbHPrJMV8Es69R7F8qV4EWyMx6V2VnYr9R_Cyp6HpFBY8V_Ckli0JplCseT3fUVIF9ro7TJSuBD9jQz3386JCe1-0Ky5na8PBL_ul2idr5aWT7jwIgJfcr2nDQByZLP3ITGCj-BVQ9GuRd3o=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund closes its largest fund ever at $6 billion wit",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/",
+     "names_on_page": [
+      "Founders Fund"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出資 (ファンドへのコミットメント)",
+    "相手": "Founders Fund Growth IV",
+    "金額": "15億ドル",
+    "日付": "2026-05-01",
+    "出典URL": "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/",
+    "確かさ": "報道",
+    "備考": "Founders Fundのパートナーと従業員によるコミットメント",
+    "src": [
+     [
+      "Startup Fortune",
+      "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhyORPhPsMK8UClTZaP411C2PDGJb8K2pVACnBb2x4CoAgTxLjhx5T-e6OLe99jNukMLGRZrZIN86IwV8EVpqzw-1R0mY8UTLxnf2s2Ihg7Nq7ZZw_H19xWJ5afvUXNHRfuO9K_97xbHPrJMV8Es69R7F8qV4EWyMx6V2VnYr9R_Cyp6HpFBY8V_Ckli0JplCseT3fUVIF9ro7TJSuBD9jQz3386JCe1-0Ky5na8PBL_ul2idr5aWT7jwIgJfcr2nDQByZLP3ITGCj-BVQ9GuRd3o=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund closes its largest fund ever at $6 billion wit",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://startupfortune.com/founders-fund-closes-its-largest-fund-ever-at-6-billion-with-peter-thiel-and-senior-staff-putting-in-15-billion-themselves/",
+     "names_on_page": [
+      "Founders Fund"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出資",
+    "相手": "Anthropic",
+    "金額": "12.5億ドル",
+    "日付": "2026-05",
+    "出典URL": "https://thenextweb.com/news/founders-fund-6-billion-ai-venture",
+    "確かさ": "報道",
+    "備考": "Anthropicの300億ドル資金調達ラウンドの一部。前回のファンドからの投資",
+    "src": [
+     [
+      "TNW",
+      "https://thenextweb.com/news/founders-fund-6-billion-ai-venture"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund",
+     "Anthropic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHciO_lionFGa1czs3b5tXQ3TKgyb6wPMzTCJiCEZC1_XIfrtdFTuLvlQkm8ls6Sr0PxPNKPqTVdr3LPeDdogKWh75-EVxCldK2b0m1fBqvJeFLECHhFShbULvHwA2ZvdbaYepGDIBYt92TECTGZTR3tLlhiibfpKvG",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "The venture fund that spent $4.6 billion in a year just rais",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund",
+      "Anthropic"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://thenextweb.com/news/founders-fund-6-billion-ai-venture",
+     "names_on_page": [
+      "Founders Fund",
+      "Anthropic"
+     ]
+    },
+    "dup": "「Founders Fund」と「Anthropic」の組み合わせがすでにある(site/index.html)",
+    "date": [
+     "ページの公開日(2026-11-19)と202日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 「Founders Fund」と「Anthropic」の組み合わせがすでにある(site/index.html)",
+    "日付: ページの公開日(2026-11-19)と202日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出資",
+    "相手": "Anduril Industries",
+    "金額": "10億ドル",
+    "日付": "2025",
+    "出典URL": "https://en.wikipedia.org/wiki/Founders_Fund",
+    "確かさ": "報道",
+    "備考": "2025年のシリーズGラウンドで、Founders Fund史上最大の単一投資",
+    "src": [
+     [
+      "Wikipedia",
+      "https://en.wikipedia.org/wiki/Founders_Fund"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund",
+     "Anduril Industries"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXVMvR0id1tOgxqcJFvpO559frAObxsNpku2TIx91-wVaAuWckTSjz6WTTU8EbGofYfMbOrc00mS8MBLFGs3AdC6eYmHeI2edmkHSScMZD2zugjKKS1B-f4Xzp8ctTRwLDb2pKifY=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund - Wikipedia",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund",
+      "Anduril Industries"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://en.wikipedia.org/wiki/Founders_Fund",
+     "names_on_page": [
+      "Founders Fund",
+      "Anduril Industries"
+     ]
+    },
+    "dup": "同じ出典URLがすでにある",
+    "date": [
+     "日付が読めない"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 同じ出典URLがすでにある",
+    "日付: 日付が読めない"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出資",
+    "相手": "Anduril Industries",
+    "金額": "6.24億ドル",
+    "日付": "2026-05-04",
+    "出典URL": "https://www.tectonicdefense.com/founders-fund-raises-a-record-6b-fourth-fund/",
+    "確かさ": "報道",
+    "備考": "最新の資金調達ラウンドで、新しい60億ドルファンドからの投資",
+    "src": [
+     [
+      "Tectonic Defense",
+      "https://www.tectonicdefense.com/founders-fund-raises-a-record-6b-fourth-fund/"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund",
+     "Anduril Industries"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSp83JUc0gdzjOUNpeFFayANHh6gjukitzO_Oim4qU8_c3pS02VMVbn2QCAqmDsALRXlbwFFBhsP6aS8GfaIis60HPa8q0HRDAAzjSP4JxZCZTIScxNiUd5vTO9cWpUKUJJl_shna2nfgjcRFGvZ__NyUeJT6IYB2y2tRuDm1KhlB2-vW0ifHa",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund Raises a Record $6B Fourth Fund",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.tectonicdefense.com/founders-fund-raises-a-record-6b-fourth-fund/",
+     "names_on_page": [
+      "Founders Fund"
+     ]
+    },
+    "dup": "",
+    "date": [
+     "ページの公開日(2026-11-23)と203日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "日付: ページの公開日(2026-11-23)と203日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出資 (リードインベスター)",
+    "相手": "Netic",
+    "金額": "2300万ドル",
+    "日付": "2025-Q4",
+    "出典URL": "https://www.investmentnews.com/companies/founders-fund/264950",
+    "確かさ": "報道",
+    "備考": "シリーズBラウンド",
+    "src": [
+     [
+      "InvestmentNews",
+      "https://www.investmentnews.com/companies/founders-fund/264950"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund",
+     "Netic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuwbhPuxAUFuaypkMJRE4wyyE3rIDYyIpVFqqhPDteX2s5lLGhKRLuWoEUwa6F3md3P_hI0Yp6nzu_aXooifeTd7QDUaIy0SiT7iiZ8mrLqKQPx_StFtx6Pgx31XzCSRWglBIdJnbWLCP1_8wdT5wRvq4-4Dj1cVc=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund news, company story, and corporate background ",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund",
+      "Netic"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.investmentnews.com/companies/founders-fund/264950",
+     "names_on_page": [
+      "Founders Fund",
+      "Netic"
+     ]
+    },
+    "dup": "",
+    "date": [
+     "日付が読めない"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "日付: 日付が読めない"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出資 (リードインベスター)",
+    "相手": "Trade Republic",
+    "金額": "12億ユーロ",
+    "日付": "2025-Q4",
+    "出典URL": "https://www.investmentnews.com/companies/founders-fund/264950",
+    "確かさ": "報道",
+    "備考": "セカンダリーラウンド、評価額125億ユーロ",
+    "src": [
+     [
+      "InvestmentNews",
+      "https://www.investmentnews.com/companies/founders-fund/264950"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund",
+     "Trade Republic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuwbhPuxAUFuaypkMJRE4wyyE3rIDYyIpVFqqhPDteX2s5lLGhKRLuWoEUwa6F3md3P_hI0Yp6nzu_aXooifeTd7QDUaIy0SiT7iiZ8mrLqKQPx_StFtx6Pgx31XzCSRWglBIdJnbWLCP1_8wdT5wRvq4-4Dj1cVc=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund news, company story, and corporate background ",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund",
+      "Trade Republic"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.investmentnews.com/companies/founders-fund/264950",
+     "names_on_page": [
+      "Founders Fund",
+      "Trade Republic"
+     ]
+    },
+    "dup": "",
+    "date": [
+     "日付が読めない"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "日付: 日付が読めない"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Founders Fund",
+    "関係": "出口 (投資回収)",
+    "相手": "SpaceX",
+    "金額": "500億ドル超",
+    "日付": "2026-06",
+    "出典URL": "https://dealroom.co/investors/founders-fund/",
+    "確かさ": "報道",
+    "備考": "SpaceXの上場に伴う株式の価値",
+    "src": [
+     [
+      "Dealroom",
+      "https://dealroom.co/investors/founders-fund/"
+     ]
+    ],
+    "既存の名前": [
+     "Founders Fund",
+     "SpaceX"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlmXlA-7SS3qHNQq-40iz6xQt6IP_ndvdrWQhjGM6tG2pJRj8qLJF2HHnT9xmxd3wGg6GWpT2ewRStG0ITlaVVshRDQVIiTAUL61nLv7QYC5bpOeRWqHHIXuoZyedUN-d8NZAmwrng",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Founders Fund — investor profile, portfolio &amp; exits | De",
+     "状態": "ok",
+     "載っていた名前": [
+      "Founders Fund",
+      "SpaceX"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://dealroom.co/investors/founders-fund/",
+     "names_on_page": [
+      "Founders Fund",
+      "SpaceX"
+     ]
+    },
+    "dup": "「Founders Fund」と「SpaceX」の組み合わせがすでにある(site/index.html)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 「Founders Fund」と「SpaceX」の組み合わせがすでにある(site/index.html)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  }
+ ]
+}

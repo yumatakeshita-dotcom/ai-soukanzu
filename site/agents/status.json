@@ -1,0 +1,137 @@
+{
+ "date": "2026-11-24",
+ "at": "2026-11-24 15:50",
+ "tz": "日本時間",
+ "agents": {
+  "daily": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "LAST_CHECK = 2026-11-24"
+  },
+  "merge": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "BUILT = 2026-11-24"
+  },
+  "gemini": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "inbox/gemini/ か Geminiを呼んだ記録あり"
+  },
+  "people": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "引き抜き調査"
+  },
+  "money": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "fund": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "LP・VC調査"
+  },
+  "disclosure": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "決算資料・適時開示(IR)"
+  },
+  "media": {
+   "state": "ng",
+   "label": "記録なし",
+   "detail": "YouTube確認(inbox/youtube/2026-11-24.json が無い)(動かなかったか、まだ push されていない)"
+  },
+  "world": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "deep": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "fun": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "おもしろ情報"
+  },
+  "verify": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "weekly": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "watch": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "見張り役の記録"
+  },
+  "quality": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "品質チェック"
+  },
+  "hiring": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "採用・求人"
+  },
+  "jp_alliance": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の提携"
+  },
+  "jp_hr": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の人事"
+  },
+  "jp_funding": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の資金調達"
+  },
+  "datacenter": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "column": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "x": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "inbox/x_accounts.txt を今日 commit した"
+  },
+  "xlearn": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "inbox/xlearn/items.json を今日 commit した"
+  },
+  "publish": {
+   "state": "na",
+   "label": "見られない",
+   "detail": "公開(9:41)はリポジトリに記録が残らない。公開ページの LAST_CHECK で確かめる"
+  },
+  "kigyo": {
+   "state": "na",
+   "label": "見られない",
+   "detail": "Cloudflare 側の作業で、リポジトリに記録が残らない(inbox/watchdog/kigyo-日付.md は見張りの記録)"
+  }
+ },
+ "retry": {
+  "n_waiting": 0,
+  "n_last_chance": 0,
+  "items": []
+ }
+}

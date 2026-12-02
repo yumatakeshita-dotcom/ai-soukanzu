@@ -1,0 +1,341 @@
+{
+ "date": "2026-12-01",
+ "kind": "gemini",
+ "topic": "相関図にいるAI企業・半導体企業の創業者や経営者(例: ジェンスン・フアン、リサ・スー、ダリオ・アモデイ、デミス・ハサビス、孫正義、サティア・ナデラ、スンダー・ピチャイ、イーロン・マスク)が、本人が公の場で挙げた愛読書・影響を受けた本や映画・作品。本人の発言が出典にあるもの。すでに有名すぎるものより、あまり知られていない1冊を優先",
+ "model": "gemini-2.5-flash",
+ "checked": "ストア未作成のため、名前の照らし合わせだけ",
+ "items": [
+  {
+   "会社名": "onsemi",
+   "関係": "買収",
+   "相手": "Ferric, Inc.",
+   "金額": "6億ドル (最大1.75億ドルのマイルストーン払いあり)",
+   "日付": "2026-11-02",
+   "出典URL": "https://www.stocktitan.net/sec-filings/ON/8-k-on-semiconductor-corp-reports-material-event-0efe05ad8120.html",
+   "確かさ": "開示",
+   "備考": "AIチップのパワー管理技術を持つFerricを買収。2026年末までに完了予定。",
+   "src": [
+    [
+     "Stock Titan (ON 8-K Filing)",
+     "https://www.stocktitan.net/sec-filings/ON/8-k-on-semiconductor-corp-reports-material-event-0efe05ad8120.html"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQpXo7qAsAZ4KjTWAqeynihtz6i8JlfDQhR8AR5AqeH72XF67QoP974xt1IMqZAX5tAPCPQTPz4s31Tt0SE94uqZB6AoJZL-j72Fw4mel2WWnAkwYSSHwW4cfWlLc6EZOfMJ3MJ7ML3WznvHLMSg9YQHTihPrC74l4oA5dWsMFViVwo6RChz4JlBqvkoEe2CisY-GY_ud_I7_nhOX2JqsKiY8lSEl1g==",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "ON Semiconductor to acquire Ferric for $600M plus milestones",
+    "状態": "ok",
+    "載っていた名前": [
+     "onsemi",
+     "Ferric",
+     "Inc."
+    ]
+   }
+  },
+  {
+   "会社名": "Nvidia",
+   "関係": "提携",
+   "相手": "SK Telecom, Rebellions",
+   "金額": "",
+   "日付": "2026-11-09",
+   "出典URL": "https://app.fundz.net/agreements/nvidia-contract-0eed3f",
+   "確かさ": "報道",
+   "備考": "韓国のAIコンピューティングシステム開発に向け、GPUとNPUの統合に関するMOUを締結。",
+   "src": [
+    [
+     "Fundz",
+     "https://app.fundz.net/agreements/nvidia-contract-0eed3f"
+    ]
+   ],
+   "既存の名前": [
+    "Nvidia"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMq6sXr0V8evB0kFhB_OMf84P8A2OjPRe4mL8fLsvvEUg9Hp5jI70wMNZh1Raap498URKMSohF42W-kCy5eHrqQAhxCvicfZkmhbLLfNg7G9RH5DPpv15eS6zfJPrkyyV9Sxvtb0M6v3odEvPEa8LgeYI=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "Nvidia contract award (November 2026)",
+    "状態": "ok",
+    "載っていた名前": [
+     "Nvidia",
+     "SK Telecom",
+     "Rebellions"
+    ]
+   }
+  },
+  {
+   "会社名": "Deutsche Telekom",
+   "関係": "出資",
+   "相手": "Mistral AI",
+   "金額": "1億ユーロ",
+   "日付": "2026-11-19",
+   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNeG1DM48T9RzUGp-ZCJQDKplecIB6YEffLc7lFw0glAPwtflBvgCYbip1iPZLw_iXEDbvrWdJjYga7cTbnKBQiXuMGM2ui-GblzMkiCMHJ5w681Kx26Jotcpv_DTZHiPndjHstORG1EC9a3pL8drMXR1ronsJ0Ix2AKbbps77RCQzL0NzXIU0BrqLSQb_J0Qs39Z_iKu7-zCxQNNMF6Y8_ZUILXQSdOdtKSAZjkkz5C-Xx9YaW2_iEBjZjFufGA==",
+   "確かさ": "公式",
+   "備考": "T.Capital Tech Fundを通じてMistral AIのシリーズDラウンドに出資。",
+   "src": [
+    [
+     "Deutsche Telekom",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNeG1DM48T9RzUGp-ZCJQDKplecIB6YEffLc7lFw0glAPwtflBvgCYbip1iPZLw_iXEDbvrWdJjYga7cTbnKBQiXuMGM2ui-GblzMkiCMHJ5w681Kx26Jotcpv_DTZHiPndjHstORG1EC9a3pL8drMXR1ronsJ0Ix2AKbbps77RCQzL0NzXIU0BrqLSQb_J0Qs39Z_iKu7-zCxQNNMF6Y8_ZUILXQSdOdtKSAZjkkz5C-Xx9YaW2_iEBjZjFufGA=="
+    ]
+   ],
+   "既存の名前": [
+    "Deutsche Telekom",
+    "Mistral AI"
+   ],
+   "URL確認": {
+    "検索で見たサイト": false,
+    "状態": "エラー",
+    "詳細": "HTTP 404(ページが無い)"
+   }
+  },
+  {
+   "会社名": "TSMC",
+   "関係": "出資",
+   "相手": "Anthropic",
+   "金額": "最大5億ドル",
+   "日付": "2026-11-10",
+   "出典URL": "https://ceoeconomy.com/article/tsmc-invests-anthropic-openai-40-9-billion-capex",
+   "確かさ": "報道",
+   "備考": "TSMC取締役会がOpenAIとAnthropicへの最大5億ドルずつの出資を承認。",
+   "src": [
+    [
+     "CEO Economy",
+     "https://ceoeconomy.com/article/tsmc-invests-anthropic-openai-40-9-billion-capex"
+    ]
+   ],
+   "既存の名前": [
+    "TSMC",
+    "Anthropic"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEUoRilx_XoR1Zz7A84CmHFYIvVv8-8MUDQCkwVajgw_nGXCYahVqrwfCSEfbYBTHVWveu0C1Jy_yJlnJSDRXKGk7yQPy6wZ52pof8tYs3c9jPqQLOm-vhq3LjUDFGYhHg0a9XZomuI84Nyog07LprgT3w6gMexknwgXfyf8LmsrgDgJrhlG-qYkU=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "TSMC approves up to $1 billion for stakes in OpenAI and Anth",
+    "状態": "ok",
+    "載っていた名前": [
+     "TSMC",
+     "Anthropic"
+    ]
+   }
+  },
+  {
+   "会社名": "Nvidia",
+   "関係": "提携",
+   "相手": "Crusoe, Highrise AI, Nebius, SDS AI",
+   "金額": "",
+   "日付": "2026-11-30",
+   "出典URL": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/",
+   "確かさ": "報道",
+   "備考": "イスラエルのAIデータセンターに20万台以上のGPUを2030年までに展開する計画を発表。",
+   "src": [
+    [
+     "The Times of Israel",
+     "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/"
+    ]
+   ],
+   "既存の名前": [
+    "Nvidia"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu3k_WutEyzmBX3IWnGB06jEJeMRFpZ2-YdcM0BjDrBq9iOaHscFue2NmdjzdcRiWQ4xlheEPhFVQpVOlH9eTYdmZhppKtXbWoF7tv3I7HGOkCLg1SvYucnYJfvJOF5PL1twUfBxKdE18SypkzPq2K9uFrFKt5CRAcfksxxVYRxdmQ5Ws7F81F0Ea6ts2MsPan9HdbjwlADqDyfYJYPXUYwX5iQeCKEL4RCmeQEWg=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "状態": "エラー",
+    "詳細": "HTTP 403"
+   }
+  },
+  {
+   "会社名": "SoftBank Group",
+   "関係": "出資",
+   "相手": "Sarawak AI compute campus (Grab, PETROSとの共同開発)",
+   "金額": "8億ドル (初期投資10億ドルのうち)",
+   "日付": "2026-11-09",
+   "出典URL": "https://www.petroleumsarawak.com/publications/2026/9-november-2026-softbank-group-grab-and-petros-plan-to-invest-us1-billion-to-develop-ai-infrastructure-in-sarawak",
+   "確かさ": "公式",
+   "備考": "Grab、PETROSと共同でマレーシア・サラワク州に5ギガワット規模のAIコンピューティングキャンパスを開発。",
+   "src": [
+    [
+     "SoftBank Group",
+     "https://www.petroleumsarawak.com/publications/2026/9-november-2026-softbank-group-grab-and-petros-plan-to-invest-us1-billion-to-develop-ai-infrastructure-in-sarawak"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEepR7E6svJVc6DYUjGZwjhnTIGblXlGVmh62bT0BQ5fKpwiNcmy02w4xUxfAFqc3URTKoF9CWYoQVwUwNU1YHE3jvUhf8Eg6XYFcoExLTtG3OlwPWIzHfHvmsmrQkGa4WC9-ZQm-qiwXwVqMKuS6C9s161S31V5P1ENnvL0BcOifa89dxYfd0LxcOQD7c-w23DSqFPzSXffnNZSbaIH6UAZc8jzz25_mw49ufTAzC9sEJX60nsjH0LjOJtPv_3LLa7w_C7xbmU7SYixlwt1E0vgM4INkKZbGPmT20HfhKnFQ==",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "状態": "開けない",
+    "詳細": "クラウドからつながらない(URLError)"
+   }
+  },
+  {
+   "会社名": "SoftBank Group",
+   "関係": "投資の減損",
+   "相手": "米国AIデータセンター投資ポートフォリオ",
+   "金額": "70億ドル",
+   "日付": "2026-11-11",
+   "出典URL": "https://emergent.sh/news/softbank-reports-7b-loss-us-ai-data-centre",
+   "確かさ": "報道",
+   "備考": "2026年11月期の財務諸表で開示。AIインフラ市場の課題を反映。",
+   "src": [
+    [
+     "Emergent",
+     "https://emergent.sh/news/softbank-reports-7b-loss-us-ai-data-centre"
+    ]
+   ],
+   "既存の名前": [],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJlC0lMPPnEYRRRIowMgC9Y-q4dCyvRsYjsasjZc7mh0c15IQtqBNeEgyzkCZHjzjqjJba2hN-nhMcObLQ0ct7PKGuniNNScDCTRrI3_w-jCGEpJHSKb6YTN5yyoRR80wExoPM_YXZS1Fwt6CuTNtUwWTnwlSEpSKtuJL_WV8=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "SoftBank Reports $7B Loss on US AI Data Centre Investment",
+    "状態": "ok",
+    "載っていた名前": [
+     "SoftBank Group"
+    ]
+   }
+  },
+  {
+   "会社名": "Samsung",
+   "関係": "投資",
+   "相手": "半導体先進パッケージング施設 (韓国・温陽)",
+   "金額": "約340億ドル (46兆韓国ウォン)",
+   "日付": "2026-11-12",
+   "出典URL": "https://www.igorslab.de/en/samsung-46-trillion-won-hbm-packaging-onyang-factory-2028/",
+   "確かさ": "報道",
+   "備考": "HBM生産能力拡大のため新施設の建設を開始。2028年6月稼働予定。",
+   "src": [
+    [
+     "igor´sLAB",
+     "https://www.igorslab.de/en/samsung-46-trillion-won-hbm-packaging-onyang-factory-2028/"
+    ]
+   ],
+   "既存の名前": [
+    "Samsung"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFrmOI7yKiOX4138-1AnB3lYmNTQf_prJAMG8jqV4iVFcS1itOGXDFTox5nPZr8JUX3xhqgYVeAH6-pL6qYFL4cNZm6MDf7mtz0VrkvLk0b9iO4Q8h7dyc_TWqvWwG4fppkY2yHzvv6UK84cAdcHqdOuzUtrt-lz_BEgHEMCFwAPrND70m1sBZIpcRGN2UCiw=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "Samsung Invests 46 Trillion Won in HBM Packaging",
+    "状態": "ok",
+    "載っていた名前": [
+     "Samsung"
+    ]
+   }
+  },
+  {
+   "会社名": "Samsung",
+   "関係": "投資",
+   "相手": "半導体製造工場 (米国テキサス州テイラー)",
+   "金額": "",
+   "日付": "2026-11",
+   "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_W0xri7RGoan6xfLG8C-LT_Kn2TcnnYnANfi90bvIm16Sv3PYjMN4L_iFQgZ0b0hJkZgH1k6rBQXq06E2XYERE3z31Kn9hHwbLo5dJHOPfdL-3fy0oYnY9l8lpYMgO4Rn-zd11bal5cFwbwO_0BQYttowcZ70XX7NJNeLnY4NxzFlyY6usGxu1FtbPkPH_y84l9IZao5BrHVkdJP6ezyNCa_HdxVaBYhNkptbLf7kOqb",
+   "確かさ": "報道",
+   "備考": "AMDおよびNvidia向け先端チップ部品生産のため、第2工場建設を開始予定。2nmプロセス採用。",
+   "src": [
+    [
+     "Samsung to Build Second Texas Semiconductor Plant for AMD and Nvidia Chip Production",
+     "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_W0xri7RGoan6xfLG8C-LT_Kn2TcnnYnANfi90bvIm16Sv3PYjMN4L_iFQgZ0b0hJkZgH1k6rBQXq06E2XYERE3z31Kn9hHwbLo5dJHOPfdL-3fy0oYnY9l8lpYMgO4Rn-zd11bal5cFwbwO_0BQYttowcZ70XX7NJNeLnY4NxzFlyY6usGxu1FtbPkPH_y84l9IZao5BrHVkdJP6ezyNCa_HdxVaBYhNkptbLf7kOqb"
+    ]
+   ],
+   "既存の名前": [
+    "Samsung"
+   ],
+   "URL確認": {
+    "検索で見たサイト": false,
+    "状態": "エラー",
+    "詳細": "HTTP 404(ページが無い)"
+   }
+  },
+  {
+   "会社名": "Workday",
+   "関係": "買収",
+   "相手": "C1.ai",
+   "金額": "",
+   "日付": "2026-11-23",
+   "出典URL": "https://www.trivano.com/persbericht/workday-completes-acquisition-of-c1ai-777938.html",
+   "確かさ": "報道",
+   "備考": "AIを活用したアイデンティティガバナンスプラットフォームC1.aiの買収を完了。",
+   "src": [
+    [
+     "Trivano",
+     "https://www.trivano.com/persbericht/workday-completes-acquisition-of-c1ai-777938.html"
+    ]
+   ],
+   "既存の名前": [
+    "Workday"
+   ],
+   "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyr-Ttoab40gCHjbIXcQ-MxPmbghSIBGgC9bu3FYKXLy-K-8mdeD2lJalLzhG9yNRiUm26g_2mWge0_WwDPEWxCvt-Sw555jp3b9coPBLmAYuNdI3lHiOA4KKvMSZO00EvpR2tqZW40jGkHbEj7Mspdn22AU8bFpGtUr3mTT-ZMhiGPxc3TwJBEh6Muvnwy4s=",
+   "URL確認": {
+    "検索で見たサイト": false,
+    "詳細": "Workday Inc | Workday Completes Acquisition of C1.ai",
+    "状態": "ok",
+    "載っていた名前": [
+     "Workday",
+     "C1.ai"
+    ]
+   }
+  }
+ ],
+ "grounding": [],
+ "grounding_resolved": [],
+ "process": {
+  "queries": [
+   "AI semiconductor investment partnership \"November 2026\"",
+   "AI company acquisition \"November 2026\"",
+   "semiconductor deal \"November 2026\"",
+   "OpenAI partnership investment \"November 2026\"",
+   "Anthropic partnership investment \"November 2026\"",
+   "Nvidia partnership deal \"November 2026\"",
+   "AMD partnership deal \"November 2026\"",
+   "TSMC new factory investment \"November 2026\"",
+   "Samsung semiconductor investment \"November 2026\"",
+   "SoftBank AI investment \"November 2026\"",
+   "Microsoft AI partnership \"November 2026\"",
+   "xAI funding round \"November 2026\"",
+   "Mistral AI partnership \"November 2026\"",
+   "韓国 AI企業 投資 \"2026年11月\"",
+   "インド AIスタートアップ 資金調達 \"2026年11月\"",
+   "中東 AI データセンター 投資 \"2026年11月\"",
+   "中国 AI 半導体 提携 \"2026年11月\"",
+   "欧州 AI スタートアップ 資金調達 \"2026年11月\"",
+   "AI executive hiring \"November 2026\"",
+   "semiconductor executive change \"November 2026\"",
+   "Google DeepMind partnership \"November 2026\"",
+   "Jenssen Huang book influence",
+   "Lisa Su book influence",
+   "Dario Amodei book influence",
+   "Demis Hassabis book influence",
+   "Masayoshi Son book influence",
+   "Satya Nadella book influence",
+   "Sundar Pichai book influence",
+   "Elon Musk book influence"
+  ],
+  "sources": [],
+  "supports": [],
+  "usage": {
+   "promptTokenCount": 2718,
+   "candidatesTokenCount": 3408,
+   "totalTokenCount": 24296,
+   "cachedContentTokenCount": 593,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2718
+    }
+   ],
+   "cacheTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 593
+    }
+   ],
+   "toolUsePromptTokenCount": 6079,
+   "toolUsePromptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 6079
+    }
+   ],
+   "thoughtsTokenCount": 12091,
+   "serviceTier": "standard"
+  }
+ }
+}

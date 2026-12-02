@@ -1,0 +1,445 @@
+{
+ "date": "2026-11-29",
+ "summary": "過去動画の取得: 30/30チャンネル、新しく41本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 8
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 13
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 1
+  }
+ ],
+ "videos": [
+  {
+   "id": "2e0fJekCBxk",
+   "title": "We Built An AI Coworker At YC That You Can Use For Free",
+   "age": "7h ago",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/watch?v=2e0fJekCBxk"
+  },
+  {
+   "id": "DJ6TPvs9NWw",
+   "title": "Why ARR Per Employee is a BS Metric | Message-Market vs. Product-Market Fit | Juicebox Co-founder",
+   "age": "7h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=DJ6TPvs9NWw"
+  },
+  {
+   "id": "gN_3rAJqd2E",
+   "title": "AI Is Already Better Than the Median Economist",
+   "age": "1h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=gN_3rAJqd2E"
+  },
+  {
+   "id": "7YLqyt5lCXg",
+   "title": "AI Just Did a Decade of Math in a Month - Paul Christiano",
+   "age": "23h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=7YLqyt5lCXg"
+  },
+  {
+   "id": "iuVEsEJwO-E",
+   "title": "Build Like a Startup",
+   "age": "21h ago",
+   "channel": "No Priors",
+   "url": "https://www.youtube.com/watch?v=iuVEsEJwO-E"
+  },
+  {
+   "id": "lCtMq8jegvo",
+   "title": "Bootstrapping a Frontier AI Data Business — Gabe Greenberg, G2i",
+   "age": "19h ago",
+   "channel": "Latent Space",
+   "url": "https://www.youtube.com/watch?v=lCtMq8jegvo"
+  },
+  {
+   "id": "qPSI_u2aGTA",
+   "title": "Sharing code gives more people a chance to spot problems and fix them.",
+   "age": "5h ago",
+   "channel": "NVIDIA",
+   "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
+  },
+  {
+   "id": "zTZ1Mo-_zOM",
+   "title": "[Learning from Kinkaku-ji] How Architectural History Drives Revenue #ShipGymnasium #Kagawa #Local...",
+   "age": "21 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=zTZ1Mo-_zOM"
+  },
+  {
+   "id": "S2XjDxqPqkg",
+   "title": "[An Anomaly] Japan’s \"Marriage-Shunning\" Culture Suddenly Sees a \"Matchmaking Agency Boom\" (IBJ /...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=S2XjDxqPqkg"
+  },
+  {
+   "id": "xr2jwRrx83w",
+   "title": "\"Big Corporations That Don't Do This Will Collapse\": The Requirements for AI-Driven Organizationa...",
+   "age": "12h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=xr2jwRrx83w"
+  },
+  {
+   "id": "-zJs9097wIQ",
+   "title": "[Hoshino Resorts CEO] Why 43 Million Inbound Tourists Is \"Too Good to Be True\" #InboundTourism #O...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=-zJs9097wIQ"
+  },
+  {
+   "id": "lpGH6yGWe4w",
+   "title": "[Confirmed] Smartphones and AI are definitely making you \"dumber\" (PISA / Academic Ability / Educ...",
+   "age": "19h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=lpGH6yGWe4w"
+  },
+  {
+   "id": "RqXuEqF3_I4",
+   "title": "[The Forefront of Rejuvenation] What is Autophagy? #ShinjiIshimaru #Autophagy #AntiAging #Tamotsu...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=RqXuEqF3_I4"
+  },
+  {
+   "id": "GNZ4bjp1Igw",
+   "title": "【ReHacQ生配信】聞きたいニュース！視聴者の質問に答えるニュース番組【ReHacQ高橋弘樹vs今野忍】",
+   "age": "Streamed 5h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=GNZ4bjp1Igw"
+  },
+  {
+   "id": "GR_PLvs8SyE",
+   "title": "【徳島県知事が緊急出演】県スポーツ協会「潰す」発言の真意は？【ReHacQ高橋弘樹vs今野忍vs後藤田正純】",
+   "age": "Streamed 7h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=GR_PLvs8SyE"
+  },
+  {
+   "id": "mjnLfFesPJE",
+   "title": "【コムドットやまとvsスーツ】横浜国立大学SP！なぜ第一志望に？早慶との違い…知られざる魅力とは？【ReHacQvsベテランちvs高田ふーみん】",
+   "age": "19h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=mjnLfFesPJE"
+  },
+  {
+   "id": "wemSw6dmtps",
+   "title": "【情報戦が招く最悪のシナリオ】中国の「台湾平和統一」で激変するアジア/世論工作とソフトパワーによる浸透/米国・日本など勢力の牽制/日本の安全保障と経済に打撃/地政学で読み解く危機の現実/習近平氏の狙い",
+   "age": "10h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=wemSw6dmtps"
+  },
+  {
+   "id": "Rlzo_4ESBME",
+   "title": "【子どもに美容整形を強要する親】ほぼ無法地帯の実態／SNSと過激な広告／糸リフトは子どもに必要なのか／二重整形した子の親を取材／脱毛のリスク／竹内由恵×りんたろー×朝日林太郎【教育新常識】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=Rlzo_4ESBME"
+  },
+  {
+   "id": "ibfcLFCW3k0",
+   "title": "【挑戦が育つ“まち”の条件】出世だけがキャリアじゃない／24歳で廃業寸前の銭湯を継業／団地で日本初の酒蔵／同い年の2人が選んだ“好き”を仕事にする生き方",
+   "age": "【挑戦が育つ“まち”の条件】出世だけがキャリアじゃない／24歳で廃業寸前の銭湯を継業／団地で日本初の酒蔵／同い年の2人が選んだ“好き”を仕事にする生き方",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=ibfcLFCW3k0"
+  },
+  {
+   "id": "rXyWq32G3yU",
+   "title": "【成果が欲しいなら数値化せよ】投資家 田中渓が10年以上続ける自己管理スキル／睡眠･疲労をデータで可視化して行動を変える技術",
+   "age": "17h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=rXyWq32G3yU"
+  },
+  {
+   "id": "P8DE77Jrq3w",
+   "title": "【疲れが取れない理由は呼吸にある？】ぎっくり腰の真因は首にある？／座りながらできる1分改善ワーク／正しい呼吸法解説／横隔膜とリンパの関係性【PIVOT HEALTH】",
+   "age": "19h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=P8DE77Jrq3w"
+  },
+  {
+   "id": "Ek33YbjLFJU",
+   "title": "【建設ブルーカラー年収1000万円のリアル】年収の伸び率は業界トップクラス／高専卒が大卒の初任給超え／実際どれくらい稼げる？／働き方はきつくないのか？",
+   "age": "21h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=Ek33YbjLFJU"
+  },
+  {
+   "id": "016WGhdf330",
+   "title": "【メガバンクが挑む産業づくり】みずほ銀行が産業創造を手がける理由 /３年後の利益は追わない / 日本ならではの成長産業の発掘 / Blue Lab",
+   "age": "22h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=016WGhdf330"
+  },
+  {
+   "id": "xCrxA8MUL-8",
+   "title": "【AI時代の言論危機】言論空間A、B、Cとは？／国家と生成AIによる支配／全てが週刊文春化／意見を支配する力／政治家のメディア化／言論空間Xの可能性／司会者の哲学／台本なしで話す／YouTubeが最強",
+   "age": "23h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=xCrxA8MUL-8"
+  },
+  {
+   "id": "OAz5MYAj7aA",
+   "title": "Towards labor-saving in logistics warehouses! Taking on the challenge of sorting products at \"My ...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=OAz5MYAj7aA"
+  },
+  {
+   "id": "yqYlqSeiYnY",
+   "title": "Supporting Recovery Through Local Specialties: \"Reconstruction Support Hometown Market\" Held",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=yqYlqSeiYnY"
+  },
+  {
+   "id": "PHCSxCvQ8WU",
+   "title": "S&P Revises French Sovereign Credit Outlook to \"Negative,\" Signaling Potential Downgrade",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=PHCSxCvQ8WU"
+  },
+  {
+   "id": "RRYFwvkcDT0",
+   "title": "9 Children Return from Russian-Occupied Territory; Zelenskyy Expresses Gratitude for Melania Trum...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=RRYFwvkcDT0"
+  },
+  {
+   "id": "OnLvmdR62dM",
+   "title": "Public Viewing of Autumn Leaves at Inui-dori Begins",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=OnLvmdR62dM"
+  },
+  {
+   "id": "aZkbEs-6ccE",
+   "title": "Chief Cabinet Secretary Kihara attends \"Meeting on the Abduction Issue\": \"We must break through t...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=aZkbEs-6ccE"
+  },
+  {
+   "id": "1nhO90LR0QE",
+   "title": "Taiwan Unified Local Elections: Fierce Battles in Major Cities",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=1nhO90LR0QE"
+  },
+  {
+   "id": "_juSzxokW5w",
+   "title": "[Morning Satellite Saturday] Expansion or Abolition? The Latest Trends in Shareholder Perks",
+   "age": "17h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=_juSzxokW5w"
+  },
+  {
+   "id": "mhq-pp5v7_4",
+   "title": "An Expert on Past Exam Papers Analyzes Trends in Top-Tier National and Public University Admissio...",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=mhq-pp5v7_4"
+  },
+  {
+   "id": "fTCnYhesd6s",
+   "title": "11/28/26 11:00 Roundtable Confidential Biz 2 119 Main Feature R4 G00092429 00",
+   "age": "19h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=fTCnYhesd6s"
+  },
+  {
+   "id": "uXW_0KYlSQE",
+   "title": "Will the Pace of Rate Hikes Accelerate? The Optimal Balance Between Prices and Wages【NIKKEI NEWS ...",
+   "age": "20h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=uXW_0KYlSQE"
+  },
+  {
+   "id": "BInZMtWkQt8",
+   "title": "巻き起こるデータセンター論争の再点検！アメリカ中間選挙後のハイテク混乱相場はどうなる？【モーサテわからん】",
+   "age": "21h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=BInZMtWkQt8"
+  },
+  {
+   "id": "eviTe8zEfmo",
+   "title": "50% ROE & 1.5x Revenue: What is ASICS' Further Growth Strategy? [Forward-Looking Exclusive Edition]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=eviTe8zEfmo"
+  },
+  {
+   "id": "WAjk-YrOQrM",
+   "title": "【ローソンストア100、「100円から選べるおせち」12月発売】 #Shorts",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=WAjk-YrOQrM"
+  },
+  {
+   "id": "sOoFZMtFvXg",
+   "title": "【千葉発ピーナツバター、米国でじわり存在感】 #Shorts",
+   "age": "17h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=sOoFZMtFvXg"
+  },
+  {
+   "id": "y_HpUuun9Fw",
+   "title": "【3回目の住民投票実施へ】大阪都構想の焦点は #Shorts",
+   "age": "22h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=y_HpUuun9Fw"
+  },
+  {
+   "id": "LKPSV-q81Nc",
+   "title": "What Reid Hoffman looks for before investing",
+   "age": "6h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=LKPSV-q81Nc"
+  }
+ ]
+}
