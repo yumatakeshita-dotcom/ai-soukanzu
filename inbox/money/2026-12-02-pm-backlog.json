@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-02",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)午後の回。",
+ "items": [
+  {
+   "from": "Radical Ventures(主導)・Nvidia Ventures・Intel Capital・Dell Technologies Capital・Iconiq",
+   "to": "Prime Intellect",
+   "kind": "出資",
+   "amount": "$130M(Series A・評価額 $10億)",
+   "date": "2026-07-08",
+   "note": "企業向けのAIエージェント構築基盤。年間売上の見込みは約$100M(報道ベース・未監査)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026/7/8)",
+     "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/"
+    ],
+    [
+     "Seeking Alpha",
+     "https://seekingalpha.com/news/4612364-prime-intellect-raises-130m-at-1b-valuation-to-help-enterprises-train-ai-models"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Coatue Management(主導の見込み)",
+   "to": "Blue Origin",
+   "kind": "出資",
+   "amount": "約$40億(総額$100億・評価額$1300億の調達の一部)",
+   "date": "2026-07-08",
+   "note": "初の外部資金調達。NYT報道を各社が引用し、CEOの社内メモが事実上認めたとSpaceNewsが伝える。両社の正式発表・完了の確認はなく報道ベース。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026/7/8)",
+     "https://techcrunch.com/2026/07/08/blue-origin-reportedly-raising-10b-at-130b-valuation/"
+    ],
+    [
+     "SpaceNews",
+     "https://spacenews.com/blue-origin-seeks-to-raise-10-billion-in-outside-capital/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

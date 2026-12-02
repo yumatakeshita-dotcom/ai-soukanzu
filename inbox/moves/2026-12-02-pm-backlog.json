@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-02",
+ "kind": "moves",
+ "notes": "過去分の手がかり(inbox/backlog)午後の回。",
+ "items": [
+  {
+   "name_en": "Josh Elman",
+   "name_ja": "ジョシュ・エルマン",
+   "from": "Apple(Siri・Apple Intelligenceのプロダクトマーケティング)",
+   "to": "a16z",
+   "role": "パートナー(コンシューマー担当)",
+   "date": "2026-06-23",
+   "backfill": true,
+   "note": "本人がXで a16z のパートナー入りを発表。Axios Pro・Venture5も報道。",
+   "src": [
+    [
+     "本人のX(2026/6/23)",
+     "https://x.com/joshelman/status/2069422461800821013"
+    ],
+    [
+     "Axios Pro(2026/6/23)",
+     "https://www.axios.com/pro/all-deals/2026/06/23/pro-rata-premium-first-look-quicken-valor-a16z"
+    ],
+    [
+     "Venture5",
+     "https://venture5.com/vc-moves/josh-elman-joins-a16z-as-partner/"
+    ]
+   ],
+   "confidence": "本人の発言",
+   "via": "backlog"
+  },
+  {
+   "name_en": "Noam Shazeer",
+   "name_ja": "ノーム・シェイジア",
+   "from": "Google(Gemini共同リード)",
+   "to": "OpenAI",
+   "role": "役割は報道で食い違い(アーキテクチャ研究の責任者/Strategic Futures)",
+   "date": "2026-06-18",
+   "backfill": true,
+   "note": "複数の報道が一致して、GoogleからOpenAIへの移籍を伝える。役割の書き方は媒体で違うため報道ベース。公式発表は未確認。",
+   "src": [
+    [
+     "The Daily Star",
+     "https://www.thedailystar.net/news/tech-startup/news/openai-hires-ai-veteran-shazeer-and-former-ai-policy-official-ball-4204361"
+    ],
+    [
+     "Analytics Insight",
+     "https://www.analyticsinsight.net/news/openai-hires-noam-shazeer-and-dean-ball-as-company-prepares-for-ipo"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "name_en": "Dean Ball",
+   "name_ja": "ディーン・ボール",
+   "from": "(米政府のAI政策担当を経て、シンクタンクの客員研究員)",
+   "to": "OpenAI",
+   "role": "Strategic Futures チームを率いる(CSOのジェイソン・クォンに報告)",
+   "date": "2026-06-18",
+   "backfill": true,
+   "note": "複数の報道が一致。入社日は6/18発表・7/6入社と媒体で食い違うため報道ベース。",
+   "src": [
+    [
+     "The Daily Star",
+     "https://www.thedailystar.net/news/tech-startup/news/openai-hires-ai-veteran-shazeer-and-former-ai-policy-official-ball-4204361"
+    ],
+    [
+     "Analytics Insight",
+     "https://www.analyticsinsight.net/news/openai-hires-noam-shazeer-and-dean-ball-as-company-prepares-for-ipo"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
