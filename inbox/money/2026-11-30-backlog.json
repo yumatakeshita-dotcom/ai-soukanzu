@@ -1,0 +1,23 @@
+{
+ "date": "2026-11-30",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {
+   "from": "a16z(報道により主導の表記が分かれる。SiliconANGLEはGalaxy Venturesと共同主導)・Nordstar・SV Angel",
+   "to": "Ornn",
+   "kind": "出資",
+   "amount": "$33M(2026/06/24発表)",
+   "date": "2026-06-24",
+   "note": "AI計算資源(GPU)を商品のように売買する市場をつくるOrnnの調達。主導の投資家は報道によって違うため報道ベース。トライブ(Thrive)の出資は確認できず、入れていない。 過去の動画(20VC 2026/11/21)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Bloomberg(2026/06/24)", "https://www.bloomberg.com/news/articles/2026-06-24/andreessen-horowitz-backs-compute-marketplace-ornn-in-seed-round"],
+    ["SiliconANGLE(2026/06/24)", "https://siliconangle.com/2026/06/24/ornn-raises-33m-help-companies-buy-sell-ai-compute-commodity-like-oil/"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

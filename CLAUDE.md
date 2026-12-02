@@ -63,6 +63,7 @@ docs/                 移行メモなど
   - 2026/11/19: Anthropicを追加(画面の「会社」で切り替え)。毎朝の移籍の調査(inbox/moves/)から、OpenAI・Anthropicの幹部の動きを `scripts/exectl_auto.py` が `site/data/finds.js` の3行目(`EXECTL_AUTO`)に自動で足す(画面では「自動で追加」の印)。`scripts/merge_inbox.py` の最後に動くので、毎朝9:13の「調査の新着」の定期タスクで更新される。手で書いた年表に同じ人の前後1か月の行があれば足さない。この3行目は手で直さない(直したいものは exectl.js に手で書く)
 - 報道サイトの読める・読めない一覧(2026/11/21): `docs/news_sources.md`。許可リストにドメインを足したら、本文が読めるか試してここに足す。読める英語の報道4サイトは `scripts/fetch_relnews.py` の毎朝のニュース集めにも入れた
 - 共有カード・検索用の meta(2026/11/20追加): `scripts/seo.py` が各ページの `<head>` に description・OGP(`<!--SEO:START-->〜`<!--SEO:END-->` の間)を入れ、`site/sitemap.xml` と `site/robots.txt` を作る。公開URLは `scripts/seo_config.json` の `base_url` 1か所(独自ドメインにしたら書き換えて `python3 scripts/seo.py`)。何度動かしても同じ。`npm run check` が印の有無を確かめ、`build-lab` と `weekly.py` の最後にも自動で動く。毎朝の更新で印が消えたら `python3 scripts/seo.py` で戻る。共有画像は `site/og.png`(`python3 scripts/make_og.py` で作り直す)。ページを足したら seo_config.json の `pages` にも足す
+- 投稿(note・X)の深掘りリサーチ(2026/11/24追加): `scripts/deep_post.py` で、1テーマごとに 資料を読む→事実カード(`posts/research/<日付>_<テーマ>/facts.jsonl`)→年表と共通の相手→穴の一覧→カードだけで執筆→照合(カードに無い数字・名前を出す)の6段で作る。手順は `docs/deep_research.md`。論文の著者は Hugging Face の論文目録(huggingface.co/api/papers)で確かめられる。毎晩20:30の「投稿の下書き係」がこの手順を3日に分けて進める。**2026/11/24から投稿はnoteだけ(Xには出さない。X用の下書きは作らない。本人のXを読む調査は続ける)**
 - 調査の新着(メニュー「調査の新着」): `site/data/finds.js`。毎朝9:13の定期タスクが `python3 scripts/merge_inbox.py` で inbox/ から足す(足すだけ・重複なし)。手で消さない
   - 同じファイルの2行目 `FINDLINKS` は、候補を相関図の人物・会社・線として出すためのもの(`scripts/finds_map.py` が inbox/ から作る)。どの会社の図に付けるかは index.html の `applyFinds` が名前で照らして決める。既存の人物・線は書き換えない
 - 確かさの印(公式・開示・本人・報道・推定。2026/11/18追加): index.html の `// ===== 確かさの印` の部分。線や数字の出典から自動で決まり、画面の「確かさ」で絞り込める
@@ -83,6 +84,7 @@ docs/                 移行メモなど
   - **引き抜き調査(inbox/moves/)で本人の投稿も集める(2026/11/19から)**: 人の動きを見つけたら、本人のX・LinkedIn(個人ページや投稿)・YouTubeでの発表を探し、見つかったら `src` の先頭に `["本人のX(2026/11/19)","https://x.com/名前/status/番号"]` のように入れる。`python3 scripts/x_check.py 投稿のURL` で本文と日付を確かめてから入れる(見つからなければ報道だけでよい。作らない・推測しない)。本人の投稿がある人の動きは、`confidence` が「報道」でも図では最初から「本人」の印になる(index.html の `selfPost`。会社のLinkedInページは含めない)。会社の公式発表があれば `confidence` は「公式」にする
   - 本人のXで確かめた移籍に「本人」の印を足す(2026/11/20から): `python3 scripts/moves_x_apply.py` が inbox/moves/ の候補(confidence が「本人の発言」「公式」)の出典にある本人のXの投稿・プロフィールを、X公式の埋め込みで実際に開いて確かめる(投稿者の名前が出典と同じ・表示名が英語名と合う・プロフィールなら自己紹介に移籍先がある)。`--apply` を付けると、確かめられたものだけ index.html の `/*XV_DS_START*/〜/*XV_DS_END*/`(出典)と `/*XV_PPL_START*/〜/*XV_PPL_END*/`(`VERIFY_PPL`)の間に足す(足すだけ。すでにある人は飛ばす)。確かめられなかったものは理由つきで表示するだけで、足さない。`selfPost` は出典が x.com なら確かめずに「本人」にするので、確かめられなかった表示が出たら、その出典が本人のものか見直す
   - 調査タスクの `confidence` は「公式」「開示」「報道」「本人の発言」「推定」のどれか。開示=法定の書類(SEC・EDINET・決算資料)、推定=自分や他社の推定・試算の数字
+- 取締役の兼任(会社どうしの線、2026/11/29追加): index.html の `/*BOARD_START*/〜/*BOARD_END*/`(`BOARDLINKS` `applyBoard`)。`node scripts/board_links.js` で一覧、`--apply` で書く(何度動かしても同じ。手で直さない)。日本は各社の有価証券報告書「役員の状況」の人物から、2社以上で取締役の人を自動で拾う(元・前・監査役のみ・2025年以前の表・名前2文字は外す。退任が分かったものは `EXCLUDE`)。海外は `MANUAL` に、出典のページで確かめたものだけ手で足す。線は「取締役が共通(氏名)」の `link`。図に相手の会社の点がなければ足す
 - 人材の流れランキング(メニュー「人材の流れ」、2026/11/18追加): `site/data/flowrank.js`。データは持たず、開いたときに各社の図の「出身」「移籍先」の線と調査タスクの人の動き(FINDLINKS)から、会社ごとの流入・流出・純増と主な移籍先・出身元を数える。同じ移籍は1件にまとめ、大学などの出身校は数えない
   - 2社のあいだの流れ(同じ画面の「見かた」で切り替え、2026/11/18追加): 2社を選ぶと両方向の移籍と人の一覧、営業の話題の例(コピー可)、よくある移籍ルート上位30を出す。同じ `flowrank.js` の後半(`frRenderPair`)
   - 営業資料(1枚)にも「2社のあいだの移籍」の欄と、ひとこと(案)の1文が自動で入る。移った人は「紹介を頼める人」の候補にも足す(4人まで)。`common.js` の `cmBriefData` が `flowrank.js` の `frBetween` を呼ぶ(2026/11/18追加)
@@ -94,6 +96,7 @@ docs/                 移行メモなど
   - 調べ方の履歴(2026/11/20追加): Geminiが打った検索の言葉・見たページ・候補を日付ごとに `inbox/gemini/README.md` と `inbox/gemini/history.html` にまとめる(`scripts/gemini_history.py`。調査のたびに自動)。共有リンクにも公開。くわしくは `docs/gemini_research.md`
 - 宿題リストと見張り役(2026/11/20追加): `inbox/queue.json`(調べる順番。`scripts/research_queue.py`)を毎朝のGemini調査が先頭から1件ずつ調べる。`scripts/watchdog.py` が毎朝の作業の止まりを検知して `inbox/watchdog/` に記録する。くわしくは `docs/gemini_research.md`
 - 重要度ランキング(2026/11/21追加): `python3 scripts/importance_rank.py` が、人物は日本語名と英語名(本体の図・人物カード・移籍調査から集める)の両方で数え、つながりの数・直近90日の動き・ニュース見出しの数から会社・人物の重要度を計算し、`inbox/ranking/`(latest.json・latest.md・日付.json)に足す。閲覧数の計測はサイトに無いため。`scripts/research_queue.py build` が上位25社を宿題リストに足す(種類「重要」、優先度10、順位の順)。株主名簿の名義(信託口など)と運用会社は外している。画面(サイト)にはまだ出していない。別に、メニュー「人材の流れ」(`site/data/flowrank.js`)は人の移籍の流入・流出のランキングで、こちらは別物
+- 係ごとの件数(週次、2026/11/24追加): `python3 scripts/agent_weekly.py` が inbox/ を数えて `site/agents/weekly.html`(調査エージェント一覧から開く)・`inbox/agents/weekly/日付.md` を作る。増やす・減らすの目安つき。毎週月曜10:57の定期タスクが実行。頻度を見直した記録は `docs/agent_tuning_2026-11-24.md`
 - 調査エージェント一覧(メニュー「調査エージェント」、2026/11/21追加): 毎日の調べ物を、調べる係(人材・お金・ファンド・開示・動画音声・X・新モデル解説・世界アジア・深堀り・おもしろ情報・Gemini)と運営係(取り込み・本体更新・公開・確かさ・週刊編集・企業検索・見張り番)に分けた一覧。元データは `docs/agents.json`、`python3 scripts/agents_build.py` で `docs/agents.md` と `site/agents/index.html` を作り直す(何度動かしても同じ)。定期タスクを足す・時間を変えたら、ここも直す。変更案(タスク名に係の名前を付ける、7:29の1本を3本に分ける、Geminiの割り当て)はまだ実施していない。共有リンクのアーティファクトに出すときは `agents/index.html` を files に足して公開する
   - 品質チェック係(2026/11/21追加): `python3 scripts/quality_check.py [--urls 20]` が、まだ finds.js に入っていない inbox の候補を、出典切れ・日付のずれ・確かさ・重複で確かめて `inbox/quality/` に足す(知らせるだけ・取り込みは止めない)。毎朝9:05。見張り番(`watchdog.py`)は新しい6係も見る。新しい6係の初回は `scripts/agent_seed.py ID` で過去の inbox から当たるものを拾う
 - 幹部の年表に Nvidia を追加(2026/11/19)。SECの臨時報告書(8-K)から取締役・経営陣の入れ替わり12件。`scripts/exectl_auto.py` も Nvidia を対象にした
@@ -103,6 +106,8 @@ docs/                 移行メモなど
 - AI計算資源の契約まとめ(1枚資料、2026/11/18作成・11/19第2版): `docs/compute_deals_2026-11.html`。共有リンク https://claude.ai/artifact/Cs3yFwHEieKF4AhvAn18bu 。「上場の条件」(Anthropicの上場。1株83ドルは2026/11/18の S-1MEF で開示を確認。424B4 が出たら株数・金額を確かめ直す)と「開示ウォッチの新着」(`<!-- WATCH_START -->`〜`<!-- WATCH_END -->`)がある。新着は `python3 scripts/compute_brief.py` が inbox/disclosures/ から足す(足すだけ)。毎週火曜10:53の定期タスク「計算資源の1枚資料を更新 毎週」が実行して公開し直す
 
 - 法的ページのひな形(2026/11/20追加): `site/legal/`(利用規約・プライバシーポリシー・特商法表記・お問い合わせ/訂正・削除)。`python3 scripts/legal.py` が `scripts/legal_config.json` から作る(何度動かしても同じ結果)。**ひな形・未確認**で、専門家の確認が済むまで `show_footer_links` は false のまま(各ページのフッターにリンクが出ない・noindex)。確認後に true にして `python3 scripts/legal.py`。フッターは各ページ末尾の `<!--LEGAL:START-->〜<!--LEGAL:END-->` の間だけ(毎朝の更新で消えたら legal.py を再実行)。空欄の項目はページ上で【要記入】の印のまま出る。`weekly.py` と `build-lab` の最後にも自動で動く
+
+- 人物の経歴の薄さ(2026/11/24追加): `python3 scripts/person_thin.py` が、説明文・経歴が薄い人物を知名度の高い順に `inbox/people_thin/` に書く(読むだけ)。確かめた経歴は `inbox/people_thin/fills/日付-x.json` に書き、`python3 scripts/person_fill.py` で各図に足す(足すだけ・何度動かしても同じ。`site/index.html` の `/*PF_DS_START*/` の間に出典が入る)。宿題リスト(`research_queue.py build`)にも上位10人が入る。くわしくは `docs/people_thin.md`
 
 ## 守ること
 - 事実を足すときは、公式発表か信頼できる報道で確かめ、出典のURLを必ず付ける。うわさは入れない
@@ -123,3 +128,10 @@ docs/                 移行メモなど
   - 「どこまで終わったか」「次にやること」「決めたこと」「注意点」は必ず埋めてください。
   - 分からない項目は推測で埋めず、空欄のままにしてください。
 - 調査や下調べが重い作業（大きなファイルの読み込み、比較検討など）は、ユーザー経由で Muse に任せられる場合があります。その場合は無理に自分でやらず、「これは Muse に任せた方が節約になる」とユーザーに一言伝えてください。
+
+## Obsidian との連携(2026/11/27追加)
+- このリポジトリのフォルダは、そのまま Obsidian の保管庫(Vault)「ai-soukanzu」として開ける。Obsidian で書いたメモはここのファイルそのものなので、Claude Code もそのまま読み書きできる。くわしくは `docs/obsidian.md`
+- 持ち主が Obsidian で書いた手書きのメモは `notes/` に置く。「メモを見て」と言われたら `notes/` を見る
+- Claude Code が Obsidian 向けにメモを書くときは `notes/` に、1テーマ1ファイル・短く。関連するファイルは `[[ファイル名]]` でつなぐ(Obsidian でリンクになる)
+- `notes/` 以外(site/ inbox/ など自動で作るもの)は Obsidian からは読むだけにする。手で直すと毎朝の更新とぶつかる
+- `.obsidian/`(Obsidian の設定)は git に入れない

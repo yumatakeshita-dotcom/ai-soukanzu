@@ -31,6 +31,10 @@ const INVSRC_DS={
  im_f8835857:['movus technologies プレスリリース(PR TIMES、2026-05-15)','https://prtimes.jp/main/html/rd/p/000000002.000180213.html','o'],
  im_d8149127:['Vertex Holdings(出資者の公式ページ、2026-08-13)','https://vertexholdings.com/news/acrab-s-us-130m-series-b-signals-a-bet-on-edge-ai-infrastructure/','o'],
  /*MONEY_DS_END*/
+ iv_cogc:['Cognition公式ブログ(2025/9/8、4億ドル超・評価額102億ドル。Founders Fundが主導。Lux Capitalと8VCは前の回を共同で主導したと記載)','https://cognition.ai/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents','o'],
+ iv_cogd:['Cognition公式ブログ(2026/5/27、10億ドル超・評価額260億ドル。Lux Capital・General Catalyst・8VCが主導)','https://www.cognition.ai/blog/series-d','o'],
+ iv_coge:['Cognition公式ブログ(2026/9/8、20億ドル超・評価額480億ドル。Andreessen HorowitzとAccelが主導。Founders Fund・General Catalyst・Avenirが既存の出資者として参加)','https://www.cognition.ai/blog/series-e','o'],
+ v_ant424:['Anthropic 424B4 目論見書(SEC、2026/11/19提出。1株83ドル。同時の私募の内訳・主要株主・転換社債の条件。2026/11/29に本文を開いて確認)','https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm','f'],
  iv_xaic:['xAI公式発表(2024/12/23、シリーズC。NVIDIA・AMDが参加)','https://x.ai/news/series-c','o']
 };
 const INVSRC=[
@@ -81,7 +85,7 @@ const INVSRC=[
  ['Lightspeed','Safe Superintelligence',['iv_ssit'],'2025年4月の20億ドルで出資者と報道(報道ベース)','2026/11/21'],
  ['Nvidia','Safe Superintelligence',['iv_ssit'],'2025年4月の20億ドルで出資者と報道(報道ベース)','2026/11/21'],
  ['Sequoia Capital','Safe Superintelligence',['iv_ssit'],'2025年4月の20億ドルで出資者と報道(報道ベース)','2026/11/21'],
- ['SpaceX','Cursor (Anysphere)',['v_sxcur1','v_sxcur2'],'買収の合併契約(2026/6/16)と完了(2026/8/14)をSEC 8-Kで確認','2026/11/22'],
+ ['SpaceX','Cursor (Anysphere)',['v_sxcur1','v_sxcur2','v_sxq3cur'],'買収の合併契約(2026/6/16)と完了(2026/8/14)をSEC 8-Kで、企業価値600億ドルを10-Q(2026/10/22)で確認','2026/11/22'],
  ['BlackRock','Meta',['v_metaproxy'],'5%超の株主(クラスA株の7.2%)をMeta株主総会の招集通知で確認','2026/11/22'],
  ['Nvidia','ElevenLabs',['iv_el2'],'NVIDIA(NVentures)の出資は公式で確認(2026年5月)。金額の5億ドルはシリーズD全体の額で、NVIDIAの出資額は非公表','2026/11/23'],
  ['BlackRock','ElevenLabs',['iv_el2'],'2026年5月に新しい出資者として公式で確認','2026/11/23'],
@@ -90,6 +94,9 @@ const INVSRC=[
  ['ICONIQ','ElevenLabs',['iv_el1'],'シリーズDに参加','2026/11/23'],
  ['Meta','Scale AI',['iv_scale'],'Metaの出資と評価額290億ドル超は公式で確認(2025年6月)。約49%・約143億ドルは報道ベース','2026/11/23'],
  ['Nvidia','Thinking Machines Lab',['iv_tmlnv'],'NVIDIAの大型出資をThinking Machines Lab自身の発表で確認(2026年3月)。金額は非公表','2026/11/23'],
+ ['Nvidia','Mercor',['v_mercord'],'シリーズD(2026/11/10)に参加。NVIDIAの出資額は非公表(ラウンドは7.5億ドル・評価額200億ドル)','2026/11/29'],
+ ['Salesforce','Mercor',['v_mercord'],'シリーズD(2026/11/10)に参加。出資額は非公表','2026/11/29'],
+ ['Nvidia','Fireworks AI',['v_fwd'],'シリーズD(2026/7/16、15億ドル)に既存の出資者として参加。NVIDIAの出資額は非公表','2026/11/29'],
  /*MONEY_SRC_START*/
   ['Crosspoint Capital','Kindo',['im_23adc9a8'],'3,000万ドル(会社発表。累計5,760万ドル) 2026/11/12','2026/11/21'],
  ['Forgepoint Capital','Kindo',['im_23adc9a8'],'3,000万ドル(会社発表。累計5,760万ドル) 2026/11/12','2026/11/21'],
@@ -142,4 +149,22 @@ const INVSRC=[
  ['Vertex Ventures SEA & India','Acrab',['im_d8149127'],'シリーズBで1億3000万ドル(累計4.8億ドル超) 2026/08/06','2026/11/21'],
  ['Vertex Growth','Acrab',['im_d8149127'],'シリーズBで1億3000万ドル(累計4.8億ドル超) 2026/08/06','2026/11/21'],
  /*MONEY_SRC_END*/
+ /* 2026/11/29 Anthropic上場前後の株主(424B4で確認)。Class Nは議決権なし */
+ ['Google','Anthropic',['v_ant424'],'上場と同時の私募で約100億ドル(120,481,927株・Class N)。上場後はClass Nの31.5%(1,774,959,745株)・資本全体の13.4%(議決権なし)。2026年3月の契約で最大200億ドルの追加枠があり、今回の100億ドル分を引いて残り100億ドル','2026/11/29'],
+ ['Google LLC','Anthropic',['v_ant424'],'上場と同時の私募で約100億ドル(120,481,927株・Class N)。上場後はClass Nの31.5%(1,774,959,745株)・資本全体の13.4%(議決権なし)。2026年3月の契約で最大200億ドルの追加枠があり、今回の100億ドル分を引いて残り100億ドル','2026/11/29'],
+ ['Nvidia','Anthropic',['v_ant424'],'上場と同時の私募で約100億ドル(120,481,927株・Class N)','2026/11/29'],
+ ['AMD','Anthropic',['v_ant424'],'上場と同時の私募で約25億ドル(30,120,481株)。2026年7月のGPU供給契約で最大50億ドルの株式購入を約束済みで、今回の25億ドル分を引いて残り最大25億ドル(GPU納入の節目ごとに引き出し。最初の節目は2027年の見込み)','2026/11/29'],
+ ['Advanced Micro Devices','Anthropic',['v_ant424'],'上場と同時の私募で約25億ドル(30,120,481株)。2026年7月のGPU供給契約で最大50億ドルの株式購入を約束済みで、今回の25億ドル分を引いて残り最大25億ドル(GPU納入の節目ごとに引き出し。最初の節目は2027年の見込み)','2026/11/29'],
+ ['Broadcom','Anthropic',['v_ant424'],'上場と同時の私募で約10億ドル(12,048,192株)。別に2026年3月の機器リース契約の家賃を払うため、必要なときだけ最大420億ドルの転換社債を出せる枠がある(まだ出していない)','2026/11/29'],
+ ['Micron','Anthropic',['v_ant424'],'上場と同時の私募で約10億ドル(12,048,192株・Class N)','2026/11/29'],
+ ['Microsoft','Anthropic',['v_ant424'],'上場と同時の私募で約10億ドル(12,048,192株・Class N)','2026/11/29'],
+ ['TSMC','Anthropic',['v_ant424'],'上場と同時の私募で約5億ドル(6,024,096株・Class N)','2026/11/29'],
+ ['Amazon','Anthropic',['v_ant424'],'上場後はClass Nを1,936,452,353株保有=Class Nの34.4%・資本全体の14.6%(議決権なし)。転換社債(2023・2024年分)の元金は2026/9/30時点で約62億ドル。2026年4月の契約で最大150億ドルの追加枠。持ち分の上限を外して全部転換した仮定では、Class Nの48.5%・資本全体の23.6%になる','2026/11/29'],
+ /* 2026/11/30 Cognitionの出資者(会社の公式ブログ3本を開いて確認) */
+ ['Lux Capital','Cognition',['iv_cogc','iv_cogd'],'2025年3月の回を8VCと共同で主導。2026年5月の回(10億ドル超・評価額260億ドル)も主導','2026/11/30'],
+ ['General Catalyst','Cognition',['iv_cogd','iv_coge'],'2026年5月の回(10億ドル超・評価額260億ドル)を主導。9月の回(20億ドル超・評価額480億ドル)にも参加','2026/11/30'],
+ ['Andreessen Horowitz','Cognition',['iv_coge'],'2026年9月の回(20億ドル超・評価額480億ドル)をAccelと主導。新しい出資者','2026/11/30'],
+ ['Accel','Cognition',['iv_coge'],'2026年9月の回(20億ドル超・評価額480億ドル)をAndreessen Horowitzと主導。新しい出資者','2026/11/30'],
+ ['Founders Fund','Cognition',['iv_cogc','iv_coge'],'2025年9月の回(4億ドル超・評価額102億ドル)を主導。2026年9月の回にも既存の出資者として参加','2026/11/30'],
+ ['8VC','Cognition',['iv_cogc','iv_cogd'],'2025年3月の回をLux Capitalと共同で主導(会社の記載)。2026年5月の回も主導','2026/11/30'],
 ];

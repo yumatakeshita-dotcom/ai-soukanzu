@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "company": "Perplexity",
+   "title": "Time Machine Feature",
+   "date": "2026-11-27",
+   "what_en": "Perplexity's new Time Machine feature allows AI agents to access and search archived web content from up to 365 days in the past. This enables professionals to retrieve historical information, track content changes over time, and access data that may have been removed or modified from current websites.",
+   "how_to_try": "The feature is available via Perplexity's Search and Context APIs, where developers can specify a cutoff date for requests.",
+   "x_post_url": "https://x.com/AravSrinivas/status/1860950334814986422",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG06anAon0BfGtbpIMZ3GPPYaofG4lQkv4PpKeZ51bNPghVl8drGxx9MlglVrApOvdAwZwRf44F1awSO5f2eRKuX-hB2AJeTjZIVOvSKIH31yz2d6UIWrkhwkZHJPN-XcVZadwTymoDw-7JgypYLcEg2jzSXT7uwdNrNIfYxGAAykbjmWJVKMprAxdlQ6P1Wkltd53tlMDV5ckC-6ahq9IcPlUFH3_sSzQg-a2rIN5QQU7Oj8KNKbsBrXK_PuWIr_GVqCB8v9Wn3BB2lCXTvaa3PzNRr0joJLzG8PNFDXjch7GPItUKeg=="
+  },
+  {
+   "company": "OpenAI",
+   "title": "Private Inference for Enhanced Data Privacy",
+   "date": "2026-11-27",
+   "what_en": "OpenAI is piloting Private Inference, a feature designed to process user data with zero retention while still conducting automated safety checks. This ensures that sensitive business content remains inaccessible to OpenAI staff, addressing a critical concern for professionals handling confidential information.",
+   "how_to_try": "",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOpu_YpxCd0L9kP3rJMAPL1gXOW0GfZNaDSp_rnATLhGv_Uf63p7ekbIYoZgeFTP1DdXU0hiUg1FANpbn7ol8DxVRhDS5URFJgxSWHoZrQfp7RjazH8rPA0d06uhSi2fFhyB9xt_vgguqJ"
+  },
+  {
+   "company": "Google/DeepMind",
+   "title": "Gemini 4 Neon Model Improvements",
+   "date": "2026-11-27",
+   "what_en": "Gemini 4 Neon introduces improved capabilities that allow users to simplify their prompts by removing workarounds previously needed for older, weaker models. The new model performs better with cleaner, more direct instructions, enabling it to focus processing power on core tasks.",
+   "how_to_try": "",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOpu_YpxCd0L9kP3rJMAPL1gXOW0GfZNaDSp_rnATLhGv_Uf63p7ekbIYoZgeFTP1DdXU0hiUg1FANpbn7ol8DxVRhDS5URFJgxSWHoZrQfp7RjazH8rPA0d06uhSi2fFhyB9xt_vgguqJ"
+  },
+  {
+   "company": "Palantir",
+   "title": "AI Software Deal with Polish Military",
+   "date": "2026-11-27",
+   "what_en": "Poland's defense ministry signed a deal to utilize Palantir's AI software, identified as the Maven Smart System, across its entire armed forces. This technology will help the military merge data from various sources, create a comprehensive situational picture, and provide commanders with faster potential courses of action.",
+   "how_to_try": "",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPzMTsf-XK96959JRid5yFkv8tWz3DKYz7XcaadMzm0n7u5jXt9pOGqnmg5OGhCgo42eXC-T6_BRnwVvwxLVOBsnyUi_8VcIHJkksX6ALH8UjRtzon2WWMBpEkb3SSmhN8Pk5Gi7tDELXGeE5NNXMI_NGpTsw6Hggo_zMonlgtozWANouULJdYZj3FkYLjlWz2jXtp34dTgZHLFjHpPhtvBhhIISGWHC0WICEcMZ6Z-fRSWSX8Z3SC1Imu3f2weDr4ibA"
+  },
+  {
+   "company": "Anthropic",
+   "title": "Claude Artifacts as Desktop Apps",
+   "date": "2026-11-25",
+   "what_en": "Anthropic is now making its Claude artifacts available as desktop applications for macOS and Windows. This feature aims to streamline access to frequently used tasks and workflows by allowing users to turn their Claude-based tools into discrete desktop software.",
+   "how_to_try": "",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxXhEkY9FcEd-zQM8KiSbe62hINQGx91TPsySZv9CWKbP0IdgLqdWfkxVfmYXJS_NoEUGfxUhbPZWCNWCgfxJxSiAjfwxTu94xbtffqxKeouTG-sK6Ahi0MTFsOGC69q5H1D6NXOYe3HkUiEQ0cRR03GMLm0M2-SVqUL3W3CJzNtHZb1KG"
+  },
+  {
+   "company": "Anthropic",
+   "title": "MCP Skills and Background Tasks for Claude",
+   "date": "2026-11-24",
+   "what_en": "Anthropic has expanded Claude's integrations with the Model Context Protocol (MCP) to include reusable skills, background tasks, and interactive approval requests. This update enables Claude to handle more complex, multi-step workflows by providing it with step-by-step instructions and the ability to run tasks in the background.",
+   "how_to_try": "",
+   "x_post_url": "",
+   "official_url": "",
+   "news_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbuAGCuX1PoPFX_lqlqGWaom0i8Hrk4H_LzOfLV8op2clqULo9r3pOZITe61WAGFd0ugXIYCcMv7L6dOf1VZ8Vl9LJgj4-DIo68YbGRi5J7jEFeTLBz2f0c1-mcE3eP_hyAfbfXV6eMDcc6Pee0zYJi8eB2sMwGv1EOV960Oh1xFr8LOy8iS-43QqJ7OBZvlRy"
+  }
+ ],
+ "grounding": [],
+ "model": "gemini-2.5-flash"
+}
