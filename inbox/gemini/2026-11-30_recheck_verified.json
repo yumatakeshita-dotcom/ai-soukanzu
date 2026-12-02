@@ -1,0 +1,567 @@
+{
+ "date": "2026-11-30",
+ "source": "保留のやり直し",
+ "results": [
+  {
+   "item": {
+    "会社名": "OpenAI",
+    "関係": "買収",
+    "相手": "Pierre Computer Company",
+    "金額": "",
+    "日付": "2026-11-04",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkQxkIHMtCtPc_yYEG7OXyWupLKdp3qf0ytraaGxq4t575PYV6eKn_wl5M6vz2WQoCJdO1zLwaYSuNrC7TL4sL0qoYfe0qF7PUEHU4Lsrb8wO5ebadD7wZqEfxx9J8a4Ioy1CYiHY6B7GeBjNVqi4RW76paaUt",
+    "確かさ": "報道",
+    "備考": "Code StorageとTrees and Diffsライブラリのチーム。",
+    "既存の名前": [
+     "OpenAI"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkQxkIHMtCtPc_yYEG7OXyWupLKdp3qf0ytraaGxq4t575PYV6eKn_wl5M6vz2WQoCJdO1zLwaYSuNrC7TL4sL0qoYfe0qF7PUEHU4Lsrb8wO5ebadD7wZqEfxx9J8a4Ioy1CYiHY6B7GeBjNVqi4RW76paaUt"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-26)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "OpenAI",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-07-21",
+    "出典URL": "https://seekingalpha.com/news/4616180-openai-appoints-two-new-board-members-with-extensive-financial-experience-ahead-of-potential-ipo",
+    "確かさ": "報道",
+    "備考": "OpenAI FoundationとOpenAI Group PBCのボードメンバー。",
+    "人物": "David Vélez",
+    "役職": "ボードメンバー",
+    "移籍先": "OpenAI",
+    "既存の名前": [
+     "OpenAI"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIzw6RyjmfUr8PNgJJIEXDgw0s5JJVLU6wJsmxtcWo0W4wIFvGJzczuzuzaouT3IFR-6LnPnqTgnkGZ23FnwrxkjiiqRvv-mn5K3LsWzCkiur8wd7hbKQEp_7mow9VJrgYcIRiGqrrXKOWU4gGDp0W25uIgFu-UK3HEJw2kLE_-9QJ-qmD3eJz8U8P_QqJ5_TkhYAEGg5xJ3_CE02dLz4GvO4z6crpSRWCODmXunuN1VwSE4q7PMHRt099YII907z7CA==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "開けない",
+     "詳細": "クラウドからつながらない(URLError)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 403,
+     "final": "https://seekingalpha.com/news/4616180-openai-appoints-two-new-board-members-with-extensive-financial-experience-ahead-of-potential-ipo"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-26)",
+    "未確認: クラウドから出典のページにつながらない(HTTP 403)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Nvidia",
+    "関係": "買収 (合意)",
+    "相手": "Hugging Face",
+    "金額": "約129億ドル",
+    "日付": "2026-08-26",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_upcuNc_9-C_ThFIpp0eva4P61gUZaudjNmjo4J5DD33p2to5U3SqabUfZVihKGsBv56iyCiedWe8XZ4fAFDH4MzgA15qQmzg4Yad8Z-3i8GVgQ8ILy3yveFdDr3tZEVjnp9orPG4ZQBhGI9dMBb4FjjY4yq8GpyhavFAPeWpPV5evYjmybsLElyog1OtaVGz-1niBW6pxK96QscDxA98mgu6MnHrRsWaAhot4LBzRlUtwZTUHQ==",
+    "確かさ": "報道",
+    "備考": "Nvidia CFO Colette Kressが確認。2027年前半に完了予定。",
+    "既存の名前": [
+     "Nvidia",
+     "Hugging Face"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_upcuNc_9-C_ThFIpp0eva4P61gUZaudjNmjo4J5DD33p2to5U3SqabUfZVihKGsBv56iyCiedWe8XZ4fAFDH4MzgA15qQmzg4Yad8Z-3i8GVgQ8ILy3yveFdDr3tZEVjnp9orPG4ZQBhGI9dMBb4FjjY4yq8GpyhavFAPeWpPV5evYjmybsLElyog1OtaVGz-1niBW6pxK96QscDxA98mgu6MnHrRsWaAhot4LBzRlUtwZTUHQ=="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(3回目。最初の確かめ: 2026-11-27)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Workday",
+    "関係": "買収",
+    "相手": "C1.ai",
+    "金額": "850 million",
+    "日付": "2026-11-25",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5VI7gK5a8B6mx2NHPojdOcru-F3NYfHeIlSNagnojexl_iALN00ljvnUYF5gBR-vgnp1R6rI6MDOjfqNDDhFE1amlhBDZOxuXvG4HheyZOQ3rQB6KOXztKNrRMIoiNxh1z39av7Gyl0g7g_s0T92SAvtGzG6B6FmDNV0DdVDt-Ri41K6LT15DrSYdYrtUkkOYwyB5wtQPUI09eUusmA=",
+    "確かさ": "報道",
+    "備考": "IDガバナンスツールを提供するAIスタートアップを買収。",
+    "既存の名前": [
+     "Workday"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5VI7gK5a8B6mx2NHPojdOcru-F3NYfHeIlSNagnojexl_iALN00ljvnUYF5gBR-vgnp1R6rI6MDOjfqNDDhFE1amlhBDZOxuXvG4HheyZOQ3rQB6KOXztKNrRMIoiNxh1z39av7Gyl0g7g_s0T92SAvtGzG6B6FmDNV0DdVDt-Ri41K6LT15DrSYdYrtUkkOYwyB5wtQPUI09eUusmA="
+    },
+    "dup": "「Workday」と「C1.ai」の組み合わせがすでにある(inbox/money/2026-11-30-gemini.json、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-27)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "重なり: 「Workday」と「C1.ai」の組み合わせがすでにある(inbox/money/2026-11-30-gemini.json、近い日付あり)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Advanced Micro Devices (AMD)",
+    "関係": "買収",
+    "相手": "Taalas",
+    "金額": "",
+    "日付": "2026-11-26",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEushu0S_U3m-gLbWrv1cCUImQDAieqhB0BMZmiVeHB26XaR1mtzmSsFCcbUyfSIl-bOX8I5iDRUKqmsgllByxwYl_wlBX2nf2TjL2s_6rgRS_fhJvQQp_7FOF7zrT-ptZl7aA9ehdFq1mHak5B8OeZnmfSAyHYnnF53GBz5gvghqJfdnNLE1D0HwyxQVYmLbeM2v7q_G2tWfprHD2eKVJUT8mG_fcFkSq2G1xH6_-p9445-quRycA2jSnG4s86BUU0gsohFLcB-w=",
+    "確かさ": "報道",
+    "備考": "AI推論チップスタートアップの買収を完了。金額は不明。",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEushu0S_U3m-gLbWrv1cCUImQDAieqhB0BMZmiVeHB26XaR1mtzmSsFCcbUyfSIl-bOX8I5iDRUKqmsgllByxwYl_wlBX2nf2TjL2s_6rgRS_fhJvQQp_7FOF7zrT-ptZl7aA9ehdFq1mHak5B8OeZnmfSAyHYnnF53GBz5gvghqJfdnNLE1D0HwyxQVYmLbeM2v7q_G2tWfprHD2eKVJUT8mG_fcFkSq2G1xH6_-p9445-quRycA2jSnG4s86BUU0gsohFLcB-w="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-27)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "BlackSky",
+    "関係": "買収",
+    "相手": "EpochGeo",
+    "金額": "",
+    "日付": "2026-11-25",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG09zUiJscEmsPs2vhtvbclJrcJploD8iJ9o6izd3AsqVL4fyP-kXbaCFuFipsxT2aeHAGBgDbk0C6hNXgud0VQKwIMJ5rXh1H9rU-14ZKslBrONCMr7Pdrcfiv95IYEG54P4XXEz82kDRgKa6PLSF6jV634zHbc1_EELtndzBykA=",
+    "確かさ": "公式",
+    "備考": "地理空間データサイエンス企業を買収し、AI/ML機能を統合。",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG09zUiJscEmsPs2vhtvbclJrcJploD8iJ9o6izd3AsqVL4fyP-kXbaCFuFipsxT2aeHAGBgDbk0C6hNXgud0VQKwIMJ5rXh1H9rU-14ZKslBrONCMr7Pdrcfiv95IYEG54P4XXEz82kDRgKa6PLSF6jV634zHbc1_EELtndzBykA="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-27)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "確かさ「公式」は出典の種類と合わないので「報道」にした"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Omni X",
+    "関係": "新規設立",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-25",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUPVz1WhadubY7CZre17SwmW_DdZRQusdaJNf__oXdv_AoIStExJ25JhP7W2JOfkgOAOj6CLh3RgCu3JYjwS-l9cA4sX-CgVmXKWkFkylGbgswPNe6jPT9mkiXiA94Qpl9SZs4tVDYoOkrxePMbrfIDvhPXzCdoHP3vTMgmRv2vey3TpVP25S4dlNgmjDOueJMCnQEv0lp1oA1JQ2HHqBzE7RAUFHqSDXUuxzdA41OUuEli1ZAjhtfTlgfA==g",
+    "確かさ": "公式",
+    "備考": "防衛・市民インフラ向けAIエージェント型オペレーティングシステムを構築するデュアルユースAI企業がステルスを解除。",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUPVz1WhadubY7CZre17SwmW_DdZRQusdaJNf__oXdv_AoIStExJ25JhP7W2JOfkgOAOj6CLh3RgCu3JYjwS-l9cA4sX-CgVmXKWkFkylGbgswPNe6jPT9mkiXiA94Qpl9SZs4tVDYoOkrxePMbrfIDvhPXzCdoHP3vTMgmRv2vey3TpVP25S4dlNgmjDOueJMCnQEv0lp1oA1JQ2HHqBzE7RAUFHqSDXUuxzdA41OUuEli1ZAjhtfTlgfA==g"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-11-27)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "確かさ「公式」は出典の種類と合わないので「報道」にした"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Google DeepMind",
+    "関係": "移籍",
+    "相手": "Anthropic",
+    "金額": "",
+    "日付": "2026-06",
+    "出典URL": "https://www.inc.com/georgia-fearn/google-put-one-executive-in-charge-of-gemini-after-eight-prominent-researchers-leave/91385451",
+    "確かさ": "報道",
+    "備考": "",
+    "人物": "John Jumper",
+    "役職": "Scientist",
+    "移籍元": "Google DeepMind",
+    "移籍先": "Anthropic",
+    "既存の名前": [
+     "Google DeepMind",
+     "Anthropic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt0r2qN97ma0XiCc9MuljqdDopy3roZ8yB6ZBqh9xoetKBwV3vzVOJ9HsTMSEWt5bchsjkScg9unSooC2Idxv_CPbo_d55-uQdBHTYVuUCE7b7RDxjDPKJGEPmKO4yciD1peeW1535Q_vJSzijcZYGCwtfo1oC3xrzr8XdZ5bjhV5G0p2d-m7LPZGR6A7jNz2DrJUZv-QuxQdpEtihtYgUUNdZ-Da0d6OTqIX9BwYJW1e2k_cvEUvemg==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 403"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 403,
+     "final": "https://www.inc.com/georgia-fearn/google-put-one-executive-in-charge-of-gemini-after-eight-prominent-researchers-leave/91385451"
+    },
+    "dup": "",
+    "date": [
+     "相関図の同じ組み合わせの日付(2026-11-24)と違う(別の出来事かもしれない)"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-11-28)",
+    "未確認: クラウドから出典のページにつながらない(HTTP 403)。人が開いて確かめる",
+    "日付: 相関図の同じ組み合わせの日付(2026-11-24)と違う(別の出来事かもしれない)"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Alphabet",
+    "関係": "買収",
+    "相手": "CSM",
+    "金額": "",
+    "日付": "2026-02",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAkgmrgHajV_LxVkyCxmWIapDHb0rSKVCGJz1JlPO_v3a43FDD8FJ8N4ylCYfV0N70b91_0HR_eLipB3lb_ApPs7x1YhB1cpu7O3ZqcrRjwUiI_4JRyVV9H1kWu2bYIZ2KMQurfr8CaMHbrwlTopdEEb8b1olJeRy-cuPSPye4QgsonMd6U8-MEy6yiBZ7FGxV-xIzX-RCMjb7n3wRScGJauo=",
+    "確かさ": "報道",
+    "備考": "AIベースの3Dアセットおよびゲームスクリプト提供企業",
+    "既存の名前": [
+     "Alphabet"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAkgmrgHajV_LxVkyCxmWIapDHb0rSKVCGJz1JlPO_v3a43FDD8FJ8N4ylCYfV0N70b91_0HR_eLipB3lb_ApPs7x1YhB1cpu7O3ZqcrRjwUiI_4JRyVV9H1kWu2bYIZ2KMQurfr8CaMHbrwlTopdEEb8b1olJeRy-cuPSPye4QgsonMd6U8-MEy6yiBZ7FGxV-xIzX-RCMjb7n3wRScGJauo="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-11-28)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Bridge Data Centres",
+    "関係": "資金調達の遅延",
+    "相手": "複数の銀行",
+    "金額": "6.6 billion USD",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSc3iUPqN3hOSfgNiBacxoQdC5gvG6h-l_FuxAjyVdEi-maHmT8VhbX6vHat-xSG9sFBVscZ2l1A4AqyP66BVduLlWX0srjhKB7xx7weRSVv6__tcoTnKD5By1rGxreNwMkD-Ma5xzQLtkKRQLMwl1PRYsjBIE-JsRE6IIT14plhjy-5kBLvDjlx_pf_pwJz-CSaxKY-OBwbJ9BipzC5x1Jw8RJN3ul9NbmQ0j4dz1aXekdPdQhQtNH1kgThep2_lE=",
+    "確かさ": "報道",
+    "備考": "米国AIチップ規制により融資が遅延。Bain Capital傘下のマレーシアのデータセンター事業者。",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSc3iUPqN3hOSfgNiBacxoQdC5gvG6h-l_FuxAjyVdEi-maHmT8VhbX6vHat-xSG9sFBVscZ2l1A4AqyP66BVduLlWX0srjhKB7xx7weRSVv6__tcoTnKD5By1rGxreNwMkD-Ma5xzQLtkKRQLMwl1PRYsjBIE-JsRE6IIT14plhjy-5kBLvDjlx_pf_pwJz-CSaxKY-OBwbJ9BipzC5x1Jw8RJN3ul9NbmQ0j4dz1aXekdPdQhQtNH1kgThep2_lE="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(3回目。最初の確かめ: 2026-11-28)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Digital Halo",
+    "関係": "資金調達の中断",
+    "相手": "銀行",
+    "金額": "372 million USD",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSc3iUPqN3hOSfgNiBacxoQdC5gvG6h-l_FuxAjyVdEi-maHmT8VhbX6vHat-xSG9sFBVscZ2l1A4AqyP66BVduLlWX0srjhKB7xx7weRSVv6__tcoTnKD5By1rGxreNwMkD-Ma5xzQLtkKRQLMwl1PRYsjBIE-JsRE6IIT14plhjy-5kBLvDjlx_pf_pwJz-CSaxKY-OBwbJ9BipzC5x1Jw8RJN3ul9NbmQ0j4dz1aXekdPdQhQtNH1kgThep2_lE=",
+    "確かさ": "報道",
+    "備考": "米国AIチップ規制により融資を拒否された。Partners Group傘下のマレーシアのデータセンター事業者。",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSc3iUPqN3hOSfgNiBacxoQdC5gvG6h-l_FuxAjyVdEi-maHmT8VhbX6vHat-xSG9sFBVscZ2l1A4AqyP66BVduLlWX0srjhKB7xx7weRSVv6__tcoTnKD5By1rGxreNwMkD-Ma5xzQLtkKRQLMwl1PRYsjBIE-JsRE6IIT14plhjy-5kBLvDjlx_pf_pwJz-CSaxKY-OBwbJ9BipzC5x1Jw8RJN3ul9NbmQ0j4dz1aXekdPdQhQtNH1kgThep2_lE="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(3回目。最初の確かめ: 2026-11-28)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Aolani",
+    "関係": "資金調達の再検討",
+    "相手": "複数の銀行",
+    "金額": "480 million USD",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSc3iUPqN3hOSfgNiBacxoQdC5gvG6h-l_FuxAjyVdEi-maHmT8VhbX6vHat-xSG9sFBVscZ2l1A4AqyP66BVduLlWX0srjhKB7xx7weRSVv6__tcoTnKD5By1rGxreNwMkD-Ma5xzQLtkKRQLMwl1PRYsjBIE-JsRE6IIT14plhjy-5kBLvDjlx_pf_pwJz-CSaxKY-OBwbJ9BipzC5x1Jw8RJN3ul9NbmQ0j4dz1aXekdPdQhQtNH1kgThep2_lE=",
+    "確かさ": "報道",
+    "備考": "米国AIチップ規制により融資が再検討されている。シンガポールを拠点とするネオクラウド事業者でByteDanceとの取引あり。",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSc3iUPqN3hOSfgNiBacxoQdC5gvG6h-l_FuxAjyVdEi-maHmT8VhbX6vHat-xSG9sFBVscZ2l1A4AqyP66BVduLlWX0srjhKB7xx7weRSVv6__tcoTnKD5By1rGxreNwMkD-Ma5xzQLtkKRQLMwl1PRYsjBIE-JsRE6IIT14plhjy-5kBLvDjlx_pf_pwJz-CSaxKY-OBwbJ9BipzC5x1Jw8RJN3ul9NbmQ0j4dz1aXekdPdQhQtNH1kgThep2_lE="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(3回目。最初の確かめ: 2026-11-28)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "UK Government's Sovereign AI Fund",
+    "関係": "出資",
+    "相手": "Agon",
+    "金額": "70 million",
+    "日付": "2026-11-23",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE57zrquZmN0yw-tM4qvIQtAx3jXwYOJE6tXk-ubAOJ_dIiWrpXkOZ3kRNJXup3HgzFpZ6BqlMWxR7pNSDUVH7txDbmpUKuMLTRLdsovF1lWHjBNuJGyq-mepQkKQEgNa1LdNNZjA89nmMK8hE3_mQLAXa-1Lvn_mjtvSJK8LJAqk7Paz1TYc3Mv3cxpyPCVUSeO9_rD7YJOfNAqfKwKj2glaHPMGbv6UHIg-56dfkXyqWMSi9w9LccQNZbtSWLem-ZZKHOfzD7lOUaZA==",
+    "確かさ": "公式",
+    "備考": "National Security Strategic Investment Fundと共にSeries Aラウンドに参加",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE57zrquZmN0yw-tM4qvIQtAx3jXwYOJE6tXk-ubAOJ_dIiWrpXkOZ3kRNJXup3HgzFpZ6BqlMWxR7pNSDUVH7txDbmpUKuMLTRLdsovF1lWHjBNuJGyq-mepQkKQEgNa1LdNNZjA89nmMK8hE3_mQLAXa-1Lvn_mjtvSJK8LJAqk7Paz1TYc3Mv3cxpyPCVUSeO9_rD7YJOfNAqfKwKj2glaHPMGbv6UHIg-56dfkXyqWMSi9w9LccQNZbtSWLem-ZZKHOfzD7lOUaZA=="
+    },
+    "dup": "「UK Government's Sovereign AI Fund」と「Agon」の組み合わせがすでにある(site/data/finds.js、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(2回目。最初の確かめ: 2026-11-29)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "重なり: 「UK Government's Sovereign AI Fund」と「Agon」の組み合わせがすでにある(site/data/finds.js、近い日付あり)",
+    "確かさ「公式」は出典の種類と合わないので「報道」にした"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "ON Semiconductor",
+    "関係": "買収",
+    "相手": "Ferric",
+    "金額": "$600 million",
+    "日付": "2026-11-29",
+    "出典URL": "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang",
+    "確かさ": "報道",
+    "備考": "AIデータセンター向け電力供給技術を強化するため",
+    "既存の名前": [],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyGb1UiKwCmvCcjX07XVV1lLcDEo_STBqu5Z1JhvwU0Eu88urCz_0vA6R_XO7j-fdadqAMr9Y9lH68cVrmZ8ZwsW47Saj6JqD60wZI33z_A1GLLsMfhDJJxHbu_7WClXDhdKO04_DZBi6Pb6HoZZouPert-0D1mOtSSGsp9N0Q1qYNof36CENRV_yPYcfxEmpGvePs24m_4cZ9",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "状態": "エラー",
+     "詳細": "HTTP 403"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 403,
+     "final": "https://pluang.com/en/news-feed/on-semiconductor-3-takeaways-utama-untuk-investor-jangka-panjang"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(1回目。最初の確かめ: 2026-11-30)",
+    "未確認: クラウドから出典のページにつながらない(HTTP 403)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  }
+ ]
+}

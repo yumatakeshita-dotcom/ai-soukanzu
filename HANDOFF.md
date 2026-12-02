@@ -13,9 +13,11 @@
 - 11/24: 動画・音声の記録が「なし」と出た原因は日付のずれ(7:29はUTCだと前日→ファイル名が11/23になる)。日本時間にそろえる修正はPR #122でマージ済み
 - 11/24: Muse側のリサーチを再開・拡張(お金の流れ・深掘り・引き抜き・世界の企業抽出・LP・VC資金・人物言葉の6部屋)。成果物は受け渡し置き場(Claude側 inbox)に順次入る。VC資金は再開後に裏付け2巡目と新規ファンドのバッチ18まで進み、候補は約245件。検索の手がかりにポッドキャストとXも追加(未確認の手がかりとして分離して保存、確定は公式・開示・報道の裏付けがあるものだけ)
 
+- 11/24: 係ごとの量と頻度を見直し(PR)。週次の件数ページ(site/agents/weekly.html、scripts/agent_weekly.py)を追加。0件が続く5係は頻度を下げ・探し方をゆるめた(旧版は止めただけ)。詳細 docs/agent_tuning_2026-11-24.md
 - 11/24(PR #125〜127の上に積んだ分): TDnetの提携は、表題が長くても本文の「提携先の概要」から相手を読めるようにした(試験 scripts/test_tdnet_body.py、34件で誤り0)。HKEXは scripts/hkex_scan.py を新設し、全社ぶんの出資・買収・提携を本文で確かめたものだけ inbox/money/日付-hkex.json に自動で足す(ir_watch.py の最後に自動で動く。試験 scripts/test_hkex_scan.py)。詳しくは docs/ir_watch.md
 
 - 11/24: 経歴が薄い有名人物の一覧(scripts/person_thin.py)と、確かめた経歴を各図に足す道具(scripts/person_fill.py)を追加。28人を足した。宿題リストに「薄い人物」を足した。詳しくは docs/people_thin.md。PRはマージ待ち
+- 11/24: 投稿の深掘りリサーチを段階式にした(scripts/deep_post.py、docs/deep_research.md)。12/1 xAI創業メンバーの回を作り直し: posts/research/2026-12-01_xai-founders/(事実カード69枚・出典35本)、X用 posts/drafts/2026-12-01_deep.md。v3(2026-12-01.md)は消していない。毎晩20:30の下書き係の手順を3日分けに書き換えた
 
 ## 次にやること（優先順）
 1. 【マージ済み 2026-11-24】日付ずれ修正PR #122(Museレビュー済み→ユーザーの指示でマージ、merge commit c50082a)。残る確認: 翌朝、見張り役の「動画・音声係」が緑になるか。注意点: scripts/__pycache__ の .pyc が混ざっている(実害なし、.gitignore検討)
@@ -27,6 +29,8 @@
 - 11/24(PR #127、#126の上に積んだ): `tdnet_scan.py` に `--kind invest`(相関図にない会社の出資・買収)を追加。alliance と invest は、条件がそろったものを `inbox/money/日付-tdnet.json` に自動で足す(条件は docs/ir_watch.md)
 
 4. 【11/24 PR #125〜#129の上に積んだ分】TDnet提携を本文の定義(「以下「○○」といいます」)からも読む(tdnet_scan.py)/香港の覚書(MOU)が後日の発表で実行・完了・失効したかを確かめる(scripts/mou_followup.py、目録 inbox/ir/mou_followup.json)。#125→#129は未マージ。順にマージが必要
+
+- 11/29: 取締役の兼任を会社間の線に(scripts/board_links.js、index.html の BOARD ブロック)。日本89組・海外4組。PR #145〜151とは独立(mainから作成)。index.html の同じ付近を触るPRとは衝突の可能性あり
 
 ## 決めたこと・約束ごと
 - データは足すだけで消さない。ファイルの削除・上書きは確認する
@@ -42,7 +46,15 @@
 
 ## 変更したファイル（直近）
 - scripts/person_thin.py, scripts/person_fill.py, scripts/research_queue.py, docs/people_thin.md, inbox/people_thin/, scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
+- scripts/deep_post.py, docs/deep_research.md, posts/research/, posts/drafts/2026-12-01_deep.md, CLAUDE.md, HANDOFF.md
+- 2026-11-26: 本体の見た目を台帳・紙の資料風に作り直し(site/index.html のCSSとフォントだけ)。ブランチ design/ledger-redesign、下書きPR #142。マージは未実施(ユーザーの「マージして」待ち)。確認: npm run check OK
+- scripts/tdnet_scan.py, docs/ir_watch.md, docs/agents.json(+作り直した agents.md・site/agents/index.html), HANDOFF.md
+
+- 2026-11-29: Anthropic上場前後の株主を目論見書(424B4)で確認。私募7社の金額・Amazon/Googleの持ち分を `site/data/investsrc.js`(出典キー v_ant424・開示)に足した。事実カードと整理メモは `posts/research/2026-12-02_anthropic-holders/`。共有リンクのアーティファクトに investsrc.js の公開が必要
+- 2026-11-29: 時価総額1〜9位(Apple・NVIDIA・Microsoft・Amazon・Alphabet・Tesla・Broadcom・Meta)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)に足した。足りなかった取締役は新しい人物として追加(NVIDIA5人・Microsoft1人・Tesla4人・Broadcom6人・Meta12人)。出典は `*_proxy`(開示)。PR #145・#147(Lilly・SpaceX)の上に積んだ。残り: 12位以降(Walmart・JPMorganなど)。MicrosoftのホフマンとジョンストンはMicrosoftの2026年の委任状の候補者一覧になく、NVIDIAのノラ・ジョンソンも5/12の委任状にない(現職かは未確認、手を付けていない)
+- 2026-11-29: 時価総額1〜9位(Apple・NVIDIA・Microsoft・Amazon・Alphabet・Tesla・Broadcom・Meta)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)に足した。足りなかった取締役は新しい人物として追加(NVIDIA5人・Microsoft1人・Tesla4人・Broadcom6人・Meta12人)。出典は `*_proxy`(開示)。PR #145・#147(Lilly・SpaceX)の上に積んだ。残り: 12位以降(Walmart・JPMorganなど)。MicrosoftのホフマンとジョンストンはMicrosoftの2026年の委任状の候補者一覧になく、NVIDIAのノラ・ジョンソンも5/12の委任状にない(現職かは未確認、手を付けていない)
+- 2026-11-29: 時価総額12〜20位(Walmart・JPMorgan・Berkshire・Micron・AMD・Visa・ExxonMobil・J&J・Mastercard)の取締役の他社での役職を、各社の委任状説明書(SEC DEF 14A)で確認して site/index.html の経歴(CAREER)・人物に足した(新しい人物は約85人、既存の人物には経歴だけ追加)。出典は `*_proxy`(開示)。PR #151 の上に積んだ。Visaの委任状は2025/12/8版(次の版はまだ)。マージ後はサイトの確認のみ。残り: 21位以降(AbbVie・Costco・Chevronなど)、会社をまたぐ兼任(Weinbergerは JPM と J&J、Gorskyは Apple・IBM・JPM など)を線にする作業
 
 ## 最終更新
-- 日時：2026-11-24
+- 日時：2026-11-26
 - 更新した側：Claude(スレッド)

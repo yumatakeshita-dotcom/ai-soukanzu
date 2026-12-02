@@ -1,0 +1,12 @@
+{"date":"2026-11-29","checked":[
+{"what":"CoreWeave→Microsoft(最大の顧客)","label":"売上の約67%","result":"確認","src":["CoreWeave 10-K(2026/3/2提出)","https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm"]},
+{"what":"SpaceX→Cursor(Anysphere)買収","label":"600億ドル","result":"確認","src":["SpaceX 10-Q(2026/10/22提出)","https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"]},
+{"what":"OpenAI↔SB Energy(オハイオ)","label":"約8GW・20年賃貸","result":"確認","src":["NVIDIA公式発表(2026/8/17)","https://nvidianews.nvidia.com/news/nvidia-guarantees-sb-energy-s-ports-pike-technology-campus-in-ohio-to-exclusively-host-nvidia-ai-compute"]},
+{"what":"Nvidia→Fireworks AI","label":"シリーズD 15億ドル","result":"確認","src":["Fireworks AI公式発表(2026/7/16)","https://fireworks.ai/news/fireworks-raises-1-5-billion-series-d"]},
+{"what":"Nvidia・Salesforce→Mercor","label":"シリーズD 7.5億ドル","result":"確認","src":["Mercor公式発表(2026/11/10)","https://www.mercor.com/blog/series-d/"]},
+{"what":"TensorWave→OpenAI","label":"AMD GPU 457MW","result":"一部のみ","src":["TensorWave公式ブログ(2026/11/16)","https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure"]},
+{"what":"Google→xAI Colossus 1貸し出し","label":"月9.2億ドル","result":"見つからない","src":["SpaceX 10-Q","Colossus・Googleの記載なし"]},
+{"what":"Nvidia→Poolside","label":"$10億","result":"見つからない","src":["検索","公式発表なし(報道のみ)"]},
+{"what":"Stripe→OpenRouter","label":"約$70億超","result":"見つからない","src":["Stripe公式","買収の発表はあるが価格は非公表"]},
+{"what":"Zipline シリーズ","label":"$15億","result":"見つからない","src":["検索","公式ページが検索に出ず"]}],
+"notes":"確認5件。TensorWaveは本文が読めず、タイトルの457MW・2026/11/16のみで出典は足していない。確認の線が出典を足しても報道の印のままになる不具合を直した(applyInvSrc: 公式・開示の出典を足したら線の確かさの固定値を外す)。"}

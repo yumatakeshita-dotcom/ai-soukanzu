@@ -1,0 +1,538 @@
+{
+ "date": "2026-11-29",
+ "source": "inbox/gemini/2026-11-29-2.json",
+ "results": [
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Marlowe AI",
+    "金額": "",
+    "日付": "2026-11-23",
+    "出典URL": "https://pitchbook.com/profiles/investor/10139-41",
+    "確かさ": "報道",
+    "備考": "Seed Round",
+    "src": [
+     [
+      "PitchBook",
+      "https://pitchbook.com/profiles/investor/10139-41"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhYXoU_zD-LQ7PiAPRzo6ZvJV1kZctfbaU2VfRFZaB2aRomwhn200eQWhb028urRXc8Hzj5l8noAh-z1-ijU9OmXQWHtNNC0HZOe-cdvHv2VGv5nyZ3Yc5tT2xOWubv0SQAmGRXtbQRTZqiw==",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "状態": "エラー",
+     "詳細": "HTTP 403"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 403,
+     "final": "https://pitchbook.com/profiles/investor/10139-41"
+    },
+    "dup": "「Accel」と「Marlowe AI」の組み合わせがすでにある(site/data/relnews.js、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "未確認: クラウドから出典のページにつながらない(HTTP 403)。人が開いて確かめる",
+    "重なり: 「Accel」と「Marlowe AI」の組み合わせがすでにある(site/data/relnews.js、近い日付あり)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "SE3",
+    "金額": "",
+    "日付": "2026-11-19",
+    "出典URL": "https://www.accel.com/news/portfolio",
+    "確かさ": "公式",
+    "備考": "Spatial intelligence for autonomous systems",
+    "src": [
+     [
+      "Accel Portfolio News",
+      "https://www.accel.com/news/portfolio"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1XlkeT-0ijS6kd-0usSiJ-6rxQvmBCcWZxudNh8kiIyqUlvPNVsFw4XFOvQ-Umu5RWbhJLBEWZorHJJC9GZ4DHGCLg5LUyklsHC_HFOIa387DwGmOoo8doGdvny1SSQ==",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Accel | Portfolio News — Accel",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel",
+      "SE3"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.accel.com/news/portfolio",
+     "names_on_page": [
+      "Accel",
+      "SE3"
+     ]
+    },
+    "dup": "「Accel」と「SE3」の組み合わせがすでにある(site/data/news.js、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "重なり: 「Accel」と「SE3」の組み合わせがすでにある(site/data/news.js、近い日付あり)"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Dreamteam",
+    "金額": "5300万ドル",
+    "日付": "2026-11-16",
+    "出典URL": "https://casrai.org/news/dreamteam-fifty-three-million-ai-crm-accel-together-2026",
+    "確かさ": "報道",
+    "備考": "Series Aラウンドを主導。SeedとSeries Aの合計額",
+    "src": [
+     [
+      "Dreamteam News",
+      "https://casrai.org/news/dreamteam-fifty-three-million-ai-crm-accel-together-2026"
+     ]
+    ],
+    "既存の名前": [
+     "Accel",
+     "Dreamteam"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_8O2jbOaOxKtJ0R10gQG4g4sldIp4mKsPezNUtt8bD1mDc8IRvahZ_dPiXWG2ij2bibKXf8G16-eIVQtvKSOdBRCCTc7McH7Y5vfhl-Pi7ercLA8EZbwZVHPC9_PNN6Sl5tgp68ToT0H_cnm95ULEB8zPCYtvGdOW5aXtDLvKuxG-BuQmfVMVDf_p",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Dreamteam Raises $53M Led by Accel for AI CRM — CASRAI",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel",
+      "Dreamteam"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://casrai.org/news/dreamteam-fifty-three-million-ai-crm-accel-together-2026",
+     "names_on_page": [
+      "Accel",
+      "Dreamteam"
+     ]
+    },
+    "dup": "「Accel」と「Dreamteam」の組み合わせがすでにある(site/data/finds.js、近い日付あり)",
+    "date": [
+     "ページの公開日(2026-11-28)と12日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 「Accel」と「Dreamteam」の組み合わせがすでにある(site/data/finds.js、近い日付あり)",
+    "日付: ページの公開日(2026-11-28)と12日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Arda Industries",
+    "金額": "",
+    "日付": "2026-10-20",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhYXoU_zD-LQ7PiAPRzo6ZvJV1kZctfbaU2VfRFZaB2aRomwhn200eQWhb028urRXc8Hzj5l8noAh-z1-ijU9OmXQWHtNNC0HZOe-cdvHv2VGv5nyZ3Yc5tT2xOWubmwxLGsqTWTnS7us0Z72AThaKvYp1Mapzrh9P4RJwizFv8a9zvkLEmS8ELCJ418aUE0x4bVLJOzx_j4c6aMPW2BS5vb72I1lm0v8HASdVnQlt1",
+    "確かさ": "報道",
+    "備考": "Early Stage VC",
+    "src": [
+     [
+      "PitchBook",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhYXoU_zD-LQ7PiAPRzo6ZvJV1kZctfbaU2VfRFZaB2aRomwhn200eQWhb028urRXc8Hzj5l8noAh-z1-ijU9OmXQWHtNNC0HZOe-cdvHv2VGv5nyZ3Yc5tT2xOWubmwxLGsqTWTnS7us0Z72AThaKvYp1Mapzrh9P4RJwizFv8a9zvkLEmS8ELCJ418aUE0x4bVLJOzx_j4c6aMPW2BS5vb72I1lm0v8HASdVnQlt1"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "URL確認": {
+     "検索で見たサイト": true,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhYXoU_zD-LQ7PiAPRzo6ZvJV1kZctfbaU2VfRFZaB2aRomwhn200eQWhb028urRXc8Hzj5l8noAh-z1-ijU9OmXQWHtNNC0HZOe-cdvHv2VGv5nyZ3Yc5tT2xOWubmwxLGsqTWTnS7us0Z72AThaKvYp1Mapzrh9P4RJwizFv8a9zvkLEmS8ELCJ418aUE0x4bVLJOzx_j4c6aMPW2BS5vb72I1lm0v8HASdVnQlt1"
+    },
+    "dup": "「Accel」の同じころ(2026-10-20)の同じ種類の出来事がすでにある(site/data/finds.js)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "重なり: 「Accel」の同じころ(2026-10-20)の同じ種類の出来事がすでにある(site/data/finds.js)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Armadin",
+    "金額": "2億5550万ドル",
+    "日付": "2026-10",
+    "出典URL": "https://eqvista.com/top-investments-by-accel-in-2026/",
+    "確かさ": "報道",
+    "備考": "Series BラウンドをAndreessen Horowitzと共同リード",
+    "src": [
+     [
+      "Eqvista",
+      "https://eqvista.com/top-investments-by-accel-in-2026/"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8q1FadUnMr07WqBwIElcHsryH8GrFRa4bXk-Mg2u1xtWAjH-pBQf6apD1Lhn5_NPoAGnfCgAVBKg5Fvw9eTpPjmL2ALV3J1xafOHPg7fJlK-Pp-5FiP_3zmlHEMFT7fGbRY_pR4C2cshCz3oKJvvz",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Top Investments by Accel in 2026 | Eqvista",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel",
+      "Armadin"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://eqvista.com/top-investments-by-accel-in-2026/",
+     "names_on_page": [
+      "Accel",
+      "Armadin"
+     ]
+    },
+    "dup": "",
+    "date": [
+     "ページの公開日(2026-10-30)と29日ずれる",
+     "ページの本文の日付(2026-10-30)と29日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "日付: ページの公開日(2026-10-30)と29日ずれる",
+    "日付: ページの本文の日付(2026-10-30)と29日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Cognition",
+    "金額": "20億ドル以上",
+    "日付": "2026-09",
+    "出典URL": "https://eqvista.com/top-investments-by-accel-in-2026/",
+    "確かさ": "報道",
+    "備考": "Series EラウンドをAndreessen Horowitzと共同リード",
+    "src": [
+     [
+      "Eqvista",
+      "https://eqvista.com/top-investments-by-accel-in-2026/"
+     ]
+    ],
+    "既存の名前": [
+     "Accel",
+     "Cognition"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8q1FadUnMr07WqBwIElcHsryH8GrFRa4bXk-Mg2u1xtWAjH-pBQf6apD1Lhn5_NPoAGnfCgAVBKg5Fvw9eTpPjmL2ALV3J1xafOHPg7fJlK-Pp-5FiP_3zmlHEMFT7fGbRY_pR4C2cshCz3oKJvvz",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Top Investments by Accel in 2026 | Eqvista",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel",
+      "Cognition"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://eqvista.com/top-investments-by-accel-in-2026/",
+     "names_on_page": [
+      "Accel",
+      "Cognition"
+     ]
+    },
+    "dup": "",
+    "date": [
+     "ページの公開日(2026-10-30)と59日ずれる",
+     "ページの本文の日付(2026-10-30)と59日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "日付: ページの公開日(2026-10-30)と59日ずれる",
+    "日付: ページの本文の日付(2026-10-30)と59日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "ファンドレイズ",
+    "相手": "",
+    "金額": "35億ドル",
+    "日付": "2026-08-12",
+    "出典URL": "https://fundmomentum.vc/blog/accel-3-5b-four-early-stage-funds-india-europe-us-2026",
+    "確かさ": "報道",
+    "備考": "4つの早期ステージファンド（グローバル拡張ファンド、米国早期ステージファンド、欧州/イスラエルファンド、インドファンドIX）",
+    "src": [
+     [
+      "Accel Raises $3.5B Across Four Early-Stage Funds (2026)",
+      "https://fundmomentum.vc/blog/accel-3-5b-four-early-stage-funds-india-europe-us-2026"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8ZLfbEVV9GVFPum3UAwSoWOExsBxWRfj_BkMnQmofecigl6IcxYglKW_f6g628Bm442geZQ-4Xto2uubmwxLGsqTWTnS7us0Z72AThaKvYp1Mapzrh9P4RJwizFv8a9zvkLEmS8ELCJ418aUE0x4bVLJOzx_j4c6aMPW2BS5vb72I1lm0v8HASdVnQlt1",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Accel Raises $3.5B Across Four Early-Stage Funds (2026) | Fu",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://fundmomentum.vc/blog/accel-3-5b-four-early-stage-funds-india-europe-us-2026",
+     "names_on_page": [
+      "Accel"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "ファンドレイズ",
+    "相手": "",
+    "金額": "50億ドル",
+    "日付": "2026-04-21",
+    "出典URL": "https://fundmomentum.vc/blog/accel-5b-leaders-fund-v-ai-late-stage-2026",
+    "確かさ": "報道",
+    "備考": "Leaders Fund V（後期ステージ）と6億5000万ドルのサイドカーファンド",
+    "src": [
+     [
+      "Accel Raises $5B Leaders Fund V for Late-Stage AI Investments 2026",
+      "https://fundmomentum.vc/blog/accel-5b-leaders-fund-v-ai-late-stage-2026"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZbQAaIbxWkjxHlDIonUl_0Tz5IEwLtlu6bkES1njpfnpkAnd1ahGijFJg4q7EuC4lZttVoSIzIIVBuyIMlsehZJUdrV7vTiqbWwR7tShk-7dAht7fSXv7ubx_BJx5Ig1jtLj67EfyeWoIQGQQoyj872unJUl_WrnxMoVMCnogYVMH",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Accel Raises $5B Leaders Fund V for Late-Stage AI Investment",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://fundmomentum.vc/blog/accel-5b-leaders-fund-v-ai-late-stage-2026",
+     "names_on_page": [
+      "Accel"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Legora",
+    "金額": "5億5000万ドル",
+    "日付": "2026-03",
+    "出典URL": "https://eqvista.com/top-investments-by-accel-in-2026/",
+    "確かさ": "報道",
+    "備考": "Series Dラウンドを主導。企業評価額は55.5億ドル",
+    "src": [
+     [
+      "Eqvista",
+      "https://eqvista.com/top-investments-by-accel-in-2026/"
+     ]
+    ],
+    "既存の名前": [
+     "Accel",
+     "Legora"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8q1FadUnMr07WqBwIElcHsryH8GrFRa4bXk-Mg2u1xtWAjH-pBQf6apD1Lhn5_NPoAGnfCgAVBKg5Fvw9eTpPjmL2ALV3J1xafOHPg7fJlK-Pp-5FiP_3zmlHEMFT7fGbRY_pR4C2cshCz3oKJvvz",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Top Investments by Accel in 2026 | Eqvista",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel",
+      "Legora"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://eqvista.com/top-investments-by-accel-in-2026/",
+     "names_on_page": [
+      "Accel",
+      "Legora"
+     ]
+    },
+    "dup": "「Accel」の同じころ(2026-03-01)の同じ種類の出来事がすでにある(site/data/vcnews.js)",
+    "date": [
+     "ページの公開日(2026-10-30)と243日ずれる",
+     "ページの本文の日付(2026-10-30)と243日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 「Accel」の同じころ(2026-03-01)の同じ種類の出来事がすでにある(site/data/vcnews.js)",
+    "日付: ページの公開日(2026-10-30)と243日ずれる",
+    "日付: ページの本文の日付(2026-10-30)と243日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Accel",
+    "関係": "出資",
+    "相手": "Mind Robotics",
+    "金額": "5億ドル",
+    "日付": "2026-03",
+    "出典URL": "https://eqvista.com/top-investments-by-accel-in-2026/",
+    "確かさ": "報道",
+    "備考": "Series AラウンドをAndreessen Horowitzと共同リード。企業評価額は20億ドル",
+    "src": [
+     [
+      "Eqvista",
+      "https://eqvista.com/top-investments-by-accel-in-2026/"
+     ]
+    ],
+    "既存の名前": [
+     "Accel"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8q1FadUnMr07WqBwIElcHsryH8GrFRa4bXk-Mg2u1xtWAjH-pBQf6apD1Lhn5_NPoAGnfCgAVBKg5Fvw9eTpPjmL2ALV3J1xafOHPg7fJlK-Pp-5FiP_3zmlHEMFT7fGbRY_pR4C2cshCz3oKJvvz",
+    "URL確認": {
+     "検索で見たサイト": true,
+     "詳細": "Top Investments by Accel in 2026 | Eqvista",
+     "状態": "ok",
+     "載っていた名前": [
+      "Accel",
+      "Mind Robotics"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://eqvista.com/top-investments-by-accel-in-2026/",
+     "names_on_page": [
+      "Accel",
+      "Mind Robotics"
+     ]
+    },
+    "dup": "「Accel」の同じころ(2026-03-01)の同じ種類の出来事がすでにある(site/data/vcnews.js)",
+    "date": [
+     "ページの公開日(2026-10-30)と243日ずれる",
+     "ページの本文の日付(2026-10-30)と243日ずれる"
+    ],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 「Accel」の同じころ(2026-03-01)の同じ種類の出来事がすでにある(site/data/vcnews.js)",
+    "日付: ページの公開日(2026-10-30)と243日ずれる",
+    "日付: ページの本文の日付(2026-10-30)と243日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  }
+ ]
+}
