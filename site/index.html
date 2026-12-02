@@ -36795,6 +36795,9 @@ const VERIFY_PPL=[
  /*XV_PPL_START*/ // scripts/moves_x_apply.py --apply が、本人のXで確かめた人の動きをここに足す(足すだけ)
  ['バレット・ゾフ','Google DeepMind','v_zoph','本人のXのプロフィールで確認','2026/11/21'],
   ['アレクサンダー・マドリー','OpenAI','v_madry','本人のXの投稿で確認','2026/11/22'],
+  ['サリク・シヒパル','OpenAI','v_shihipar','本人のXの投稿で確認','2026/12/03'],
+ ['ジョシュ・エルマン','a16z','v_elman','本人のXの投稿で確認','2026/12/03'],
+ ['マット・パーマー','Cursor','v_palmer','本人のXの投稿で確認','2026/12/03'],
  /*XV_PPL_END*/
  ['セサル・コンデ','Walmart','wmt_proxy','委任状説明書(SEC DEF 14A)で確認',['us_WMT'],'2026/11/29'],
  ['サラ・フライアー','Walmart','wmt_proxy','委任状説明書(SEC DEF 14A)で確認',['us_WMT'],'2026/11/29'],
@@ -36897,6 +36900,9 @@ const VERIFY_PPL=[
 // 本人のXで確かめた人の動きの出典(scripts/moves_x_apply.py が足す。2026/11/20)
 Object.assign(DS,{
  /*XV_DS_START*/ v_zoph:['バレット・ゾフ本人のXプロフィール(2026/11/21確認。自己紹介が「VP Research GoogleDeepmind」、過去にOpenAI・Thinking Machines Lab)','https://x.com/barret_zoph','s'],  v_madry:['アレクサンダー・マドリー本人のX(2026/10/19、OpenAIに関する投稿。2026/11/22にXで確認)','https://x.com/aleks_madry/status/2112231448103239998','s'],
+  v_shihipar:['サリク・シヒパル本人のX(2026/11/25、OpenAIに関する投稿。2026/12/03にXで確認)','https://x.com/trq212/status/2125675533761671405','s'],
+ v_elman:['ジョシュ・エルマン本人のX(2026/06/23、a16zに関する投稿。2026/12/03にXで確認)','https://x.com/joshelman/status/2069422461800821013','s'],
+ v_palmer:['マット・パーマー本人のX(2026/08、Cursorに関する投稿。2026/12/03にXで確認)','https://x.com/mattyp/status/2087252657589412119','s'],
  /*XV_DS_END*/
 });
 // 経歴の薄い人物を埋めた分の出典(scripts/person_fill.py が足す。2026/11/24。足すだけ)
@@ -39562,7 +39568,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-02 16:10';
+const BUILT='2026-12-03 08:15';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;
