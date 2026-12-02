@@ -9,6 +9,7 @@ inbox/backlog/queue.json に「足すだけ」で記録する。状態は todo /
   python3 scripts/media_backlog.py mark ID 状態 "理由やメモ"
   python3 scripts/media_backlog.py status          # 進み具合(inbox/backlog/README.md も更新)
 """
+import jst
 import argparse, glob, hashlib, json, os, re, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 Q = os.path.join(ROOT, "inbox", "backlog", "queue.json")
@@ -46,10 +47,10 @@ def approx_date(age):
     """YouTubeの『3mo ago』のようなおおよその古さから、おおよその日付(年月日)を作る(2026/11/21追加)。"""
     m = AGE.search(age or "")
     if not m:
-        return datetime.date.today().isoformat()
+        return jst.today().isoformat()
     n, u = int(m.group(1)), m.group(2)
     days = {"h": 0, "d": n, "w": 7 * n, "mo": 30 * n, "y": 365 * n}[u]
-    return (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    return (jst.today() - datetime.timedelta(days=days)).isoformat()
 
 
 def corpus():
@@ -98,7 +99,7 @@ def sync():
             if "published" not in v:  # 過去動画の一覧は古さだけ(説明文なし)
                 v["published"] = approx_date(v.get("age"))
             text = v["title"] + " " + v.get("description", "")
-            if v["published"] >= (datetime.date.today() - datetime.timedelta(days=RECENT_DAYS)).isoformat():
+            if v["published"] >= (jst.today() - datetime.timedelta(days=RECENT_DAYS)).isoformat():
                 continue
             strong = sorted({m.group(0).lower() for m in STRONG.finditer(text)} | ({"joins(役職)"} if md.join_move(v["title"], v.get("description", "")) else set()))
             cos = sorted({m.group(0) for m in md.CO.finditer(text)})
@@ -136,14 +137,55 @@ def todo(n):
     return its[:n]
 
 
+# 画面の部品(ホームと調査エージェント一覧が同じものを呼ぶ)。色はCSS変数だけ使う
+PROG_FN = r"""function backlogBox(){
+  const h=typeof BACKLOG_PROG!=='undefined'?BACKLOG_PROG:[];if(!h.length)return '';
+  const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const L=h[h.length-1],P=h.length>1?h[h.length-2]:null,tot=L.todo+L.done+L.checked+L.unverified;
+  const U=typeof BACKLOG_UNV!=='undefined'?BACKLOG_UNV:[];
+  const md=d=>d.slice(5).replace('-','/');
+  const dt=P?`${md(P.d)}→${md(L.d)}で確かめ済みが ${(L.done+L.checked+L.unverified)-(P.done+P.checked+P.unverified)} 件増えた(入れた +${L.done-P.done}・入れなかった +${L.checked-P.checked}・確かめられず +${L.unverified-P.unverified})`:'';
+  const rows=h.slice(-7).reverse().map(r=>{const t=r.todo+r.done+r.checked+r.unverified;return `<tr><td>${md(r.d)}</td><td style="text-align:right">${r.todo}</td><td style="width:45%"><div style="background:var(--line);border-radius:4px;height:8px"><div style="background:var(--accent,var(--active,#4a5dd0));width:${t?Math.round(100*(t-r.todo)/t):0}%;height:8px;border-radius:4px"></div></div></td><td style="text-align:right">${r.done}</td></tr>`}).join('');
+  return `<div style="border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface);overflow-wrap:anywhere"><b>確かめ係の進み具合</b>
+  <p style="margin:6px 0;font-size:14px">過去の動画・番組の手がかり ${tot}件のうち、まだ確かめていないのは <b>${L.todo}件</b>(${e(md(L.d))} 時点)。毎日10:07に10件ほどずつ確かめています。</p>
+  ${dt?`<p style="margin:0 0 8px;font-size:13px;color:var(--muted)">${e(dt)}</p>`:''}
+  <div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:13px"><tr style="color:var(--muted)"><th style="text-align:left;font-weight:600">日付</th><th style="text-align:right;font-weight:600">残り</th><th style="font-weight:600">確かめ済みの割合</th><th style="text-align:right;font-weight:600">入れた累計</th></tr>${rows}</table></div>
+  <details style="margin-top:8px;font-size:13px"><summary style="cursor:pointer">確かめられなかったもの(${U.length}件)</summary>${U.length?`<ul style="margin:6px 0 0;padding-left:1.2em">${U.map(x=>`<li>${e(x.d)} ${e(x.s)}「${x.u&&/^https?:/.test(x.u)?`<a href="${e(x.u)}" target="_blank" rel="noopener">${e(x.t)}</a>`:e(x.t)}」: ${e(x.n||'理由の記録なし')}</li>`).join('')}</ul>`:'<p style="margin:6px 0 0;color:var(--muted)">いまはありません。確かめられなかったものは、理由つきでここに並びます。</p>'}</details>
+  <p style="margin:8px 0 0;font-size:12px;color:var(--muted)">「入れなかった」は、確かめて相関図に足さなかったもの(動きではない・すでにある・外れ)です。記録は inbox/backlog/history.json。</p></div>`;
+}
+"""
+
+HIST = os.path.join(ROOT, "inbox", "backlog", "history.json")
+PROG_JS = os.path.join(ROOT, "site", "data", "backlog.js")
+
+
+def record_history(c, day=None, items=()):
+    """日ごとの件数を inbox/backlog/history.json に足す(同じ日は置き換え。前の日は消さない)。
+    画面(ホーム・調査エージェント一覧)用に site/data/backlog.js も書き出す(2026/11/22追加)。"""
+    day = day or jst.today().isoformat()
+    h = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
+    row = {"d": day, **{k: c.get(k, 0) for k in ("todo", "done", "checked", "unverified")}}
+    h = [r for r in h if r["d"] != day] + [row]
+    h.sort(key=lambda r: r["d"])
+    json.dump(h, open(HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    unv = [{"d": x["published"], "s": x["source"], "t": x["title"][:80], "n": x.get("note", ""), "u": x.get("url", "")}
+           for x in sorted(items, key=lambda x: x["published"], reverse=True) if x["status"] == "unverified"]
+    os.makedirs(os.path.dirname(PROG_JS), exist_ok=True)
+    with open(PROG_JS, "w", encoding="utf-8") as f:
+        f.write("/* 確かめ係(過去の動画・番組の手がかり)の進み具合。scripts/media_backlog.py status が書く。手で直さない */\n"
+                "const BACKLOG_PROG=" + json.dumps(h, ensure_ascii=False, separators=(",", ":")) + ";\n"
+                "const BACKLOG_UNV=" + json.dumps(unv, ensure_ascii=False, separators=(",", ":")) + ";\n" + PROG_FN)
+
+
 def status():
     q = load(); c = {}
     for x in q["items"].values():
         c[x["status"]] = c.get(x["status"], 0) + 1
+    record_history(c, items=q["items"].values())
     line = " / ".join(f"{k} {v}" for k, v in sorted(c.items()))
     print("未確認リスト:", line)
     with open(os.path.join(ROOT, "inbox", "backlog", "README.md"), "w", encoding="utf-8") as f:
-        f.write(f"# 過去の動画・番組の手がかり 確認の進み具合\n\n更新: {datetime.date.today()}\n\n{line}\n\n"
+        f.write(f"# 過去の動画・番組の手がかり 確認の進み具合\n\n更新: {jst.today()}\n\n{line}\n\n"
                 "- todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)\n"
                 "- リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`\n\n## 確かめられなかったもの(理由つき)\n\n")
         for x in sorted(q["items"].values(), key=lambda x: x["published"], reverse=True):

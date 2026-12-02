@@ -6,6 +6,7 @@ inbox/media/日付.md と 日付.json に足す。これは候補の手がかり
 確かめる人(Claude)が、出典を開いて名前・日付・数字を確かめてから inbox/moves・money に足す。
   python3 scripts/media_digest.py [--days 3]
 """
+import sys, jst
 import argparse, datetime, glob, json, os, re, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,7 +43,7 @@ JOINMOVE = _JM()
 
 
 def main(days=3):
-    cutoff = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    cutoff = (jst.today() - datetime.timedelta(days=days)).isoformat()
     leads, scanned = [], 0
     for f in sorted(glob.glob(os.path.join(ROOT, "inbox", "youtube", "2*.json")) +
                     glob.glob(os.path.join(ROOT, "inbox", "podcasts", "2*.json"))):
@@ -59,7 +60,7 @@ def main(days=3):
                               "words": kws[:6], "companies": cos[:6]})
     leads.sort(key=lambda x: x["published"], reverse=True)
     out = os.path.join(ROOT, "inbox", "media"); os.makedirs(out, exist_ok=True)
-    today = time.strftime("%Y-%m-%d"); base = os.path.join(out, today); k = 2
+    today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).strftime("%Y-%m-%d"); base = os.path.join(out, today); k = 2
     if os.path.exists(base + ".json"):
         old = json.load(open(base + ".json", encoding="utf-8")).get("leads", [])
         if [l["url"] + l["title"] for l in old] == [l["url"] + l["title"] for l in leads]:
@@ -79,3 +80,10 @@ def main(days=3):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--days", type=int, default=3)
     main(ap.parse_args().days)
+    # インタビュー集(site/data/interviews_data.js)も同じ回で作り直す。失敗しても手がかりのまとめは止めない
+    try:
+        import subprocess
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "interviews_build.py"), "--verify"], cwd=ROOT, capture_output=True, text=True, timeout=240)
+        print("インタビュー集:", "更新" if r.returncode == 0 else "失敗 " + r.stderr[-200:])
+    except Exception as e:
+        print("インタビュー集: 失敗", e)

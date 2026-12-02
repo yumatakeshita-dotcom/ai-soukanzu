@@ -228,6 +228,336 @@
    ],
    "confidence": "公式",
    "checked": "2026-11-21"
+  },
+  {
+   "id": "2026-11-23-openai-cisco-shirudo",
+   "company": "OpenAI",
+   "kind": "新機能",
+   "date": "2026-11-23",
+   "title_en": "OpenAI and Cisco introduce Shirudo",
+   "title_ja": "OpenAIとCisco、Linuxを止めずに守るオープンソース「Shirudo」を発表",
+   "translation_ja": "OpenAIとCiscoは、Shirudoを公開します。パッチ(修正)を配るあいだ、動いているLinuxシステムを守るためのオープンソースの仕組みです。管理者はパッチの適用や再起動を待たずに守りを入れられます。管理された実験では、Codexが作った『シールド(一時的な守り)』が、動いているElasticsearchへのJava4Shell攻撃の試みを、再起動なしで防ぎました。",
+   "what_ja": "脆弱性が見つかってから修正を全システムに配るまでには数日〜数週間かかります。Shirudoは、その間だけ『攻撃につながる動き』をLinuxの内部(eBPFという仕組み)で止める小さな守り(シールド)を入れ、サービスは止めずに動かし続ける道具です。管理者が承認してから適用し、シールドには電子署名が付き、TPMという部品で『いつ何を入れたか』の記録を確かめられるとされています。OpenAIの発表では、Codexでシールドを作る例が示されています。効果は公式の1回の管理された実験の説明で、一般的な効果の保証ではありません。",
+   "howto": [
+    "GitHubのshirudo-dev/shirudoでコードを見る",
+    "公式ページにあるLinux Plumbers Conferenceの技術解説(動画)で、シールドの適用と確認の流れを見る"
+   ],
+   "howto_note": "導入手順の詳細は公式ページ本文では確認していません。GitHubの中身は未確認です。",
+   "sources": [
+    [
+     "OpenAI: OpenAI and Cisco introduce Shirudo(2026/11/23)",
+     "https://openai.com/index/introducing-shirudo/"
+    ],
+    [
+     "GitHub: shirudo-dev/shirudo(公式ページからのリンク)",
+     "https://github.com/shirudo-dev/shirudo"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-24"
+  },
+  {
+   "id": "2026-11-25-perplexity-pro-computer-usage",
+   "company": "Perplexity",
+   "kind": "新機能",
+   "date": "2026-11-25",
+   "title_en": "Perplexity Pro now includes weekly Computer usage",
+   "title_ja": "Perplexity Proに、エージェント「Computer」の毎週の利用枠が付く",
+   "translation_ja": "多くのProの契約者から、Computerの利用をProに含めてほしいという要望がありました。本日から含まれます。Proには、毎週Computerの利用分が含まれるようになります。これまでProには、エージェントの基盤のクレジットも利用分も含まれていませんでした。含まれる利用分は、クレジット残高ではなく、毎週の「メーター」で表示されます。",
+   "what_ja": "Perplexity Proの有料プランで、エージェント機能「Computer」をパソコンとスマホで使えるようになりました。含まれる利用分は設定の「Usage and credits」の「Included in Pro」で、残りの割合とリセット日として見られます。まず含まれる利用分から使い、なくなるとアカウントのクレジットに切り替わり、クレジットも自動補充もなければタスクは止まります。週は最初のComputerタスクから始まり7日後にリセットされ、使い切れなかった分は繰り越されません。自動補充は初期設定でオフです。含まれる利用分だけだと「Light」の努力設定で動き、それ以外の設定はクレジットがあるアカウントで使えます。公式発表で、金額や利用量の具体的な数字は書かれていません。",
+   "howto": [
+    "有料のPerplexity Proで、Computerのタスクを実行する",
+    "設定の「Usage and credits」→「Included in Pro」で、残りの割合とリセット日を確認する"
+   ],
+   "howto_note": "試し方は公式記事に書かれた範囲だけです。利用量の上限の数字は公式記事に書かれていないため未確認です。",
+   "sources": [
+    [
+     "Perplexity: Perplexity Pro now includes weekly Computer usage(2026/11/25)",
+     "https://www.perplexity.ai/hub/blog/perplexity-pro-now-includes-weekly-computer-usage"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "2026-11-25-perplexity-time-machine",
+   "company": "Perplexity",
+   "kind": "新機能",
+   "date": "2026-11-25",
+   "title_en": "Freeze the web with Perplexity Time Machine",
+   "title_ja": "Perplexity、検索APIに「過去のある日のウェブ」を見せるTime Machineを追加",
+   "translation_ja": "本日、Perplexity Search APIとContext API向けにTime Machineを公開します。開発者とエージェントが、選んだ日付時点のウェブを見られるようになります。検索とページ全文の読み込みが、指定した時刻かそれ以前に保存されたウェブのコピーだけに限られます。",
+   "what_ja": "リクエストに snapshot_as_of(日時の指定)を付けると、その日時より前に保存されたページのコピーだけで検索・本文取得ができます(現在は最大365日前まで)。「選挙の前に何が分かっていたか」のように、結果を後から知っている状態では不公平になる評価や学習に使えます。Search APIは日時以前のコピーで順位付けし、Context APIはその時点の全文を返し、実際のサイトにはアクセスしません。公式の説明では、PolymarketのGLM-5.3 Flashの予測で、ライブのウェブでは学習前の得点が0.94、Time Machineでは0.77(市場は0.79)で、Time Machineで学習すると0.77から0.80になったとあります。Exa Snapshotとの比較(発表日付の付与率98.8〜99.5%対66.1〜77.7%など)も公式の自社測定で、第三者の検証ではありません。",
+   "howto": [
+    "Perplexity Search APIまたはContext APIのリクエストに snapshot_as_of を付けて、見たい日時を指定する"
+   ],
+   "howto_note": "料金・提供対象・パラメータの書式は公式記事の本文では確認していません(未確認)。",
+   "sources": [
+    [
+     "Perplexity: Freeze the web with Perplexity Time Machine(2026/11/25)",
+     "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-27"
+  },
+  {
+   "id": "2026-11-24-anthropic-install-artifact-as-app",
+   "company": "Anthropic",
+   "kind": "新機能",
+   "date": "2026-11-24",
+   "title_en": "Turn artifacts into Mac and Windows apps",
+   "title_ja": "Claude、アーティファクトをMac・Windowsのアプリとして入れられる「Install as app」を追加(ベータ)",
+   "translation_ja": "今日から、Claudeのアーティファクトを使って、デスクトップアプリを作り、動かし、共有できます。「Install as app」機能は、Mac・Windows版Claudeでベータとして順次提供されます。アーティファクトをアプリとして入れると、専用のアイコンがつき、Claudeの中ではなく専用のウィンドウで開きます。",
+   "what_ja": "作ったアーティファクトを、普通のアプリのように専用アイコン・専用ウィンドウで開けます。アプリはClaudeとコネクタを使え、元のアーティファクトを直すと自動で更新されます。通知やメニューバー(Windowsはタスクトレイ)への表示などは、アプリごとに許可を選びます。パソコン全体へのフル権限は、自分(Team・Enterpriseは同じ組織の人)が作ったアプリにだけ付けられ、Anthropicはアプリの審査をしないと公式に書かれています。アプリからClaudeへの依頼は、利用プランの上限に数えられます。ドキュメント・スライド・スプレッドシートなどは入れられません。",
+   "howto": [
+    "Claudeにアプリを説明して作ってもらい、アーティファクトとして試す",
+    "共有メニューから「Install as app」を選ぶ",
+    "事前にMac・Windows版Claudeを更新しておく(ヘルプでは6.28899.0以降)"
+   ],
+   "howto_note": "全プランでベータ。Enterpriseは管理者が先にオンにする必要があります。Linux・Web・モバイルは対象外。",
+   "sources": [
+    [
+     "Claude: Turn artifacts into Mac and Windows apps(2026/11/24)",
+     "https://claude.com/resources/articles/install-as-app"
+    ],
+    [
+     "Claude Help Center: Install an artifact as an app",
+     "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "2026-11-24-anthropic-skills-over-mcp",
+   "company": "Anthropic",
+   "kind": "新機能",
+   "date": "2026-11-24",
+   "title_en": "MCP servers can now ship skills, run tasks, and more with Claude",
+   "title_ja": "Claude、MCPサーバーが「スキル」を持てるように。長い作業(Tasks)と確認の質問(Elicitation)は正式提供",
+   "translation_ja": "Skills over MCP がClaudeで公開ベータになり、MCPサーバーがツールと一緒にスキルを提供できるようになります。あわせて、より長く対話的な作業をサーバーに任せる手段として、TasksとElicitationを正式提供(GA)にし、File Uploadsは近日提供します。",
+   "what_ja": "Skills over MCP(公開ベータ): サーバーがツールに加えて手順書(スキル)を持てます。Tasks(正式提供): 時間のかかる作業をサーバーが裏で進め、Claudeは別の作業を続けて結果を後で受け取れます。Elicitation(正式提供): 支払いや削除などの前に、サーバーが作業を止めて利用者に確認の入力を求められます。File Uploads(近日提供): PDF・表・画像をそのままサーバーに渡せるようになります。TasksとElicitationはClaudeとClaude CodeのPro・Max・Ultraで正式提供、Team・Enterpriseは順次です。",
+   "howto": [
+    "未確認(サーバー提供側の機能で、利用者向けの手順は公式記事に書かれていません)"
+   ],
+   "howto_note": "これはMCPサーバーを作る側向けの機能で、利用者側の操作手順は公式記事には書かれていません(未確認)。",
+   "sources": [
+    [
+     "Claude: MCP servers can now ship skills, run tasks, and more with Claude(2026/11/24)",
+     "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-29"
+  },
+  {
+   "id": "2026-10-29-mistral-large-4-open-weights",
+   "company": "Mistral AI",
+   "kind": "新モデル",
+   "date": "2026-10-29",
+   "title_en": "Mistral Large 4 (Le Chonk) is now open weight",
+   "title_ja": "Mistral Large 4(愛称Le Chonk)の重みを公開。コードとサイバー防御に強い1兆パラメータのモデル",
+   "translation_ja": "今月初めに、主力の1兆パラメータ・ネイティブマルチモーダルのモデル Mistral Large 4 を公開プレビューで出しました。本日、改良版の重み(ウェイト)を公開します。コーディングと防御向けサイバーセキュリティで大きく改善し、推論の効率も上がりました。",
+   "what_ja": "公式発表によると、1兆パラメータのマルチモーダルモデルで、重みが公開されました。推論モードは低・中・高(標準は高)の3つ。Mistral自社の発表では、CognitionのFrontierCode 2.0で19.7%(オープンウェイトで首位)、Terminal-Bench 4.0で41%(プレビューから13ポイント上昇)、Artificial AnalysisのCoding Agent Indexで48%(GLM-5.3と同程度でトークン使用量は47%少ない)、Cyber Indexで51%、悪意あるサイバー依頼の拒否率は平均96.6%としています。これらはMistral自身が書いた数字で、第三者の検証は未確認です。",
+   "howto": [
+    "Mistral Studio または Mistral API、OpenRouter で試す",
+    "自前で動かすなら Hugging Face から重みをダウンロードし、vLLM または SGLang で動かす",
+    "モデルカードとライセンスを先に確認する(ライセンスの中身はここでは未確認)"
+   ],
+   "howto_note": "公式ページの手順どおり。ライセンス条件と必要なGPU規模は未確認です。",
+   "sources": [
+    [
+     "Mistral AI: Mistral Large 4 (Le Chonk) is now open weight(2026/10/29)",
+     "https://mistral.ai/news/mistral-large-4-oss/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "2026-11-30-mistral-multimodal-embed",
+   "company": "Mistral AI",
+   "kind": "新モデル",
+   "date": "2026-11-30",
+   "title_en": "Introducing Mistral Multimodal Embed (Clipstral)",
+   "title_ja": "Mistral Multimodal Embed(愛称Clipstral)を公開。画像・動画・多言語の文章を同じ空間に変換する12億パラメータの重み公開モデル",
+   "translation_ja": "本日、Mistral Multimodal Embed(愛称Clipstral)を公開します。画像、動画、多言語の文章を、ひとつの共通の埋め込み空間に変換する、重みを公開したモデルです。12億パラメータで、4Bまでの重み公開のマルチモーダルモデルの中で、画像・動画の検索性能が最も高いとしています。画像や動画は元の解像度と縦横比のまま、文章は長さを問わず処理できます。重みと推論コードは Hugging Face で Apache 2.0 ライセンスのもと、技術報告書とともに公開されています。",
+   "what_ja": "画像・動画・文章を同じ「意味の空間」に置くことで、文章や画像で、大量の画像・動画の中から似たものを探せるようになります(検索・分類・重複の除去)。公式発表によると、パラメータは約12.4億(画像用4.09億・動画用0.5億・文章用7.83億)。14個の公開モデルと37の評価で比べ、これより小さい公開モデルでは画像・動画の検索と分類の両方でこれを上回るものはない、としています。画像検索の平均は80.2%(R@1)。これらはMistral自社の評価で、第三者の検証は未確認です。",
+   "howto": [
+    "Hugging Face から重みと推論コードをダウンロードする(Apache 2.0)",
+    "技術報告書を読んで、画像・動画・文章を同じ空間に変換する使い方を確かめる"
+   ],
+   "howto_note": "公式ページに書かれている範囲です。具体的なコマンドやモデルのページ名は公式ページ本文では確認できていません(未確認)。",
+   "sources": [
+    [
+     "Mistral AI: Introducing Mistral Multimodal Embed(2026/11/30)",
+     "https://mistral.ai/news/mistral-multimodal-embed/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "2026-11-30-ai2-olmicro",
+   "company": "Ai2",
+   "kind": "新モデル",
+   "date": "2026-11-30",
+   "title_en": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "title_ja": "Ai2が小さな完全オープンのモデル群Olmicroを公開。2.75億〜27億パラメータの5サイズ",
+   "translation_ja": "本日、Olmicroを公開します。2.75億から27億パラメータまで、5つの完全オープンな基盤言語モデルのセットです。研究や実験向けで、少ない計算資源でも現代的な言語モデルを調べ、調整できるようにします。5サイズすべてが最大64Kトークンの文脈に対応し、ハイブリッド構造により長い入力に必要なメモリを減らします。5つのモデル、途中のチェックポイント、学習データ、コード、評価結果をすべて公開します。",
+   "what_ja": "Ai2の発表によると、構造は回帰型のGated DeltaNet層80%と通常のアテンション層20%のハイブリッドです。最大の2.7Bは、5つの課題群の平均が56.5で、SmolLM3 3Bの56.7とほぼ同じですが、学習に使ったトークンは半分以下(5.27兆対11.2兆)としています。読解・質問応答では68.6(SmolLM3 3Bは67.8)。6万5千トークンでの文脈メモリは約1.55GiBで、同等の通常構造の約5分の1と推定しています。数字はAi2自身の評価・推定で、第三者の検証は未確認です。「Beyond the Model」週間の4つの公開の最初のものです。",
+   "howto": [
+    "公式ブログのリンクから、モデル(Hugging Face)・コード・技術報告書を開く",
+    "研究用の基盤モデルなので、使うには追加の学習(後付けの調整)が前提"
+   ],
+   "howto_note": "公式の記事に書かれている範囲です。具体的な実行手順は記事本文では未確認です。",
+   "sources": [
+    [
+     "Ai2(Hugging Face Blog): Introducing Olmicro(2026/11/30)",
+     "https://huggingface.co/blog/allenai/olmicro"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "2026-11-30-ibm-granite-docling-v2",
+   "company": "IBM",
+   "kind": "新モデル",
+   "date": "2026-11-30",
+   "title_en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "title_ja": "IBMがGranite Docling V2を公開。ページを1回で構造つきの文書に変える小型モデル(2Bと500M)",
+   "translation_ja": "本日、IBMのDoclingチームは Granite Docling V2 を公開します。どんなページでも1回の処理で、すべての要素を元の位置のまま、構造のある文書に変える、2つのコンパクトな公開モデルです。2Bモデルは最も正確で、10のベンチマークで最高の精度と最良のページレイアウトを出します。500Mモデルは精度がそれに近く、GPU1枚で毎秒18.49ページを処理します。どちらもApache 2.0ライセンスで公開されています。",
+   "what_ja": "表・数式・コード・リスト・画像・読む順序をそのまま保った形(DocLang。IBM、NVIDIA、Red Hatなどの作業部会が作った公開形式)で出力し、Doclingを使ってMarkdown・HTML・JSONに変換できます。検索・RAG・エージェント向けです。公式発表では、10のベンチマークで精度と速度の最前線になったとしています。数字はIBM自身の評価で、第三者の検証は未確認です。",
+   "howto": [
+    "Hugging Face Transformers、vLLM、Apple siliconならMLX-VLM、またはDoclingで動かす",
+    "公式のGranite Docling V2 Playgroundで試す"
+   ],
+   "howto_note": "公式の記事に書かれている方法です。具体的なコマンドは記事本文では未確認です。",
+   "sources": [
+    [
+     "IBM Granite(Hugging Face Blog): Granite Docling V2(2026/11/30)",
+     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "2026-12-01-openai-aws-reinvent",
+   "kind": "新機能",
+   "company": "OpenAI",
+   "date": "2026-12-01",
+   "title_en": "OpenAI and AWS expand partnership at re:Invent",
+   "title_ja": "OpenAIとAWSが提携を拡大(サイバー向けモデルをAmazon Bedrockで提供)",
+   "translation_ja": "本日、AWSとの取り組みを広げます。Amazon Bedrock上のサイバー向けモデル、対象顧客向けのクレジット、共同のエンジニアリング支援を通じて、企業がサイバー防御を強め、AIを本番運用に乗せられるようにします。対象のAWS顧客は、Daybreak Redで GPT‑6 Cyber、Daybreak Blueで GPT‑6 Sol と GPT‑6 Luna を使えます。GPT‑6.2 Cyber は近日Bedrockに登場します。",
+   "what_ja": "OpenAIの公式発表です。対象のAWS利用企業は、自社アプリの弱点探しや防御の試験のために、サイバー向けモデル(GPT‑6 Cyber、GPT‑6 Sol、GPT‑6 Luna)をAmazon Bedrock上で使えるようになりました。GPT‑6.2 Cyber は近日提供予定です。重要産業の対象顧客には、OpenAIが出す最大2,500万ドルのAWSクレジット(1社5万ドル、2027年3月31日まで)があります。Bedrock Managed Agents for OpenAI は公開プレビューです。AWSとOpenAIの技術者がお客様の環境に入る共同支援の枠組みも始まります。",
+   "howto": [
+    "対象のAWS顧客は、Daybreak Red(GPT‑6 Cyber)またはDaybreak Blue(GPT‑6 Sol・GPT‑6 Luna)からAmazon Bedrock上で使う",
+    "クレジットは重要産業の対象顧客のみ。対象かどうかは公式ページの案内で確認する"
+   ],
+   "howto_note": "申し込みの具体的な手順は公式ページ本文に書かれておらず、「Learn more and get started」のリンク先で確認が必要です(未確認)。",
+   "sources": [
+    [
+     "OpenAI公式(2026/12/1)",
+     "https://openai.com/index/openai-aws-reinvent-2026/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "2026-12-01-claude-apple-watch",
+   "kind": "新機能",
+   "company": "Anthropic",
+   "date": "2026-12-01",
+   "title_en": "Claude for Apple Watch",
+   "title_ja": "Claude が Apple Watch に対応(音声で会話)",
+   "translation_ja": "Apple Watch から Claude と音声で会話できるようになりました。Claude for Apple Watch は全プラン(Free、Pro、Max、Ultra、Team、Enterprise)で使えます。Enterpriseプランでは初期設定でオフで、Claude for Intune や一部の組織では使えません。",
+   "what_ja": "Anthropic公式のリリースノートに載った新機能です。腕時計から声でClaudeと話せます。Enterpriseでは初期状態でオフです。報道ではwatchOS 26以降・iPhoneアプリの更新が必要とされますが、この公式ページの本文では確認できていません(未確認)。",
+   "howto": [
+    "iPhoneのClaudeアプリを最新にして、サインインする",
+    "対応の手順は公式ヘルプ「Use Claude for Apple Watch」を見る"
+   ],
+   "howto_note": "動作条件の細部は公式ヘルプ側にあり、今回は開いて確かめていません(未確認)。",
+   "sources": [
+    [
+     "Claude リリースノート(2026/12/1)",
+     "https://support.claude.com/en/articles/12138966-release-notes"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "2026-11-30-claude-projects-beta",
+   "kind": "新機能",
+   "company": "Anthropic",
+   "date": "2026-11-30",
+   "title_en": "Projects (beta) for Team and Enterprise plans",
+   "title_ja": "Claudeの新しい「プロジェクト」がTeam・Enterpriseでベータ開始",
+   "translation_ja": "新しいバージョンのプロジェクトが、TeamとEnterpriseプランでベータになりました。ユーザーは関連する作業の流れを1つの会話でClaudeに渡せます。オーナーが組織設定でオンにします。対象のTeam組織では、オーナーが「無効のまま」を選ばない限り、12月9日から順次、初期設定でオンになります。",
+   "what_ja": "Anthropic公式のリリースノートです。関連する仕事をひとまとまりで任せられる新しいプロジェクト機能で、Team・Enterprise向けのベータです。使うにはオーナーが組織設定でオンにします。Teamでは12月9日から自動でオンになり始めるので、使いたくない場合はオーナーが「Keep disabled」を選ぶ必要があります。",
+   "howto": [
+    "組織のオーナーが Organization settings で新しいプロジェクトをオンにする",
+    "手順は公式ヘルプ「Turn on the new version of projects for your Team or Enterprise organization」"
+   ],
+   "howto_note": "オンにする画面の細かい操作は公式ヘルプ側で、今回は開いていません(未確認)。",
+   "sources": [
+    [
+     "Claude リリースノート(2026/11/30)",
+     "https://support.claude.com/en/articles/12138966-release-notes"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "2026-12-01-ai2-dr-tulu-2",
+   "kind": "新モデル",
+   "company": "Ai2",
+   "date": "2026-12-01",
+   "title_en": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "title_ja": "Ai2が「DR Tulu 2」公開(オープンな調査エージェント、4Bサイズ)",
+   "translation_ja": "本日、最先端の完全オープンな調査(DR)エージェント DR Tulu 2 と、その学習環境を自動で作る枠組み DR-Anything を公開します。蒸留なしの40億パラメータだけで、DR-Tulu2-4B は難しい10のベンチマークのうち9つでオープンな調査エージェントの最高水準を更新しました。",
+   "what_ja": "Ai2(アレン人工知能研究所)の公式ブログです。調べ物を繰り返しこなす小さなAI(40億パラメータ)で、学習用に本物のウェブ検索ではなく、事前に集めたページを手元で使う疑似環境を使っています。ブログによると、検索の費用は疑似環境で17.52ドル、実際のウェブで4,548ドル。数字はいずれもAi2自身の測定です。",
+   "howto": [
+    "モデル名は DR-Tulu2-4B。Hugging Face の allenai/DR-Tulu2-4B で入手できる",
+    "ブログ内にTech Report・Models・Data・Codeへのリンクがある"
+   ],
+   "howto_note": "動かし方の細かい手順は今回確かめていません(未確認)。",
+   "sources": [
+    [
+     "Ai2 公式ブログ(Hugging Face, 2026/12/1)",
+     "https://huggingface.co/blog/allenai/dr-tulu2"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "2026-11-30-ibm-granite-embedding-vision-r2",
+   "kind": "新モデル",
+   "company": "IBM",
+   "date": "2026-11-30",
+   "title_en": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
+   "title_ja": "IBMが「Granite Embedding Vision R2」公開(ページ画像で文書検索)",
+   "translation_ja": "Granite Embedding Vision R2 は、OCR(文字認識)なしでページの画像そのものを検索します。7.48億パラメータの1つのモデルで、高速な単一・複数ベクトル検索や並べ替えができます。H200 1枚で毎秒35.3ページを処理し、試した他の20の検索モデルより速く、8つのベンチマークの平均 nDCG は 0.721 です。Apache 2.0ライセンスです。",
+   "what_ja": "IBMのGraniteチームの公式ブログです。表や図を含むPDFを、文字に直さず画像のまま検索できるモデルです。速度・精度の数字はIBM自身の測定です。ライセンスはApache 2.0で、商用でも使いやすい形です。",
+   "howto": [
+    "Hugging Face の ibm-granite/granite-embedding-748m-vision-r2 からモデルを入手",
+    "ブログ内の「Try it with your PDFs」でブラウザ上でも試せる"
+   ],
+   "howto_note": "動かし方の細かい手順は今回確かめていません(未確認)。",
+   "sources": [
+    [
+     "IBM Granite 公式ブログ(Hugging Face, 2026/11/30)",
+     "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-02"
   }
  ]
 }
