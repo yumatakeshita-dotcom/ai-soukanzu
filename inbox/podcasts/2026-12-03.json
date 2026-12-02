@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-03",
+ "days": 7,
+ "summary": "ポッドキャスト確認: 42/42番組、新着12本",
+ "checked": [
+  {
+   "name": "20VC",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Dwarkesh Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Acquired",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "All-In",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "Hard Fork",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Decoder with Nilay Patel",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Training Data (Sequoia)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Big Technology Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "The a16z Show",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "AI + a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Masters of Scale",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "How I Built This",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "The Colin and Samir Show",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Odd Lots (Bloomberg)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Rebuild",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "VIVA VC(ファーストライト×Chronicle)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "スタートアップ オフレコ対談(XTech Ventures)",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "スタートアップ投資TV",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "This is 令和スタートアップ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "海外スタートアップレポート(シリコンバレーによろしく リターンズ)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "川邊の会食(川邊健太郎)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Off Topic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Startup Now(StartPods)",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "日経ビジネス モーニングニュース",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "NewsPicks Daily Briefing",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "SEA of Startups",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Forbes India The Startup Fridays",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "스타트업 인사이드(スタイン)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "와우레터(ワウテール)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "The New Playbook 新创手册",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "10分でわかるスタートアップ・資金調達ニュース",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "前田ヒロ Startup Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "耳でわかる ビジネステック&サイエンス(ラジオNIKKEI)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Catalyst by Publidia",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "BRAVE Southeast Asia Tech",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "創創燒(創投公會TVCA)",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Prime Venture Partners Podcast",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "episodes": [
+  {
+   "id": "substack:post:227563037",
+   "show": "Dwarkesh Podcast",
+   "kind": "AIインタビュー",
+   "lang": "en",
+   "title": "Anthropic & OpenAI should release their secret internal models",
+   "published": "2026-12-02",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "description": "Read the essay here: www.dwarkesh.com/no-internal-external-gap (00:00:00) – Intro (00:01:06) – Too dangerous for the public, too dangerous for RSI (00:04:02) – By default, the gap between the best internal and external models will increase (00:06:55) – The real world is the only alignment eval we have (00:11:28) – The public can't wake up to models it never sees (00:14:51) – Labs should be utilities, not everything companies built on superintelligences no one else has access to (00:20:47) – Guaranteed access to superintelligence lowers the stakes of the race (00:22:27) – Labs can take unilateral actions to close the internal-external gap (00:23:45) – Lawmakers should encourage, not block, deployment This is a public episode. If you would like to discuss this with other subscribers or get a"
+  },
+  {
+   "id": "5ba6dda1-3566-4a92-84c4-602e85865d05",
+   "show": "TBPN",
+   "kind": "AI・テック",
+   "lang": "en",
+   "title": "Remembering Warren Buffett, BAAJA Passes, YC Demo Day | Garry Tan, Harj Taggar, Omar Abudayyeh, Sid Ravikumar, Andre Yeung, Parker Jamieson, Timothée Lacroix, Cameron Schiller, Chris Best",
+   "published": "2026-12-02",
+   "url": "https://share.transistor.fm/s/eb044f80",
+   "description": "(02:31) - Remembering Warren Buffett (21:34) - BAAJA Passes (23:05) - Jensen Huang Faces 12 Hours of Questioning (28:07) - Garry Tan discusses his role as Y Combinator’s president and CEO and the evolving startup landscape. He highlights YC’s growth in hard-tech companies, AI-agent proficiency as a prerequisite for founders, the enduring importance of market wedges and customer insight, and the need for open markets, models, APIs, and app stores. (45:39) - Harj Taggar discusses how YC evaluates founders in the AI era, the rise of hard-tech and defense startups, and the enduring importance of product-market fit. A Y Combinator managing partner and former founder, he also explores competitive risks from AI labs, agent infrastructure, and the possibility of tiny teams building extraordinarily"
+  },
+  {
+   "id": "f540b9c0-c115-4314-9922-2d6a1cc2501e",
+   "show": "TBPN",
+   "kind": "AI・テック",
+   "lang": "en",
+   "title": "Megastorm Slams LA, The Next Era of AI Commerce, Jensen Faces Congress | Diet TBPN",
+   "published": "2026-12-01",
+   "url": "https://share.transistor.fm/s/0cbae7db",
+   "description": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella. TBPN is made possible by: Ramp - https://ramp.com Public - https://public.com Cisco - https://www.cisco.com Console - https://www.console.com CrowdStrike - https://www.crowdstrike.com Figma - https://www.figma.com Lambda - https://lambda.ai MongoDB - https://www.mongodb.com NYSE - https://www.nyse.com Railway - https://railway.com Shopify - https://www.shopify.com/ Follow TBPN: https://TBPN.com "
+  },
+  {
+   "id": "b8d3f7d3-118a-4263-bc6c-969584f4bf2e",
+   "show": "TBPN",
+   "kind": "AI・テック",
+   "lang": "en",
+   "title": "Los Angeles Has Fallen, Agentic Commerce Debate, Meta Muse Charm | Ben Lamm, Brett Thomas, Noah Schochet, E Chi, John Gedmark, Oscar Küntzel, Matt Garman",
+   "published": "2026-12-01",
+   "url": "https://share.transistor.fm/s/9bf3428a",
+   "description": "(00:26) - Los Angeles Has Fallen (05:56) - Meta Muse Charm (11:44) - Agentic Commerce Debate (30:23) - Jensen Addresses Security Concerns (39:43) - Ben Lamm, co-founder and CEO of Colossal Biosciences, discusses the company’s new dire wolf puppies, its de-extinction and species-preservation efforts, and plans for responsible reintroduction. He also explains how Colossal uses AI, genome engineering, cloning, and genetic diversity to recreate extinct species while advancing its global Biovault initiative. (54:20) - Brett Thomas discusses how GLP-1 adoption is reshaping consumer behavior, from declining alcohol consumption to growing demand for protein-rich, functional foods. As founder of CAVU Consumer Partners and a former hedge-fund investor, he also shares insights on omnichannel strategy"
+  },
+  {
+   "id": "21de7600-6c22-45c8-972c-a080eb6ceb76",
+   "show": "The a16z Show",
+   "kind": "VC",
+   "lang": "en",
+   "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+   "published": "2026-12-02",
+   "url": "https://a16z.simplecast.com/episodes/is-ai-breaking-cryptography-what-the-latest-results-actually-mean-a16z-frontier-7s0721qq",
+   "description": "Is AI about to break the cryptography protecting everything from bank accounts and software updates to military communications? Despite recent fears, the latest results don’t show that. But they do suggest that the way we prepare for cryptographic attacks needs to change. In this episode from the a16z Frontier Show , Robert Hackett sits down with Anne Neuberger, Justin Thaler, and Ian Miers to separate the signal from the noise around recent AI advances in cryptography. They explain why Anthropic’s recent lattice result is far from a practical attack, where quantum computing fits, and why organizations should focus less on panic and more on crypto agility: knowing what cryptography they rely on, testing how quickly they can replace it, and preparing now for a world where AI can discover vu"
+  },
+  {
+   "id": "d8a30c17-d9d8-42cf-be59-a9e6e9542a3f",
+   "show": "スタートアップ オフレコ対談(XTech Ventures)",
+   "kind": "VC・起業(日本)",
+   "lang": "ja",
+   "title": "Claude開発元・Anthropic（アンソロピック）上場・IPOの舞台裏と、OpenAIへの牽制｜久保田 雅也 氏",
+   "published": "2026-12-02",
+   "url": "https://podcasters.spotify.com/pod/show/xtech-ventures/episodes/ClaudeAnthropicIPOOpenAI-e3taosa",
+   "description": "上場の数時間後に緊急収録。2兆ドルから値段を下げたのに、初日は83ドル→115ドル。Anthropic（アンソロピック）のIPOはなぜうまくいったのか？SpaceXの前例から読む株価のこの先、予測市場が当てていた初日の高値、時価総額10兆ドルという強気な見立てまで、元外資系証券マンの久保田さんと語ります。 ▼久保田雅也さんとの月1対談シリーズはこちら https://youtube.com/playlist?list=PLGT8p6zOZYbM&si=IVbK2vmfi6mEfSH4 Chapter 0:00 オープニング：収録の数時間前にアンソロピックが上場 1:48 評価額を下げての上場、初日の値動きは？ 4:37 「申し込み8倍」の噂と、買えなかった海外の投資家たち 5:35 昔からの投資家が高値でさらに買い増した理由 8:04 2兆ドルのあとの1.5兆ドルは、割安に見えた？ 9:06 品薄と松竹梅の売り方 10:41 先を越されたOpenAIが苦しくなる理由 13:07 SpaceXの前例から読む、上場後の値動き 17:45 予測市場は初日の高値を当てていた 20:35 Appleの2倍、時価総額10兆ドルという見立て 23:48 AIはいずれ水道やガスになる？ 出演者 久保田 雅也氏 （Coalis General Partner） 2024年、国内最大級VCのWiL創業時にパートナーとして参画、スタートアップ投資・支援を手掛ける。2025年にスタートアップM&Aとバイアウト投資を手掛けるCoalisを共同創業。ソロGPのVCのMSquaredを運営、DeNAやビットバンクなど社外取締役も務める。以前は外資系投資銀行にて、テクノロジー企業のM&Aアドバイザリーや資金調達支援に務めた。 参考URL ・企業HP https://coalis.jp/ ・久保田氏 X h"
+  },
+  {
+   "id": "d35f76bf-19bf-4eb1-bd47-f9bb0781b3c2",
+   "show": "スタートアップ投資TV",
+   "kind": "VC・投資(日本)",
+   "lang": "ja",
+   "title": "【大企業と組みたい起業家へ】協業がPoC止まりになる理由｜セイノーがファンドの予算を通せたワケ【セイノーホールディングス 河合秀治】",
+   "published": "2026-12-02",
+   "url": "https://podcasters.spotify.com/pod/show/u3010u516cu5f0fu3011u30b9u30bfu30fcu30c8u30a2u30c3u30d7u6295u8cc7tv/episodes/PoC-e3td04c",
+   "description": "今回は、セイノーホールディングスの河合秀治さんをお迎えし、物流業界の変革に向けた投資戦略と、その背景にある経営思想について伺いました。 セイノーグループが手がける100億円規模の新ファンド。 その投資戦略と、大企業がスタートアップと協業を進めるためのポイントを解説します。 また、自動運転トラックやドローン配送の事例を交えながら、投資先の選び方、競合企業との連携、事業化につなげるための取り組みを深掘りします。 【今回の主なトピック】 ・セイノーグループがオープンイノベーションに取り組む理由 ・競合企業も巻き込む独自の投資戦略 ・大企業で新規事業の予算を獲得するために重要なこと ・スタートアップとの協業を成功させる現場主義 【動画目次】 00:00 ダイジェスト 01:55 今回のテーマ 02:27 セイノー創業の歴史 06:25 オープンイノベーションを始めた理由 08:37 河合さんの経歴 13:49 1号ファンド設立の経緯 17:40 SIPとのファンド共同運営 19:54 競合他社をファンドに入れた理由 23:00 3号ファンドを立ち上げた理由 27:43 セイノーの投資戦略 31:28 2号ファンドの戦略 34:05 接点の作り方 36:06 3号ファンドの戦略 38:34 事例①：T2 46:06 事例②：エアロネクスト 54:09 高橋さんの経歴 57:05 事例③：Dodai 1:02:13 事例④：TENT ▼起業家、事業会社、金融機関の皆様▼ 起業したばかりで資金調達に悩んでいる、スタートアップとのネットワークを広げたい・協業を進めたい、CVCを設立したいが組成・運用方法がわからないなど、スタートアップに関するお悩みは、スタートアップ投資TVを運営するベンチャーキャピタル「Gazelle Capital（ガゼルキャピタル）」にぜひお問い合わせください。 Ga"
+  },
+  {
+   "id": "5510adfa-3194-4c5f-b4e5-132ceb95898e",
+   "show": "Startup Now(StartPods)",
+   "kind": "起業家(日本)",
+   "lang": "ja",
+   "title": "渡米1ヶ月・半年・10年、米国で起業する3人の今／山田 俊輔さん・畠山 雄樹さん・古川 海太さん【米国テックハウス取材】",
+   "published": "2026-12-02",
+   "url": "https://podcasters.spotify.com/pod/show/1p8ro37si0g/episodes/1103-e3tcn43",
+   "description": "渡米してちょうど1ヶ月、半年、そして10年。サンフランシスコにある日本人起業家向けのシェアハウス「テックハウス」で、立場の違う3人の住人に、アメリカで起業する今を伺いました。SF Tech Weekに合わせた現地収録で、Asakana 松岡 裕大さんの回に続く、テックハウスからの2本目です。 今回のゲストは、テックハウスに住む3人の起業家です。 古川 海太さんは、日本の商社で約10年働き、渡米してちょうど1ヶ月。貿易のバックオフィスを支えるAIエージェントを作り、営業を始めています。 畠山 雄樹さんは、2026年3月に渡米して半年。月面の地中データを集め、NASAや月の建設業者・資源会社に販売するツールとデータベースを作っています。Delight Venturesのアクセラレーションプログラム「DelightX」で半年を過ごし、今は資金調達の準備中です。 山田 俊輔さん（ライダーさん）は、在米10年以上。法人向けをはじめとする旅行・体験のプラットフォーム「Retreat」を手がけ、日米の投資家から出資を受けて今年で6期目。DelightXのメンターとして、畠山さんを支える立場でもあります。 山田さんが初めてアメリカに来たのは2015年。AirbnbやUberが盛り上がる街の活気の中にいたいと、アメリカでの起業を決めました。ビザが取れず3年ほど日本と行ったり来たりした後、2019年にグリーンカード（永住権）を得て移住。『シリコンバレーによろしく』のAnyplace 内藤 聡さんらが作った元祖のテックハウスから数えて3軒目の今の家で、何十人もの日本人起業家の面倒を見てきました。 畠山さんは、福岡の大学に在学中にマーケティングの会社を立ち上げ、4年弱で売却。学部で衛星開発を学んだ宇宙への思いから、50年ぶりに人類が月を目指す今、2社目で月面に挑んでいます。 古川さんは、「テックハ"
+  },
+  {
+   "id": "2d9ada80-ee2d-11f1-80fe-036cfd8bad25",
+   "show": "日経ビジネス モーニングニュース",
+   "kind": "経済ニュース(日本)",
+   "lang": "ja",
+   "title": "12月3日（木）：「消滅可能性都市」／米中ロは劣化版「神聖同盟」／氷層対談（中）",
+   "published": "2026-12-02",
+   "url": "https://business.nikkei.com/?n_cid=nbpnb_megaphone",
+   "description": "ご紹介した記事はこちら（日経ビジネス電子版：https://business.nikkei.com/?n_cid=nbpnb_megaphone） ［徹底予測］「消滅可能性都市」の警鐘から12年 元総務相・増田寛也氏が問う「民」の覚悟／米中ロ宣言は劣化版「神聖同盟」か ガラスの枠組みが招く「帝国主義前夜」／氷層対談（中）水野梓×山口利昭「不祥事で炎上する会社としない会社の違い」、他"
+  },
+  {
+   "id": "55388edb-2e26-4a84-8303-f9a9c30a5d58",
+   "show": "NewsPicks Daily Briefing",
+   "kind": "経済ニュース(日本)",
+   "lang": "ja",
+   "title": "【12月3日】投資の神様、バフェットが残した「格言と哲学」 ほか",
+   "published": "2026-12-02",
+   "url": "https://podcasters.spotify.com/pod/show/takahiro-nomura/episodes/123-e3teks2",
+   "description": "【👆️「フォロー」で更新時に通知が届きます】 🎧️Podcast ウィジェットのご紹介🎧️ 番組のウィジェットができました。ホーム画面から最新の話題をチェックできます。 https://npx.me/s/FvHTvjIm 注目ニュースのコメント欄とNewsPicksの最新オリジナルコンテンツなどを紹介するAI音声番組。 ◇ニュースキャッチアップ◇ 「投資の神様」ウォーレン・バフェット氏死去 https://npx.me/s/GCIBIJiz https://npx.me/s/S0OB2yNN https://npx.me/s/FmWfDrS3 ◇オリジナルコンテンツ◇ 【金利上昇】乗りに乗っているのは「メガバンク」ではない https://npx.me/s/P1OrxNRg 【転換】まねきねこがカラオケ店を「通う場所」に変えていた https://npx.me/s/oHYYiQ0v ◇今日の一冊◇ 夢をかなえるゾウ : 子ども版 https://npx.me/s/YHXVELai ※このAI音声番組はNewsPicksが実験的に運用しています。 内容の正確性や品質には十分配慮しておりますが、もしお気づきの点がありましたら、 下記リンクからご連絡ください。 https://newspicks.zendesk.com/hc/ja/requests/new"
+  },
+  {
+   "id": "b257e63973e53e905d99f3186574dc429c6abafcd99b54d45c424f6623a41aaf",
+   "show": "10分でわかるスタートアップ・資金調達ニュース",
+   "kind": "資金調達(日本)",
+   "lang": "ja",
+   "title": "ロボットや重工業へ進むAI、最新資金調達が示す現場変革とは？",
+   "published": "2026-12-03",
+   "url": "",
+   "description": "ロボット制御ソフトを手掛けるキビテクや双腕ロボットのSunrise Robotics、鉱業・重工業向けAIを展開するRipik.ai、自動運転タクシーのムービーズなど、AIの実装領域は画面の中にとどまらず、物理空間や産業現場へと急速に拡大しています。さらに、自律型AIエージェントの普及に伴うデータ保護需要で巨額調達を果たしたEonや、買収企業のAI統合を進めるAries Globalなど、エンタープライズ領域における基盤投資も勢いを増しています。本エピソードでは、相次ぐ最新の資金調達ニュースを基に、AIが製造・物流・重工業などの現場オペレーションや企業ガバナンスをどのように変革しているのか、具体的な事業展開と合わせて分かりやすく解説します。"
+  },
+  {
+   "id": "c8d688d3-e389-4b40-b86c-5692046e06a1",
+   "show": "Catalyst by Publidia",
+   "kind": "ビジネス(日本)",
+   "lang": "ja",
+   "title": "#62 メディアへのAI課金は進むのか デジタルガレージのx402参画",
+   "published": "2026-12-02",
+   "url": "https://listen.style/p/catalyst/62-media-ai-monetization-digital-garage-x402",
+   "description": "ゆるく、国内外のニュースや出版に関して解説します。 毎週、Publidiaというニュースレターも出していいます。 https://ayohata.theletter.jp/ <今回のトピック> ソフトバンク、「ITmedia」運営会社の売却検討 AI関連事業に集中 - 日本経済新聞 ソフトバンク、アイティメディアの売却検討か 2社「コメント控える」「決定した事実ない」 - ITmedia NEWS デジタルガレージ、AIエージェント決済の標準化を推進する「x402 Foundation」に日本の事業会社初の「General Member」として参画 | ニュース | 株式会社デジタルガレージ（Digital Garage, Inc.） Appleのパートナーシップにより、Siri AIの回答でニュースコンテンツへのアクセスを拡充 - Apple (日本) <出演> ayohata https://twitter.com/ayohata <関連情報> メディア関連ニュースのまとめ｜アヨハタ｜note LISTENで開く"
+  }
+ ]
+}

@@ -1,0 +1,1180 @@
+{
+ "date": "2026-12-03",
+ "summary": "過去動画の取得: 29/30チャンネル、新しく146本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 11
+  },
+  {
+   "name": "Anthropic",
+   "ok": false,
+   "error": "読めない:'NoneType' object has no attribute 'group'"
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 62
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 7
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 34
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 11
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 1
+  }
+ ],
+ "videos": [
+  {
+   "id": "aJVGZ7g2GLs",
+   "title": "The Lost Art of Tinkering",
+   "age": "4h ago",
+   "channel": "Colin and Samir",
+   "url": "https://www.youtube.com/watch?v=aJVGZ7g2GLs"
+  },
+  {
+   "id": "78uR65ljtUU",
+   "title": "The $1B Bet on AI Models You Can Own",
+   "age": "4h ago",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
+  },
+  {
+   "id": "-muz0PtyhaM",
+   "title": "Warren Buffett (1930—2026), BAAJA Passes, Nvidia's Back, YC Demo Day",
+   "age": "Streamed 52 min ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=-muz0PtyhaM"
+  },
+  {
+   "id": "5LY-jGRcX6Q",
+   "title": "Your Substack Is Done",
+   "age": "3h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=5LY-jGRcX6Q"
+  },
+  {
+   "id": "kAIlao7iUnU",
+   "title": "Megastorm Slams LA, The Next Era of AI Commerce, Jensen Faces Congress | Diet TBPN",
+   "age": "21h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=kAIlao7iUnU"
+  },
+  {
+   "id": "cDUoMi-If28",
+   "title": "Hackers Have a MAJOR Advantage With AI Agents: Databricks CEO",
+   "age": "1h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=cDUoMi-If28"
+  },
+  {
+   "id": "Guhsg9578VM",
+   "title": "This Company HIRED a Hacker!",
+   "age": "21h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=Guhsg9578VM"
+  },
+  {
+   "id": "t6p1rKll2BM",
+   "title": "Why do so many people still doubt AI? - Ege Erdil",
+   "age": "29 min ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=t6p1rKll2BM"
+  },
+  {
+   "id": "f-D4266zN_U",
+   "title": "Mr. Amodei, tear down this wall",
+   "age": "2h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=f-D4266zN_U"
+  },
+  {
+   "id": "NXDwvNO4_HI",
+   "title": "Codex for Creatives",
+   "age": "1h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI"
+  },
+  {
+   "id": "psqFjxfPap0",
+   "title": "Meet your dot in ChatGPT | Will",
+   "age": "2h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=psqFjxfPap0"
+  },
+  {
+   "id": "qPBaUNYN1JI",
+   "title": "Meet your dot in ChatGPT | James",
+   "age": "2h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI"
+  },
+  {
+   "id": "iy0dhn8XQgA",
+   "title": "Meet your dot in ChatGPT | Keith",
+   "age": "2h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA"
+  },
+  {
+   "id": "Xt6HDJornW0",
+   "title": "Meet your dot in ChatGPT | Michael",
+   "age": "2h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=Xt6HDJornW0"
+  },
+  {
+   "id": "zjEKT_R5UaU",
+   "title": "Meet your dot in ChatGPT | Sarah",
+   "age": "2h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=zjEKT_R5UaU"
+  },
+  {
+   "id": "_fbg1IIJGCg",
+   "title": "Meet the team. Meet your dot. | OpenAI at AWS re:Invent",
+   "age": "2h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=_fbg1IIJGCg"
+  },
+  {
+   "id": "sRJADuPyIC0",
+   "title": "An underrated way to use ChatGPT: From ideas to slides",
+   "age": "3h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=sRJADuPyIC0"
+  },
+  {
+   "id": "gNIYsfPpNNA",
+   "title": "How Clay helps sales teams win with Codex and ChatGPT",
+   "age": "4h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=gNIYsfPpNNA"
+  },
+  {
+   "id": "p-44TsNnK6A",
+   "title": "Dots are now available to Plus users worldwide.",
+   "age": "7h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=p-44TsNnK6A"
+  },
+  {
+   "id": "45YGVZc8Rp4",
+   "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4"
+  },
+  {
+   "id": "XX-rJ5EK6ZI",
+   "title": "A familiar face at the NVIDIA booth. 👋",
+   "age": "5h ago",
+   "channel": "NVIDIA",
+   "url": "https://www.youtube.com/watch?v=XX-rJ5EK6ZI"
+  },
+  {
+   "id": "DA2vKlt0TP0",
+   "title": "Imaging at the Edge of Science: Integrating Scientific Knowledge and AI to Recover Hidden Structure",
+   "age": "22h ago",
+   "channel": "Microsoft Research",
+   "url": "https://www.youtube.com/watch?v=DA2vKlt0TP0"
+  },
+  {
+   "id": "SBjli9-F9NA",
+   "title": "Flow Matching: Network Parameterization Matters",
+   "age": "22h ago",
+   "channel": "Microsoft Research",
+   "url": "https://www.youtube.com/watch?v=SBjli9-F9NA"
+  },
+  {
+   "id": "Lqtke3V0BVc",
+   "title": "Market Close: Stocks Mixed, Salesforce Disappoints, Remembering Warren Buffett • 12/2/26",
+   "age": "23 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Lqtke3V0BVc"
+  },
+  {
+   "id": "vOBZ9P3xcuU",
+   "title": "Takeaways from Nvidia GTC in Washington, D.C.",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=vOBZ9P3xcuU"
+  },
+  {
+   "id": "ZsZUYjTsiV0",
+   "title": "The Fed will sound less hawkish next week, says CIBC's Chris Harvey",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ZsZUYjTsiV0"
+  },
+  {
+   "id": "WiQqxAPMmag",
+   "title": "LeBron James remembers his 'dear friend' Warren Buffett",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=WiQqxAPMmag"
+  },
+  {
+   "id": "xxMPB9wa1os",
+   "title": "The energy permitting reform bill is transformative, says energy secretary",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=xxMPB9wa1os"
+  },
+  {
+   "id": "6l1zOSF6zSw",
+   "title": "Wall Street mourns legendary investor Warren Buffett",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=6l1zOSF6zSw"
+  },
+  {
+   "id": "0CQ4FB2zaKI",
+   "title": "Navigating Nvidia's risk-reward",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=0CQ4FB2zaKI"
+  },
+  {
+   "id": "xGKp98yxzAw",
+   "title": "Jensen Huang makes surprise appearance at GTC",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=xGKp98yxzAw"
+  },
+  {
+   "id": "X96xJlWErDg",
+   "title": "Nvidia CEO Jensen Huang in D.C. as he prepares to testify publicly on Thursday",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=X96xJlWErDg"
+  },
+  {
+   "id": "Q2_2esi9xJQ",
+   "title": "Squawk Pod: Remembering Warren Buffett in His Own Words - 12/2/26 | Audio Only",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Q2_2esi9xJQ"
+  },
+  {
+   "id": "Suf-mATxlg0",
+   "title": "JPMorgan's Sarah Kapnick: We're in a different era for climate",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Suf-mATxlg0"
+  },
+  {
+   "id": "DZRQqHFDrjg",
+   "title": "Market Midday: Stocks Mixed, Remembering Buffett, Lutnick to Testify • 12/2/26",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=DZRQqHFDrjg"
+  },
+  {
+   "id": "j17CaWVO7dE",
+   "title": "Fed Chairman Warsh on Warren Buffett: 'I will miss this wise, calm, patriotic man'",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=j17CaWVO7dE"
+  },
+  {
+   "id": "bLv8091X_0Y",
+   "title": "Jensen Huang to attend public Senate hearing: Here's what you need to know",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=bLv8091X_0Y"
+  },
+  {
+   "id": "7grduZHhL48",
+   "title": "Commerce Sec. Lutnick will sit for 'transcribed interview' before Senate banking on Dec. 17",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=7grduZHhL48"
+  },
+  {
+   "id": "zATx1oHvqqI",
+   "title": "Transportation Sec. Sean Duffy testifies on modernizing the air traffic control system—12/2/26",
+   "age": "Streamed 5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=zATx1oHvqqI"
+  },
+  {
+   "id": "z6ZqUvaAQrQ",
+   "title": "Jensen Huang jokes about his ouster on stage from GTC DC: 'I missed Nvidia for like two weeks'",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=z6ZqUvaAQrQ"
+  },
+  {
+   "id": "WXDWwn9YNWs",
+   "title": "Omega’s Leon Cooperman reflects on Warren Buffett’s life and legacy",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=WXDWwn9YNWs"
+  },
+  {
+   "id": "sAEW_mrjOcc",
+   "title": "Nvidia CEO Jensen Huang takes the stage at GTC DC conference",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=sAEW_mrjOcc"
+  },
+  {
+   "id": "hbOMn-4NbRI",
+   "title": "ETF Edge, November 30, 2026",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=hbOMn-4NbRI"
+  },
+  {
+   "id": "19HzvvVqlkI",
+   "title": "Can the crypto industry reinvent itself?",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=19HzvvVqlkI"
+  },
+  {
+   "id": "amS9uFt1TYc",
+   "title": "When the AI trade slides, can cryptos recover?",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=amS9uFt1TYc"
+  },
+  {
+   "id": "C37Su98YiGc",
+   "title": "Sen. Mark Warner: Trump's Nvidia intervention 'sends an awful signal to the market'",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=C37Su98YiGc"
+  },
+  {
+   "id": "7E5pAjV-TxY",
+   "title": "DNI Jay Clayton on Nvidia and chip diversion investigations",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=7E5pAjV-TxY"
+  },
+  {
+   "id": "Y1HOcyHpYnY",
+   "title": "Nvidia counsel Tim Teter arrives on Capitol Hill as lawmakers probe Huang spy scandal",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Y1HOcyHpYnY"
+  },
+  {
+   "id": "XjePt7w5ED0",
+   "title": "Lloyd Blankfein: Buffett had 'all the American virtues that we should aspire to'",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=XjePt7w5ED0"
+  },
+  {
+   "id": "bWiH6U_B9Bs",
+   "title": "Jim Cramer mourns Buffett: 'He was someone who spent the most time looking at individual companies'",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=bWiH6U_B9Bs"
+  },
+  {
+   "id": "ncxdkkIL--s",
+   "title": "Rep. John Moolenaar: Jensen Huang's national security credibility has 'taken a significant hit'",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ncxdkkIL--s"
+  },
+  {
+   "id": "sNE5Z38-ZGs",
+   "title": "Market Open: Stocks Mixed, Warren Buffett Dies at 96, Huang Testimony Disappoints • 12/2/26",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=sNE5Z38-ZGs"
+  },
+  {
+   "id": "PY6-C-kgAYo",
+   "title": "Buffett warned the stock market was turning into a 'casino' in his final interviews",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=PY6-C-kgAYo"
+  },
+  {
+   "id": "nbMhuoNjGPs",
+   "title": "Members of Congress react to Jensen Huang's closed-door testimony on Tuesday",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=nbMhuoNjGPs"
+  },
+  {
+   "id": "MbHC179MoJo",
+   "title": "Bill Ackman on Warren Buffett: He was a form of 'religion to me'",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=MbHC179MoJo"
+  },
+  {
+   "id": "Zb7B2tOrAxs",
+   "title": "Treasury Sec. Bessent: Warren Buffett 'brought capitalism to the masses'",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Zb7B2tOrAxs"
+  },
+  {
+   "id": "1wpsDc5O72g",
+   "title": "Jamie Dimon on Warren Buffett: He was good at 'picking people who deserved to be trusted'",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=1wpsDc5O72g"
+  },
+  {
+   "id": "qW5vhHJutkQ",
+   "title": "Becky Quick reflects on Warren Buffett's friendship and legacy",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=qW5vhHJutkQ"
+  },
+  {
+   "id": "T1kp2B-ewmE",
+   "title": "Treasury Secretary Scott Bessent: Warren Buffett changed modern investing",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=T1kp2B-ewmE"
+  },
+  {
+   "id": "Ag2IaaAE_8k",
+   "title": "Bill Ackman: I admired Warren Buffett both for his investing prowess and personal character",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Ag2IaaAE_8k"
+  },
+  {
+   "id": "7fL6slLyi4M",
+   "title": "Warren Buffett's final Thanksgiving letter",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=7fL6slLyi4M"
+  },
+  {
+   "id": "EeiP8oqWGgk",
+   "title": "Investor John Rogers remembers Buffett as 'brilliant teacher'",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=EeiP8oqWGgk"
+  },
+  {
+   "id": "FX5TrxiziG8",
+   "title": "'Squawk Box' crew remembers the life and legacy of Warren Buffett",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=FX5TrxiziG8"
+  },
+  {
+   "id": "ZELlMGCKMqg",
+   "title": "Cash Is King At Weddings 12/2/26",
+   "age": "14h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ZELlMGCKMqg"
+  },
+  {
+   "id": "IfZGTwoiISw",
+   "title": "Rapid Recap: From Tim Cook to Jamie Dimon, tributes pour in for Warren Buffett",
+   "age": "19h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=IfZGTwoiISw"
+  },
+  {
+   "id": "n3HduZZqncw",
+   "title": "Mad Money 12/1/26 | Audio Only",
+   "age": "20h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=n3HduZZqncw"
+  },
+  {
+   "id": "1ByuwmY12X4",
+   "title": "Allianz's Mohamed El-Erian: Buffett was 'always there for the little investor'",
+   "age": "20h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=1ByuwmY12X4"
+  },
+  {
+   "id": "6y8xo3fuAcQ",
+   "title": "Brian Moynihan on Warren Buffett's 'thoughtfulness' and charitable giving",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=6y8xo3fuAcQ"
+  },
+  {
+   "id": "WHpVgSNz3AE",
+   "title": "Berkshire CEO Greg Abel remembers great American and teacher Warren Buffett",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=WHpVgSNz3AE"
+  },
+  {
+   "id": "Q-kyCVUlHrs",
+   "title": "JPMorgan Chase CEO Jamie Dimon comments on death of billionaire investor Warren Buffett",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Q-kyCVUlHrs"
+  },
+  {
+   "id": "LUOwth9vyQ4",
+   "title": "CNBC's Mike Santoli: No one will 'ever' achieve what Warren Buffett did",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=LUOwth9vyQ4"
+  },
+  {
+   "id": "BIyPorwNZC4",
+   "title": "Warren Buffett's long-term view was 'most important thing that stuck with me,' says Ann Winblad",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=BIyPorwNZC4"
+  },
+  {
+   "id": "nHL7Komquyo",
+   "title": "Warren Buffett's message of kindness",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=nHL7Komquyo"
+  },
+  {
+   "id": "ekq8oW3PNWg",
+   "title": "Warren Buffett was 'role model' in both business and political communication, says Rep. French Hill",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ekq8oW3PNWg"
+  },
+  {
+   "id": "_my0pjrWS-Y",
+   "title": "Bank of America CEO Brian Moynihan reacts to Warren Buffett's death",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=_my0pjrWS-Y"
+  },
+  {
+   "id": "v8Nh_TD9SUw",
+   "title": "Remembering the life of Warren Buffett as the Oracle of Omaha dies at 96",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=v8Nh_TD9SUw"
+  },
+  {
+   "id": "iyuTCDKldqE",
+   "title": "Top business leaders react to Warren Buffett's death",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=iyuTCDKldqE"
+  },
+  {
+   "id": "3U3rjXUDzCk",
+   "title": "Warren Buffett 'was always there for the little investor,' says Allianz' Mohamed El-Erian",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=3U3rjXUDzCk"
+  },
+  {
+   "id": "gK9RjSfIBu8",
+   "title": "Warren Buffett was a 'brilliant teacher,' says Ariel Investments' John Rogers",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=gK9RjSfIBu8"
+  },
+  {
+   "id": "l_6a_bb81Rk",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=l_6a_bb81Rk"
+  },
+  {
+   "id": "Til-lqIrPBM",
+   "title": "No one will achieve what Warren Buffett did 'ever again,' says CNBC's Mike Santoli",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Til-lqIrPBM"
+  },
+  {
+   "id": "vO7ed_rcWZ8",
+   "title": "Remembering the life and legacy of billionaire investor Warren Buffett",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=vO7ed_rcWZ8"
+  },
+  {
+   "id": "_mlVrhYQcjs",
+   "title": "Warren Buffett dead at 96",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=_mlVrhYQcjs"
+  },
+  {
+   "id": "FPcb369mgMA",
+   "title": "AWS CEO Matt Garman: AWS Greenlight lets users create 'hard and fast rules' for AI models",
+   "age": "23h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=FPcb369mgMA"
+  },
+  {
+   "id": "3C7NmCnpNt0",
+   "title": "AWS CEO on the company's new AI model Ergo",
+   "age": "23h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=3C7NmCnpNt0"
+  },
+  {
+   "id": "BFrEmrqimkI",
+   "title": "[What Would a Noble's Annual Income Be Today?] #newspicks",
+   "age": "21 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=BFrEmrqimkI"
+  },
+  {
+   "id": "tHETJMZ9TjE",
+   "title": "[Veteran-chi × Akari Doi] Are Elites Happy? #VeteranChi #UniversityOfTokyo #AkariDoi #Elite #Care...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=tHETJMZ9TjE"
+  },
+  {
+   "id": "2_uIfqzOxtc",
+   "title": "「不倫相手はどこへ消えた？」世界最強のAI企業を揺るがした中国スパイ疑惑…女性の知られざる現在地【鈴木一人、中林美恵子、興梠一郎】The UPDATE",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=2_uIfqzOxtc"
+  },
+  {
+   "id": "qUHRLxPk7ms",
+   "title": "picks kuro R 3",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=qUHRLxPk7ms"
+  },
+  {
+   "id": "YLSPMVSjbYQ",
+   "title": "[Japan’s Declining Marriage Rate] There Are More \"Marriage Agencies\" Than McDonald's #MarriageHun...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=YLSPMVSjbYQ"
+  },
+  {
+   "id": "DQ4QZFCoBa0",
+   "title": "[Masaru Sato × Muneo Suzuki] Thoughts for a Successor #MasaruSato #MuneoSuzuki #SecretGovernmentF...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=DQ4QZFCoBa0"
+  },
+  {
+   "id": "V7FDY9tb3I0",
+   "title": "[Hiroki Takahashi vs. Ex-Nissan] 22 Years of Car Design... Why Did He Quit as a Nissan Designer? ...",
+   "age": "11h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=V7FDY9tb3I0"
+  },
+  {
+   "id": "dY0GW-N__mY",
+   "title": "[Masahiro Higashide vs. Bear Attacks] Why Are Bear Incidents Skyrocketing!? The Reality of Wildli...",
+   "age": "13h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=dY0GW-N__mY"
+  },
+  {
+   "id": "Jj8H8ndrtT0",
+   "title": "【マンチェスターU、崩壊の戦犯】降格の確率／ボロボロのDF／カゼミーロの穴／グレーザー家の罪／衰退は2005年に始まった／大借金で利払い膨張／ラトクリフの不運／ポッチェティーノに期待できるか？",
+   "age": "21 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=Jj8H8ndrtT0"
+  },
+  {
+   "id": "g5krhvnoXgU",
+   "title": "【宇宙人は本当に存在するのか？】エウロパ探査、ついに地球外生命発見か／土星の衛星タイタン&エンケラドゥス／生命の起源は”深海”か”火星”か／深海生物の謎【PIVOT EXPLAINS】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=g5krhvnoXgU"
+  },
+  {
+   "id": "aBtki8_1vPI",
+   "title": "【日本の競争力なぜ30位？】世界1位から転落した本当の理由／IMDビジネススクール学長が提言する「復活への3つの処方箋」／パスポート保有率17%の衝撃／AI時代を勝ち抜く起業家育成と移民政策の最適解",
+   "age": "12h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=aBtki8_1vPI"
+  },
+  {
+   "id": "43WOKTWbdx0",
+   "title": "【純度99.999999999%】AI半導体を支える創業108年の素材メーカー トクヤマ／2人の研究から世界No.1へ 放熱素材の技術／事業変革とキャリアを超分析",
+   "age": "15h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=43WOKTWbdx0"
+  },
+  {
+   "id": "aT37FYAgqyw",
+   "title": "【速報解説：金正恩国賓訪中。日本が警戒すべき4つの取引】「国賓」待遇の意味／米朝会談は習近平次第／三者の思惑／マイアミのG20で何が取引されるか／非核化の旗が降ろされる／日本への請求書",
+   "age": "16h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=aT37FYAgqyw"
+  },
+  {
+   "id": "aJ_7y2Dy9sc",
+   "title": "2027年の日経平均を展望／AIバブルは崩壊するか／半導体株の影響【井出真吾】",
+   "age": "Streamed 18h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=aJ_7y2Dy9sc"
+  },
+  {
+   "id": "nCAPgCnLx64",
+   "title": "【登録者限定コンテンツを始めます】現在の転職市場「3つの波」／「PIVOT CAREER」が提供する価値／第一線のプロに質問できる「LIVE配信」などをスタート【PIVOT】",
+   "age": "21h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=nCAPgCnLx64"
+  },
+  {
+   "id": "1-qBQnIKOxg",
+   "title": "Donbei \"Dashi Soup Can\" Released, Ice Cream Coming on the 8th [WBS]",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=1-qBQnIKOxg"
+  },
+  {
+   "id": "9JHUBcE3nR8",
+   "title": "Resona HD President Masahiro Minami on Continuing to Explore Cross-Industry Partnerships【WBS】",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=9JHUBcE3nR8"
+  },
+  {
+   "id": "JOurVzf8Tdo",
+   "title": "New terminal to be used by ANA at JFK Airport in the US; aims to improve convenience [WBS]",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=JOurVzf8Tdo"
+  },
+  {
+   "id": "Icp4rL-jve8",
+   "title": "The yen has fallen to the 161 yen level, the weakest level in about four months [WBS]",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Icp4rL-jve8"
+  },
+  {
+   "id": "PwZwj8mIHAE",
+   "title": "4 Anti-Netanyahu Parties Reach Coalition Agreement in Israel [WBS]",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=PwZwj8mIHAE"
+  },
+  {
+   "id": "5a1yNTsm4hc",
+   "title": "Asset Protection Techniques You Can Use Right Now: Phishing Countermeasures #LearningMoney #BSTVT...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=5a1yNTsm4hc"
+  },
+  {
+   "id": "NyRe-VYbiCs",
+   "title": "Warren Buffett, the \"Oracle of Omaha,\" dies; tributes pour in from around the world",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=NyRe-VYbiCs"
+  },
+  {
+   "id": "huO5syr7z8s",
+   "title": "The Crystal Devices Powering Smartphones, Cars, and Space! Nihon Dempa Kogyo: Growing High-Qualit...",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=huO5syr7z8s"
+  },
+  {
+   "id": "qOewTO1omqY",
+   "title": "iDeCo Gets a Power-Up in December! 10 Million Yen in Assets Starting at Age 60? [Learning About M...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=qOewTO1omqY"
+  },
+  {
+   "id": "h7EGb9B88eM",
+   "title": "3 Waseda Students Arrested for Purchasing Cannabis Liquid; Taiwanese Suspect Claims He Was \"Force...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=h7EGb9B88eM"
+  },
+  {
+   "id": "dEigMob_8l0",
+   "title": "Turkey Agrees to Dispose of Russian Missiles, Trump Says F-35 Delivery Possible",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=dEigMob_8l0"
+  },
+  {
+   "id": "hnSetlM19jQ",
+   "title": "Yamazen Announces New Disaster Preparedness Gear, Including Products Developed from Junior High S...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=hnSetlM19jQ"
+  },
+  {
+   "id": "eLx4Q2QeUhA",
+   "title": "Supreme Court Rules Police Extraction of Smartphone Data Illegal: Potential Impact on Investigations",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=eLx4Q2QeUhA"
+  },
+  {
+   "id": "Cpd1tqvTQSg",
+   "title": "MLB Enters Lockout After Failing to Reach Agreement with Players Union Over \"Salary Cap\"",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Cpd1tqvTQSg"
+  },
+  {
+   "id": "0-Oc37V7Lj0",
+   "title": "20261202 ys ns03",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=0-Oc37V7Lj0"
+  },
+  {
+   "id": "ocfQ8-zzFWA",
+   "title": "20261202 ys ns02",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=ocfQ8-zzFWA"
+  },
+  {
+   "id": "TqrrZ-MJxTc",
+   "title": "Minister of Education, Culture, Sports, Science and Technology Seki admits inviting bureaucrats t...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=TqrrZ-MJxTc"
+  },
+  {
+   "id": "KHznl6HQMJM",
+   "title": "\"Basically no one is buying\": Surge in downtown condo listings and price chaos! Will the crash sp...",
+   "age": "15h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=KHznl6HQMJM"
+  },
+  {
+   "id": "wTiNDlX7qHc",
+   "title": "\"Oracle of Omaha\" Warren Buffett dies at 96; key figure in renewed interest in Japanese stocks; k...",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=wTiNDlX7qHc"
+  },
+  {
+   "id": "zRi0VZq2g4s",
+   "title": "5 Dead in Kyiv After Large-Scale Russian Attack; Court Proceedings Temporarily Suspended",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=zRi0VZq2g4s"
+  },
+  {
+   "id": "B3kGn_CgATg",
+   "title": "Addressing Cyberattacks: An Interview with a Key LDP Figure [Nikkei Morning Plus FT]",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=B3kGn_CgATg"
+  },
+  {
+   "id": "jG3tBHbCmQc",
+   "title": "China Extends Visa-Free Travel #China #Visa #Exemption #Extension",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=jG3tBHbCmQc"
+  },
+  {
+   "id": "8MY0LsdoTZ0",
+   "title": "Weather Forecast 12/02/2026",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=8MY0LsdoTZ0"
+  },
+  {
+   "id": "gAnpcU_5Qg0",
+   "title": "20261202 hi ns05",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=gAnpcU_5Qg0"
+  },
+  {
+   "id": "BAddCWgIWyo",
+   "title": "20261202 hi ns04",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=BAddCWgIWyo"
+  },
+  {
+   "id": "41hJxy1Urjk",
+   "title": "20261202 hi ns03",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=41hJxy1Urjk"
+  },
+  {
+   "id": "CtwLnSA0Q7I",
+   "title": "20261202 hi ns02",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=CtwLnSA0Q7I"
+  },
+  {
+   "id": "AejgmA7v__o",
+   "title": "20261202 hi ns01",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=AejgmA7v__o"
+  },
+  {
+   "id": "8_BCIOW6IJ4",
+   "title": "Focus on AI Market Slump: How to Beat Inflation with Bond Investing?【NIKKEI NEWS NEXT】",
+   "age": "20h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=8_BCIOW6IJ4"
+  },
+  {
+   "id": "TZmQejz8ZlM",
+   "title": "Ford to End Production in Germany, Unable to Compete with Chinese Rivals【Morning Satellite】",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=TZmQejz8ZlM"
+  },
+  {
+   "id": "klMgHXtg7E0",
+   "title": "AWS Partners with OpenAI: New Service to Prevent AI Agent \"Runaways\" [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=klMgHXtg7E0"
+  },
+  {
+   "id": "QILY-KMd840",
+   "title": "Eurozone CPI Rises, Expectations for Further Rate Hikes Strengthen [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=QILY-KMd840"
+  },
+  {
+   "id": "nD3S8mXygwM",
+   "title": "US Job Openings Reach 29-Month High, Signaling Labor Market Stability [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=nD3S8mXygwM"
+  },
+  {
+   "id": "msAgUikIBiY",
+   "title": "US Manufacturing Sentiment Dips Slightly, Price Pressures Ease [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=msAgUikIBiY"
+  },
+  {
+   "id": "fgvOb_edh5Q",
+   "title": "【下水道廃止→浄化槽に転換の人口減地域、政府が目安公表へ】 #Shorts",
+   "age": "4 min ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=fgvOb_edh5Q"
+  },
+  {
+   "id": "F0PxcZBICWA",
+   "title": "【台湾危機シミュレーション】日本経済新聞の有識者会議は台湾情勢の節目とされてきた2027年を前に、日本の脆弱性を点検しました。 #Shorts",
+   "age": "【台湾危機シミュレーション】日本経済新聞の有識者会議は台湾情勢の節目とされてきた2027年を前に、日本の脆弱性を点検しました。 #Shorts",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=F0PxcZBICWA"
+  },
+  {
+   "id": "K9-IBjXyEOQ",
+   "title": "【バフェットウオッチャー】追悼バフェット氏、米資本主義の北極星　藤田編集委員が功績振り返り【NIKKEI LIVE】",
+   "age": "11h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=K9-IBjXyEOQ"
+  },
+  {
+   "id": "5XO5R2urYAI",
+   "title": "【メタがAIキーホルダー新発売】自社AI「ミューズ」専用、約4万8000円 #Shorts",
+   "age": "12h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=5XO5R2urYAI"
+  },
+  {
+   "id": "EIl-E49-mqg",
+   "title": "【おひとりさま終活最前線】老人ホームが「終のすみか」に　おひとりさまが施設で迎える最期とは【NIKKEI LIVE】",
+   "age": "【おひとりさま終活最前線】老人ホームが「終のすみか」に　おひとりさまが施設で迎える最期とは【NIKKEI LIVE】",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=EIl-E49-mqg"
+  },
+  {
+   "id": "5ZIcDUfHSQs",
+   "title": "【エヌビディア】フアンCEO「記憶にない」「知らない」連発",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=5ZIcDUfHSQs"
+  },
+  {
+   "id": "eDhVMJScjmQ",
+   "title": "【子どものSNS、一律の年齢制限見送りへ】 #Shorts",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=eDhVMJScjmQ"
+  },
+  {
+   "id": "ydpYPQrchso",
+   "title": "【クールジャパン機構廃止へ】累積損失540億円で期限待たずに廃止検討 #Shorts",
+   "age": "16h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=ydpYPQrchso"
+  },
+  {
+   "id": "LzXVLA1obpU",
+   "title": "【「マンジャロ」出荷一部制限へ】 #Shorts",
+   "age": "18h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=LzXVLA1obpU"
+  },
+  {
+   "id": "RofC3gd0hyU",
+   "title": "【日産メキシコ工場売却へ】 #Shorts",
+   "age": "20h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=RofC3gd0hyU"
+  },
+  {
+   "id": "14Y5Wyk0c3A",
+   "title": "【バフェット氏死去】米国の著名投資家ウォーレン・バフェット氏が米国時間12月1日、死去しました。96歳でした。 #Shorts",
+   "age": "22h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=14Y5Wyk0c3A"
+  },
+  {
+   "id": "LfV_zJmszqs",
+   "title": "What Americans misunderstand about China and AI | Joshua Cooper Ramo",
+   "age": "7h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=LfV_zJmszqs"
+  }
+ ]
+}
