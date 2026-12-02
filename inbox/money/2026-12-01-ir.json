@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-01",
+ "kind": "money",
+ "items": [
+  {
+   "from": "キリンホールディングス",
+   "to": "Jamieson Wellness",
+   "kind": "買収",
+   "amount": "",
+   "date": "2026-11-30",
+   "region": "日本",
+   "note": "キリンホールディングスの適時開示「（開示事項の経過）Jamieson Wellness Inc.の株式取得（完全子会社化）完了について」で確認(TDnet(日本)、2026-11-30。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+   "src": [
+    [
+     "TDnet(日本) キリンホールディングスの開示(2026-11-30)",
+     "https://www.release.tdnet.info/inbs/140120261127587934.pdf"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}

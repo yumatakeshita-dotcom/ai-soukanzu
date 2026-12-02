@@ -1,0 +1,487 @@
+{
+ "date": "2026-11-30",
+ "source": "inbox/gemini/2026-11-30-2.json",
+ "results": [
+  {
+   "item": {
+    "会社名": "SoftBank Group Corp.",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-12-01",
+    "出典URL": "https://group.softbank/news/press/2026/20261123_1",
+    "確かさ": "公式",
+    "備考": "",
+    "人物": "Rene Haas",
+    "役職": "Vice Chairman",
+    "移籍元": "Arm",
+    "移籍先": "SoftBank Group",
+    "src": [
+     [
+      "SoftBank Group Corp. Official Press Release",
+      "https://group.softbank/news/press/2026/20261123_1"
+     ]
+    ],
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/news/press/2026/20261123_1"
+    },
+    "dup": "",
+    "date": [
+     "URLの中の日付(2026-11-23)と8日ずれる"
+    ],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)",
+    "日付: URLの中の日付(2026-11-23)と8日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Group Corp.",
+    "関係": "出資",
+    "相手": "OpenAI",
+    "金額": "$10,000,000,000",
+    "日付": "2026-10-01",
+    "出典URL": "https://group.softbank/news/press/2026/20261002",
+    "確かさ": "報道",
+    "備考": "300億ドルの追加出資の最終分割",
+    "src": [
+     [
+      "電波新聞デジタル / SoftBank Group Corp. Earnings Report",
+      "https://group.softbank/news/press/2026/20261002"
+     ]
+    ],
+    "既存の名前": [
+     "OpenAI"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/news/press/2026/20261002"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)",
+    "出典が公式の種類なので「公式」にした"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Group Corp.",
+    "関係": "出資",
+    "相手": "OpenAI",
+    "金額": "$22,500,000,000",
+    "日付": "2025-12-26",
+    "出典URL": "https://group.softbank/news/press/2025/20251231",
+    "確かさ": "公式",
+    "備考": "2025年3月にコミットした追加出資の一部",
+    "src": [
+     [
+      "SoftBank Group Corp. Official Press Release",
+      "https://group.softbank/news/press/2025/20251231"
+     ]
+    ],
+    "既存の名前": [
+     "OpenAI"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/news/press/2025/20251231"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Corp.",
+    "関係": "提携",
+    "相手": "Sierra",
+    "金額": "",
+    "日付": "2026-07-13",
+    "出典URL": "https://www.softbank.jp/corp/news/press/sbkk/2026/20260714_01/",
+    "確かさ": "公式",
+    "備考": "日本市場におけるAIエージェント搭載カスタマーエクスペリエンス提供の独占パートナーシップ",
+    "src": [
+     [
+      "SoftBank Corp. Official Press Release",
+      "https://www.softbank.jp/corp/news/press/sbkk/2026/20260714_01/"
+     ]
+    ],
+    "既存の名前": [
+     "SoftBank Corp.",
+     "Sierra"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "ソフトバンクとSierra、AIエージェントでカスタマーサポートの顧客体験を変革するサービスの日本展開に向けた戦略的パー",
+     "状態": "ok",
+     "載っていた名前": [
+      "SoftBank Corp.",
+      "Sierra"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.softbank.jp/corp/news/press/sbkk/2026/20260714_01/",
+     "names_on_page": [
+      "SoftBank Corp.",
+      "Sierra"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Group Corp.",
+    "関係": "出資",
+    "相手": "AIデータセンター（フランス）",
+    "金額": "",
+    "日付": "2026-05-31",
+    "出典URL": "https://group.softbank/news/press/2026/20260531_01",
+    "確かさ": "公式",
+    "備考": "フランスに5GW規模のAIデータセンター建設を発表",
+    "src": [
+     [
+      "SoftBank Group Corp. Official Press Release",
+      "https://group.softbank/news/press/2026/20260531_01"
+     ]
+    ],
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/news/press/2026/20260531_01"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Group Corp.",
+    "関係": "買収",
+    "相手": "ABB Ltd's Robotics Business",
+    "金額": "",
+    "日付": "2025-10-08",
+    "出典URL": "https://group.softbank/report/2026/ceo-message",
+    "確かさ": "公式",
+    "備考": "買収は2026年後半に完了予定",
+    "src": [
+     [
+      "SoftBank Group Report 2026",
+      "https://group.softbank/report/2026/ceo-message"
+     ]
+    ],
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/report/2026/ceo-message"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Corp.",
+    "関係": "吸収合併",
+    "相手": "SB Technology Corp.",
+    "金額": "",
+    "日付": "2026-04-01",
+    "出典URL": "https://www.softbank.jp/corp/news/press/sbkk/2025/20251126_01/",
+    "確かさ": "公式",
+    "備考": "完全子会社を吸収合併し経営体制を統合",
+    "src": [
+     [
+      "SoftBank Corp. Official Press Release",
+      "https://www.softbank.jp/corp/news/press/sbkk/2025/20251126_01/"
+     ]
+    ],
+    "既存の名前": [
+     "SoftBank Corp."
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "完全子会社である日本コンピュータビジョン株式会社の吸収合併（簡易合併・略式合併）に関するお知らせ | 企業・IR | ソ",
+     "状態": "ok",
+     "載っていた名前": [
+      "SoftBank Corp."
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.softbank.jp/corp/news/press/sbkk/2025/20251126_01/",
+     "names_on_page": [
+      "SoftBank Corp."
+     ]
+    },
+    "dup": "",
+    "date": [
+     "URLの中の日付(2025-11-26)と126日ずれる",
+     "ページの公開日(2025-11-26)と126日ずれる"
+    ],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "日付: URLの中の日付(2025-11-26)と126日ずれる",
+    "日付: ページの公開日(2025-11-26)と126日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Corp.",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-06-23",
+    "出典URL": "https://group.softbank/news/press/2026/20260623_01",
+    "確かさ": "公式",
+    "備考": "",
+    "人物": "Osamu Akiyama",
+    "役職": "Director, Managing Executive Officer & CFO",
+    "移籍元": "SoftBank Corp. (旧職: Managing Executive Officer & CFO)",
+    "移籍先": "SoftBank Corp.",
+    "src": [
+     [
+      "SoftBank Corp. Official Press Release",
+      "https://group.softbank/news/press/2026/20260623_01"
+     ]
+    ],
+    "既存の名前": [
+     "SoftBank Corp."
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/news/press/2026/20260623_01"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Corp.",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-06-23",
+    "出典URL": "https://group.softbank/news/press/2026/20260623_01",
+    "確かさ": "公式",
+    "備考": "",
+    "人物": "Takeshi Idezawa",
+    "役職": "Director",
+    "移籍元": "LINE Yahoo Japan Corporation (Representative Director, President & CEO)",
+    "移籍先": "SoftBank Corp.",
+    "src": [
+     [
+      "SoftBank Corp. Official Press Release",
+      "https://group.softbank/news/press/2026/20260623_01"
+     ]
+    ],
+    "既存の名前": [
+     "SoftBank Corp."
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "なし",
+     "code": 404,
+     "final": "https://group.softbank/news/press/2026/20260623_01"
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "ページが無い(HTTP 404)"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "SoftBank Corp.",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-04-01",
+    "出典URL": "https://www.softbank.jp/corp/news/press/sbkk/2026/20260129_01/",
+    "確かさ": "公式",
+    "備考": "",
+    "人物": "Jun Shimba",
+    "役職": "Director & Chairman",
+    "移籍元": "SoftBank Corp. (Representative Director & COO)",
+    "移籍先": "SoftBank Corp.",
+    "src": [
+     [
+      "SoftBank Corp. Official Press Release",
+      "https://www.softbank.jp/corp/news/press/sbkk/2026/20260129_01/"
+     ]
+    ],
+    "既存の名前": [
+     "SoftBank Corp."
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "ソフトバンクとエリクソン、AI外部制御によるMassive MIMO基地局のカバレッジ最適化システムを導入～大阪・関西万",
+     "状態": "ok",
+     "載っていた名前": [
+      "SoftBank Corp."
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.softbank.jp/corp/news/press/sbkk/2026/20260129_01/",
+     "names_on_page": [
+      "SoftBank Corp."
+     ]
+    },
+    "dup": "",
+    "date": [
+     "URLの中の日付(2026-01-29)と62日ずれる",
+     "ページの公開日(2026-01-29)と62日ずれる"
+    ],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "日付: URLの中の日付(2026-01-29)と62日ずれる",
+    "日付: ページの公開日(2026-01-29)と62日ずれる"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  }
+ ]
+}

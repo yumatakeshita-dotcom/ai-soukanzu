@@ -1,0 +1,513 @@
+{
+ "date": "2026-11-29",
+ "source": "inbox/gemini/2026-11-29.json",
+ "results": [
+  {
+   "item": {
+    "会社名": "Anthropic",
+    "関係": "上場",
+    "相手": "Nasdaq Global Select Market",
+    "金額": "93.5 billion",
+    "日付": "2026-11-20",
+    "出典URL": "https://www.anthropic.com/news/ipo-close",
+    "確かさ": "公式",
+    "備考": "IPO完了時の調達総額 (公開価格 $83.00)",
+    "src": [
+     [
+      "Anthropic",
+      "https://www.anthropic.com/news/ipo-close"
+     ]
+    ],
+    "既存の名前": [
+     "Anthropic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbDp32XPlEzn3Z9oOH-egWbp72nvFA0Uy52ZtwT-LvUqyx8tn7mdSq9rFX7V0O2OXEj-XSfKVAVpfrHXhOQVh9_BtzrSIfzLiF7sO5zdtpFnszIsmVHe2WHJ3uHJ0-JlSSh3A=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Anthropic announces closing of initial public offering, incl",
+     "状態": "ok",
+     "載っていた名前": [
+      "Anthropic",
+      "Nasdaq Global Select Market"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.anthropic.com/news/ipo-close",
+     "names_on_page": [
+      "Anthropic",
+      "Nasdaq Global Select Market"
+     ]
+    },
+    "dup": "同じ出典URLがすでにある",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "重なり: 同じ出典URLがすでにある"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "Advanced Micro Devices",
+    "関係": "出資",
+    "相手": "Anthropic",
+    "金額": "26.0 billion",
+    "日付": "2026-11-20",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbDp32XPlEzn3Z9oOH-egWbp72nvFA0Uy52ZtwT-LvUqyx8tn7mdSq9rFX7V0O2OXEj-XSfKVAVpfrHXhOQVh9_BtzrSIfzLiF7sO5zdtpFnszdtpFnszIsmVHe2WHJ3uHJ0-JlSSh3A=",
+    "確かさ": "公式",
+    "備考": "Class N普通株の私募",
+    "src": [
+     [
+      "Anthropic",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbDp32XPlEzn3Z9oOH-egWbp72nvFA0Uy52ZtwT-LvUqyx8tn7mdSq9rFX7V0O2OXEj-XSfKVAVpfrHXhOQVh9_BtzrSIfzLiF7sO5zdtpFnszdtpFnszIsmVHe2WHJ3uHJ0-JlSSh3A="
+     ]
+    ],
+    "既存の名前": [
+     "Anthropic"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbDp32XPlEzn3Z9oOH-egWbp72nvFA0Uy52ZtwT-LvUqyx8tn7mdSq9rFX7V0O2OXEj-XSfKVAVpfrHXhOQVh9_BtzrSIfzLiF7sO5zdtpFnszdtpFnszIsmVHe2WHJ3uHJ0-JlSSh3A="
+    },
+    "dup": "「Advanced Micro Devices」と「Anthropic」の組み合わせがすでにある(site/data/finds.js、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "重なり: 「Advanced Micro Devices」と「Anthropic」の組み合わせがすでにある(site/data/finds.js、近い日付あり)",
+    "確かさ「公式」は出典の種類と合わないので「報道」にした"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Broadcom Inc.",
+    "関係": "出資",
+    "相手": "Anthropic",
+    "金額": "26.0 billion",
+    "日付": "2026-11-20",
+    "出典URL": "https://www.anthropic.com/news/ipo-close",
+    "確かさ": "公式",
+    "備考": "Class N普通株の私募 (AMD、Google、Micron、Microsoft、NVIDIA、TSMC Partners, Ltd.との合計額)",
+    "src": [
+     [
+      "Anthropic",
+      "https://www.anthropic.com/news/ipo-close"
+     ]
+    ],
+    "既存の名前": [
+     "Anthropic"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbDp32XPlEzn3Z9oOH-egWbp72nvFA0Uy52ZtwT-LvUqyx8tn7mdSq9rFX7V0O2OXEj-XSfKVAVpfrHXhOQVh9_BtzrSIfzLiF7sO5zdtpFnszIsmVHe2WHJ3uHJ0-JlSSh3A=",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "Anthropic announces closing of initial public offering, incl",
+     "状態": "ok",
+     "載っていた名前": [
+      "Broadcom Inc.",
+      "Anthropic"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.anthropic.com/news/ipo-close",
+     "names_on_page": [
+      "Broadcom Inc.",
+      "Anthropic"
+     ]
+    },
+    "dup": "同じ出典URLがすでにある",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "重なり: 同じ出典URLがすでにある"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "NVIDIA",
+    "関係": "退任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-11",
+    "出典URL": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+    "確かさ": "公式",
+    "備考": "",
+    "人物": "Jensen Huang",
+    "役職": "President, Chief Executive Officer",
+    "移籍元": "NVIDIA",
+    "src": [
+     [
+      "NVIDIA",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+     ]
+    ],
+    "既存の名前": [
+     "NVIDIA"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKXKaX-5xoO80FkKsCWa4-9HmIUXxHyVTTujjrJx9PDXxB1MwmnJRnJbrJbJEjqaFOB1XB-YaQaUbnnyDTeoxcy2Qs_zQSW1AFEIYI6nBsRm-CAyv_kUiZkdp-CnP9m3VUDQgq_OSl-1tX90h5P52hqT7TWRJ9rCLyyccsTQ==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "NVIDIA Announces CEO Transition | NVIDIA Newsroom",
+     "状態": "ok",
+     "載っていた名前": [
+      "NVIDIA"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+     "names_on_page": [
+      "NVIDIA",
+      "Jensen Huang"
+     ]
+    },
+    "dup": "同じ出典URLがすでにある",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "重なり: 同じ出典URLがすでにある"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "NVIDIA",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-11",
+    "出典URL": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+    "確かさ": "公式",
+    "備考": "暫定CEOとして",
+    "人物": "Colette Kress",
+    "役職": "Interim Chief Executive Officer",
+    "移籍先": "NVIDIA",
+    "src": [
+     [
+      "NVIDIA",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+     ]
+    ],
+    "既存の名前": [
+     "NVIDIA"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKXKaX-5xoO80FkKsCWa4-9HmIUXxHyVTTujjrJx9PDXxB1MwmnJRnJbrJbJEjqaFOB1XB-YaQaUbnnyDTeoxcy2Qs_zQSW1AFEIYI6nBsRm-CAyv_kUiZkdp-CnP9m3VUDQgq_OSl-1tX90h5P52hqT7TWRJ9rCLyyccsTQ==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "NVIDIA Announces CEO Transition | NVIDIA Newsroom",
+     "状態": "ok",
+     "載っていた名前": [
+      "NVIDIA"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+     "names_on_page": [
+      "NVIDIA",
+      "Colette Kress"
+     ]
+    },
+    "dup": "同じ出典URLがすでにある",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "重なり: 同じ出典URLがすでにある"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "NVIDIA",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-11",
+    "出典URL": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+    "確かさ": "公式",
+    "備考": "初代Board Chairとして",
+    "人物": "Harvey C. Jones",
+    "役職": "Chair of the Board",
+    "移籍先": "NVIDIA",
+    "src": [
+     [
+      "NVIDIA",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
+     ]
+    ],
+    "既存の名前": [
+     "NVIDIA"
+    ],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKXKaX-5xoO80FkKsCWa4-9HmIUXxHyVTTujjrJx9PDXxB1MwmnJRnJbrJbJEjqaFOB1XB-YaQaUbnnyDTeoxcy2Qs_zQSW1AFEIYI6nBsRm-CAyv_kUiZkdp-CnP9m3VUDQgq_OSl-1tX90h5P52hqT7TWRJ9rCLyyccsTQ==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "NVIDIA Announces CEO Transition | NVIDIA Newsroom",
+     "状態": "ok",
+     "載っていた名前": [
+      "NVIDIA"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+     "names_on_page": [
+      "NVIDIA",
+      "Harvey C. Jones"
+     ]
+    },
+    "dup": "同じ出典URLがすでにある",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "公式"
+    }
+   },
+   "notes": [
+    "重なり: 同じ出典URLがすでにある"
+   ],
+   "verdict": "除外",
+   "confidence": "公式"
+  },
+  {
+   "item": {
+    "会社名": "Creandum",
+    "関係": "新しいファンド",
+    "相手": "Creandum Fund VIII",
+    "金額": "750 million",
+    "日付": "2026-11",
+    "出典URL": "https://www.everythingstartups.com/new-ai-vc-funds",
+    "確かさ": "報道",
+    "備考": "AI分野に特化",
+    "src": [
+     [
+      "EverythingStartups",
+      "https://www.everythingstartups.com/new-ai-vc-funds"
+     ]
+    ],
+    "既存の名前": [],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdezB_rKG_yVzos5tkKP7becpinC3gxQZFELsJIwv_sb7Kmbjd9ZfbmbVb0e4WF0lr7_QxGfEey0Rp_wqlavri__Pt6qWE0M4s25od2Z0K01UIDp73IWobtlq5kHrbsDxxx7y3OUa2pFhOHUlq",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "New AI VC Funds 2026 | Every AI Fund That Just Raised | Ever",
+     "状態": "ok",
+     "載っていた名前": [
+      "Creandum"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.everythingstartups.com/new-ai-vc-funds",
+     "names_on_page": [
+      "Creandum"
+     ]
+    },
+    "dup": "「Creandum」と「Creandum Fund VIII」の組み合わせがすでにある(inbox/vc/2026-11-26.json、近い日付あり)",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "重なり: 「Creandum」と「Creandum Fund VIII」の組み合わせがすでにある(inbox/vc/2026-11-26.json、近い日付あり)"
+   ],
+   "verdict": "除外",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Evertrue Capital",
+    "関係": "新しいファンド",
+    "相手": "Debut Fund",
+    "金額": "17 million",
+    "日付": "2026-11",
+    "出典URL": "https://www.everythingstartups.com/new-ai-vc-funds",
+    "確かさ": "報道",
+    "備考": "AIとフィンテック分野に特化",
+    "src": [
+     [
+      "EverythingStartups",
+      "https://www.everythingstartups.com/new-ai-vc-funds"
+     ]
+    ],
+    "既存の名前": [],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdezB_rKG_yVzos5tkKP7becpinC3gxQZFELsJIwv_sb7Kmbjd9ZfbmbVb0e4WF0lr7_QxGfEey0Rp_wqlavri__Pt6qWE0M4s25od2Z0K01UIDp73IWobtlq5kHrbsDxxx7y3OUa2pFhOHUlq",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "New AI VC Funds 2026 | Every AI Fund That Just Raised | Ever",
+     "状態": "ok",
+     "載っていた名前": [
+      "Evertrue Capital",
+      "Debut Fund"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.everythingstartups.com/new-ai-vc-funds",
+     "names_on_page": [
+      "Evertrue Capital",
+      "Debut Fund"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "欧州連合 (EU)",
+    "関係": "新しいファンド設立提案",
+    "相手": "Sovereign Tech Equity Fund (STEF)",
+    "金額": "50 billion",
+    "日付": "2026-11-25",
+    "出典URL": "https://www.siliconrepublic.com/business/ft-eu-eyes-e50bn-fund-for-high-risk-investments-in-ai-quantum",
+    "確かさ": "報道",
+    "備考": "AIおよび量子企業への高リスク投資を目的とした新ファンド設立の検討報道 (金額はユーロ)",
+    "src": [
+     [
+      "Silicon Republic",
+      "https://www.siliconrepublic.com/business/ft-eu-eyes-e50bn-fund-for-high-risk-investments-in-ai-quantum"
+     ]
+    ],
+    "既存の名前": [],
+    "転送リンク": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbDQrB1vJdZXZBb0ydTXV1f2Cu87iDyOu1Al5FZNwXIwkSEKUxTfuqm5uyJGhKuOQVwMJGdM4NdqQriKEnpnL2tdywf6-WXFMv6N2CcBqdt9YQuOsKLc9BvIGBr403lO9xOzPZrhr2jhR4cvIKJVOnGrdc-BBKwVddLW7U_K3qQjP1tjJY8W86Oq_H-5p6jWkz8ExJS6O6es6yLMD2Zfk60w==",
+    "URL確認": {
+     "検索で見たサイト": false,
+     "詳細": "FT: EU eyes €50bn fund for high-risk investments in AI, quan",
+     "状態": "ok",
+     "載っていた名前": [
+      "Sovereign Tech Equity Fund"
+     ]
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "ok",
+     "code": 200,
+     "final": "https://www.siliconrepublic.com/business/ft-eu-eyes-e50bn-fund-for-high-risk-investments-in-ai-quantum",
+     "names_on_page": [
+      "Sovereign Tech Equity Fund"
+     ]
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [],
+   "verdict": "合格",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "UK Government's Sovereign AI Fund",
+    "関係": "出資",
+    "相手": "Agon",
+    "金額": "70 million",
+    "日付": "2026-11-23",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE57zrquZmN0yw-tM4qvIQtAx3jXwYOJE6tXk-ubAOJ_dIiWrpXkOZ3kRNJXup3HgzFpZ6BqlMWxR7pNSDUVH7txDbmpUKuMLTRLdsovF1lWHjBNuJGyq-mepQkKQEgNa1LdNNZjA89nmMK8hE3_mQLAXa-1Lvn_mjtvSJK8LJAqk7Paz1TYc3Mv3cxpyPCVUSeO9_rD7YJOfNAqfKwKj2glaHPMGbv6UHIg-56dfkXyqWMSi9w9LccQNZbtSWLem-ZZKHOfzD7lOUaZA==",
+    "確かさ": "公式",
+    "備考": "National Security Strategic Investment Fundと共にSeries Aラウンドに参加",
+    "src": [
+     [
+      "GOV.UK",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE57zrquZmN0yw-tM4qvIQtAx3jXwYOJE6tXk-ubAOJ_dIiWrpXkOZ3kRNJXup3HgzFpZ6BqlMWxR7pNSDUVH7txDbmpUKuMLTRLdsovF1lWHjBNuJGyq-mepQkKQEgNa1LdNNZjA89nmMK8hE3_mQLAXa-1Lvn_mjtvSJK8LJAqk7Paz1TYc3Mv3cxpyPCVUSeO9_rD7YJOfNAqfKwKj2glaHPMGbv6UHIg-56dfkXyqWMSi9w9LccQNZbtSWLem-ZZKHOfzD7lOUaZA=="
+     ]
+    ],
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE57zrquZmN0yw-tM4qvIQtAx3jXwYOJE6tXk-ubAOJ_dIiWrpXkOZ3kRNJXup3HgzFpZ6BqlMWxR7pNSDUVH7txDbmpUKuMLTRLdsovF1lWHjBNuJGyq-mepQkKQEgNa1LdNNZjA89nmMK8hE3_mQLAXa-1Lvn_mjtvSJK8LJAqk7Paz1TYc3Mv3cxpyPCVUSeO9_rD7YJOfNAqfKwKj2glaHPMGbv6UHIg-56dfkXyqWMSi9w9LccQNZbtSWLem-ZZKHOfzD7lOUaZA=="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "公式",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる",
+    "確かさ「公式」は出典の種類と合わないので「報道」にした"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  }
+ ]
+}
