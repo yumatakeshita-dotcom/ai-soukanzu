@@ -57,6 +57,8 @@
 
 - 2026-12-03: 12/4 Brookfield回のnote本文(posts/drafts/2026-12-04_note-brookfield.md、約3,600字)を作成。材料カード40枚を出典と1枚ずつ照合し(posts/research/2026-12-04_brookfield-ai-partners/card_check.md)、訂正カードF041〜F044を足した。Bloom枠250億ドルは公式(2026-06-30)で確認済み。verify 0件
 
+- 2026-12-03: Brookfield Asset Managementの図(us_BAM)に提携先7社(Nvidia・KIA・Bloom・NAVER・Qai・Figure AI・Google)とラシッド氏を、公式発表の出典つきで追加(site/index.html。DSキー bk_*)。KIAの公式発表は未発見(Brookfield側の記述と注記)。npm run check OK
+
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)
