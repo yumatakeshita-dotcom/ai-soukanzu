@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-04",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "",
+   "fund": "T. Rowe Price Private Opportunities Fund LP",
+   "gp": "T. Rowe Price",
+   "size": "約8.8億ドル(最終締め切り時の出資約束額。報道ベースでなく会社発表の数字)",
+   "startup": "Anthropic・Databricks・Revolut・K2 Space(投資額の大きい順の主な保有先、2026-09-30時点)",
+   "date": "2026-12-03",
+   "note": "T・ロウ・プライスが初の後期向け非公開企業ファンドを約8.8億ドルで締め切り。LPは年金・大学基金など(個別名は非公表)",
+   "src": [
+    [
+     "Securities.io(2026-12-03)",
+     "https://www.securities.io/t-rowe-price-closes-first-late-stage-fund-with-about-880-million/"
+    ],
+    [
+     "EconoTimes(2026-12-03)",
+     "https://econotimes.com/T-Rowe-Price-Closes-First-Late-Stage-Private-Fund-at-Approximately-880-Million-1782981"
+    ],
+    [
+     "T. Rowe Price 公式発表(2026-12-03、本文は未確認・検索結果に表示)",
+     "https://investors.troweprice.com/news-releases/news-release-details/t-rowe-price-closes-late-stage-venture-and-growth-fund"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "lp": "European Investment Fund(EquiFund II を通じたアンカー出資)・ファミリーオフィス・Sand Hillなどのエンジェル集団・個人投資家",
+   "fund": "Untethered Ventures 第1号ファンド",
+   "gp": "Untethered Ventures",
+   "size": "4,000万ユーロ(会社発表)",
+   "startup": "",
+   "date": "2026-12-03",
+   "note": "アテネとサンフランシスコのVCが、AIとヘルスケア向けの第1号ファンドを締め切り。欧州投資基金がアンカー",
+   "src": [
+    [
+     "Untethered Ventures プレスリリース PR Newswire(2026-12-03)",
+     "https://www.prnewswire.com/news-releases/untethered-ventures-launches-a-40-million-fund-to-back-tech-companies-forging-the-future-of-human-health-302957017.html"
+    ],
+    [
+     "AI Brief(2026-12-03)",
+     "https://dailyaibrief.com/news/untethered-ventures-40-million-fund-ai-healthcare-GHsTz4V7"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "lp": "",
+   "fund": "Mudita Venture Partners Fund II",
+   "gp": "Mudita Venture Partners",
+   "size": "1.2億ドル(最終締め切り、会社発表。初号の3倍)",
+   "startup": "Implentio・Koda Health・Cableteque(16社のうち)",
+   "date": "2026-12-03",
+   "note": "デトロイトのVCがAI初期企業向け第2号を締め切り。LPの名前は発表に無い",
+   "src": [
+    [
+     "Mudita 発表 ACCESS Newswire(2026-12-03)",
+     "https://www.financialcontent.com/article/accwirecq-2026-12-3-mudita-venture-partners-closes-120-million-fund-ii-tripling-its-debut-fund-to-back-ai-first-startups"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "v4b(金の追加回)。今週の火曜分(12-01)と重複しない新着3件。記事本文は Mudita・Untethered(PR Newswire)・Securities.io・EconoTimes で確認。T. Rowe Priceの公式ページと Stocktitan は本文を開けず(公式サイトは本文未確認)。Xは対象アカウントを今回は使わず、Xの投稿の確認は0件。さかのぼりは火曜の回だけが進めるため今回は実施せず。日本のVC・LPの新着は検索で見つからなかった(丹青社のLP出資は約259日前の発表のため対象外)。"
+}
