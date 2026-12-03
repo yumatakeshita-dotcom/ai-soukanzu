@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-04",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "quote",
+   "p": "マーク・ザッカーバーグ",
+   "en": "Mark Zuckerberg",
+   "t": "壁に「完璧より、終わらせるほうがいい」と描いてある",
+   "note": "Facebookの上場書類(S-1、2012年)にある創業者の手紙。『Done is better than perfect』という言葉を社内の壁に描いて、いつも出し続けることを思い出すようにしている、と書いている。",
+   "q": "We have the words “Done is better than perfect” painted on our walls to remind ourselves to always keep shipping.",
+   "y": "2012",
+   "cf": "f",
+   "chk": "o",
+   "asof": "2026/12/04",
+   "src": [
+    [
+     "Facebook S-1(SEC、2012/2、創業者の手紙)",
+     "https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm"
+    ]
+   ],
+   "link": "meta"
+  },
+  {
+   "cat": "quote",
+   "p": "マーク・ザッカーバーグ",
+   "en": "Mark Zuckerberg",
+   "t": "「ハッカーは、物事はいつでもよくできる、完成することはないと考える」",
+   "note": "同じ上場書類の「ハッカー・ウェイ」の節。小さく出して学ぶことを繰り返して、長い目でいちばんよいサービスを作る考え方だと説明している。",
+   "q": "Hackers believe that something can always be better, and that nothing is ever complete.",
+   "y": "2012",
+   "cf": "f",
+   "chk": "o",
+   "asof": "2026/12/04",
+   "src": [
+    [
+     "Facebook S-1(SEC、2012/2、創業者の手紙)",
+     "https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm"
+    ]
+   ],
+   "link": "meta"
+  },
+  {
+   "cat": "quote",
+   "p": "ラリー・ペイジ/セルゲイ・ブリン(Google)",
+   "en": "Larry Page / Sergey Brin",
+   "t": "「Googleは普通の会社ではない。普通の会社になるつもりもない」",
+   "note": "上場書類(S-1/A、2004年)の創業者の手紙『株主のための取扱説明書』の書き出し。非上場のころから、ほかの会社とは違う運営をしてきた、と続く。",
+   "q": "Google is not a conventional company. We do not intend to become one.",
+   "y": "2004",
+   "cf": "f",
+   "chk": "o",
+   "asof": "2026/12/04",
+   "src": [
+    [
+     "Google S-1/A(SEC、2004/8)",
+     "https://www.sec.gov/Archives/edgar/data/1288776/000119312504142742/ds1a.htm"
+    ]
+   ],
+   "link": "google"
+  }
+ ],
+ "notes": "今日の欄=quote(失敗談・名言)。Geminiは枠切れ(429)で使わず、既存の取り込み済みSEC書類(FacebookのS-1、GoogleのS-1/A)を開いて原文を確認(chk=o、3件とも一字一句一致)。外したもの: Amazon 1997年の手紙(SECのURLが開けず確認できず)。重なり確認済み(Zuckerbergの『Move fast』『危険を冒さなければ』、Googleの『Don't be evil』は既出なので避けた)。"
+}
