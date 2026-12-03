@@ -20,13 +20,37 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/02 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/03 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新機能</span><span>2026-12-02</span><span class="cf cf-公式">公式</span></div>
+<h2>ChatGPTの「dots」(先回りで動く個人アシスタント)がPlusにも世界展開</h2><p class="en">Bringing dots to more people in ChatGPT</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAI公式より:「dotsをChatGPT Plusで世界展開し、欧州経済領域(EEA)・英国・スイスにも各プランで広げます。」「dotsは、継続的な役割を引き受けられる、非常に有能で先回りする個人アシスタントです。あなたにとって大事なことを学び、あなたのやり方で物事を進め、頼まれる前に手助けの方法を見つけます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>dotsは、ChatGPTの中で、ふだんの用事や仕事を継続的に見守って動くアシスタントです。公式の例は、請求額の値上がりに気づいて安いプランを探す、買った物が値下がりしたら返金・価格調整を調べて(承認を得てから)申請する、条件に合う物件を探し続ける、約束した返信が滞っていないか追って下書きを作る、など。今回、Plus・Pro・Business Standard・Business Premiumで世界的に使えるようになり、Enterpriseは既定でオンです。メール送信など実行前は本人の承認を待つ作りで、新しい「dotsプライバシーセンター」も出ました。プランの利用枠は「一時的に拡大」とあり、dotsがCodexやChatGPT Workで始めた作業は通常どおり利用枠に数えられます。Enterpriseは2027/1/13まで追加料金なしで試せ、1/14から課金が始まります。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>ChatGPT(Plus・Pro・Business)で「dot」を始める。公式ページの「Meet your dot」から開く</li><li>公式の例の文(「請求の値上がりを見張って」「毎週平日朝に今日の要点を教えて」など)をそのまま頼んでみる</li><li>プライバシーセンターで、dotsが見られるものや使えることを確かめる</li></ol><p class="note">始め方の細かい画面操作や、Plusの利用枠の具体的な量は公式ページに書かれておらず、未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" rel="noopener" target="_blank">OpenAI公式(2026/12/2)</a></div>
+</article>
+<article class="card" data-co="Perplexity">
+<div class="meta"><span class="co">Perplexity</span><span class="kind">新機能</span><span>2026-12-02</span><span class="cf cf-公式">公式</span></div>
+<h2>Perplexity Agent APIに「Code Mode」。道具の呼び出しを1本のスクリプトにまとめて並列で実行</h2><p class="en">Introducing Code Mode in the Agent API</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Perplexity公式ブログより:「Code Mode(programmatic_tool_calling)をAgent APIに導入します。モデルが道具を直接呼ぶスクリプトを書き、呼び出しを並列で走らせ、大事な結果だけを残します。」「更新したhigh・xhigh・ultraの各努力レベルに入っており、カスタムのリクエストでも直接使えます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>これまでは検索や取得のたびにモデルへ往復していましたが、Code Modeでは、モデルが短いスクリプト(JavaScript)を書いて複数の道具を一度に呼び、必要な結果だけを返します。公式の測定(自社の調査ベンチマークWANDR、自社測定)では、xhighで78.7%(1件5.57ドル)から80.5%(3.85ドル)に、ultraで88.5%(12.12ドル)から89.4%(10.30ドル)に。highでは、Code Modeで47.7%・1件0.38ドル(+2.9pt)と書かれています。スクリプトは10秒たつと途中の出力を返し、裏で動き続けます(exec_waitで結果を受け取る)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Agent APIのカスタムリクエストで、道具に allowed_callers: [&quot;programmatic&quot;] を付ける(公式の説明)</li><li>high・xhigh・ultraの努力レベルでは、すでにCode Modeが入っている</li></ol><p class="note">APIの完全な書き方・料金は元記事とドキュメントを見てください。ここでは未確認です。数字はすべてPerplexity自身の測定です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api" rel="noopener" target="_blank">Perplexity公式ブログ(2026/12/2)</a></div>
+</article>
+<article class="card" data-co="Z.ai / Mistral">
+<div class="meta"><span class="co">Z.ai / Mistral</span><span class="kind">新モデル</span><span>2026-12-02</span><span class="cf cf-公式">公式</span></div>
+<h2>Z.aiの新モデル「GLM-5.4」が、発表日からMistral Cloudで使える</h2><p class="en">GLM-5.4 is now available on Mistral Cloud, on day zero</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Mistral公式ブログより:「本日、Z.aiの新しいフラッグシップのコーディング・エージェント向けモデルGLM-5.4が、初日からMistral Cloudに加わります。」「GLM-5.4は、パラメータを増やさずに推論の深さを足すZ.aiのLoop Transformer構造で作られた最初のモデルです。画像入力にも対応し、UIのスクリーンショットや構成図から作業できます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>GLM-5.4は、コード作成とエージェント(自分で道具を使って進めるAI)向けのモデルで、最大100万トークンの入力と最大12.8万トークンの出力、思考モード・関数呼び出し・構造化出力・キャッシュに対応します。Mistralによると、GLM-5-baseの28層を2回くり返して使う構造です。Mistral Cloudでのモデル名は zai-glm-5-4、EUの地域エンドポイントで、価格は100万トークンあたり入力1.4ドル・キャッシュ入力0.14ドル・出力4.4ドル(GLM-5.3と同じ価格)。性能の数字はMistralの記事には書かれていません。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Mistral Cloudで、モデル名に zai-glm-5-4 を指定してAPIを呼ぶ(GLM-5.3を使っている人は同じAPIのまま)</li><li>オンデマンド・契約利用・専用容量から選べる(Mistral公式)</li></ol><p class="note">Z.ai自身の発表ページは、クラウドから中身が読めず未確認です(今回はMistral側の記事で確認)。性能比較は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://mistral.ai/news/glm-5-4/" rel="noopener" target="_blank">Mistral公式ブログ(2026/12/2)</a></div>
+</article>
 <article class="card" data-co="OpenAI">
 <div class="meta"><span class="co">OpenAI</span><span class="kind">新機能</span><span>2026-12-01</span><span class="cf cf-公式">公式</span></div>
 <h2>OpenAIとAWSが提携を拡大(サイバー向けモデルをAmazon Bedrockで提供)</h2><p class="en">OpenAI and AWS expand partnership at re:Invent</p>
