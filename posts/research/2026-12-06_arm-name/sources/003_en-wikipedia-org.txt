@@ -1,0 +1,2083 @@
+https://en.wikipedia.org/wiki/ARM_architecture_family
+
+ARM architecture family - Wikipedia 
+ Jump to content 
+ Search 
+ Search 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ ARM architecture family 
+ 43 languages 
+ العربية 
+ Беларуская (тарашкевіца) 
+ Català 
+ Čeština 
+ Dansk 
+ Deutsch 
+ Ελληνικά 
+ Español 
+ Eesti 
+ Euskara 
+ فارسی 
+ Suomi 
+ Français 
+ עברית 
+ हिन्दी 
+ Magyar 
+ Bahasa Indonesia 
+ Italiano 
+ 日本語 
+ ಕನ್ನಡ 
+ 한국어 
+ Latviešu 
+ മലയാളം 
+ Nederlands 
+ Norsk bokmål 
+ Polski 
+ Português 
+ Runa Simi 
+ Română 
+ Русский 
+ Srpskohrvatski / српскохрватски 
+ Simple English 
+ Slovenčina 
+ Slovenščina 
+ Shqip 
+ Српски / srpski 
+ Svenska 
+ Türkçe 
+ Українська 
+ Tiếng Việt 
+ 吴语 
+ 粵語 
+ 中文 
+ Edit links 
+ From Wikipedia, the free encyclopedia 
+ Family of RISC-based computer architectures 
+ "ARM architecture" redirects here. For the Australian architectural firm, see ARM Architecture (company) . 
+ \n","href":"./Template:Infobox_CPU_architecture"},"params":{"name":{"wt":"ARM"},"image":{"wt":"Arm logo 2025.svg"},"designer":{"wt":"{{plainlist|\n* [[Sophie Wilson]]\n* [[Steve Furber]]\n* [[Acorn Computers]]/[[Arm Holdings]]}}"},"bits":{"wt":"[[32-bit computing|32-bit]], [[64-bit computing|64-bit]]"},"introduced":{"wt":"{{Start date and age|1985|df=yes}}"},"design":{"wt":"[[Reduced instruction set computer|RISC]]"},"type":{"wt":"[[Load–store architecture|Load–store]]"},"branching":{"wt":"[[Status register|Condition code]], compare and branch"},"open":{"wt":"No; proprietary"}},"i":0}}]}'> ARM 
+ Designer 
+ Sophie Wilson 
+ Steve Furber 
+ Acorn Computers / Arm Holdings 
+ Bits 32-bit , 64-bit 
+ Introduced 1985 ; 41 years ago ( 1985 ) 
+ Design RISC 
+ Type Load–store 
+ Branching Condition code , compare and branch 
+ Open No; proprietary 
+ \n","href":"./Template:Infobox_CPU_architecture"},"params":{"image":{"wt":"AArch64 logo.svg"},"name":{"wt":"ARM ''AArch64'' (64/32-bit)"},"introduced":{"wt":"{{start date and age|2011|df=yes}}"},"version":{"wt":"ARMv8-R, ARMv8-A, ARMv8.1-A, ARMv8.2-A, ARMv8.3-A, ARMv8.4-A, ARMv8.5-A, ARMv8.6-A, ARMv8.7-A, ARMv8.8-A, ARMv8.9-A, ARMv9.0-A, ARMv9.1-A, ARMv9.2-A, ARMv9.3-A, ARMv9.4-A, ARMv9.5-A, ARMv9.6-A, ARMv9.7-A <!--note ARMv8-M does not really fit here or anywhere as only 32-bit.-->"},"encoding":{"wt":"[[AArch64]]/A64 and [[#AArch32|AArch32]]/A32 use 32-bit instructions, AArch32/T32 (Thumb-2) uses mixed 16- and 32-bit instructions<ref name=\"v8arch\"/>"},"endianness":{"wt":"[[Endianness#Bi-endianness|Bi]] (little as default)"},"extensions":{"wt":"<!--Complementary: --> [[Scalable Vector Extension|SVE]], SVE2, [[Scalable Matrix Extension|SME]], SME2, AES, SM3, SM4, SHA, CRC32, RNDR, TME, Virtualization, SMMU; All mandatory: [[#Thumb-2|Thumb-2]], [[#Advanced SIMD (Neon)|Neon]], VFPv4-D16, VFPv4; obsolete: [[#Thumb|Thumb]] and [[Jazelle]]"},"gpr":{"wt":"31 × 64-bit integer registers<ref name=\"v8arch\"/>"},"fpr":{"wt":"32 × [[128-bit computing|128-bit]] registers<ref name=\"v8arch\"/> for scalar 32- and 64-bit [[IEEE 754|FP]] or [[single instruction, multiple data|SIMD]] FP or integer; or cryptography"}},"i":0}}]}'> ARM AArch64 (64/32-bit) 
+ Introduced 2011 ; 15 years ago ( 2011 ) 
+ Version ARMv8-R, ARMv8-A, ARMv8.1-A, ARMv8.2-A, ARMv8.3-A, ARMv8.4-A, ARMv8.5-A, ARMv8.6-A, ARMv8.7-A, ARMv8.8-A, ARMv8.9-A, ARMv9.0-A, ARMv9.1-A, ARMv9.2-A, ARMv9.3-A, ARMv9.4-A, ARMv9.5-A, ARMv9.6-A, ARMv9.7-A 
+ Encoding AArch64 /A64 and AArch32 /A32 use 32-bit instructions, AArch32/T32 (Thumb-2) uses mixed 16- and 32-bit instructions [ 1 ] 
+ Endianness Bi (little as default) 
+ Extensions SVE , SVE2, SME , SME2, AES, SM3, SM4, SHA, CRC32, RNDR, TME, Virtualization, SMMU; All mandatory: Thumb-2 , Neon , VFPv4-D16, VFPv4; obsolete: Thumb and Jazelle 
+ Registers 
+ General-purpose 31 × 64-bit integer registers [ 1 ] 
+ Floating-point 32 × 128-bit registers [ 1 ] for scalar 32- and 64-bit FP or SIMD FP or integer; or cryptography 
+ \n","href":"./Template:Infobox_CPU_architecture"},"params":{"name":{"wt":"ARM ''AArch32'' (32-bit)"},"introduced":{"wt":"<!-- please investigate the years each of these architectures were announced -->"},"version":{"wt":"ARMv9-R, ARMv9-M, ARMv8-R, ARMv8-M, ARMv7-A, ARMv7-R, ARMv7E-M, ARMv7-M"},"encoding":{"wt":"32-bit, except Thumb-2 extensions use mixed 16- and 32-bit instructions."},"endianness":{"wt":"[[Bi-endian|Bi]] (little as default)"},"extensions":{"wt":"[[#Thumb|Thumb]], [[#Thumb-2|Thumb-2]], SVE, SVE2, SME, SME2, [[#Advanced SIMD (Neon)|Neon]], [[Jazelle]], AES, SM3, SM4, SHA, CRC32, RNDR, DSP, Saturated, FPv4-SP, FPv5, Helium; obsolete since ARMv8: [[#Thumb|Thumb]] and [[Jazelle]]"},"gpr":{"wt":"15 × 32-bit integer registers, including R14 (link register), but not R15 (PC)"},"fpr":{"wt":"Up to 32 × 64-bit registers,<ref>{{cite web |url=https://github.com/ARM-software/abi-aa/blob/2a70c42d62e9c3eb5887fa50b71257f20daca6f9/aapcs32/aapcs32.rst#6121vfp-register-usage-conventions |title=6.1.2.1 VFP register usage conventions |work=Procedure Call Standard for the ARM Architecture |publisher=[[Arm Holdings]] |date=6 October 2023 |access-date=22 August 2024}}</ref> SIMD/floating-point (optional)"}},"i":0}}]}'> ARM AArch32 (32-bit) Version ARMv9-R, ARMv9-M, ARMv8-R, ARMv8-M, ARMv7-A, ARMv7-R, ARMv7E-M, ARMv7-M 
+ Encoding 32-bit, except Thumb-2 extensions use mixed 16- and 32-bit instructions. 
+ Endianness Bi (little as default) 
+ Extensions Thumb , Thumb-2 , SVE, SVE2, SME, SME2, Neon , Jazelle , AES, SM3, SM4, SHA, CRC32, RNDR, DSP, Saturated, FPv4-SP, FPv5, Helium; obsolete since ARMv8: Thumb and Jazelle 
+ Registers 
+ General-purpose 15 × 32-bit integer registers, including R14 (link register), but not R15 (PC) 
+ Floating-point Up to 32 × 64-bit registers, [ 2 ] SIMD/floating-point (optional) 
+ \n","href":"./Template:Infobox_CPU_architecture"},"params":{"name":{"wt":"ARM 32-bit (legacy)"},"introduced":{"wt":"<!-- please investigate the years each of these architectures were announced -->"},"version":{"wt":"ARMv6, ARMv5, ARMv4T, ARMv3, ARMv2"},"encoding":{"wt":"32-bit, except Thumb extension uses mixed 16- and 32-bit instructions."},"endianness":{"wt":"[[Bi-endian|Bi]] (little as default) in ARMv3 and above"},"extensions":{"wt":"[[ARM Thumb|Thumb]], [[Jazelle]] <!-- please investigate and clarify -->"},"gpr":{"wt":"15 × 32-bit integer registers, including R14 (link register), but not R15 (PC, 26-bit addressing in older)"},"fpr":{"wt":"None"}},"i":0}}]}'> ARM 32-bit (legacy) Version ARMv6, ARMv5, ARMv4T, ARMv3, ARMv2 
+ Encoding 32-bit, except Thumb extension uses mixed 16- and 32-bit instructions. 
+ Endianness Bi (little as default) in ARMv3 and above 
+ Extensions Thumb , Jazelle 
+ Registers 
+ General-purpose 15 × 32-bit integer registers, including R14 (link register), but not R15 (PC, 26-bit addressing in older) 
+ Floating-point None 
+ ARM (stylised in lowercase as arm ) [ a ] is a family of RISC instruction set architectures for computer processors . Arm Holdings develops the instruction set architecture and licenses it to other companies, who build the physical devices that use the instruction set. It also designs and licenses cores that implement these instruction set architectures.
+ Due to their low costs, low power consumption, and low heat generation, ARM processors are useful for light, portable, battery-powered devices, including smartphones , laptops , and tablet computers , as well as embedded systems . [ 3 ] [ 4 ] [ 5 ] [ 6 ] However, ARM processors are also used for desktops and servers , including Fugaku , the world's fastest supercomputer from 2020 [ 7 ] to 2022. With over 230 billion ARM chips produced, [ 8 ] [ 9 ] since at least 2003, and with its dominance increasing every year [ update ] , ARM is the most widely used family of instruction set architectures. [ 10 ] [ 4 ] [ 11 ] [ 12 ] [ 13 ] 
+ There have been several generations of the ARM design. The original ARM1 used a 32-bit internal structure but had a 26-bit address space that limited it to 64 MB of main memory . This limitation was removed in the ARMv3 series, which has a 32-bit address space, and several additional generations up to ARMv7 remained 32-bit. Released in 2011, the ARMv8-A architecture added support for a 64-bit address space and 64-bit arithmetic with its new 32-bit fixed-length instruction set. [ 14 ] Arm Holdings has also released a series of additional instruction sets for different roles: the "Thumb" extensions add both 32- and 16-bit instructions for improved code density , while Jazelle added instructions for directly handling Java bytecode . More recent changes include the addition of simultaneous multithreading (SMT) for improved performance or fault tolerance . [ 15 ] 
+ History
+ [ edit ] 
+ BBC Micro
+ [ edit ] 
+ Main article: BBC Micro 
+ Acorn Computers ' first widely successful design was the BBC Micro , introduced in December 1981. This was a relatively conventional machine based on the MOS Technology 6502 CPU but ran at roughly double the performance of competing designs like the Apple II due to its use of faster dynamic random-access memory (DRAM). Typical DRAM of the era ran at about 2 MHz; Acorn arranged a deal with Hitachi for a supply of faster 4 MHz parts. [ 16 ] 
+ Machines of the era generally shared memory between the processor and the framebuffer , which allowed the processor to quickly update the contents of the screen without having to perform separate input/output (I/O). As the timing of the video display is exacting, the video hardware had to have priority access to that memory. Due to a quirk of the 6502's design, the CPU left the memory untouched for half of the time. Thus by running the CPU at 1 MHz, the video system could read data during those down times, taking up the total 2 MHz bandwidth of the RAM. In the BBC Micro, the use of 4 MHz RAM allowed the same technique to be used, but running at twice the speed. This allowed it to outperform any similar machine on the market. [ 17 ] 
+ Acorn Business Computer
+ [ edit ] 
+ Main article: Acorn Business Computer 
+ 1981 was also the year that the IBM Personal Computer was introduced. Using the recently introduced Intel 8088 , a 16-bit CPU compared to the 6502's 8-bit design, it offered higher overall performance. Its introduction changed the desktop computer market radically: what had been largely a hobby and gaming market emerging over the prior five years began to change to a must-have business tool where the earlier 8-bit designs simply could not compete. Even newer 32-bit designs were also coming to market, such as the Motorola 68000 [ 18 ] and National Semiconductor NS32016 . [ 19 ] 
+ Acorn began considering how to compete in this market and produced a new paper design named the Acorn Business Computer . They set themselves the goal of producing a machine with ten times the performance of the BBC Micro, but at the same price. [ 20 ] This would outperform and underprice the PC. At the same time, the recent introduction of the Apple Lisa brought the graphical user interface (GUI) concept to a wider audience and suggested the future belonged to machines with a GUI. [ 21 ] The Lisa, however, cost $9,995, as it was packed with support chips, large amounts of memory, and a hard disk drive , all very expensive then. [ 22 ] 
+ The engineers then began studying all of the CPU designs available. Their conclusion about the existing 16-bit designs was that they were a lot more expensive and were still "a bit crap", [ 23 ] offering only slightly higher performance than their BBC Micro design. They also almost always demanded a large number of support chips to operate even at that level, which drove up the cost of the computer as a whole. These systems would simply not hit the design goal. [ 23 ] They also considered the new 32-bit designs, but these cost even more and had the same issues with support chips. [ 24 ] According to Sophie Wilson , all the processors tested at that time performed about the same, with about a 4 Mbit/s bandwidth. [ 25 ] [ b ] 
+ Two key events led Acorn down the path to ARM. One was the publication of a series of reports from the University of California, Berkeley , which suggested that a simple chip design could nevertheless have extremely high performance, much higher than the latest 32-bit designs on the market. [ 26 ] The second was a visit by Steve Furber and Sophie Wilson to the Western Design Center , a company run by Bill Mensch and his sister Kathryn, [ 27 ] which had become the logical successor to the MOS team and was offering new versions like the WDC 65C02 . The Acorn team saw high school students producing chip layouts on Apple II machines, which suggested that anyone could do it. [ 28 ] [ 29 ] In contrast, a visit to another design firm working on modern 32-bit CPU revealed a team with over a dozen members who were already on revision H of their design and yet it still contained bugs. [ c ] This cemented their late 1983 decision to begin their own CPU design, the Acorn RISC Machine. [ 30 ] 
+ Design concepts
+ [ edit ] 
+ The original Berkeley RISC designs were in some sense teaching systems, not designed specifically for outright performance. To the RISC's basic register-heavy and load/store concepts, ARM added a number of the well-received design notes of the 6502. Primary among them was the ability to quickly service interrupts , which allowed the machines to offer reasonable input/output performance with no added external hardware. To offer interrupts with similar performance to the 6502, the ARM design limited its physical address space to 64 MB of total addressable space, requiring 26 bits of address. As instructions were 4 bytes (32 bits) long, and required to be aligned on 4-byte boundaries, the lower 2 bits of an instruction address were always zero. This meant the program counter (PC) only needed to be 24 bits, allowing it to be stored along with the eight bit processor flags in a single 32-bit register. That meant that upon receiving an interrupt, partial machine state could be saved in a single operation, whereas had the PC been a full 32-bit value, it would require separate operations to store the PC and the status flags. This decision halved the interrupt overhead. [ 31 ] 
+ Another change, and among the most important in terms of practical real-world performance, was the modification of the instruction set to take advantage of page mode DRAM . Recently introduced, page mode allowed subsequent accesses of memory to run twice as fast if they were roughly in the same location, or "page", in the DRAM chip. Berkeley's design did not consider page mode and treated all memory equally. The ARM design added special vector-like memory access instructions, the "S-cycles", that could be used to fill or save multiple registers in a single page using page mode. This doubled memory performance when they could be used, and was especially important for graphics performance. [ 32 ] 
+ The Berkeley RISC designs used register windows to reduce the number of register saves and restores performed in procedure calls ; the ARM design did not adopt this.
+ Wilson developed the instruction set, writing a simulation of the processor in BBC BASIC that ran on a BBC Micro with a second 6502 processor . [ 33 ] [ 34 ] This convinced Acorn engineers they were on the right track. Wilson approached Acorn's CEO, Hermann Hauser , and requested more resources. Hauser gave his approval and assembled a small team to design the actual processor based on Wilson's instruction set architecture. [ 35 ] The official Acorn RISC Machine (ARM) project started in October 1983.
+ ARM1
+ [ edit ] 
+ ARM1 2nd processor for the BBC Micro 
+ Acorn chose VLSI Technology as the "silicon partner", as they were a source of ROMs and custom chips for Acorn. Acorn provided the design and VLSI provided the layout and production. The first samples of ARM silicon worked properly when first received and tested on 26 April 1985. [ 3 ] Known as ARM1, these versions ran at 6 MHz. [ 36 ] 
+ The first ARM application was as a second processor for the BBC Micro, where it helped in developing simulation software to finish development of the support chips (VIDC, IOC, MEMC), and sped up the CAD software used in ARM2 development. Wilson subsequently rewrote BBC BASIC in ARM assembly language . The in-depth knowledge gained from designing the instruction set enabled the code to be very dense, making ARM BBC BASIC an extremely good test for any ARM emulator.
+ ARM Evaluations Systems featuring ARM1 CPUs and supplied as second processors for BBC Micro and Master machines, were made available from July 1986 [ 37 ] under the Acorn OEM Products brand to developers and researchers. [ 38 ] 
+ The A500 Second Processor, an additional ARM1 based BBC Micro and Master second processor, featured the ARM support chipset (VIDC, IOC, MEMC), was capable of producing video output [ 39 ] and operating near independently of the host BBC Micro.
+ ARM2
+ [ edit ] 
+ The result of the simulations on the ARM1 boards led to the late 1986 introduction of the ARM2 design running at 8 MHz, and the early 1987 speed-bumped version at 10 to 12 MHz. [ d ] A significant change in the underlying architecture was the addition of a Booth multiplier , whereas formerly multiplication had to be carried out in software. [ 41 ] Further, a new Fast Interrupt Request (FIQ) mode allowed registers 8 to 14 to be replaced as part of the interrupt itself. This meant FIQ requests did not have to save out their registers, further speeding interrupts. [ 42 ] 
+ The first use of the ARM2 was in internal Acorn A500 development machines, [ 43 ] and the Acorn Archimedes personal computer models A305, A310, and A440, launched on the 6th June 1987.
+ According to the Dhrystone benchmark, the ARM2 was roughly seven times the performance of a typical 7 MHz 68000-based system like the Amiga or Macintosh SE . It was twice as fast as an Intel 80386 running at 16 MHz, and about the same speed as a multi-processor VAX-11/784 superminicomputer . The only systems that beat it were the Sun SPARC and MIPS R2000 RISC-based workstations . [ 44 ] Further, as the CPU was designed for high-speed I/O, it dispensed with many of the support chips seen in these machines; notably, it lacked any dedicated direct memory access (DMA) controller which was often found on workstations. The graphics system was also simplified based on the same set of underlying assumptions about memory and timing. The result was a dramatically simplified design, offering performance on par with expensive workstations but at a price point similar to contemporary desktops. [ 44 ] 
+ The ARM2 featured a 32-bit data bus , 26-bit address space and 27 32-bit registers , of which 16 are accessible at any one time (including the PC ). [ 45 ] The ARM2 had a transistor count of just 30,000, [ 46 ] compared to Motorola's six-year-older 68000 model with around 68,000. Much of this simplicity came from the lack of microcode , which represents about one-quarter to one-third of the 68000's transistors, and the lack of (like most CPUs of the day) a cache . This simplicity enabled the ARM2 to have a low power consumption and simpler thermal packaging by having fewer powered transistors. Nevertheless, ARM2 offered better performance than the contemporary 1987 IBM PS/2 Model 50 , which initially utilised an Intel 80286 , offering 1.8 MIPS @ 10 MHz, and later in 1987, the 2 MIPS of the PS/2 70, with its Intel 386 DX @ 16 MHz. [ 47 ] [ 48 ] 
+ A successor, ARM3, was produced with a 4 KB cache, which further improved performance. [ 49 ] The address bus was extended to 32 bits in the ARM6, but program code still had to lie within the first 64 MB of memory in 26-bit compatibility mode, due to the reserved bits for the status flags. [ 50 ] 
+ In 1988, Sanyo became a worldwide second source for the ARM2 and associated chipset under an agreement with VLSI Technology. [ 51 ] 
+ Advanced RISC Machines Ltd. – ARM6
+ [ edit ] 
+ Microprocessor-based system on a chip 
+ Die shot of an ARM610 microprocessor 
+ In the late 1980s, Apple Computer and VLSI Technology started working with Acorn on newer versions of the ARM core. In 1990, Acorn spun off the design team into a new company named Advanced RISC Machines Ltd., [ 52 ] [ 53 ] [ 54 ] which became ARM Ltd. when its parent company, Arm Holdings plc, floated on the London Stock Exchange and Nasdaq in 1998. [ 55 ] The new Apple–ARM work would eventually evolve into the ARM6, first released in early 1992. Apple used the ARM6-based ARM610 as the basis for their Apple Newton PDA.
+ Early licensees
+ [ edit ] 
+ In 1994, Acorn used the ARM610 as the main central processing unit (CPU) in their RiscPC computers. DEC licensed the ARMv4 architecture and produced the StrongARM . [ 56 ] At 233 MHz , this CPU drew only one watt (newer versions draw far less). This work was later passed to Intel as part of a lawsuit settlement, and Intel took the opportunity to supplement their i960 line with the StrongARM. Intel later developed its own high performance implementation named XScale , which it has since sold to Marvell . Transistor count of the ARM core remained essentially the same throughout these changes; ARM2 had 30,000 transistors, [ 57 ] while ARM6 grew only to 35,000. [ 58 ] 
+ Market share
+ [ edit ] 
+ In 2005, about 98% of all mobile phones sold used at least one ARM processor. [ 59 ] In 2010, producers of chips based on ARM architectures reported shipments of 6.1 billion ARM-based processors , representing 95% of smartphones , 35% of digital televisions and set-top boxes , and 10% of mobile computers . In 2011, the 32-bit ARM architecture was the most widely used architecture in mobile devices and the most popular 32-bit one in embedded systems. [ 60 ] In 2013, 10 billion were produced [ 61 ] and "ARM-based chips are found in nearly 60 percent of the world's mobile devices". [ 62 ] 
+ Licensing
+ [ edit ] 
+ See also: Arm Holdings § Licensees 
+ Die shot of a STM32 ­ F103VGT6 ARM Cortex-M3 microcontroller with 1 MB flash memory by STMicroelectronics 
+ Core licence
+ [ edit ] 
+ Arm Holdings's primary business is selling IP cores , which licensees use to create microcontrollers (MCUs), CPUs , and systems-on-chips based on those cores. The original design manufacturer combines the ARM core with other parts to produce a complete device, typically one that can be built in existing semiconductor fabrication plants (fabs) at low cost and still deliver substantial performance. The most successful implementation has been the ARM7TDMI with hundreds of millions sold. Atmel has been a precursor design center in the ARM7TDMI-based embedded system.
+ The ARM architectures used in smartphones, PDAs and other mobile devices range from ARMv5 to ARMv8-A .
+ In 2009, some manufacturers introduced netbooks based on ARM architecture CPUs, in direct competition with netbooks based on Intel Atom . [ 63 ] 
+ Arm Holdings offers a variety of licensing terms, varying in cost and deliverables. Arm Holdings provides to all licensees an integratable hardware description of the ARM core as well as complete software development toolset ( compiler , debugger , software development kit ), and the right to sell manufactured silicon containing the ARM CPU.
+ SoC packages integrating ARM's core designs include Nvidia Tegra's first three generations, CSR plc's Quatro family, ST-Ericsson's Nova and NovaThor, Silicon Labs's Precision32 MCU, Texas Instruments's OMAP products, Samsung's Hummingbird and Exynos products, Apple's A4 , A5 , and A5X , and NXP 's i.MX .
+ Fabless licensees, who wish to integrate an ARM core into their own chip design, are usually only interested in acquiring a ready-to-manufacture verified semiconductor intellectual property core . For these customers, Arm Holdings delivers a gate netlist description of the chosen ARM core, along with an abstracted simulation model and test programs to aid design integration and verification. More ambitious customers, including integrated device manufacturers (IDM) and foundry operators, choose to acquire the processor IP in synthesizable RTL ( Verilog ) form. With the synthesizable RTL, the customer has the ability to perform architectural level optimisations and extensions. This allows the designer to achieve exotic design goals not otherwise possible with an unmodified netlist ( high clock speed , very low power consumption, instruction set extensions, etc.). While Arm Holdings does not grant the licensee the right to resell the ARM architecture itself, licensees may freely sell manufactured products such as chip devices, evaluation boards and complete systems. Merchant foundries can be a special case; not only are they allowed to sell finished silicon containing ARM cores, they generally hold the right to re-manufacture ARM cores for other customers.
+ Arm Holdings prices its IP based on perceived value. Lower performing ARM cores typically have lower licence costs than higher performing cores. In implementation terms, a synthesisable core costs more than a hard macro (blackbox) core. Complicating price matters, a merchant foundry that holds an ARM licence, such as Samsung or Fujitsu, can offer fab customers reduced licensing costs. In exchange for acquiring the ARM core through the foundry's in-house design services, the customer can reduce or eliminate payment of ARM's upfront licence fee.
+ Compared to dedicated semiconductor foundries (such as TSMC and UMC ) without in-house design services, Fujitsu/Samsung charge two- to three-times more per manufactured wafer . [ citation needed   ] For low to mid volume applications, a design service foundry offers lower overall pricing (through subsidisation of the licence fee). For high volume mass-produced parts, the long term cost reduction achievable through lower wafer pricing reduces the impact of ARM's NRE ( non-recurring engineering ) costs, making the dedicated foundry a better choice.
+ Companies that have developed chips with cores designed by Arm include Amazon.com 's Annapurna Labs subsidiary, [ 64 ] Analog Devices , Apple , AppliedMicro (now: MACOM Technology Solutions [ 65 ] ), Atmel , Broadcom , Cavium , Cypress Semiconductor , Freescale Semiconductor (now NXP Semiconductors ), Huawei , Intel , [ dubious – discuss ] Maxim Integrated , Nvidia , NXP , Qualcomm , Renesas , Samsung Electronics , ST Microelectronics , Texas Instruments , and Xilinx .
+ Built on ARM Cortex Technology licence
+ [ edit ] 
+ In February 2016, ARM announced the Built on ARM Cortex Technology licence, often shortened to Built on Cortex (BoC) licence. This licence allows companies to partner with ARM and make modifications to ARM Cortex designs. These design modifications will not be shared with other companies. These semi-custom core designs also have brand freedom, for example Kryo 280 .
+ Companies that are current licensees of Built on ARM Cortex Technology include Qualcomm . [ 66 ] 
+ Architectural licence
+ [ edit ] 
+ Companies can also obtain an ARM architectural licence for designing their own CPU cores using the ARM instruction sets. These cores must comply fully with the ARM architecture. Companies that have designed cores that implement an ARM architecture include Apple, AppliedMicro (now: Ampere Computing ), Broadcom, Cavium (now: Marvell), Digital Equipment Corporation , Intel, Nvidia, Qualcomm, Samsung Electronics, Fujitsu , and NUVIA Inc. (acquired by Qualcomm in 2021).
+ ARM Flexible Access
+ [ edit ] 
+ On 16 July 2019, ARM announced ARM Flexible Access. ARM Flexible Access provides unlimited access to included ARM intellectual property (IP) for development. Per product licence fees are required once a customer reaches foundry tapeout or prototyping. [ 67 ] [ 68 ] 
+ 75% of ARM's most recent IP over the last two years are included in ARM Flexible Access. As of October 2019:
+ MikroTik RB260GS r2: STM32 F107RBT6 
+ CPUs: Cortex-A5 , Cortex-A7 , Cortex-A32 , Cortex-A34 , Cortex-A35 , Cortex-A53 , Cortex-R5 , Cortex-R8 , Cortex-R52 , Cortex-M0 , Cortex-M0+ , Cortex-M3 , Cortex-M4 , Cortex-M7 , Cortex-M23 , Cortex-M33 
+ GPUs: Mali-G52 , Mali-G31 . Includes Mali Driver Development Kits (DDK).
+ Interconnect: CoreLink NIC-400, CoreLink NIC-450, CoreLink CCI-400, CoreLink CCI-500, CoreLink CCI-550, ADB-400 AMBA, XHB-400 AXI-AHB
+ System Controllers: CoreLink GIC-400, CoreLink GIC-500, PL192 VIC, BP141 TrustZone Memory Wrapper, CoreLink TZC-400, CoreLink L2C-310, CoreLink MMU-500, BP140 Memory Interface
+ Security IP: CryptoCell-312, CryptoCell-712, TrustZone True Random Number Generator
+ Peripheral Controllers: PL011 UART, PL022 SPI, PL031 RTC
+ Debug & Trace: CoreSight SoC-400, CoreSight SDC-600, CoreSight STM-500, CoreSight System Trace Macrocell, CoreSight Trace Memory Controller
+ Design Kits: Corstone-101, Corstone-201
+ Physical IP: Artisan PIK for Cortex-M33 TSMC 22ULL including memory compilers, logic libraries, GPIOs and documentation
+ Tools & Materials: Socrates IP ToolingARM Design Studio, Virtual System Models
+ Support: Standard ARM Technical support, ARM online training, maintenance updates, credits toward onsite training and design reviews
+ Cores
+ [ edit ] 
+ Main article: List of ARM processors 
+ Architecture 
+ Core bit-width 
+ Cores 
+ Profile 
+ Reference(s)</span>"}]],"parts":[{"template":{"target":{"wt":"Reference column heading","href":"./Template:Reference_column_heading"},"params":{},"i":0}}]}'>Ref. 
+ Arm Ltd. 
+ Third-party 
+ ARMv1 32 ARM1 Classic Although most [[datapath]]s and [[CPU register]]s in the early ARM processors were 32-bit, [[26-bit#Early ARM processors|addressable memory was limited to 26 bits]]; with upper bits, then, used for status flags in the program counter register.</ref>"}},"i":0}}]}'> [ a 1 ] 
+ ARMv2 32 ARM2 , ARM250, ARM3 Amber , STORM Open Soft Core [ 69 ] Classic "}},"i":0}}]}'> [ a 1 ] 
+ ARMv3 32 ARM6 , ARM7 Classic ARMv3 included a compatibility mode to support the [[26-bit#Early ARM processors|26-bit addresses]] of earlier versions of the architecture. This compatibility mode is ''optional'' in ARMv4, and removed entirely in ARMv5.</ref>"}},"i":0}}]}'> [ a 2 ] 
+ ARMv4 32 ARM8 StrongARM , FA526, ZAP Open Source Processor Core Classic "}},"i":0}}]}'> [ a 2 ] 
+ {{GitHub|krevanth/ZAP}}</ref>"}},"i":0}}]}'> [ 70 ] 
+ ARMv4T 32 ARM7TDMI , ARM9TDMI , SecurCore SC100 Classic "}},"i":0}}]}'> [ a 2 ] 
+ ARMv5TE 32 ARM7EJ , ARM9E , ARM10E XScale , FA626TE, Feroceon, PJ1/Mohawk Classic 
+ ARMv6 32 ARM11 Classic 
+ ARMv6-M 32 ARM Cortex-M0 , ARM Cortex-M0+ , ARM Cortex-M1 , SecurCore SC000 Microcontroller 
+ ARMv7-M 32 ARM Cortex-M3 , SecurCore SC300 Apple M7 motion coprocessor Microcontroller 
+ ARMv7E-M 32 ARM Cortex-M4 , ARM Cortex-M7 Microcontroller 
+ ARMv8-M 32 ARM Cortex-M23 , [ 71 ] ARM Cortex-M33 [ 72 ] Microcontroller {{cite web |url=https://www.arm.com/about/newsroom/armv8-m-architecture-simplifies-security-for-smart-embedded-devices.php |title=ARMv8-M Architecture Simplifies Security for Smart Embedded |publisher=ARM |access-date=10 November 2015}}</ref>"}},"i":0}}]}'> [ 73 ] 
+ ARMv8.1-M 
+ 32 
+ ARM Cortex-M55 , ARM Cortex-M85 
+ Microcontroller 
+ {{Cite web |last=Ltd |first=Arm |title=M-Profile Architectures |url=https://www.arm.com/architecture/cpu/m-profile |access-date=2023-08-29 |website=Arm {{!}} The Architecture for the Digital World |language=en}}</ref>"}},"i":0}}]}'> [ 74 ] 
+ ARMv7-R 32 ARM Cortex-R4 , ARM Cortex-R5 , ARM Cortex-R7 , ARM Cortex-R8 Real-time 
+ ARMv8-R 32 ARM Cortex-R52 Real-time {{cite web |url=https://www.arm.com/products/processors/instruction-set-architectures/armv8-r-architecture.php |title=ARMv8-R Architecture |access-date=10 July 2015}}</ref><ref>{{cite web |url=https://arm.com/files/pdf/ARMv8R__Architecture_Oct13.pdf |title=ARM Cortex-R Architecture |first=Simon |last=Craske |publisher=Arm Holdings |date=October 2013 |access-date=1 February 2014 |url-status=dead |archive-url=https://web.archive.org/web/20140406081724/https://arm.com/files/pdf/ARMv8R__Architecture_Oct13.pdf |archive-date=6 April 2014}}</ref><ref>{{cite news |last1=Smith |first1=Ryan |title=ARM Announces Cortex-R52 CPU: Deterministic & Safe, for ADAS & More |url=https://www.anandtech.com/show/10690/arm-announces-the-cortexr52-cpu-deterministic-safe-for-adas-more |archive-url=https://web.archive.org/web/20160921185948/http://www.anandtech.com/show/10690/arm-announces-the-cortexr52-cpu-deterministic-safe-for-adas-more |url-status=dead |archive-date=21 September 2016 |access-date=20 September 2016 |website=[[AnandTech]] |date=20 September 2016}}</ref>"}},"i":0}}]}'> [ 75 ] [ 76 ] [ 77 ] 
+ 64 
+ ARM Cortex-R82 
+ Real-time 
+ ARMv7-A 32 ARM Cortex-A5 , ARM Cortex-A7 , ARM Cortex-A8 , ARM Cortex-A9 , ARM Cortex-A12 , ARM Cortex-A15 , ARM Cortex-A17 Qualcomm Scorpion / Krait , PJ4/Sheeva, Apple Swift ( A6 , A6X ) Application 
+ ARMv8-A 32 {{cite web |url=https://developer.arm.com/ip-products/processors/cortex-a/cortex-a32 |title=Cortex-A32 Processor |publisher=ARM |access-date=10 October 2019}}</ref>"}},"i":0}}]}'> ARM Cortex-A32 [ 78 ] Application 
+ 64 /32 {{cite web |url=https://www.arm.com/products/processors/cortex-a/cortex-a35-processor.php |title=Cortex-A35 Processor |publisher=ARM |access-date=10 November 2015}}</ref>"}},"i":0}}]}'> ARM Cortex-A35 , [ 79 ] ARM Cortex-A53 , "}},"i":0}}]}'> ARM Cortex-A57 , [ 80 ] {{cite web |url=https://www.arm.com/products/processors/cortex-a/cortex-a72-processor.php |title=Cortex-A72 Processor |publisher=ARM |access-date=10 July 2015}}</ref>"}},"i":0}}]}'> ARM Cortex-A72 , [ 81 ] {{cite web |url=https://www.arm.com/products/processors/cortex-a/cortex-a73-processor.php |title=Cortex-A73 Processor |publisher=ARM |access-date=2 June 2016}}</ref>"}},"i":0}}]}'> ARM Cortex-A73 [ 82 ] X-Gene , Nvidia Denver 1/2 , Cavium ThunderX , AMD K12 , Apple Cyclone ( A7 )/Typhoon ( A8 , A8X )/Twister ( A9 , A9X )/Hurricane+Zephyr ( A10 , A10X ), Qualcomm Kryo , Samsung M1/M2 ("Mongoose") /M3 ("Meerkat") Application 
+ {{cite web |url=https://www.arm.com/products/processors/instruction-set-architectures/armv8-architecture.php |title=ARMv8-A Architecture |access-date=10 July 2015}}</ref><ref name=\"v8arch\"/><ref>{{cite web |url=https://www.semiaccurate.com/2014/06/03/cavium-thunder-x-ups-arm-core-count-48-single-chip/ |title=Cavium Thunder X ups the ARM core count to 48 on a single chip |work=Semiaccurate |date=3 June 2014 |publisher=[[SemiAccurate]] |access-date=9 December 2014 |archive-date=6 March 2018 |archive-url=https://web.archive.org/web/20180306082622/https://www.semiaccurate.com/2014/06/03/cavium-thunder-x-ups-arm-core-count-48-single-chip/ |url-status=live}}</ref><ref>{{cite web |url=https://finance.yahoo.com/news/cavium-supercomputing-2014-120500860.html |title=Cavium at Supercomputing 2014 |date=17 November 2014 |website=Yahoo Finance |url-status=dead |archive-url=https://web.archive.org/web/20151016102603/http://finance.yahoo.com/news/cavium-supercomputing-2014-120500860.html |archive-date=16 October 2015 |access-date=15 January 2017}}</ref><ref>{{cite web |url=https://www.eweek.com/servers/cray-to-evaluate-arm-chips-in-its-supercomputers/ |title=Cray to Evaluate ARM Chips in Its Supercomputers |first=Jeff |last=Burt |date=17 November 2014 |website=eWeek}}</ref><ref>{{cite web |url=https://www.anandtech.com/show/9781/samsung-announces-exynos-8890-with-cat1213-modem-and-custom-cpu |archive-url=https://web.archive.org/web/20151112105849/http://www.anandtech.com/show/9781/samsung-announces-exynos-8890-with-cat1213-modem-and-custom-cpu |url-status=dead |archive-date=12 November 2015 |title=Samsung Announces Exynos 8890 with Cat.12/13 Modem and Custom CPU |website=[[AnandTech]]}}</ref>\n"}},"i":0}}]}'> [ 83 ] [ 1 ] [ 84 ] [ 85 ] [ 86 ] [ 87 ] 
+ 64 
+ {{cite web |url=https://developer.arm.com/ip-products/processors/cortex-a/cortex-a34 |title=Cortex-A34 Processor |publisher=ARM |access-date=10 October 2019}}</ref>"}},"i":0}}]}'> ARM Cortex-A34 [ 88 ] 
+ Application 
+ ARMv8.1-A 64/32 Cavium ThunderX2 Application {{cite web |url=https://reviews.llvm.org/D21500 |title=D21500 [AARCH64] Add support for Broadcom Vulcan |website=reviews.llvm.org}}</ref>"}},"i":0}}]}'> [ 89 ] 
+ ARMv8.2-A 64/32 {{cite web |url=https://developer.arm.com/products/processors/cortex-a/cortex-a55 |title=Cortex-A55 Processor |publisher=ARM |access-date=29 May 2017}}</ref>"}},"i":0}}]}'> ARM Cortex-A55 , [ 90 ] {{cite web |url=https://developer.arm.com/products/processors/cortex-a/cortex-a75 |title=Cortex-A75 Processor |publisher=ARM |access-date=29 May 2017}}</ref>"}},"i":0}}]}'> ARM Cortex-A75 , [ 91 ] ARM Cortex-A76 , [ 92 ] ARM Cortex-A77 , ARM Cortex-A78 , ARM Cortex-X1 , ARM Neoverse N1 
+ Nvidia Carmel , Samsung M4 ("Cheetah"), Fujitsu A64FX (ARMv8 SVE 512-bit) Application {{cite web |url=https://community.arm.com/processors/b/blog/posts/arm-architecture-armv8-2-a-evolution-and-delivery |title=ARM Architecture – ARMv8.2-A evolution and delivery |author=Berenice Mann |website=community.ARM.com |date=April 2017}}</ref><ref>{{cite web |url=https://www.anandtech.com/show/14645/samsung-announces-exynos-9825-first-7nm-euv-silicon-chip |archive-url=https://web.archive.org/web/20190807034639/https://www.anandtech.com/show/14645/samsung-announces-exynos-9825-first-7nm-euv-silicon-chip |url-status=dead |archive-date=7 August 2019 |title=Samsung Announces the Exynos 9825 SoC: First 7nm EUV Silicon Chip |last=Frumusanu |first=Andrei |website=[[AnandTech]] |access-date=11 October 2019}}</ref><ref>{{cite web |url=http://images.firstxw.com/view/230119.html |title=Fujitsu began to produce Japan's billions of super-calculations with the strongest ARM processor A64FX |website=China IT News |access-date=17 August 2019 |quote=ARMv8 SVE (Scalable Vector Extension) chip, which uses 512bit floating point. |archive-url=https://web.archive.org/web/20190620065621/http://images.firstxw.com/view/230119.html |archive-date=20 June 2019 |url-status=dead}}</ref>\n"}},"i":0}}]}'> [ 93 ] [ 94 ] [ 95 ] 
+ 64 ARM Cortex-A65 , ARM Neoverse E1 with simultaneous multithreading (SMT), ARM Cortex-A65AE [ 96 ] (also having e.g. ARMv8.4 Dot Product; made for safety critical tasks such as advanced driver-assistance systems (ADAS) ) Apple Monsoon+Mistral ( A11 ) (September 2017) Application 
+ ARMv8.3-A 
+ 64/32 
+ Application 
+ 64 Apple Vortex+Tempest ( A12 , A12X , A12Z ), Marvell ThunderX3 (v8.3+) [ 97 ] 
+ Application 
+ ARMv8.4-A 64/32 Application 
+ 64 ARM Neoverse V1 Apple Lightning+Thunder ( A13 ), Apple Firestorm+Icestorm ( A14 , M1 ) Application 
+ ARMv8.5-A 
+ 64/32 
+ Application 
+ 64 
+ Application 
+ ARMv8.6-A 
+ 64 
+ Apple Avalanche+Blizzard ( A15 , M2 ), Apple Everest+Sawtooth ( A16 ), [ 98 ] Apple Coll ( A17 ), Apple Ibiza/Lobos/Palma ( M3 ) 
+ Application 
+ ARMv8.7-A 
+ 64 
+ Application 
+ {{cite web |title=New features for the Armv8-A architecture - Architectures and Processors blog - Arm Community blogs - Arm Community |url=https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-developments-2020 |access-date=2021-12-28 |website=community.arm.com |date=21 September 2020 |language=en}}</ref>"}},"i":0}}]}'> [ 99 ] 
+ ARMv8.8-A 
+ 64 
+ Application 
+ ARMv8.9-A 
+ 64 
+ Application 
+ ARMv9.0-A 
+ 32/64 
+ ARM Cortex-A510 (A510 r1 / 2024 Refresh) [ 100 ] 
+ Application 
+ 64 
+ ARM Cortex-A510 , ARM Cortex-A710 , ARM Cortex-A715 , ARM Cortex-X2 , ARM Cortex-X3 , ARM Neoverse E2 , ARM Neoverse N2 , ARM Neoverse V2 
+ Application 
+ {{cite web |title=Arm's solution to the future needs of AI, security and specialized computing is v9 |url=https://www.arm.com/company/news/2021/03/arms-answer-to-the-future-of-ai-armv9-architecture |access-date=2021-08-16 |website=Arm}}</ref><ref>{{cite web |title=First Armv9 Cortex CPUs for Consumer Compute |url=https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/first-armv9-cpu-cores |access-date=2021-08-16 |website=community.arm.com|date=25 May 2021 }}</ref>"}},"i":0}}]}'> [ 101 ] [ 102 ] 
+ ARMv9.1-A 
+ 64 
+ Application 
+ ARMv9.2-A 
+ 64 
+ ARM Cortex-A520 , ARM Cortex-A720 , ARM Cortex-X4 , ARM Neoverse V3 , [ 103 ] ARM Cortex-X925 , [ 104 ] ARM Cortex-A320 [ 105 ] 
+ Apple Donan/BravaChop/Brava ( Apple M4 ), [ 106 ] Apple Tupai/Tahiti ( A18 ) 
+ Application 
+ ARMv9.3-A 
+ 64 
+ To be announced</span>"}]]}'>TBA 
+ Application 
+ {{Cite web |date=2021-09-08 |title=Arm A-Profile Architecture Developments 2021 - Architectures and Processors blog - Arm Community blogs - Arm Community |url=https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-developments-2021 |access-date=2023-09-25 |website=community.arm.com |language=en}}</ref>"}},"i":0}}]}'> [ 107 ] 
+ ARMv9.4-A 
+ 64 
+ To be announced</span>"}]]}'>TBA 
+ Application 
+ {{Cite web |date=2022-09-29 |title=Arm A-Profile Architecture Developments 2022 - Architectures and Processors blog - Arm Community blogs - Arm Community |url=https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-2022 |access-date=2023-09-25 |website=community.arm.com |language=en}}</ref>"}},"i":0}}]}'> [ 108 ] 
+ ARMv9.5-A 
+ 64 
+ To be announced</span>"}]]}'>TBA 
+ Application 
+ {{Cite web |date=2022-09-29 |title=Arm A-Profile Architecture Developments 2023 - Architectures and Processors blog - Arm Community blogs - Arm Community |url=https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-developments-2023 |access-date=2024-10-11 |website=community.arm.com |language=en}}</ref>"}},"i":0}}]}'> [ 109 ] 
+ ARMv9.6-A 
+ 64 
+ To be announced</span>"}]]}'>TBA 
+ Application 
+ {{Cite web |date=2022-09-29 |title=Arm A-Profile Architecture Developments 2024 - Architectures and Processors blog - Arm Community blogs - Arm Community |url=https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-developments-2024 |access-date=2024-10-11 |website=community.arm.com |language=en}}</ref>"}},"i":0}}]}'> [ 110 ] 
+ ARMv9.7-A 
+ 64 
+ To be announced</span>"}]]}'>TBA 
+ Application 
+ {{Cite web |title=Arm A-Profile Architecture developments 2025 - Architectures and Processors blog - Arm Community blogs - Arm Community |url=https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-developments-2025 |access-date=2025-10-15 |website=community.arm.com |date=2 October 2025 |language=en}}</ref>"}},"i":0}}]}'> [ 111 ] 
+ 1 2 Although most datapaths and CPU registers in the early ARM processors were 32-bit, addressable memory was limited to 26 bits ; with upper bits, then, used for status flags in the program counter register. 
+ 1 2 3 ARMv3 included a compatibility mode to support the 26-bit addresses of earlier versions of the architecture. This compatibility mode is optional in ARMv4, and removed entirely in ARMv5. 
+ Arm provides a list of vendors who implement ARM cores in their design (application specific standard products (ASSP), microprocessor and microcontrollers). [ 112 ] 
+ Example applications of ARM cores
+ [ edit ] 
+ Tronsmart MK908, a Rockchip -based quad-core Android "mini PC", with a microSD card next to it for a size comparison 
+ Main article: List of products using ARM processors 
+ ARM cores are used in a number of products, particularly PDAs and smartphones . Some computing examples are Microsoft 's first generation Surface , Surface 2 and Pocket PC devices (following 2002 ), Apple 's iPads , and Asus 's Eee Pad Transformer tablet computers , and several Chromebook laptops. Others include Apple's iPhone smartphones and iPod portable media players , Canon PowerShot digital cameras , Nintendo Switch hybrid, the Wii security processor and 3DS handheld game consoles , and TomTom turn-by-turn navigation systems .
+ In 2005, Arm took part in the development of Manchester University 's computer SpiNNaker , which used ARM cores to simulate the human brain . [ 113 ] 
+ ARM chips are also used in Raspberry Pi , BeagleBoard , BeagleBone , PandaBoard , and other single-board computers , because they are very small, inexpensive, and consume very little power.
+ 32-bit architecture
+ [ edit ] 
+ See also: Comparison of ARMv7-A processors 
+ An ARMv7 was used to power older versions of the popular Raspberry Pi single-board computers like this Raspberry Pi 2 from 2015. 
+ An ARMv7 is also used to power the CuBox family of single-board computers. 
+ The 32-bit ARM architecture ( ARM32 ), such as ARMv7-A (implementing AArch32; see section on Armv8-A for more on it), was the most widely used architecture in mobile devices as of 2011 [ update ] . [ 60 ] 
+ Since 1995, various versions of the ARM Architecture Reference Manual (see § External links ) have been the primary source of documentation on the ARM processor architecture and instruction set, distinguishing interfaces that all ARM processors are required to support (such as instruction semantics) from implementation details that may vary. The architecture has evolved over time, and version seven of the architecture, ARMv7, defines three architecture "profiles":
+ A-profile, the "Application" profile, implemented by 32-bit cores in the Cortex-A series and by some non-ARM cores
+ R-profile, the "Real-time" profile, implemented by cores in the Cortex-R series
+ M-profile, the "Microcontroller" profile, implemented by most cores in the Cortex-M series
+ Although the architecture profiles were first defined for ARMv7, ARM subsequently defined the ARMv6-M architecture (used by the Cortex M0 / M0+ / M1 ) as a subset of the ARMv7-M profile with fewer instructions.
+ Architecture versions
+ [ edit ] 
+ ARMv1 
+ 26-bit addressing - obsolete as of June 2000. [ 114 ] 
+ ARMv2 
+ Multiply and multiply-accumulate instructions; coprocessor support - all variants obsolete as of June 2000. [ 114 ] 
+ ARMv2a 
+ Atomic load-and-store instructions.
+ ARMv3 
+ 32-bit addressing [ 114 ] - all variants obsolete as of July 2005. [ 115 ] 
+ ARMv3G 
+ No 26-bit addressing support. [ 114 ] 
+ ARMv3M 
+ Long and signed multiplies. [ 114 ] 
+ ARMv4 
+ Halfword load and store instructions; sign-extending byte and halfword load instructions; 26-bit addressing support removed [ 114 ] 
+ ARMv4xM 
+ ARMv4, but without long multiply [ 114 ] - obsolete as of July 2005 [ 115 ] 
+ ARMv4T 
+ ARMv4 plus version 1 of Thumb instruction set [ 114 ] 
+ ARMv4TxM 
+ ARMv4T, but without long multiply [ 114 ] - obsolete as of July 2005 [ 115 ] 
+ ARMv5 
+ Count leading zeros instruction [ 114 ] - obsolete as of July 2005 [ 115 ] 
+ ARMv5xM 
+ ARMv5, but without long multiply [ 114 ] - obsolete as of July 2005 [ 115 ] 
+ ARMv5T 
+ ARMv5 plus version 2 of Thumb [ 114 ] 
+ ARMv5TxM 
+ ARMv5T, but without long multiply [ 114 ] - obsolete as of July 2005 [ 115 ] 
+ ARMv5TE 
+ ARMv5T plus enhanced DSP instructions [ 114 ] 
+ ARMv5TExP 
+ ARMv5TE, but without LDRD , MCRR , MRRC , PLD , and STRD enhanced DSP instructions [ 114 ] 
+ ARMv5TEJ 
+ ARMv5TE plus Jazelle [ 115 ] 
+ ARMv6 
+ Full ARMv5TEJ; byte reversal instructions; exclusive-access load and store instructions; byte and halfword sign-extend and zero-extend instructions; SIMD media instructions; unaligned access support [ 115 ] 
+ ARMv6K 
+ ARMv6 plus instructions to support multiprocessor systems [ 116 ] 
+ ARMv6T2 
+ ARMv6 plus Thumb-2 instruction set [ 116 ] 
+ ARMv7 
+ ARMv7-A, ARMv7-R 
+ Optional signed and unsigned divide; memory and synchronization barrier instructions; preload instruction hint instruction [ 116 ] 
+ ARMv7-M 
+ Thumb-2 only [ 117 ] 
+ ARMv8 
+ Introduces two Execution states , AArch32 and AArch64 , the former of which supports the 32-bit ARM instruction set, called A32, and the Thumb-2 instruction set, called T32, and the latter of which supports a new instruction set with 32 64-bit registers, called A64. 
+ ARMv8-A AArch32, ARMv8-R AArch32 
+ Load-acquire and store-release instructions, crypto instructions, data barrier instruction extensions, Send Event Locally instruction [ 118 ] 
+ ARMv8-M 
+ Variant Thumb-2 only [ 119 ] 
+ CPU modes
+ [ edit ] 
+ Except in the M-profile, the 32-bit ARM architecture specifies several CPU modes, depending on the implemented architecture features. At any moment in time, the CPU can be in only one mode, but it can switch modes due to external events (interrupts) or programmatically. [ 120 ] 
+ User mode: The only non-privileged mode.
+ FIQ mode: A privileged mode that is entered whenever the processor accepts a fast interrupt request .
+ IRQ mode: A privileged mode that is entered whenever the processor accepts an interrupt.
+ Supervisor (svc) mode: A privileged mode entered whenever the CPU is reset or when an SVC instruction is executed.
+ Abort mode: A privileged mode that is entered whenever a prefetch abort or data abort exception occurs.
+ Undefined mode: A privileged mode that is entered whenever an undefined instruction exception occurs.
+ System mode (ARMv4 and above): The only privileged mode that is not entered by an exception. It can only be entered by executing an instruction that explicitly writes to the mode bits of the Current Program Status Register (CPSR) from another privileged mode (not from user mode).
+ Monitor mode (ARMv6 and ARMv7 Security Extensions, ARMv8 EL3): A monitor mode is introduced to support TrustZone extension in ARM cores.
+ Hyp mode (ARMv7 Virtualization Extensions, ARMv8 EL2): A hypervisor mode that supports Popek and Goldberg virtualization requirements for the non-secure operation of the CPU. [ 121 ] [ 122 ] 
+ Thread mode (ARMv6-M, ARMv7-M, ARMv8-M): A mode which can be specified as either privileged or unprivileged. Whether the Main Stack Pointer (MSP) or Process Stack Pointer (PSP) is used can also be specified in CONTROL register with privileged access. This mode is designed for user tasks in RTOS environment, but it is typically used in bare-metal for super-loop.
+ Handler mode (ARMv6-M, ARMv7-M, ARMv8-M): A mode dedicated for exception handling (except the RESET which are handled in Thread mode). Handler mode always uses MSP and works in privileged level.
+ Instruction set
+ [ edit ] 
+ The original ARM implementation was hardwired without microcode , like the much simpler 8-bit 6502 processor used in prior Acorn microcomputers.
+ The 32-bit ARM architecture (and the 64-bit architecture for the most part) includes the following RISC features:
+ Load–store architecture .
+ No support for unaligned memory accesses in the original version of the architecture. ARMv6 and later, except some microcontroller versions, support unaligned accesses for half-word and single-word load/store instructions with some limitations, such as no guaranteed atomicity . [ 123 ] [ 124 ] 
+ Uniform 16 × 32-bit register file (including the program counter, stack pointer and the link register).
+ Fixed instruction width of 32 bits to ease decoding and pipelining , at the cost of decreased code density . Later, the Thumb instruction set added 16-bit instructions and increased code density.
+ Mostly single clock-cycle execution.
+ To compensate for the simpler design, compared with processors like the Intel 80286 and Motorola 68020 , some additional design features were used:
+ Conditional execution of most instructions reduces branch overhead and compensates for the lack of a branch predictor in early chips.
+ Arithmetic instructions alter condition codes only when desired.
+ 32-bit barrel shifter can be used without performance penalty with most arithmetic instructions and address calculations.
+ Has powerful indexed addressing modes .
+ A link register supports fast leaf function calls.
+ A simple, but fast, 2-priority-level interrupt subsystem has switched register banks.
+ Arithmetic instructions
+ [ edit ] 
+ ARM includes integer arithmetic operations for add, subtract, and multiply; some versions of the architecture also support divide operations.
+ ARM supports 32-bit × 32-bit multiplies with either a 32-bit result or 64-bit result, though Cortex-M0 / M0+ / M1 cores do not support 64-bit results. [ 125 ] Some ARM cores also support 16-bit × 16-bit and 32-bit × 16-bit multiplies.
+ The divide instructions are only included in the following ARM architectures:
+ Armv7-M and Armv7E-M architectures always include divide instructions. [ 126 ] 
+ Armv7-R architecture always includes divide instructions in the Thumb instruction set, but optionally in its 32-bit instruction set. [ 127 ] 
+ Armv7-A architecture optionally includes the divide instructions. The instructions might not be implemented, or implemented only in the Thumb instruction set, or implemented in both the Thumb and ARM instruction sets, or implemented if the Virtualization Extensions are included. [ 127 ] 
+ Registers
+ [ edit ] 
+ Registers across CPU modes 
+ usr sys svc abt und irq fiq 
+ R0 
+ R1 
+ R2 
+ R3 
+ R4 
+ R5 
+ R6 
+ R7 
+ R8 R8_fiq 
+ R9 R9_fiq 
+ R10 R10_fiq 
+ R11 R11_fiq 
+ R12 R12_fiq 
+ R13 R13_svc R13_abt R13_und R13_irq R13_fiq 
+ R14 R14_svc R14_abt R14_und R14_irq R14_fiq 
+ R15 
+ CPSR 
+ SPSR_svc SPSR_abt SPSR_und SPSR_irq SPSR_fiq 
+ Registers R0 through R7 are the same across all CPU modes; they are never banked.
+ Registers R8 through R12 are the same across all CPU modes except FIQ mode. FIQ mode has its own distinct R8 through R12 registers.
+ R13 and R14 are banked across all privileged CPU modes except system mode. That is, each mode that can be entered because of an exception has its own R13 and R14. These registers generally contain the stack pointer and the return address from function calls, respectively.
+ Aliases:
+ R13 is also referred to as SP, the stack pointer .
+ R14 is also referred to as LR, the link register .
+ R15 is also referred to as PC, the program counter .
+ The Current Program Status Register (CPSR) has the following 32 bits. [ 128 ] 
+ M (bits 0–4) is the processor mode bits.
+ T (bit 5) is the Thumb state bit.
+ F (bit 6) is the FIQ disable bit.
+ I (bit 7) is the IRQ disable bit.
+ A (bit 8) is the imprecise data abort disable bit.
+ E (bit 9) is the data endianness bit.
+ IT (bits 10–15 and 25–26) is the if-then state bits.
+ GE (bits 16–19) is the greater-than-or-equal-to bits.
+ DNM (bits 20–23) is the do not modify bits.
+ J (bit 24) is the Java state bit.
+ Q (bit 27) is the sticky overflow bit.
+ V (bit 28) is the overflow bit.
+ C (bit 29) is the carry/borrow/extend bit.
+ Z (bit 30) is the zero bit.
+ N (bit 31) is the negative/less than bit.
+ Conditional execution
+ [ edit ] 
+ Almost every ARM instruction has a conditional execution feature called predication , which is implemented with a 4-bit condition code selector (the predicate). To allow for unconditional execution, one of the four-bit codes causes the instruction to be always executed. Most other CPU architectures only have condition codes on branch instructions. [ 129 ] 
+ Though the predicate takes up four of the 32 bits in an instruction code, and thus cuts down significantly on the encoding bits available for displacements in memory access instructions, it avoids branch instructions when generating code for small if statements . Apart from eliminating the branch instructions themselves, this preserves the fetch/decode/execute pipeline at the cost of only one cycle per skipped instruction.
+ An algorithm that provides a good example of conditional execution is the subtraction-based Euclidean algorithm for computing the greatest common divisor . In the C programming language , the algorithm can be written as:
+ b, but not when a == b\n if (a > b) // When a > b we do this\n a -= b;\n else // When a < b we do that (no \"if (a < b)\" needed since a != b is checked in while condition)\n b -= a;\n return a;\n}\n"}}'> int gcd ( int a , int b ) { 
+ while ( a != b ) // We enter the loop when a < b or a > b, but not when a == b 
+ if ( a > b ) // When a > b we do this 
+ a -= b ; 
+ else // When a < b we do that (no "if (a < b)" needed since a != b is checked in while condition) 
+ b -= a ; 
+ return a ; 
+ } 
+ The same algorithm can be rewritten in a way closer to target ARM instructions as:
+ b;\n LT = a < b;\n NE = a != b;\n\n // Perform operations based on flag results\n if (GT) a -= b; // Subtract *only* if greater-than\n if (LT) b -= a; // Subtract *only* if less-than\n if (NE) goto loop; // Loop *only* if compared values were not equal\n return a;\n"}}'> loop : 
+ // Compare a and b 
+ GT = a > b ; 
+ LT = a < b ; 
+ NE = a != b ; 
+ // Perform operations based on flag results 
+ if ( GT ) a -= b ; // Subtract *only* if greater-than 
+ if ( LT ) b -= a ; // Subtract *only* if less-than 
+ if ( NE ) goto loop ; // Loop *only* if compared values were not equal 
+ return a ; 
+ and coded in assembly language as:
+ b),\n ; or \"LT\" if (a < b)\n SUBGT r0, r0, r1 ; if \"GT\" (Greater Than), then a = a − b\n SUBLT r1, r1, r0 ; if \"LT\" (Less Than), then b = b − a\n BNE loop ; if \"NE\" (Not Equal), then loop\n B lr ; return\n"}}'> ; assign a to register r0, b to r1 
+ loop: CMP r0 , r1 ; set condition "NE" if (a ≠ b), 
+ ; "GT" if (a > b), 
+ ; or "LT" if (a < b) 
+ SUBGT r0 , r0 , r1 ; if "GT" (Greater Than), then a = a − b 
+ SUBLT r1 , r1 , r0 ; if "LT" (Less Than), then b = b − a 
+ BNE loop ; if "NE" (Not Equal), then loop 
+ B lr ; return 
+ which avoids the branches around the then and else clauses. If r0 and r1 are equal then neither of the SUB instructions will be executed, eliminating the need for a conditional branch to implement the while check at the top of the loop, for example had SUBLE (less than or equal) been used.
+ One of the ways that Thumb code provides a more dense encoding is to remove the four-bit selector from non-branch instructions.
+ Other features
+ [ edit ] 
+ Another feature of the instruction set is the ability to fold shifts and rotates into the data processing (arithmetic, logical, and register-register move) instructions, so that, for example, the statement in C language:
+ a += ( j << 2 ); 
+ could be rendered as a one-word, one-cycle instruction: [ 130 ] 
+ ADD Ra , Ra , Rj , LSL #2 
+ This results in the typical ARM program being denser than expected with fewer memory accesses; thus the pipeline is used more efficiently.
+ The ARM processor also has features rarely seen in other RISC architectures, such as PC -relative addressing (indeed, on the 32-bit [ 1 ] ARM the PC is one of its 16 registers) and pre- and post-increment addressing modes.
+ The ARM instruction set has increased over time. Some early ARM processors (before ARM7TDMI), for example, have no instruction to store a two-byte quantity.
+ Pipelines and other implementation issues
+ [ edit ] 
+ The ARM7 and earlier implementations have a three-stage pipeline ; the stages being fetch, decode, and execute. Higher-performance designs, such as the ARM9, have deeper pipelines: Cortex-A8 has thirteen stages. Additional implementation changes for higher performance include a faster adder and more extensive branch prediction logic. The difference between the ARM7DI and ARM7DMI cores, for example, was an improved multiplier; hence the added "M".
+ Coprocessors
+ [ edit ] 
+ The ARM architecture (pre-Armv8) provides a non-intrusive way of extending the instruction set using "coprocessors" that can be addressed using MCR, MRC, MRRC, MCRR, and similar instructions. The coprocessor space is divided logically into 16 coprocessors with numbers from 0 to 15, coprocessor 15 (cp15) being reserved for some typical control functions like managing the caches and MMU operation on processors that have one.
+ In ARM-based machines, peripheral devices are usually attached to the processor by mapping their physical registers into ARM memory space, into the coprocessor space, or by connecting to another device (a bus) that in turn attaches to the processor. Coprocessor accesses have lower latency, so some peripherals—for example, an XScale interrupt controller—are accessible in both ways: through memory and through coprocessors.
+ In other cases, chip designers only integrate hardware using the coprocessor mechanism. For example, an image processing engine might be a small ARM7TDMI core combined with a coprocessor that has specialised operations to support a specific set of HDTV transcoding primitives.
+ Debugging
+ [ edit ] 
+ This section needs more citations . Please help improve this section by adding citations to reliable sources . Unsourced material may be challenged and removed . ( March 2011 ) ( Learn how and when to remove this message ) 
+ All modern ARM processors include hardware debugging facilities, allowing software debuggers to perform operations such as halting, stepping, and breakpointing of code starting from reset. These facilities are built using JTAG support, though some newer cores optionally support ARM's own two-wire "SWD" protocol. In ARM7TDMI cores, the "D" represented JTAG debug support, and the "I" represented presence of an "EmbeddedICE" debug module. For ARM7 and ARM9 core generations, EmbeddedICE over JTAG was a de facto debug standard, though not architecturally guaranteed.
+ The ARMv7 architecture defines basic debug facilities at an architectural level. These include breakpoints, watchpoints and instruction execution in a "Debug Mode"; similar facilities were also available with EmbeddedICE. Both "halt mode" and "monitor" mode debugging are supported. The actual transport mechanism used to access the debug facilities is not architecturally specified, but implementations generally include JTAG support.
+ There is a separate ARM "CoreSight" debug architecture, which is not architecturally required by ARMv7 processors. [ 131 ] 
+ Debug Access Port
+ [ edit ] 
+ The Debug Access Port (DAP) is an implementation of an ARM Debug Interface. [ 132 ] 
+There are two different supported implementations, the Serial Wire JTAG Debug Port (SWJ-DP) and the Serial Wire Debug Port (SW-DP). [ 133 ] 
+CMSIS-DAP is a standard interface that describes how various debugging software on a host PC can communicate over USB to firmware running on a hardware debugger, which in turn talks over SWD or JTAG to a CoreSight-enabled ARM Cortex CPU. [ 134 ] [ 135 ] [ 136 ] 
+ DSP enhancement instructions
+ [ edit ] 
+ To improve the ARM architecture for digital signal processing and multimedia applications, DSP instructions were added to the instruction set. [ 137 ] These are signified by an "E" in the name of the ARMv5TE and ARMv5TEJ architectures. E-variants also imply T, D, M, and I.
+ The new instructions are common in digital signal processor (DSP) architectures. They include variations on signed multiply–accumulate , saturated add and subtract , and count leading zeros .
+ First introduced in 1999, this extension of the core instruction set contrasted with ARM's earlier DSP coprocessor known as Piccolo, which employed a distinct, incompatible instruction set whose execution involved a separate program counter. [ 138 ] Piccolo instructions employed a distinct register file of sixteen 32-bit registers, with some instructions combining registers for use as 48-bit accumulators and other instructions addressing 16-bit half-registers. Some instructions were able to operate on two such 16-bit values in parallel. Communication with the Piccolo register file involved load to Piccolo and store from Piccolo coprocessor instructions via two buffers of eight 32-bit entries. Described as reminiscent of other approaches, notably Hitachi's SH-DSP and Motorola's 68356, Piccolo did not employ dedicated local memory and relied on the bandwidth of the ARM core for DSP operand retrieval, impacting concurrent performance. [ 139 ] Piccolo's distinct instruction set also proved not to be a "good compiler target". [ 138 ] 
+ SIMD extensions for multimedia
+ [ edit ] 
+ Introduced in the ARMv6 architecture, this was a precursor to Advanced SIMD, also named Neon . [ 140 ] 
+ Jazelle
+ [ edit ] 
+ Main article: Jazelle 
+ Jazelle DBX (Direct Bytecode eXecution) is a technique that allows Java bytecode to be executed directly in the ARM architecture as a third execution state (and instruction set) alongside the existing ARM and Thumb-mode. Support for this state is signified by the "J" in the ARMv5TEJ architecture, and in ARM9EJ-S and ARM7EJ-S core names. Support for this state is required starting in ARMv6 (except for the ARMv7-M profile), though newer cores only include a trivial implementation that provides no hardware acceleration.
+ Thumb
+ [ edit ] 
+ To improve compiled code density, processors since the ARM7TDMI (released in 1994 [ 141 ] ) have featured the Thumb compressed instruction set , which have their own state. (The "T" in "TDMI" indicates the Thumb feature.) When in this state, the processor executes the Thumb instruction set, a compact 16-bit encoding for a subset of the ARM instruction set. [ 142 ] Most of the Thumb instructions are directly mapped to normal ARM instructions. The space saving comes from making some of the instruction operands implicit and limiting the number of possibilities compared to the ARM instructions executed in the ARM instruction set state.
+ In Thumb, the 16-bit opcodes have less functionality. For example, only branches can be conditional, and many opcodes are restricted to accessing only half of all of the CPU's general-purpose registers. The shorter opcodes give improved code density overall, even though some operations require extra instructions. In situations where the memory port or bus width is constrained to less than 32 bits, the shorter Thumb opcodes allow increased performance compared with 32-bit ARM code, as less program code may need to be loaded into the processor over the constrained memory bandwidth.
+ Unlike processor architectures with variable length (16- or 32-bit) instructions, such as the Cray-1 and Hitachi SuperH , the ARM and Thumb instruction sets exist independently of each other. Embedded hardware, such as the Game Boy Advance , typically have a small amount of RAM accessible with a full 32-bit datapath; the majority is accessed via a 16-bit or narrower secondary datapath. In this situation, it usually makes sense to compile Thumb code and hand-optimise a few of the most CPU-intensive sections using full 32-bit ARM instructions, placing these wider instructions into the 32-bit bus accessible memory.
+ The first processor with a Thumb instruction decoder was the ARM7TDMI. All processors supporting 32-bit instruction sets, starting with ARM9, and including XScale, have included a Thumb instruction decoder. It includes instructions adopted from the Hitachi SuperH (1992), which was licensed by ARM. [ 143 ] ARM's smallest processor families (Cortex M0 and M1) implement only the 16-bit Thumb instruction set for maximum performance in lowest cost applications. ARM processors that do not support 32-bit addressing also omit Thumb.
+ Thumb-2
+ [ edit ] 
+ Thumb-2 technology was introduced in the ARM1156 core , announced in 2003. Thumb-2 extends the limited 16-bit instruction set of Thumb with additional 32-bit instructions to give the instruction set more breadth, thus producing a variable-length instruction set. A stated aim for Thumb-2 was to achieve code density similar to Thumb with performance similar to the ARM instruction set on 32-bit memory.
+ Thumb-2 extends the Thumb instruction set with bit-field manipulation, table branches and conditional execution. At the same time, the ARM instruction set was extended to maintain equivalent functionality in both instruction sets. A new "Unified Assembly Language" (UAL) supports generation of either Thumb or ARM instructions from the same source code; versions of Thumb seen on ARMv7 processors are essentially as capable as ARM code (including the ability to write interrupt handlers). This requires a bit of care, and use of a new "IT" (if-then) instruction, which permits up to four successive instructions to execute based on a tested condition, or on its inverse. When compiling into ARM code, this is ignored, but when compiling into Thumb it generates an actual instruction. For example:
+ ; if (r0 == r1) 
+ CMP r0 , r1 
+ ITE EQ ; ARM: no code ... Thumb: IT instruction 
+ ; then r0 = r2; 
+ MOVEQ r0 , r2 ; ARM: conditional; Thumb: condition via ITE 'T' (then) 
+ ; else r0 = r3; 
+ MOVNE r0 , r3 ; ARM: conditional; Thumb: condition via ITE 'E' (else) 
+ ; recall that the Thumb MOV instruction has no bits to encode "EQ" or "NE". 
+ All ARMv7 chips support the Thumb instruction set. All chips in the Cortex-A series that support ARMv7, all Cortex-R series, and all ARM11 series support both "ARM instruction set state" and "Thumb instruction set state", while chips in the Cortex-M series support only the Thumb instruction set. [ 144 ] [ 145 ] [ 146 ] 
+ Thumb Execution Environment (ThumbEE)
+ [ edit ] 
+ ThumbEE (erroneously called Thumb-2EE in some ARM documentation), which was marketed as Jazelle RCT [ 147 ] (Runtime Compilation Target), was announced in 2005 and deprecated in 2011. It first appeared in the Cortex-A8 processor. ThumbEE is a fourth instruction set state, making small changes to the Thumb-2 extended instruction set. These changes make the instruction set particularly suited to code generated at runtime (e.g. by JIT compilation ) in managed Execution Environments . ThumbEE is a target for languages such as Java , C# , Perl , and Python , and allows JIT compilers to output smaller compiled code without reducing performance. [ citation needed   ] 
+ New features provided by ThumbEE include automatic null pointer checks on every load and store instruction, an instruction to perform an array bounds check, and special instructions that call a handler. In addition, because it utilises Thumb-2 technology, ThumbEE provides access to registers r8–r15 (where the Jazelle/DBX Java VM state is held). [ 148 ] Handlers are small sections of frequently called code, commonly used to implement high level languages, such as allocating memory for a new object. These changes come from repurposing a handful of opcodes, and knowing the core is in the new ThumbEE state.
+ On 23 November 2011, Arm deprecated any use of the ThumbEE instruction set, [ 149 ] and Armv8 removes support for ThumbEE.
+ Floating-point (VFP)
+ [ edit ] 
+ VFP (Vector Floating Point) technology is a floating-point unit (FPU) coprocessor extension to the ARM architecture [ 150 ] (implemented differently in Armv8 – coprocessors not defined there). It provides low-cost single-precision and double-precision floating-point computation fully compliant with the ANSI/IEEE Std 754-1985 Standard for Binary Floating-Point Arithmetic . VFP provides floating-point computation suitable for a wide spectrum of applications such as PDAs, smartphones, voice compression and decompression, three-dimensional graphics and digital audio, printers, set-top boxes, and automotive applications. The VFP architecture was intended to support execution of short "vector mode" instructions, but these operated on each vector element sequentially and thus did not offer the performance of true single instruction, multiple data (SIMD) vector parallelism. This vector mode was therefore removed shortly after its introduction, [ 151 ] to be replaced with the much more powerful Advanced SIMD, also named Neon .
+ Some devices such as the ARM Cortex-A8 have a cut-down VFPLite module instead of a full VFP module, and require roughly ten times more clock cycles per float operation. [ 152 ] Pre-Armv8 architecture implemented floating-point/SIMD with the coprocessor interface. Other floating-point and/or SIMD units found in ARM-based processors using the coprocessor interface include FPA , FPE, iwMMXt , some of which were implemented in software by trapping but could have been implemented in hardware. They provide some of the same functionality as VFP but are not opcode -compatible with it. FPA10 also provides extended precision , but implements correct rounding (required by IEEE 754) only in single precision. [ 153 ] 
+ VFPv1 Obsolete 
+ VFPv2 An optional extension to the ARM instruction set in the ARMv5TE, ARMv5TEJ and ARMv6 architectures. VFPv2 has 16 64-bit FPU registers. 
+ VFPv3 or VFPv3-D32 Implemented on most Cortex-A8 and A9 ARMv7 processors. It is backward-compatible with VFPv2, except that it cannot trap floating-point exceptions. VFPv3 has 32 64-bit FPU registers as standard, adds VCVT instructions to convert between scalar, float and double, adds immediate mode to VMOV such that constants can be loaded into FPU registers. 
+ VFPv3-D16 As above, but with only 16 64-bit FPU registers. Implemented on Cortex-R4 and R5 processors and the Tegra 2 (Cortex-A9). 
+ VFPv3-F16 Uncommon; it supports IEEE754-2008 half-precision (16-bit) floating point as a storage format. 
+ VFPv4 or VFPv4-D32 Implemented on Cortex-A12 and A15 ARMv7 processors, Cortex-A7 optionally has VFPv4-D32 in the case of an FPU with Neon. [ 154 ] VFPv4 has 32 64-bit FPU registers as standard, adds both half-precision support as a storage format and fused multiply-accumulate instructions to the features of VFPv3. 
+ VFPv4-D16 As above, but it has only 16 64-bit FPU registers. Implemented on Cortex-A5 and A7 processors in the case of an FPU without Neon. [ 154 ] 
+ VFPv5-D16-M Implemented on Cortex-M7 when single and double-precision floating-point core option exists. 
+ In Debian Linux and derivatives such as Ubuntu and Linux Mint , armhf ( ARM hard float ) refers to the ARMv7 architecture including the additional VFP3-D16 floating-point hardware extension (and Thumb-2) above. Software packages and cross-compiler tools use the armhf vs. arm/armel suffixes to differentiate. [ 155 ] 
+ Advanced SIMD (Neon)
+ [ edit ] 
+ The Advanced SIMD extension (also known as Neon or "MPE" Media Processing Engine) is a combined 64- and 128-bit SIMD instruction set that provides standardised acceleration for media and signal processing applications. Neon is included in all Cortex-A8 devices, but is optional in Cortex-A9 devices. [ 156 ] Neon can execute MP3 audio decoding on CPUs running at 10 MHz, and can run the GSM adaptive multi-rate (AMR) speech codec at 13 MHz. It features a comprehensive instruction set, separate register files, and independent execution hardware. [ 157 ] Neon supports 8-, 16-, 32-, and 64-bit integer and single-precision (32-bit) floating-point data and SIMD operations for handling audio and video processing as well as graphics and gaming processing. In AArch64, Advanced SIMD also supports vector arithmetic on two double-precision elements in a 128-bit register. [ 158 ] In Neon, the SIMD supports up to 16 operations at the same time. The Neon hardware shares the same floating-point registers as used in VFP. Devices such as the ARM Cortex-A8 and Cortex-A9 support 128-bit vectors, but will execute with 64 bits at a time, [ 152 ] whereas some more powerful CPUs such as Cortex-A15 can execute 128 bits at a time. [ 159 ] [ 160 ] 
+ A quirk of Neon in Armv7 devices is that it flushes all subnormal numbers to zero, and as a result the GCC compiler will not use it unless -funsafe-math-optimizations , which allows losing denormals, is turned on. "Enhanced" Neon defined since Armv8 does not have this quirk, but as of GCC 8.2 the same flag is still required to enable Neon instructions. [ 161 ] On the other hand, GCC does consider Neon safe on AArch64 for Armv8.
+ ProjectNe10 is ARM's first open-source project (from its inception; while they acquired an older project, now named Mbed TLS ). The Ne10 library is a set of common, useful functions written in both Neon and C (for compatibility). The library was created to allow developers to use Neon optimisations without learning Neon, but it also serves as a set of highly optimised Neon intrinsic and assembly code examples for common DSP, arithmetic, and image processing routines. The source code is available on GitHub. [ 162 ] 
+ ARM Helium technology
+ [ edit ] 
+ Helium is the M-Profile Vector Extension (MVE). It adds more than 150 scalar and vector instructions. [ 163 ] 
+ Security extensions
+ [ edit ] 
+ TrustZone (for Cortex-A profile)
+ [ edit ] 
+ The Security Extensions, marketed as TrustZone Technology, is in ARMv6KZ and later application profile architectures. It provides a low-cost alternative to adding another dedicated security core to an SoC, by providing two virtual processors backed by hardware based access control. This lets the application core switch between two states, referred to as worlds (to reduce confusion with other names for capability domains), to prevent information leaking from the more trusted world (the Secure world ) to the less trusted world (the Normal world ). [ 164 ] This world switch is generally orthogonal to all other capabilities of the processor, thus each world can operate independently of the other while using the same core. Memory and peripherals are then made aware of the operating world of the core and may use this to provide access control to secrets and code on the device. [ 165 ] 
+ Typically, a rich operating system is run in the less trusted world, with smaller security-specialised code in the more trusted world, aiming to reduce the attack surface . Typical applications include DRM functionality for controlling the use of media on ARM-based devices, [ 166 ] and preventing any unapproved use of the device.
+ In practice, since the specific implementation details of proprietary TrustZone implementations have not been publicly disclosed for review, it is unclear what level of assurance is provided for a given threat model , but they are not immune from attack. [ 167 ] [ 168 ] 
+ Open Virtualization [ 169 ] is an open source implementation of the trusted world architecture for TrustZone.
+ AMD has licensed and incorporated TrustZone technology into its Secure Processor Technology . [ 170 ] AMD's APUs include a Cortex-A5 processor for handling secure processing, which is enabled in some, but not all products. [ 171 ] [ 172 ] [ 173 ] In fact, the Cortex-A5 TrustZone core had been included in earlier AMD products, but was not enabled due to time constraints. [ 172 ] 
+ Samsung Knox uses TrustZone for purposes such as detecting modifications to the kernel, storing certificates and attestating keys. [ 174 ] 
+ TrustZone for Armv8-M (for Cortex-M profile)
+ [ edit ] 
+ The Security Extension, marketed as TrustZone for Armv8-M Technology, was introduced in the Armv8-M architecture. While containing similar concepts to TrustZone for Armv8-A, it has a different architectural design, as world switching is performed using branch instructions instead of using exceptions. [ 175 ] It also supports safe interleaved interrupt handling from either world regardless of the current security state. Together these features provide low latency calls to the secure world and responsive interrupt handling. ARM provides a reference stack of secure world code in the form of Trusted Firmware for M and PSA Certified .
+ No-execute page protection
+ [ edit ] 
+ As of ARMv6, the ARM architecture supports no-execute page protection , which is referred to as XN , for eXecute Never . [ 176 ] 
+ Large Physical Address Extension (LPAE)
+ [ edit ] 
+ The Large Physical Address Extension (LPAE), which extends the physical address size from 32 bits to 40 bits, was added to the Armv7-A architecture in 2011. [ 177 ] 
+ The physical address size may be even larger in processors based on the 64-bit (Armv8-A) architecture. For example, it is 44 bits in Cortex-A75 and Cortex-A65AE. [ 178 ] 
+ Armv8-R and Armv8-M
+ [ edit ] 
+ The Armv8-R and Armv8-M architectures, announced after the Armv8-A architecture, share some features with Armv8-A. However, Armv8-M does not include any 64-bit AArch64 instructions, and Armv8-R originally did not include any AArch64 instructions; those instructions were added to Armv8-R later.
+ Armv8.1-M
+ [ edit ] 
+ The Armv8.1-M architecture, announced in February 2019, is an enhancement of the Armv8-M architecture. It brings new features including:
+ A new vector instruction set extension. The M-Profile Vector Extension (MVE), or Helium, is for signal processing and machine learning applications.
+ Additional instruction set enhancements for loops and branches (Low Overhead Branch Extension).
+ Instructions for half-precision floating-point support.
+ Instruction set enhancement for TrustZone management for Floating Point Unit (FPU).
+ New memory attribute in the Memory Protection Unit (MPU).
+ Enhancements in debug including Performance Monitoring Unit (PMU), Unprivileged Debug Extension, and additional debug support focus on signal processing application developments.
+ Reliability, Availability and Serviceability (RAS) extension.
+ 64/32-bit architecture
+ [ edit ] 
+ Main article: AArch64 
+ Armv8-A Platform with Cortex A57/A53 MPCore big.LITTLE CPU chip 
+ Armv8
+ [ edit ] 
+ Armv8-A
+ [ edit ] 
+ See also: Comparison of Armv8-A processors 
+ Announced in October 2011, [ 14 ] Armv8-A (often called ARMv8 while the Armv8-R is also available) represents a fundamental change to the ARM architecture. It supports two Execution states : a 64-bit state named AArch64 and a 32-bit state named AArch32 . In the AArch64 state, a new 64-bit A64 instruction set is supported; in the AArch32 state, two instruction sets are supported: the original 32-bit instruction set, named A32 , and the 32-bit Thumb-2 instruction set, named T32 . AArch32 provides user-space compatibility with Armv7-A. The processor state can change on an Exception level change; this allows 32-bit applications to be executed in AArch32 state under a 64-bit OS whose kernel executes in AArch64 state, and allows a 32-bit OS to run in AArch32 state under the control of a 64-bit hypervisor running in AArch64 state. [ 1 ] ARM announced their Cortex-A53 and Cortex-A57 cores on 30 October 2012. [ 80 ] Apple was the first to release an Armv8-A compatible core in a consumer product ( Apple A7 in iPhone 5S ). AppliedMicro , using an FPGA , was the first to demo Armv8-A. [ 179 ] The first Armv8-A SoC from Samsung is the Exynos 5433 used in the Galaxy Note 4 , which features two clusters of four Cortex-A57 and Cortex-A53 cores in a big.LITTLE configuration; but it will run only in AArch32 mode. [ 180 ] 
+ To both AArch32 and AArch64, Armv8-A makes VFPv3/v4 and advanced SIMD (Neon) standard. It also adds cryptography instructions supporting AES , SHA-1 / SHA-256 and finite field arithmetic . [ 181 ] AArch64 was introduced in Armv8-A and its subsequent revision. Armv8-M is 32-bit, and Armv8-R has both 32-bit and AArch64 variants. [ 182 ] [ 183 ] 
+ An ARMv8-A processor can support one or both of AArch32 and AArch64; it may support AArch32 and AArch64 at lower Exception levels and only AArch64 at higher Exception levels. [ 184 ] For example, the ARM Cortex-A32 supports only AArch32, [ 185 ] the ARM Cortex-A34 supports only AArch64, [ 186 ] and the ARM Cortex-A72 supports both AArch64 and AArch32. [ 187 ] An ARMv9-A processor must support AArch64 at all Exception levels, and may support AArch32 at EL0. [ 184 ] 
+ Armv8-R
+ [ edit ] 
+ Optional AArch64 support was added to the Armv8-R profile, with the first ARM core implementing it being the Cortex-R82. [ 188 ] It adds the A64 instruction set.
+ Armv9
+ [ edit ] 
+ Not to be confused with ARM9 . 
+ Armv9-A
+ [ edit ] 
+ [</span>icon<span typeof=\"mw:Entity\" id=\"mwCuU\">]</span>","txt":"[icon]"}]]}'> This section needs expansion with: more details, technology changes like: CCA, SVE2, artificial intelligence, energy efficiency. You can help by adding missing information . ( May 2026 ) 
+ Announced in March 2021, the updated architecture places a focus on secure execution and compartmentalisation . [ 189 ] [ 190 ] The first ARMv9-A processors were released later that year, including the Cortex-A510, Cortex-A710 and Cortex-X2. [ 191 ] [ 192 ] 
+ Arm SystemReady
+ [ edit ] 
+ Arm SystemReady is a compliance program that helps ensure the interoperability of an operating system on Arm-based hardware from datacenter servers to industrial edge and IoT devices. The key building blocks of the program are the specifications for minimum hardware and firmware requirements that the operating systems and hypervisors can rely upon. These specifications are: [ 193 ] 
+ Base System Architecture (BSA) [ 194 ] and the market segment specific supplements (e.g., PC BSA, Server BSA) [ 195 ] 
+ Base Boot Requirements (BBR) [ 196 ] and Base Boot Security Requirements (BBSR) [ 197 ] 
+ These specifications are co-developed by Arm and its partners in the System Architecture Advisory Committee (SystemArchAC).
+ Architecture Compliance Suite (ACS) is the test tools that help to check the compliance of these specifications. The Arm SystemReady Requirements Specification documents the requirements of the certifications. [ 198 ] 
+ This program was introduced by Arm in 2020 at the first DevSummit event. Its predecessor Arm ServerReady was introduced in 2018 at the Arm TechCon event. This program currently includes two bands:
+ SystemReady Band: this band focuses on operating system interoperability for Advanced Configuration and Power Interface ACPI environments, where generic operating systems can be installed on either new or old hardware without modification. This band is relevant for systems using Windows , Linux , VMware , and BSD environments. [ 199 ] 
+ SystemReady Devicetree Band: this band optimizes install and boot for embedded systems where devicetree is the preferred method of describing hardware, with a focus on forward compatibility. This applies to Linux distributions and BSD environments specifically. [ 200 ] 
+ PSA Certified
+ [ edit ] 
+ PSA Certified , formerly named Platform Security Architecture, is an architecture-agnostic security framework and evaluation scheme. It is intended to help secure Internet of things (IoT) devices built on system-on-a-chip (SoC) processors. [ 201 ] It was introduced to increase security where a full trusted execution environment is too large or complex. [ 202 ] 
+ The architecture was introduced by Arm in 2017 at the annual TechCon event. [ 202 ] [ 203 ] Although the scheme is architecture agnostic, it was first implemented on Arm Cortex-M processor cores intended for microcontroller use. PSA Certified includes freely available threat models and security analyses that demonstrate the process for deciding on security features in common IoT products. [ 204 ] It also provides freely downloadable application programming interface (API) packages, architectural specifications, open-source firmware implementations, and related test suites. [ 205 ] 
+ Following the development of the architecture security framework in 2017, the PSA Certified assurance scheme launched two years later at Embedded World in 2019. [ 206 ] PSA Certified offers a multi-level security evaluation scheme for chip vendors, OS providers and IoT device makers. [ 207 ] The Embedded World presentation introduced chip vendors to Level 1 Certification. A draft of Level 2 protection was presented at the same time. [ 208 ] Level 2 certification became a usable standard in February 2020. [ 209 ] 
+ The certification was created by PSA Joint Stakeholders to enable a security-by-design approach for a diverse set of IoT products. PSA Certified specifications are implementation and architecture agnostic, as a result they can be applied to any chip, software or device. [ 210 ] [ 208 ] The certification also removes industry fragmentation for IoT product manufacturers and developers. [ 211 ] 
+ Operating system support
+ [ edit ] 
+ 32-bit operating systems
+ [ edit ] 
+ Historical operating systems
+ [ edit ] 
+ The first 32-bit ARM-based personal computer, the Acorn Archimedes , was originally intended to run an ambitious operating system called ARX . The machines shipped with RISC OS , which was also used on later ARM-based systems from Acorn and other vendors. Some early Acorn machines were also able to run a Unix port called RISC iX . (Neither is to be confused with RISC/os , a discontinued Unix variant for the MIPS architecture.)
+ Embedded operating systems
+ [ edit ] 
+ The 32-bit ARM architecture is supported by a large number of embedded and real-time operating systems , including:
+ {{cite web |url=http://www.microware.com/index.php/specifications |title=OS-9 Specifications |publisher=[[Microware]] |access-date=29 April 2014 |archive-date=7 January 2019 |archive-url=https://web.archive.org/web/20190107233402/http://www.microware.com/index.php/specifications |url-status=dead }}</ref>\n* Pharos<ref name=\"Pharos\">{{cite web |url=https://sourceforge.net/projects/rtospharos/ |title=Pharos |website=SourceForge |access-date=24 May 2018}}</ref>\n* [[Plan 9 from Bell Labs|Plan 9]]\n* [[PikeOS]]<ref>{{cite web |url=https://www.arm.com/community/partners/display_product/rw/ProductId/4201/ |title=PikeOS Safe and Secure Virtualization |access-date=10 July 2013}}</ref>\n* [[QNX]]\n* [[RIOT (operating system)|RIOT]]\n* [[RTEMS]]\n* [[RTXC Quadros]]\n* SCIOPTA<ref name=\"sciopta\">{{cite web |url=http://www.sciopta.com/cpu/cpu.html |title=Safety Certified Real-Time Operating Systems – Supported CPUs}}</ref>\n* [[ThreadX]]\n* [[TizenRT]]\n* [[T-Kernel]]\n* [[VxWorks]]\n* [[Windows CE|Windows Embedded Compact]]\n* [[Windows 10 IoT Core]]\n* [[Zephyr (operating system)|Zephyr]]\n",{"template":{"target":{"wt":"Div col end","href":"./Template:Div_col_end"},"params":{},"i":1}}]}'> 
+ A2 
+ Android 
+ ChibiOS/RT 
+ Deos 
+ DRYOS 
+ eCos 
+ embOS 
+ FreeBSD 
+ FreeRTOS 
+ INTEGRITY 
+ Linux 
+ Micro-Controller Operating Systems 
+ Mbed 
+ MINIX 3 
+ MQX 
+ Nucleus PLUS 
+ NuttX 
+ OKL4 
+ Operating System Embedded (OSE)
+ OS-9 [ 212 ] 
+ Pharos [ 213 ] 
+ Plan 9 
+ PikeOS [ 214 ] 
+ QNX 
+ RIOT 
+ RTEMS 
+ RTXC Quadros 
+ SCIOPTA [ 215 ] 
+ ThreadX 
+ TizenRT 
+ T-Kernel 
+ VxWorks 
+ Windows Embedded Compact 
+ Windows 10 IoT Core 
+ Zephyr 
+ Mobile device operating systems
+ [ edit ] 
+ As of July 2026, the 32-bit ARM architecture is a secondary hardware environment for mobile device operating systems. Apple iOS has entirely dropped support for 32-bit hardware, while the operating systems listed below still support it. 
+ {{cite web |last1=Developer |first1=Android |title=Android 17 Compatibility Definition |url=https://source.android.com/docs/compatibility/17/android-17-cdd |website=source.android.com |publisher=Google |access-date=5 July 2026}}</ref><!--- Android 17 still allows an implementation to only support a 32-bit ABI --->\n* [[ChromeOS]]\n* [[Mobian]]\n* [[Sailfish OS|Sailfish]]\n* [[postmarketOS]]\n* [[Tizen]]\n* [[Ubuntu Touch]]\n* [[webOS]]\n",{"template":{"target":{"wt":"Div col end","href":"./Template:Div_col_end"},"params":{},"i":1}}]}'> 
+ Android [ 216 ] 
+ ChromeOS 
+ Mobian 
+ Sailfish 
+ postmarketOS 
+ Tizen 
+ Ubuntu Touch 
+ webOS 
+ Formerly, but now discontinued:
+ Bada 
+ BlackBerry OS / BlackBerry 10 
+ Firefox OS 
+ iOS 10 and earlier
+ MeeGo 
+ Newton OS 
+ Symbian 
+ Windows Mobile 
+ Windows 10 Mobile 
+ Windows Phone 
+ Windows RT 
+ Desktop and server operating systems
+ [ edit ] 
+ The 32-bit ARM architecture is supported by RISC OS and by multiple Unix-like operating systems including:
+ FreeBSD 
+ NetBSD 
+ OpenBSD 
+ OpenSolaris [ 217 ] 
+ several Linux distributions, such as:
+ Debian 
+ Armbian 
+ Gentoo 
+ Ubuntu 
+ Raspberry Pi OS (formerly Raspbian)
+ Slackware 
+ 64-bit operating systems
+ [ edit ] 
+ Embedded operating systems
+ [ edit ] 
+ INTEGRITY [ 218 ] 
+ OSE [ 219 ] 
+ SCIOPTA [ 215 ] 
+ seL4 [ 220 ] 
+ Pharos [ 213 ] 
+ FreeRTOS 
+ QNX [ 221 ] 
+ VxWorks [ 222 ] 
+ Zephyr 
+ Mobile device operating systems
+ [ edit ] 
+ Android supports Armv8-A in Android Lollipop (5.0) and later.
+ iOS supports Armv8-A in iOS 7 and later on 64-bit Apple SoCs . iOS 11 and later, and iPadOS , only support 64-bit ARM processors and applications.
+ HarmonyOS was developed specifically for ARM processors, starting from its launch on 2024 in 5.0 and later.
+ Mobian 
+ PostmarketOS 
+ Arch Linux ARM 
+ Manjaro [ 223 ] 
+ Desktop and server operating systems
+ [ edit ] 
+ Support for Armv8-A was merged into the Linux kernel version 3.7 in late 2012. [ 224 ] Armv8-A is supported by a number of Linux distributions , such as:
+ Debian [ 225 ] [ 226 ] 
+ Armbian 
+ Alpine Linux 
+ Ubuntu [ 227 ] 
+ Fedora [ 228 ] 
+ NixOS [ 229 ] 
+ openSUSE [ 230 ] 
+ SUSE Linux Enterprise [ 231 ] 
+ RHEL [ 232 ] 
+ Raspberry Pi OS (formerly Raspbian)
+ Slackware 
+ Support for Armv8-A was merged into FreeBSD in late 2014. [ 233 ] 
+ OpenBSD has Armv8 support as of 2023 [ update ] . [ 234 ] 
+ NetBSD has Armv8 support since early 2018. [ 235 ] 
+ Windows - Windows 10 runs 32-bit " x86 and 32-bit ARM applications", [ 236 ] as well as native ARM64 desktop apps; [ 237 ] [ 238 ] Windows 11 runs native ARM64 apps and can also run x86 and x86-64 apps via emulation. Support for 64-bit ARM apps in the Microsoft Store has been available since November 2018. [ 239 ] 
+ macOS has ARM support since late 2020; the first release to support ARM is macOS Big Sur . [ 240 ] Rosetta 2 adds support for x86-64 applications but not virtualization of x86-64 computer platforms. [ 241 ] 
+ Porting to 32- or 64-bit ARM operating systems
+ [ edit ] 
+ Windows applications recompiled for ARM and linked with Winelib, from the Wine project, can run on 32-bit or 64-bit ARM in Linux, FreeBSD, or other compatible operating systems. [ 242 ] [ 243 ] x86 binaries, e.g. when not specially compiled for ARM, have been demonstrated on ARM using QEMU with Wine (on Linux and more ), [ citation needed   ] but do not work at full speed or same capability as with Winelib.
+ Notes
+ [ edit ] 
+ ↑ Formerly an acronym for Advanced RISC Machines and originally Acorn RISC Machine 
+ ↑ Using 32-bit words, 4 Mbit/s corresponds to 1 MIPS . 
+ ↑ Available references do not mention which design team this was, but given the timing and known history of designs of the era, it is likely this was the National Semiconductor team whose NS32016 suffered from a large number of bugs. 
+ ↑ Matt Evans notes that it appears the faster versions were simply binned higher, and appear to have no underlying changes. [ 40 ] 
+ See also
+ [ edit ] 
+ Electronics portal 
+ Amber – an open-source ARM-compatible processor core
+ AMULET – an asynchronous implementation of the ARM architecture
+ Apple silicon 
+ ARM Accredited Engineer – certification program
+ ARM big.LITTLE – ARM's heterogeneous computing architecture
+ DynamIQ 
+ ARMulator – an instruction set simulator
+ Comparison of ARM processors 
+ Comparison of instruction set architectures 
+ Meltdown (security vulnerability) [ 244 ] 
+ Reduced instruction set computer (RISC)
+ RISC-V 
+ Spectre (security vulnerability) 
+ Unicore – a 32-register architecture based heavily on a 32-bit ARM
+ References
+ [ edit ] 
+ Citations
+ [ edit ] 
+ 1 2 3 4 5 6 Grisenthwaite, Richard (2011). "ARMv8-A Technology Preview" (PDF) . Archived from the original (PDF) on 11 November 2011 . Retrieved 31 October 2011 . 
+ ↑ "6.1.2.1 VFP register usage conventions" . Procedure Call Standard for the ARM Architecture . Arm Holdings . 6 October 2023 . Retrieved 22 August 2024 . 
+ 1 2 Wilson, Roger (2 November 1988). "Some facts about the Acorn RISC Machine" . Newsgroup : comp.arch . Retrieved 25 May 2007 . 
+ 1 2 Hachman, Mark (14 October 2002). "ARM Cores Climb into 3G Territory" . ExtremeTech . Retrieved 24 May 2018 . 
+ ↑ Turley, Jim (18 December 2022). "The Two Percent Solution" . Embedded . Retrieved 29 May 2026 . 
+ ↑ "Snapdragon vs Intel: Buyer's Guide to Next-Gen Processors" . Geekom . 26 September 2025 . Retrieved 29 May 2026 . 
+ ↑ Cutress, Ian (22 June 2020). "New #1 Supercomputer: Fujitsu's Fugaku and A64FX take Arm to the Top with 415 PetaFLOPs" . anandtech.com . Archived from the original on 12 June 2025 . Retrieved 25 January 2021 . 
+ ↑ Segars, Simon (18 October 2021). "Arm Partners Have Shipped 200 Billion Chips" . Arm Newsroom . Retrieved 29 May 2026 . 
+ ↑ "Enabling Mass IoT connectivity as ARM partners ship 100 billion chips" . community.arm.com . 27 February 2017. Archived from the original on 27 November 2018 . Retrieved 8 April 2020 . the cumulative deployment of 100 billion chips, half of which shipped in the last four years. [..] why not a trillion or more? That is our target, seeing a trillion connected devices deployed over the next two decades. 
+ ↑ "MCU Market on Migration Path to 32-bit and ARM-based Devices: 32-bit tops in sales; 16-bit leads in unit shipments" . IC Insights. 25 April 2013. Archived from the original on 7 July 2014 . Retrieved 29 May 2026 . 
+ ↑ Turley, Jim (18 December 2002). "The Two Percent Solution" . embedded.com. Archived from the original on 15 February 2023. 
+ ↑ Prickett Morgan, Timothy (1 February 2011). "Arm Holdings eager for PC and server expansion" . The Register . Retrieved 29 May 2026 . 
+ ↑ McGuire-Balanza, Kerry (11 May 2010). "ARM from zero to billions in 25 short years" . Arm Holdings . Archived from the original on 29 November 2014 . Retrieved 8 November 2012 . 
+ 1 2 "ARM Discloses Technical Details Of The Next Version Of The ARM Architecture" . www.arm.com (Press release). 27 October 2011. Archived from the original on 1 January 2019 . Retrieved 29 May 2026 . 
+ ↑ "Announcing the ARM Neoverse N1 Platform" . community.arm.com . 20 February 2019. Archived from the original on 19 June 2020 . Retrieved 8 April 2020 . 
+ ↑ Fairbairn, Douglas (31 January 2012). "Oral History of Sophie Wilson" (PDF) . Computer History Museum . Archived (PDF) from the original on 3 March 2016 . Retrieved 29 May 2026 . 
+ ↑ Smith, Tony (30 November 2011). "The BBC Micro turns 30" . The Register Hardware . Archived from the original on 12 December 2011 . Retrieved 12 December 2011 . 
+ ↑ Polsson, Ken (29 April 2017). "Chronology of Microprocessors" . Processortimeline.info . Archived from the original on 9 August 2018 . Retrieved 27 September 2013 . 
+ ↑ Leedy, Glenn (April 1983). "The National Semiconductor NS16000 Microprocessor Family" . Byte . pp. 53– 66 . Retrieved 29 May 2026 . 
+ ↑ Evans 2019 , 6:00. 
+ ↑ Manners, David (29 April 1998). "ARM's way" . Electronics Weekly . Archived from the original on 29 July 2012 . Retrieved 16 October 2012 . 
+ ↑ Evans 2019 , 5:30. 
+ 1 2 Evans 2019 , 7:45. 
+ ↑ Evans 2019 , 8:30. 
+ ↑ "ARM's way" . www.electronicsweekly.com . 29 April 1998. Archived from the original on 29 July 2012 . Retrieved 29 May 2026 . 
+ ↑ Chisnall, David (23 August 2010). Understanding ARM Architectures . Retrieved 26 May 2013 . 
+ ↑ Bateman, Selby (22 September 1986). "Bill Mench – The Brains Behind The Brains" . commodore.ca . Retrieved 29 May 2026 . 
+ ↑ Evans 2019 , 9:00. 
+ ↑ Furber, Stephen B. (2000). ARM system-on-chip architecture . Boston: Addison-Wesley. ISBN 0-201-67519-6 . 
+ ↑ Evans 2019 , 9:50. 
+ ↑ Evans 2019 , 23:30. 
+ ↑ Evans 2019 , 26:00. 
+ ↑ "ARM Instruction Set design history with Sophie Wilson (Part 3)" . 10 May 2015. Archived from the original on 11 December 2021 . Retrieved 25 May 2020 – via YouTube. 
+ ↑ "Oral History of Sophie Wilson – 2012 Computer History Museum Fellow" (PDF) . Computer History Museum . 31 January 2012 . Retrieved 25 May 2020 . 
+ ↑ Harker, T. (Summer 2009). "ARM gets serious about IP (Second in a two-part series [Associated Editors' View]". IEEE Solid-State Circuits Magazine . 1 (3): 8– 69. doi : 10.1109/MSSC.2009.933674 . ISSN 1943-0590 . S2CID 36567166 . 
+ ↑ Evans 2019 , 20:30. 
+ ↑ "Chris's Acorns: Acorn OEM Products" . chrisacorns.computinghistory.org.uk . Retrieved 29 May 2026 . 
+ ↑ "Acorn Computers Announce the Availability of an Evaluation System For Their Single Chip, 32-Bit Reduced Instruction Set Computer - the ARM" (PDF) . Chris's Acorns (Press release). Acorn Computers . 7 July 1986 . Retrieved 29 May 2026 . 
+ ↑ "Acorn A500 second processor" . Chris's Acorns . Retrieved 29 May 2026 . 
+ ↑ Evans 2019 , 22:00. 
+ ↑ Evans 2019 , 21:30. 
+ ↑ Evans 2019 , 22:0030. 
+ ↑ "Acorn A500 (prototype)" . Chris's Acorns . Retrieved 29 May 2026 . 
+ 1 2 Evans 2019 , 14:00. 
+ ↑ "From one Arm to the next! ARM Processors and Architectures" . Archived from the original on 3 October 2010 . Retrieved 31 May 2022 . 
+ ↑ Levy, Markus. "The History of The ARM Architecture: From Inception to IPO" (PDF) . Archived from the original (PDF) on 18 July 2022 . Retrieved 18 July 2022 . 
+ ↑ Introducing the Commodore Amiga 3000 (PDF) . Commodore-Amiga, Inc. 1991. 
+ ↑ "Computer MIPS and MFLOPS Speed Claims 1980 to 1996" . www.roylongbottom.org.uk . Retrieved 29 May 2026 . 
+ ↑ Santanu Chattopadhyay (2010). Embedded System Design . PHI Learning Pvt. Ltd. p. 9. ISBN 978-81-203-4024-4 . 
+ ↑ Murray, Richard (2004). "32 bit operation" . Retrieved 29 May 2026 . 
+ ↑ "Sanyo to Second-Source, Extend, Acorn RISC Machine Family" . 23 April 1988. p. 5 . Retrieved 1 February 2026 . 
+ ↑ "ARM Company Milestones" . ARM . Archived from the original on 20 April 2015 . Retrieved 8 April 2015 . 
+ ↑ Andrews, Jason (2005). "3 SoC Verification Topics for the ARM Architecture". Co-verification of hardware and software for ARM SoC design . Oxford, UK: Elsevier . pp. 69 . ISBN 0-7506-7730-9 . ARM started as a branch of Acorn Computer in Cambridge, England, with the formation of a joint venture between Acorn, Apple and VLSI Technology. A team of twelve employees produced the design of the first ARM microprocessor between 1983 and 1985. 
+ ↑ Weber, Jonathan (28 November 1990). "Apple to Join Acorn, VLSI in Chip-Making Venture" . Los Angeles Times . Los Angeles . Retrieved 29 May 2026 . Apple has invested about $3 million (roughly 1.5 million pounds) for a 30% interest in the company, dubbed Advanced Risc Machines Ltd. (ARM) [...] 
+ ↑ "ARM Corporate Backgrounder" (PDF) . ARM . Archived from the original (PDF) on 4 October 2006. 
+ ↑ Montanaro, James; et al. (1997). "A 160-MHz, 32-b, 0.5-W CMOS RISC Microprocessor" (PDF) . Digital Technical Journal . 9 (1): 49– 62. Archived from the original (PDF) on 18 January 2024. 
+ ↑ DeMone, Paul (9 November 2000). "ARM's Race to Embedded World Domination" . Real World Technologies . Retrieved 6 October 2015 . 
+ ↑ "March of the Machines" . technologyreview.com . MIT Technology Review . 20 April 2010. Archived from the original on 16 October 2015 . Retrieved 6 October 2015 . 
+ ↑ Krazit, Tom (3 April 2006). "ARMed for the living room" . CNET. 
+ 1 2 Fitzpatrick, J. (2011). "An Interview with Steve Furber" . Communications of the ACM . 54 (5): 34– 39. doi : 10.1145/1941487.1941501 . 
+ ↑ Robinson, Tracy (12 February 2014). "Celebrating 50 Billion shipped ARM-powered Chips" . ARM Connected Community . Archived from the original on 20 December 2015 . Retrieved 31 January 2016 . 
+ ↑ Murry, Sarah (3 March 2014). "ARM's Reach: 50 Billion Chip Milestone" . Broadcom . Archived from the original on 16 September 2015. 
+ ↑ Brown, Eric (10 August 2009). "ARM netbook ships with detachable tablet" . LinuxDevices . Retrieved 19 August 2009 . 
+ ↑ Clarke, Peter (7 January 2016). "Amazon Now Sells Own ARM chips" . EE Times . Retrieved 29 May 2026 . 
+ ↑ "MACOM Successfully Completes Acquisition of AppliedMicro" (Press release). MACOM . Retrieved 3 July 2026 . 
+ ↑ Frumusanu, Andrei. "ARM Details Built on ARM Cortex Technology License" . AnandTech . Archived from the original on 31 May 2016 . Retrieved 26 May 2019 . 
+ ↑ Cutress, Ian. "ARM Flexible Access: Design the SoC Before Spending Money" . AnandTech . Archived from the original on 16 July 2019 . Retrieved 9 October 2019 . 
+ ↑ "ARM Flexible Access Frequently Asked Questions" . ARM . Retrieved 29 May 2026 . 
+ ↑ Nolting, Stephan (15 May 2012). "STORM CORE Processor System" (PDF) . OpenCores . Archived from the original (PDF) on 13 September 2013. 
+ ↑ ZAP on GitHub 
+ ↑ "Cortex-M23 Product Support" . ARM . Retrieved 29 May 2026 . 
+ ↑ "Cortex-M33 Product Support" . ARM . Retrieved 29 May 2026 . 
+ ↑ "ARMv8-M Architecture Simplifies Security for Smart Embedded" . ARM . Retrieved 10 November 2015 . 
+ ↑ Ltd, Arm. "M-Profile Architectures" . Arm | The Architecture for the Digital World . Retrieved 29 August 2023 . 
+ ↑ "ARMv8-R Architecture" . Retrieved 10 July 2015 . 
+ ↑ Craske, Simon (October 2013). "ARM Cortex-R Architecture" (PDF) . Arm Holdings. Archived from the original (PDF) on 6 April 2014 . Retrieved 1 February 2014 . 
+ ↑ Smith, Ryan (20 September 2016). "ARM Announces Cortex-R52 CPU: Deterministic & Safe, for ADAS & More" . AnandTech . Archived from the original on 21 September 2016 . Retrieved 20 September 2016 . 
+ ↑ "Cortex-A32 Processor" . ARM . Retrieved 10 October 2019 . 
+ ↑ "Cortex-A35 Processor" . ARM . Retrieved 10 November 2015 . 
+ 1 2 "ARM Launches Cortex-A50 Series, the World's Most Energy-Efficient 64-bit Processors" (Press release). Arm Holdings . Retrieved 31 October 2012 . 
+ ↑ "Cortex-A72 Processor" . ARM . Retrieved 10 July 2015 . 
+ ↑ "Cortex-A73 Processor" . ARM . Retrieved 2 June 2016 . 
+ ↑ "ARMv8-A Architecture" . Retrieved 10 July 2015 . 
+ ↑ "Cavium Thunder X ups the ARM core count to 48 on a single chip" . Semiaccurate . SemiAccurate . 3 June 2014. Archived from the original on 6 March 2018 . Retrieved 9 December 2014 . 
+ ↑ "Cavium at Supercomputing 2014" . Yahoo Finance . 17 November 2014. Archived from the original on 16 October 2015 . Retrieved 15 January 2017 . 
+ ↑ Burt, Jeff (17 November 2014). "Cray to Evaluate ARM Chips in Its Supercomputers" . eWeek . 
+ ↑ "Samsung Announces Exynos 8890 with Cat.12/13 Modem and Custom CPU" . AnandTech . Archived from the original on 12 November 2015. 
+ ↑ "Cortex-A34 Processor" . ARM . Retrieved 10 October 2019 . 
+ ↑ "D21500 [ AARCH64 ] Add support for Broadcom Vulcan" . reviews.llvm.org . 
+ ↑ "Cortex-A55 Processor" . ARM . Retrieved 29 May 2017 . 
+ ↑ "Cortex-A75 Processor" . ARM . Retrieved 29 May 2017 . 
+ ↑ "Cortex-A76 Product Support" . ARM . Retrieved 29 May 2026 . 
+ ↑ Berenice Mann (April 2017). "ARM Architecture – ARMv8.2-A evolution and delivery" . community.ARM.com . 
+ ↑ Frumusanu, Andrei. "Samsung Announces the Exynos 9825 SoC: First 7nm EUV Silicon Chip" . AnandTech . Archived from the original on 7 August 2019 . Retrieved 11 October 2019 . 
+ ↑ "Fujitsu began to produce Japan's billions of super-calculations with the strongest ARM processor A64FX" . China IT News . Archived from the original on 20 June 2019 . Retrieved 17 August 2019 . ARMv8 SVE (Scalable Vector Extension) chip, which uses 512bit floating point. 
+ ↑ "Cortex-A65AE | Multithreaded CPU for Safety-Critical Automotive Tasks" . ARM . Retrieved 29 May 2026 . can execute two-threads in parallel on each cycle. Each thread can be at different exception levels and run different operating systems. 
+ ↑ Frumusanu, Andrei (16 March 2020). "Marvell Announces ThunderX3: 96 Cores & 384 Thread 3rd Gen ARM Server Processor" . AnandTech . Archived from the original on 16 March 2020 . Retrieved 26 March 2020 . 
+ ↑ "AArch64: add support for newer Apple CPUs" . GitHub . 22 September 2022 . Retrieved 29 May 2026 . 
+ ↑ "New features for the Armv8-A architecture - Architectures and Processors blog - Arm Community blogs - Arm Community" . community.arm.com . 21 September 2020 . Retrieved 28 December 2021 . 
+ ↑ "32/64 bit ARM Execution State support (Aarch32/AArch64) for ARM CPUs" . developer.arm.com . Retrieved 29 May 2026 . 
+ ↑ "Arm's solution to the future needs of AI, security and specialized computing is v9" . Arm . Retrieved 16 August 2021 . 
+ ↑ "First Armv9 Cortex CPUs for Consumer Compute" . community.arm.com . 25 May 2021 . Retrieved 16 August 2021 . 
+ ↑ "Arm Neoverse V3 Core Technical Reference Manual" . developer.arm.com . Retrieved 29 May 2026 . 
+ ↑ "Arm Cortex-X925 Core Technical Reference Manual" . developer.arm.com . Retrieved 29 May 2026 . 
+ ↑ "Cortex-A320 Product Support" . developer.arm.com . Retrieved 29 May 2026 . 
+ ↑ Larabel, Michael (15 June 2024). "Apple M4 Support Added To The LLVM Compiler, Confirming Its ISA Capabilities" . www.phoronix.com . Phoronix Media . Retrieved 29 May 2026 . 
+ ↑ "Arm A-Profile Architecture Developments 2021 - Architectures and Processors blog - Arm Community blogs - Arm Community" . community.arm.com . 8 September 2021 . Retrieved 25 September 2023 . 
+ ↑ "Arm A-Profile Architecture Developments 2022 - Architectures and Processors blog - Arm Community blogs - Arm Community" . community.arm.com . 29 September 2022 . Retrieved 25 September 2023 . 
+ ↑ "Arm A-Profile Architecture Developments 2023 - Architectures and Processors blog - Arm Community blogs - Arm Community" . community.arm.com . 29 September 2022 . Retrieved 11 October 2024 . 
+ ↑ "Arm A-Profile Architecture Developments 2024 - Architectures and Processors blog - Arm Community blogs - Arm Community" . community.arm.com . 29 September 2022 . Retrieved 11 October 2024 . 
+ ↑ "Arm A-Profile Architecture developments 2025 - Architectures and Processors blog - Arm Community blogs - Arm Community" . community.arm.com . 2 October 2025 . Retrieved 15 October 2025 . 
+ ↑ "Line Card" (PDF) . 2003. Archived from the original (PDF) on 20 October 2017 . Retrieved 1 October 2012 . 
+ ↑ Parrish, Kevin (14 July 2011). "One Million ARM Cores Linked to Simulate Brain" . EE Times . Retrieved 2 August 2011 . 
+ 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 ARM Architecture Reference Manual (PDF) (E ed.). ARM. June 2000. pp. v– ix. 
+ 1 2 3 4 5 6 7 8 ARM Architecture Reference Manual (PDF) (I ed.). ARM. July 2005. pp. xiii– xvii. 
+ 1 2 3 ARM Architecture Reference Manual ARMv7-A and ARMv7-R edition (PDF) (C.c ed.). ARM. p. D12-2513. 
+ ↑ Armv7-M Architecture Reference Manual . ARM. 
+ ↑ "ARMv8 Instruction Set Overview" (PDF) . ARM. 11 November 2011. A32 & T32 Instruction Sets . Retrieved 29 May 2026 . 
+ ↑ Armv8-M Architecture Reference Manual . ARM. 
+ ↑ "Processor mode" . Arm Holdings . Archived from the original on 15 May 2013 . Retrieved 26 March 2013 . 
+ ↑ "KVM/ARM" (PDF) . Retrieved 29 May 2026 . 
+ ↑ Brash, David (August 2010). Extensions to the ARMv7-A Architecture . 2010 IEEE Hot Chips 22 Symposium (HCS). pp. 1– 21. doi : 10.1109/HOTCHIPS.2010.7480070 . ISBN 978-1-4673-8875-7 . S2CID 46339775 . 
+ ↑ "How does the ARM Compiler support unaligned accesses?" . 2011. Archived from the original on 14 October 2013 . Retrieved 5 October 2013 . 
+ ↑ "Unaligned data access" . Retrieved 5 October 2013 . 
+ ↑ "Configurable multiplier" . Cortex-M0 r0p0 Technical Reference Manual . 
+ ↑ "ARMv7-M Architecture Reference Manual" . Arm . Retrieved 18 July 2022 . 
+ 1 2 "ARMv7-A and ARMv7-R Architecture Reference Manual; Arm Holdings" . arm.com . Retrieved 19 January 2013 . 
+ ↑ "The program status registers" . ARM1156T2F-S Technical Reference Manual r0p4 . Retrieved 3 July 2026 . 
+ ↑ "Condition Codes 1: Condition flags and codes" . ARM Community . 11 September 2013 . Retrieved 26 September 2019 . 
+ ↑ "Instruction cycle counts" . ARM7EJ-S Technical Reference Manual . 
+ ↑ "Documentation – Arm Developer" . developer.arm.com . Retrieved 22 July 2026 . 
+ ↑ 
+ "About the Debug Access Port" . CoreSight Components Technical Reference Manua . 
+ ↑ 
+ "Application Note 179 - Cortex-M3 Embedded Software Development" . 1.3 Debug Access Port (DAP). 
+ ↑ 
+ Anderson, Mike. "Understanding ARM HW Debug Options" (PDF) . 
+ ↑ 
+ "About CMSIS-DAP" . CMSIS-DAP Debugger User's Guide . Archived from the original on 14 July 2012. 
+ ↑ 
+ "CMSIS-DAP" . 
+ ↑ "ARM DSP Instruction Set Extensions" . arm.com . Archived from the original on 14 April 2009 . Retrieved 18 April 2009 . 
+ 1 2 Clarke, Peter (3 May 1999). "EPF: ARC, ARM add DSP extensions to their RISC cores" . EE Times . Retrieved 15 March 2024 . 
+ ↑ Turley, Jim (18 November 1996). "ARM Tunes Piccolo for DSP Performance" (PDF) . Microprocessor Report . Retrieved 15 March 2024 . 
+ ↑ "DSP & SIMD" . Retrieved 10 July 2015 . 
+ ↑ "ARM7TDMI Technical Reference Manual" (PDF) . p. ii. Archived from the original (PDF) on 26 December 2013. 
+ ↑ Jaggar, Dave (1996). ARM Architecture Reference Manual . Prentice Hall. pp. 6– 1. ISBN 978-0-13-736299-8 . 
+ ↑ Willis, Nathan (10 June 2015). "Resurrecting the SuperH architecture" . LWN.net . 
+ ↑ "ARM Processor Instruction Set Architecture" . ARM.com. Archived from the original on 15 April 2009 . Retrieved 18 April 2009 . 
+ ↑ "ARM aims son of Thumb at uCs, ASSPs, SoCs" . Linuxdevices.com. 19 October 2004 . Retrieved 3 July 2026 . 
+ ↑ "ARM Information Center" . Infocenter.arm.com . Retrieved 18 April 2009 . 
+ ↑ "Jazelle" . ARM Ltd. Archived from the original on 2 June 2017. 
+ ↑ Halfhill, Tom R. (2005). "ARM strengthens Java compilers: New 16-Bit Thumb-2EE Instructions Conserve System Memory" (PDF) . Archived from the original (PDF) on 5 October 2007. 
+ ↑ ARM Architecture Reference Manual, Armv7-A and Armv7-R edition, issue C.b, Section A2.10, 25 July 2012. 
+ ↑ "ARM Compiler toolchain Using the Assembler – VFP coprocessor" . ARM.com . Retrieved 20 August 2014 . 
+ ↑ "VFP directives and vector notation" . ARM.com . Retrieved 21 November 2011 . 
+ 1 2 "Differences between ARM Cortex-A8 and Cortex-A9" . Shervin Emami . Retrieved 21 September 2025 . 
+ ↑ "},"date":{"wt":"11 June 1993"},"website":{"wt":"chrisacorns.computinghistory.org.uk"},"publisher":{"wt":"GEC Plessey Semiconductors"},"access-date":{"wt":"26 November 2020"},"quote":{"wt":"In relation to IEEE 754-1985, the FPA achieves conformance in single-precision arithmetic [...] Occasionally, double- and extended-precision multiplications may be produced with an error of 1 or 2 units in the least significant place of the mantissa."}},"i":0}}]}'/> "FPA10 Data Sheet" (PDF) . chrisacorns.computinghistory.org.uk . GEC Plessey Semiconductors. 11 June 1993 . Retrieved 26 November 2020 . In relation to IEEE 754-1985, the FPA achieves conformance in single-precision arithmetic [...] Occasionally, double- and extended-precision multiplications may be produced with an error of 1 or 2 units in the least significant place of the mantissa. 
+ 1 2 "Cortex-A7 MPCore Technical Reference Manual – 1.3 Features" . ARM . Retrieved 11 July 2014 . 
+ ↑ "ArmHardFloatPort – Debian Wiki" . Wiki.debian.org. 20 August 2012 . Retrieved 8 January 2014 . 
+ ↑ "Cortex-A9 Processor" . arm.com . Retrieved 21 November 2011 . 
+ ↑ "About the Cortex-A9 NEON MPE" . arm.com . Retrieved 21 November 2011 . 
+ ↑ Zhang, Yang (27 March 2015). "Arm Neon programming quick reference" . Arm. Archived from the original on 8 August 2026 . Retrieved 1 December 2026 . 
+ ↑ "US20050125476A1" . 
+ ↑ "US20080141004A1" . 
+ ↑ "ARM Options" . GNU Compiler Collection Manual . Retrieved 20 September 2019 . 
+ ↑ Ne10: An open optimized software library project for the ARM Architecture on GitHub 
+ ↑ Yiu, Joseph. "Introduction to ARMv8.1-M architecture" (PDF) . Retrieved 18 July 2022 . 
+ ↑ "The TrustZone hardware architecture" . ARM Developer . 
+ ↑ "Genode – An Exploration of ARM TrustZone Technology" . Retrieved 10 July 2015 . 
+ ↑ "ARM Announces Availability of Mobile Consumer DRM Software Solutions Based on ARM TrustZone Technology" (Press release). News.thomasnet.com . Retrieved 18 April 2009 . 
+ ↑ Laginimaineb (8 October 2015). "Bits, Please!: Full TrustZone exploit for MSM8974" . Bits, Please! . Retrieved 3 May 2016 . 
+ ↑ Di Shen. "Attacking your 'Trusted Core' Exploiting TrustZone on Android" (PDF) . Black Hat Briefings . Retrieved 3 May 2016 . 
+ ↑ "ARM TrustZone and ARM Hypervisor Open Source Software" . Open Virtualization. Archived from the original on 14 June 2013 . Retrieved 14 June 2013 . 
+ ↑ "AMD Secure Technology" . AMD . Archived from the original on 23 July 2016 . Retrieved 6 July 2016 . 
+ ↑ Smith, Ryan (13 June 2012). "AMD 2013 APUs to include ARM Cortex A5 Processor for Trustzone Capabilities" . AnandTech . Archived from the original on 15 June 2012 . Retrieved 6 July 2016 . 
+ 1 2 Shimpi, Anand Lal (29 April 2014). "AMD Beema/Mullins Architecture Architecture & Performance Preview" . AnandTech . Archived from the original on 23 April 2025 . Retrieved 6 July 2016 . 
+ ↑ Walton, Jarred (4 June 2014). "AMD Launches Mobile Kaveri APUs" . AnandTech . Archived from the original on 6 June 2014 . Retrieved 6 July 2016 . 
+ ↑ "Root of Trust" (white paper). Samsung Electronics . April 2016. 
+ ↑ "Relationship between ARM TrustZone technology for ARMv8-M and ARM Cortex-A processors" . ARM Developer . 
+ ↑ "ARM Architecture Reference Manual" (PDF) . p. B4-8. Archived from the original (PDF) on 6 February 2009. APX and XN (execute never) bits have been added in VMSAv6 [Virtual Memory System Architecture] 
+ ↑ ARM Architecture Reference Manual, ARMv7-A and ARMv7-R edition . ARM Limited. 
+ ↑ "Cortex-A65AE" . ARM Developer . Retrieved 26 April 2019 . 
+ ↑ "AppliedMicro Showcases World's First 64-bit ARM v8 Core" (Press release). AppliedMicro. 28 October 2011 . Retrieved 11 February 2014 . 
+ ↑ "Samsung's Exynos 5433 is an A57/A53 ARM SoC" . AnandTech . Archived from the original on 23 April 2025 . Retrieved 17 September 2014 . 
+ ↑ "ARM Cortex-A53 MPCore Processor Technical Reference Manual: Cryptography Extension" . ARM . Retrieved 11 September 2016 . 
+ ↑ "Introduction to the Armv8-M Architecture and its Programmers Model" . 1.1. Arm. p. 8. 107656_0101_01_en . Retrieved 1 December 2026 . 
+ ↑ "R-profile architectures" . Arm. Archived from the original on 16 June 2026 . Retrieved 1 December 2026 . 
+ 1 2 "Impact of implemented Exception levels" . Learn the architecture - AArch64 Exception Model . Arm. 
+ ↑ "Cortex-A32" . Arm Developer . 
+ ↑ "Cortex-A34" . Arm Developer . 
+ ↑ "Cortex-A72" . Arm Developer . 
+ ↑ Frumusanu, Andrei (3 September 2020). "ARM Announced Cortex-R82: First 64-bit Real Time Processor" . AnandTech . Archived from the original on 3 September 2020. 
+ ↑ Frumusanu, Andrei (30 March 2021). "Arm Announces Armv9 Architecture: SVE2, Security, and the Next Decade" . AnandTech . Archived from the original on 30 March 2021. 
+ ↑ Harrod, Alex (30 March 2021). "Arm's Solution to the Future Needs of AI, Security and Specialized Computing is v9" (Press release). Arm Holdings . 
+ ↑ Alcorn, Paul (25 May 2021). "Arm Introduces Armv9 Cortex-X2, A710, and A510 CPUs, New Mali GPUs" . Tom's Hardware . Retrieved 29 October 2025 . 
+ ↑ Sims, Gary (25 May 2021). "Arm Cortex-X2, A710, and A510 deep dive: New Armv9 CPU designs explained" . Android Authority . Retrieved 29 October 2025 . 
+ ↑ "SystemReady Compliance Program" . Arm . 
+ ↑ "Arm Base System Architecture" . Arm . 
+ ↑ "Arm Server Base System Architecture" . Arm . 
+ ↑ "Arm Base Boot Requirements" . Arm . 
+ ↑ "Base Boot Security Requirements" . Arm . 
+ ↑ "Arm SystemReady Requirements Specification" . Arm . 
+ ↑ "Arm SystemReady Band" . Arm . 
+ ↑ "Arm SystemReady Devicetree Band" . Arm . 
+ ↑ Osborne, Charlie. "ARM announces PSA security architecture for IoT devices" . ZDNet. 
+ 1 2 Wong, William (25 October 2017). "ARM's Platform Security Architecture Targets Cortex-M" . Electronic Design . Archived from the original on 8 May 2019. 
+ ↑ Hoffenberg, Steve (31 October 2017). "ARM: Security Isn't Just a Technological Imperative, It's a Social Responsibility" . VDC Research . Archived from the original on 28 September 2023. 
+ ↑ Armasu, Lucian (22 February 2018). "ARM Reveals More Details About Its IoT Platform Security Architecture" . Tom's Hardware . 
+ ↑ Williams, Chris (17 October 2018). "ARM PSA IoT API? BRB... Toolbox of tech to secure net-connected kit opens up some more" . The Register . 
+ ↑ Hayes, Caroline (25 February 2019). "Embedded World: Arm introduces fourth security element to PSA" . Electronics Weekly . 
+ ↑ "PSA Certified: building trust in IoT" . PSA Certified . 
+ 1 2 "PSA Certified–building trust, building value" . EE Times . 4 March 2019. 
+ ↑ "The $6trn importance of security standards and regulation in the IoT era" . IoT Now. 16 March 2020. 
+ ↑ McGregor, Jim (4 March 2019). "Arm Introduces Security Certification Testing For IoT" . Forbes . 
+ ↑ Speed, Richard (26 February 2019). "Azure IoT heads spaceward to maintain connectivity at the edge, courtesy of Inmarsat" . TheRegister . 
+ ↑ "OS-9 Specifications" . Microware . Archived from the original on 7 January 2019 . Retrieved 29 April 2014 . 
+ 1 2 "Pharos" . SourceForge . Retrieved 24 May 2018 . 
+ ↑ "PikeOS Safe and Secure Virtualization" . Retrieved 10 July 2013 . 
+ 1 2 "Safety Certified Real-Time Operating Systems – Supported CPUs" . 
+ ↑ Developer, Android. "Android 17 Compatibility Definition" . source.android.com . Google . Retrieved 5 July 2026 . 
+ ↑ "ARM Platform Port" . opensolaris.org. Archived from the original on 2 December 2012 . Retrieved 29 December 2012 . 
+ ↑ "Green Hills Software's INTEGRITY-based Multivisor Delivers Embedded Industry's First 64-bit Secure Virtualization Solution" . ghs.com . Retrieved 14 March 2018 . 
+ ↑ "Enea OSE real-time operating system for 5G and LTE-A | Enea" . enea.com . Archived from the original on 1 January 2019 . Retrieved 17 April 2018 . 
+ ↑ "Supported Platforms" . docs.sel4.systems . Retrieved 23 November 2018 . 
+ ↑ "QNX Software Development Platform (SDP 7.0) | BlackBerry QNX" . blackberry.qnx.com . Retrieved 27 July 2020 . 
+ ↑ "Wind River Releases 64-Bit VxWorks RTOS" (Press release). Wind River Systems . 28 February 2011 . Retrieved 24 October 2023 . 
+ ↑ "Manjaro-ARM" . Manjaro wiki . 20 June 2022. Archived from the original on 20 July 2025 . Retrieved 14 May 2022 . 
+ ↑ Torvalds, Linus (1 October 2012). "Re: [ GIT PULL ] arm64: Linux kernel port" . Linux kernel mailing list (Mailing list) . Retrieved 2 May 2019 . 
+ ↑ Larabel, Michael (27 February 2013). "64-bit ARM Version of Ubuntu/Debian Is Booting" . Phoronix . Retrieved 17 August 2014 . 
+ ↑ "Debian Project News – August 14th, 2014" . Debian . 14 August 2014 . Retrieved 8 August 2025 . 
+ ↑ "Ubuntu Server for ARM" . ubuntu.com . 
+ ↑ "Architectures/AArch64" . Retrieved 16 January 2015 . 
+ ↑ "NixOS on ARM" . Retrieved 21 March 2025 . 
+ ↑ "Portal:ARM/AArch64" . Retrieved 16 January 2015 . 
+ ↑ "SUSE Linux Enterprise 12 SP2 Release Notes" . Retrieved 11 November 2016 . 
+ ↑ "Red Hat introduces ARM server support for Red Hat Enterprise Linux" . redhat.com . Retrieved 18 January 2019 . 
+ ↑ "64-bit ARM architecture project update" . The FreeBSD Foundation. 24 November 2014. 
+ ↑ "OpenBSD/arm64" . Retrieved 25 September 2023 . 
+ ↑ "NetBSD/arm64" . Retrieved 5 August 2018 . 
+ ↑ "HP, Asus announce first Windows 10 ARM PCs: 20-hour battery life, gigabit LTE" . Ars Technica . Retrieved 22 January 2018 . This new version of Windows 10 is Microsoft's first 64-bit ARM operating system. It'll run x86 and 32-bit ARM applications from the Store, and in due course, 64-bit ARM applications. However, Microsoft hasn't yet finalised its 64-bit ARM SDK. Many pieces are in place (there's a 64-bit ARM compiler, for example), but the company isn't yet taking 64-bit ARM applications submitted to the Store, and there aren't any 64-bit ARM desktop applications either. 
+ ↑ Hassan, Mehedi (10 December 2016). "Windows 10 on ARM64 gets its first compiled apps" . MSPoweruser . 
+ ↑ Filippidis, Katrina (1 June 2018). "VLC becomes one of first ARM64 Windows apps" . Engadget . 
+ ↑ Sweetgall, Marc (15 November 2018). "Official support for Windows 10 on ARM development" . Windows Developer. Windows Blogs . Microsoft . Retrieved 17 December 2019 . 
+ ↑ Gartenberg, Chaim (12 November 2020). "macOS Big Sur is now available to download" . The Verge . Retrieved 13 November 2020 . 
+ ↑ Clover, Juli (23 June 2020). "Rosetta Won't Support x86 Virtualization Apps Running Windows" . MacRumors . Retrieved 13 November 2020 . 
+ ↑ "ARM – The Official Wine Wiki" . Retrieved 10 July 2015 . 
+ ↑ "ARM64 – The Official Wine Wiki" . Retrieved 10 July 2015 . 
+ ↑ "ARM Security Updates" . ARM Developer . Retrieved 24 May 2018 . 
+ Bibliography
+ [ edit ] 
+ Evans, Matt (27 December 2019). The Ultimate Acorn Archimedes talk . Schedule 36 Chaos Communication Congress. YouTube . Archived from the original on 11 December 2021 – via media.ccc.de. 
+ Further reading
+ [ edit ] 
+ See also: List of books about ARM Cortex-M 
+ ARM 1
+ [ edit ] 
+ Furber, Steve (1989). "4. The implementation of the ARM" . VLSI Risc Architecture and Organization . Vol. 56. Taylor & Francis. pp. 225– 316. ISBN 0-8247-8151-1 . 
+ Shirriff, Ken (February 2016). "Reverse engineering the ARM1 processor's microinstructions" . 
+ "Inside the ALU of the armv1 — the first ARM microprocessor" . Dave's Hacks . 2015. 
+ External links
+ [ edit ] 
+ Wikimedia Commons has media related to ARM architecture . 
+ The Wikibook Embedded Systems has a page on the topic of: ARM Microprocessors 
+ Official website , ARM Ltd.
+ Architecture manuals
+ [ edit ] 
+ ARM Limited (1996–2005). "ARM Architecture Reference Manual" . documentation-service.arm.com . Retrieved 16 July 2021 . - covers ARMv4, ARMv4T, ARMv5T, (ARMv5TExP), ARMv5TE, ARMv5TEJ, and ARMv6
+ ARM Limited (2007–2018). "Armv6-M Architecture Reference Manual" . ARM documentation . Retrieved 17 July 2021 . 
+ ARM Limited (2007–2018). "ARM Architecture Reference Manual ARMv7-A and ARMv7-R edition" . ARM documentation . Retrieved 17 July 2021 . 
+ ARM Limited (2006–2021). "ARMv7-M Architecture Reference Manual" . ARM documentation . Retrieved 24 August 2022 . 
+ ARM Limited (2013–2022). "Arm Architecture Reference Manual for A-profile architecture" . ARM documentation . Retrieved 24 August 2022 . 
+ ARM Limited (2016–2020). "ARM Architecture Reference Manual Supplement - ARMv8, for the ARMv8-R AArch32 architecture profile" . ARM documentation . Retrieved 17 July 2021 . 
+ ARM Limited (2020–2022). "Arm Architecture Reference Manual Supplement - Armv8, for Armv8-R AArch64 architecture profile" . ARM documentation . Retrieved 24 August 2022 . 
+ ARM Limited (2015–2022). "Armv8-M Architecture Reference Manual" . ARM documentation . Retrieved 24 August 2022 . 
+ ARM Limited (2021). "Arm Armv9-A A64 Instruction Set Architecture" . ARM documentation . Retrieved 17 July 2021 . 
+ "ARM Virtualization Extensions" . Archived from the original on 18 December 2013. 
+ Quick-reference cards
+ [ edit ] 
+ Instructions
+ [ edit ] 
+ Thumb Archived 20 June 2020 at the Wayback Machine 
+ ARM and Thumb-2 Archived 20 June 2020 at the Wayback Machine 
+ Vector Floating Point Archived 19 June 2020 at the Wayback Machine 
+ Opcodes
+ [ edit ] 
+ Thumb Archived 30 July 2022 at the Wayback Machine 
+ ARM Archived 7 June 2022 at the Wayback Machine 
+ GNU Assembler Directives Archived 30 April 2022 at the Wayback Machine 
+ Links to related articles 
+ v 
+ t 
+ e 
+ Application ARM-based chips 
+ Arm 
+ ARM architecture family 
+ List of ARM processors 
+ List of products using ARM processors 
+ ARM Cortex-A 
+ ARM C-series 
+ ARM Cortex-R 
+ ARM Cortex-M 
+ Comparison of ARM processors 
+ Application
+processors
+(32-bit) ARMv7-A Cortex-A5 
+ Actions ATM702x
+ Amlogic M805, S805, T82x 
+ Atmel SAMA5D3 
+ InfoTM iMAPx820, iMAPx15 
+ Qualcomm Snapdragon S4 Play , 200 
+ RDA RDA8810PL
+ Telechips TCC892x 
+ Cortex-A7 
+ Allwinner A2x, A3x, A83T, H3, H8 
+ NXP i.MX7 , QorIQ LS10xx , NXP i.MX6UL 
+ Broadcom BCM2836 , BCM23550
+ Leadcore LC1813 , LC1860/C, LC1913, LC1960
+ Marvell Armada 1500 mini plus, PXA1920
+ MediaTek MT65xx
+ Rockchip RK3126, RK3506
+ Qualcomm Snapdragon 200 , 205, 208, 210, 212, 400 
+ UNISOC SC7731(E), T127 
+ Cortex-A8 
+ Allwinner A1x 
+ Apple A4 
+ Freescale i.MX5 
+ Rockchip RK291x 
+ Samsung Exynos 3110 (S5PC110), S5PV210 
+ Texas Instruments OMAP 3 , Sitara AM3xxx , DM38x 
+ ZiiLABS ZMS-08 
+ Cortex-A9 
+ Actions ATM702 x , ATM703 x 
+ Altera Cyclone V, Arria V/10
+ Amlogic AML8726, MX, M6x, M801, M802/S802, S812, T86 x 
+ Apple A5 , A5X 
+ Broadcom BCM21xxx, BCM28xxx 
+ Freescale i.MX6 
+ HiSilicon K3V2 , 910's 
+ InfoTM iMAPx912 
+ Leadcore LC1810, LC1811 
+ Marvell Armada 1500 mini
+ MediaTek MT65xx
+ Nvidia Tegra , 2 , 3 , 4i 
+ Nufront NuSmart 2816M, NS115, NS115M 
+ Renesas EMMA EV2, R-Car H1, RZ/A
+ Rockchip RK292 x , RK30 xx , RK31 xx 
+ Samsung Exynos 4 421 x , 441 x 
+ ST-Ericsson NovaThor 
+ Telechips TCC8803 
+ Texas Instruments OMAP 4 , Sitara AM4xxx 
+ VIA WonderMedia WM88x0, 89x0 
+ Xilinx Zynq-7000 
+ ZiiLABS ZMS-20, ZMS-40 
+ Cortex-A15 
+ Allwinner A80 
+ HiSilicon K3V3 
+ MediaTek MT8135/V 
+ Nvidia Tegra 4 , K1 
+ Renesas R-Car H2
+ Samsung Exynos 5 52 xx , 54 xx 
+ Texas Instruments OMAP 5 , DRA7xx, Sitara AM5xxx , AM57xx
+ Cortex-A17 
+ MediaTek MT6595, MT5595 
+ MStar 6A928
+ Rockchip RK3288 
+ Others 
+ Cortex-A12 
+ ARMv7-A
+compatible 
+ Apple A6 , A6X , S1 , S1P , S2 , S3 
+ Broadcom Brahma-B15
+ Marvell P4J
+ Qualcomm Snapdragon S1, S2, S3, S4 Plus, S4 Pro, 600, 800 ( Scorpion , Krait )
+ ARMv8-A Others 
+ Cortex-A32 
+ Application
+processors
+(64-bit) ARMv8-A Cortex-A35 
+ NXP i.MX8X 
+ MediaTek MT6799, MT8516 
+ Rockchip RK3308 
+ Cortex-A53 
+ Actions GT7, S900, V700 
+ Allwinner A133, A537, A64, H5, H64, R18 
+ Altera Stratix 10
+ Amlogic S9 Family, T96 x 
+ Broadcom BCM2837 
+ EZchip TILE-Mx100
+ HiSilicon Kirin 620 , 650, 655, 658, 659 , 930, 935 
+ Marvell Armada PXA1928, Mobile PXA1908/PXA1936
+ MediaTek MT673 x , MT675 x , MT6761V , MT6762 / V , MT6763T , MT6765 / G/H , MT6795 , MT8161, MT8163, MT8165, MT8732, MT8735, MT8752, MT8765WA 
+ NXP ARM S32 , QorIQ LS1088, LS1043 , i.MX8M 
+ Qualcomm Snapdragon 215 , 410, 412, 415, 425, 427, 429, 430, 435, 439, 450 , 610, 615, 616, 617, 625, 626, 630 
+ Renesas RZ/V2M
+ Rockchip RK3328, RK3368 , RK3528, RK3562, RK3576
+ Samsung Exynos 7570, 7578, 7580, 7870, 7880 
+ Texas Instruments Sitara AM6xxx 
+ UNISOC SC9820E , SC9832E, SC9860/GV , SL8541E
+ Xilinx ZynqMP 
+ Cortex-A57 
+ AMD Opteron A1100-series 
+ NXP QorIQ LS20xx 
+ Nvidia Tegra X1 , Tegra X2 
+ Qualcomm Snapdragon 808 and 810 
+ Samsung Exynos 7 5433, 7420 
+ HiSilicon Kirin Hi1610 and Hi1612 
+ Cortex-A72 
+ AWS Graviton 
+ Broadcom BCM2711 
+ HiSilicon Kirin 950, 955 , Kunpeng 916 
+ MediaTek MT6797/D/T/X , MT8173, MT8176, MT8693 
+ MStar 6A938
+ Qualcomm Snapdragon 650, 652, 653 
+ Rockchip RK3399 , RK3576(S)
+ NXP QorIQ LS2088 , QorIQ LS1046A , QorIQ LX2160A , QorIQ LS1028A , i.MX8 
+ Cortex-A73 
+ Allwinner A333 
+ Amlogic S922X 
+ Qualcomm Snapdragon 460 , 632, 636, 660, 662, 665, 680, 685 , 6s 4G Gen 1/2 , 835 
+ Samsung Exynos 7872, 7884, 7885, 7904, 9609, 9610, 9611 
+ HiSilicon Kirin 710 , 960 , 970 
+ MediaTek MT6771/V , MT6799 , MT8183, MT8788 
+ Others 
+ Cortex-A34 
+ ARMv8-A
+compatible 
+ Ampere eMAG
+ Apple A7 , A8 , A8X , A9 , A9X , A10 , A10X 
+ Applied Micro X-Gene 
+ Cavium ThunderX 
+ Nvidia Tegra K1 ( Denver ), Tegra X2 ( Denver2 )
+ Qualcomm Kryo , Falkor 
+ Samsung Exynos M1 (Mongoose), M2 (Mongoose)
+ ARMv8.1-A ARMv8.1-A
+compatible 
+ Cavium ThunderX2 
+ ARMv8.2-A Cortex-A55 
+ Allwinner A523 
+ Rockchip RK3566, RK3568, RK3582, RK3588(s)
+ Samsung Exynos 850 
+ UNISOC SC9863/A , T158, T603, T7100
+ Cortex-A75 
+ Qualcomm Snapdragon 670 , 710, 712 , 845 , 850 
+ Samsung Exynos 9820, 9825 
+ MediaTek MT6769H/T/V/Z , MT6768, MT6779V 
+ UNISOC S512 , S513, S562, S563, T310, T606, T610, T615, T616, T618, T619, T620, T700, T710, T7200, T7225, T7250, T7255, T7280, T740 
+ Cortex-A76 
+ ASR 8661, 8662
+ Allwinner A733 
+ Google Tensor 
+ HiSilicon Kirin 810, 820 , 980, 985 , 990 
+ Qualcomm Snapdragon 480(+) , 675, 678 , 720G, 730(G), 732G, 765(G), 768G , 855(+), 860 , 7c (Gen 2), 8c, 8cx (Gen 2) 
+ Microsoft SQ1, SQ2 
+ MediaTek MT6781, MT6785V, MT6789 , MT6833V/P, MT6853V/T , MT6873, MT6875 , MT8192 , MT8781 , Dimensity 6020, 6080, 6100+, 6300(+), 6360 (Apex/Max), 6400 (Max/Turbo), 6500 (Elite) 
+ Rockchip RK3582, RK3588
+ Samsung Exynos 990 
+ UNISOC S713 , S752, S762, S913, T750, T760, T765, T770, T820, T8100, T8200, T9100
+ Cortex-A77 
+ HiSilicon Kirin 8000A , 9000 
+ MediaTek Dimensity 1000(+) 
+ Qualcomm Snapdragon 690 , 750G , 865(+), 870 
+ Samsung Exynos 880 , 980 
+ Cortex-A78 
+ Google Tensor G2
+ MediaTek MT6877, MT6878 , MT6879, MT6891, MT6893 , MT8189, MT8775 , Dimensity 7020, 7025 (Ultra), 7030, 7050, 7060, 7100 (Elite), 7300 (e/Elite/Energy/Max/Pro/Ultimate/Ultra/X), 7360 (Max/Super/Turbo), 7400 (Apex/Elite/Super/Turbo/Ultimate/Ultra/X), 7450(X) , 8000, 8020, 8050, 8100 (Max), 8200 (Ultimate/Ultra) , Kompanio 540, 900T, 1200, 1380, 1300T 
+ Qualcomm Snapdragon 4 Gen 1/4/5, 4(s) Gen 2 , 695 , 6 Gen 1/5, 6(s) Gen 3, 6s Gen 4 , 778G(+), 780G, 782G , 888(+) 
+ Samsung Exynos 1080, 1280, 1330, 1380, 1480, 1610 , 2100 
+ UNISOC S715 , T780, T7300, T8300, T9300
+ Cortex-X1 
+ Google Tensor , Tensor G2
+ Qualcomm Snapdragon 888(+) 
+ Samsung Exynos 2100 
+ Neoverse N1 
+ Ampere Altra, Altra Max
+ AWS Graviton2 
+ Others 
+ Cortex-A65, Cortex-A65AE, Cortex-A76AE, Cortex-A78C, Cortex-X1C, Neoverse E1 
+ ARMv8.2-A
+compatible 
+ Apple A11 
+ Fujitsu A64FX 
+ HiSilicon TaiShan v110
+ Nvidia Tegra Xavier ( Carmel )
+ Samsung Exynos M3 (Meerkat), M4 (Cheetah), M5 (Lion)
+ ARMv8.3-A ARMv8.3-A
+compatible 
+ Apple A12 , A12X/A12Z , S4 , S5 
+ Marvell ThunderX3
+ ARMv8.4-A Neoverse V1 
+ AWS Graviton3 
+ ARMv8.4-A
+compatible 
+ Apple A13 , S6 , S7 , S8 
+ ARMv8.5-A ARMv8.5-A
+compatible 
+ Apple A14 , M1 
+ ARMv8.6-A ARMv8.6-A
+compatible 
+ Ampere Computing AmpereOne, AmpereOne M
+ Apple A15 , A16 , A17 , M2 , M3 
+ ARMv8.7-A ARMv8.7-A
+compatible 
+ Qualcomm Oryon 
+ ARMv9.0-A Cortex-A510 
+ Google Tensor G3
+ HiSilicon Kirin 9010S 
+ MediaTek Dimensity 7200 (Pro/Ultra), 7350 (Pro) , 8300 (Ultra), 8350 (Apex/Elite/Extreme/Ultimate) , 9000(+), 9200 
+ Qualcomm Snapdragon 7 Gen 1/3, 7s/7+ Gen 2 , 8(+) Gen 1, 8 Gen 2 
+ Samsung Exynos 2200 
+ Cortex-A710 
+ MediaTek Dimensity 9000/9000+ 
+ Qualcomm Snapdragon 7 Gen 1/3, 7s/7+ Gen 2 , 8(+) Gen 1, 8 Gen 2 
+ Samsung Exynos 2200 
+ Cortex-A715 
+ Google Tensor G3
+ MediaTek Dimensity 7200 (Pro/Ultra), 7350 (Pro) , 8300 (Ultra), 8350 (Apex/Elite/Extreme/Ultimate) , 9200 
+ Qualcomm Snapdragon 7 Gen 3 , 8 Gen 2 
+ Cortex-X2 
+ MediaTek Dimensity 9000/9000+ 
+ Qualcomm Snapdragon 7s/7+ Gen 2 , 8(+) Gen 1 
+ Samsung Exynos 2200 
+ Cortex-X3 
+ Google Tensor G3
+ MediaTek Dimensity 9200(+) 
+ Qualcomm Snapdragon 8 Gen 2 
+ Neoverse N2 
+ Alibaba YiTian 710
+ Microsoft Azure Cobalt 100
+ Neoverse V2 
+ AWS Graviton4 
+ Google Axion
+ Nvidia Grace
+ ARMv9.2-A Cortex-A520 
+ Google Tensor G4, G5
+ Qualcomm Snapdragon 6 Gen 4 , 7s/7+ Gen 3, 7(s) Gen 4 , 8(s) Gen 3 
+ Samsung Exynos 1580, 1680 , 2400(e) , 2500 
+ Xiaomi Xring O1
+ Cortex-A720 
+ Google Tensor G4
+ MediaTek Dimensity 9300(+), 9400e, 9500s 
+ Qualcomm Snapdragon 6 Gen 4 , 7s/7+ Gen 3, 7(s) Gen4 , 8(s) Gen 3, 8s Gen 4 
+ Samsung Exynos 1580, 1680 , 2400(e) 
+ Cortex-A725 
+ Google Tensor G5
+ MediaTek Dimensity 8400 (Ultimate/Ultra), 8450, 8500 (Elite/Extreme/Ultra), 8550 (Elite/Super) 
+ Samsung Exynos 2500 
+ Xiaomi Xring O1
+ Cortex-X4 
+ Google Tensor G4, G5
+ MediaTek Dimensity 9300(+), Dimensity 9400(+,e), 9500s 
+ Qualcomm Snapdragon 7+ Gen 3 , 8(s) Gen 3, 8s Gen 4 
+ Samsung Exynos 2400(e) 
+ Cortex-X925 
+ MediaTek Dimensity 9400(+), 9500s 
+ Nvidia GB10 Superchip
+ Samsung Exynos 2500 
+ Xiaomi Xring O1
+ Neoverse N3 - 
+ Neoverse V3 
+ AWS Graviton5 
+ Microsoft Azure Cobalt 200
+ Nvidia Thor (V3AE)
+ ARMv9.2-A
+compatible 
+ Apple A18 , M4 , M5 
+ ARMv9.3-A C1-Ultra 
+ Google Tensor G6
+ MediaTek Dimensity 9500(M), 9600M 
+ Samsung Exynos 2600 
+ Xiaomi Xring O3
+ C1-Premium 
+ MediaTek Dimensity 9500(M), 9600M 
+ Xiaomi Xring O3
+ C1-Pro 
+ Google Tensor G6
+ MediaTek Dimensity 7500 (Turbo) , 9500(M), 9600M 
+ Samsung Exynos 2600 
+ Xiaomi Xring O3
+ C1-Nano MediaTek Dimensity 7500 (Turbo) 
+ C2-Ultra 
+ MediaTek Dimensity 9600 Pro 
+ C2-Pro 
+ MediaTek Dimensity 9600 Pro 
+ v 
+ t 
+ e 
+ Embedded ARM-based chips 
+ ARM Holdings 
+ ARM architecture family 
+ List of ARM cores 
+ ARM Cortex-A 
+ ARM Cortex-R 
+ ARM Cortex-M 
+ List of ARM Cortex-M development tools 
+ Embedded
+ microcontrollers Cortex-M0 
+ Cypress PSoC 4000, 4100, 4100M, 4200, 4200DS, 4200L, 4200M
+ Infineon XMC1000 
+ Nordic nRF51
+ NXP LPC1100, LPC1200 
+ nuvoTon NuMicro
+ Sonix SN32F700
+ STMicroelectronics STM32 F0
+ Toshiba TX00
+ Vorago VA108x0
+ Cortex-M0+ 
+ Cypress PSoC 4000S, 4100S, 4100S+, 4100PS, 4700S, FM0+
+ Holtek HT32F52000
+ Microchip (Atmel) SAM C2, D0, D1, D2, DA, L2, R2, R3
+ NXP LPC800, LPC11E60, LPC11U60 
+ NXP (Freescale) Kinetis E, EA, L, M, V1, W0
+ Raspberry Pi RP2040 
+ Renesas Synergy S1
+ Silicon Labs (Energy Micro) EFM32 Zero, Happy
+ STMicroelectronics STM32 L0
+ Cortex-M1 
+ Altera FPGAs Cyclone-II, Cyclone-III, Stratix-II, Stratix-III
+ Microsemi ( Actel ) FPGAs Fusion, IGLOO/e, ProASIC3L, ProASIC3/E
+ Xilinx FPGAs Spartan-3, Virtex-2-3-4
+ Cortex-M3 
+ Actel SmartFusion, SmartFusion 2 
+ Analog Devices ADuCM300
+ Cypress PSoC 5000, 5000LP, FM3
+ Fujitsu FM3
+ Holtek HT32F
+ Microchip (Atmel) SAM 3A, 3N, 3S, 3U, 3X
+ NXP LPC1300, LPC1700, LPC1800 
+ ON Semiconductor Q32M210
+ Silicon Labs Precision32
+ Silicon Labs (Energy Micro) EFM32 Tiny, Gecko, Leopard, Giant 
+ STMicroelectronics STM32 F1, F2, L1
+ Texas Instruments F28, LM3, TMS470, OMAP 4 
+ Toshiba TX03
+ Cortex-M4 
+ Microchip (Atmel) SAM 4L, 4N, 4S
+ NXP (Freescale) Kinetis K, W2
+ Renesas RA4W1, RA6M1, RA6M2, RA6M3, RA6T1
+ Cortex-M4F 
+ Cypress 6200, FM4
+ Infineon XMC4000 
+ Microchip (Atmel) SAM 4C, 4E, D5, E5, G5
+ Microchip CEC1302
+ Nordic nRF52
+ NXP LPC4000, LPC4300 
+ NXP (Freescale) Kinetis K, V3, V4
+ Renesas Synergy S3, S5, S7
+ Silicon Labs (Energy Micro) EFM32 Wonder
+ STMicroelectronics STM32 F3, F4, L4, L4+, WB
+ Texas Instruments LM4F/TM4C, MSP432 
+ Toshiba TX04
+ Cortex-M7F 
+ Microchip (Atmel) SAM E7, S7, V7
+ NXP (Freescale) Kinetis KV5x, i.MX RT 10xx, i.MX RT 11xx, S32K3xx
+ STMicroelectronics STM32 F7, H7
+ Cortex-M23 
+ GigaDevice CD32E2xx
+ Microchip (Atmel) SAM L10, L11, and PIC 32CM-LE 32CM-LS
+ Nuvoton M23xx family, M2xx family, NUC1262, M2L31
+ Renesas S1JA, RA2A1, RA2L1, RA2E1, RA2E2
+ Cortex-M33F 
+ Analog Devices ADUCM4
+ Dialog DA1469x
+ GigaDevice GD32E5, GD32W5
+ Nordic nRF91, nRF5340, nRF54
+ NXP LPC5500 , i.MX RT600
+ ON RSL15
+ Renesas RA4, RA6
+ ST STM32 C5, H5, L5, U5, WBA
+ Silicon Labs Wireless Gecko Series 2
+ Cortex-M35P 
+ STMicroelectronics ST33K
+ Cortex-M55F 
+ Alif Semiconductor Ensemble
+ Infineon PSoC Edge
+ ST STM32 N6
+ Cortex-M85F 
+ Renesas RA8
+ ST STM32 V8
+ Real-time 
+microprocessors Cortex-R4F 
+ Texas Instruments RM4, TMS570
+ Renesas RZ/T1
+ Cortex-R5F 
+ Scaleo OLEA
+ Texas Instruments RM57, AM2
+ Xilinx Versal , ZynqMP , ZynqRF 
+ Telechips TCC70xx
+ Cortex-R7F 
+ Renesas RZ/G2E, RZ/G2H, RZ/G2M, RZ/G2N
+ Cortex-R52F 
+ NXP S32Z, S32E
+ Renesas RZ/N2L, RZ/T2L, RZ/T2M
+ Cortex-R52+F 
+ STMicroelectronics Stellar G, Stellar P
+ v 
+ t 
+ e 
+ Classic ARM-based chips 
+ ARM Holdings 
+ ARM architecture family 
+ List of ARM cores 
+ ARM Cortex-A 
+ ARM Cortex-R 
+ ARM Cortex-M 
+ List of ARM Cortex-M development tools 
+ Classic
+processors ARM7 
+ Atmel SAM7L, SAM7S, SAM7SE, SAM7X, SAM7XC , AT91CAP7 , AT91M, AT91R
+ Cirrus Logic PS7xxx, EP7xxx
+ Mediatek MT62xx
+ NXP LPC2100, LPC2200, LPC2300, LPC2400 , LH7
+ STMicroelectronics STR7
+ ARM9 
+ Aspeed AST2400
+ Atmel SAM9G, SAM9M, SAM9N, SAM9R, SAM9X, SAM9XE, SAM926x , AT91CAP9 
+ Cirrus Logic EP9xxx
+ Freescale i.MX1x, i.MX2x 
+ Nuvoton NUC900
+ NXP LPC2900 , LPC3000 , LH7A
+ Philips Nexperia PNX4008 
+ Rockchip RK27xx, RK28xx 
+ Samsung S3C24xx 
+ STMicroelectronics Nomadik STn881x 
+ STMicroelectronics STR9
+ Texas Instruments OMAP 1 , AM1x , DaVinci 
+ VIA WonderMedia WM8505/8650 
+ ZiiLABS ZMS-05 
+ ARM11 
+ Broadcom BCM2835 
+ Cavium CNS3xxx
+ Freescale i.MX3x 
+ Infotmic IMAPX210/220
+ Mindspeed Comcerto 1000
+ Nvidia Tegra APX, 6xx 
+ Qualcomm MSM7000 , Snapdragon S1 
+ Samsung S3C64xx, S5P64xx 
+ ST-NXP Wireless Nomadik STn882x 
+ Telechips TCC8902
+ Texas Instruments OMAP 2 
+ VIA WonderMedia WM87x0 
+ ARMv2a
+compatible 
+ Amber (open FPGA core)
+ ARMv4
+compatible 
+ Faraday FA526, FA626
+ DEC/Intel StrongARM 
+ ARMv5TE
+compatible 
+ Intel/Marvell XScale 
+ Marvell Sheeva, Feroceon, Jolteon, Mohawk
+ Faraday FA606TE, FA616TE, FA626TE, FA726TE
+ v 
+ t 
+ e 
+ Reduced instruction set computer (RISC) architectures 
+ Origins 
+ IBM 801 
+ Berkeley RISC 
+ Stanford MIPS 
+ Development
+active 
+ Analog Devices Blackfin 
+ ARC 
+ ARM 
+ AVR 
+ eSi-RISC 
+ LatticeMico8 , LatticeMico32 
+ MIPS 
+ OpenRISC 
+ Power ISA 
+ Renesas M32R , SuperH , V850 
+ RISC-V 
+ LoongISA 
+ LoongArch 
+ SPARC 
+ Sunway 
+ Unicore 
+ Xilinx MicroBlaze , PicoBlaze 
+ Development
+discontinued 
+ Alpha 
+ AMD Am29000 
+ Apollo PRISM 
+ Atmel AVR32 
+ Clipper 
+ CR16 
+ CRISP 
+ DEC PRISM 
+ Intel i860 , i960 
+ META 
+ MIPS-X 
+ Motorola 88000 , M·CORE 
+ PA-RISC 
+ ROMP 
+ v 
+ t 
+ e 
+ Microcontrollers 
+ Main 
+ Single-board microcontroller 
+ Special function register 
+ Architectures 
+ 68000 
+ 8051 
+ ARC 
+ ARM 
+ AVR 
+ MIPS 
+ MSP430 
+ PIC 
+ RISC-V 
+ x86 
+ Word length 4-bit 
+ Am2900 
+ COP400 
+ MARC4
+ PPS-4 
+ S1C6x 
+ TLCS-47 
+ TMS1000 
+ μCOM-4 
+ 8-bit 
+ 6800 
+ 68HC05 
+ 68HC08 
+ 68HC11 
+ S08 
+ RS08 
+ 6502 
+ 65C134 
+ 65C265 
+ MELPS 740 
+ 78K 
+ 8048 
+ 8051 
+ XC800 
+ AVR 
+ COP8 
+ H8 
+ PIC10/12/16/17/18 
+ ST6/ST7 
+ STM8 
+ Z8 
+ Z80 
+ eZ80 
+ Rabbit 2000 
+ TLCS-870 
+ 16-bit 
+ 65C816 
+ 68HC12 / 16 
+ 80186 
+ C166 
+ CR16/C 
+ H8S 
+ MSP430 
+ PIC24/dsPIC 
+ R8C 
+ RL78 
+ TLCS-900 
+ Z8000 
+ 32-bit 
+ Am29000 
+ ARC 
+ ARM Cortex-M 
+ EFM32 
+ LPC 
+ SAM 
+ STM32 
+ XMC 
+ ARM Cortex-R 
+ AVR32 
+ CRX 
+ FR 
+ FR-V 
+ H8SX 
+ M32R 
+ MN103 
+ 68000 
+ ColdFire 
+ PIC32 
+ PowerPC 
+ MPC5xx 
+ Propeller 
+ SuperH 
+ TLCS-900 
+ TriCore 
+ V850 
+ RX 
+ Xtensa 
+ Z80000 
+ 64-bit 
+ ARC 
+ ARM Cortex-R 
+ PowerPC64 
+ Interfaces Programming 
+ In-circuit serial programming (ICSP)
+ In-system programming (ISP)
+ Program and Debug Interface (PDI)
+ High-voltage serial programming (HVSP)
+ High voltage parallel programming (HVPP)
+ Bootloader 
+ ROM 
+ aWire 
+ Debugging 
+ Nexus (standard) 
+ Joint Test Action Group (JTAG)
+ debugWIRE (Atmel)
+ In-circuit debugging (ICD)
+ In-circuit emulator (ICE)
+ In-target probe (ITP)
+ Lists 
+ List of common microcontrollers 
+ By manufacturer
+ Intel 
+ NXP/Freescale 
+ Infineon 
+ Renesas Electronics 
+ List of Wi-Fi microcontrollers 
+ See also 
+ Embedded system 
+ Programmable logic controller 
+ List of microprocessors 
+ v 
+ t 
+ e 
+ Processor technologies 
+ Models 
+ Abstract machine 
+ Stored-program computer 
+ Finite-state machine 
+ with datapath 
+ Hierarchical 
+ Deterministic finite automaton 
+ Queue automaton 
+ Cellular automaton 
+ Quantum cellular automaton 
+ Turing machine 
+ Alternating Turing machine 
+ Universal 
+ Post–Turing 
+ Quantum 
+ Nondeterministic Turing machine 
+ Probabilistic Turing machine 
+ Hypercomputation 
+ Zeno machine 
+ Belt machine 
+ Stack machine 
+ Register machines 
+ Counter 
+ Pointer 
+ Random-access 
+ Random-access stored program 
+ Architecture 
+ Microarchitecture 
+ Von Neumann 
+ Harvard 
+ modified 
+ Dataflow 
+ Transport-triggered 
+ Cellular 
+ Endianness 
+ Memory access 
+ NUMA 
+ HUMA 
+ Load–store 
+ Register/memory 
+ Cache hierarchy 
+ Memory hierarchy 
+ Virtual memory 
+ Secondary storage 
+ Heterogeneous 
+ Fabric 
+ Multiprocessing 
+ Cognitive 
+ Neuromorphic 
+ Instruction set
+architectures Types 
+ Orthogonal instruction set 
+ CISC 
+ RISC 
+ Application-specific 
+ EDGE 
+ TRIPS 
+ VLIW 
+ EPIC 
+ MISC 
+ OISC 
+ NISC 
+ ZISC 
+ VISC architecture 
+ Comparison 
+ Addressing modes 
+ Instruction
+sets 
+ Motorola 68000 series 
+ VAX 
+ PDP-11 
+ x86 
+ ARM 
+ Stanford MIPS 
+ MIPS 
+ MIPS-X 
+ Power
+ POWER 
+ PowerPC 
+ Power ISA 
+ Clipper architecture 
+ SPARC 
+ SuperH 
+ DEC Alpha 
+ ETRAX CRIS 
+ M32R 
+ Unicore 
+ Itanium 
+ OpenRISC 
+ RISC-V 
+ MicroBlaze 
+ LMC 
+ System/3x0
+ S/360 
+ S/370 
+ S/390 
+ z/Architecture 
+ Tilera ISA
+ VISC architecture 
+ Epiphany architecture 
+ Others 
+ Execution Instruction pipelining 
+ Pipeline stall 
+ Operand forwarding 
+ Classic RISC pipeline 
+ Hazards 
+ Data dependency 
+ Structural 
+ Control 
+ False sharing 
+ Out-of-order 
+ Scoreboarding 
+ Tomasulo's algorithm 
+ Reservation station 
+ Re-order buffer 
+ Register renaming 
+ Wide-issue 
+ Speculative 
+ Branch prediction 
+ Memory dependence prediction 
+ Parallelism Level 
+ Bit 
+ Bit-serial 
+ Word 
+ Instruction 
+ Pipelining 
+ Scalar 
+ Superscalar 
+ Task 
+ Thread 
+ Process 
+ Data 
+ Vector 
+ Memory 
+ Distributed 
+ Multithreading 
+ Temporal 
+ Simultaneous 
+ Hyperthreading 
+ Simultaneous and heterogenous 
+ Speculative 
+ Preemptive 
+ Cooperative 
+ Flynn's taxonomy 
+ SISD 
+ SIMD 
+ Array processing (SIMT) 
+ Pipelined processing 
+ Associative processing 
+ SWAR 
+ MISD 
+ MIMD 
+ SPMD 
+ Processor
+performance 
+ Transistor count 
+ Instructions per cycle (IPC)
+ Cycles per instruction (CPI)
+ Instructions per second (IPS)
+ Floating-point operations per second (FLOPS)
+ Transactions per second (TPS)
+ Synaptic updates per second (SUPS)
+ Performance per watt (PPW)
+ Cache performance metrics 
+ Computer performance by orders of magnitude 
+ Types 
+ Central processing unit (CPU)
+ Graphics processing unit (GPU)
+ GPGPU 
+ Vector 
+ Barrel 
+ Stream 
+ Tile processor 
+ Coprocessor 
+ PAL 
+ ASIC 
+ FPGA 
+ FPOA 
+ CPLD 
+ Multi-chip module (MCM)
+ System in a package (SiP)
+ Package on a package (PoP)
+ By application 
+ Embedded system 
+ Microprocessor 
+ Microcontroller 
+ Mobile 
+ Ultra-low-voltage 
+ ASIP 
+ Soft microprocessor 
+ Systems
+on chip 
+ System on a chip (SoC)
+ Multiprocessor (MPSoC)
+ Cypress PSoC 
+ Network on a chip (NoC)
+ Hardware
+accelerators 
+ Coprocessor 
+ AI accelerator 
+ Graphics processing unit (GPU)
+ Image processor 
+ Vision processing unit (VPU)
+ Physics processing unit (PPU)
+ Digital signal processor (DSP)
+ Tensor Processing Unit (TPU)
+ Secure cryptoprocessor 
+ Network processor 
+ Baseband processor 
+ Word size 
+ 1-bit 
+ 4-bit 
+ 8-bit 
+ 12-bit 
+ 15-bit 
+ 16-bit 
+ 24-bit 
+ 32-bit 
+ 48-bit 
+ 64-bit 
+ 128-bit 
+ 256-bit 
+ 512-bit 
+ bit slicing 
+ others 
+ variable 
+ Core count 
+ Single-core 
+ Multi-core 
+ Manycore 
+ Heterogeneous architecture 
+ Components 
+ Core 
+ Cache 
+ CPU cache 
+ Scratchpad memory 
+ Data cache 
+ Instruction cache 
+ replacement policies 
+ coherence 
+ Bus 
+ Clock rate 
+ Clock signal 
+ FIFO 
+ Functional
+units 
+ Arithmetic logic unit (ALU)
+ Address generation unit (AGU)
+ Floating-point unit (FPU)
+ Memory management unit (MMU)
+ Load–store unit 
+ Translation lookaside buffer (TLB)
+ Branch predictor 
+ Branch target predictor 
+ Integrated memory controller (IMC)
+ Memory management unit 
+ Instruction decoder 
+ Logic 
+ Combinational 
+ Sequential 
+ Glue 
+ Logic gate 
+ Quantum 
+ Array 
+ Registers 
+ Processor register 
+ Status register 
+ Stack register 
+ Register file 
+ Memory buffer 
+ Memory address register 
+ Program counter 
+ Control unit 
+ Hardwired control unit 
+ Instruction unit 
+ Data buffer 
+ Write buffer 
+ Microcode 
+ ROM 
+ Counter 
+ Datapath 
+ Multiplexer 
+ Demultiplexer 
+ Adder 
+ Multiplier 
+ CPU 
+ Binary decoder 
+ Address decoder 
+ Sum-addressed decoder 
+ Barrel shifter 
+ Circuitry 
+ Integrated circuit 
+ 3D 
+ Mixed-signal 
+ Power management 
+ Boolean 
+ Digital 
+ Analog 
+ Quantum 
+ Switch 
+ Power
+management 
+ PMU 
+ APM 
+ ACPI 
+ Dynamic frequency scaling 
+ Dynamic voltage scaling 
+ Clock gating 
+ Performance per watt (PPW)
+ Related 
+ History of general-purpose CPUs 
+ Microprocessor chronology 
+ Processor design 
+ Digital electronics 
+ Hardware security module 
+ Semiconductor device fabrication 
+ Tick–tock model 
+ Pin grid array 
+ Chip carrier 
+ Authority control databases 
+ International GND 
+ National United States 
+ France 
+ BnF data 
+ ARM (procesory)</span>"}]]}'> Czech Republic 
+ Israel 
+ Other Yale LUX 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=ARM_architecture_family&oldid=1389078442 " 
+ Categories : ARM architecture 
+ Acorn Computers 
+ Computer-related introductions in 1983 
+ Instruction set extensions 
+ Hidden categories: Articles with short description 
+ Short description matches Wikidata 
+ Use British English from June 2012 
+ All Wikipedia articles written in British English 
+ Use dmy dates from July 2020 
+ Articles containing potentially dated statements from 2024 
+ All articles containing potentially dated statements 
+ All articles with unsourced statements 
+ Articles with unsourced statements from May 2013 
+ All accuracy disputes 
+ Articles with disputed statements from December 2019 
+ Articles containing potentially dated statements from 2011 
+ Articles needing additional references from March 2011 
+ All articles needing additional references 
+ Articles with unsourced statements from June 2020 
+ Articles to be expanded from May 2026 
+ All articles to be expanded 
+ Articles containing potentially dated statements from 2023 
+ Articles with unsourced statements from February 2018 
+ Commons category link from Wikidata 
+ Webarchive template wayback links 
+ Articles with example code 
+ Search 
+ Search 
+ ARM architecture family 
+ 43 languages 
+ Add topic
