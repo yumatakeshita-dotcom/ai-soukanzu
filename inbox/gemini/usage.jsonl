@@ -248,3 +248,11 @@
 {"at": "2026-12-02T23:24:52+00:00", "model": "gemini-flash-latest", "result": "429", "in": null, "out": null}
 {"at": "2026-12-02T23:24:52+00:00", "model": "gemini-3.5-flash", "result": "429", "in": null, "out": null}
 {"at": "2026-12-02T23:24:52+00:00", "model": "gemini-3.1-pro-preview", "result": "429", "in": null, "out": null}
+{"at": "2026-12-03T01:09:56+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 3496, "out": 1}
+{"at": "2026-12-03T01:09:56+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 3128, "out": 16}
+{"at": "2026-12-03T01:09:57+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2541, "out": 124}
+{"at": "2026-12-03T01:09:58+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2805, "out": 59}
+{"at": "2026-12-03T01:09:59+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 3103, "out": 291}
+{"at": "2026-12-03T01:10:00+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2920, "out": 95}
+{"at": "2026-12-03T01:10:01+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 2111, "out": 109}
+{"at": "2026-12-03T01:10:01+00:00", "model": "-", "result": "cap", "in": null, "out": null}

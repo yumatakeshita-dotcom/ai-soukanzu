@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-03",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "from": "Dragoneer(主導)・Bessemer・GIC・Index Ventures・Khosla Ventures・Lightspeed・T. Rowe Price口座・WCM",
+   "to": "ClickHouse",
+   "kind": "出資",
+   "amount": "$4億(Series D・評価額 約$150億)",
+   "date": "2026-01-16",
+   "note": "データベースのClickHouseが2026/1/16にSeries Dの完了を発表。主導はDragoneer。評価額$150億はロイター報道ベース(会社の公式な数字ではない)。同日にLangfuseの買収も発表。20VCの回(2026/8/31)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Verdict(2026/1)", "https://www.verdict.co.uk/clickhouse-secures-400m-series-d/"],
+    ["Reuters経由 Yahoo Finance(2026/1)", "https://finance.yahoo.com/news/database-management-firm-clickhouse-valued-164936709.html"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-02
+更新: 2026-12-03
 
-checked 468 / done 50 / todo 227 / unverified 23
+checked 476 / done 51 / todo 217 / unverified 24
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -14,6 +14,7 @@ checked 468 / done 50 / todo 227 / unverified 23
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず
 - 2026-09-28 20VC「20VC: $1BN ARR in 18 Months; The Untold Story of Higgsfield | Spending」: Higgsfieldの$80億評価額は『報道によると』で、公式・複数報道で未確認
 - 2026-09-24 20VC「20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Soun」: 話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要
+- 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: Index/Town・Anthropic/Descartesの報道を本回では確認できず
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: Anthropic上場報道($2T)は検索で確認できず
 - 2026-07-23 20VC「20VC: OpenAI and Anthropic Threatened by Kimi? | Should the US Ban Chi」: Stripe/PayPal買収など報道1件も確認できていない
