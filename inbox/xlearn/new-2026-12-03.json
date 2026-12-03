@@ -1,0 +1,130 @@
+{
+ "new": [
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+   "text": "The demand for frontier intelligence Research Dec 2, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+   "text": "OpenAI and Salesforce expand their partnership Company Dec 2, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "text": "Bringing dots to more people in ChatGPT Product Dec 2, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ProsusAI/made-to-order-generating-personalised-home-pages",
+   "text": "Made to order: generating personalised home pages ProsusAI • about 10 hours ago • 10"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/FrontiersMind/introducing-embeddingnandi",
+   "text": "Introducing EmbeddingNandi FrontiersMind • 2 days ago • 5"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/watchmeship/glm-flare-cold-start",
+   "text": "From 12 minutes to 34 seconds: moving GLM-5.3-Flash to NVIDIA Flare on a shared two-GPU server watchmeship • 6 days ago • 5"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "text": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning 12 December 2, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "text": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You 28 December 2, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "text": "audio speech leaderboard Voice Code Bench joins the Open ASR Leaderboard 1 December 2, 2026"
+  },
+  {
+   "company": "Mistral",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "text": "Engineering GLM-5.4 is now available on Mistral Cloud, on day zero. Mistral Cloud now offers GLM-5.4, Z.ai’s flagship coding and agentic model, featuring advanced reasoning, image input support, and a"
+  },
+  {
+   "company": "Mistral",
+   "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "text": "Research Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding December 2, 2026 By Mistral"
+  },
+  {
+   "company": "Mistral",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "text": "Engineering Content authenticity and detection tools for generative AI transparency December 2, 2026 By Mistral"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+   "text": "News Dec 2, 2026 How Perplexity defended against an autonomous AI attacker Perplexity detected and contained an autonomous AI agent probing its systems for cloud and AI-service credentials."
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api",
+   "text": "Developers Dec 2, 2026 Introducing Code Mode in the Agent API Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost."
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/ai-tokens",
+   "text": "Dec 2, 2026 AI tokens explained: the cost of every AI prompt Learn what AI tokens are, how models count and price text and multimodal inputs, and practical ways to reduce the cost of every AI prompt. "
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/efficiency-structured-pruning",
+   "text": "On the Efficiency of Structured Pruning in Small Language Model Pretraining"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/?domain=Methods%20and%20Algorithms",
+   "text": "research area Methods and Algorithms"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/?domain=Speech%20and%20Natural%20Language%20Processing",
+   "text": "research area Speech and Natural Language Processing"
+  },
+  {
+   "company": "Amazon",
+   "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+   "text": "AWS helps agents do more with your data"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines",
+   "text": "Engineering December 2, 2026 Incremental rewind with Spark Declarative Pipelines 9 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster",
+   "text": "Platform December 2, 2026 How we ship terabyte LLM models 50x faster 6 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/scaling-oncology-data-extraction-databricks",
+   "text": "Industries December 2, 2026 Scaling oncology data extraction with Databricks 9 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/agent-tracing/",
+   "text": "Agent Tracing: See Every Tool Call and Provider Attempt When an agent running in your harness sends a tool the wrong argument, or one step takes two minutes, a request log will not tell you much. It s"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+   "text": "How Much Does an AI Token Cost? Real Prices, Measured As of November 16, 2026, the median list price across the paid text models on OpenRouter is $0.41 per million input tokens and $1.93 per million o"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+   "text": "RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes Retrieval-augmented generation (RAG) sends a model only the few document chunks that look relevant, while cache-augmented generation (CAG) sends al"
+  }
+ ],
+ "failed": []
+}

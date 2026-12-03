@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-03",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "a16z・DFJ Growth(共同主導)・In-Q-Tel・Alpine Space Ventures・Stepstone",
+   "to": "Northwood",
+   "kind": "出資",
+   "amount": "$375M(Series C・評価額 $20億)",
+   "date": "2026-11-02",
+   "note": "衛星の地上局用アンテナのNorthwoodの調達。HSBC Innovation Bankingの融資枠も確保(額は非開示)。 過去の動画・番組(a16z・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Washington Technology(2026/11)",
+     "https://www.washingtontechnology.com/companies/2026/11/northwood-closes-375m-series-c-raise-space-network-ambitions/416973/"
+    ],
+    [
+     "Data Center Dynamics",
+     "https://datacenterdynamics.com/en/news/northwood-closes-375m-series-c-to-scale-antenna-manufacturing"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "OpenAI",
+   "to": "Orchestra Bio",
+   "kind": "買収",
+   "amount": "非開示",
+   "date": "2026-10-20",
+   "note": "創薬プログラムを調整するAIエージェントのOrchestra Bioを買収し、ライフサイエンス向けのRosalindに組み込む。報道ベース。 過去の動画・番組(a16z・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "OfficeChai",
+     "https://officechai.com/ai/openai-acquires-ai-powered-drug-development-platform-orchestra-bio/"
+    ],
+    [
+     "Pulse 2.0",
+     "https://pulse2.com/openai-acquires-orchestra-bio-to-expand-ai-powered-drug-development-platform/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
