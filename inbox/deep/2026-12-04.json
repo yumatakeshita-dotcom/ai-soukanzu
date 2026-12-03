@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-04",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Discovery Loop",
+   "company_ja": "ディスカバリー・ループ",
+   "founded": "2026年(8月)",
+   "hq": "",
+   "what": "実験を繰り返す研究をAIで自動化する公益法人",
+   "people": [
+    {
+     "name": "Jeff Dean(ジェフ・ディーン)",
+     "role": "共同創業者・CEO",
+     "prev": "Google チーフサイエンティスト",
+     "src": [
+      [
+       "Discovery Loop公式サイト(2026-12-04確認)",
+       "https://discoveryloop.ai"
+      ],
+      [
+       "X @JeffDean プロフィール(2026-12-04確認)",
+       "https://x.com/JeffDean"
+      ],
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    },
+    {
+     "name": "Sanjay Ghemawat",
+     "role": "共同創業者",
+     "prev": "Google",
+     "src": [
+      [
+       "Discovery Loop公式サイト(2026-12-04確認)",
+       "https://discoveryloop.ai"
+      ],
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    },
+    {
+     "name": "Quoc Le",
+     "role": "共同創業者",
+     "prev": "Google",
+     "src": [
+      [
+       "Discovery Loop公式サイト(2026-12-04確認)",
+       "https://discoveryloop.ai"
+      ],
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    },
+    {
+     "name": "Oriol Vinyals",
+     "role": "共同創業者",
+     "prev": "Google DeepMind(Gemini共同リード)",
+     "src": [
+      [
+       "Discovery Loop公式サイト(2026-12-04確認)",
+       "https://discoveryloop.ai"
+      ],
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Radical Ventures",
+     "round": "シード(主導)",
+     "amount": "シード全体で12億ドル(報道ベース。評価額は非公表)",
+     "src": [
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ],
+      [
+       "Reuters経由 CTV News(2026-12-02)",
+       "https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/"
+      ]
+     ]
+    },
+    {
+     "name": "Khosla Ventures",
+     "round": "シード(主導)",
+     "amount": "同上",
+     "src": [
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ],
+      [
+       "Reuters経由 CTV News(2026-12-02)",
+       "https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/"
+      ]
+     ]
+    },
+    {
+     "name": "Lightspeed / Kleiner Perkins / Doerr Capital",
+     "round": "シード",
+     "amount": "個別額は非公表",
+     "src": [
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    },
+    {
+     "name": "Alphabet",
+     "round": "シード",
+     "amount": "個別額は非公表",
+     "src": [
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    },
+    {
+     "name": "個人200人超(ジェフリー・ヒントン、ヤン・ルカン、ジェニファー・ダウドナ氏ら)",
+     "round": "シード",
+     "amount": "非公表",
+     "src": [
+      [
+       "The Next Web(2026-12-02)",
+       "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+      ]
+     ]
+    }
+   ],
+   "partners": [],
+   "note": "社員43人(TNW報道)。Alphabetは出資者でもある。同報道は昨年8月の評価額約100億ドル協議(BI報道)にも触れる",
+   "src": [
+    [
+     "The Next Web(2026-12-02)",
+     "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research"
+    ],
+    [
+     "Reuters経由 CTV News(2026-12-02)",
+     "https://www.ctvnews.ca/business/article/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-us12-billion-in-seed-round/"
+    ],
+    [
+     "Discovery Loop公式サイト(2026-12-04確認)",
+     "https://discoveryloop.ai"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "River AI",
+   "company_ja": "リバーAI",
+   "founded": "2026年(4月ネバダ州で設立)",
+   "hq": "米カリフォルニア州パロアルト",
+   "what": "オープンな重みのモデルを学習・運用するAPIを提供",
+   "people": [
+    {
+     "name": "Igor Babuschkin(イゴール・バブシュキン)",
+     "role": "共同創業者・CEO",
+     "prev": "xAI共同創業者(2025年8月退社)。その前はOpenAI、Google DeepMind",
+     "src": [
+      [
+       "River AI公式サイト(2026-12-04確認)",
+       "https://river.ai"
+      ],
+      [
+       "X @ibab プロフィール(2026-12-04確認)",
+       "https://x.com/ibab"
+      ],
+      [
+       "The Next Web(2026-08-11)",
+       "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "General Catalyst",
+     "round": "シード+シリーズA(主導)",
+     "amount": "ラウンド全体で11億ドル(報道ベース。評価額は非公表)",
+     "src": [
+      [
+       "The Next Web(2026-08-11)",
+       "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+      ]
+     ]
+    },
+    {
+     "name": "AMP PBC",
+     "round": "同(主導)",
+     "amount": "同上",
+     "src": [
+      [
+       "The Next Web(2026-08-11)",
+       "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+      ]
+     ]
+    },
+    {
+     "name": "NVIDIA / AMD Ventures",
+     "round": "戦略出資",
+     "amount": "非公表",
+     "src": [
+      [
+       "The Next Web(2026-08-11)",
+       "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+      ]
+     ]
+    },
+    {
+     "name": "Y Combinator / Temasek",
+     "round": "同ラウンド",
+     "amount": "非公表",
+     "src": [
+      [
+       "The Next Web(2026-08-11)",
+       "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "Perplexity・Higgsfield・Mixedbread",
+     "what": "公式サイトに顧客として掲載(契約内容は不明)",
+     "src": [
+      [
+       "River AI公式サイト(2026-12-04確認)",
+       "https://river.ai"
+      ]
+     ]
+    }
+   ],
+   "note": "創業から約4か月で11億ドル調達(報道)。性能の数字は同社の自己申告で第三者未検証(TNW)",
+   "src": [
+    [
+     "The Next Web(2026-08-11)",
+     "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+    ],
+    [
+     "River AI公式サイト(2026-12-04確認)",
+     "https://river.ai"
+    ],
+    [
+     "X @ibab プロフィール(2026-12-04確認)",
+     "https://x.com/ibab"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Decart",
+   "company_ja": "デカート",
+   "founded": "2023年9月",
+   "hq": "イスラエル(テルアビブ)。NY・サンフランシスコにも拠点",
+   "what": "リアルタイムの動画・世界モデルと、AI高速化ソフト(DOS)",
+   "people": [
+    {
+     "name": "Dean Leitersdorf",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Amazon公式発表(2026-11-23)",
+       "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+      ],
+      [
+       "Decart公式 About(2026-12-04確認)",
+       "https://decart.ai/about"
+      ]
+     ]
+    },
+    {
+     "name": "Orian Leitersdorf",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Amazon公式発表(2026-11-23)",
+       "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+      ],
+      [
+       "Decart公式 About(2026-12-04確認)",
+       "https://decart.ai/about"
+      ]
+     ]
+    },
+    {
+     "name": "Moshe Shalev",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Amazon公式発表(2026-11-23)",
+       "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+      ],
+      [
+       "Decart公式 About(2026-12-04確認)",
+       "https://decart.ai/about"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Sequoia・Zeev Ventures",
+     "round": "シード(2024年10月)",
+     "amount": "2,100万ドル(同社公式の年表)",
+     "src": [
+      [
+       "Decart公式 About(2026-12-04確認)",
+       "https://decart.ai/about"
+      ]
+     ]
+    },
+    {
+     "name": "Benchmark",
+     "round": "シリーズA(2024年12月)",
+     "amount": "3,200万ドル(同社公式の年表)",
+     "src": [
+      [
+       "Decart公式 About(2026-12-04確認)",
+       "https://decart.ai/about"
+      ]
+     ]
+    },
+    {
+     "name": "Radical Ventures",
+     "round": "2026年5月のラウンド(主導)",
+     "amount": "3億ドル超・評価額約40億ドル(報道ベース。公式年表は3億ドルと記載)",
+     "src": [
+      [
+       "Decart公式 About(2026-12-04確認)",
+       "https://decart.ai/about"
+      ],
+      [
+       "Latin Times(2026-11-28)",
+       "https://www.latintimes.com/amazon-decart-ai-startup-acquisition-nvidia-601901"
+      ]
+     ]
+    },
+    {
+     "name": "NVIDIA",
+     "round": "2026年5月のラウンド",
+     "amount": "非公表(新規出資者。報道ベース)",
+     "src": [
+      [
+       "Latin Times(2026-11-28)",
+       "https://www.latintimes.com/amazon-decart-ai-startup-acquisition-nvidia-601901"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "Amazon(AWS)",
+     "what": "2026-11-23、DOSの技術と共同創業者3人・チームを取得する契約を発表。金額は非公表(Bloomberg報道で約75億ドル、他に55〜70億ドルの報道。Calcalist・Globes報道では現金・株式・業績連動の後払い。規制当局の承認待ち)。AIモデル(Lucy・Oasis)は対象外。2025年からTrainiumで協力",
+     "src": [
+      [
+       "Amazon公式発表(2026-11-23)",
+       "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+      ],
+      [
+       "Latin Times(2026-11-28)",
+       "https://www.latintimes.com/amazon-decart-ai-startup-acquisition-nvidia-601901"
+      ]
+     ]
+    }
+   ],
+   "note": "Amazonは技術と人材を買う形。会社全体の買収ではない(Amazon公式の表現)",
+   "src": [
+    [
+     "Amazon公式発表(2026-11-23)",
+     "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"
+    ],
+    [
+     "Decart公式 About(2026-12-04確認)",
+     "https://decart.ai/about"
+    ],
+    [
+     "Latin Times(2026-11-28)",
+     "https://www.latintimes.com/amazon-decart-ai-startup-acquisition-nvidia-601901"
+    ],
+    [
+     "X @DecartAI プロフィール(2026-12-04確認)",
+     "https://x.com/DecartAI"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "処理済み: なし(requests.txt無し)。選んだ会社: inbox/money 12/3の新着から3社(本体に詳しい図がないもの)。記事本文(TNW2本・Latin Times・CTVはReutersの見出しのみ確認)と公式サイト(Discovery Loop・River AI・Decart About・Amazon発表)を開いて確認。Xの対象アカウント(deep指定)は約20件。記事からたどった投稿は0件(記事に埋め込みなし)、うち対象アカウントの投稿0件。JeffDean・ibab・DecartAIのプロフィールをx_check.pyで確認(肩書の裏付けのみ、投稿は未確認)。Discovery Loopの本社所在地は未確認。DecartのNVIDIA出資額・Amazon取得額は報道で幅あり。"
+}
