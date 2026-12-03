@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-04",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Founders Fund・General Catalyst・Lightspeed・Khosla Ventures・Avenir(主導)",
+   "to": "Cognition(Devin開発)",
+   "kind": "出資",
+   "amount": "30億ドル超、評価額780億ドル(会社発表を伝える報道ベース。9月のシリーズE評価額480億ドルから上昇)",
+   "date": "2026-12-03",
+   "note": "Devin開発のCognitionが評価額780億ドルで30億ドル超を調達。年間売上の勢いは14億ドル超",
+   "src": [
+    [
+     "Unite.AI(2026-12-03)",
+     "https://www.unite.ai/cognition-raises-over-3b-at-78b-valuation-to-scale-ai-agents/"
+    ],
+    [
+     "Reuters配信 WTBX(2026-12-03)",
+     "https://wtbx.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Sands Capital・Altimeter Capital(主導)",
+   "to": "Baseten",
+   "kind": "出資",
+   "amount": "30億ドル(シリーズG、評価額300億ドル。報道ベース)",
+   "date": "2026-12-03",
+   "note": "AI推論基盤のBasetenがシリーズGで30億ドルを調達",
+   "src": [
+    [
+     "Unite.AI(2026-12-03)",
+     "https://www.unite.ai/baseten-raises-3b-series-g-at-30b-valuation-to-build-durable-ai/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "追加の回(火・金)。YouTubeはRSSで4チャンネルを確認、新しい動画で資金の話題はなし(Cheeky Pint・YC・Meta・Colin and Samirは既に見たものか資金と無関係)。やり直し待ちの2本は字幕取得を実行中で、取れなければ次回に持ち越し。Xの対象アカウントは今回は記事からたどれた投稿なし。Baseten・Method Securityは出資者の確認が1媒体のみ(Unite.AI)で、Baseten以外は見送り。本文の数字はUnite.AIの記事本文で確認(Cognition)。Basetenの主導投資家(Sands Capital・Altimeter)も記事本文で確認。"
+}
