@@ -35923,8 +35923,9 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-03';
+const LAST_CHECK='2026-12-04';
 const UPDATES=[
+ {d:'2026-12-02',co:['meta','gdm'],cf:'報道',t:'Metaが、Google・Blackstone系のCrux AIからGoogle製チップ(TPU)を借りる契約で交渉中と報道。数百億ドル規模とされ、未契約・金額は報道ベース',src:['Bloomberg(2026-12-02)','https://bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture']},
  {d:'2026-12-01',co:['nvidia','xai'],cf:'公式',t:'NVIDIAがSpaceXと共同設計した宇宙向けAI基盤「Kyber Galaxy」(Rubin GPU 72基)を発表。SpaceXの衛星に載せ2027年に打ち上げ予定。金額は非公表',src:['NVIDIA公式発表(GTC Washington、2026-12-01)','https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex']},
  {d:'2026-11-23',co:['softbank','nvidia'],t:'ソフトバンクのNvidia株売却を、同社の決算資料で確認。2025年10月に3,210万株を計58.3億ドルで全て売却(「報道」から「開示」に変更)',cf:'開示',src:['ソフトバンクグループ 決算報告書(2025/11/11)','https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2025_01_en.pdf']},
  {d:'2026-11-30',co:['nvidia'],cf:'公式',t:'NVIDIAと提携4社(Nebius・Crusoe・Highrise AI・SDS AI)が、イスラエルで2030年までに計20万基超のGPUを置く計画を発表。金額は非公表',src:['NVIDIA(GlobeNewswire、2026-11-30)','https://www.globenewswire.com/news-release/2026/11/30/3412312/0/en/nvidia-and-partners-power-israel-s-ai-infrastructure-buildout.html']},
