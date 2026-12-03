@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-04",
+ "source": "保留のやり直し",
+ "results": [
+  {
+   "item": {
+    "会社名": "AMD",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "World Labsの買収に伴う就任",
+    "人物": "Fei-Fei Li",
+    "役職": "EVP and Chief Scientist",
+    "移籍元": "World Labs (CEO)",
+    "移籍先": "AMD",
+    "既存の名前": [
+     "AMD"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Etisalat",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "",
+    "人物": "Hriday Ravindranath",
+    "役職": "Chief AI and Platform Officer",
+    "移籍元": "Orange Business (Chief Digital & Information Officer)",
+    "移籍先": "Etisalat",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Capital One",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "記事にフルネームの記載なし",
+    "人物": "Kevin",
+    "役職": "Chief Data and AI Officer",
+    "移籍先": "Capital One",
+    "既存の名前": [
+     "Capital One"
+    ],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  },
+  {
+   "item": {
+    "会社名": "Eptura",
+    "関係": "就任",
+    "相手": "",
+    "金額": "",
+    "日付": "2026-11-27",
+    "出典URL": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y=",
+    "確かさ": "報道",
+    "備考": "",
+    "人物": "Nuala Larkin",
+    "役職": "Chief AI Officer",
+    "移籍先": "Eptura",
+    "既存の名前": [],
+    "URL確認": {
+     "検索で見たサイト": false,
+     "状態": "エラー",
+     "詳細": "HTTP 404(ページが無い)"
+    }
+   },
+   "checks": {
+    "url": {
+     "state": "未確認",
+     "code": 404,
+     "final": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGge63FbyAkXaMvKXwpYw7eHPy8pgbCzvgdRzKg6-cFljS4Wf31PeL-mR46V4wHNfPq82J7-LNl5depuulAPkQnQ2TFUWr4sWL8wt_s0IazBpYKLuMIVzg3i8Il3YO7KFXOk9UvQaCr_c4QFpbWZW74qkg5KfP08orPZNRFCM_-H-Y="
+    },
+    "dup": "",
+    "date": [],
+    "cf": {
+     "claimed": "報道",
+     "fixed": "報道"
+    }
+   },
+   "notes": [
+    "保留のやり直し(4回目。最初の確かめ: 2026-12-01)",
+    "Geminiの転送リンクで、元の記事のURLにたどり着けない",
+    "未確認: クラウドから出典のページにつながらない(HTTP 404)。人が開いて確かめる"
+   ],
+   "verdict": "保留",
+   "confidence": "報道"
+  }
+ ]
+}
