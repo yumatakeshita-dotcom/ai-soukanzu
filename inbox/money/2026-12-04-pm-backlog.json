@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-04",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)午後の回。",
+ "items": [
+  {
+   "from": "Sequoia Capital(主導)・Vy Capital US・Interlagos",
+   "to": "Neros",
+   "kind": "出資",
+   "amount": "$75M(Series B)",
+   "date": "2025-11-10",
+   "note": "米国の軍用ドローン(FPV)メーカーNerosの調達。参加の3社は既存の出資者。製造能力の拡大と中国に頼らない国内の供給網が使い道。出所は過去の番組(TBPN)の手がかり。公式発表と複数の報道の検索結果が一致。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Neros 公式(Business Wire 2025/11/10)",
+     "https://www.businesswire.com/news/home/20251107969770/en/Neros-Closes-$75M-Series-B-Fundraise-led-by-Sequoia-Capital-Selected-for-Army-Program"
+    ],
+    [
+     "The Robot Report",
+     "https://www.therobotreport.com/drone-maker-neros-raises-75m-expand-industrial-capacity/"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 更新: 2026-12-04
 
-checked 491 / done 53 / todo 197 / unverified 27
+checked 499 / done 55 / todo 187 / unverified 27
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
