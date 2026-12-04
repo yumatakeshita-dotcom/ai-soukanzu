@@ -1,14 +1,15 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-03
+更新: 2026-12-04
 
-checked 483 / done 53 / todo 207 / unverified 25
+checked 491 / done 53 / todo 197 / unverified 27
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
+- 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
@@ -27,6 +28,7 @@ checked 483 / done 53 / todo 207 / unverified 25
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
 - 2026-01-23 Big Technology Podcast「OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI」: OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない
 - 2025-12-18 TBPN「OpenAI Sets Sights on $750B Valuation, Warner Brothers Questions Param」: OpenAI評価額$7,500億は交渉中の報道のみ。成立を確認できず
+- 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: General CatalystのAnthropic出資(評価額600億ドル時)は説明文のみ。金額・日付を公式や複数報道で確認できず
 - 2025-09-18 20VC「20VC: Opendoor's CEO on The Greatest Turnaround in Tech | OpenAI and O」: Replit調達額の検索確認をしていない・動きが特定できず
 - 2025-08-14 20VC「20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir 」: n8n B・Perplexity Chrome入札の本回確認は未了
 - 2025-07-31 20VC「20VC: Benchmark Loses Another Partner | Elad Gil Raises a Monster $1.5」: Elad Gilのファンド最終額が報道で食い違い($1.5B目標→約$3B目標)。確定せず
