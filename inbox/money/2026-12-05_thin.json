@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-05",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Plural(主導)・NVIDIA・Ahren・Flying Fish ほか",
+   "to": "Hiverge(英ケンブリッジ)",
+   "kind": "出資",
+   "amount": "4,000万ドル(約60億円。会社発表の金額)",
+   "date": "2026-12-03",
+   "region": "欧州",
+   "note": "元Google DeepMindの研究者が作った、課題ごとに最適なアルゴリズムをAIで探す会社の資金調達。金額は会社サイトの見出しで確認。主導はPlural・NVIDIA参加はstartup.euの記載のみで、会社サイトのページには投資家名がなく未確認(報道ベース)。2025年9月に500万ドルのシード調達あり(既存の続報)。",
+   "src": [
+    [
+     "Hiverge 公式サイト(2026-12-05確認)",
+     "https://www.hiverge.ai/"
+    ],
+    [
+     "startup.eu(2026-12-05確認)",
+     "https://www.startup.eu/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "欧州: 見た媒体 startup.eu・EU-Startups・Scaling Europe・Sifted系(3件前後)。確かめられたのは上記1件。外したもの(名前だけ): Aikido Security(AI企業ではなくセキュリティ)、Reonic、Thermosphr(小規模・AIの中核でない)。中国・韓国: 過去14日で本文を確かめられた資金調達なし(Moonshot 2026年5月分・Rebellions/Furiosaの2026年7月分は期間外)。"
+}
