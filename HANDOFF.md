@@ -59,6 +59,8 @@
 
 - 2026-12-03: Brookfield Asset Managementの図(us_BAM)に提携先7社(Nvidia・KIA・Bloom・NAVER・Qai・Figure AI・Google)とラシッド氏を、公式発表の出典つきで追加(site/index.html。DSキー bk_*)。KIAの公式発表は未発見(Brookfield側の記述と注記)。npm run check OK
 
+- 2026-12-04: 取締役の兼任線の表示チェック。線を専用の見た目(破線)にして凡例を追加、クリック時に出典を表示(site/index.html)。MicrosoftとStripeの線はコリソン氏がまだ候補(12/8就任予定)だったので記述を直した(scripts/board_links.js)。
+
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)

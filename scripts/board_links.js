@@ -16,7 +16,7 @@ const MANUAL=[
   ['Amazon 投資家向けサイト 取締役の紹介(ウェンデル・ウィークス)','https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=23163ac5-9ede-4917-ad81-8c152448be62','o']],
  ['figma','us_NOW','ビル・マクダーモット','Bill McDermott','Figma 取締役(2025年6月〜)','ServiceNow 会長兼CEO(取締役会の議長)','bd_figma',
   ['Figma 投資家向けサイト 取締役会(ビル・マクダーモット)','http://investor.figma.com/governance/board-of-directors/default.aspx','o']],
- ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役','Stripe 社長・共同創業者・取締役','bd_msft26',null]
+ ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役の候補(2026/12/8の株主総会で選ばれた場合、同日から就任。2026/12/4時点ではまだ取締役ではない)','Stripe 社長・共同創業者・取締役','bd_msft26',null]
 ];
 
 const EXCLUDE=new Set(['jp_6448|'+'小池利和']);
@@ -60,7 +60,7 @@ for(const [key,v] of [...pairs].sort()){const [A,B]=key.split('|');v.sort((x,y)=
   const desc=v.map(x=>`${x.nm}さんは、${x.an}の${x.a}であり、${x.bn}の${x.b}でもあります。`).join('')+'(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)';
   L.push([A,B,'link',label,2026,desc,['bd_jp']])}
 for(const [A,B,nm,en,ra,rb,src] of MANUAL){
-  L.push([A,B,'link','取締役が共通('+nm+')',2026,`${nm}さん(${en})は、${ra}、${rb}です。(2026/11/29、出典のページで確認)`,[src]])}
+  L.push([A,B,'link','取締役が共通('+nm+(/候補/.test(ra+rb)?'・候補':'')+')',2026,`${nm}さん(${en})は、${ra}、${rb}です。(2026/11/29、出典のページで確認)`,[src]])}
 
 console.log('日本の会社の組み合わせ',pairs.size,'件 / 人',[...by.values()].filter(m=>m.size>=2).length,'人 / 海外',MANUAL.length,'件');
 if(!APPLY){L.slice(0,200).forEach(x=>console.log(x[0],x[1],x[3]));await Promise.resolve();return}
