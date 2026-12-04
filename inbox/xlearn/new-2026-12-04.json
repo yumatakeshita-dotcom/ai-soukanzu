@@ -1,0 +1,130 @@
+{
+ "new": [
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "text": "Joint statement on transition to post-quantum cryptography"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/how-we-measure-alignment/",
+   "text": "How we measure alignment Safety and Alignment Dec 3, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "text": "Joint statement on transition to post-quantum cryptography Security Dec 2, 2026"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/energy-efficiency-reduce-emissions-intensity/",
+   "text": "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+   "text": "Welcome Salesforce SOV-Omni-1-Mini: An Open-Weight Speech Understanding & Reasoning Model salesforce-sovereign-intelligence • about 8 hours ago • 25"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "text": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model 9 December 3, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "text": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs 19 December 3, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "text": "agents evaluation benchmark Evaluating agents entirely on the Hub 2 November 28, 2026"
+  },
+  {
+   "company": "Mistral",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "text": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December 3, 2026 By Mistral"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/prompt-bloat",
+   "text": "Dec 3, 2026 Prompt bloat: causes, costs, and fixes Learn what causes prompt bloat in LLMs, how it raises costs and hurts accuracy, and nine practical ways to keep prompts lean. Dec 3, 2026"
+  },
+  {
+   "company": "Microsoft",
+   "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "text": "A philosopher’s take on AI: Responsibility must rest in human hands"
+  },
+  {
+   "company": "Microsoft AI",
+   "url": "https://microsoft.ai/models/mai-transcribe-2-5/",
+   "text": "Transcribe Turn audio into precise transcripts"
+  },
+  {
+   "company": "Microsoft AI",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "text": "MAI Transcribe 2.5: The new frontier of speech recognition"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+   "text": "FastFrames: Video Generation at Interactive Latency"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+   "text": "HyperTransport: Amortized Conditioning of T2I Generative Models"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/updates/apple-at-neurips-2026",
+   "text": "Neural Information Processing Systems (NeurIPS) 2026"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+   "text": "const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/reaching-right-tool-practitioners-guide-ad-tech-data-collaboration",
+   "text": "Platform December 3, 2026 Reaching for the right tool: A practitioner's guide to ad-tech data collaboration 15 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents",
+   "text": "Platform December 3, 2026 Beyond the semantic model: composable metrics for AI agents 14 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code",
+   "text": "Engineering December 3, 2026 Build end-to-end ML workflows with Genie Code 14 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks",
+   "text": "Company December 3, 2026 How OpenAlex went from week-long batches to daily releases on Databricks 8 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster",
+   "text": "Platform December 3, 2026 Efficient column updates: add and update columns 10x faster 5 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+   "text": "RAG vs MCP: Which One Should Your Agent Use? When you connect an agent to company data, RAG pulls matching text into the prompt up front, while MCP lets the model call tools to fetch records on demand"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/",
+   "text": "Run DeepSeek, Kimi and GLM on US or EU Servers Teams at US and EU companies want to use models from DeepSeek, Moonshot AI (Kimi), Z.ai (GLM), MiniMax, and Alibaba (Qwen), but their security teams won'"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/text-to-sql-agent/",
+   "text": "Text-to-SQL Agent: How It Works and What Makes It Accurate When you connect an LLM to a SQL database so people can ask questions in plain English, writing valid SQL is the easy part. Wrong answers oft"
+  }
+ ],
+ "failed": []
+}

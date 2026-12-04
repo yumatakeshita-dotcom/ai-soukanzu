@@ -652,6 +652,80 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-03"
+  },
+  {
+   "id": "2026-12-03-ai2-molmo-3",
+   "kind": "新モデル",
+   "company": "Ai2",
+   "date": "2026-12-03",
+   "title_en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "title_ja": "Ai2の画像・動画AI「Molmo 3」が、奥行きや3Dの位置関係まで読み取れるようになった(重み・データ・コードを公開)",
+   "translation_ja": "Ai2公式(Hugging Faceのブログ)より:「Molmo 3は、重み・データ・コードを公開した視覚言語モデルのファミリーで、シーンの形の理解、3D上の位置の特定、空間・身体性の推論を1つにまとめ、Molmo 2の画像・動画理解も保っています。」「物体までの距離の推定、面の向きの判定、別のカメラ画像での同じ点の特定(隠れている場合の判定も)ができます。」",
+   "what_ja": "画像を説明できても『物がどれだけ遠いか』『別の角度から見えるか』は苦手というAIの弱点に対し、1つのモデルで距離・面の向き・複数画像での同じ点の対応を扱えます。言葉で指定した物を、点・領域(セグメンテーション)・3D枠で示せます。Ai2の自社評価では、点から深さ・向きを当てる課題でGemini 4 ArgonとGPT-6 Astraを上回り、2D/3Dの複数視点での指さし課題で評価対象の視覚言語モデルの中で首位とのこと(いずれもAi2の公式発表の数字で、第三者の確認は未確認)。公開されたのは4Bと8Bの2サイズ、学習データ(新規データ11個・評価ベンチ11個)、学習コード(vLLM実装つき)です。",
+   "howto": [
+    "Hugging Faceのモデル集(Molmo3 Collection)から4B/8Bの重みを取得して使う",
+    "Ai2のデモと、3Dの理解を見せる解説ページが公式記事からリンクされている",
+    "学習コード・データも公開されているので、自分のデータでの調整も可能(研究者向け)"
+   ],
+   "howto_note": "具体的な導入コマンドは記事本文では未確認(リンク先のモデルカードを見る必要あり)。ライセンス条件も未確認です。",
+   "sources": [
+    [
+     "Ai2公式(Hugging Faceブログ・2026/12/3)",
+     "https://huggingface.co/blog/allenai/molmo3"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "2026-12-03-salesforce-sov-omni-1-mini",
+   "kind": "新モデル",
+   "company": "Salesforce",
+   "date": "2026-12-03",
+   "title_en": "Welcome Salesforce SOV-Omni-1-Mini: An Open-Weight Speech Understanding & Reasoning Model",
+   "title_ja": "Salesforceが、音声を聞いて考えて道具まで動かす公開モデル「SOV-Omni-1-Mini」を発表",
+   "translation_ja": "Hugging Face上のSalesforce Sovereign AIチームの記事より:「本日、オープンウェイト(Apache 2.0)のエージェント型の音声理解・推論モデルSOV-Omni-1-Miniを発表します。人の話を理解し、考え、リアルタイムで動きます。」",
+   "what_ja": "音声認識と推論を1つのモデルにまとめたもの(音声エンコーダー+Gemma 4 31Bの本体)で、別々のモデルをつなぐ方式のような情報の取りこぼしを避けるとしています。使い方は2通り。(1)声で頼むと手順を決めて道具を呼び、作業を終える「音声→行動」(例:声でCRMの記録を更新)、(2)各ターンを理解して返答文を作り、好きな音声合成で話す「音声→音声」(例:通話での請求の問い合わせ対応)。チームの発表では、Artificial Analysisのτ-Voice 2.0、ScaleのAudio MultiChallenge、VoiceBenchで公開モデル中1位、Big Bench Audioで2位(2026/12/3時点の順位・自社発表)。",
+   "howto": [
+    "Hugging Faceのモデルページ(salesforce-sovereign-intelligence/SOV-Omni-1-Mini)から取得して使う",
+    "声のエージェントとして動かすための最初の仕組み(ハーネス)が提供されている"
+   ],
+   "howto_note": "動かすための必要な計算機の大きさなど具体的な手順は記事では未確認です。順位は発表側の数字で、第三者の再確認は未確認です。",
+   "sources": [
+    [
+     "Salesforce Sovereign AIチーム(Hugging Faceブログ・2026/12/3)",
+     "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+    ],
+    [
+     "モデルページ",
+     "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "2026-12-04-mistral-crash-dynamics",
+   "kind": "新モデル",
+   "company": "Mistral",
+   "date": "2026-12-04",
+   "title_en": "Introducing Mistral Crash Dynamics (Crashtral): a physics foundation model",
+   "title_ja": "Mistralが、車の衝突での壊れ方を数秒で予測する「Crashtral」を発表(早期プレビュー)",
+   "translation_ja": "Mistral公式ブログより:「Mistral Crash Dynamics(通称Crashtral)は、フォワード衝突での車体構造の変形を数秒で予測し、車種をまたいで衝突の物理を一般化する、物理の基盤モデルです。Forgedモデル群の一つで、早期プレビューとして提供され、重みは2027年1月に公開予定です。」",
+   "what_ja": "自動車の開発では、衝突の安全性を調べるのに、1回に数時間〜最長24時間かかるコンピュータ計算(有限要素法)を何千回も回します。Crashtralは、8車種・4万件の衝突計算で学んだAIで、車体の変形を数秒で予測します。最大版は15億パラメータ。新しい車種や細かい網目への調整は、ゼロから学ぶより少ないデータで済み、記事の例では18分の1のデータ量。2,000万点超の網目にも対応し、複数のNVIDIA GPUに広げられるとしています。『ミリ単位の精度』『18分の1』などはMistralの自社評価の数字です。",
+   "howto": [
+    "現時点は早期プレビューで、記事内のデモで車を選んで有限要素法の結果と比べたり、設計を変えた予測を試せる",
+    "重みは2027年1月にHugging Faceで公開予定。公開後は企業がMistral Forge経由で自社データで調整できる"
+   ],
+   "howto_note": "記事の公開日はページに書かれておらず、公式ニュースの新着として2026/12/4に確認した日を日付にしています(発表日は未確認)。論文の中身や第三者の検証は未確認です。",
+   "sources": [
+    [
+     "Mistral公式ブログ",
+     "https://mistral.ai/news/mistral-crash-dynamics/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-04"
   }
  ]
 }
