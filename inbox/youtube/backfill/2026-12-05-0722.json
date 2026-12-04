@@ -1,0 +1,1096 @@
+{
+ "date": "2026-12-05",
+ "summary": "過去動画の取得: 30/30チャンネル、新しく134本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 17
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 39
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 7
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 7
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 38
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 2
+  }
+ ],
+ "videos": [
+  {
+   "id": "O2NZbIlHUB4",
+   "title": "Inside The Startup Connecting Bluetooth To Space",
+   "age": "7h ago",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4"
+  },
+  {
+   "id": "jEMDrKTcQKg",
+   "title": "Agents Will Change SaaS FOREVER",
+   "age": "16h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=jEMDrKTcQKg"
+  },
+  {
+   "id": "lcqYdETk7tM",
+   "title": "Jobs Slip, AI Trade Jitters, Oscars Pay Cut, Mert Joins, McLaren Sues, Mansion Section",
+   "age": "Streamed 1h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=lcqYdETk7tM"
+  },
+  {
+   "id": "mXRsoBU_tg0",
+   "title": "The Bond Car Tier List",
+   "age": "20h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=mXRsoBU_tg0"
+  },
+  {
+   "id": "3icu4laB1lw",
+   "title": "Garry Tan's Advice for Getting into YC",
+   "age": "21h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=3icu4laB1lw"
+  },
+  {
+   "id": "RkW0IIxfWNg",
+   "title": "Cryptography Code Red, Jensen’s Congressional Hearing | Diet TBPN",
+   "age": "22h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=RkW0IIxfWNg"
+  },
+  {
+   "id": "vbLFDuAKZE0",
+   "title": "How Covenant Plans to Mass-Produce Long-Range Missiles",
+   "age": "6h ago",
+   "channel": "a16z",
+   "url": "https://www.youtube.com/watch?v=vbLFDuAKZE0"
+  },
+  {
+   "id": "oRzpme1oMng",
+   "title": "The Tables Have Turned For Engineers",
+   "age": "2h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=oRzpme1oMng"
+  },
+  {
+   "id": "NCLFx6cEHbI",
+   "title": "AI Models Just Solved This Impossible Problem",
+   "age": "8h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=NCLFx6cEHbI"
+  },
+  {
+   "id": "ESTdF_XFAYM",
+   "title": "Say the US Wins the AI Race. Then What?",
+   "age": "2h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=ESTdF_XFAYM"
+  },
+  {
+   "id": "fJ9ikum0zaA",
+   "title": "Why Cheap Models Can Run Up Bigger Bills",
+   "age": "3h ago",
+   "channel": "Latent Space",
+   "url": "https://www.youtube.com/watch?v=fJ9ikum0zaA"
+  },
+  {
+   "id": "KpqDOP3YoTo",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "age": "4h ago",
+   "channel": "Latent Space",
+   "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo"
+  },
+  {
+   "id": "wyM8cSv85hk",
+   "title": "Why AI Agents Are Turning Into Bots — Lauren Tan & Matt Palmer",
+   "age": "17h ago",
+   "channel": "Latent Space",
+   "url": "https://www.youtube.com/watch?v=wyM8cSv85hk"
+  },
+  {
+   "id": "HyOg_PdrvGg",
+   "title": "Get started with dots in 5 minutes",
+   "age": "4h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
+  },
+  {
+   "id": "82q_tzFR-BI",
+   "title": "How GoDaddy scales security with OpenAI Daybreak",
+   "age": "6h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=82q_tzFR-BI"
+  },
+  {
+   "id": "la8wDFOcAbM",
+   "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+   "age": "15h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=la8wDFOcAbM"
+  },
+  {
+   "id": "Y0TCFh57s2A",
+   "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+   "age": "15h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A"
+  },
+  {
+   "id": "7WAElql7uJM",
+   "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+   "age": "15h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=7WAElql7uJM"
+  },
+  {
+   "id": "rjs6HzIq_xc",
+   "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+   "age": "15h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc"
+  },
+  {
+   "id": "tivikEpFTIY",
+   "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+   "age": "15h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=tivikEpFTIY"
+  },
+  {
+   "id": "Rfe_6ItDEiI",
+   "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
+   "age": "18h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=Rfe_6ItDEiI"
+  },
+  {
+   "id": "1Wg2EFB9hvs",
+   "title": "Built-in delegation with Decisions",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs"
+  },
+  {
+   "id": "KaJxrRVUeDE",
+   "title": "Built-in delegation with Responses",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE"
+  },
+  {
+   "id": "Sxn7LP2ijrg",
+   "title": "Evaluating GPT-Live",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg"
+  },
+  {
+   "id": "_ilyEipQSSA",
+   "title": "Client delegation",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=_ilyEipQSSA"
+  },
+  {
+   "id": "zi6kClQG76w",
+   "title": "Customizing GPT-Live",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=zi6kClQG76w"
+  },
+  {
+   "id": "KNXW7mRK0WE",
+   "title": "Build your first voice application with GPT-Live",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
+  },
+  {
+   "id": "iuVLXY4x9ic",
+   "title": "Evolution of voice agents",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic"
+  },
+  {
+   "id": "87DwPZhcdTQ",
+   "title": "Meet GPT-Live",
+   "age": "19h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=87DwPZhcdTQ"
+  },
+  {
+   "id": "XpP1A9elAGU",
+   "title": "Build Something Real with ChatGPT Sites",
+   "age": "21h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=XpP1A9elAGU"
+  },
+  {
+   "id": "3fdXzARBH3s",
+   "title": "How 1 photo can teach a robot a brand-new task",
+   "age": "7h ago",
+   "channel": "Google DeepMind",
+   "url": "https://www.youtube.com/watch?v=3fdXzARBH3s"
+  },
+  {
+   "id": "kGyWVEnO3ug",
+   "title": "Market Close: Stocks Lower, Nvidia Leads Tech Selloff, Bitcoin Hits 2-Year Low",
+   "age": "45 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=kGyWVEnO3ug"
+  },
+  {
+   "id": "uXG8TP4cTtI",
+   "title": "Walton Laurie group leads race for Las Vegas NBA expansion team",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=uXG8TP4cTtI"
+  },
+  {
+   "id": "mbPlu0-fmYQ",
+   "title": "President Trump speaks at the TSMC groundbreaking ceremony in Phoenix, Arizona — 12/04/2026",
+   "age": "Streamed 1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=mbPlu0-fmYQ"
+  },
+  {
+   "id": "VKD1Wi42ewU",
+   "title": "U.S. labor problem is supply, not demand, says researcher Ed Yardeni",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=VKD1Wi42ewU"
+  },
+  {
+   "id": "nJSJ2Vi2C3E",
+   "title": "We have to accelerate the timeline on encryption, says SentinelOne CEO Tomer Weingarten",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=nJSJ2Vi2C3E"
+  },
+  {
+   "id": "qEgVjlgF75o",
+   "title": "Brands from Skims to Aldi are selling Advent calendars — could the trend extend beyond Christmas?",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=qEgVjlgF75o"
+  },
+  {
+   "id": "RGMcZ1YbV7s",
+   "title": "Squawk Pod: Buffett stories with Brian Moynihan, Jamie Dimon, Lloyd Blankfein -12/04/26 | Audio Only",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=RGMcZ1YbV7s"
+  },
+  {
+   "id": "5G58lV5ZB78",
+   "title": "Allyson Berent on experimental ASO trial",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=5G58lV5ZB78"
+  },
+  {
+   "id": "3vRGCYireSY",
+   "title": "Squawk Pod: November jobs, chip questions, & jokes with Warren Buffett - 12/04/26 | Audio Only",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=3vRGCYireSY"
+  },
+  {
+   "id": "h_xbj-YHBsk",
+   "title": "The AI trade and jobs report push stocks lower: The Investment Committee weighs in",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=h_xbj-YHBsk"
+  },
+  {
+   "id": "a0QlDyH1l10",
+   "title": "President Trump on Jensen Huang: 'I personally don't want to lose Babe Ruth'",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=a0QlDyH1l10"
+  },
+  {
+   "id": "lydY6R2up7g",
+   "title": "The fallout from Jensen Huang's testimony",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=lydY6R2up7g"
+  },
+  {
+   "id": "qgyMJWvajbs",
+   "title": "Trump allies are battling over an 'extinction-level event' for U.S. hemp industry",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=qgyMJWvajbs"
+  },
+  {
+   "id": "STclxqmeoOU",
+   "title": "IBM CEO on AI threats to encryption",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=STclxqmeoOU"
+  },
+  {
+   "id": "h-Kx5JivWhc",
+   "title": "Former Tesla president Jon McNeill says Tesla, SpaceX merger has benefits 'on both sides'",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=h-Kx5JivWhc"
+  },
+  {
+   "id": "Wjg2tFjmNZI",
+   "title": "Market Midday: Stocks Lower, Nvidia Down 7% on Late 10-Q, Weak Jobs Report",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Wjg2tFjmNZI"
+  },
+  {
+   "id": "2tJw9RIXY6k",
+   "title": "Sen. Kevin Cramer on Jensen Huang hearing: He's too cozy and comfortable with China",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=2tJw9RIXY6k"
+  },
+  {
+   "id": "R37EET2KR48",
+   "title": "NEC Director Kevin Hassett: 'You have to get used to lower payroll numbers'",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=R37EET2KR48"
+  },
+  {
+   "id": "pZYOwfjiVKE",
+   "title": "A mother's fight for an Angelman syndrome treatment",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=pZYOwfjiVKE"
+  },
+  {
+   "id": "kzx5F2Khrm4",
+   "title": "CNBC's Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=kzx5F2Khrm4"
+  },
+  {
+   "id": "Aevct7ax6go",
+   "title": "Okta CEO Todd McKinnon: The entire industry has to upgrade and Okta is no exception",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Aevct7ax6go"
+  },
+  {
+   "id": "SEAh-UcnXaU",
+   "title": "NEC Director Kevin Hassett on Huang hearing: This is how democracy works",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=SEAh-UcnXaU"
+  },
+  {
+   "id": "4s_-scnzCzs",
+   "title": "We Have To Find A Way: Allyson Berent’s Fight To Treat Angelman Syndrome",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=4s_-scnzCzs"
+  },
+  {
+   "id": "71WCmDvf_Vs",
+   "title": "Coinbase CSO: No indication that encryption is 'catastrophically broken'",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=71WCmDvf_Vs"
+  },
+  {
+   "id": "FHpQEJOwSXg",
+   "title": "Tesla CEO Elon Musk warns of Cybercab risks: 'Taxi life is a hard life'",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=FHpQEJOwSXg"
+  },
+  {
+   "id": "RPHiGyIedfI",
+   "title": "Market Open: Stocks Mixed, U.S. Loses Jobs in November, Nvidia Shares Lower",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=RPHiGyIedfI"
+  },
+  {
+   "id": "SxaO1Koc2WI",
+   "title": "DoorDash said hackers accessed customer information using AI tools",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=SxaO1Koc2WI"
+  },
+  {
+   "id": "KLzq1pFR3SE",
+   "title": "U.S. payrolls fell by 6,000 in November; unemployment rate at 4%",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=KLzq1pFR3SE"
+  },
+  {
+   "id": "J9q6IOlxPiA",
+   "title": "Hold onto Nvidia shares, Zacks' John Blank says: 'Shares could rally' on governance reform",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=J9q6IOlxPiA"
+  },
+  {
+   "id": "Iw44D_Vt4fI",
+   "title": "'Everything I fear about AI for my children': CNBC anchor on jobs quandry facing the next generation",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Iw44D_Vt4fI"
+  },
+  {
+   "id": "sayiaWNrho0",
+   "title": "Abu Dhabi Grand Prix a 'major contributor' to the local economy: Ethara CEO",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=sayiaWNrho0"
+  },
+  {
+   "id": "9I96Xu25SmI",
+   "title": "China chip smuggling: How 'leakages' in the chip supply chain occur",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=9I96Xu25SmI"
+  },
+  {
+   "id": "E9d0pcj46nA",
+   "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=E9d0pcj46nA"
+  },
+  {
+   "id": "Fiy3BTOXFQ8",
+   "title": "Coinbase's Jeff Lunglhofer on encryption warnings: No indication anything is catastrophically broken",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Fiy3BTOXFQ8"
+  },
+  {
+   "id": "DKle6dxLylg",
+   "title": "Sen. Kevin Cramer on Jensen Huang hearing: He's too cozy and comfortable with China",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=DKle6dxLylg"
+  },
+  {
+   "id": "bwiAKESHf10",
+   "title": "Beware Of Fake Online Stores 12/4/26",
+   "age": "14h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=bwiAKESHf10"
+  },
+  {
+   "id": "JIw8LJZfZFg",
+   "title": "Mad Money 12/3/26 | Audio Only",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=JIw8LJZfZFg"
+  },
+  {
+   "id": "H2VrDfJjHd0",
+   "title": "Senators grill Nvidia CEO Jensen Huang over diversion of chips to China",
+   "age": "23h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=H2VrDfJjHd0"
+  },
+  {
+   "id": "yzJk58Dg5Yg",
+   "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+   "age": "23h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=yzJk58Dg5Yg"
+  },
+  {
+   "id": "AWUTCKj-3uY",
+   "title": "[The mechanics of an \"IBJ Marriage\"] Even agencies with 5 members can match from a pool of 110,00...",
+   "age": "21 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=AWUTCKj-3uY"
+  },
+  {
+   "id": "lrn03PSP5Rk",
+   "title": "[Hiroki Azuma × Yasuchu Oshima × Michiaki Matsushima] What Will Happen to \"Bookstores\" in the Age...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=lrn03PSP5Rk"
+  },
+  {
+   "id": "50qx4pv07vg",
+   "title": "Why Does Purpose-Driven Management Fail? The Truth Behind the \"Philosophy-Based Management\" of AS...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=50qx4pv07vg"
+  },
+  {
+   "id": "be2HV7u7DFY",
+   "title": "【佐藤優×新浪剛史】経営者が見た古代ローマの統治術／「譲ることも経営」の真意／危機に強いリーダーの条件（サントリー元会長）#知性密談",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=be2HV7u7DFY"
+  },
+  {
+   "id": "v8RF53Am-6c",
+   "title": "[Masaru Sato x Sachio Senmoto] The Brilliance of Masayoshi Son #IntellectualSecretTalk #MasaruSat...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=v8RF53Am-6c"
+  },
+  {
+   "id": "TSE4MEfUiyA",
+   "title": "\"Lend me your mountain gear\": The crisis in Japan's mountains due to the surge in tourists #Inbou...",
+   "age": "16h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=TSE4MEfUiyA"
+  },
+  {
+   "id": "w4KRmGhboyw",
+   "title": "[Kohei Sakakibara x Makiko Nakamuro] What is a \"Dopa-brat\"? #DopaBrat #SmartphoneAddiction #2Side...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=w4KRmGhboyw"
+  },
+  {
+   "id": "PHD-GBaWj3Y",
+   "title": "【高橋弘樹vs石丸伸二vs石戸諭】激論！メディアと利益相反／広島カープ！まさかのFA獲得…聞きたいニュース【ReHacQ生配信】",
+   "age": "Streamed 6h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=PHD-GBaWj3Y"
+  },
+  {
+   "id": "YiI-nyQ9grU",
+   "title": "[ReHacQ Debate] Mishima Mayoral Election Online Debate [Masato Ishii vs Masaharu Itami vs Takeshi...",
+   "age": "Streamed 10h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=YiI-nyQ9grU"
+  },
+  {
+   "id": "HPlEbSlnuvU",
+   "title": "【メディア初！貴重映像】元死刑囚 袴田巌…無罪判決当日の様子！姉・ひで子の闘いは終わらない…なぜ？冤罪なくすには？【ReHacQ高橋弘樹vs冤罪】",
+   "age": "10h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=HPlEbSlnuvU"
+  },
+  {
+   "id": "-h1lbqr2K5A",
+   "title": "【円安vs日本経済】金融のプロが徹底解説!!日本は金融政策を具体的にどう改善すべきか!?【内田稔＆熊野英生＆山口真由＆ReHacQ】",
+   "age": "Streamed 13h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=-h1lbqr2K5A"
+  },
+  {
+   "id": "XYY7HNpqy-E",
+   "title": "【日本2050：日本社会は壊れ始めたのか？】文化人類学に惹かれた理由／感情の暴走／象徴や儀式の力／新左翼運動による破壊／能力資本主義とSNSの病理／ルソーと近代文学／成年式の消滅【先崎彰容×磯野真穂】",
+   "age": "21 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=XYY7HNpqy-E"
+  },
+  {
+   "id": "uiwg4sD8PSA",
+   "title": "【バスケ日本代表】なぜ後半で大逆転できた？／齋藤・佐々木が2戦で感じた課題／ホーキンソン51得点／富永の2ポイント力／比江島の後継者問題／Window5戦術分析【PIVOT BASKETBALL】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=uiwg4sD8PSA"
+  },
+  {
+   "id": "R_we13wc9hc",
+   "title": "【公聴会を速報解説：NVIDIA vs 米議会。6つの新事実】率直で正直なキャラが消えた？／「思い出せない」を連発／法務担当者との食い違い／アリス氏との真の関係／取締役メンバー、ラトニックへの追及",
+   "age": "12h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=R_we13wc9hc"
+  },
+  {
+   "id": "HTssXl6ogFs",
+   "title": "【利益100億円へ 急成長の裏側は？】次世代経営者を量産するアイザックの仕組みを超分析／若手に事業を丸ごと任せる理由／「失敗には寛容･怠慢には不寛容」／22歳でCEOに抜擢",
+   "age": "15h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=HTssXl6ogFs"
+  },
+  {
+   "id": "9Cut3KwPy00",
+   "title": "【AI前提社会を生き抜くために】 KDDIが仕掛けるAIの最前線／企業のAI活用の5つのステージ／AIネイティブ･ディスラプター／大企業が新規事業に挑む意義",
+   "age": "【AI前提社会を生き抜くために】 KDDIが仕掛けるAIの最前線／企業のAI活用の5つのステージ／AIネイティブ･ディスラプター／大企業が新規事業に挑む意義",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=9Cut3KwPy00"
+  },
+  {
+   "id": "tv4zCmFUtxg",
+   "title": "AI時代のインフラビジネスを支える東芝を超分析",
+   "age": "17h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=tv4zCmFUtxg"
+  },
+  {
+   "id": "xxBXbDemGzY",
+   "title": "【近視は現代病か？】子供も大人も予防が可能／遺伝性はほぼない／根本原因はスマホではない／小学生の視力低下50年で倍増／1日2時間〇〇を増やせ【PIVOT HEALTH】",
+   "age": "19h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=xxBXbDemGzY"
+  },
+  {
+   "id": "SfJ-h_sEMz4",
+   "title": "20261204 tn ns10",
+   "age": "6h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=SfJ-h_sEMz4"
+  },
+  {
+   "id": "NuvJYqONKnc",
+   "title": "20261204 tn ns06",
+   "age": "6h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=NuvJYqONKnc"
+  },
+  {
+   "id": "7JfXhCuOjGo",
+   "title": "20261204 tn ns07",
+   "age": "6h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=7JfXhCuOjGo"
+  },
+  {
+   "id": "GFHYkYvSpwU",
+   "title": "20261204 tn ns08",
+   "age": "6h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GFHYkYvSpwU"
+  },
+  {
+   "id": "Ul74fxsmaIU",
+   "title": "20261204 tn ns09",
+   "age": "6h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Ul74fxsmaIU"
+  },
+  {
+   "id": "m-lS1Rz_P5w",
+   "title": "Weekly News Roundup [Nov 30 – Dec 4, 2026] \"CoCo Ichibanya\" Sold to KKR for 71 Billion Yen / Prin...",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=m-lS1Rz_P5w"
+  },
+  {
+   "id": "gyXuA02M1tc",
+   "title": "28 Years of Budgeting: Let Go of Financial Anxiety with These Money Management Tips / Creating Yo...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=gyXuA02M1tc"
+  },
+  {
+   "id": "75q_A-M2-rc",
+   "title": "Attracting Crowds from Near and Far with Curated Shops: An Inside Look at Shibuya Parco’s \"Global...",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=75q_A-M2-rc"
+  },
+  {
+   "id": "UOqsuDuZwXA",
+   "title": "日経平均6万円割る！年末最後の関門超えれば「掉尾の一振」へ！？／ズバリ数字を！隊員による隊員のための年末日経平均予想～【金曜3時半のマーケットライブ～BullとBear～】",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=UOqsuDuZwXA"
+  },
+  {
+   "id": "GLFf1TFJrfs",
+   "title": "New Tax Break Proposed for Babysitter Users",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GLFf1TFJrfs"
+  },
+  {
+   "id": "htil51A4RqM",
+   "title": "US Military in Japan Bans Off-Base Drinking in Early Morning Hours, Effective the 7th",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=htil51A4RqM"
+  },
+  {
+   "id": "Wp_WX5TMsSM",
+   "title": "Minister of Agriculture, Forestry and Fisheries Takebe calls for \"increased milk consumption\"",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Wp_WX5TMsSM"
+  },
+  {
+   "id": "y_1Ynt-XO8I",
+   "title": "Supporting Fukushima’s Recovery Through Seafood: Japan’s Largest Seafood Gourmet Festival",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=y_1Ynt-XO8I"
+  },
+  {
+   "id": "CdiGmlutMJk",
+   "title": "METI Minister Akazawa on Cool Japan Fund: \"We will sincerely work toward its prompt abolition\"",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=CdiGmlutMJk"
+  },
+  {
+   "id": "bYnmpLRanvY",
+   "title": "Renesas Electronics to acquire Sharp's Kameyama Plant No. 2; acquisition cost expected to be arou...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=bYnmpLRanvY"
+  },
+  {
+   "id": "R6trJP7TI0o",
+   "title": "Takara Tomy Unveils New Tomica Logo After 43 Years, Rebranding with \"T\" for Global Expansion",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=R6trJP7TI0o"
+  },
+  {
+   "id": "GSZq2cOrzqo",
+   "title": "Will AI Semiconductors Decide a Nation’s Fate!? What is the Winning Strategy for Japanese Compani...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GSZq2cOrzqo"
+  },
+  {
+   "id": "k8XkQR1haEw",
+   "title": "Education Minister Seki Held Political Fundraiser on Day of Taking Office",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=k8XkQR1haEw"
+  },
+  {
+   "id": "ATXBwaBKJLQ",
+   "title": "3 Real Estate Employees Arrested for Illegal Business via False Application; Suspected of Forcing...",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=ATXBwaBKJLQ"
+  },
+  {
+   "id": "GjlHAddx6rc",
+   "title": "【無料ライブ】アメ株・どうやる取引？導入編／豊島晋作が行く！現場生中継【アメ株23時間取引！テレ東BIZライブ祭】",
+   "age": "",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GjlHAddx6rc"
+  },
+  {
+   "id": "OR_EqhutRFw",
+   "title": "【無料ライブ】実践！アメ株取引／月曜マネーLIVE【アメ株23時間取引！テレ東BIZライブ祭】",
+   "age": "",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=OR_EqhutRFw"
+  },
+  {
+   "id": "JpKe3KuxO40",
+   "title": "Why Are Sales So Strong? The PARCO Way of Store Creation! Why Performance Slumped Since the 90s -...",
+   "age": "14h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=JpKe3KuxO40"
+  },
+  {
+   "id": "bFVXTB8WNCA",
+   "title": "【LIVE】新年一般参賀2027愛子さまカメラ完全生中継！皇居宮殿東庭…天皇皇后両陛下と悠仁さまのお手ふりに変化は？",
+   "age": "",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=bFVXTB8WNCA"
+  },
+  {
+   "id": "BoAL75TBiiE",
+   "title": "所在地も社員数も「非公表」 サカナAIの防衛新会社とは？ キーパーソンを直撃",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=BoAL75TBiiE"
+  },
+  {
+   "id": "NNskAXYHqWw",
+   "title": "20261204 hi ns06",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=NNskAXYHqWw"
+  },
+  {
+   "id": "Uo_zLq4AScY",
+   "title": "20261204 hi ns05",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Uo_zLq4AScY"
+  },
+  {
+   "id": "pJpaVi0ESHQ",
+   "title": "20261204 hi ns04",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=pJpaVi0ESHQ"
+  },
+  {
+   "id": "jf7r5cyhuL8",
+   "title": "20261204 hi ns03",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=jf7r5cyhuL8"
+  },
+  {
+   "id": "njtRLP6a5x8",
+   "title": "20261204 hi ns02",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=njtRLP6a5x8"
+  },
+  {
+   "id": "sL7O-1vqNbs",
+   "title": "20261204 hi ns01",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=sL7O-1vqNbs"
+  },
+  {
+   "id": "Mr4MKUW2bYI",
+   "title": "Crypto Asset Prices Plummet #USA #Bitcoin #Anthropic #CryptoAssets",
+   "age": "20h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Mr4MKUW2bYI"
+  },
+  {
+   "id": "x3RrIqQikxw",
+   "title": "Celebrating Working Women: Who Won the Grand Prize? The Engineer Supporting Japan’s Robotics Indu...",
+   "age": "20h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=x3RrIqQikxw"
+  },
+  {
+   "id": "ky75s5ihDYY",
+   "title": "How to Utilize Corporate Bonds for Individuals Amid a Wave of Large-Scale Issuances [Nikkei Morni...",
+   "age": "21h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=ky75s5ihDYY"
+  },
+  {
+   "id": "5X5vhZ844Eo",
+   "title": "NVIDIA CEO Testifies Before Congress, Admits AI Chip Leak [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=5X5vhZ844Eo"
+  },
+  {
+   "id": "fHOn6XM-Bzw",
+   "title": "Crypto Prices Plunge Amid Theft Fears [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=fHOn6XM-Bzw"
+  },
+  {
+   "id": "LDQfSc4bu_U",
+   "title": "Tesla and SpaceX Accelerate Merger Talks for Potential Early Deal [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=LDQfSc4bu_U"
+  },
+  {
+   "id": "WO7Rlj9CXlk",
+   "title": "US Intelligence Agency Warns of Decryption Risks to Encryption Technology [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=WO7Rlj9CXlk"
+  },
+  {
+   "id": "LSNHqvHz_vw",
+   "title": "ベッセント財務長官とオンライン協議 片山財務大臣「高い警戒感で日米連携」【モーサテ】",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=LSNHqvHz_vw"
+  },
+  {
+   "id": "c-ghTmrbqZc",
+   "title": "【囲碁・新王座に福岡航太朗本因坊】#Shorts",
+   "age": "8h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=c-ghTmrbqZc"
+  },
+  {
+   "id": "2vYKyKGQ1Vg",
+   "title": "【クールジャパン機構、赤沢経産相が「廃止」表明】#Shorts",
+   "age": "12h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=2vYKyKGQ1Vg"
+  },
+  {
+   "id": "avF1aaDe7qs",
+   "title": "【日経ヴェリタス マーケット一目瞭然】白熱フアン氏証言、師走相場を黒瀬浩一さんに聞く",
+   "age": "13h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=avF1aaDe7qs"
+  },
+  {
+   "id": "Vmtz3OvNmq8",
+   "title": "【鍋シーズンに食材高の逆風 白菜8割高】 #shorts",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Vmtz3OvNmq8"
+  },
+  {
+   "id": "QPNzwySgrdY",
+   "title": "【SUPPORTED】脱炭素への投資は本当に得になるのか／NIKKEI LIVE",
+   "age": "19h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=QPNzwySgrdY"
+  },
+  {
+   "id": "D33Ob3Nvv3M",
+   "title": "【シャープ亀山第2工場を買収へ】ルネサスエレクトロニクスはシャープの液晶パネル生産を担った亀山第2工場を買収する方針を固めました。 #Shorts",
+   "age": "21h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=D33Ob3Nvv3M"
+  },
+  {
+   "id": "QN3TbtnFNKA",
+   "title": "Jade vs Diamonds: a US-China metaphor",
+   "age": "5h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=QN3TbtnFNKA"
+  },
+  {
+   "id": "pkjUYQ8_IxY",
+   "title": "Xiaomi's CEO Lei Jun called Americans lazy?",
+   "age": "8h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=pkjUYQ8_IxY"
+  }
+ ]
+}
