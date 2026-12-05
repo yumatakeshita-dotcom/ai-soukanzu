@@ -1,0 +1,127 @@
+# 分からない点の一覧(2026-12-07_karpathy-anthropic)
+
+作った日: 2026-12-05。上の「自動」は `deep_post.py gaps` が作り直す。下の「手で足した問い」は残る。
+
+## 自動(116件)
+
+- [ ] Andrej Karpathy: 「行き先」の事実カードが無い
+- [ ] Andrew Ng: 「入社」の事実カードが無い
+- [ ] Andrew Ng: 「役割」の事実カードが無い
+- [ ] Andrew Ng: 「退社」の事実カードが無い
+- [ ] Andrew Ng: 「行き先」の事実カードが無い
+- [ ] Anthropic: 「前職」の事実カードが無い
+- [ ] Anthropic: 「入社」の事実カードが無い
+- [ ] Anthropic: 「役割」の事実カードが無い
+- [ ] Anthropic: 「退社」の事実カードが無い
+- [ ] Anthropic: 「行き先」の事実カードが無い
+- [ ] Chris Lattner: 「前職」の事実カードが無い
+- [ ] Chris Lattner: 「入社」の事実カードが無い
+- [ ] Chris Lattner: 「役割」の事実カードが無い
+- [ ] Chris Lattner: 「退社」が報道1本だけ(F011)。本人・公式・2本目の報道で確かめる
+- [ ] Chris Lattner: 「行き先」の事実カードが無い
+- [ ] Chris Rohlf: 「前職」の事実カードが無い
+- [ ] Chris Rohlf: 「入社」が報道1本だけ(F030)。本人・公式・2本目の報道で確かめる
+- [ ] Chris Rohlf: 「役割」の事実カードが無い
+- [ ] Chris Rohlf: 「退社」の事実カードが無い
+- [ ] Chris Rohlf: 「行き先」の事実カードが無い
+- [ ] Daphne Koller: 「入社」の事実カードが無い
+- [ ] Daphne Koller: 「役割」の事実カードが無い
+- [ ] Daphne Koller: 「退社」の事実カードが無い
+- [ ] Daphne Koller: 「行き先」の事実カードが無い
+- [ ] Dario Amodei: 「前職」の事実カードが無い
+- [ ] Dario Amodei: 「入社」の事実カードが無い
+- [ ] Dario Amodei: 「役割」の事実カードが無い
+- [ ] Dario Amodei: 「退社」の事実カードが無い
+- [ ] Dario Amodei: 「行き先」の事実カードが無い
+- [ ] Diederik Kingma: 「前職」が報道1本だけ(F035)。本人・公式・2本目の報道で確かめる
+- [ ] Diederik Kingma: 「入社」の事実カードが無い
+- [ ] Diederik Kingma: 「役割」の事実カードが無い
+- [ ] Diederik Kingma: 「退社」の事実カードが無い
+- [ ] Diederik Kingma: 「行き先」の事実カードが無い
+- [ ] Elon Musk: 「前職」の事実カードが無い
+- [ ] Elon Musk: 「役割」の事実カードが無い
+- [ ] Elon Musk: 「退社」が報道1本だけ(F036)。本人・公式・2本目の報道で確かめる
+- [ ] Elon Musk: 「行き先」の事実カードが無い
+- [ ] Fei-Fei Li: 「入社」の事実カードが無い
+- [ ] Fei-Fei Li: 「役割」の事実カードが無い
+- [ ] Fei-Fei Li: 「退社」の事実カードが無い
+- [ ] Fei-Fei Li: 「行き先」の事実カードが無い
+- [ ] Greg Brockman: 「前職」の事実カードが無い
+- [ ] Greg Brockman: 「役割」の事実カードが無い
+- [ ] Greg Brockman: 「退社」の事実カードが無い
+- [ ] Greg Brockman: 「行き先」の事実カードが無い
+- [ ] Ilya Sutskever: 「前職」の事実カードが無い
+- [ ] Ilya Sutskever: 「役割」の事実カードが無い
+- [ ] Ilya Sutskever: 「退社」の事実カードが無い
+- [ ] Ilya Sutskever: 「行き先」の事実カードが無い
+- [ ] Jia Deng: 「前職」が報道1本だけ(F034)。本人・公式・2本目の報道で確かめる
+- [ ] Jia Deng: 「入社」の事実カードが無い
+- [ ] Jia Deng: 「役割」の事実カードが無い
+- [ ] Jia Deng: 「退社」の事実カードが無い
+- [ ] Jia Deng: 「行き先」の事実カードが無い
+- [ ] Jim Keller: 「前職」の事実カードが無い
+- [ ] Jim Keller: 「入社」の事実カードが無い
+- [ ] Jim Keller: 「役割」が報道1本だけ(F010)。本人・公式・2本目の報道で確かめる
+- [ ] Jim Keller: 「退社」の事実カードが無い
+- [ ] Jim Keller: 「行き先」の事実カードが無い
+- [ ] John Schulman: 「前職」の事実カードが無い
+- [ ] John Schulman: 「役割」の事実カードが無い
+- [ ] John Schulman: 「退社」の事実カードが無い
+- [ ] John Schulman: 「行き先」の事実カードが無い
+- [ ] Justin Johnson: 「前職」が報道1本だけ(F033)。本人・公式・2本目の報道で確かめる
+- [ ] Justin Johnson: 「入社」の事実カードが無い
+- [ ] Justin Johnson: 「役割」の事実カードが無い
+- [ ] Justin Johnson: 「退社」の事実カードが無い
+- [ ] Justin Johnson: 「行き先」の事実カードが無い
+- [ ] Mira Murati: 「前職」の事実カードが無い
+- [ ] Mira Murati: 「入社」の事実カードが無い
+- [ ] Mira Murati: 「役割」の事実カードが無い
+- [ ] Mira Murati: 「退社」の事実カードが無い
+- [ ] Mira Murati: 「行き先」の事実カードが無い
+- [ ] Nick Joseph: 「前職」の事実カードが無い
+- [ ] Nick Joseph: 「入社」の事実カードが無い
+- [ ] Nick Joseph: 「役割」が報道1本だけ(F021)。本人・公式・2本目の報道で確かめる
+- [ ] Nick Joseph: 「退社」の事実カードが無い
+- [ ] Nick Joseph: 「行き先」の事実カードが無い
+- [ ] Olga Russakovsky: 「前職」が報道1本だけ(F034)。本人・公式・2本目の報道で確かめる
+- [ ] Olga Russakovsky: 「入社」の事実カードが無い
+- [ ] Olga Russakovsky: 「役割」の事実カードが無い
+- [ ] Olga Russakovsky: 「退社」の事実カードが無い
+- [ ] Olga Russakovsky: 「行き先」の事実カードが無い
+- [ ] OpenAI: 「前職」の事実カードが無い
+- [ ] OpenAI: 「入社」の事実カードが無い
+- [ ] OpenAI: 「役割」の事実カードが無い
+- [ ] OpenAI: 「退社」の事実カードが無い
+- [ ] OpenAI: 「行き先」の事実カードが無い
+- [ ] Sam Altman: 「前職」の事実カードが無い
+- [ ] Sam Altman: 「役割」の事実カードが無い
+- [ ] Sam Altman: 「退社」の事実カードが無い
+- [ ] Sam Altman: 「行き先」の事実カードが無い
+- [ ] Sebastian Thrun: 「入社」の事実カードが無い
+- [ ] Sebastian Thrun: 「役割」の事実カードが無い
+- [ ] Sebastian Thrun: 「退社」の事実カードが無い
+- [ ] Sebastian Thrun: 「行き先」の事実カードが無い
+- [ ] Tesla: 「前職」の事実カードが無い
+- [ ] Tesla: 「入社」の事実カードが無い
+- [ ] Tesla: 「役割」の事実カードが無い
+- [ ] Tesla: 「退社」の事実カードが無い
+- [ ] Tesla: 「行き先」の事実カードが無い
+- [ ] Tim Salimans: 「前職」が報道1本だけ(F035)。本人・公式・2本目の報道で確かめる
+- [ ] Tim Salimans: 「入社」の事実カードが無い
+- [ ] Tim Salimans: 「役割」の事実カードが無い
+- [ ] Tim Salimans: 「退社」の事実カードが無い
+- [ ] Tim Salimans: 「行き先」の事実カードが無い
+- [ ] Vladlen Koltun: 「入社」の事実カードが無い
+- [ ] Vladlen Koltun: 「役割」の事実カードが無い
+- [ ] Vladlen Koltun: 「退社」の事実カードが無い
+- [ ] Vladlen Koltun: 「行き先」の事実カードが無い
+- [ ] Xi Chen: 「前職」が報道1本だけ(F035)。本人・公式・2本目の報道で確かめる
+- [ ] Xi Chen: 「入社」の事実カードが無い
+- [ ] Xi Chen: 「役割」の事実カードが無い
+- [ ] Xi Chen: 「退社」の事実カードが無い
+- [ ] Xi Chen: 「行き先」の事実カードが無い
+
+## 手で足した問い
+- 
+- [ ] (12/5夜 追記) 解決: 論文の共著の線(リー氏・ジョンソン氏・OpenAIのキングマ氏)はカード化。2022年の後任はエルスワミ氏・コバック氏(Fortune)
+- [ ] (12/5夜 追記) 未確認: 2023年にOpenAIへ戻った理由と2024年に去った理由(本人の説明は読めていない)、Anthropic入社の経緯、Eureka Labsへの出資(TechCrunchは資金に触れず)、本人のサイトにAnthropicが載っていない件
