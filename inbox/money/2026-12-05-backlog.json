@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-05",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "from": "OpenAI",
+   "to": "Torch",
+   "kind": "買収",
+   "amount": "非公表(報道ベース:The Informationは約$1億、CNBCは約$6000万と報じ、食い違う)",
+   "date": "2026-01-12",
+   "note": "医療データをまとめるTorch(4人)を買収し、ChatGPT Healthに組み込む。価格は報道で食い違うため報道ベース。 過去の動画・番組(TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Fierce Healthcare(2026/1/12)", "https://www.fiercehealthcare.com/ai-and-machine-learning/openai-acquires-healthcare-startup-torch-build-out-chatgpt-health"],
+    ["Built In(2026/1/13)", "https://builtin.com/articles/openai-acquires-torch-20260113"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

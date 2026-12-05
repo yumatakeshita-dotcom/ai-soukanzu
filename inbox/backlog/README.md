@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-04
+更新: 2026-12-05
 
-checked 499 / done 55 / todo 187 / unverified 27
+checked 506 / done 56 / todo 178 / unverified 29
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -27,7 +27,9 @@ checked 499 / done 55 / todo 187 / unverified 27
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
 - 2026-01-23 Big Technology Podcast「OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI」: OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない
+- 2026-01-09 TBPN「a16z’s $15B Raise, Tim Cook Exit Rumors, Meta Goes Nuclear | Ben Horow」: a16zの5B調達(2026/1/9)は確認できたがファンド組成で出資元が特定できず形に合わない
 - 2025-12-18 TBPN「OpenAI Sets Sights on $750B Valuation, Warner Brothers Questions Param」: OpenAI評価額$7,500億は交渉中の報道のみ。成立を確認できず
+- 2025-12-18 TBPN「$DJT Goes Nuclear, OpenAI in talks at $750B, 2025 Model Wars in Review」: OpenAI評価額50Bは交渉中の段階で確定した動きではない
 - 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: General CatalystのAnthropic出資(評価額600億ドル時)は説明文のみ。金額・日付を公式や複数報道で確認できず
 - 2025-09-18 20VC「20VC: Opendoor's CEO on The Greatest Turnaround in Tech | OpenAI and O」: Replit調達額の検索確認をしていない・動きが特定できず
 - 2025-08-14 20VC「20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir 」: n8n B・Perplexity Chrome入札の本回確認は未了
