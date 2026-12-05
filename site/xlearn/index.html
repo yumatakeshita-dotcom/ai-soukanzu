@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/04 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/05 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -34,6 +34,22 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>自動車の開発では、衝突の安全性を調べるのに、1回に数時間〜最長24時間かかるコンピュータ計算(有限要素法)を何千回も回します。Crashtralは、8車種・4万件の衝突計算で学んだAIで、車体の変形を数秒で予測します。最大版は15億パラメータ。新しい車種や細かい網目への調整は、ゼロから学ぶより少ないデータで済み、記事の例では18分の1のデータ量。2,000万点超の網目にも対応し、複数のNVIDIA GPUに広げられるとしています。『ミリ単位の精度』『18分の1』などはMistralの自社評価の数字です。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>現時点は早期プレビューで、記事内のデモで車を選んで有限要素法の結果と比べたり、設計を変えた予測を試せる</li><li>重みは2027年1月にHugging Faceで公開予定。公開後は企業がMistral Forge経由で自社データで調整できる</li></ol><p class="note">記事の公開日はページに書かれておらず、公式ニュースの新着として2026/12/4に確認した日を日付にしています(発表日は未確認)。論文の中身や第三者の検証は未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://mistral.ai/news/mistral-crash-dynamics/" rel="noopener" target="_blank">Mistral公式ブログ</a></div>
+</article>
+<article class="card" data-co="Alibaba(Qwen)">
+<div class="meta"><span class="co">Alibaba(Qwen)</span><span class="kind">新モデル</span><span>2026-12-04</span><span class="cf cf-公式">公式</span></div>
+<h2>Alibabaの新モデル「Qwen4-35B-A3B」が公開(手元のPCでも動かせる大きさ。Apache-2.0)</h2><p class="en">Welcome Qwen 4: Cutting-edge intelligence on-device</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Hugging Faceの公式ブログ(Qwenチームと共同)より:「Qwen4-35B-A3B がHugging Faceで公開されました。Qwen3.8-Flash-Nextで先に見せた次世代の設計を、実用の形にしたものです。文章・画像・動画を入力でき、100万トークンの文脈に対応する、マルチモーダルのMixture-of-Experts(必要な部分だけ動かす方式)モデルで、主要パラメータは約350億、1トークンあたりの稼働は約38億です。ライセンスはApache-2.0。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>文章・画像・動画を読める、無料で商用にも使えるモデルです。全体は約560億パラメータですが、1回に動くのは約38億なので、比較的軽く動きます(ブログの記述)。思考の深さを「xhigh・high・low・off」の4段階で切り替えられます。ブログは、より大きなQwen3.8 Flash Nextと同等か、一部では上回ると書いていますが、具体的な点数はモデルカードにあり、ここでは確かめていません。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Faceのモデルページ Qwen/Qwen4-35B-A3B から重みを取得する(Apache-2.0)</li><li>Pythonのtransformersで pipeline(&quot;image-text-to-text&quot;, model=&quot;Qwen/Qwen4-35B-A3B&quot;, processor=&quot;huggingface/Qwen4-35B-A3B-processor&quot;) を使う(ブログのコード例)</li><li>手元で動かすならllama.cppの量子化版(Q4_K_M・Q6_K・Q8_0)がブログのGGUFリポジトリにある。vLLM・SGLang・MLXにも初日から対応と記載</li></ol><p class="note">ベンチマークの点数・必要なメモリ量は未確認です。ブログは共同執筆のHugging Face側の記事で、Qwen自身の発表ページは見ていません。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/qwen4" rel="noopener" target="_blank">Hugging Face公式ブログ(Qwenチーム共同)</a><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" rel="noopener" target="_blank">モデルページ(2026/12/3作成・Apache-2.0をAPIで確認)</a></div>
+</article>
+<article class="card" data-co="Multiverse Computing">
+<div class="meta"><span class="co">Multiverse Computing</span><span class="kind">新モデル</span><span>2026-12-04</span><span class="cf cf-公式">公式</span></div>
+<h2>Multiverse Computingが、ロボット用AIを6割小さくした「Ash」を公開</h2><p class="en">Ash: a leading Physical AI model built for the edge</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>同社ブログより:「Ashは、Physical Intelligenceのオープンなロボットモデルπ0.5に、当社のCompactifAI技術を適用して作った小型のVLA(画像と指示から動作を出すモデル)です。Ash-DroidとAsh-Libero の2種があり、元より約60%小さく、公開ベンチマークで高い点数を出し、実行時間は40〜50%短く、メモリは半分で動きます。元のモデルがメモリ不足になる市販のエッジ用コンピュータにも載ります。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>元のπ0.5は36.2億パラメータ(7.47GB)、Ashは約15億(約3GB)です。同社の測定では、MolmoSpacesで20.5%→30.8%、LIBERO-PROで53.7%→58.1%、Raspberry Pi 5(INT8)で16.9秒→7.1秒です。すべてシミュレーション上の結果で、同社自身の測定です。実機のロボットでの比較は「次の段階」と書かれています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging FaceのAsh-Droid・Ash-Libero のモデルページから取得する</li><li>年間売上2,000万ドル未満の組織は商用も無料、それ以上は非商用のみ無料(商用は別ライセンス)。条件は各リポジトリのLICENSEで確認</li></ol><p class="note">数字はすべて同社の自社測定で、第三者の検証は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model" rel="noopener" target="_blank">Hugging Faceブログ(Multiverse Computing)</a></div>
 </article>
 <article class="card" data-co="Ai2">
 <div class="meta"><span class="co">Ai2</span><span class="kind">新モデル</span><span>2026-12-03</span><span class="cf cf-公式">公式</span></div>

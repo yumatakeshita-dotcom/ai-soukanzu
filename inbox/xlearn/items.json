@@ -726,6 +726,57 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-04"
+  },
+  {
+   "id": "2026-12-04-qwen4-35b-a3b",
+   "kind": "新モデル",
+   "company": "Alibaba(Qwen)",
+   "date": "2026-12-04",
+   "title_en": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "title_ja": "Alibabaの新モデル「Qwen4-35B-A3B」が公開(手元のPCでも動かせる大きさ。Apache-2.0)",
+   "translation_ja": "Hugging Faceの公式ブログ(Qwenチームと共同)より:「Qwen4-35B-A3B がHugging Faceで公開されました。Qwen3.8-Flash-Nextで先に見せた次世代の設計を、実用の形にしたものです。文章・画像・動画を入力でき、100万トークンの文脈に対応する、マルチモーダルのMixture-of-Experts(必要な部分だけ動かす方式)モデルで、主要パラメータは約350億、1トークンあたりの稼働は約38億です。ライセンスはApache-2.0。」",
+   "what_ja": "文章・画像・動画を読める、無料で商用にも使えるモデルです。全体は約560億パラメータですが、1回に動くのは約38億なので、比較的軽く動きます(ブログの記述)。思考の深さを「xhigh・high・low・off」の4段階で切り替えられます。ブログは、より大きなQwen3.8 Flash Nextと同等か、一部では上回ると書いていますが、具体的な点数はモデルカードにあり、ここでは確かめていません。",
+   "howto": [
+    "Hugging Faceのモデルページ Qwen/Qwen4-35B-A3B から重みを取得する(Apache-2.0)",
+    "Pythonのtransformersで pipeline(\"image-text-to-text\", model=\"Qwen/Qwen4-35B-A3B\", processor=\"huggingface/Qwen4-35B-A3B-processor\") を使う(ブログのコード例)",
+    "手元で動かすならllama.cppの量子化版(Q4_K_M・Q6_K・Q8_0)がブログのGGUFリポジトリにある。vLLM・SGLang・MLXにも初日から対応と記載"
+   ],
+   "howto_note": "ベンチマークの点数・必要なメモリ量は未確認です。ブログは共同執筆のHugging Face側の記事で、Qwen自身の発表ページは見ていません。",
+   "sources": [
+    [
+     "Hugging Face公式ブログ(Qwenチーム共同)",
+     "https://huggingface.co/blog/qwen4"
+    ],
+    [
+     "モデルページ(2026/12/3作成・Apache-2.0をAPIで確認)",
+     "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "2026-12-04-multiverse-ash",
+   "kind": "新モデル",
+   "company": "Multiverse Computing",
+   "date": "2026-12-04",
+   "title_en": "Ash: a leading Physical AI model built for the edge",
+   "title_ja": "Multiverse Computingが、ロボット用AIを6割小さくした「Ash」を公開",
+   "translation_ja": "同社ブログより:「Ashは、Physical Intelligenceのオープンなロボットモデルπ0.5に、当社のCompactifAI技術を適用して作った小型のVLA(画像と指示から動作を出すモデル)です。Ash-DroidとAsh-Libero の2種があり、元より約60%小さく、公開ベンチマークで高い点数を出し、実行時間は40〜50%短く、メモリは半分で動きます。元のモデルがメモリ不足になる市販のエッジ用コンピュータにも載ります。」",
+   "what_ja": "元のπ0.5は36.2億パラメータ(7.47GB)、Ashは約15億(約3GB)です。同社の測定では、MolmoSpacesで20.5%→30.8%、LIBERO-PROで53.7%→58.1%、Raspberry Pi 5(INT8)で16.9秒→7.1秒です。すべてシミュレーション上の結果で、同社自身の測定です。実機のロボットでの比較は「次の段階」と書かれています。",
+   "howto": [
+    "Hugging FaceのAsh-Droid・Ash-Libero のモデルページから取得する",
+    "年間売上2,000万ドル未満の組織は商用も無料、それ以上は非商用のみ無料(商用は別ライセンス)。条件は各リポジトリのLICENSEで確認"
+   ],
+   "howto_note": "数字はすべて同社の自社測定で、第三者の検証は未確認です。",
+   "sources": [
+    [
+     "Hugging Faceブログ(Multiverse Computing)",
+     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-05"
   }
  ]
 }

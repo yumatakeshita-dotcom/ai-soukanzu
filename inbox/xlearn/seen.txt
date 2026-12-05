@@ -155,7 +155,9 @@ https://cohere.com/blog/parse
 https://cohere.com/blog/pitchbook-integration
 https://cohere.com/blog/rerank-5
 https://cohere.com/blog/rethinking-confidence-in-reasoning-models
+https://cohere.com/blog/sovereign-ai-in-germany
 https://cohere.com/blog/tag/healthcare-life-sciences
+https://cohere.com/blog/the-cohere-effect
 https://cohere.com/blog/the-future-of-work-debate-has-an-evidence-problem
 https://cohere.com/blog/transcribe
 https://cohere.com/blog/transcribe-arabic
@@ -256,6 +258,8 @@ https://huggingface.co/blog/FrontiersMind/introducing-nandibert
 https://huggingface.co/blog/Metric-AI/ayb-05-intro
 https://huggingface.co/blog/Metric-AI/ohan-asr-v01
 https://huggingface.co/blog/Metric-AI/ohan-tts
+https://huggingface.co/blog/MiniMaxAI/forge-v2
+https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 https://huggingface.co/blog/NeuML/introducing-atto
 https://huggingface.co/blog/OpenUncensored/inkling-2-mini-uncensored
 https://huggingface.co/blog/OzzyGT/using-new-models-with-modular-diffusers
@@ -275,6 +279,7 @@ https://huggingface.co/blog/allenai/olmicro
 https://huggingface.co/blog/allenai/robotrack
 https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents
 https://huggingface.co/blog/allenai/xybench
+https://huggingface.co/blog/andito/reachy-mini-comes-alive-teaching-reachy-empathy
 https://huggingface.co/blog/basecompute/superfluid-fleet
 https://huggingface.co/blog/dlouapre/yang-mills-openai
 https://huggingface.co/blog/figma-ai/motion-graphics-bench
@@ -299,6 +304,7 @@ https://huggingface.co/blog/kandinskylab/kvae-3
 https://huggingface.co/blog/knowledgator/modernelectra
 https://huggingface.co/blog/litert-community/djemma-at-gemma-hackathon
 https://huggingface.co/blog/litert-community/gemma-hardware-hackathon-from-trails-to-robots
+https://huggingface.co/blog/litert-community/qwen4-in-litertlm
 https://huggingface.co/blog/litert-community/robots-with-redundant-inference
 https://huggingface.co/blog/litert-community/wonder-agent-at-gemma-hackathon
 https://huggingface.co/blog/lucidml/gta-in-a-neural-network-an-open-world-model-and-th
@@ -312,6 +318,7 @@ https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place
 https://huggingface.co/blog/openrouter
 https://huggingface.co/blog/qvac/botpsy
 https://huggingface.co/blog/qvac/visionpsy2-blog
+https://huggingface.co/blog/qwen4
 https://huggingface.co/blog/rumble-2-flash
 https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini
 https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1
@@ -501,9 +508,11 @@ https://openrouter.ai/blog/announcements/hugging-face-inference-providers/
 https://openrouter.ai/blog/announcements/introducing-safety-retention/
 https://openrouter.ai/blog/announcements/openrouter-in-8-languages/
 https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+https://openrouter.ai/blog/announcements/openrouters-approach-to-post-quantum-cryptography/
 https://openrouter.ai/blog/announcements/ori-eval/
 https://openrouter.ai/blog/announcements/private-endpoints/
 https://openrouter.ai/blog/announcements/scoped-management-keys/
+https://openrouter.ai/blog/insights/ai-coding-agents/
 https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/
 https://openrouter.ai/blog/insights/is-jevons-paradox-holding/
 https://openrouter.ai/blog/insights/llm-quantization/
@@ -513,12 +522,14 @@ https://openrouter.ai/blog/insights/rag-vs-mcp/
 https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/
 https://openrouter.ai/blog/insights/self-hosted-llm-vs-api/
 https://openrouter.ai/blog/insights/what-is-an-agent-harness/
+https://openrouter.ai/blog/tutorials/agent-memory/
 https://openrouter.ai/blog/tutorials/agent-tracing/
 https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/
 https://openrouter.ai/blog/tutorials/can-claude-generate-images/
 https://openrouter.ai/blog/tutorials/context-rot/
 https://openrouter.ai/blog/tutorials/how-to-benchmark-llms/
 https://openrouter.ai/blog/tutorials/llm-api-rate-limits/
+https://openrouter.ai/blog/tutorials/llm-cost-per-customer/
 https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/
 https://openrouter.ai/blog/tutorials/reranking-rag/
 https://openrouter.ai/blog/tutorials/text-to-sql-agent/
@@ -592,10 +603,13 @@ https://www.databricks.com/blog/databricks-ventures-invests-empirical-security-b
 https://www.databricks.com/blog/databricks-wins-five-2026-aws-partner-year-awards
 https://www.databricks.com/blog/diagnosing-serverless-job-performance-practitioners-guide-query-performance-insights
 https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster
+https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems
 https://www.databricks.com/blog/genie-one-accuracy-why-curated-agents-need-governed-context
 https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer
 https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks
 https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks
+https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks
+https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp
 https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster
 https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines
 https://www.databricks.com/blog/interactive-databricks-reference-architectures-across-70-industries
@@ -648,6 +662,7 @@ https://www.databricks.com/solutions/industries/healthcare-and-life-sciences
 https://www.databricks.com/university
 https://www.perplexity.ai/hub/blog/ai-data-enrichment
 https://www.perplexity.ai/hub/blog/ai-memory
+https://www.perplexity.ai/hub/blog/ai-sycophancy
 https://www.perplexity.ai/hub/blog/ai-tokens
 https://www.perplexity.ai/hub/blog/comet-browser-vs-chrome
 https://www.perplexity.ai/hub/blog/context-api-extracts-full-context-from-any-web-page
