@@ -2,7 +2,7 @@
 
 更新: 2026-12-05
 
-checked 506 / done 56 / todo 178 / unverified 29
+checked 513 / done 57 / todo 168 / unverified 31
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -26,6 +26,8 @@ checked 506 / done 56 / todo 178 / unverified 29
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: Abridge調達の日付・額の報道が未確認
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
+- 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
+- 2026-01-26 20VC「20VC: From Only OpenAI to Die-Hard Anthropic: The Downfall of OpenAI i」: Legora の調達は報道で名称・額が食い違う(Series C/D/E)ため確定できず
 - 2026-01-23 Big Technology Podcast「OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI」: OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない
 - 2026-01-09 TBPN「a16z’s $15B Raise, Tim Cook Exit Rumors, Meta Goes Nuclear | Ben Horow」: a16zの5B調達(2026/1/9)は確認できたがファンド組成で出資元が特定できず形に合わない
 - 2025-12-18 TBPN「OpenAI Sets Sights on $750B Valuation, Warner Brothers Questions Param」: OpenAI評価額$7,500億は交渉中の報道のみ。成立を確認できず
