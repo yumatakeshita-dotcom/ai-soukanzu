@@ -34,6 +34,11 @@ const INVSRC_DS={
  iv_cogc:['Cognition公式ブログ(2025/9/8、4億ドル超・評価額102億ドル。Founders Fundが主導。Lux Capitalと8VCは前の回を共同で主導したと記載)','https://cognition.ai/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents','o'],
  iv_cogd:['Cognition公式ブログ(2026/5/27、10億ドル超・評価額260億ドル。Lux Capital・General Catalyst・8VCが主導)','https://www.cognition.ai/blog/series-d','o'],
  iv_coge:['Cognition公式ブログ(2026/9/8、20億ドル超・評価額480億ドル。Andreessen HorowitzとAccelが主導。Founders Fund・General Catalyst・Avenirが既存の出資者として参加)','https://www.cognition.ai/blog/series-e','o'],
+ // 2026/12/06 確かめ直し(会社の公式ページを開いて確認)
+ iv_cogf:['Cognition公式ブログ(2026/12/3、30億ドル超・評価額780億ドル。Founders Fund・General Catalyst・Lightspeed・Khosla Ventures・Avenirが主導)','https://cognition.com/blog/cognition-at-78b','o'],
+ iv_crsf:['Crusoe公式発表(2026/9/17、シリーズFの初回クローズ・予定39億ドル・評価額309億ドル。Founders Fund・GIC・NVIDIA・QIA・Radical Ventures・TPGなどが参加)','https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding','o'],
+ iv_pia:['Prime Intellect公式ブログ(2026/7/8、シリーズA 1.3億ドル。Radical Venturesが主導、NVIDIA Ventures・Intel Capital・Dell Technologies Capitalなどが参加)','https://www.primeintellect.ai/blog/series-a','o'],
+ iv_lova:['Lovable公式ブログ(2025/7/17、シリーズA 2億ドル・評価額18億ドル。Accelが主導、20VC・byFounders・Creandum・Hummingbird・Visionaries Clubなどが参加)','https://lovable.dev/blog/200m-series-a-fundraise','o'],
  v_ant424:['Anthropic 424B4 目論見書(SEC、2026/11/19提出。1株83ドル。同時の私募の内訳・主要株主・転換社債の条件。2026/11/29に本文を開いて確認)','https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm','f'],
  iv_xaic:['xAI公式発表(2024/12/23、シリーズC。NVIDIA・AMDが参加)','https://x.ai/news/series-c','o']
 };
@@ -167,4 +172,21 @@ const INVSRC=[
  ['Accel','Cognition',['iv_coge'],'2026年9月の回(20億ドル超・評価額480億ドル)をAndreessen Horowitzと主導。新しい出資者','2026/11/30'],
  ['Founders Fund','Cognition',['iv_cogc','iv_coge'],'2025年9月の回(4億ドル超・評価額102億ドル)を主導。2026年9月の回にも既存の出資者として参加','2026/11/30'],
  ['8VC','Cognition',['iv_cogc','iv_cogd'],'2025年3月の回をLux Capitalと共同で主導(会社の記載)。2026年5月の回も主導','2026/11/30'],
+ /* 2026/12/06 確かめ直し(公式ページを開いて確認。数字は会社の記載どおり) */
+ ['General Catalyst','Cognition',['iv_cogf'],'2026年12月の回(30億ドル超・評価額780億ドル)を主導(会社発表)','2026/12/06'],
+ ['Lightspeed','Cognition',['iv_cogf'],'2026年12月の回(30億ドル超・評価額780億ドル)を主導(会社発表)','2026/12/06'],
+ ['Khosla Ventures','Cognition',['iv_cogf'],'2026年12月の回(30億ドル超・評価額780億ドル)を主導(会社発表)','2026/12/06'],
+ ['Avenir','Cognition',['iv_cogf'],'2026年12月の回(30億ドル超・評価額780億ドル)を主導(会社発表)','2026/12/06'],
+ ['Founders Fund','Cognition',['iv_cogf'],'2026年12月の回(30億ドル超・評価額780億ドル)を主導(会社発表)','2026/12/06'],
+ ['Nvidia','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加。NVIDIAの出資額は非公表','2026/12/06'],
+ ['Nvidia','Prime Intellect',['iv_pia'],'シリーズA(2026/7/8、1.3億ドル)に参加(NVIDIA Ventures)。NVIDIAの出資額は非公表','2026/12/06'],
+ ['20VC','Lovable',['iv_lova'],'シリーズA(2025/7/17、2億ドル・評価額18億ドル)に参加。出資額は非公表','2026/12/06'],
+ ['byFounders','Lovable',['iv_lova'],'シリーズA(2025/7/17、2億ドル・評価額18億ドル)に参加。出資額は非公表','2026/12/06'],
+ ['Creandum','Lovable',['iv_lova'],'シリーズA(2025/7/17、2億ドル・評価額18億ドル)に参加。出資額は非公表','2026/12/06'],
+ ['Hummingbird Ventures','Lovable',['iv_lova'],'シリーズA(2025/7/17、2億ドル・評価額18億ドル)に参加。出資額は非公表','2026/12/06'],
+ ['Visionaries Club','Lovable',['iv_lova'],'シリーズA(2025/7/17、2億ドル・評価額18億ドル)に参加。出資額は非公表','2026/12/06'],
+ ['Founders Fund','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
+ ['GIC','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
+ ['Radical Ventures','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
+ ['TPG','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
 ];
