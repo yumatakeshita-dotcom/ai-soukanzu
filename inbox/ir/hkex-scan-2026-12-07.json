@@ -1,0 +1,35 @@
+{
+ "items": [
+  {
+   "d": "2026-12-07",
+   "time": "06:18",
+   "market": "HKEX(香港)",
+   "code": "02437",
+   "co": "TANBOER",
+   "title": "GLOBAL OFFERING",
+   "hk_cat": "Listing Documents - [Offer for Subscription]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700033.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 7
+   },
+   "snippet": "in this prospectus. Prior to making an investment decision, prospective investors should carefully consider all of the information set out in this prospectus, including but not limited to the risk factors set out in the section headed “Risk Factors” in this prospectus. The obligations of the Hong Kong Underwriters under the Hong Kong Underwriting Agreement t",
+   "import": "手動(表題から相手が決められない)"
+  }
+ ],
+ "skipped": [
+  {
+   "co": "PERENNIAL INT'L",
+   "title": "Acquisition of Property",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1206/2026120600120.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  }
+ ],
+ "date": "2026-12-07",
+ "kind": "ir-scan-hkex",
+ "list_rows": 825,
+ "shortlist": 2,
+ "not_opened_over_limit": 0,
+ "retry_queued": 0
+}
