@@ -1,0 +1,159 @@
+https://en.wikipedia.org/wiki/Jeff_Dean
+
+Jeff Dean - Wikipedia 
+ Jump to content 
+ Search 
+ Search 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Jeff Dean 
+ 14 languages 
+ Afrikaans 
+ العربية 
+ مصرى 
+ বাংলা 
+ Català 
+ Deutsch 
+ Español 
+ Français 
+ 日本語 
+ 한국어 
+ Русский 
+ Türkçe 
+ Українська 
+ 中文 
+ Edit links 
+ From Wikipedia, the free encyclopedia 
+ American computer scientist and software engineer 
+ Not to be confused with Jeff Dean (musician) . 
+ [[University of Washington]], Ph.D. Computer Science (1996)"},"doctoral_advisor":{"wt":"[[Craig Chambers]]"},"thesis_title":{"wt":"Whole-program optimization of object-oriented languages"},"thesis_year":{"wt":"1996"},"thesis_url":{"wt":"ftp://ftp.cs.washington.edu/pub/chambers/jdean-thesis.ps.gz"},"known_for":{"wt":"[[MapReduce]], [[Bigtable]], [[Spanner (distributed database technology)|Spanner]], [[TensorFlow]]"}},"i":0}}]}'> Jeff Dean 
+ Dean in 2025 
+ Born ( 1968-07-23 ) July 23, 1968 (age 58) 
+ Hawaii 
+ Education University of Minnesota , B.S. Computer Science and Engineering (1990)
+ University of Washington , Ph.D. Computer Science (1996) 
+ Known for MapReduce , Bigtable , Spanner , TensorFlow 
+ Scientific career 
+ Fields Computer science 
+ Workplaces Google , Digital Equipment Corporation 
+ Thesis Whole-program optimization of object-oriented languages (1996) 
+ Doctoral advisor Craig Chambers 
+ Jeffrey Adgate Dean (born July 23, 1968) is an American software engineer. He is best known for his work at Google , which he joined in 1999. He led Google AI from 2018 to 2023 and was Google's chief scientist from 2023 to 2026. [ 1 ] [ 2 ] Dean co-founded the AI research start-up Discovery Loop in 2026. [ 3 ] 
+ Education
+ [ edit ] 
+ Dean received a B.S., summa cum laude , from the University of Minnesota in computer science and economics in 1990. [ 4 ] His undergraduate thesis was on neural networks in C programming, advised by Vipin Kumar. [ 5 ] [ 6 ] 
+ He received a Ph.D. in computer science from the department that would become the Paul G. Allen School of Computer Science and Engineering at the University of Washington in 1996, working under Craig Chambers on compilers [ 7 ] and whole-program optimization techniques for object-oriented programming languages . [ 8 ] He was elected to the National Academy of Engineering in 2009, which recognized his work on "the science and engineering of large-scale distributed computer systems ". [ 9 ] 
+ Career
+ [ edit ] 
+ Before joining Google , Dean worked at DEC / Compaq 's Western Research Laboratory, [ 10 ] where he worked on profiling tools, microprocessor architecture and information retrieval. [ 11 ] Much of his work was completed in close collaboration with Sanjay Ghemawat . [ 12 ] [ 7 ] 
+ Before graduate school, he worked at the World Health Organization 's Global Programme on AIDS , developing software for statistical modeling and forecasting of the HIV / AIDS pandemic . [ 11 ] 
+ Dean in 2025 
+ Dean joined Google in mid-1999. He joined Google X in 2011 to investigate deep neural networks , which had just resurged in popularity. This ended with "the cat neuron paper", a deep belief network trained by unsupervised learning on YouTube videos. [ 13 ] This project morphed into Google Brain , also formed in 2011. Jeff Dean became its leader in 2012. In April 2018, he was appointed the head of Google's artificial intelligence division, after John Giannandrea left to lead Apple's AI projects. [ 14 ] As of 2018, Dean and Sanjay Ghemawat were the only two employees at Google to hold the title of Senior Fellow, the highest technical level at the company. [ 7 ] 
+ While at Google, he designed and implemented large portions of the company's advertising, crawling , indexing and query serving systems, along with various pieces of the distributed computing infrastructure that underlies most of Google's products. [ 7 ] At various times, he has also worked on improving search quality, statistical machine translation and internal software development tools and has had significant involvement in the engineering hiring process.
+ The projects Dean has worked on include:
+ Original design of Protocol Buffers , an open-source data interchange format.
+ Spanner , a scalable, multi-version, globally distributed, and synchronously replicated database
+ Some of the production system design and statistical machine translation system for Google Translate 
+ Bigtable , a large-scale semi-structured storage system [ 7 ] 
+ MapReduce , a system for large-scale data processing applications [ 7 ] 
+ LevelDB , an open-source on-disk key-value store
+ DistBelief, a proprietary machine-learning system for distributed training of deep neural networks. The "Belief" part is because it could be used to train deep belief networks . It was eventually refactored into TensorFlow. It was used to train the network in "the cat neuron paper". [ 13 ] [ 15 ] 
+ TensorFlow , an open-source machine-learning software library. He was the primary designer and implementor of the initial system. [ 16 ] [ 7 ] 
+ Pathways, an asynchronous distributed dataflow system for neural networks. [ 17 ] [ 16 ] It was used in PaLM . [ 18 ] 
+ He was an early member of Google Brain , [ 7 ] a team that studies large-scale artificial neural networks, and he has headed artificial intelligence efforts since they were split from Google Search. [ 19 ] 
+ In 2023, DeepMind was merged with Google Brain to form a unified AI research unit, Google DeepMind . As part of this reorganization, Dean became Google's chief scientist. [ 1 ] [ 16 ] 
+ Dean is also known as an angel investor , having invested in dozens of AI startups including Perplexity , Roboflow , Sakana AI and World Labs . [ 20 ] 
+ On 5 August 2026, Google announced that Dean would depart after almost 27 years. Alongside three other Google executives, he co-founded a startup called Discovery Loop that plans to use AI for research in fields like chip design, biology, drug discovery, and material design. [ 21 ] 
+ Philanthropy
+ [ edit ] 
+ Dean and his wife, Heidi Hopper, started the Hopper-Dean Foundation and began making philanthropic grants in 2011. In 2016, the foundation gave $2 million each to UC Berkeley , Massachusetts Institute of Technology , University of Washington , Stanford University and Carnegie Mellon University to support programs that promote diversity in science, technology, engineering and mathematics ( STEM ). [ 22 ] 
+ Personal life
+ [ edit ] 
+ Dean is married and has two daughters. [ 7 ] 
+He is the subject of an Internet meme for "Jeff Dean facts". Similar to Chuck Norris facts , the Jeff Dean facts exaggerate his programming powers. [ 23 ] For example: [ 24 ] 
+ Once, in early 2002, when the index servers went down, Jeff Dean answered user queries manually for two hours. Evals showed a quality improvement of 5 points.
+ Awards and honors
+ [ edit ] 
+ Elected to the National Academy of Engineering (2009) [ 25 ] 
+ Fellow of the Association for Computing Machinery (2009) [ 26 ] 
+ ACM SIGOPS Mark Weiser Award (2012) [ 27 ] 
+ ACM Prize in Computing (2012) [ 26 ] 
+ Fellow of the American Academy of Arts and Sciences (2016) [ 28 ] 
+ Recipient of the IEEE John von Neumann Medal (2021) [ 29 ] 
+ Major publications
+ [ edit ] 
+ Jeffrey Dean and Sanjay Ghemawat. 2004. MapReduce: Simplified Data Processing on Large Clusters . OSDI'04: Sixth Symposium on Operating System Design and Implementation (December 2004)
+ Fay Chang, Jeff Dean, Sanjay Ghemawat, Wilson C. Hsieh, Deborah A. Wallach, Mike Burrows, Tushar Chandra, Andrew Fikes, and Robert E. Gruber. 2006. Bigtable: A Distributed Storage System for Structured Data . OSDI'06: 7th Symposium on Operating System Design and Implementation (October 2006)
+ Biography portal 
+ References
+ [ edit ] 
+ 1 2 Elias, Jennifer (April 20, 2023). "Read the internal memo Alphabet sent in merging A.I.-focused groups DeepMind and Google Brain" . CNBC . Retrieved June 22, 2023 . 
+ ↑ Bobrowsky, Meghan (August 5, 2026). "Google Overhauls AI Leadership as Longtime Chief Scientist Joins Wave of Exits" . Wall Street Journal . ISSN 0099-9660 . Retrieved August 5, 2026 . 
+ ↑ Metz, Cade (August 5, 2026). "Four Top Google A.I. Researchers Form New Start-Up" . The New York Times . ISSN 0362-4331 . Retrieved August 5, 2026 . 
+ ↑ "Jeff Dean" . 
+ ↑ Dean, Jeffrey (1990). Parallel implementations of neural network training: Two back-propagation approaches (Thesis). University of Minnesota. 
+ ↑ @jeffdean (August 27, 2018). " [ ... ] Kudos to University of Minnesota (@UMNews) Honors Program. Earlier this year, I asked Prof. Vipin Kumar, my advisor for this work, if he still had a copy, since I had lost my copy. He didn't, but checked with the Honors Program [ ... ] " ( Tweet ) – via Twitter . 
+ 1 2 3 4 5 6 7 8 9 "The Friendship That Made Google Huge" . The New Yorker . Retrieved December 3, 2018 . 
+ ↑ "STANFORD TALKS; Jeff Dean: TensorFlow Overview and Future Directions" . Stanford University. January 21, 2016. Archived from the original on August 28, 2016 . Retrieved August 15, 2016 . 
+ ↑ "Jeff Dean elected to National Academy of Engineering" . UW CSE News . University of Washington. February 5, 2009 . Retrieved August 15, 2016 . - "Jeffrey A Dean - Award Winner" . Association for Computing Machinery . Retrieved August 15, 2018 . 
+ ↑ Metz, Cade (August 8, 2008). "If Xerox PARC Invented the PC, Google Invented the Internet" . Wired . Retrieved August 19, 2016 . 
+ 1 2 "Jeff Dean" . Speakerpedia . Retrieved August 19, 2016 . 
+ ↑ Metz, Cade (August 8, 2012). "If Xerox PARC Invented the PC, Google Invented the Internet" . Wired . Retrieved December 16, 2017 . 
+ 1 2 Le, Quoc V. (May 2013). "Building high-level features using large scale unsupervised learning" . 2013 IEEE International Conference on Acoustics, Speech and Signal Processing . IEEE. pp. 8595– 8598. arXiv : 1112.6209 . doi : 10.1109/icassp.2013.6639343 . ISBN 978-1-4799-0356-6 . 
+ ↑ Simonite, Tom. "Google's New AI Head Is So Smart He Doesn't Need AI" . Wired . ISSN 1059-1028 . Retrieved November 29, 2024 . 
+ ↑ Markoff, John (June 25, 2012). "How Many Computers to Identify a Cat? 16,000" . The New York Times . 
+ 1 2 3 "Jeffrey Dean" . Google Research . Retrieved October 25, 2024 . 
+ ↑ "Google to build more efficient, multi-capability AI systems" . The Register . March 31, 2022. 
+ ↑ "PaLM: Scaling Language Modeling with Pathways" (PDF) . JMLR . 2023. 
+ ↑ D'Onfro, Jillian (April 2, 2018). "Google is splitting A.I. into its own business unit and shaking up its search leadership" . CNBC . Retrieved April 3, 2018 . 
+ ↑ Goldman, Sharon. "Jeff Dean is still Google's chief scientist. But he's also one of AI's most prolific angel investors" . Fortune . Retrieved January 16, 2026 . 
+ ↑ Levy, Steven (August 5, 2026). "4 of Google's Top AI Brains Are Leaving—and Launching Their Own AI Startup" . Wired . ISSN 1059-1028 . Retrieved August 5, 2026 . 
+ ↑ "$1M Hopper-Dean Foundation Gift for Diversity in CS" . UC Berkeley . Retrieved January 29, 2019 . - Williams, Tate (August 10, 2016). "One of Google's Top Programmers Has Made STEM Diversity a Philanthropic Cause" . Inside Philanthropy . Retrieved August 15, 2016 . - "$1 million gift to support diversity in STEM education" . Massachusetts Institute of Technology . Retrieved October 25, 2020 . 
+ ↑ Carlson, Nicholas. "Astounding 'Facts' About Google's Most Badass Engineer, Jeff Dean" . Business Insider . Retrieved November 30, 2024 . 
+ ↑ Ritzdorf, Lucas (October 23, 2024), LRitzdorf/TheJeffDeanFacts , retrieved November 29, 2024 
+ ↑ "Jeff Dean elected to National Academy of Engineering" . UW CSE News . University of Washington. February 5, 2009 . Retrieved August 15, 2016 . - "Jeffrey A Dean - Award Winner" . Association for Computing Machinery . Retrieved August 15, 2018 . 
+ 1 2 "Jeffrey A Dean" . ACM Awards Home . 
+ ↑ "The Mark Weiser Award" . ACM SIGOPS . Retrieved July 5, 2019 . 
+ ↑ Newly Elected Members , American Academy of Arts and Sciences , April 2016 , retrieved April 20, 2016 
+ ↑ "IEEE John Von Neumann Recipients" (PDF) . corporate-awards.ieee.org . 
+ Authority control databases 
+ International ISNI 
+ VIAF 
+ WorldCat 
+ National Dean, Jeffrey A.</span>"}]]}'> Czech Republic 
+ Korea 
+ Academics Mathematics Genealogy Project 
+ Association for Computing Machinery 
+ Scopus 
+ Google Scholar 
+ DBLP 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Jeff_Dean&oldid=1388080639 " 
+ Categories : Living people 
+ American computer scientists 
+ American artificial intelligence researchers 
+ University of Washington College of Engineering alumni 
+ University of Minnesota College of Science and Engineering alumni 
+ Fellows of the Association for Computing Machinery 
+ Fellows of the American Academy of Arts and Sciences 
+ Members of the United States National Academy of Engineering 
+ Digital Equipment Corporation people 
+ Google employees 
+ Google Fellows 
+ 1968 births 
+ Recipients of the ACM Prize in Computing 
+ Open source advocates 
+ Hidden categories: Articles with short description 
+ Short description is different from Wikidata 
+ Use mdy dates from November 2022 
+ Articles with hCards 
+ Place of birth missing (living people) 
+ Search 
+ Search 
+ Jeff Dean 
+ 14 languages 
+ Add topic

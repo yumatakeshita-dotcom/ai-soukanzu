@@ -1,0 +1,114 @@
+https://en.wikipedia.org/wiki/Sanjay_Ghemawat
+
+Sanjay Ghemawat - Wikipedia 
+ Jump to content 
+ Search 
+ Search 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Sanjay Ghemawat 
+ 2 languages 
+ Català 
+ Deutsch 
+ Edit links 
+ From Wikipedia, the free encyclopedia 
+ American computer scientist (born 1966) 
+ Sanjay Ghemawat 
+ Born 1966 (age 59 – 60)
+ West Lafayette, Indiana , U.S. 
+ Education 
+ Cornell University (SB, 1987)
+ MIT (SM, 1990; PhD, 1995)
+ Known for 
+ Google File System 
+ MapReduce 
+ Bigtable 
+ Spanner 
+ Awards 
+ ACM Prize in Computing (2012)
+ Scientific career 
+ Workplaces 
+ DEC Systems Research Center 
+ Google 
+ Thesis The Modified Object Buffer: A Storage Management Technique for Object-Oriented Databases (1995) 
+ Doctoral advisors 
+ Barbara Liskov 
+ Frans Kaashoek 
+ Sanjay Ghemawat (born 1966 in West Lafayette, Indiana ) [ 1 ] is an American [ 2 ] computer scientist and software engineer . He is currently a cofounder of Discovery Loop and previously a Senior Fellow at Google in the Systems Infrastructure Group. [ 3 ] [ 4 ] Ghemawat's work at Google, much of it in close collaboration with Jeff Dean , [ 5 ] has included big data processing model MapReduce , the Google File System , and databases Bigtable and Spanner . Wired has described him as one of the "most important software engineers of the internet age". [ 5 ] Ghemawat co-founded the AI research start-up Discovery Loop in 2026. [ 6 ] 
+ Ghemawat was elected as a member into the National Academy of Engineering in 2009 for contributions to the science and engineering of large-scale distributed computer systems.
+ Education and early career
+ [ edit ] 
+ Ghemawat was born in West Lafayette, Indiana and grew up in Kota, Rajasthan . [ 7 ] He studied at Cornell University and the Massachusetts Institute of Technology (MIT). [ 3 ] He obtained a PhD from MIT in 1995, with a dissertation titled, The Modified Object Buffer: A Storage Management Technique for Object-Oriented Databases. His advisors were Barbara Liskov and Frans Kaashoek . [ 8 ] 
+ Before joining Google, Ghemawat worked at the DEC Systems Research Center . There he began his long-time collaboration with Jeff Dean , who worked at another DEC research lab nearby. Their work at DEC included a Java compiler and a system profiling tool . [ 5 ] 
+ Career at Google
+ [ edit ] 
+ After DEC was acquired by Compaq , many of its researchers left the company. Dean took a position at the newly founded search-engine company Google , and was joined by Ghemawat in 1999. The two began working on Google's core infrastructure, making improvements to cope with the search engine's rapid growth in users in the early 2000s. [ 5 ] 
+ Ghemawat's work at Google includes:
+ Original design of Protocol Buffers , an open-source data interchange format.
+ MapReduce , a system for large-scale data processing applications.
+ Google File System , is a proprietary distributed file system developed to provide efficient, reliable access to data using large clusters of commodity hardware.
+ Spanner , a scalable, multi-version, globally distributed, and synchronously replicated database.
+ Bigtable , a large-scale semi-structured storage system.
+ LevelDB , an open-source on-disk key-value store.
+ TensorFlow , an open-source machine-learning software library.
+ Service Weaver, an open-source framework for writing distributed applications.
+ Awards and honors
+ [ edit ] 
+ Ghemawat was elected to the National Academy of Engineering in 2009, [ 2 ] and to the American Academy of Arts and Sciences in 2016. [ 9 ] In 2012, he and Dean received the ACM Prize in Computing for their work on internet infrastructure, [ 2 ] [ 3 ] [ 4 ] and the ACM SIGOPS Mark Weiser Award . [ 10 ] 
+ Selected publications
+ [ edit ] 
+ Ghemawat, Sanjay; Gobioff, Howard; Leung, Shun-Tak (2003). "The Google file system". Proceedings of the nineteenth ACM symposium on Operating systems principles . SOSP '03. New York, NY, USA: ACM. pp. 29– 43. doi : 10.1145/945445.945450 . ISBN 1581137575 . S2CID 221261373 . 
+ Dean, Jeffrey; Ghemawat, Sanjay (January 2008). "MapReduce: Simplified Data Processing on Large Clusters" . Commun. ACM . 51 (1): 107– 113. doi : 10.1145/1327452.1327492 . ISSN 0001-0782 . S2CID 221021701 . 
+ Chang, Fay; Dean, Jeffrey; Ghemawat, Sanjay; Hsieh, Wilson C.; Wallach, Deborah A.; Burrows, Mike; Chandra, Tushar; Fikes, Andrew; Gruber, Robert E. (June 2008). "Bigtable: A Distributed Storage System for Structured Data". ACM Trans. Comput. Syst . 26 (2): 4:1–4:26. doi : 10.1145/1365815.1365816 . ISSN 0734-2071 . S2CID 214769387 . 
+ Dean, Jeffrey; Ghemawat, Sanjay (January 2010). "MapReduce: A Flexible Data Processing Tool" . Commun. ACM . 53 (1): 72– 77. doi : 10.1145/1629175.1629198 . ISSN 0001-0782 . 
+ Corbett, James C.; Dean, Jeffrey; Epstein, Michael; Fikes, Andrew; Frost, Christopher; Furman, J. J.; Ghemawat, Sanjay; Gubarev, Andrey; Heiser, Christopher (August 2013). "Spanner: Google's Globally Distributed Database" . ACM Trans. Comput. Syst . 31 (3): 8:1–8:22. doi : 10.1145/2518037.2491245 . ISSN 0734-2071 . 
+ Abadi, Martín; Agarwal, Ashish; Barham, Paul; Brevdo, Eugene; Chen, Zhifeng; Citro, Craig; Corrado, Greg S.; Davis, Andy; Dean, Jeffrey (March 14, 2016). "TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems". arXiv : 1603.04467 [ cs.DC ]. 
+ References
+ [ edit ] 
+ ↑ "The Friendship That Made Google Huge" . New Yorker . December 10, 2018 . Retrieved December 10, 2018 . 
+ 1 2 3 "Google's Sanjay Ghemawat Co-Winner of Computer Award" . India West . April 9, 2013 . Retrieved December 16, 2017 . 
+ 1 2 3 "Sanjay Ghemawat – ACM Prize in Computing" . Award Winners . Association for Computing Machinery . Retrieved December 16, 2017 . 
+ 1 2 "ACM And Infosys Foundation Honor Google Developers For Innovations That Transformed Internet-Scale Computing" . Infosys . Retrieved December 16, 2017 . 
+ 1 2 3 4 Metz, Cade (August 8, 2012). "If Xerox PARC Invented the PC, Google Invented the Internet" . WIRED . Archived from the original on December 7, 2017 . Retrieved December 16, 2017 . 
+ ↑ Metz, Cade (August 5, 2026). "Four Top Google A.I. Researchers Form New Start-Up" . The New York Times . ISSN 0362-4331 . Retrieved August 5, 2026 . 
+ ↑ Somers, James (December 3, 2018). "The Friendship That Made Google Huge" . The New Yorker . ISSN 0028-792X . Retrieved August 21, 2024 . 
+ ↑ "Sanjay Ghemawat" . The Mathematics Genealogy Project . Department of Mathematics, North Dakota State University . Retrieved December 16, 2017 . 
+ ↑ "Membership" . American Academy of Arts and Sciences . Retrieved December 16, 2017 . 
+ ↑ "The Mark Weiser Award" . ACM SIGOPS . Retrieved July 5, 2019 . 
+ Authority control databases 
+ International VIAF 
+ National Korea 
+ Academics Mathematics Genealogy Project 
+ Association for Computing Machinery 
+ DBLP 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Sanjay_Ghemawat&oldid=1389478543 " 
+ Categories : 1966 births 
+ Living people 
+ American people of Indian descent 
+ American computer scientists 
+ American software engineers 
+ Digital Equipment Corporation people 
+ Google employees 
+ Google Fellows 
+ Cornell University alumni 
+ Massachusetts Institute of Technology alumni 
+ Members of the United States National Academy of Engineering 
+ People from West Lafayette, Indiana 
+ Fellows of the American Academy of Arts and Sciences 
+ Recipients of the ACM Prize in Computing 
+ Hidden categories: Articles with short description 
+ Short description is different from Wikidata 
+ Use American English from December 2017 
+ All Wikipedia articles written in American English 
+ Use mdy dates from December 2017 
+ Articles with hCards 
+ Search 
+ Search 
+ Sanjay Ghemawat 
+ 2 languages 
+ Add topic

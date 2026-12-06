@@ -1,0 +1,399 @@
+https://en.wikipedia.org/wiki/Quoc_V._Le
+
+Quoc V. Le - Wikipedia 
+ Jump to content 
+ Search 
+ Search 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Quoc V. Le 
+ 7 languages 
+ العربية 
+ Català 
+ 한국어 
+ Português 
+ ไทย 
+ Tiếng Việt 
+ 中文 
+ Edit links 
+ From Wikipedia, the free encyclopedia 
+ Vietnamese-American computer scientist (born 1982) 
+ [[Google DeepMind]]<br/>[[Discovery Loop]]"},"alma_mater":{"wt":""},"education":{"wt":"[[Australian National University]]<br />[[Stanford University]]"},"doctoral_advisor":{"wt":"[[Andrew Ng]]"},"academic_advisors":{"wt":"Alex Smola"},"doctoral_students":{"wt":""},"notable_students":{"wt":""},"thesis_title":{"wt":"Scalable feature learning"},"thesis_url":{"wt":""},"thesis_year":{"wt":"2013"},"known_for":{"wt":"[[seq2seq]] <br/> [[Doc2Vec|doc2vec]] <br/> [[Neural architecture search]] <br/> [[Google Neural Machine Translation]]"},"author_abbrev_bot":{"wt":""},"author_abbrev_zoo":{"wt":""},"influences":{"wt":""},"influenced":{"wt":""},"awards":{"wt":""}},"i":0}}]}'> Quoc V. Le 
+ Born Lê Viết Quốc 
+1982 (age 43 – 44)
+ Hương Thủy , Thừa Thiên Huế , Vietnam 
+ Education Australian National University 
+ Stanford University 
+ Known for seq2seq 
+ doc2vec 
+ Neural architecture search 
+ Google Neural Machine Translation 
+ Scientific career 
+ Fields Machine learning 
+ Workplaces Google Brain 
+ Google DeepMind 
+ Discovery Loop 
+ Thesis Scalable feature learning (2013) 
+ Doctoral advisor Andrew Ng 
+ Other academic advisors Alex Smola 
+ Lê Viết Quốc (born 1982), [ 1 ] or in anglicized form Quoc Viet Le , is a Vietnamese-American computer scientist and artificial intelligence researcher. He is a Google Fellow at Google DeepMind and a founding member of the Google Brain project. [ 2 ] 
+ Le is best known for his pioneering work in deep learning , particularly in large-scale unsupervised learning, sequence-to-sequence ( seq2seq ) [ 3 ] models, and AutoML ( neural architecture search ). His research laid the foundation for modern machine translation systems, such as Google Translate , and advanced the field of large language models (LLMs). [ 4 ] [ 5 ] [ 6 ] [ 7 ] 
+ Education and career
+ [ edit ] 
+ Le was born in Hương Thủy in the Thừa Thiên Huế province of Vietnam. [ 5 ] He attended Quốc Học Huế High School [ 8 ] before moving to Australia in 2004 to pursue a Bachelor’s degree at the Australian National University . During his undergraduate studies, he worked with Alex Smola on kernel method in machine learning. [ 9 ] In 2007, Le moved to the United States to pursue graduate studies in computer science at Stanford University , where his PhD advisor was Andrew Ng .
+ In 2011, Le became a founding member of Google Brain along with his then advisor Andrew Ng , Google Fellow Jeff Dean , and researcher Greg Corrado . [ 5 ] He led Google Brain ’s first major breakthrough: a deep learning algorithm trained on 16,000 CPU cores , which learned to recognize cats by watching YouTube videos—without being explicitly taught the concept of a "cat." [ 10 ] [ 11 ] 
+ In 2014, Le co-proposed two influential models in machine learning. Together with Ilya Sutskever , Oriol Vinyals , he introduced the seq2seq model for machine translation , a foundational technique in natural language processing. In the same year, in collaboration with Tomáš Mikolov , Le developed the doc2vec [ 12 ] model for representation learning of documents. Le was also a key contributor of Google Neural Machine Translation system. [ 13 ] 
+ In 2017, Le initiated and led the AutoML project at Google Brain , pioneering the use of neural architecture search . [ 14 ] This project significantly advanced automated machine learning. This work led to EfficientNet , a family of image recognition models that achieved state-of-the-art accuracy while being significantly smaller and faster than previous models.
+ In 2020, Le contributed to the development of Meena, later renamed LaMDA , a conversational large language model based on the seq2seq architecture. [ 15 ] In 2022, Le and coauthors published chain-of-thought prompting , a method that enhances the reasoning capabilities of large language models. [ 16 ] 
+ In 2024, Le contributed to the development of AlphaGeometry , an AI system that solves complex geometry problems at a level approaching a human International Mathematical Olympiad (IMO) gold-medalist. The system, published in Nature , demonstrated the ability to solve 25 out of 30 Olympiad geometry problems, significantly outperforming previous state-of-the-art automated theorem provers. [ 17 ] 
+ He left Google and co-founded the AI research start-up Discovery Loop in 2026 together with Jeff Dean , Sanjay Ghemawat, and Oriol Vinyals. Their goal is to automate the entire experimental loop of science and engineering using artificial intelligence. [ 18 ] 
+ Honors and awards
+ [ edit ] 
+ Le was named MIT Technology Review ' s innovators under 35 in 2014. [ 19 ] He has been interviewed by and his research has been reported in major media outlets including Wired , [ 6 ] The New York Times , [ 20 ] The Atlantic , [ 21 ] and the MIT Technology Review . [ 22 ] His work on the 2012 Google Brain project, which pioneered large-scale unsupervised learning, received an ICML Test of Time Honorable Mention Award in 2022. [ 23 ] Le was named an Alumni Laureate of the Australian National University School of Computing in 2022. [ 24 ] In 2024, Le received the NeurIPS Test of Time Award for the seminal paper "Sequence to Sequence Learning with Neural Networks" (co-authored with Ilya Sutskever and Oriol Vinyals ). The award committee described the work as a "cornerstone" of modern AI, noting that it established the encoder-decoder architecture and laid the necessary foundation for the large language models (LLMs) and foundation models that followed. [ 25 ] 
+ See also
+ [ edit ] 
+ Oriol Vinyals 
+ Ilya Sutskever 
+ Jeff Dean 
+ References
+ [ edit ] 
+ ↑ " 'Quái kiệt' AI Lê Viết Quốc - người đứng sau thuật toán Transformers của ChatGPT" . Viettimes - tin tức và phân tích chuyên sâu kinh tế, quốc tế, y tế (in Vietnamese). 2023-02-09 . Retrieved 2023-07-03 . 
+ ↑ "Quoc Viet Le" . cs.stanford.edu . Retrieved 2026-09-14 . 
+ ↑ Sutskever, Ilya; Vinyals, Oriol; Le, Quoc V. (2014-12-14). "Sequence to Sequence Learning with Neural Networks". arXiv : 1409.3215 [ cs.CL ]. 
+ ↑ Zoph, Barret; Le, Quoc V. (2017-02-15). "Neural Architecture Search with Reinforcement Learning". arXiv : 1611.01578 [ cs.LG ]. 
+ 1 2 3 "Le Viet Quoc, a young Vietnamese engineer who holds Google's brain" . tipsmake.com . 24 May 2019 . Retrieved 2022-11-24 . 
+ 1 2 Hernandez, Daniela. "A Googler's Quest to Teach Machines How to Understand Emotions" . Wired . ISSN 1059-1028 . Retrieved 2022-11-25 . 
+ ↑ Chow, Rony (2021-06-07). "Quoc V. Le: Fast, Furious and Automatic" . History of Data Science . Retrieved 2022-11-26 . 
+ ↑ "Fulbright scholars Vietnam - Le Viet Quoc" . 
+ ↑ "Meet Le Viet Quoc, a Vietnamese talent at Google" . Tuoi Tre News . 2019-02-15 . Retrieved 2022-11-25 . 
+ ↑ Markoff, John (June 25, 2012). "How Many Computers to Identify a Cat? 16,000" . The New York Times . 
+ ↑ Ng, Andrew; Dean, Jeff (2012). "Building High-level Features Using Large Scale Unsupervised Learning". arXiv : 1112.6209 [ cs.LG ]. 
+ ↑ Le, Quoc V.; Mikolov, Tomas (2014-05-22). "Distributed Representations of Sentences and Documents". arXiv : 1405.4053 [ cs.CL ]. 
+ ↑ "A Neural Network for Machine Translation, at Production Scale" . Google Research Blog . 2016-09-27 . Retrieved 2023-07-02 . 
+ ↑ Zoph, Barret; Le, Quoc V. (2017-02-15). "Neural Architecture Search with Reinforcement Learning". arXiv : 1611.01578 [ cs.LG ]. 
+ ↑ Adiwardana, Daniel; Luong, Minh-Thang; So, David R.; Hall, Jamie; Fiedel, Noah; Thoppilan, Romal; Yang, Zi; Kulshreshtha, Apoorv; Nemade, Gaurav; Lu, Yifeng; Le, Quoc V. (2020-01-31). "Towards a Human-like Open-Domain Chatbot". arXiv : 2001.09977 [ cs.CL ]. 
+ ↑ "Language Models Perform Reasoning via Chain of Thought" . Google Research Blog . 2022-05-22 . Retrieved 2023-07-02 . 
+ ↑ Trinh, Trieu H.; Wu, Yuhuai; Le, Quoc V.; He, He; Luong, Thang (2024). "Solving olympiad geometry without human demonstrations" . Nature . 625 (7995): 476– 482. Bibcode : 2024Natur.625..476T . doi : 10.1038/s41586-023-06747-5 . PMC 10794143 . PMID 38233616 . 
+ ↑ Metz, Cade (2026-08-05). "Four Top Google A.I. Researchers Form New Start-Up" . The New York Times . ISSN 0362-4331 . Retrieved 2026-08-05 . 
+ ↑ "Quoc Le" . MIT Technology Review . Retrieved 2022-11-24 . 
+ ↑ Lewis-Kraus, Gideon (2016-12-14). "The Great A.I. Awakening" . The New York Times . ISSN 0362-4331 . Retrieved 2022-11-26 . 
+ ↑ Madrigal, Alexis C. (2012-06-26). "The Triumph of Artificial Intelligence! 16,000 Processors Can Identify a Cat in a YouTube Video Sometimes" . The Atlantic . Retrieved 2022-11-26 . 
+ ↑ "AI's Language Problem" . MIT Technology Review . Retrieved 2022-11-26 . 
+ ↑ "ICML Award Test of Time Award" . icml.cc . 
+ ↑ "Celebrating 50 years of teaching computer science at ANU" . ANU College of Engineering, Computing and Cybernetics . 2 May 2022 . Retrieved 2025-06-06 . 
+ ↑ "Announcing the NeurIPS 2024 Test of Time Paper Awards" . NeurIPS Blog . 2024-11-05 . Retrieved 2026-02-07 . 
+ v 
+ t 
+ e 
+ Artificial intelligence (AI) 
+ History 
+ timeline 
+ Glossary 
+ Lists
+ Algorithms 
+ Companies 
+ Institutions 
+ Projects 
+ Software
+ Open-source 
+ Proprietary 
+ Concepts 
+ Automated reasoning 
+ Automated planning 
+ Constraint satisfaction 
+ Knowledge representation 
+ Parameter 
+ Hyperparameter 
+ Loss functions 
+ Regression 
+ Bias–variance tradeoff 
+ Double descent 
+ Overfitting 
+ Clustering 
+ Gradient descent 
+ SGD 
+ Quasi-Newton method 
+ Conjugate gradient method 
+ Backpropagation 
+ Attention 
+ Convolution 
+ Normalization 
+ Batchnorm 
+ Activation 
+ Softmax 
+ Sigmoid 
+ Rectifier 
+ Gating 
+ Weight initialization 
+ Regularization 
+ Datasets 
+ Augmentation 
+ Prompt engineering 
+ Reinforcement learning 
+ Q-learning 
+ SARSA 
+ Imitation 
+ Policy gradient 
+ Diffusion 
+ Latent diffusion model 
+ Autoregression 
+ Adversary 
+ RAG 
+ Uncanny valley 
+ LLM post-training 
+ RLHF 
+ Self-supervised learning 
+ Reflection 
+ Recursive self-improvement 
+ Hallucination 
+ Word embedding 
+ Vibe coding 
+ Blended AI 
+ Open-source AI 
+ Sovereign AI 
+ Symbolic AI 
+ Neuro-symbolic AI 
+ Situated approach 
+ Actor-critic algorithm 
+ Applications 
+ Automated theorem proving 
+ General game playing 
+ Machine learning 
+ In-context learning 
+ Artificial neural network 
+ Deep learning 
+ Language model 
+ Large 
+ NMT 
+ Reasoning 
+ Model Context Protocol 
+ Intelligent agent 
+ AI agent 
+ Artificial human companion 
+ Humanity's Last Exam 
+ Lethal autonomous weapons (LAWs) 
+ Generative AI 
+ Weak AI 
+ Hypothetical
+ Artificial general intelligence (AGI) 
+ Artificial superintelligence (ASI) 
+ Agent2Agent protocol 
+ Implementations Audio–visual 
+ AlexNet 
+ WaveNet 
+ Human image synthesis 
+ HWR 
+ OCR 
+ Computer vision 
+ R-CNN 
+ Speech synthesis 
+ 15.ai 
+ ElevenLabs 
+ Speech recognition 
+ Whisper 
+ Facial recognition 
+ AlphaFold 
+ Text-to-image models 
+ Aurora 
+ DALL-E 
+ Firefly 
+ Flux 
+ GPT Image 
+ Ideogram 
+ Imagen 
+ Midjourney 
+ Recraft 
+ Stable Diffusion 
+ Text-to-video models 
+ Dream Machine 
+ Runway Gen 
+ Hailuo AI 
+ Kling 
+ Sora 
+ Seedance 
+ Veo 
+ Music generation 
+ Riffusion 
+ Suno 
+ Udio 
+ World models 
+ Genie 
+ Oasis 
+ Text 
+ List of large language models 
+ Project Debater 
+ IBM Watson 
+ IBM Watsonx 
+ Decisional 
+ AlphaGo 
+ AlphaZero 
+ OpenAI Five 
+ Self-driving car 
+ MuZero 
+ Action selection 
+ AutoGPT 
+ Robot control 
+ Reasoning systems 
+ Deductive classifiers 
+ Expert systems 
+ Inference engines 
+ Knowledge-based systems 
+ Logic programs 
+ Procedural reasoning systems 
+ Semantic reasoners 
+ Rule-based systems 
+ Cognitive architectures 
+ ACT-R 
+ Soar 
+ CLARION 
+ LIDA 
+ OpenCog 
+ Knowledge bases 
+ ConceptNet 
+ Wikidata 
+ DBpedia 
+ YAGO 
+ People 
+ Alan Turing 
+ Warren Sturgis McCulloch 
+ Walter Pitts 
+ John von Neumann 
+ Christopher D. Manning 
+ Claude Shannon 
+ Shun'ichi Amari 
+ Kunihiko Fukushima 
+ Takeo Kanade 
+ Marvin Minsky 
+ John McCarthy 
+ Nathaniel Rochester 
+ Allen Newell 
+ Cliff Shaw 
+ Herbert A. Simon 
+ Oliver Selfridge 
+ Frank Rosenblatt 
+ Bernard Widrow 
+ Joseph Weizenbaum 
+ Seymour Papert 
+ Seppo Linnainmaa 
+ Paul Werbos 
+ Geoffrey Hinton 
+ John Hopfield 
+ Jürgen Schmidhuber 
+ Yann LeCun 
+ Yoshua Bengio 
+ Lotfi A. Zadeh 
+ Stephen Grossberg 
+ Alex Graves 
+ James Goodnight 
+ Andrew Ng 
+ Fei-Fei Li 
+ Alex Krizhevsky 
+ Ilya Sutskever 
+ Oriol Vinyals 
+ Quoc V. Le 
+ Ian Goodfellow 
+ Demis Hassabis 
+ David Silver 
+ Andrej Karpathy 
+ Ashish Vaswani 
+ Noam Shazeer 
+ Aidan Gomez 
+ John Schulman 
+ Mustafa Suleyman 
+ Jan Leike 
+ Daniel Kokotajlo 
+ François Chollet 
+ Neural network
+architectures 
+ Neural Turing machine 
+ Differentiable neural computer 
+ Transformer 
+ Vision transformer (ViT) 
+ Recurrent neural network (RNN) 
+ Long short-term memory (LSTM) 
+ Gated recurrent unit (GRU) 
+ Echo state network 
+ Multilayer perceptron (MLP) 
+ Convolutional neural network (CNN) 
+ Residual neural network (RNN) 
+ Highway network 
+ Mamba 
+ Autoencoder 
+ Variational autoencoder (VAE) 
+ Generative adversarial network (GAN) 
+ Graph neural network (GNN) 
+ Political 
+ AI Cold War 
+ AI in government 
+ AI safety ( Alignment )
+ AI takeover 
+ Elections 
+ Ethics of AI 
+ EU AI Act 
+ Nationalism 
+ Precautionary principle 
+ Regulation of AI 
+ US 
+ Virtual politician 
+ Propaganda 
+ Anti-AI movement 
+ Opposition to AI data centers 
+ Social
+and economic 
+ AI boom 
+ AI bubble 
+ AI data center 
+ AI effect 
+ AI infrastructure 
+ AI literacy 
+ AI slop 
+ AI winter 
+ Anthropomorphism 
+ Arms race 
+ Competition 
+ Environmental impact 
+ Explainable AI 
+ Generative engine optimization 
+ In architecture 
+ In education 
+ In fiction 
+ In healthcare 
+ psychosis 
+ In marketing 
+ In video games 
+ In visual art 
+ Military applications 
+ AI warfare 
+ Workplace impact 
+ Category 
+ Authority control databases : Academics Mathematics Genealogy Project 
+ Google Scholar 
+ DBLP 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Quoc_V._Le&oldid=1381272651 " 
+ Categories : 1982 births 
+ Australian National University alumni 
+ Stanford University alumni 
+ Google people 
+ Machine learning researchers 
+ Artificial intelligence researchers 
+ Vietnamese computer specialists 
+ American computer scientists 
+ People from Huế 
+ Living people 
+ Google Fellows 
+ Academics of Vietnamese descent 
+ American people of Vietnamese descent 
+ Hidden categories: Articles with short description 
+ Short description is different from Wikidata 
+ Articles with hCards 
+ CS1 Vietnamese-language sources (vi) 
+ Search 
+ Search 
+ Quoc V. Le 
+ 7 languages 
+ Add topic
