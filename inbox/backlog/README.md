@@ -2,7 +2,7 @@
 
 更新: 2026-12-06
 
-checked 521 / done 57 / todo 160 / unverified 33
+checked 528 / done 59 / todo 150 / unverified 34
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -21,6 +21,7 @@ checked 521 / done 57 / todo 160 / unverified 33
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: Anthropic上場報道($2T)は検索で確認できず
 - 2026-07-23 20VC「20VC: OpenAI and Anthropic Threatened by Kimi? | Should the US Ban Chi」: Stripe/PayPal買収など報道1件も確認できていない
 - 2026-07-16 20VC「20VC: Apple Sues OpenAI | Zuckerberg Back on X and Challenging Codex a」: Calacanis退任は動画の題名のみで、本人・会社の確認や報道が見つからない
+- 2026-07-02 TBPN「SpaceX Phone, U.S. Stake in OpenAI, Jersey Mike's IPO | Andrew Collins」: 米国のOpenAI出資の具体(金額・相手)を今回確かめきれず
 - 2026-06-18 20VC「20VC: SpaceX Soars to $2.7TRN | Anthropic's Fable Banned by US Governm」: 未来日付の主張(Fable禁止等)を独立報道で確かめられていない
 - 2026-06-04 20VC「20VC: Anthropic Files to Go Public | Token Budgeting Panic Hits Corpor」: Cognition B調達は未確認
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: Abridge調達の日付・額の報道が未確認

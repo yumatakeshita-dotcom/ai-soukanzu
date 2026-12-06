@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-06",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)午後の回。",
+ "items": [
+  {
+   "from": "Menlo Ventures(自己資金の組成)",
+   "to": "Menlo Ventures XVII / Menlo Inflection IV",
+   "kind": "ファンド組成",
+   "amount": "$30億(過去最大)",
+   "date": "2026-06-23",
+   "note": "Menlo Venturesが2本のファンド(初期のXVII、成長期のInflection IV)で計$30億を発表。Anthropicへの初期からの出資(約$5億)が評価され、持ち分は約$140億相当と報道(報道ベース)。出所は過去の番組(20VC)の手がかり。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Cooley(2026/6/23)",
+     "https://www.cooley.com/news/coverage/2026/2026-06-23-menlo-ventures-raises-$3-billion-for-ai"
+    ],
+    [
+     "The Next Web(2026/6/24)",
+     "https://thenextweb.com/news/menlo-ventures-3bn-anthropic-ai-funds"
+    ],
+    [
+     "Law360",
+     "https://www.law360.com/articles/2492828"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
