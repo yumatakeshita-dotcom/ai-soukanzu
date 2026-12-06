@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-05
+更新: 2026-12-06
 
-checked 513 / done 57 / todo 168 / unverified 31
+checked 521 / done 57 / todo 160 / unverified 33
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -26,6 +26,8 @@ checked 513 / done 57 / todo 168 / unverified 31
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: Abridge調達の日付・額の報道が未確認
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
+- 2026-04-14 20VC「20VC: Anj Midha on Investing $300M into Anthropic | The Early Days of 」: Anj MidhaのAMP創業・a16z退任の時期が報道で食い違い、出資額300Mも説明文のみ
+- 2026-03-10 AI + a16z「Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get」: 売上2.5億ドルは説明文のみで他の報道と食い違い(TechCrunchは1.5億ドル)
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-26 20VC「20VC: From Only OpenAI to Die-Hard Anthropic: The Downfall of OpenAI i」: Legora の調達は報道で名称・額が食い違う(Series C/D/E)ため確定できず
 - 2026-01-23 Big Technology Podcast「OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI」: OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない

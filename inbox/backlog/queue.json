@@ -706,10 +706,10 @@
    ],
    "desc": "Jack Neel speaks with Amjad Masad, CEO at Replit, about how AI is making it easier than ever to build and ship software without a technical background. They discuss Replit's rise from a browser-based coding tool to a platform generating $250 million in annual revenue, why Masad turned down a $1 billion acquisition offer, and his case for why AI represents empowerment rather than existential risk. ",
    "id": "0d73e3f479",
-   "note": "",
+   "note": "売上2.5億ドルは説明文のみで他の報道と食い違い(TechCrunchは1.5億ドル)",
    "published": "2026-03-10",
    "source": "AI + a16z",
-   "status": "todo",
+   "status": "unverified",
    "title": "Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get Wrong About AI",
    "url": "https://ai-a16z.simplecast.com/episodes/replits-ceo-on-vibe-coding-wealth-building-and-what-most-people-get-wrong-about-ai-R0OFd5Wq",
    "words": [
@@ -3014,6 +3014,24 @@
     "joined"
    ]
   },
+  "39a1407a79": {
+   "companies": [
+    "Anthropic",
+    "アンソロピック"
+   ],
+   "desc": "上場の数時間後に緊急収録。2兆ドルから値段を下げたのに、初日は83ドル→115ドル。Anthropic（アンソロピック）のIPOはなぜうまくいったのか？SpaceXの前例から読む株価のこの先、予測市場が当てていた初日の高値、時価総額10兆ドルという強気な見立てまで、元外資系証券マンの久保田さんと語ります。 ▼久保田雅也さんとの月1対談シリーズはこちら https://youtube.com/playlist?list=PLGT8p6zOZYbM&si=IVbK2vmfi6mEfSH4 Chapter 0:00 オープニング：収録の数時間前にアンソロピックが上場 1:48 評価額を下げての上場、初日の値動きは？ 4:37 「申し込み8倍」の噂と、買えなかった海外の投資家たち 5:35 昔からの投資家が高値でさらに買い増した理由 8:04 2兆ドルのあとの1.5兆ドルは、割安に見えた？ 9:0",
+   "id": "39a1407a79",
+   "newnames": [],
+   "note": "",
+   "published": "2026-12-02",
+   "source": "スタートアップ オフレコ対談(XTech Ventures)",
+   "status": "todo",
+   "title": "Claude開発元・Anthropic（アンソロピック）上場・IPOの舞台裏と、OpenAIへの牽制｜久保田 雅也 氏",
+   "url": "https://podcasters.spotify.com/pod/show/xtech-ventures/episodes/ClaudeAnthropicIPOOpenAI-e3taosa",
+   "words": [
+    "調達"
+   ]
+  },
   "39c2adc4bf": {
    "companies": [
     "Microsoft",
@@ -3139,10 +3157,10 @@
    ],
    "desc": "Greg Brockman, co-founder and president of OpenAI, joins Sequoia partner Alfred Lin at AI Ascent 2026 for a conversation that spans the full OpenAI stack. He explains why the company will never have enough compute, why he believes we're 80% of the way to AGI, and why the agentic coding tools that wrote 20% of your code last December are now writing 80% of it. Also: why human attention is becoming ",
    "id": "3c0a60f134",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-05-01",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "OpenAI's Greg Brockman: Why Human Attention Is the New Bottleneck",
    "url": "",
    "words": [
@@ -3703,10 +3721,10 @@
    ],
    "desc": "Mati Staniszewski, co-founder and CEO of ElevenLabs, joins Sequoia partner Andrew Reed at AI Ascent 2026 to talk about how a four-year-old company built a frontier audio AI business with just over 400 people and over $400M in revenue. He explains why audio was overlooked in 2022 when the rest of AI was chasing text and images, why ElevenLabs chose to monetize from day one rather than raise indefin",
    "id": "453614d1c5",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-05-08",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "ElevenLabs' Mati Staniszewski: How Voice Becomes the Interface for Everything",
    "url": "",
    "words": [
@@ -5849,10 +5867,10 @@
    ],
    "desc": "Bridgit Mendler, Co-founder and CEO of Northwood, joins a16z’s Erik Torenberg to discuss the critical but overlooked bottleneck in space: ground infrastructure. Northwood is building the systems that connect satellites back to Earth, enabling faster, more scalable space missions. They cover Bridgit’s unconventional path to founding a space company, why vertical integration matters in hard tech, an",
    "id": "6dcb3c6e42",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-03-23",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Why Every Satellite Needs Earth | Northwood CEO on a16z",
    "url": "https://a16z.simplecast.com/episodes/why-every-satellite-needs-earth-northwood-ceo-on-a16z-sPoRUFws",
    "words": [
@@ -6759,6 +6777,24 @@
    "url": "https://www.acquired.fm/episodes/seinfeld",
    "words": [
     "acquired"
+   ]
+  },
+  "7fa2cb79fb": {
+   "companies": [
+    "Musk",
+    "xAI"
+   ],
+   "desc": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok. Now he’s building River AI for founders whose token bills are growing and whose own customer data could help them train a better model. River has raised over $1 billion and recently surpassed $100 million in annual recurring revenue. In this episode of Lightcone, Ja",
+   "id": "7fa2cb79fb",
+   "newnames": [],
+   "note": "",
+   "published": "2026-12-02",
+   "source": "Y Combinator",
+   "status": "todo",
+   "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+   "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
+   "words": [
+    "raised"
    ]
   },
   "7fcbe108ea": {
@@ -10866,10 +10902,10 @@
    ],
    "desc": "Ranjan Roy from Margins is back for our weekly discussion of the latest tech news. We cover: 1) The origins of Anthropic's stare-down with the Pentagon 2) Claude's use in the operation to capture Venezuela president Nicolas Maduro 3) Was Claude really being used for autonomous warfare or mass surveillance, and did the military seek it out? 4) Maybe this is just a culture clash 5) Anthropic's marke",
    "id": "c75d2a019d",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-02-27",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic vs. The Pentagon, Bloodbath at Block, The Citrini Selloff",
    "url": "",
    "words": [
@@ -11600,10 +11636,10 @@
    ],
    "desc": "(00:44) - Artemis II Recap (36:08) - Work vs Leisure (39:20) - Altman's House Attacked (44:11) - We Can't Stop China's AI (01:00:54) - 𝕏 Timeline Reactions (01:11:41) - Balachandar Ramamurthy, CEO of Critical Loop and former SpaceX engineer, discusses his transition from aerospace to energy, emphasizing the need for reliable, cost-effective power solutions. He highlights Critical Loop's approach o",
    "id": "d51e095a8a",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-04-13",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Artemis II Recap, Work vs Leisure, AI Backlash | Krste Asanović, Peter Diamandis, Balachandar Ramamurthy",
    "url": "https://share.transistor.fm/s/ff557436",
    "words": [
@@ -12080,10 +12116,10 @@
    ],
    "desc": "This week, NASA is scheduled to launch Artemis II, a mission that will send astronauts around the moon for the first time in more than 50 years. But this comes at a time when the space agency is facing some pretty big funding challenges, as well as growing competition with private players like SpaceX. In this episode, we speak with Alexander MacDonald, who served as NASA's first chief economist an",
    "id": "de6d6b2b66",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-03-31",
    "source": "Odd Lots (Bloomberg)",
-   "status": "todo",
+   "status": "checked",
    "title": "Why NASA Hired a Chief Economist",
    "url": "https://omny.fm/shows/odd-lots/why-nasa-hired-a-chief-economist",
    "words": [
@@ -12335,10 +12371,10 @@
    ],
    "desc": "Anj Midha is the founder of AMP, and a founding investor in Anthropic. Most recently, Anj was General Partner at Andreessen Horowitz, leading frontier AI investments. He serves on the boards of Mistral, Black Forest Labs, Sesame, LMArena, OpenRouter, Luma AI and Periodic Labs and is an early angel in ElevenLabs among others. Prior to that, Anj was the cofounder/CEO of Ubiquity6 (acquired by Discor",
    "id": "e42ba4b93e",
-   "note": "",
+   "note": "Anj MidhaのAMP創業・a16z退任の時期が報道で食い違い、出資額300Mも説明文のみ",
    "published": "2026-04-14",
    "source": "20VC",
-   "status": "todo",
+   "status": "unverified",
    "title": "20VC: Anj Midha on Investing $300M into Anthropic | The Early Days of Anthropic & How 21 of 22 VCs Turned it Down | The Four Bottlenecks to Compute | What the China Has Smashed and Why We Should Be Worried",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-anj-midha-on-investing-300m-into-anthropic-the-early-days-of-anthropic-how-21-of-22-vcs-turned-it-down-the-four-bottlenecks-to-compute-what-the-china-has-smashed-and-why-we-should-be-worried",
    "words": [
@@ -12913,10 +12949,10 @@
    ],
    "desc": "Jerry Murdock is the Co-Founder of Insight Partners, one of the most formidable growth investors of the last three decades, with over $90 billion in AUM and a portfolio that has shaped the modern software economy. Jerry never does podcasts, and so this is his first-ever long-form interview. AGENDA: 03:50 There is an AI Tsunami Beginning 05:43 Cursor is F***** and Everyone Knows It 07:28 How Open S",
    "id": "f0c47ba9d0",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-02-28",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Why Cursor is Dead | An AI Tsunami is Coming & You Need to Prepare | Systems of Record Become Valueless Databases with Agents | Is This The End of Tech Private Equity with Jerry Murdock, Co-Founder of Insight Partners",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-why-cursor-is-dead-an-ai-tsunami-is-coming-you-need-to-prepare-systems-of-record-become-valueless-databases-with-agents-is-this-the-end-of-tech-private-equity-with-jerry-murdock-co-founder-of-insight-partners",
    "words": [
@@ -13200,10 +13236,10 @@
    ],
    "desc": "Boris Cherny, creator of Claude Code at Anthropic, joins Sequoia partner Lauren Reeder at AI Ascent 2026 to talk about where coding goes from here. He explains why he hasn't written a line of code in 2026, why he now ships dozens of PRs a day from his phone, and why he believes coding is effectively solved — at least for the code he writes. Also: why loops are the future, why he thinks Claude Code",
    "id": "f65e723b83",
-   "note": "",
+   "note": "動きではない(対談・議論の紹介)",
    "published": "2026-05-05",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "Anthropic's Boris Cherny: Coding's Printing Press Moment",
    "url": "",
    "words": [
