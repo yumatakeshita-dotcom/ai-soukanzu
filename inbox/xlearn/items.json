@@ -777,6 +777,34 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-05"
+  },
+  {
+   "id": "2026-12-04-paddleocr-vl-18",
+   "kind": "新モデル",
+   "company": "PaddlePaddle(Baidu系)",
+   "date": "2026-12-04",
+   "title_en": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference & Broader Language Coverage for Document Parsing",
+   "title_ja": "PaddlePaddleが、書類読み取りAI「PaddleOCR-VL-1.8」を公開",
+   "translation_ja": "同チームのブログより:「PaddleOCR-VL-1.8を公開します。PaddleOCR-VLシリーズの最新の小型文書解析モデルです。2段構成(レイアウト解析+領域ごとの認識)と0.9Bの認識モデルはそのままに、写真撮影やゆがんだ書類のレイアウトの誤り、少数言語や珍しい文字、同時アクセスが多いときの処理の遅さを狙って改良しました。」",
+   "what_ja": "書類(PDF・写真)から文字・表・数式を読み取る0.9B(9億パラメータ)の小型モデルです。同チームの発表では、4つの公開ベンチマーク(OmniDocBench v1.6が97.44、Real5-OmniDocBenchが94.67、17言語のMDPBenchが91.02、Wild-OmniDocBenchが91.18)で比較したモデルの中で総合1位、A100 1枚で毎秒4.34ページを処理。前版1.6より、写真撮影した書類などで点数が上がったとしています。数字はすべて同チーム自身の測定で、第三者の検証は未確認です。",
+   "howto": [
+    "Hugging Faceの PaddlePaddle/PaddleOCR-VL-1.8 から取得し、transformers で領域ごとの認識を試せる",
+    "ページ全体の解析は、GitHubのPaddleOCRにあるパイプライン(PP-DocLayoutV4を使用)を使う",
+    "大量処理は vLLM で動かす手順がブログに載っている"
+   ],
+   "howto_note": "ライセンスはこの確認では見ていません(モデルページで確認してください)。数字は同チームの自社測定で、第三者の検証は未確認です。",
+   "sources": [
+    [
+     "Hugging Faceブログ(PaddlePaddle)",
+     "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b"
+    ],
+    [
+     "モデルページ",
+     "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-06"
   }
  ]
 }
