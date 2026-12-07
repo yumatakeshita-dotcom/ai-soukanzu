@@ -2,7 +2,7 @@
 
 更新: 2026-12-07
 
-checked 537 / done 59 / todo 145 / unverified 35
+checked 542 / done 62 / todo 135 / unverified 37
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -15,7 +15,9 @@ checked 537 / done 59 / todo 145 / unverified 35
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず
 - 2026-09-28 20VC「20VC: $1BN ARR in 18 Months; The Untold Story of Higgsfield | Spending」: Higgsfieldの$80億評価額は『報道によると』で、公式・複数報道で未確認
+- 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 複数話題のまとめで、トヨタの出資の新しい動きを特定できず
 - 2026-09-24 20VC「20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Soun」: 話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要
+- 2026-09-23 スタートアップ オフレコ対談(XTech Ventures)「「買収された会社の社長が、本体の社長になる」執行役員・取締役を経てGunosy代表へ。新規事業とM&A戦略｜西尾 健太郎 氏」: Gunosy社長就任(2023/12)は過去の経歴の回想で、検索で未確認
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: Index/Town・Anthropic/Descartesの報道を本回では確認できず
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: エヌビディアのパープレキシティ出資協議は報道(The Information)の協議段階のみ。成立・金額の確認ができない
