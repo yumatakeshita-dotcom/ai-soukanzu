@@ -1,0 +1,201 @@
+{
+ "date": "2026-12-07",
+ "kind": "money",
+ "notes": "PCのブラウザでYouTubeの文字起こし8本を読み(20VC 12/3・12/5、All-In 12/5、TBPN 12/1・12/2・12/4、Latent Space 12/4、No Priors 12/3)、出てきた話を公式発表・本人の投稿・報道で確かめた。文字起こしだけでは足していない。",
+ "items": [
+  {
+   "from": "GV・Greycroft(共同主導)、NVIDIA、AMD Ventures",
+   "to": "Recursive Superintelligence",
+   "kind": "出資",
+   "amount": "$6.5億(評価額$46.5億)",
+   "date": "2026-05-13",
+   "note": "自己改善するAIを作るRecursive Superintelligenceがステルスを出て調達。CEOはRichard Socher(Salesforceの元チーフサイエンティスト)。20VC(2026/12/5)の出演回をきっかけに、相関図の調査に無かったので追加。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=YjTriVKrMnI",
+   "src": [
+    [
+     "GV公式(2026/5/13)",
+     "https://gv.com/news/recursive-superintelligence-self-improving-ai"
+    ],
+    [
+     "SiliconANGLE(2026/5/13)",
+     "https://siliconangle.com/2026/05/13/recursive-superintelligence-raises-650m-build-self-improving-ai-models/"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "media"
+  },
+  {
+   "from": "Anthropic・Blackstone・Hellman & Friedman・Goldman Sachs ほか",
+   "to": "Ode with Anthropic",
+   "kind": "出資",
+   "amount": "全体で約$15億と報道(Anthropic・Blackstone・H&Fが各$3億、Goldmanが$1.5億という報道。金額は報道ベース)",
+   "date": "2026-05-04",
+   "note": "Claudeを中堅企業の業務に入れるAIサービス会社の設立。General Atlantic・Leonard Green・Apollo・GIC・Sequoia Capitalも出資者。設立の発表時は社名がなく、後にOde with Anthropicになった。Latent Space(2026/12/4)でOdeのCTOが出演。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+   "src": [
+    [
+     "Business Wire 公式発表(2026/5/4)",
+     "https://www.businesswire.com/news/home/20260503427206/en/Anthropic-Partners-with-Blackstone-Hellman-Friedman-and-Goldman-Sachs-to-Launch-Enterprise-AI-Services-Firm"
+    ],
+    [
+     "SiliconANGLE(2026/5/21)",
+     "https://siliconangle.com/2026/05/21/new-anthropic-blackstone-backed-ai-services-firm-acquires-fractional-ai"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "media"
+  },
+  {
+   "from": "Ode with Anthropic",
+   "to": "Fractional AI",
+   "kind": "買収",
+   "amount": "非公表",
+   "date": "2026-05-21",
+   "note": "Anthropic・Blackstoneなどが作ったAIサービス会社(現Ode)がサンフランシスコのFractional AIを買収し、そのチームが事業の中心になった。Fractional AIはChris Taylor・Eddie Siegel・Travis Mayが2024年に創業。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+   "src": [
+    [
+     "Blackstone公式(2026/5/21)",
+     "https://www.blackstone.com/news/press/the-ai-native-enterprise-services-firm-backed-by-anthropic-blackstone-and-hellman-friedman-announces-acquisition-of-fractional-ai"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "media"
+  },
+  {
+   "from": "Georgian(主導)・Swish Ventures・Sequoia Capital・Lightspeed・Greenoaks・Elad Gil ほか",
+   "to": "Eon",
+   "kind": "出資",
+   "amount": "$2.5億(Series E・評価額$70億)",
+   "date": "2026-12-01",
+   "note": "企業データの保護とAIエージェントの試験用の基盤を作るEonの調達。CEOはOfir Ehrlich。金額と評価額は本人のXの投稿で確認。出資者の顔ぶれは報道ベース。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=lcqYdETk7tM",
+   "src": [
+    [
+     "本人のX(2026/12/1)",
+     "https://x.com/OfirEhrlich/status/2127794757376065934"
+    ],
+    [
+     "The Next Web(2026/12/1)",
+     "https://thenextweb.com/news/eon-250m-series-e-7bn-valuation-ai-agents-rewind"
+    ]
+   ],
+   "confidence": "本人の発言",
+   "via": "media"
+  },
+  {
+   "from": "Felicis(主導)・Kleiner Perkins・Bain Capital Ventures ほか",
+   "to": "TerraFirma",
+   "kind": "出資",
+   "amount": "$2.9億(Series B・評価額$29億)",
+   "date": "2026-12-01",
+   "note": "ロボット化した重機で土木工事を請け負うTerraFirmaの調達。創業者はSpaceX出身のNoah SchochetとNoah McGuinness。TBPN(2026/12/1)でCEOも金額と評価額を話した。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=SCjseA1kLZE",
+   "src": [
+    [
+     "Forbes(2026/12/1)",
+     "https://www.forbes.com/sites/annatong/2026/12/01/this-startup-turning-gamers-into-bulldozer-operators-raised-290-million/"
+    ],
+    [
+     "Tech Startups(2026/12/1)",
+     "https://techstartups.com/2026/12/01/construction-robotics-startup-terrafirma-raises-290m-at-2-9b-valuation-to-build-the-worlds-largest-robotic-construction-fleet/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "media"
+  },
+  {
+   "from": "Sequoia Capital(主導)",
+   "to": "Rangeview",
+   "kind": "出資",
+   "amount": "$4300万(Series A)",
+   "date": "2026-12-02",
+   "note": "ジェットエンジンなどのタービン部品を自動化した鋳造工場で作るRangeviewの調達。SequoiaのShaun Maguireが取締役に就任。TBPN(2026/12/2)でも発表。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=-muz0PtyhaM",
+   "src": [
+    [
+     "GlobeNewswire 公式発表(2026/12/2)",
+     "https://www.globenewswire.com/news-release/2026/12/02/3413922/0/en/rangeview-raises-43-million-series-a-led-by-sequoia-capital-to-expand-u-s-manufacturing-capacity.html"
+    ],
+    [
+     "VoxelMatters(2026/12/3)",
+     "https://www.voxelmatters.com/rangeview-closes-43-million-series-a-with-sequoia-capital/"
+    ],
+    [
+     "DevCuration(2026/12/4)",
+     "https://devcuration.com/articles/rangeview-raises-43m-series-a-led-by-sequoia-capital"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "media"
+  },
+  {
+   "from": "Audacious Ventures・Conviction(共同主導)、Bloomberg Beta、ex/ante ほか",
+   "to": "Quadrillion",
+   "kind": "出資",
+   "amount": "$1850万(シード)",
+   "date": "2026-12-01",
+   "note": "自律的に研究するAI『Qualia』を作るQuadrillion(ニューヨーク)がステルスを出て調達。創業者・CEOはE Chi。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=SCjseA1kLZE",
+   "src": [
+    [
+     "Business Wire 公式発表(2026/12/1)",
+     "https://www.businesswire.com/news/home/20261201000685/en/Quadrillion-Accelerates-Autoresearch-to-make-World-Class-RD-Accessible-to-All"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "media"
+  },
+  {
+   "from": "Kearny Jackson(主導)・a16z Speedrun・Petra ほか",
+   "to": "Verra",
+   "kind": "出資",
+   "amount": "$500万(シード)",
+   "date": "2026-11-24",
+   "note": "コンサル会社の過去の仕事をAIで使い回せるようにするVerraの調達。TBPN(2026/12/4)でも紹介。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=lcqYdETk7tM",
+   "src": [
+    [
+     "SiliconANGLE(2026/11/24)",
+     "https://siliconangle.com/2026/11/24/verra-raises-5m-to-help-consulting-firms-forget-their-institutional-amnesia/"
+    ],
+    [
+     "citybiz(2026/11)",
+     "https://www.citybiz.co/article/938026/verra-raises-5-million-in-seed-funding-led-by-kearny-jackson-to-scale-ai-platform-for-consulting-firms/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "media"
+  },
+  {
+   "from": "Elad Gil(主導)・Felicis・Koch Disruptive Technologies・Pax Ventures・Lux Capital・General Catalyst",
+   "to": "Lumaril",
+   "kind": "出資",
+   "amount": "$6600万(Series A・評価額$4億)",
+   "date": "2026-10-27",
+   "note": "工場の既存の制御システムにAIを載せるLumarilの調達(累計$7800万)。No Priors(2026/12/3)で創業者2人が出演。",
+   "quote": "",
+   "video": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+   "src": [
+    [
+     "Lumaril公式(2026/10/27)",
+     "https://lumaril.substack.com/p/nothing-is-built-from-nothing"
+    ],
+    [
+     "DevCuration(2026/11/7)",
+     "https://devcuration.com/articles/lumaril-raises-66m-series-a-industrial-ai"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "media"
+  }
+ ]
+}
