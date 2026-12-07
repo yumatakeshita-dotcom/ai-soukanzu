@@ -42,7 +42,7 @@
     const nav=document.getElementById('topnav');if(!nav||document.getElementById('uxcopy'))return;
     btn=document.createElement('button');btn.type='button';btn.id='uxcopy';btn.textContent='リンクをコピー';
     btn.title='いま見ている画面のURLをコピーして、そのまま人に送れます';
-    btn.style.cssText='font:inherit;font-size:13px;padding:6px 12px;margin-left:10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer;white-space:nowrap;min-height:36px';
+    btn.style.cssText='display:inline-block;font:inherit;font-size:13px;padding:6px 12px;margin-left:10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer;white-space:nowrap;min-height:36px';
     btn.addEventListener('click',copy);
     const lab=nav.querySelector('.navsel');(lab||nav).insertAdjacentElement('afterend',btn);
   }
