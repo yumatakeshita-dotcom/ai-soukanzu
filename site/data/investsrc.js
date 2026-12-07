@@ -6,6 +6,8 @@
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
  dg_zpipo:['Zhipu(Knowledge Atlas Technology)香港上場の目論見書(HKEX、2025/12/30。株主・出資者の章)','https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf','f'],
+ dg_aliabr:['Alibaba 2026年3月期 年次報告書(SEC提出、2026/5/20付。MoonshotAIへ約8億ドルを出資し約36%を保有)','https://www.sec.gov/Archives/edgar/data/1577552/000119312526274928/d133513dex991.pdf','f'],
+ dg_mmpro:['MiniMax 香港上場の目論見書(HKEX、2025/12/31。Alibabaが関係会社を通じ約13.66%を保有する主要株主)','https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf','f'],
  v_spxapollo:['SpaceX SEC 8-K(2026/10/26、Apollo運用の会社とGPU等の拘束力あるリース契約書。元金の総額約400億ドル・5〜5.25年。契約の締結は年内の見込み)','https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm','f'],
  iv_amz23:['Anthropic公式発表(2023/9/25、Amazonが最大40億ドルを出資)','https://www.anthropic.com/news/anthropic-amazon','o'],
  iv_msnv:['Anthropic公式発表(2025/11/18、NVIDIAが最大100億ドル・Microsoftが最大50億ドルを出資)','https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships','o'],
@@ -207,4 +209,17 @@ const INVSRC=[
  ['GIC','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
  ['Radical Ventures','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
  ['TPG','Crusoe',['iv_crsf'],'シリーズF(2026/9/17、初回クローズ・予定39億ドル)に参加(会社発表)。出資額は非公表','2026/12/06'],
+ /* 2026/12/07 データの穴を埋める(公式・開示を開いて確認) */
+ ['Alibaba','Moonshot AI',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
+ ['Alibaba','Moonshot',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
+ ['Alibaba','MiniMax',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
+ ['Alibaba','MiniMax Group',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
+ ['Alibaba Group','Moonshot AI',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
+ ['Alibaba Group','Moonshot',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
+ ['Alibaba Group','MiniMax',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
+ ['Alibaba Group','MiniMax Group',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
+ ['アリババ','Moonshot AI',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
+ ['アリババ','Moonshot',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
+ ['アリババ','MiniMax',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
+ ['アリババ','MiniMax Group',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
 ];
