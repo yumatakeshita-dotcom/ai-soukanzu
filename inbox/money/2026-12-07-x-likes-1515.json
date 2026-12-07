@@ -1,0 +1,50 @@
+{
+ "date": "2026-12-07",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Andreessen Horowitz(a16z、主導)、Khosla Ventures、DST Global、NVIDIAほか",
+   "to": "Embo",
+   "kind": "出資",
+   "amount": "1.1億ドル(シード)",
+   "date": "2026-11-23",
+   "region": "米国",
+   "note": "ロボットの頭脳になる「世界モデル」を作る会社。CEOのDanijar Hafnerは元Google DeepMindで、Dreamerの開発者。祐真さんのXのいいねから拾い、会社の発表の本文を開いて確認。",
+   "src": [
+    ["Introducing Embo(Embo公式、2026-11-23)", "https://embo.com/introducing-embo"],
+    ["Investing in Embo(a16z、2026-11-23)", "https://a16z.com/announcement/investing-in-embo"],
+    ["TANANY_VCさんのX(2026-11-30)", "https://x.com/TANANY_VC/status/2127201467950092513"]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Sakana AI",
+   "to": "Sakana Defense",
+   "kind": "新規設立",
+   "amount": "金額の発表なし",
+   "date": "2026-11-27",
+   "region": "日本",
+   "note": "防衛・インテリジェンス専門の子会社。代表取締役社長はSakana AI共同創業者の伊藤錬、取締役COOは佐藤元紀。祐真さんのXのいいねから拾い、会社の発表の本文を開いて確認。",
+   "src": [
+    ["防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立(Sakana AI公式、2026-11-30)", "https://sakana.ai/sakana-defense/"],
+    ["SOU_BTCさんのX(2026-11-27)", "https://x.com/SOU_BTC/status/2126306854909472931"]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "SpaceX",
+   "to": "Tesla",
+   "kind": "合併協議(未合意)",
+   "amount": "全株式交換を協議中と報道。条件は未定",
+   "date": "2026-12-03",
+   "region": "米国",
+   "note": "協議中・未確定。WSJが11/29に全株式交換の合併を協議中と報道。12/3の株主総会でTeslaのデンホルム会長が「進んでいるが合意していない。合意できる保証はない」と述べた。祐真さんのXのいいねから拾った。",
+   "src": [
+    ["Tesla Chair Denholm says company hasn't reached agreement with SpaceX(CNBC、2026-12-03)", "https://www.cnbc.com/2026/12/03/tesla-sa.html"],
+    ["SpaceX and Tesla Close In on Merger(WSJ、2026-11-29)", "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"],
+    ["SOU_BTCさんのX(2026-11-29)", "https://x.com/SOU_BTC/status/2127189672896180662"]
+   ],
+   "confidence": "報道"
+  }
+ ]
+}
