@@ -62,3 +62,5 @@
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)
+
+- 2026-12-07(PR #178とは別): ①Netflixの図のヘイスティングスを「元会長(2026年6月退任)」に直した。②SMICの図(DATA.smic、PWブロック内)を新設。2025年の年次報告書(HKEX 2026/4/8)で、株主(CICT約14.97%・ビッグファンド約9.25%)・経営陣・子会社(SMSC・SMNC)を確認。HuaweiとのAscend製造は会社の書類になく報道ベースのまま。③21位以降のうち Chevron・Costco・AbbVie の取締役を委任状(SEC)で足した(新しい人物30人、経歴つき)。Chevron・CostcoはBOARD2ブロックで他社との兼任の線も足した。AbbVieの取締役のうちAlpern氏は名前が一部しか読めず未追加。残り: 21位以降のその他(Coca-Cola・P&G・Cisco・Merckなど)。委任状の取り方は /tmp の手順(data.sec.gov の submissions で最新のDEF 14Aを探し、SEC_UAで取得)
