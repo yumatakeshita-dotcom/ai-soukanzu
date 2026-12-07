@@ -5,6 +5,7 @@
 使い方:
   python3 scripts/watchdog.py              # 今日(日本時間)と前日を確かめ、inbox/watchdog/日付.md に足す
   python3 scripts/watchdog.py --no-write   # 表示だけ
+  python3 scripts/watchdog.py --git-add    # 書いた3つ(記録の.md・site/data/watchstatus.js・site/agents/status.json)を git add まで行う。定期タスクはこれで動かし、git status で漏れが無いか見てから commit・push する
   python3 scripts/watchdog.py --now 2026-11-20T10:30   # 日本時間の時刻を決めて試す
   python3 scripts/watchdog.py --catchup    # (2026/11/23追加)PCの予定作業が止まった日に、クラウドで代わりに拾う
 
@@ -273,6 +274,7 @@ def main():
     ap.add_argument('--no-write', action='store_true')
     ap.add_argument('--status-from-md', help='記録の .md から site/data/watchstatus.js だけ作る(例 inbox/watchdog/2026-11-23.md)')
     ap.add_argument('--catchup', action='store_true', help='YouTube・ポッドキャストの今日の記録が無ければ、クラウドで代わりに動かす')
+    ap.add_argument('--git-add', action='store_true', help='書いたファイル(記録の .md・watchstatus.js・status.json)を git add する。見張りの定期タスクはこれを付けて動かす(2026/12/7追加: watchstatus.js を入れ忘れて表示が古くなったため)')
     ap.add_argument('--now', help='日本時間の時刻(例 2026-11-20T10:30)')
     a = ap.parse_args()
     now = datetime.datetime.fromisoformat(a.now).replace(tzinfo=JST) if a.now else datetime.datetime.now(JST)
@@ -300,11 +302,16 @@ def main():
         print('保存:', os.path.relpath(p, ROOT))
         open(os.path.join(ROOT, 'site', 'data', 'watchstatus.js'), 'w', encoding='utf-8').write(status_js(now, rows))
         print('保存: site/data/watchstatus.js')
+        saved = [os.path.relpath(p, ROOT), 'site/data/watchstatus.js']
         try:  # 調査エージェント一覧の「今朝動いたか」の色(2026/11/21追加)。失敗しても見張りは止めない
             import agents_status
             agents_status.write(now)
         except Exception as ex:
             print('係ごとの状態(status.json)を作れませんでした:', str(ex)[:100])
+        saved.append('site/agents/status.json')
+        print('コミットに入れるファイル(git add する):', ' '.join(saved))
+        if a.git_add:
+            subprocess.run(['git', 'add', '--'] + [f for f in saved if os.path.exists(os.path.join(ROOT, f))], cwd=ROOT)
     sys.exit(1 if any(r[0] == '問題' for r in rows) else 0)
 
 
