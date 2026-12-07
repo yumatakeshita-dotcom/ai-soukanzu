@@ -37280,7 +37280,10 @@ Object.assign(DS,{
  bd_jp:['各社の有価証券報告書「役員の状況」(2026年。kabutore.bizの転記を自動で読み取ったもの)','https://disclosure2.edinet-fsa.go.jp/','f'],
  bd_msft26:["Microsoft 2026年 委任状説明書(DEF 14A、2026/10/21提出)","https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a1.pdf","f"],
  bd_amzn:["Amazon 投資家向けサイト 取締役の紹介(ウェンデル・ウィークス)","https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=23163ac5-9ede-4917-ad81-8c152448be62","o"],
- bd_figma:["Figma 投資家向けサイト 取締役会(ビル・マクダーモット)","http://investor.figma.com/governance/board-of-directors/default.aspx","o"]
+ bd_figma:["Figma 投資家向けサイト 取締役会(ビル・マクダーモット)","http://investor.figma.com/governance/board-of-directors/default.aspx","o"],
+ bd_hilton:["Hilton 投資家向けサイト 取締役会(マリッサ・メイヤー。AT&T・Starbucksの取締役も記載)","https://ir.hilton.com/governance/board-of-directors","o"],
+ bd_sbux:["Starbucks 公式発表「Dambisa MoyoとMarissa Mayerを取締役に選任」(2025/6)","https://about.starbucks.com/press/2025/starbucks-elects-dambisa-moyo-and-marissa-mayer-to-its-board-of-directors/","o"],
+ bd_cvx:["Chevron 2026年 委任状説明書(2026/1/27にThomas W. Hortonを取締役に選任と記載)","https://www.chevron.com/-/media/shared-media/documents/chevron-proxy-statement-2026.pdf","f"]
 });
 const BOARDLINKS=[
  ["jp_1802","jp_1928","link","取締役が共通(黒田由貴子)",2026,"黒田由貴子さんは、大林組の取締役であり、積水ハウスの社外取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],
@@ -37375,7 +37378,45 @@ const BOARDLINKS=[
  ["msft","us_WFC","link","取締役が共通(チャールズ・シャーフ)",2026,"チャールズ・シャーフさん(Charles Scharf)は、Microsoft 取締役(2014年〜)、Wells Fargo 会長兼CEO(取締役会の議長)です。(2026/11/29、出典のページで確認)",["bd_msft26"]],
  ["us_AMZN","us_GLW","link","取締役が共通(ウェンデル・ウィークス)",2026,"ウェンデル・ウィークスさん(Wendell Weeks)は、Amazon 取締役(2016年〜)、Corning 会長兼CEO(取締役会の議長)です。(2026/11/29、出典のページで確認)",["bd_amzn"]],
  ["figma","us_NOW","link","取締役が共通(ビル・マクダーモット)",2026,"ビル・マクダーモットさん(Bill McDermott)は、Figma 取締役(2025年6月〜)、ServiceNow 会長兼CEO(取締役会の議長)です。(2026/11/29、出典のページで確認)",["bd_figma"]],
- ["msft","stripe","link","取締役が共通(ジョン・コリソン)",2026,"ジョン・コリソンさん(John Collison)は、Microsoft 取締役、Stripe 社長・共同創業者・取締役です。(2026/11/29、出典のページで確認)",["bd_msft26"]]
+ ["msft","stripe","link","取締役が共通(ジョン・コリソン)",2026,"ジョン・コリソンさん(John Collison)は、Microsoft 取締役、Stripe 社長・共同創業者・取締役です。(2026/11/29、出典のページで確認)",["bd_msft26"]],
+ ["meta","doordash","link","取締役が共通(トニー・シュー)",2026,"トニー・シューさん(Tony Xu)は、Meta 取締役(2022年〜)、DoorDash 会長(2020年〜)兼CEOです。(2026/12/7、Metaの招集通知(2026/4/16)に記載。DoorDash側の書類は未確認)",["meta_proxy_dir"]],
+ ["us_TSLA","us_SPCX","link","取締役が共通(アイラ・エーレンプレイス)",2026,"アイラ・エーレンプレイスさん(Ira Ehrenpreis)は、Tesla 取締役(2007年〜)、SpaceX 社外取締役(2026年2月〜)です。(2026/12/7、Teslaの委任状(2026/10/19)とSpaceXの目論見書(2026/6/12)の両方に記載)",["tsla_proxy","spcx_424b4"]],
+ ["us_JPM","us_BRK","link","取締役が共通(スティーブン・バーク)",2026,"スティーブン・バークさん(Stephen Burke)は、JPMorgan Chase 筆頭社外取締役(2004年〜)、Berkshire Hathaway 取締役(2009年〜)です。(2026/12/7、JPMorganの委任状(2026/4/6)とBerkshireの委任状(2026/3/13)の両方に記載)",["jpm_proxy","brk_proxy"]],
+ ["us_JPM","us_AAPL","link","取締役が共通(アレックス・ゴルスキー)",2026,"アレックス・ゴルスキーさん(Alex Gorsky)は、JPMorgan Chase 社外取締役(2022年〜)、Apple 社外取締役(2021年〜)です。(2026/12/7、JPMorganの委任状(2026/4/6)とAppleの委任状(2026/1/8)の両方に記載)",["jpm_proxy","aapl_proxy"]],
+ ["us_JPM","us_IBM","link","取締役が共通(アレックス・ゴルスキー)",2026,"アレックス・ゴルスキーさん(Alex Gorsky)は、JPMorgan Chase 社外取締役(2022年〜)、IBM 取締役(2014年〜)です。(2026/12/7、JPMorganの委任状(2026/4/6)に記載。IBM側の書類は未確認)",["jpm_proxy"]],
+ ["us_AAPL","us_IBM","link","取締役が共通(アレックス・ゴルスキー)",2026,"アレックス・ゴルスキーさん(Alex Gorsky)は、Apple 社外取締役(2021年〜)、IBM 取締役(2014年〜)です。(2026/12/7、Appleの委任状(2026/1/8)とJPMorganの委任状(2026/4/6)に記載。IBM側の書類は未確認)",["aapl_proxy","jpm_proxy"]],
+ ["us_JPM","us_JNJ","link","取締役が共通(マーク・ワインバーガー)",2026,"マーク・ワインバーガーさん(Mark Weinberger)は、JPMorgan Chase 社外取締役(2024年〜)、Johnson & Johnson 社外取締役(2019年〜)です。(2026/12/7、JPMorganの委任状(2026/4/6)とJ&Jの委任状(2026/3/11)の両方に記載)",["jpm_proxy","jnj_proxy"]],
+ ["us_JPM","us_GD","link","取締役が共通(フィービー・ノバコビッチ)",2026,"フィービー・ノバコビッチさん(Phebe Novakovic)は、JPMorgan Chase 社外取締役(2020年〜)、General Dynamics 会長兼CEO(2013年〜)です。(2026/12/7、JPMorganの委任状(2026/4/6)に記載。General Dynamics側の書類は未確認)",["jpm_proxy"]],
+ ["us_WMT","us_PEP","link","取締役が共通(セサル・コンデ)",2026,"セサル・コンデさん(Cesar Conde)は、Walmart 社外取締役(2019年〜)、PepsiCo 取締役(2016年〜)です。(2026/12/7、Walmartの委任状(2026/4/23)に記載。PepsiCo側の書類は未確認)",["wmt_proxy"]],
+ ["us_WMT","us_CVX","link","取締役が共通(トム・ホートン)",2026,"トム・ホートンさん(Thomas Horton)は、Walmart 社外取締役(2014年〜)、Chevron 取締役(2026年1月〜)です。(2026/12/7、Walmartの委任状(2026/4/23)とChevronの委任状(2026年。2026/1/27に取締役に選任と記載)の両方に記載)",["wmt_proxy","bd_cvx"]],
+ ["us_WMT","us_T","link","取締役が共通(マリッサ・メイヤー)",2026,"マリッサ・メイヤーさん(Marissa Mayer)は、Walmart 社外取締役(2012年〜)、AT&T 取締役(2024年〜)です。(2026/12/7、Walmartの委任状(2026/4/23)とHiltonの取締役紹介(AT&T 2024年〜と記載)に記載)",["wmt_proxy","bd_hilton"]],
+ ["us_WMT","us_HLT","link","取締役が共通(マリッサ・メイヤー)",2026,"マリッサ・メイヤーさん(Marissa Mayer)は、Walmart 社外取締役(2012年〜)、Hilton 取締役(2025年5月〜)です。(2026/12/7、Walmartの委任状(2026/4/23)とHiltonの公式の取締役紹介の両方に記載)",["wmt_proxy","bd_hilton"]],
+ ["us_WMT","us_SBUX","link","取締役が共通(マリッサ・メイヤー)",2026,"マリッサ・メイヤーさん(Marissa Mayer)は、Walmart 社外取締役(2012年〜)、Starbucks 取締役(2025年6月〜)です。(2026/12/7、Walmartの委任状(2026/4/23)とStarbucksの公式発表(2025/6)の両方に記載)",["wmt_proxy","bd_sbux"]],
+ ["us_WMT","us_SPOT","link","取締役が共通(シシル・メロートラ)",2026,"シシル・メロートラさん(Shishir Mehrotra)は、Walmart 社外取締役(2026年1月〜)、Spotify 取締役(2017年〜)です。(2026/12/7、Walmartの委任状(2026/4/23)に記載。Spotify側の書類は未確認)",["wmt_proxy"]],
+ ["us_WMT","us_SPGI","link","取締役が共通(ボブ・モリッツ)",2026,"ボブ・モリッツさん(Bob Moritz)は、Walmart 社外取締役(2024年〜)、S&P Global 取締役(2026年2月〜)です。(2026/12/7、Walmartの委任状(2026/4/23)に記載。S&P Global側の書類は未確認)",["wmt_proxy"]],
+ ["us_BRK","us_COST","link","取締役が共通(スーザン・デッカー)",2026,"スーザン・デッカーさん(Susan Decker)は、Berkshire Hathaway 取締役(2007年〜)、Costco 取締役です。(2026/12/7、Berkshireの委任状(2026/3/13)に記載。Costco側の書類は未確認)",["brk_proxy"]],
+ ["us_BRK","us_KO","link","取締役が共通(クリストファー・デイビス)",2026,"クリストファー・デイビスさん(Christopher Davis)は、Berkshire Hathaway 取締役(2021年〜)、Coca-Cola 取締役です。(2026/12/7、Berkshireの委任状(2026/3/13)に記載。Coca-Cola側の書類は未確認)",["brk_proxy"]],
+ ["us_BRK","vc_airbnb","link","取締役が共通(ケネス・チェノールト)",2026,"ケネス・チェノールトさん(Kenneth Chenault)は、Berkshire Hathaway 取締役(2020年〜)、Airbnb 取締役です。(2026/12/7、Berkshireの委任状(2026/3/13)に記載。Airbnb側の書類は未確認)",["brk_proxy"]],
+ ["us_TSLA","vc_airbnb","link","取締役が共通(ジョー・ゲビア)",2026,"ジョー・ゲビアさん(Joe Gebbia)は、Tesla 取締役(2022年〜)、Airbnb 共同創業者・取締役(2009年〜)です。(2026/12/7、Teslaの委任状(2026/10/19)に記載。Airbnb側の書類は未確認)",["tsla_proxy"]],
+ ["us_AMD","us_LRCX","link","取締役が共通(アビ・タルワルカー)",2026,"アビ・タルワルカーさん(Abhi Talwalkar)は、AMD 社外取締役(2017年〜)、Lam Research 会長(2019年〜)です。(2026/12/7、AMDの委任状(2026/3/27)に記載。Lam Research側の書類は未確認)",["amd_proxy"]],
+ ["us_AMD","jp_6758","link","取締役が共通(ノラ・デンゼル)",2026,"ノラ・デンゼルさん(Nora Denzel)は、AMD 筆頭社外取締役、ソニーグループ 取締役(2025年6月〜)です。(2026/12/7、AMDの委任状(2026/3/27)に記載。ソニー側の書類は未確認)",["amd_proxy"]],
+ ["us_AMD","us_GS","link","取締役が共通(KC・マクルーア)",2026,"KC・マクルーアさん(KC McClure)は、AMD 社外取締役(2026年1月〜)、Goldman Sachs 取締役です。(2026/12/7、AMDの委任状(2026/3/27)に記載。Goldman Sachs側の書類は未確認)",["amd_proxy"]],
+ ["us_MU","us_EOG","link","取締役が共通(リン・ダグル)",2026,"リン・ダグルさん(Lynn Dugle)は、Micron 筆頭社外取締役(2020年〜)、EOG Resources 取締役です。(2026/12/7、Micronの委任状(2026/11/24)に記載。EOG側の書類は未確認)",["mu_proxy"]],
+ ["us_MU","us_ADP","link","取締役が共通(ロバート・スワン)",2026,"ロバート・スワンさん(Robert Swan)は、Micron 社外取締役(2024年〜)、ADP 取締役です。(2026/12/7、Micronの委任状(2026/11/24)に記載。ADP側の書類は未確認)",["mu_proxy"]],
+ ["us_V","msft","link","取締役が共通(テリ・リスト)",2026,"テリ・リストさん(Teri List)は、Visa 社外取締役(2022年〜)、Microsoft 取締役(2014年〜)です。(2026/12/7、Visaの委任状(2025/12/8)とMicrosoftの委任状(2026/10/21)の両方に記載)",["v_proxy","msft_proxy"]],
+ ["us_V","us_DHR","link","取締役が共通(テリ・リスト)",2026,"テリ・リストさん(Teri List)は、Visa 社外取締役(2022年〜)、Danaher 取締役です。(2026/12/7、Visaの委任状(2025/12/8)に記載。Danaher側の書類は未確認)",["v_proxy"]],
+ ["us_V","us_CRM","link","取締役が共通(メイナード・ウェッブ)",2026,"メイナード・ウェッブさん(Maynard Webb)は、Visa 社外取締役(2014年〜)、Salesforce 取締役です。(2026/12/7、Visaの委任状(2025/12/8)に記載。Salesforce側の書類は未確認)",["v_proxy"]],
+ ["us_XOM","us_AXP","link","取締役が共通(マイケル・アンジェラキス)",2026,"マイケル・アンジェラキスさん(Michael Angelakis)は、ExxonMobil 社外取締役(2021年〜)、American Express 取締役です。(2026/12/7、Exxonの委任状(2026/4/8)に記載。American Express側の書類は未確認)",["xom_proxy"]],
+ ["us_XOM","us_BAM","link","取締役が共通(アンジェラ・ブラリー)",2026,"アンジェラ・ブラリーさん(Angela Braly)は、ExxonMobil 社外取締役(2016年〜)、Brookfield Asset Management 取締役(2025年3月〜)です。(2026/12/7、Exxonの委任状(2026/4/8)に記載。Brookfield側の書類は未確認)",["xom_proxy"]],
+ ["us_XOM","us_AMGN","link","取締役が共通(グレゴリー・ガーランド)",2026,"グレゴリー・ガーランドさん(Gregory Garland)は、ExxonMobil 社外取締役(2025年11月〜)、Amgen 取締役(2013年〜)です。(2026/12/7、Exxonの委任状(2026/4/8)に記載。Amgen側の書類は未確認)",["xom_proxy"]],
+ ["us_XOM","us_CSCO","link","取締役が共通(ジョン・D・ハリス2世)",2026,"ジョン・D・ハリス2世さん(John Harris II)は、ExxonMobil 社外取締役(2023年〜)、Cisco 取締役です。(2026/12/7、Exxonの委任状(2026/4/8)に記載。Cisco側の書類は未確認)",["xom_proxy"]],
+ ["us_XOM","us_AMAT","link","取締役が共通(アレクサンダー・カースナー)",2026,"アレクサンダー・カースナーさん(Alexander Karsner)は、ExxonMobil 社外取締役(2021年〜)、Applied Materials 取締役(2008年〜)です。(2026/12/7、Exxonの委任状(2026/4/8)に記載。Applied Materials側の書類は未確認)",["xom_proxy"]],
+ ["us_JNJ","us_CVX","link","取締役が共通(マリリン・ヒューソン)",2026,"マリリン・ヒューソンさん(Marillyn Hewson)は、Johnson & Johnson 筆頭社外取締役(2019年〜)、Chevron 取締役(2021年〜)です。(2026/12/7、J&Jの委任状(2026/3/11)に記載。Chevronの2026年5月の株主総会の結果(8-K、SEC)にも候補として載る(出典はChevronの2026年の委任状))",["jnj_proxy","bd_cvx"]],
+ ["us_LLY","us_MA","link","取締役が共通(ガブリエル・サルツバーガー)",2026,"ガブリエル・サルツバーガーさん(Gabrielle Sulzberger)は、Eli Lilly 社外取締役(2021年〜)、Mastercard 社外取締役(2018年〜)です。(2026/12/7、Lillyの委任状(2026/3/20)とMastercardの委任状(2026/4/27)の両方に記載)",["lly_proxy","ma_proxy"]],
+ ["us_LLY","us_PG","link","取締役が共通(ジョン・モエラー)",2026,"ジョン・モエラーさん(Jon Moeller)は、Eli Lilly 社外取締役(2024年〜)、Procter & Gamble 執行会長(2026年3月時点)です。(2026/12/7、Lillyの委任状(2026/3/20)に記載。P&G側の書類は未確認)",["lly_proxy"]],
+ ["us_SPCX","st_neuralink","link","取締役が共通(アントニオ・グラシアス)",2026,"アントニオ・グラシアスさん(Antonio Gracias)は、SpaceX 社外取締役(2010年〜)、Neuralink 取締役(2026年5月〜)です。(2026/12/7、SpaceXの目論見書(2026/6/12)に記載。Neuralink側の書類は未確認)",["spcx_424b4"]],
+ ["us_SPCX","st_boring","link","取締役が共通(アントニオ・グラシアス)",2026,"アントニオ・グラシアスさん(Antonio Gracias)は、SpaceX 社外取締役(2010年〜)、The Boring Company 取締役(2026年5月〜)です。(2026/12/7、SpaceXの目論見書(2026/6/12)に記載。The Boring Company側の書類は未確認)",["spcx_424b4"]],
+ ["us_GOOGL","us_CRM","link","取締役が共通(ロビン・ワシントン)",2026,"ロビン・ワシントンさん(Robin Washington)は、Alphabet 取締役、Salesforce 社長兼最高執行・財務責任者です。(2026/12/7、Alphabetの委任状(2026/4/24)に記載。Salesforce側の書類は未確認)",["goog_proxy"]]
 ];
 function applyBoard(c,d){
   const ids=new Set(d.N.map(n=>n.id));
@@ -37390,6 +37431,25 @@ function applyBoard(c,d){
   });
 }
 /*BOARD_END*/
+/*POWER_START*/
+// ===== 電力会社とAI企業の契約(2026/12/7追加)。出典のページを開いて確かめた線だけ =====
+Object.assign(DS,{
+ dg_etrmeta:['Entergy公式発表(2025/8/20)。ルイジアナ州公益事業委員会がMetaのデータセンター向けの発電所3か所・送電設備を承認','https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability','o'],
+ dg_etrggl:['Entergy公式発表(2026/10/19)。Google West Memphisキャンパスの第2段階','https://www.entergy.com/news/entergy-arkansas-announces-enhanced-partnership-at-google-west-memphis-campus-delivering-at-least-500m-in-new-savings-for-all-customers','o'],
+ dg_etramz:['Entergy公式ページ「データセンターとEntergy Mississippi」(AWSのMadison・Hinds・Warren郡のキャンパスに供給と記載。2026/12/7確認)','https://www.entergy.com/datacenters/mississippi','o'],
+ dg_sogoog:['Georgia Power公式発表(2026/9/21)。Googleとの原子力増強の契約','https://www.georgiapower.com/news-hub/press-releases/agreement-with-google-provides-$900-million-customer-benefits-advances-nuclear-energy.html','o'],
+ dg_dukace:['Duke Energy公式発表(2024/5/29)。Amazon・Google・Microsoft・Nucorと清浄エネルギー料金(ACE)の覚書','https://news.duke-energy.com/releases/responding-to-growing-demand-duke-energy-amazon-google-microsoft-and-nucor-execute-agreements-to-accelerate-clean-energy-options','o']
+});
+BIGLINKS.push(
+ ['meta','vc_entergy','deal','Hyperion向けの発電・送電(ルイジアナ)',2025,'2025年8月、ルイジアナ州公益事業委員会が、Entergy Louisianaの合意を承認。Metaのリッチランド郡のデータセンター向けに、天然ガスの複合発電所3か所(2か所は2028年末ごろ、1か所は2029年末までに稼働予定)と送電設備を建てます。あわせて最大1,500MWの太陽光の調達も認めました。Entergyは「Metaが必要な設備の費用の自分の分を払う」と説明しています(契約の細かい金額は非公開)。',['dg_etrmeta']],
+ ['us_GOOGL','vc_entergy','deal','West Memphis(アーカンソー)への電力供給',2025,'Entergy Arkansasが、GoogleのWest Memphisのデータセンターに電力を供給。2026年10月19日に第2段階を発表し、Googleが約6億ドルの設備(バッテリー、太陽光の電力購入契約、変電所と送電線)の費用を負担します。20年の契約で、運転開始は2028年の見込み(州の委員会の承認待ち)。',['dg_etrggl']],
+ ['us_AMZN','vc_entergy','deal','Mississippiのデータセンターに電力供給',2024,'Entergy Mississippiが、Amazon Web Servicesのデータセンター(Madison・Hinds・Warren郡のキャンパス)に電力を供給していると、Entergyが公式ページで説明しています。Entergyは、Amazonの施設の収入が一般の家庭の電気代の値上げ(月約5ドル)をなくしたとしています(2026年8月27日付の発表)。契約の細かい条件は非公開です。',['dg_etramz']],
+ ['us_GOOGL','us_SO','deal','原子力の増強(約96MW)',2026,'2026年9月21日、Southern Company傘下のGeorgia PowerとGoogleが、VogtleとHatchの原子力発電所の出力増強(約96MW)をGoogleが支える契約を発表。Googleが新しい料金プラン(NU-1)に加入し、顧客への利益は約9億ドルの見込みです(州の公益事業委員会の承認待ち)。',['dg_sogoog']],
+ ['us_AMZN','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']],
+ ['us_GOOGL','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']],
+ ['msft','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']]
+);
+/*POWER_END*/
 Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);d.N.forEach(n=>{
   if(JA[n.name])n.name=JA[n.name];
   const k=d.EN[n.id];if(!k)return;

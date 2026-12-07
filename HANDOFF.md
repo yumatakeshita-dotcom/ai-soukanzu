@@ -62,3 +62,5 @@
 ## 最終更新
 - 日時：2026-11-26
 - 更新した側：Claude(スレッド)
+
+- 2026-12-07: 取締役の兼任の線を米国に42組追加(scripts/board_links.js の MANUAL。委任状・公式ページで確認、片方の書類だけのものは線の説明に「未確認」と明記)。中国: Zhipuの上場目論見書(HKEX 2025/12/30)でTencent・Meituan・Antの出資に出典(site/data/investsrc.js、AlibabaとXiaomiは目論見書に見当たらず出典なし)。電力: Entergy×Meta/Google/Amazon、Southern(Georgia Power)×Google、Duke×Amazon/Google/Microsoft(index.html の POWER ブロック)。注意: Netflixのリード・ヘイスティングスは2026年6月で取締役を退任(Netflixの図の「会長(執行)」は古い)。investsrc.js を変えたので共有リンクにも公開が必要

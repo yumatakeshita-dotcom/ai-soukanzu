@@ -5,6 +5,7 @@
    どれも、出典のページを実際に開いて、その出資が書いてあることを確かめたものだけ。
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
+ dg_zpipo:['Zhipu(Knowledge Atlas Technology)香港上場の目論見書(HKEX、2025/12/30。株主・出資者の章)','https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf','f'],
  v_spxapollo:['SpaceX SEC 8-K(2026/10/26、Apollo運用の会社とGPU等の拘束力あるリース契約書。元金の総額約400億ドル・5〜5.25年。契約の締結は年内の見込み)','https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm','f'],
  iv_amz23:['Anthropic公式発表(2023/9/25、Amazonが最大40億ドルを出資)','https://www.anthropic.com/news/anthropic-amazon','o'],
  iv_msnv:['Anthropic公式発表(2025/11/18、NVIDIAが最大100億ドル・Microsoftが最大50億ドルを出資)','https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships','o'],
@@ -43,6 +44,23 @@ const INVSRC_DS={
  iv_xaic:['xAI公式発表(2024/12/23、シリーズC。NVIDIA・AMDが参加)','https://x.ai/news/series-c','o']
 };
 const INVSRC=[
+ /* 2026/12/07 中国勢: Zhipuの上場目論見書で確かめた出資者(AlibabaとXiaomiは目論見書に見当たらず、出典は足していない) */
+ ['Meituan','Zhipu AI (Z.ai)',['dg_zpipo'],'Meituan(子会社のTianjin Sankuai経由)が上場前に約4.27%を保有する出資者(目論見書。上場時の持ち分は約3.91%)','2026/12/07'],
+ ['Ant Group','Zhipu AI (Z.ai)',['dg_zpipo'],'Ant Group(関連会社経由)が上場前に約3.99%を保有する出資者(目論見書)','2026/12/07'],
+ ['Tencent','Zhipu AI (Z.ai)',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Tencent(テンセント)','Zhipu AI (Z.ai)',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Meituan','Zhipu AI(Z.ai)',['dg_zpipo'],'Meituan(子会社のTianjin Sankuai経由)が上場前に約4.27%を保有する出資者(目論見書。上場時の持ち分は約3.91%)','2026/12/07'],
+ ['Ant Group','Zhipu AI(Z.ai)',['dg_zpipo'],'Ant Group(関連会社経由)が上場前に約3.99%を保有する出資者(目論見書)','2026/12/07'],
+ ['Tencent','Zhipu AI(Z.ai)',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Tencent(テンセント)','Zhipu AI(Z.ai)',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Meituan','Zhipu AI',['dg_zpipo'],'Meituan(子会社のTianjin Sankuai経由)が上場前に約4.27%を保有する出資者(目論見書。上場時の持ち分は約3.91%)','2026/12/07'],
+ ['Ant Group','Zhipu AI',['dg_zpipo'],'Ant Group(関連会社経由)が上場前に約3.99%を保有する出資者(目論見書)','2026/12/07'],
+ ['Tencent','Zhipu AI',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Tencent(テンセント)','Zhipu AI',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Meituan','Zhipu',['dg_zpipo'],'Meituan(子会社のTianjin Sankuai経由)が上場前に約4.27%を保有する出資者(目論見書。上場時の持ち分は約3.91%)','2026/12/07'],
+ ['Ant Group','Zhipu',['dg_zpipo'],'Ant Group(関連会社経由)が上場前に約3.99%を保有する出資者(目論見書)','2026/12/07'],
+ ['Tencent','Zhipu',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
+ ['Tencent(テンセント)','Zhipu',['dg_zpipo'],'Tencent(関連会社のGuangxi Tencent Venture Capital)が2024年8月のシリーズB4で2億元を出資し、上場前に約1.73%を保有(目論見書)','2026/12/07'],
  ['Apollo Global Management','SpaceX',['v_spxapollo'],'約400億ドルは開示書類で確認(拘束力あるリース契約書。締結は年内の見込み)','2026/11/22'],
  ['Amazon','Anthropic',['iv_amz23'],'最大40億ドル(2023年9月)','2026/11/21'],
  ['Microsoft','Anthropic',['iv_msnv'],'最大50億ドル(2025年11月)','2026/11/21'],
