@@ -35995,8 +35995,8 @@ document.addEventListener('DOMContentLoaded',()=>{const e=document.getElementByI
 document.addEventListener('DOMContentLoaded',()=>{try{
   const e=document.getElementById('watchchk');if(!e||typeof WATCH_STATUS==='undefined')return;
   const S=WATCH_STATUS,t=new Date(S.t.replace(' ','T')+':00+09:00'),old=(Date.now()-t)>2*864e5;
-  const col=old?'var(--muted)':({g:'var(--active)',y:'var(--deal)',r:'var(--conflict)'}[S.level]||'var(--muted)');
-  const lab=old?'記録が古い':({g:'毎朝の作業は順調',y:'注意あり',r:'問題あり'}[S.level]||'');
+  const col=old?'var(--conflict)':({g:'var(--active)',y:'var(--deal)',r:'var(--conflict)'}[S.level]||'var(--muted)');
+  const lab=old?'更新が止まっています':({g:'毎朝の作業は順調',y:'注意あり',r:'問題あり'}[S.level]||'');
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   e.innerHTML=`<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${col};margin-right:6px;vertical-align:baseline" aria-hidden="true"></span><b style="color:${col}">見張り: ${lab}</b> <span style="color:var(--muted)">(問題${S.p}・注意${S.w}・順調${S.ok} / ${esc(S.t)}の確認)</span>`+(S.items&&S.items.length?`<details style="margin-top:3px"><summary style="cursor:pointer;color:var(--muted)">くわしく</summary><ul style="margin:4px 0 0;padding-left:18px">${S.items.map(i=>`<li><b style="color:${i[0]==='問題'?'var(--conflict)':'var(--deal)'}">${esc(i[0])}</b> ${esc(i[1])}: ${esc(i[2])}</li>`).join('')}</ul></details>`:'');
   e.hidden=false;

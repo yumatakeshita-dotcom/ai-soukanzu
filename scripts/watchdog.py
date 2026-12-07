@@ -269,6 +269,26 @@ def rows_from_md(path):
     return rows
 
 
+def check_status():
+    """site/data/watchstatus.js が、inbox/watchdog/ の一番新しい記録と合っているかを確かめる(npm run check が使う。2026/12/7追加)。合えば0、ずれていれば1"""
+    best = None
+    for f in glob.glob(os.path.join(ROOT, 'inbox', 'watchdog', '*.md')):
+        if not re.match(r'\d{4}-\d\d-\d\d(-\d+)?\.md$', os.path.basename(f)):
+            continue
+        m = re.search(r'(\d{4}-\d\d-\d\d) (\d\d:\d\d)', open(f, encoding='utf-8').readline())
+        if m and (best is None or m.expand(r'\1 \2') > best[0]):
+            best = (m.expand(r'\1 \2'), f)
+    if not best:
+        print('見張りの記録がまだありません'); return 0
+    cur = open(os.path.join(ROOT, 'site', 'data', 'watchstatus.js'), encoding='utf-8').read()
+    want = status_js(datetime.datetime.fromisoformat(best[0].replace(' ', 'T')), rows_from_md(best[1]))
+    if cur == want:
+        print('見張りの表示は最新の記録と合っています(' + best[0] + ')'); return 0
+    print('site/data/watchstatus.js が最新の記録(' + os.path.relpath(best[1], ROOT) + ')と合っていません')
+    print('→ python3 scripts/watchdog.py --status-from-md ' + os.path.relpath(best[1], ROOT) + ' で直せます')
+    return 1
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--no-write', action='store_true')
@@ -276,7 +296,10 @@ def main():
     ap.add_argument('--catchup', action='store_true', help='YouTube・ポッドキャストの今日の記録が無ければ、クラウドで代わりに動かす')
     ap.add_argument('--git-add', action='store_true', help='書いたファイル(記録の .md・watchstatus.js・status.json)を git add する。見張りの定期タスクはこれを付けて動かす(2026/12/7追加: watchstatus.js を入れ忘れて表示が古くなったため)')
     ap.add_argument('--now', help='日本時間の時刻(例 2026-11-20T10:30)')
+    ap.add_argument('--check-status', action='store_true', help='watchstatus.js が最新の記録と合っているか確かめる')
     a = ap.parse_args()
+    if a.check_status:
+        sys.exit(check_status())
     now = datetime.datetime.fromisoformat(a.now).replace(tzinfo=JST) if a.now else datetime.datetime.now(JST)
     if a.status_from_md:
         md_path = os.path.join(ROOT, a.status_from_md)
