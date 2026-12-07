@@ -20,7 +20,21 @@
       if(cs.length)out.push(cs)});
     return out}
   /* 表でない一覧(確かさの一覧・調査の新着・人材の流れなど): 1項目=1行。項目の中の要素ごとに列を分け、最初の外部リンクを最後の列に */
+  const T=(el,sel)=>{const e=el.querySelector(sel);return e?(e.innerText||e.textContent||'').replace(/\s+/g,' ').trim():''};
+  /* 列を分けたい一覧(2026/12/07): 幹部の年表(ol.xt)と人材の流れ(ol.frl)。見出し行つき */
+  const SPECIAL={
+    xt:{head:['日付','種類','確かさ','人','英語名','役職','内容','出典(名前)','出典(URL)'],
+      row:li=>{const as=[...li.querySelectorAll('.xt-s a[href^="http"]')];return[T(li,'.xt-d'),T(li,'.xt-t'),T(li,'i.cf'),T(li,'.xt-h b'),T(li,'.xt-h small'),T(li,'.xt-r'),T(li,'.xt-n'),as.map(a=>a.textContent.trim()).join(' / '),as.map(a=>a.href).join(' ')]}},
+    frl:{head:['順位','会社','純増','流入','流出','主な移籍先','主な出身元'],
+      row:li=>{const b=[...li.querySelectorAll('.bars>span')].map(x=>x.textContent.replace(/[^0-9]/g,''));
+        const tops=li.querySelector('.tops');let to='',fr='';
+        if(tops){const parts=tops.innerHTML.split(/<br\s*\/?>/i).map(h=>{const d=document.createElement('div');d.innerHTML=h;return d.textContent.replace(/\s+/g,' ').trim()});
+          parts.forEach(t=>{if(/^主な移籍先/.test(t))to=t.replace(/^主な移籍先:\s*/,'');else if(/^主な出身元/.test(t))fr=t.replace(/^主な出身元:\s*/,'')})}
+        return[T(li,'.rk'),T(li,'.nm'),T(li,'.nt'),b[0]||'',b[1]||'',to,fr]}}};
+  function special(ul){return ['xt','frl'].find(k=>ul.classList&&ul.classList.contains(k))}
   function listRows(ul){
+    const sp=special(ul);
+    if(sp){const out=[SPECIAL[sp].head];[...ul.children].filter(li=>li.tagName==='LI'&&li.getClientRects().length).forEach(li=>{const r=SPECIAL[sp].row(li);if(r.some(x=>x))out.push(r)});return out}
     const out=[];
     [...ul.children].filter(li=>li.tagName==='LI').forEach(li=>{
       if(li.getClientRects().length===0)return;
@@ -31,7 +45,7 @@
       if(cs.length)out.push(cs)});
     return out}
   function toCsv(tb){
-    const R=rowsOf(tb);const n=Math.max(1,...R.map(r=>r.length));
+    const R=rowsOf(tb);
     R.push([]);R.push(['題名: '+title(),'保存日: '+today(),'AI企業の相関図']);
     return '﻿'+R.map(r=>r.map(cell).join(',')).join('\r\n')}
   function msg(bar,m){const s=bar.querySelector('.ux-xmsg');if(s){s.textContent=m;setTimeout(()=>{s.textContent=''},2500)}}
