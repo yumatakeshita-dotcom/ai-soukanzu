@@ -37250,6 +37250,38 @@ const BIGLINKS=[
 ];
 // 他の図で同じ会社が別の名前で出てくるとき用(重なる点を作らないため)
 const BIG_ALT={us_GOOGL:['Google','グーグル'],us_AAPL:['アップル'],nvidia:['NVIDIA','エヌビディア'],us_INTC:['インテル','Intel Corporation'],tsmc:['台湾積体電路製造','Taiwan Semiconductor'],jp_6758:['ソニー','Sony','Sony Group'],jp_7267:['ホンダ','Honda'],jp_7203:['トヨタ','Toyota'],jp_6701:['NEC'],jp_9432:['NTT'],jp_285A:['キオクシア','Kioxia'],us_SNDK:['SanDisk'],us_MU:['Micron'],msft:['マイクロソフト'],us_ORCL:['オラクル'],us_CRM:['セールスフォース'],us_TSLA:['テスラ']};
+// ===== データの穴を埋める(2026/12/7追加)。出典のページを開いて確かめた線だけ =====
+Object.assign(DS,{
+ dg_ts26:['TSMC公式発表(2026/11/17。TSMCサプライチェーン・フォーラムの優秀サプライヤー賞の受賞者一覧)','https://pr.tsmc.com/english/news/3355','o'],
+ dg_ts25:['TSMC公式発表(2025/11/26。TSMCサプライチェーン・フォーラムの優秀サプライヤー賞の受賞者一覧)','https://pr.tsmc.com/english/news/3274','o'],
+ dg_ts24:['TSMC公式発表(2024/12/2。TSMCサプライチェーン・フォーラムの優秀サプライヤー賞の受賞者一覧)','https://pr.tsmc.com/english/news/3192','o'],
+ dg_cegmeta:['Constellation公式発表(2025/6/3)。Clinton原発の20年PPA','https://www.constellationenergy.com/news/2025/constellation-meta-sign-20-year-deal-for-clean-reliable-nuclear-energy-in-illinois.html','o'],
+ dg_cegggl:['Google公式ブログ(2026/10/6)。Constellationと890MWの原子力PPA','https://blog.google/company-news/why-were-backing-americas-existing-nuclear-plants','o'],
+ dg_cegamz:['Constellation公式発表(2026/9/30)。Calvert Cliffsの20年PPA','https://www.constellationenergy.com/news/2026/09/constellation-and-amazon-announce-20-year-power-purchase-agreement-at-calvert-cliffs.html','o'],
+ dg_neeggl:['NextEra Energy公式発表(2025/10/27)。Duane Arnoldの25年PPA','https://newsroom.nexteraenergy.com/NextEra-Energy-and-Google-Announce-New-Collaboration-to-Accelerate-Nuclear-Energy-Deployment-in-the-U-S','o'],
+ dg_metavst:['Meta公式発表(2026/1/9)。Vistra・TerraPower・Oklo','https://about.fb.com/news/2026/01/meta-nuclear-energy-projects','o'],
+ dg_vstmeta:['Vistra公式(2026/5/14)。Metaと2,600MW超の20年PPA','https://vistracorp.com/vistra-and-meta-a-smart-scalable-nuclear-partnership/','o'],
+ dg_avgogoog:['Broadcom 8-K(SEC、2026/4/6)。Googleと長期契約(TPU・ネットワーク部品、2031年まで)','https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm','f'],
+ dg_dellnv:['Dell Technologies公式発表(2025/11/17)。Dell AI Factory with NVIDIA','https://www.dell.com/en-us/dt/corporate/newsroom/announcements/detailpage.press-releases~usa~2025~11~dell-technologies-and-nvidia-advance-enterprise-ai-innovation.htm','o']
+});
+BIGLINKS.push(
+ ['us_AMAT','tsmc','deal','優秀サプライヤー賞(2021〜2026)',2021,'2021年から2026年まで毎年、TSMCの優秀サプライヤー賞を受賞(2026年は「技術開発・生産支援」と「グローバル化支援」)。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25','dg_ts24']],
+ ['us_LRCX','tsmc','deal','優秀サプライヤー賞(2021〜2026)',2021,'2021年から2026年まで毎年、TSMCの優秀サプライヤー賞を受賞(2026年は「技術開発・生産支援」と「グローバル化支援」)。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25','dg_ts24']],
+ ['us_KLAC','tsmc','deal','優秀サプライヤー賞(2022〜2026)',2022,'2022年から2026年まで毎年、TSMCの優秀サプライヤー賞を受賞(2026年は「技術開発・生産支援」と「グリーン製造」)。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25','dg_ts24']],
+ ['jp_6857','tsmc','deal','優秀サプライヤー賞(2025・2026)',2025,'半導体の検査装置を作るアドバンテストが、2025年と2026年の2年続けてTSMCの優秀サプライヤー賞(生産支援)を受賞。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25']],
+ ['jp_6146','tsmc','deal','優秀サプライヤー賞(2023〜2026)',2023,'ウエハーを削る・切る装置のディスコが、2023〜2026年の各年にTSMCの優秀サプライヤー賞(生産支援)を受賞(2024年は先端パッケージ分野)。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25','dg_ts24']],
+ ['jp_6920','tsmc','deal','優秀サプライヤー賞(2023・2026)',2023,'EUV露光用マスクの検査装置のレーザーテックが、2023年(EUVマスク検査での協力)と2026年(生産支援)にTSMCの優秀サプライヤー賞を受賞。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26']],
+ ['jp_6361','tsmc','deal','優秀サプライヤー賞(2025・2026)',2025,'荏原製作所(研磨装置など)が、2025年と2026年の2年続けてTSMCの優秀サプライヤー賞(生産支援)を受賞。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25']],
+ ['jp_4004','tsmc','deal','優秀サプライヤー賞(2025・2026)',2025,'レゾナック(半導体材料)が、2025年と2026年の2年続けてTSMCの優秀サプライヤー賞を受賞。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts26','dg_ts25']],
+ ['jp_4063','tsmc','deal','優秀サプライヤー賞(2023・2024)',2023,'信越化学工業が、2023年(リソグラフィ材料)と2024年(生産支援)にTSMCの優秀サプライヤー賞を受賞(2026年は子会社の信越半導体が受賞)。TSMCは毎年、サプライヤーを表彰しています。受賞者の一覧に載った会社です(契約の金額・内容は公表されていません)。',['dg_ts24']],
+ ['meta','us_CEG','deal','Clinton原発 1,121MW(20年)',2025,'2025年6月、MetaがConstellationのClinton原発(米イリノイ州)の電力を20年間買う契約を結びました。1,121MW、2027年6月から。発電所の延命と30MWの増強も支えます。',['dg_cegmeta']],
+ ['meta','vc_vistra','deal','原子力 2,600MW超(20年)',2026,'2026年1月、MetaがVistraの原子力発電所3か所(Perry・Davis-Besse・Beaver Valley)から、20年間で2,176MW、増強分433MW、あわせて2,600MW超を買うと発表。',['dg_metavst','dg_vstmeta']],
+ ['us_GOOGL','us_CEG','deal','原子力 890MW追加',2026,'2026年10月、GoogleがConstellationと、原子力発電所6か所の増強で生まれる890MWの電力を買う契約(PPA)を発表。ConstellationはGoogleのGemini Enterpriseも使います。',['dg_cegggl']],
+ ['us_GOOGL','us_NEE','deal','Duane Arnold原発の再稼働(25年)',2025,'2025年10月、GoogleがNextEra Energyと、米アイオワ州のDuane Arnold原発(615MW、2020年に停止)の再稼働を支える25年の電力契約を結びました。2029年第1四半期の運転再開を目指しています(規制当局の承認待ち)。',['dg_neeggl']],
+ ['us_AMZN','us_CEG','deal','Calvert Cliffs原発 690MW(20年)',2026,'2026年9月、AmazonがConstellationのCalvert Cliffs原発(米メリーランド州)から、20年間で690MW(約190MWの増強分を含む)を買う契約を結びました。',['dg_cegamz']],
+ ['us_GOOGL','us_AVGO','deal','TPUの共同開発・供給(〜2031)',2026,'2026年4月のBroadcomの米SEC提出書類(8-K)で、Googleの次世代TPU(AI専用チップ)をBroadcomが開発・供給する長期契約と、AIラック用のネットワーク部品を2031年まで供給する契約を結んだと開示されました。',['dg_avgogoog']],
+ ['us_DELL','nvidia','deal','Dell AI Factory with NVIDIA',2024,'DellがNvidiaのGPUを使ったAI向けのサーバーと関連サービスを組み合わせた「Dell AI Factory with NVIDIA」を共同で提供しています。Dellの発表では顧客は6,500社超(2026年10月時点)。',['dg_dellnv']]
+);
 function applyBig(c,d){
   const ids=new Set(d.N.map(n=>n.id));
   const has=(a,b)=>d.E.some(e=>(e.a===a&&e.b===b)||(e.a===b&&e.b===a));
