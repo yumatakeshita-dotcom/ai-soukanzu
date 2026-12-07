@@ -64,3 +64,9 @@
 - 更新した側：Claude(スレッド)
 
 - 2026-12-07(PR #178とは別): ①Netflixの図のヘイスティングスを「元会長(2026年6月退任)」に直した。②SMICの図(DATA.smic、PWブロック内)を新設。2025年の年次報告書(HKEX 2026/4/8)で、株主(CICT約14.97%・ビッグファンド約9.25%)・経営陣・子会社(SMSC・SMNC)を確認。HuaweiとのAscend製造は会社の書類になく報道ベースのまま。③21位以降のうち Chevron・Costco・AbbVie の取締役を委任状(SEC)で足した(新しい人物30人、経歴つき)。Chevron・CostcoはBOARD2ブロックで他社との兼任の線も足した。AbbVieの取締役のうちAlpern氏は名前が一部しか読めず未追加。残り: 21位以降のその他(Coca-Cola・P&G・Cisco・Merckなど)。委任状の取り方は /tmp の手順(data.sec.gov の submissions で最新のDEF 14Aを探し、SEC_UAで取得)
+
+## 2026/12/7 追加(PR #179 続き)
+- SMIC: 子会社7社(上海・北京・天津・深圳・SMBC・SMOC・SMTC)とNSI出資14.832%、SMNC買収は2026/2/12の臨時株主総会で承認・2/25に上交所が受理(年次報告書で確認)。
+- Coca-Cola 10人・Cisco 9人の取締役を委任状(DEF 14A)で追加。兼任の線: Cisco–BlackRock/Snowflake/Synopsys、Coca-Cola–Disney/Netflix(BOARD2ブロック)。
+- Chevronの兼任6本は相手側の委任状でも確認済みに更新(Apple・Microsoftは未確認のまま)。
+- 未着手: 21位以降のほかの約120社(委任状のテキストは /tmp にしか無い。書式が会社ごとに違い、日本語名・略歴を1人ずつ書く必要がある)。PR #178側の兼任線の両側確認も未。外国の会社(TD, RY, UBS等)はDEF 14Aなし。
