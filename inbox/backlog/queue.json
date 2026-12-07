@@ -795,10 +795,10 @@
    ],
    "desc": "(01:04) - Bending Spoons Buys Airtable (17:14) - Snap Earnings (27:02) - Apple Escalates OpenAI Lawsuit (31:08) - Ads in BMW (40:34) - 𝕏 Timeline Reactions (44:25) - Grace Lee, co-founder and CEO of Intelligence, discusses how Design Arena uses human preferences to improve AI-generated designs, games, and websites. She outlines the company’s vision for an intelligence marketplace and creative supe",
    "id": "0e8af9d02b",
-   "note": "",
+   "note": "Bending SpoonsのAirtable買収はすでにinbox/money/2026-11-23-backlog.jsonにある",
    "published": "2026-08-04",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Bending Spoons Buys Airtable, Snap Rips, Ads in BMW | Grace Li, Samir Kaji, John Quinn, Nikhil Reddy, Art Levy & Russell Kaplan, Brendan Carr",
    "url": "https://share.transistor.fm/s/b35b3f03",
    "words": [
@@ -1665,10 +1665,10 @@
    ],
    "desc": "Roman Ugarte helped incubate and build Grok Bot, the popular new knowledge-work agent from SpaceXAI. A small, isolated team took it from first line of code to a working internal product in four weeks, and to a hugely successful public launch just three weeks later. Before Grok Bot, Roman led Growth at Cursor, where he helped scale the company from 15 people to over 1,000 before its acquisition by ",
    "id": "1f928ee0f4",
-   "note": "",
+   "note": "SpaceXによるCursor買収はすでにinbox/moneyにある",
    "published": "2026-09-08",
    "source": "Lenny's Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "How we built Grok Bot in a month | Roman Ugarte (SpaceXAI)",
    "url": "https://www.lennysnewsletter.com/p/how-we-built-grok-bot-in-a-month",
    "words": [
@@ -2458,10 +2458,10 @@
    ],
    "desc": "World Labs co-founders Fei-Fei Li, Justin Johnson, and Ben Mildenhall join a16z General Partner Martin Casado to discuss Atlas, their latest world model, and what it reveals about the pursuit of spatial intelligence. At the center of Atlas is what the team calls “new view prediction”: given images or views of a scene, the model predicts what that environment should look like from a different posit",
    "id": "2ee77cb588",
-   "note": "",
+   "note": "動きではない(モデル紹介の対談)",
    "published": "2026-09-04",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Fei Fei Li: The Race to Build World Models For AI",
    "url": "https://a16z.simplecast.com/episodes/fei-fei-li-the-race-to-build-world-models-for-ai-tvIN7XfT",
    "words": [
@@ -3758,10 +3758,10 @@
    ],
    "desc": "Julien Bek is a Partner at Sequoia Capital, one of the most renowned venture firms in the world. At Sequoia, he has partnered with companies including Rillet, Tacto, and Auctor. Before joining Sequoia, Julien spent five years at Accel, where he worked with companies including Miro, Melio, and BeReal. He is also an angel investor in Revolut and Attio. AGENDA: 06:35 – What did Julien only discover a",
    "id": "45a7eb5575",
-   "note": "",
+   "note": "ゲスト紹介が中心で具体的な動きの記載なし",
    "published": "2026-08-24",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Inside Sequoia's Investment Committee: Lessons from Don Valentine, Doug Leone and Alfred Lin | How the SpaceX and Citadel Deals Went Down | What Sequoia Specifically Looks for in Founders with Julien Bek",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-inside-sequoias-investment-committee-lessons-from-don-valentine-doug-leone-and-alfred-lin-how-the-spacex-and-citadel-deals-went-down-what-sequoia-specifically-looks-for-in-founders-with-julien-bek",
    "words": [
@@ -4067,6 +4067,24 @@
    "url": "https://rebuild.fm/429/",
    "words": [
     "acquired"
+   ]
+  },
+  "4b97e979bf": {
+   "companies": [
+    "ソニー"
+   ],
+   "desc": "【Sponsored by 商工組合中央金庫】 ビジネスのリアルな現場を取材し、そのヒントを探るドキュメンタリー番組「&DOCUMENTARY」。 今回は、2024年に発足した商工中金のスタートアップ営業部に1日密着。エクイティによる調達が主流のスタートアップに、なぜ融資（デット）で挑むのか。急拡大するベンチャーデットの最前線と、起業家と同じ船に乗る金融のプロたちの仕事に迫ります。 ▼「商工中金」の詳細はこちら https://bit.ly/4tuFppT ▼目次 00:00 ダイジェスト 01:11 オープニング 02:06 スタートアップ営業部とは？ 04:20 融資先のスタートアップへ 16:04 融資先を決める検討会 21:45 スタートアップ営業部が目指す未来 ▼出演者情報 髙橋幸一｜商工組合中央金庫 スタートアップ営業部 部長 メガバンクにて大企業営業や企業再生、投資銀行業務等",
+   "id": "4b97e979bf",
+   "newnames": [],
+   "note": "",
+   "published": "2026-12-03",
+   "source": "PIVOT",
+   "status": "todo",
+   "title": "【密着取材】堅いイメージを覆す、商工中金のスタートアップ営業部／VTuberアプリから金属リサイクルまで／リスクの塊に挑む／ベンチャーデットの最前線",
+   "url": "https://www.youtube.com/watch?v=AkkYZD_EcNQ",
+   "words": [
+    "入社",
+    "調達"
    ]
   },
   "4c16285ee2": {
@@ -4754,10 +4772,10 @@
    ],
    "desc": "Had a lot of fun chatting again with my twin brother Dylan Patel. We went through lab economics over the next few years - the shift from inference to training as RSI draws near; and how Anthropic and OpenAI are on track to control most of the world’s usable FLOPs within the next few years (because they can monetize compute better and thus outbid everyone). And then we discuss whether the >$10T of ",
    "id": "56ff059d97",
-   "note": "",
+   "note": "動きではない(計算資源の見通し対談)",
    "published": "2026-08-25",
    "source": "Dwarkesh Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Dylan Patel – Anthropic & OpenAI will have most of the world’s compute by 2028",
    "url": "https://www.dwarkesh.com/p/dylan-patel-3",
    "words": [
@@ -5186,10 +5204,10 @@
    ],
    "desc": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about some pure Decoder bait: the seemingly-endless org chart changes at OpenAI, and how all of them seem to consolidate power under cofounder Greg Brockman, the company’s president. While Sam Altman is the CEO and still OpenAI’s most public face, Brockman has amassed enormous power and influence within the top ranks of the comp",
    "id": "5efbbbf1f0",
-   "note": "",
+   "note": "人名・日付が説明文になく具体的な移籍を特定できない",
    "published": "2026-08-27",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "OpenAI's executive exodus has one big winner",
    "url": "",
    "words": [
@@ -6655,6 +6673,27 @@
     "join"
    ]
   },
+  "7ae673e6d0": {
+   "companies": [
+    "OpenAI",
+    "Stripe",
+    "a16z"
+   ],
+   "desc": "Jason Lemkin is one of the leading SaaS investors of the last decade with a portfolio including the likes of Algolia, Talkdesk, Owner, RevenueCat, Saleloft and more. Rory O’Driscoll is a General Partner @ Scale where he has led investments in category leaders such as Bill.com (BILL), Box (BOX), DocuSign (DOCU), and WalkMe (WKME), among others. ----------------------------------------------- Timest",
+   "id": "7ae673e6d0",
+   "newnames": [
+    "Spends"
+   ],
+   "note": "議題の見出しだけで確定した動きがない",
+   "published": "2026-12-03",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20BN New Fund",
+   "url": "https://www.youtube.com/watch?v=fhVLtBTbe9A",
+   "words": [
+    "valuation"
+   ]
+  },
   "7b02b50213": {
    "companies": [
     "Sequoia",
@@ -6744,6 +6783,23 @@
    "url": "https://allinchamathjason.libsyn.com/irans-breaking-point-trumps-greenland-acquisition-solving-energy-costs-billionaire-tax-backlash",
    "words": [
     "acquisition"
+   ]
+  },
+  "7dcea99d03": {
+   "companies": [
+    "エヌビディア"
+   ],
+   "desc": "半導体大手エヌビディアのフアンCEOは、3日の上院公聴会に先立って書面証言を提出し、中国に半導体を流出させた疑惑について改めて否定しました。フアン氏は書面証言で中国に半導体を流出させた疑惑があるシンガポールを拠点とするメガスピード社に対し、規制対象の半導体を販売したことはないと主張しました。公聴会は日本時間4日未明に開かれ、フアン氏が疑惑に関して初めて公開で議会証言します。一方、議会下院の委員会は2日、エヌビディアのティム・テター上級副社長を非公開で聴取しました。聴取の中でテター氏は、フアンCEOの不倫相手で中国のスパイ疑惑がある女性がエヌビディアで働きたいとフアン氏に依頼していたと証言しました。 #フアンCEO #上院公聴会 仕事や投資に役立つ経済メディア『テレ東BIZ』。 WBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実 ▼▼「テレ東BIZ」はこちら▼▼ https",
+   "id": "7dcea99d03",
+   "newnames": [],
+   "note": "",
+   "published": "2026-12-03",
+   "source": "テレ東BIZ",
+   "status": "todo",
+   "title": "フアンCEO公聴会前に書面公開 副社長「女性スパイがエヌビディア入社を希望」",
+   "url": "https://www.youtube.com/watch?v=TJxghAlQeVw",
+   "words": [
+    "入社"
    ]
   },
   "7e7daaf7aa": {
@@ -8885,6 +8941,29 @@
     "raises"
    ]
   },
+  "a2e0cc109b": {
+   "companies": [
+    "Altman",
+    "Anthropic",
+    "OpenAI",
+    "Stripe",
+    "a16z"
+   ],
+   "desc": "AGENDA: 04:40 Leopold's $1 Trillion AI Revenue Prediction: Brilliant or Delusional? 18:00 OpenAI's $20 Billion Fundraise Hits the Anthropic Wall 22:00 Could Sam Altman Step Down After an OpenAI IPO? 25:45 Investment Committee: ElevenLabs at $33 Billion or Stripe at $200 Billion? 34:00 Bigger Winners, Smaller Stakes: VC's Ownership Rules Are Breaking 38:30 Andreessen Targets $20 Billion as Mega Fun",
+   "id": "a2e0cc109b",
+   "newnames": [
+    "Spends"
+   ],
+   "note": "議題の見出しだけで具体的な出資・移籍の確定がない(a16zの新ファンド目標・OpenAI調達の見込み)",
+   "published": "2026-12-03",
+   "source": "20VC",
+   "status": "checked",
+   "title": "20VC: Leopold's $1 Trillion AI Revenue Prediction | OpenAI Spends $45BN in a Year & Fundraise Hits a Wall | a16z Targets $20 Billion New Fund | Why YC is the Rolex of Startups",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-leopolds-1-trillion-ai-revenue-prediction-openai-spends-45bn-in-a-year-fundraise-hits-a-wall-a16z-targets-20-billion-new-fund-why-yc-is-the-rolex-of-startups",
+   "words": [
+    "step down"
+   ]
+  },
   "a3243261b6": {
    "companies": [
     "Anthropic"
@@ -8925,10 +9004,10 @@
    ],
    "desc": "Where does innovation in Southeast Asia actually start? Not in a lab. In this compilation from the BRAVE archive: a lock that took eleven hours to install, a Peter Thiel put-down at Harvard, and customers using a real estate website to sell food. Anthony Chow built Igloo's first smart lock from parts bought in China, watched the first shipments fail, then invented an offline PIN lock (Google Authe",
    "id": "a3a92c9d4c",
-   "note": "",
+   "note": "動きではない(東南アジア創業者の紹介)",
    "published": "2026-08-23",
    "source": "BRAVE Southeast Asia Tech",
-   "status": "todo",
+   "status": "checked",
    "title": "The Innovation Playbook of 3 Southeast Asian Founders - E724",
    "url": "https://pod.co/bravedynamics/the-innovation-playbook-of-3-southeast-asian-founders-e724",
    "words": [
@@ -9917,10 +9996,10 @@
    ],
    "desc": "🎧️Podcast ウィジェットのご紹介🎧️ 番組のウィジェットができました。ホーム画面から最新の話題をチェックできます。 https://npx.me/s/FvHTvjIm 注目ニュースのコメント欄とNewsPicksの最新オリジナルコンテンツなどを紹介するAI音声番組。 ◇ニュースキャッチアップ◇ エヌビディア、パープレキシティへ出資協議 https://npx.me/s/F35Ubliy ◇オリジナルコンテンツ◇ マルボロの株に買い殺到、「新型たばこ」の衝撃 https://npx.me/s/ekjYxmKP 【孫正義の一手】PayPayが賭ける「波乱の取引所」 https://npx.me/s/neP6nZ8t 【大問題】巨大テック企業が頭を悩ませる「AIのゴミ」って何だ https://npx.me/s/Ni41roTx ウォール街の招待制キャンプ AIに戦々恐々 https:/",
    "id": "b53b431c42",
-   "note": "",
+   "note": "エヌビディアのパープレキシティ出資協議は報道(The Information)の協議段階のみ。成立・金額の確認ができない",
    "published": "2026-08-24",
    "source": "NewsPicks Daily Briefing",
-   "status": "todo",
+   "status": "unverified",
    "title": "【8月25日】PayPayが賭ける「波乱の取引所」 ほか",
    "url": "https://podcasters.spotify.com/pod/show/takahiro-nomura/episodes/825PayPay-e3nrg4j",
    "words": [
@@ -12307,6 +12386,23 @@
     "funding",
     "joins",
     "series a"
+   ]
+  },
+  "e2d6795721": {
+   "companies": [
+    "amazon"
+   ],
+   "desc": "番組のフル視聴（95分）はこちらから https://npx.me/s/rTEAfom4 10日間無料トライアル実施中 https://s.npx.me/ySXyEJt8 【DJ落合陽一と年越しカウントダウンLIVE 2027開催決定！】 ▼お申し込み・詳細はこちら https://forms.gle/LRfSp2MGTFgY9viQ6 落合陽一新刊『すべてが変わる時代の「考える」技術 新・知的生産』 （2026年12月14日発売） https://www.amazon.co.jp/dp/491006351X _____ 史上最多となる幕内優勝45回に通算1187勝…数々の前人未到の記録を打ち立てた力士、第69代横綱の白鵬翔氏。2025年に日本相撲協会を退職し、新たな挑戦として掲げたのが、相撲とその文化の世界的な普及・発展を目指す「世界相撲グランドスラム構想」だ。今年は80以上の国・地域が",
+   "id": "e2d6795721",
+   "newnames": [],
+   "note": "",
+   "published": "2026-12-03",
+   "source": "NewsPicks",
+   "status": "todo",
+   "title": "【落合陽一に生はっけよい】“歴代最強”横綱・白鵬翔が今語る相撲界の裏側「目も合わせられなかった…」横綱・朝青龍との取組を振り返る…一番酒が強いのはYOSHIKI？日本相撲界の現状と課題、五輪の夢とは？",
+   "url": "https://www.youtube.com/watch?v=gqCsu57L2Q0",
+   "words": [
+    "就任"
    ]
   },
   "e30a1b8f35": {
