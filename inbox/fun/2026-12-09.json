@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-09",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "name",
+   "p": "Oracle",
+   "en": "Oracle",
+   "t": "社名は、CIAの1977年の案件のコードネーム「Oracle」から",
+   "note": "同社の最初のお客はCIAで、その案件のコードネームを使う許可を得て、製品・社名にした(Wikipediaの記載)。",
+   "y": "1977",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/09",
+   "src": [
+    [
+     "Wikipedia: Oracle Corporation",
+     "https://en.wikipedia.org/wiki/Oracle_Corporation"
+    ]
+   ]
+  },
+  {
+   "cat": "name",
+   "p": "Cisco",
+   "en": "Cisco",
+   "t": "社名は「San Francisco」の後半から。初期は小文字の「cisco」にこだわった",
+   "note": "ロゴは金門橋(ゴールデンゲートブリッジ)の2本の塔を図案化したもの(Wikipediaの記載)。",
+   "y": "1987",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/09",
+   "src": [
+    [
+     "Wikipedia: Cisco",
+     "https://en.wikipedia.org/wiki/Cisco"
+    ]
+   ]
+  },
+  {
+   "cat": "name",
+   "p": "Adobe",
+   "en": "Adobe",
+   "t": "社名は、共同創業者ジョン・ワーノックの家の裏を流れた小川「アドビ・クリーク」から",
+   "note": "カリフォルニア州ロスアルトスの小川。会社はワーノックのガレージで始まった(Wikipediaの記載)。",
+   "y": "1982",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/09",
+   "src": [
+    [
+     "Wikipedia: Adobe Inc.",
+     "https://en.wikipedia.org/wiki/Adobe_Inc."
+    ]
+   ]
+  }
+ ],
+ "notes": "水曜=name。Geminiは枠切れ(やり直し列に追加済み)。WebSearchは使わず、Wikipediaを直接開いて確認。Cerebras・Perplexityは該当記述が見つからず外した。"
+}
