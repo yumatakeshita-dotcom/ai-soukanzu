@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-07",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Samsung",
+   "to": "Harman International Industries",
+   "kind": "買収",
+   "amount": "$8 billion（全額現金、1株$112）",
+   "date": "2016-11",
+   "note": "買収(2016年)。VentureBeat本文確認済み（2016年11月発表）。コネクテッドカー・車載オーディオの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-11)",
+     "https://venturebeat.com/business/samsung-acquires-harman-international-industries-8-billion"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Verizon",
+   "to": "Yahoo（中核事業）",
+   "kind": "買収",
+   "amount": "$4.83 billion（Alibaba・Yahoo Japan持分や現金は対象外）",
+   "date": "2016-07",
+   "note": "買収(2016年)。VentureBeat本文確認済み（2016年7月発表）。買収後はAOLと統合。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-07)",
+     "https://venturebeat.com/business/end-of-an-era-verizon-acquires-yahoo-in-4-8-billion-deal"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Salesforce",
+   "to": "Demandware",
+   "kind": "買収",
+   "amount": "$2.8 billion",
+   "date": "2016-06",
+   "note": "買収(2016年)。VentureBeat本文確認済み（2016年6月発表）。企業向けEC基盤の会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-06)",
+     "https://venturebeat.com/ai/salesforce-acquires-enterprise-ecommerce-platform-demandware-in-a-2-8-billion-deal"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Avast Software",
+   "to": "AVG Technologies",
+   "kind": "買収",
+   "amount": "約$1.3 billion（1株$25現金）",
+   "date": "2016-07",
+   "note": "買収(2016年)。VentureBeat本文確認済み（2016年7月発表）。セキュリティソフトの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-07)",
+     "https://venturebeat.com/ai/avast-acquires-rival-avg-for-1-3-billion-to-create-a-security-software-giant"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Rovi",
+   "to": "TiVo",
+   "kind": "買収",
+   "amount": "$1.1 billion（統合後の会社名はTiVo）",
+   "date": "2016-04",
+   "note": "買収(2016年)。VentureBeat本文確認済み（2016年4月発表）。DVR・番組ガイドの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-04)",
+     "https://venturebeat.com/business/rovi-acquires-tivo-in-1-1-billion-deal-tivo-will-be-the-new-company-name"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Khazanah Nasional Berhad（マレーシア政府系投資ファンド）",
+   "to": "Blippar",
+   "kind": "出資",
+   "amount": "$54 million（ラウンド全体。主導）",
+   "date": "2016-03",
+   "note": "資金調達(2016年)。VentureBeat本文確認済み（2016年3月発表）。ラウンド名は記事に明記なし。AR（拡張現実）・視覚検索の会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-03)",
+     "https://venturebeat.com/business/blippar-raises-54-million-to-become-a-visual-discovery-engine-for-the-physical-world"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Greycroft Growth Fund（Greycroft Partners）",
+   "to": "Scopely",
+   "kind": "出資",
+   "amount": "$55 million（ラウンド全体。主導。Elephant Partners、Evolution Media Partners、Highland Capital、Sands Capital Ventures、Take-Two Interactiveが参加）",
+   "date": "2016-07-26",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年7月26日公開）。ラウンド名は記事に明記なし。モバイルゲーム出版の会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-07-26)",
+     "https://gamesbeat.com/mobile-game-publisher-scopely-raises-55-million-to-drive-global-expansion/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Greylock Partners",
+   "to": "Discord",
+   "kind": "出資",
+   "amount": "$20 million（ラウンド全体。主導。Tencent、Benchmark、YouWebが参加）",
+   "date": "2016-01-26",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年1月26日公開）。ラウンド名は記事に明記なし。ゲーム向け音声チャットの会社。第6弾のSeries H（2020年）とは別のラウンド。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-01-26)",
+     "https://gamesbeat.com/discord-raises-20m-for-voice-comm-app-for-multiplayer-mobile-games/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Royal Bank of Canada",
+   "to": "Big Viking Games",
+   "kind": "出資",
+   "amount": "$21.75 million（ラウンド全体。RBCが$18 millionの融資で主導、Export Development Canadaが参加、BDC Capitalが$3.75 million）",
+   "date": "2016-11-02",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年11月2日公開）。ラウンド名は記事に明記なし。RBC分は本文で「融資」と表記。HTML5ゲームの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-11-02)",
+     "https://gamesbeat.com/html5-gaming-studio-big-viking-raises-21-75-million-in-funding/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "China Construction Bank International Holdings（CCB International）",
+   "to": "Firefly Games",
+   "kind": "出資",
+   "amount": "$10 million（2回目のラウンド全体。主導。China Credit Limited Holdingsが参加。評価額$100 million）",
+   "date": "2016-08-12",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年8月12日公開）。ハリウッドIPのモバイルゲーム出版の会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-08-12)",
+     "https://gamesbeat.com/firefly-games-raises-10-million-to-make-hollywood-based-mobile-games/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Sequoia Capital",
+   "to": "Wavefront",
+   "kind": "出資",
+   "amount": "$11.5 million（ラウンド全体。主導。Sutter Hill Ventures、Webb Investment Networkが参加）",
+   "date": "2016-02",
+   "note": "資金調達(2016年)。VentureBeat本文確認済み（2016年2月16日発表）。ラウンド名は記事に明記なし。IT運用データ分析の会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-02)",
+     "https://venturebeat.com/technology/funding-daily-it-analytics-startup-wavefront-raises-11-5-million-emerges-from-stealth"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "True Ventures",
+   "to": "Forge",
+   "kind": "出資",
+   "amount": "$4.5 million（Series A、ラウンド全体。主導。Social Capital、NZXT、Resolute Ventures、WME Venturesが参加）",
+   "date": "2016-06",
+   "note": "資金調達(2016年)。VentureBeat本文確認済み（2016年6月8日発表）。Series A。ゲームプレイ動画の共有サービスの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-06)",
+     "https://venturebeat.com/technology/forge-raises-4-5-million-in-series-a-led-by-true-ventures"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Bloc Ventures",
+   "to": "Marmalade Technologies",
+   "kind": "出資",
+   "amount": "$5 million（ラウンド全体。主導）",
+   "date": "2016-01-21",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年1月21日公開）。ラウンド名は記事に明記なし。ゲーム開発エンジンの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-01-21)",
+     "https://gamesbeat.com/marmalade-technologies-raises-5m-to-introduce-more-developers-to-its-game-making-platform/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Anthos Capital／Index Ventures／United Ventures",
+   "to": "FaceIt",
+   "kind": "出資",
+   "amount": "$15 million（Series A、ラウンド全体）",
+   "date": "2016-01-27",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年1月27日公開）。Series A。主導について：本文に「主導」の明記はなく、3社が参加したとだけあるため投資家を併記した。eスポーツ対戦基盤の会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-01-27)",
+     "https://gamesbeat.com/faceit-esports-community-raises-15-million-to-go-global/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "IDG Ventures",
+   "to": "Next Games",
+   "kind": "出資",
+   "amount": "$10 million（ラウンド全体。既存投資家からの調達。AMC Networks、Lionsgate、Lowercase、IDG Capitalが参加）",
+   "date": "2016-01-28",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年1月28日公開）。ラウンド名は記事に明記なし。フィンランドのモバイルゲーム会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-01-28)",
+     "https://gamesbeat.com/finlands-next-games-raises-10m-to-fuel-the-walking-dead-titles-and-more/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Samsung Next Ventures（Samsung Global Innovation Center）",
+   "to": "LiquidSky",
+   "kind": "出資",
+   "amount": "$4 million（シード、ラウンド全体。Scott McNealy、Bill Raduchelと共同主導）",
+   "date": "2016-09-27",
+   "note": "資金調達(2016年)。GamesBeat本文確認済み（2016年9月27日公開）。2026-12-07に抜粋候補から裏付け確認して追加。クラウドゲームの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "GamesBeat(2016-09-27)",
+     "https://gamesbeat.com/cloud-gaming-firm-liquidsky-raises-4-million-from-samsung-and-tech-leaders-scott-mcnealy-and-bill-raduchel/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Spark Capital",
+   "to": "Bumpers",
+   "kind": "出資",
+   "amount": "$1 million（シード、ラウンド全体。主導。Founders Collective、Evan Williamsなどが参加）",
+   "date": "2016-10-20",
+   "note": "資金調達(2016年)。VentureBeat／TechCrunch本文確認済み（2016年10月20日公開）。2026-12-07に抜粋候補から裏付け確認して追加。TechCrunch収録分と重なる可能性あり。スマホでポッドキャストを作るアプリの会社。報道ベースの過去の案件",
+   "src": [
+    [
+     "VentureBeat(2016-10-20)",
+     "https://venturebeat.com/entrepreneur/bumpers-raises-1-million-for-a-podcast-creator-app"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Level Equity",
+   "to": "Vacasa",
+   "kind": "出資",
+   "amount": "$40 million（Series A、ラウンド全体。主導。2016年4月に$35 million発表、同年11月にAssurantの$5 million追加で$40 millionに拡張）",
+   "date": "2017-10",
+   "note": "資金調達(2016年)。Vacasa公式発表で確認済み（2017年10月17日発表のSeries Bリリース内に「2016年に$40 million Series A、Level Equity主導」と明記。初回クローズは2015年）。2026-12-07に抜粋候補から裏付け確認して追加。別荘・民泊物件の管理会社",
+   "src": [
+    [
+     "Vacasa公式発表(2017-10)",
+     "https://www.vacasa.com/news/vacasa-secures-series-b-funding-round"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "拡張第10弾(VentureBeat/GamesBeat 2016)。元: 2026-11-24_expansion_batch10.md"
+}

@@ -1,0 +1,1565 @@
+https://en.wikipedia.org/wiki/Google_Brain
+
+Google Brain - Wikipedia 
+ Jump to content 
+ Search 
+ Search 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Google Brain 
+ 18 languages 
+ العربية 
+ Bikol Central 
+ Català 
+ Deutsch 
+ Ελληνικά 
+ Español 
+ فارسی 
+ Français 
+ Qaraqalpaqsha 
+ 한국어 
+ മലയാളം 
+ Nederlands 
+ Português 
+ Русский 
+ Svenska 
+ தமிழ் 
+ Українська 
+ 中文 
+ Edit links 
+ From Wikipedia, the free encyclopedia 
+ Deep learning artificial intelligence research team 
+ Not to be confused with Google effect . 
+ Greg Corrado"},"website":{"wt":""},"type":{"wt":"[[Artificial intelligence]] and [[machine learning]]"},"hq_location":{"wt":"[[Mountain View, California]], U.S."}},"i":0}}]}'> Google Brain 
+ Type Artificial intelligence and machine learning 
+ Founded 2011 ; 15 years ago ( 2011 ) 
+ Founder Andrew Ng 
+Greg Corrado 
+ Defunct 2023 ; 3 years ago ( 2023 ) 
+ Fate Merged with Google DeepMind 
+ Successor Google DeepMind 
+ Headquarters Mountain View, California , U.S. 
+ Google Brain was a deep learning artificial intelligence research team that served as the sole AI branch of Google before being incorporated under the newer umbrella of Google AI , a research division at Google dedicated to artificial intelligence. Formed in 2011, it combined open-ended machine learning research with information systems and large-scale computing resources. [ 1 ] It created tools such as TensorFlow , which allow neural networks to be used by the public, and multiple internal AI research projects, [ 2 ] and aimed to create research opportunities in machine learning and natural language processing . [ 2 ] It was merged into former Google sister company DeepMind to form Google DeepMind in April 2023.
+ History
+ [ edit ] 
+ The Google Brain project began in 2011 at Google X as a research collaboration involving Google researchers Jeff Dean and Greg Corrado and Stanford professor Andrew Ng . 
+ In 2012, the team trained a large-scale neural network on 10 million images from YouTube videos; the system learned to recognize high-level concepts including cats without being explicitly trained to identify them. [ 3 ] [ 4 ] 
+ Google expanded its deep-learning research in 2013 by hiring Geoffrey Hinton and acquiring DNNResearch, which he had established with Alex Krizhevsky and Ilya Sutskever . [ 5 ] Later that year, Tomáš Mikolov and his colleagues at Google Brain developed word2vec , a method for learning word embeddings from large collections of text. [ 6 ] 
+ In 2015, Google open-sourced TensorFlow , a framework developed by the Google Brain team for developing and training machine-learning models. [ 7 ] 
+ In 2017, Google researchers introduced the Transformer architecture in the paper Attention Is All You Need . [ 8 ] Initially developed for machine translation, it later became the dominant architecture for large language models.
+ In April 2023, Google Brain merged with DeepMind to form Google DeepMind , as part of the company's continued efforts to accelerate work on AI.
+ Team and location
+ [ edit ] 
+ Google Brain was initially established by Google Fellow Jeff Dean and visiting Stanford professor Andrew Ng . In 2014, the team included Jeff Dean, Quoc V. Le , Ilya Sutskever , Alex Krizhevsky , Samy Bengio , and Vincent Vanhoucke. In 2017, team members included Anelia Angelova, Samy Bengio, Greg Corrado, George Dahl, Michael Isard, Anjuli Kannan, Hugo Larochelle, Chris Olah, Benoit Steiner, Vincent Vanhoucke, Vijay Vasudevan, and Fernanda Viegas . [ 9 ] Chris Lattner , who created Apple 's programming language Swift and then ran Tesla 's autonomy team for six months, joined Google Brain's team in August 2017. [ 10 ] Lattner left the team in January 2020 and joined SiFive . [ 11 ] 
+ As of 2021 [ update ] , Google Brain was led by Jeff Dean , Geoffrey Hinton , and Zoubin Ghahramani . Other members include Katherine Heller, Pi-Chuan Chang, Ian Simon, Jean-Philippe Vert, Nevena Lazic, Anelia Angelova, Lukasz Kaiser, Carrie Jun Cai, Eric Breck, Ruoming Pang, Carlos Riquelme, Hugo Larochelle, David Ha, and Amin Ghafouri. [ 9 ] Samy Bengio left the team in April 2021, [ 12 ] and Zoubin Ghahramani took on his responsibilities.
+ Google Research includes Google Brain and is based in Mountain View . It also has satellite groups in Accra , Amsterdam , Atlanta , Beijing , Berlin , Cambridge , Israel , Los Angeles , London , Montreal , Munich , New York City , Paris , Pittsburgh , Princeton , San Francisco , Seattle , Tokyo , Toronto , and Zurich . [ 13 ] 
+ Projects
+ [ edit ] 
+ Artificial-intelligence-devised encryption system
+ [ edit ] 
+ In October 2016, Google Brain designed an experiment to determine that neural networks are capable of learning secure symmetric encryption . [ 14 ] In this experiment, three neural networks were created: Alice, Bob and Eve. [ 15 ] Adhering to the idea of a generative adversarial network (GAN), the goal of the experiment was for Alice to send an encrypted message to Bob that Bob could decrypt, but the adversary, Eve, could not. [ 15 ] Alice and Bob maintained an advantage over Eve, in that they shared a key used for encryption and decryption. [ 14 ] In doing so, Google Brain demonstrated the capability of neural networks to learn secure encryption. [ 14 ] 
+ Image enhancement
+ [ edit ] 
+ In February 2017, Google Brain determined a probabilistic method for converting pictures with 8x8 resolution to a resolution of 32x32. [ 16 ] [ 17 ] The method built upon an already existing probabilistic model called pixelCNN to generate pixel translations. [ 18 ] [ 19 ] 
+ The proposed software utilizes two neural networks to make approximations for the pixel makeup of translated images. [ 17 ] [ 20 ] The first network, known as the "conditioning network," downsizes high-resolution images to 8x8 and attempts to create mappings from the original 8x8 image to these higher-resolution ones. [ 17 ] The other network, known as the "prior network," uses the mappings from the previous network to add more detail to the original image. [ 17 ] The resulting translated image is not the same image in higher resolution, but rather a 32x32 resolution estimation based on other existing high-resolution images. [ 17 ] Google Brain's results indicate the possibility for neural networks to enhance images. [ 21 ] 
+ Google Translate
+ [ edit ] 
+ The Google Brain contributed to the Google Translate project by employing a new deep learning system that combines artificial neural networks with vast databases of multilingual texts. [ 22 ] In September 2016, Google Neural Machine Translation (GNMT) was launched, an end-to-end learning framework, able to learn from a large number of examples. [ 22 ] Previously, Google Translate's Phrase-Based Machine Translation (PBMT) approach would statistically analyze word by word and try to match corresponding words in other languages without considering the surrounding phrases in the sentence. [ 23 ] But rather than choosing a replacement for each individual word in the desired language, GNMT evaluates word segments in the context of the rest of the sentence to choose more accurate replacements. [ 2 ] Compared to older PBMT models, the GNMT model scored a 24% improvement in similarity to human translation, with a 60% reduction in errors. [ 2 ] [ 22 ] The GNMT has also shown significant improvement for notoriously difficult translations, like Chinese to English . [ 22 ] 
+ While the introduction of the GNMT has increased the quality of Google Translate's translations for the pilot languages, it was very difficult to create such improvements for all of its 103 languages. Addressing this problem, the Google Brain Team was able to develop a Multilingual GNMT system, which extended the previous one by enabling translations between multiple languages. Furthermore, it allows for Zero-Shot Translations, which are translations between two languages that the system has never explicitly seen before. [ 24 ] Google announced that Google Translate can now also translate without transcribing, using neural networks. This means that it is possible to translate speech in one language directly into text in another language, without first transcribing it to text. 
+ According to the Researchers at Google Brain, this intermediate step can be avoided using neural networks. In order for the system to learn this, they exposed it to many hours of Spanish audio together with the corresponding English text. The different layers of neural networks, replicating the human brain, were able to link the corresponding parts and subsequently manipulate the audio waveform until it was transformed to English text. [ 25 ] Another drawback of the GNMT model is that it causes the time of translation to increase exponentially with the number of words in the sentence. [ 2 ] This caused the Google Brain Team to add 2000 more processors to ensure the new translation process would still be fast and reliable. [ 23 ] 
+ Robotics
+ [ edit ] 
+ Aiming to improve traditional robotics control algorithms where new skills of a robot need to be hand-programmed , robotics researchers at Google Brain are developing machine learning techniques to allow robots to learn new skills on their own. [ 26 ] They also attempt to develop ways for information sharing between robots so that robots can learn from each other during their learning process, also known as cloud robotics . [ 27 ] As a result, Google has launched the Google Cloud Robotics Platform for developers in 2019, an effort to combine robotics , AI , and the cloud to enable efficient robotic automation through cloud-connected collaborative robots. [ 27 ] 
+ Robotics research at Google Brain has focused mostly on improving and applying deep learning algorithms to enable robots to complete tasks by learning from experience, simulation, human demonstrations, and/or visual representations. [ 28 ] [ 29 ] [ 30 ] [ 31 ] For example, Google Brain researchers showed that robots can learn to pick and throw rigid objects into selected boxes by experimenting in an environment without being pre-programmed to do so. [ 28 ] In another research, researchers trained robots to learn behaviors such as pouring liquid from a cup; robots learned from videos of human demonstrations recorded from multiple viewpoints. [ 30 ] 
+ Google Brain researchers have collaborated with other companies and academic institutions on robotics research. In 2016, the Google Brain Team collaborated with researchers at X in a research on learning hand-eye coordination for robotic grasping. [ 32 ] Their method allowed real-time robot control for grasping novel objects with self-correction. [ 32 ] In 2020, researchers from Google Brain, Intel AI Lab, and UC Berkeley created an AI model for robots to learn surgery-related tasks such as suturing from training with surgery videos. [ 31 ] 
+ Interactive Speaker Recognition with Reinforcement Learning
+ [ edit ] 
+ In 2020, Google Brain Team and University of Lille presented a model for automatic speaker recognition which they called Interactive Speaker Recognition. The ISR module recognizes a speaker from a given list of speakers only by requesting a few user specific words. [ 33 ] The model can be altered to choose speech segments in the context of Text-To-Speech Training. [ 33 ] It can also prevent malicious voice generators from accessing the data. [ 33 ] 
+ Word2vec
+ [ edit ] 
+ Main article: Word2vec 
+ Word2vec learns word embeddings from the contexts in which words occur. It uses two model architectures, continuous bag of words and skip-gram , which learn vector representations by predicting words from their surrounding context or vice versa. [ 34 ] It was released as open-source software in 2013 and subsequently gained widespread adoption in research and industry. [ 35 ] [ 36 ] 
+ TensorFlow
+ [ edit ] 
+ Main article: TensorFlow 
+ TensorFlow is an open source software library powered by Google Brain that allows anyone to utilize machine learning by providing the tools to train one's own neural network. [ 2 ] The tool has been used to develop software using deep learning models that farmers use to reduce the amount of manual labor required to sort their yield, by training it with a data set of human-sorted images. [ 2 ] 
+ Magenta
+ [ edit ] 
+ Magenta is a project that uses Google Brain to create new information in the form of art and music rather than classify and sort existing data. [ 2 ] TensorFlow was updated with a suite of tools for users to guide the neural network to create images and music. [ 2 ] However, the team from Valdosta State University found that the AI struggles to perfectly replicate human intention in artistry , similar to the issues faced in translation . [ 2 ] 
+ Medical applications
+ [ edit ] 
+ The image sorting capabilities of Google Brain have been used to help detect certain medical conditions by seeking out patterns that human doctors may not notice to provide an earlier diagnosis. [ 2 ] During screening for breast cancer, this method was found to have one quarter the false positive rate of human pathologists, who require more time to look over each photo and cannot spend their entire focus on this one task. [ 2 ] Due to the neural network's very specific training for a single task, it cannot identify other afflictions present in a photo that a human could easily spot. [ 2 ] 
+ Transformer
+ [ edit ] 
+ The transformer deep learning architecture was invented by Google Brain researchers in 2017, and explained in the scientific paper Attention Is All You Need . [ 37 ] Google owns a patent on this widely used architecture, but hasn't enforced it. [ 38 ] [ 39 ] 
+ Text-to-image model
+ [ edit ] 
+ Main article: Imagen (text-to-image model) 
+ Example of an image generated by Imagen 3.0 
+ Google Brain announced in 2022 that it created two different types of text-to-image models called Imagen and Parti that compete with OpenAI 's DALL-E . [ 40 ] [ 41 ] 
+ Later in 2022, the project was extended to text-to-video. [ 42 ] 
+ Imagen development was transferred to Google Deepmind after the merger with Deepmind. [ 43 ] 
+ Other Google products
+ [ edit ] 
+ The Google Brain projects' technology is currently used in various other Google products such as the Android Operating System 's speech recognition system , photo search for Google Photos , smart reply in Gmail , and video recommendations in YouTube . [ 44 ] [ 45 ] [ 46 ] 
+ Reception
+ [ edit ] 
+ Google Brain has received coverage in Wired , [ 47 ] [ 48 ] [ 49 ] NPR , [ 50 ] and Big Think . [ 51 ] These articles have contained interviews with key team members Ray Kurzweil and Andrew Ng, and focus on explanations of the project's goals and applications. [ 47 ] [ 50 ] [ 51 ] 
+ Controversies
+ [ edit ] 
+ Main article: Criticism of Google § Departures of researchers 
+ In December 2020, AI ethicist Timnit Gebru left Google. [ 52 ] While the exact nature of her quitting or being fired is disputed, the cause of the departure was her refusal to retract a paper entitled " On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? " and a related ultimatum she made, setting conditions to be met otherwise she would leave. [ 52 ] This paper explored potential risks of the growth of AI such as Google Brain, including environmental impact, biases in training data, and the ability to deceive the public. [ 52 ] [ 53 ] The request to retract the paper was made by Megan Kacholia, vice president of Google Brain. [ 54 ] As of April 2021, nearly 7000 current or former Google employees and industry supporters have signed an open letter accusing Google of "research censorship" and condemning Gebru's treatment at the company. [ 55 ] 
+ In February 2021, Google fired one of the leaders of the company's AI ethics team, Margaret Mitchell . [ 54 ] The company's statement alleged that Mitchell had broken company policy by using automated tools to find support for Gebru. [ 54 ] In the same month, engineers outside the ethics team began to quit, citing the termination of Gebru as their reason for leaving. [ 56 ] In April 2021, Google Brain co-founder Samy Bengio announced his resignation from the company. [ 12 ] Despite being Gebru's manager, Bengio was not notified before her termination, and he posted online in support of both her and Mitchell. [ 12 ] While Bengio's announcement focused on personal growth as his reason for leaving, anonymous sources indicated to Reuters that the turmoil within the AI ethics team played a role in his considerations. [ 12 ] 
+ Main article: AlphaChip (controversy) 
+ In March 2022, Google fired AI researcher Satrajit Chatterjee [ 57 ] [ 58 ] after he questioned [ 59 ] the findings of a paper [ 60 ] published in Nature by Google AI, claiming that their AI techniques (in particular reinforcement learning ) for the placement problem for integrated circuits were superior to prior methods. However, this claim is contested because claimed results, especially fast chip design , were not properly supported by specific empirical data and found inconsistent with subsequent published research. [ 61 ] [ 62 ] [ 63 ] The paper didn't report run times of prior and proposed methods on specific inputs, lacked head-to-head comparisons to sufficiently advanced implementations of prior methods, and was difficult to replicate due to proprietary training and test data. [ 62 ] At least one initially favorable commentary had been retracted upon further review, [ 64 ] and the paper was reportedly under investigation by Nature editors. [ 65 ] In a lawsuit contesting his firing, Chatterjee claimed the Nature paper overhyped Google's technology. Google moved to dismiss, but the court ruled that Chatterjee had "adequately supported his claim that Google terminated him in retaliation for refusing to participate in an act that would violate state or federal law." [ 66 ] [ 67 ] 
+ Nature published an addendum in September 2024, where the Google engineers clarified their methodology, and announced that they had open-sourced a software repository to reproduce the methods (but not the proprietary data of their examples) described in their paper. [ 68 ] However, this did not quell the controversy over whether the proposed techniques are in fact an advance over other existing methods. In particular, Google did not show comparative results on publicly available benchmarks, the standard in the field and evidence long requested by experts. [ 69 ] [ 70 ] 
+ See also
+ [ edit ] 
+ Artificial intelligence art 
+ Glossary of artificial intelligence 
+ List of artificial intelligence projects 
+ Noosphere 
+ Quantum Artificial Intelligence Lab – run by Google in collaboration with NASA and Universities Space Research Association
+ References
+ [ edit ] 
+ ↑ "What is Google Brain?" . GeeksforGeeks . February 6, 2020. Archived from the original on April 22, 2022 . Retrieved April 9, 2021 . 
+ 1 2 3 4 5 6 7 8 9 10 11 12 13 Helms M, Ault SV, Mao G, Wang J (March 9, 2018). "An Overview of Google Brain and Its Applications". Proceedings of the 2018 International Conference on Big Data and Education . ICBDE '18. Honolulu, HI, USA: Association for Computing Machinery. pp. 72– 75. doi : 10.1145/3206157.3206175 . ISBN 978-1-4503-6358-7 . S2CID 44107806 . 
+ ↑ Markoff J (June 25, 2012). "How Many Computers to Identify a Cat? 16,000" . The New York Times . Archived from the original on May 9, 2017 . Retrieved February 11, 2014 . 
+ ↑ McMillan R (July 16, 2014). "Inside the Artificial Brain That's Remaking the Google Empire" . Wired . Retrieved August 15, 2026 . 
+ ↑ "U of T neural networks start-up acquired by Google" (Press release). Toronto, ON. March 12, 2013. Archived from the original on October 8, 2019 . Retrieved March 13, 2013 . 
+ ↑ "Industry Leaders in Signal Processing and Machine Learning: Tomas Mikolov" . IEEE Signal Processing Society . July 1, 2021 . Retrieved August 15, 2026 . 
+ ↑ Perez S (November 9, 2015). "Google Open-Sources The Machine Learning Tech Behind Google Photos Search, Smart Reply And More" . TechCrunch . Retrieved August 15, 2026 . 
+ ↑ Levy S (March 20, 2024). "8 Google Employees Invented Modern AI. Here's the Inside Story" . Wired . Retrieved August 15, 2026 . 
+ 1 2 "Brain Team – Google Research" . Google Research . Archived from the original on October 2, 2021 . Retrieved April 8, 2021 . 
+ ↑ Etherington D (August 14, 2017). "Swift creator Chris Lattner joins Google Brain after Tesla Autopilot stint" . TechCrunch . Archived from the original on August 19, 2021 . Retrieved October 11, 2017 . 
+ ↑ "Former Google and Tesla Engineer Chris Lattner to Lead SiFive Platform Engineering Team" . www.businesswire.com . January 27, 2020. Archived from the original on June 3, 2021 . Retrieved April 9, 2021 . 
+ 1 2 3 4 Dave JD (April 7, 2021). "Google AI scientist Bengio resigns after colleagues' firings: email" . Reuters . Archived from the original on June 2, 2021 . Retrieved April 8, 2021 . 
+ ↑ "Build for Everyone – Google Careers" . careers.google.com . Archived from the original on October 5, 2021 . Retrieved April 8, 2021 . 
+ 1 2 3 Zhu Y, Vargas DV, Sakurai K (November 2018). "Neural Cryptography Based on the Topology Evolving Neural Networks". 2018 Sixth International Symposium on Computing and Networking Workshops (CANDARW) . pp. 472– 478. doi : 10.1109/CANDARW.2018.00091 . ISBN 978-1-5386-9184-7 . S2CID 57192497 . 
+ 1 2 Abadi M, Andersen DG (2016). "Learning to Protect Communications with Adversarial Neural Cryptography". ICLR . arXiv : 1610.06918 . Bibcode : 2016arXiv161006918A . 
+ ↑ Dahl R, Norouzi M, Shlens J (2017). "Pixel Recursive Super Resolution". ICCV . arXiv : 1702.00783 . Bibcode : 2017arXiv170200783D . 
+ 1 2 3 4 5 "Google Brain super-resolution image tech makes "zoom, enhance!" real" . arstechnica.co.uk . February 7, 2017. Archived from the original on July 13, 2021 . Retrieved May 15, 2017 . 
+ ↑ Bulat A, Yang J, Tzimiropoulos G (2018). "To Learn Image Super-Resolution, Use a GAN to Learn How to do Image Degradation First". Computer Vision – ECCV 2018 . Lecture Notes in Computer Science. Vol. 11210. Cham: Springer International Publishing. pp. 187– 202. arXiv : 1807.11458 . doi : 10.1007/978-3-030-01231-1_12 . ISBN 978-3-030-01230-4 . S2CID 51882734 . 
+ ↑ Oord AV, Kalchbrenner N, Kavukcuoglu K (June 11, 2016). "Pixel Recurrent Neural Networks" . International Conference on Machine Learning . PMLR: 1747– 1756. arXiv : 1601.06759 . Archived from the original on October 1, 2021 . Retrieved April 9, 2021 . 
+ ↑ "Google uses AI to sharpen low-res images" . engadget.com . February 7, 2017. Archived from the original on May 2, 2021 . Retrieved May 15, 2017 . 
+ ↑ "Google just made 'zoom and enhance' a reality – kinda" . cnet.com . Archived from the original on September 5, 2021 . Retrieved May 15, 2017 . 
+ 1 2 3 4 Castelvecchi D (2016). "Deep learning boosts Google Translate tool" . Nature News . doi : 10.1038/nature.2016.20696 . S2CID 64308242 . Archived from the original on November 8, 2020 . Retrieved April 8, 2021 . 
+ 1 2 Lewis-Kraus G (December 14, 2016). "The Great A.I. Awakening" . The New York Times . ISSN 0362-4331 . Archived from the original on May 5, 2017 . Retrieved April 8, 2021 . 
+ ↑ Johnson M, Schuster M, Le QV, Krikun M, Wu Y, Chen Z, et al. (October 1, 2017). "Google's Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation" . Transactions of the Association for Computational Linguistics . 5 : 339– 351. arXiv : 1611.04558 . doi : 10.1162/tacl_a_00065 . ISSN 2307-387X . 
+ ↑ Reynolds M. "Google uses neural networks to translate without transcribing" . New Scientist . Archived from the original on April 18, 2021 . Retrieved May 15, 2017 . 
+ ↑ Metz C, Dawson B, Felling M (March 26, 2019). "Inside Google's Rebooted Robotics Program" . The New York Times . ISSN 0362-4331 . Archived from the original on September 16, 2021 . Retrieved April 8, 2021 . 
+ 1 2 "Google Cloud Robotics Platform coming to developers in 2019" . The Robot Report . October 24, 2018. Archived from the original on August 26, 2021 . Retrieved April 8, 2021 . 
+ 1 2 Zeng A, Song S, Lee J, Rodriguez A, Funkhouser T (August 2020). "TossingBot: Learning to Throw Arbitrary Objects With Residual Physics" . IEEE Transactions on Robotics . 36 (4): 1307– 1319. arXiv : 1903.11239 . Bibcode : 2020ITRob..36.1307Z . doi : 10.1109/TRO.2020.2988642 . ISSN 1941-0468 . 
+ ↑ Gu S, Holly E, Lillicrap T, Levine S (May 2017). "Deep reinforcement learning for robotic manipulation with asynchronous off-policy updates". 2017 IEEE International Conference on Robotics and Automation (ICRA) . pp. 3389– 3396. arXiv : 1610.00633 . doi : 10.1109/ICRA.2017.7989385 . ISBN 978-1-5090-4633-1 . S2CID 18389147 . 
+ 1 2 Sermanet P, Lynch C, Chebotar Y, Hsu J, Jang E, Schaal S, et al. (May 2018). "Time-Contrastive Networks: Self-Supervised Learning from Video". 2018 IEEE International Conference on Robotics and Automation (ICRA) . pp. 1134– 1141. arXiv : 1704.06888 . doi : 10.1109/ICRA.2018.8462891 . ISBN 978-1-5386-3081-5 . S2CID 3997350 . 
+ 1 2 Tanwani AK, Sermanet P, Yan A, Anand R, Phielipp M, Goldberg K (May 2020). "Motion2Vec: Semi-Supervised Representation Learning from Surgical Videos". 2020 IEEE International Conference on Robotics and Automation (ICRA) . pp. 2174– 2181. arXiv : 2006.00545 . doi : 10.1109/ICRA40945.2020.9197324 . ISBN 978-1-7281-7395-5 . S2CID 219176734 . 
+ 1 2 Levine S, Pastor P, Krizhevsky A, Ibarz J, Quillen D (April 1, 2018). "Learning hand-eye coordination for robotic grasping with deep learning and large-scale data collection" . The International Journal of Robotics Research . 37 ( 4– 5): 421– 436. arXiv : 1603.02199 . Bibcode : 2018IJRR...37..421L . doi : 10.1177/0278364917710318 . ISSN 0278-3649 . 
+ 1 2 3 Seurin M, Strub F, Preux P, Pietquin O (October 25, 2020). "A Machine of Few Words: Interactive Speaker Recognition with Reinforcement Learning". Interspeech 2020 . ISCA: ISCA: 4323– 4327. arXiv : 2008.03127 . doi : 10.21437/interspeech.2020-2892 . S2CID 221083446 . 
+ ↑ Mikolov T, Chen K, Corrado G, Dean J (2013). "Efficient Estimation of Word Representations in Vector Space". arXiv : 1301.3781 [ cs.CL ]. 
+ ↑ "Natural Language Understanding" . Research at Google . Retrieved August 15, 2026 . 
+ ↑ "Industry Leaders in Signal Processing and Machine Learning: Tomas Mikolov" . IEEE Signal Processing Society . July 1, 2021 . Retrieved August 15, 2026 . 
+ ↑ Goldman S (March 20, 2024). " 'Attention is All You Need' creators look beyond Transformers for AI at Nvidia GTC: 'The world needs something better' " . VentureBeat . Archived from the original on April 5, 2024 . Retrieved April 14, 2024 . 
+ ↑ Maxwell T. "Google's patents cover tech in ChatGPT. But fighting rivals in court isn't worth it, legal experts say" . Business Insider . Archived from the original on January 24, 2024 . Retrieved April 14, 2024 . 
+ ↑ Zhavoronkov A (January 23, 2023). "Can Google Challenge OpenAI With Self-Attention Patents?" . Forbes . Archived from the original on March 28, 2023 . Retrieved April 14, 2024 . 
+ ↑ Vincent J (May 24, 2022). "All these images were generated by Google's latest text-to-image AI" . The Verge . Vox Media. Archived from the original on February 15, 2023 . Retrieved May 28, 2022 . 
+ ↑ Khan I. "Google's Parti Generator Relies on 20 Billion Inputs to Create Photorealistic Images" . CNET . Archived from the original on June 18, 2023 . Retrieved June 23, 2022 . 
+ ↑ Edwards B (October 5, 2022). "Google's newest AI generator creates HD video from text prompts" . Ars Technica . Archived from the original on February 7, 2023 . Retrieved December 28, 2022 . 
+ ↑ "Imagen 3" . Google DeepMind . October 30, 2024. Archived from the original on November 15, 2024 . Retrieved November 16, 2024 . 
+ ↑ McMillan R (February 18, 2013). "How Google Retooled Android With Help From Your Brain" . Wired . ISSN 1059-1028 . Archived from the original on July 27, 2021 . Retrieved April 8, 2021 . 
+ ↑ "Google Open-Sources The Machine Learning Tech Behind Google Photos Search, Smart Reply And More" . TechCrunch . November 9, 2015. Archived from the original on May 12, 2021 . Retrieved April 8, 2021 . 
+ ↑ "This Is Google's Plan to Save YouTube" . Time . May 18, 2015. Archived from the original on July 30, 2021 . Retrieved May 18, 2015 . 
+ 1 2 Levy S (April 25, 2013). "How Ray Kurzweil Will Help Google Make the Ultimate AI Brain" . Wired . Archived from the original on February 10, 2014 . Retrieved February 11, 2014 . 
+ ↑ Wohlsen M (January 27, 2014). "Google's Grand Plan to Make Your Brain Irrelevant" . Wired . Archived from the original on February 14, 2014 . Retrieved February 11, 2014 . 
+ ↑ Hernandez D (May 7, 2013). "The Man Behind the Google Brain: Andrew Ng and the Quest for the New AI" . Wired . Archived from the original on February 8, 2014 . Retrieved February 11, 2014 . 
+ 1 2 "A Massive Google Network Learns To Identify — Cats" . National Public Radio . June 26, 2012. Archived from the original on June 13, 2021 . Retrieved February 11, 2014 . 
+ 1 2 "Ray Kurzweil and the Brains Behind the Google Brain" . Big Think . December 8, 2013. Archived from the original on March 27, 2014 . Retrieved February 11, 2014 . 
+ 1 2 3 "We read the paper that forced Timnit Gebru out of Google. Here's what it says" . MIT Technology Review . Archived from the original on October 6, 2021 . Retrieved April 8, 2021 . 
+ ↑ Bender EM, Gebru T, McMillan-Major A, Shmitchell S (March 3, 2021). "On the Dangers of Stochastic Parrots". Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency . Virtual Event Canada: ACM. pp. 610– 623. doi : 10.1145/3442188.3445922 . ISBN 978-1-4503-8309-7 . 
+ 1 2 3 Schiffer Z (February 19, 2021). "Google fires second AI ethics researcher following internal investigation" . The Verge . Archived from the original on September 29, 2021 . Retrieved April 8, 2021 . 
+ ↑ "Google Walkout For Real Change : Standing with Dr. Timnit Gebru" . Medium . December 15, 2020. Archived from the original on October 7, 2021 . Retrieved April 8, 2021 . 
+ ↑ Dave J, Dastin P (February 4, 2021). "Two Google engineers resign over firing of AI ethics researcher Timnit Gebru" . Reuters . Archived from the original on May 5, 2021 . Retrieved April 8, 2021 . 
+ ↑ Wakabayashi D, Metz C (May 2, 2022). "Another Firing Among Google's A.I. Brain Trust, and More Discord" . The New York Times . ISSN 0362-4331 . Archived from the original on June 12, 2022 . Retrieved June 12, 2022 . 
+ ↑ Simonite T. "Tension Inside Google Over a Fired AI Researcher's Conduct" . Wired . ISSN 1059-1028 . Retrieved June 12, 2022 . 
+ ↑ "Stronger Baselines for Evaluating Deep Reinforcement Learning in Chip Placement" (PDF) . A leaked version of his unpublished analysis. 
+ ↑ Mirhoseini A, Goldie A, Yazgan M, et al. (2021). "A graph placement methodology for fast chip design". Nature . 594 (7862): 207– 212. Bibcode : 2021Natur.594..207M . doi : 10.1038/s41586-021-03544-w . PMID 34108699 . 
+ ↑ Chung-Kuan C, Kahng AB, Kundu S, Wang Y, Wang Z (March 2023). "Assessment of Reinforcement Learning for Macro Placement". Proceedings of the 2023 International Symposium on Physical Design . pp. 158– 166. arXiv : 2302.11014 . doi : 10.1145/3569052.3578926 . ISBN 978-1-4503-9978-4 . 
+ 1 2 Markov IL (October 23, 2024). "Reevaluating Google's Reinforcement Learning for IC Macro Placement". Communications of the ACM . 67 (11): 60– 71. arXiv : 2306.09633 . doi : 10.1145/3676845 . ISSN 0001-0782 . 
+ ↑ Shah A (October 3, 2023). "Google's Controversial AI Chip Paper Under Scrutiny Again" . Archived from the original on December 4, 2023 . Retrieved January 14, 2024 . 
+ ↑ Kahng AB (June 2021). "RETRACTED ARTICLE: AI system outperforms humans in designing floorplans for microchips". Nature . 594 (7862): 183– 185. Bibcode : 2021Natur.594..183K . doi : 10.1038/d41586-021-01515-9 . PMID 34108693 . 
+ ↑ "Nature flags doubts over Google AI study, pulls commentary" . Retraction Watch. September 26, 2023. 
+ ↑ Bloomberg (July 20, 2023). "Fired Google AI Engineer's whistleblower lawsuit moves ahead" . Hindustan Times. Archived from the original on August 6, 2025 . Retrieved August 24, 2025 . 
+ ↑ Burnson R. "Fired Google AI Engineer's Whistleblower Lawsuit Moves Ahead" . Bloomberg Law . Retrieved September 3, 2025 . 
+ ↑ Mirhoseini A, Goldie A, Yazgan M, et al. (September 26, 2024). "A graph placement methodology for fast chip design" . Nature . 634 : E10. doi : 10.1038/s41586-024-08032-5 . "Since publication, we have open-sourced a software repository to fully reproduce the methods described in our paper. External researchers can use this repository to pre-train on a variety of chip blocks and then apply the pre-trained model to new blocks, as was done in our original paper." 
+ ↑ Halper M (November 4, 2024). "Updates Spark Uproar" . Communications of the ACM . Retrieved July 27, 2025 . 
+ ↑ Hsu J (October 14, 2024). "Google says its AI designs chips better than humans - Experts disagree" . New Scientist . Archived from the original on March 5, 2025 . Retrieved July 27, 2025 . 
+ v 
+ t 
+ e 
+ Google AI 
+ Google 
+ Google Brain 
+ Google DeepMind 
+ Computer 
+programs AlphaGo Versions 
+ AlphaGo (2015)
+ Master (2016)
+ AlphaGo Zero (2017)
+ AlphaZero (2017)
+ MuZero (2019)
+ Competitions 
+ Fan Hui (2015)
+ Lee Sedol (2016)
+ Ke Jie (2017)
+ In popular culture 
+ AlphaGo (2017)
+ Other 
+ AlphaFold (2018)
+ AlphaStar (2019)
+ AlphaTensor (2022)
+ AlphaDev (2023)
+ FunSearch (2023)
+ AlphaGeometry (2024)
+ AlphaProof (2024)
+ AlphaEvolve (2025)
+ AlphaGenome (2025)
+ Machine 
+learning Neural networks 
+ Inception (2014)
+ WaveNet (2016)
+ MobileNet (2017)
+ Transformer (2017)
+ EfficientNet (2019)
+ Gato (2022)
+ Other 
+ MediaPipe 
+ Quantum Artificial Intelligence Lab 
+ TensorFlow 
+ Tensor Processing Unit 
+ Generative 
+AI Chatbots 
+ Assistant (2016)
+ Sparrow (2022)
+ Gemini (2023)
+ Nano Banana (2025)
+ Models 
+ BERT (2018)
+ XLNet (2019)
+ T5 (2019)
+ LaMDA (2021)
+ Chinchilla (2022)
+ PaLM (2022)
+ Imagen (2023)
+ Gemini (2023)
+ VideoPoet (2024)
+ Gemma (2024)
+ Genie (2024)
+ Veo (2024)
+ Other 
+ DreamBooth (2022)
+ NotebookLM (2023)
+ Vids (2024)
+ Gemini Robotics (2025)
+ Antigravity (2025)
+ See also 
+ " Attention Is All You Need "
+ Future of Go Summit 
+ Generative pre-trained transformer 
+ Google Labs 
+ Google Workspace 
+ Category 
+ Commons 
+ v 
+ t 
+ e 
+ Google 
+ a subsidiary of Alphabet 
+ Company 
+ Divisions 
+ AI 
+ Area 120 
+ ATAP 
+ Brain 
+ China 
+ Cloud Platform 
+ Energy 
+ Google.org 
+ Crisis Response 
+ Registry 
+ Subsidiaries 
+ DeepMind 
+ Fitbit 
+ ITA Software 
+ Jigsaw 
+ Looker 
+ Mandiant 
+ Security Operations 
+ Wiz 
+ Defunct 
+ Aardvark 
+ Actifio 
+ Adscape 
+ Akwan Information Technologies 
+ Anvato 
+ Apigee 
+ Apture 
+ BandPage 
+ BeatThatQuote.com 
+ Bitium 
+ BufferBox 
+ Bump 
+ BumpTop 
+ Crashlytics 
+ Dodgeball 
+ DoubleClick 
+ Dropcam 
+ Endoxon 
+ fflick 
+ Flutter 
+ Gizmo5 
+ Global IP Solutions 
+ GreenBorder 
+ Gridcentric 
+ ImageAmerica 
+ Impermium 
+ Invite Media 
+ Kaltix 
+ Marratech 
+ Meebo 
+ Metaweb 
+ Neotonic Software 
+ Neverware 
+ Next New Networks 
+ Nik Software 
+ Orbitera 
+ Oyster 
+ PaperofRecord.com 
+ Picnik 
+ PostRank 
+ Pyra Labs 
+ Quest Visual 
+ Word Lens 
+ Reqwireless 
+ RightsFlow 
+ Sidewalk Labs 
+ SlickLogin 
+ Softcard 
+ Songza 
+ Titan Aerospace 
+ Typhoon Studios 
+ Urban Engines 
+ Vicarious 
+ Viewdle 
+ Wavii 
+ Wildfire Interactive 
+ Programs 
+ Business Groups 
+ Computing University Initiative 
+ Contact Lens 
+ Content ID 
+ CrossCheck 
+ Data Liberation Front 
+ Data Transfer Project 
+ DigiKavach 
+ DigiPivot 
+ Digital Garage 
+ Digital News Initiative 
+ Digital Unlocked 
+ Dragonfly 
+ Founders' Award 
+ Free Zone 
+ Get Your Business Online 
+ Google for Education 
+ Google for Health 
+ Google for Startups 
+ Living Stories 
+ Made with Code 
+ News Lab 
+ PowerMeter 
+ Privacy Sandbox 
+ Project Nightingale 
+ Project Nimbus 
+ Project Sunroof 
+ Project Zero 
+ Quantum Artificial Intelligence Lab 
+ RechargeIT 
+ Sensorvault 
+ Silicon Initiative 
+ Solve for X 
+ Street View Trusted 
+ Student Ambassador Program 
+ Vevo 
+ Year in Search 
+ YouTube 
+ BrandConnect 
+ Creator Awards 
+ Select 
+ Original Channel Initiative 
+ Rewind 
+ 2018 
+ 2019 
+ Events 
+ AlphaGo versus Fan Hui 
+ AlphaGo versus Lee Sedol 
+ AlphaGo versus Ke Jie 
+ Android Developer Challenge 
+ Android Developer Day 
+ Android Developer Lab 
+ CNN/YouTube presidential debates 
+ Code-in 
+ Code Jam 
+ Developer Day 
+ Developers Live 
+ Doodle4Google 
+ Future of Go Summit 
+ G-Day 
+ Hash Code 
+ I/O 
+ Lunar X Prize 
+ Mapathon 
+ Science Fair 
+ Summer of Code 
+ World Chess Championship 2024 
+ YouTube 
+ Awards 
+ Comedy Week 
+ Live 
+ Music Awards 
+ 2013 
+ 2015 
+ Space Lab 
+ Symphony Orchestra 
+ Infrastructure 
+ 111 Eighth Avenue 
+ Androidland 
+ Barges 
+ Binoculars Building 
+ Central Saint Giles 
+ Chelsea Market 
+ Chrome Zone 
+ Data centers 
+ GeoEye-1 
+ Googleplex 
+ Android lawn statues 
+ Ivanpah Solar Power Facility 
+ James R. Thompson Center 
+ Mayfield Mall 
+ Pier 57 
+ Platform 37 
+ Sidewalk Toronto 
+ St. John's Terminal 
+ Submarine cables
+ Dunant 
+ Grace Hopper 
+ Unity 
+ WiFi 
+ YouTube Space 
+ YouTube Theater 
+ People Current 
+ Krishna Bharat 
+ Sergey Brin (co-founder)
+ John Doerr 
+ John L. Hennessy 
+ Urs Hölzle 
+ Salar Kamangar 
+ Ray Kurzweil 
+ Neal Mohan 
+ Rick Osterloh 
+ Larry Page (co-founder)
+ Sundar Pichai (CEO)
+ Ruth Porat (CIO)
+ Ram Shriram 
+ Former 
+ Andy Bechtolsheim 
+ Vint Cerf 
+ David Cheriton 
+ Matt Cutts 
+ Jeff Dean 
+ David Drummond 
+ Alan Eustace 
+ Timnit Gebru 
+ Sanjay Ghemawat 
+ Al Gore 
+ Omid Kordestani 
+ Ann Mather 
+ Alan Mulally 
+ Paul Otellini 
+ Patrick Pichette 
+ Eric Schmidt 
+ Rajen Sheth 
+ Amit Singhal 
+ Shirley M. Tilghman 
+ Hal Varian 
+ Rachel Whetstone 
+ Susan Wojcicki 
+ Criticism General 
+ Censorship 
+ DeGoogle 
+ FairSearch 
+ " Google's Ideological Echo Chamber "
+ No Tech for Apartheid 
+ Privacy concerns 
+ Street View 
+ YouTube 
+ Trade unions 
+ Alphabet Workers Union 
+ YouTube copyright issues 
+ Incidents 
+ Backdoor advertisement controversy 
+ Blocking of YouTube videos in Germany 
+ Data breach 
+ Elsagate 
+ Fantastic Adventures scandal 
+ Kohistan honour killing 
+ Reactions to Innocence of Muslims 
+ San Francisco tech bus protests 
+ Services outages 
+ Slovenian government incident 
+ Walkouts 
+ YouTube headquarters shooting 
+ Other 
+ Android apps 
+ April Fools' Day jokes 
+ Doodles 
+ Doodle Champion Island Games 
+ Magic Cat Academy 
+ Pac-Man 
+ Easter eggs 
+ History 
+ Gmail 
+ Search 
+ YouTube 
+ Logo 
+ Material Design 
+ Mergers and acquisitions 
+ Development 
+ Software A–C 
+ Accelerated Linear Algebra 
+ AMP 
+ Actions on Google 
+ ALTS 
+ American Fuzzy Lop 
+ Android Cloud to Device Messaging 
+ Android Debug Bridge 
+ Android NDK 
+ Android Runtime 
+ Android SDK 
+ Android Studio 
+ Angular 
+ AngularJS 
+ Antigravity 
+ Apache Beam 
+ APIs 
+ App Engine 
+ App Inventor 
+ App Maker 
+ App Runtime for Chrome 
+ Apps Script 
+ AppSheet 
+ ARCore 
+ Base 
+ Bazel 
+ BeyondCorp 
+ Bigtable 
+ BigQuery 
+ Bionic 
+ Blockly 
+ Borg 
+ Caja 
+ Cameyo 
+ Chart API 
+ Charts 
+ Chrome Frame 
+ Chromium 
+ Blink 
+ Closure Tools 
+ Cloud Connect 
+ Cloud Dataflow 
+ Cloud Datastore 
+ Cloud Messaging 
+ Cloud Shell 
+ Cloud Storage 
+ Code Search 
+ Compute Engine 
+ Cpplint 
+ D–N 
+ Dalvik 
+ Data Protocol 
+ Data Studio 
+ Dialogflow 
+ Exposure Notification 
+ Fast Pair 
+ Fastboot 
+ Federated Learning of Cohorts 
+ File System 
+ Firebase 
+ Firebase Studio 
+ Firebase Cloud Messaging 
+ FlatBuffers 
+ Flutter 
+ Freebase 
+ Gadgets 
+ Ganeti 
+ Gears 
+ Gerrit 
+ GLOP 
+ gRPC 
+ Gson 
+ Guava 
+ Guetzli 
+ Guice 
+ gVisor 
+ GYP 
+ JAX 
+ Jetpack Compose 
+ Keyhole Markup Language 
+ Kubernetes 
+ Kythe 
+ LevelDB 
+ Lighthouse 
+ lmctfy 
+ MapReduce 
+ Mashup Editor 
+ Matter 
+ Mobile Services 
+ Namebench 
+ Native Client 
+ Neatx 
+ Neural Machine Translation 
+ Nomulus 
+ O–Z 
+ Open Location Code 
+ OpenRefine 
+ OpenSocial 
+ Optimize 
+ OR-Tools 
+ Pack 
+ PageSpeed 
+ Piper 
+ Play Integrity API 
+ Plugin for Eclipse 
+ Polymer 
+ Programmable Search Engine 
+ Project Shield 
+ Public DNS 
+ reCAPTCHA 
+ RenderScript 
+ SageTV 
+ Schema.org 
+ Search Console 
+ Shell 
+ Sitemaps 
+ Skia Graphics Engine 
+ Spanner 
+ Sputnik 
+ Stackdriver 
+ Swiffy 
+ Tango 
+ TensorFlow 
+ Tesseract 
+ Test 
+ Translator Toolkit 
+ Urchin 
+ UTM parameters 
+ V8 
+ VirusTotal 
+ VisBug 
+ Wave Federation Protocol 
+ Weave 
+ Web Accelerator 
+ Web Designer 
+ Web Server 
+ Web Toolkit 
+ Webdriver Torso 
+ WebRTC 
+ Widevine 
+ Operating
+systems Android 
+ Automotive 
+ Go 
+ devices 
+ Smartphones 
+ Things 
+ TV 
+ devices 
+ Versions 
+ Cupcake 
+ Donut 
+ Eclair 
+ Froyo 
+ Gingerbread 
+ Honeycomb 
+ Ice Cream Sandwich 
+ Jelly Bean 
+ KitKat 
+ Lollipop 
+ Marshmallow 
+ Nougat 
+ Oreo 
+ Pie 
+ 10 
+ 11 
+ 12 
+ 13 
+ 14 
+ 15 
+ 16 
+ XR 
+ Wear OS 
+ ChromeOS 
+ ChromiumOS 
+ Fuchsia 
+ Glass OS 
+ Google TV (operating system)
+ Googlebook OS 
+ gLinux 
+ Goobuntu 
+ AI 
+ BERT 
+ Chinchilla 
+ DreamBooth 
+ Gemini 
+ Gemini Robotics 
+ Gemma 
+ Imagen 
+ LaMDA 
+ MediaPipe 
+ PaLM 
+ T5 
+ Veo 
+ VideoPoet 
+ XLNet 
+ Neural networks 
+ EfficientNet 
+ Gato 
+ Inception 
+ MobileNet 
+ Transformer 
+ WaveNet 
+ Programs 
+ AlphaDev 
+ AlphaFold 
+ AlphaGeometry 
+ AlphaGo 
+ AlphaGo Zero 
+ AlphaStar 
+ AlphaZero 
+ Master 
+ MuZero 
+ Domains 
+ .app 
+ .dev 
+ .google 
+ .zip 
+ g.co 
+ google.by 
+ Formats 
+ AAB 
+ APK 
+ AV1 
+ iLBC 
+ iSAC 
+ libvpx 
+ Lyra 
+ Protocol Buffers 
+ Ultra HDR 
+ VP3 
+ VP6 
+ VP8 
+ VP9 
+ WebM 
+ WebP 
+ WOFF2 
+ Search 
+ Googlebot 
+ Hummingbird 
+ Mobilegeddon 
+ PageRank 
+ matrix 
+ Panda 
+ Penguin 
+ Pigeon 
+ RankBrain 
+ Other 
+ Programming languages
+ Carbon 
+ Dart 
+ Go 
+ Sawzall 
+ Typefaces
+ Croscore 
+ Merriweather 
+ Noto 
+ Product Sans 
+ Roboto 
+ Software 
+ A–C 
+ Account 
+ Dashboard 
+ Takeout 
+ Ad Manager 
+ AdMob 
+ Ads 
+ AdSense 
+ Affiliate Network 
+ Alerts 
+ Allo 
+ Analytics 
+ Android Auto 
+ Android Beam 
+ Answers 
+ Arts & Culture 
+ Assistant 
+ Attribution 
+ Authenticator 
+ BebaPay 
+ Beam 
+ Blog Search 
+ Blogger 
+ Body 
+ Bookmarks 
+ Books 
+ Ngram Viewer 
+ Browser Sync 
+ Building Maker 
+ Buzz 
+ Calendar 
+ Cast 
+ Catalogs 
+ Chat 
+ Checkout 
+ Chrome 
+ Apps 
+ Experiments 
+ Dino 
+ Remote Desktop 
+ Web Store 
+ Classroom 
+ Cloud Print 
+ Cloud Search 
+ Contacts 
+ Contributor 
+ Crowdsource 
+ Currents (social app)
+ Currents (news app)
+ D–L 
+ Data Commons 
+ Dataset Search 
+ Desktop 
+ Dictionary 
+ Directory 
+ Docs Editors 
+ Docs 
+ Drawings 
+ Forms 
+ Sheets 
+ Sites 
+ Slides 
+ Vids 
+ Domains 
+ Drive 
+ Duo 
+ Earth 
+ Etherpad 
+ Expeditions 
+ Express 
+ Family Link 
+ Fast Flip 
+ FeedBurner 
+ Fi Wireless 
+ Finance 
+ Files 
+ Find Hub 
+ Fit 
+ Flights 
+ Flu Trends 
+ Fonts 
+ Friend Connect 
+ Fusion Tables 
+ Gboard 
+ Gemini 
+ Notebook 
+ Gesture Search 
+ Google+ 
+ Gmail 
+ Goggles 
+ GOOG-411 
+ Grasshopper 
+ Groups 
+ Hangouts 
+ Helpouts 
+ Home 
+ iGoogle 
+ Images 
+ Image Labeler 
+ Image Swirl 
+ Inbox by Gmail 
+ Input Tools 
+ Japanese Input 
+ Pinyin 
+ Insights for Search 
+ Jaiku 
+ Jamboard 
+ Kaggle 
+ Keep 
+ Knol 
+ Labs 
+ Latitude 
+ Lens 
+ Like.com 
+ Live Transcribe 
+ Lively 
+ M–R 
+ Map Maker 
+ Maps 
+ Maps Navigation 
+ Marketing Platform 
+ Meet 
+ Messages 
+ Moderator 
+ My Tracks 
+ Nearby Share 
+ News 
+ News & Weather 
+ News Archive 
+ Notebook 
+ Now 
+ Offers 
+ One 
+ One Pass 
+ Opinion Rewards 
+ Orkut 
+ Panoramio 
+ Patents 
+ Page Creator 
+ Pay (mobile app)
+ Pay (payment method)
+ Pay Send 
+ People Cards 
+ Person Finder 
+ Personalized Search 
+ Photomath 
+ Photos 
+ Picasa 
+ Web Albums 
+ Pixel Camera 
+ Play 
+ Books 
+ Games 
+ Music 
+ Newsstand 
+ Pass 
+ Services 
+ Podcasts 
+ Poly 
+ Postini 
+ Primer 
+ Public Alerts 
+ Public Data Explorer 
+ Question Hub 
+ Quick, Draw! 
+ Quick Search Box 
+ Quick Share 
+ Quickoffice 
+ Read Along 
+ Reader 
+ Reply 
+ S–Z 
+ Safe Browsing 
+ Santa Tracker 
+ Schemer 
+ Scholar 
+ Search 
+ AI Mode 
+ AI Overviews 
+ Knowledge Graph 
+ SafeSearch 
+ Searchwiki 
+ Shoploop 
+ Shopping 
+ Sidewiki 
+ Snapseed 
+ Socratic 
+ Sound Amplifier 
+ Spaces 
+ Sparrow (chatbot)
+ Sparrow (email client)
+ Speech Recognition & Synthesis 
+ Squared 
+ Stadia 
+ Station 
+ Store 
+ Street View 
+ Surveys 
+ Sync 
+ Tables 
+ Talk 
+ TalkBack 
+ Tasks 
+ Tenor 
+ Tez 
+ Tilt Brush 
+ Toolbar 
+ Toontastic 3D 
+ Translate 
+ Travel 
+ Trendalyzer 
+ Trends 
+ TV 
+ URL Shortener 
+ Video 
+ Voice 
+ Voice Access 
+ Voice Search 
+ Wallet 
+ Wave 
+ Waze 
+ WDYL 
+ Web Light 
+ Where Is My Train 
+ Workspace 
+ Marketplace 
+ YouTube 
+ Kids 
+ Music 
+ Premium 
+ Shorts 
+ Studio 
+ TV 
+ VR 
+ Hardware 
+ Pixel Phones 
+ Pixel 
+ 2 
+ 3 
+ 3a 
+ 4 
+ 4a 
+ 5 
+ 5a 
+ 6 
+ 6a 
+ 7 
+ 7a 
+ Fold 
+ 8 
+ 8a 
+ 9 
+ 9 Pro Fold 
+ 9a 
+ 10 
+ Pro 
+ 10 Pro Fold 
+ 11 
+ Pro 
+ 11 Pro Fold 
+ Watches
+ Watch 
+ 2 
+ 3 
+ 4 
+ Tablets
+ C 
+ Slate 
+ Tablet 
+ Laptops
+ Chromebook Pixel 
+ Pixelbook 
+ Pixelbook Go 
+ Buds 
+ Nexus 
+ Phones 
+ One 
+ S 
+ Galaxy 
+ 4 
+ 5 
+ 6 
+ 5X 
+ 6P 
+ Tablets 
+ 7 (2012)
+ 10 
+ 7 (2013)
+ 9 
+ Q 
+ Player 
+ Other 
+ Android Dev Phone 
+ Android One 
+ Cardboard 
+ Chromebit 
+ Chromebook 
+ Chromebox 
+ Chromecast 
+ Clips 
+ Daydream 
+ Fitbit 
+ Glass 
+ Googlebook 
+ Liftware 
+ Liquid Galaxy 
+ Nest 
+ smart speakers 
+ Thermostat 
+ Wifi 
+ Play Edition 
+ Project Ara 
+ OnHub 
+ Pixel Visual Core 
+ Project Iris 
+ Search Appliance 
+ Sycamore 
+ Tensor 
+ Tensor Processing Unit 
+ Titan Security Key 
+ v 
+ t 
+ e 
+ Litigation 
+ Advertising 
+ Feldman v. Google, Inc. (2007)
+ Rescuecom Corp. v. Google Inc. (2009)
+ Goddard v. Google, Inc. (2009)
+ Rosetta Stone Ltd. v. Google, Inc. (2012)
+ Google, Inc. v. American Blind & Wallpaper Factory, Inc. (2017)
+ Jedi Blue 
+ Antitrust 
+ European Union (2010–present)
+ United States v. Adobe Systems, Inc., Apple Inc., Google Inc., Intel Corporation, Intuit, Inc., and Pixar (2011)
+ Umar Javeed, Sukarma Thapar, Aaqib Javeed vs. Google LLC and Ors. (2019)
+ United States v. Google LLC (2020)
+ Epic Games v. Google (2021)
+ United States v. Google LLC (2023)
+ Intellectual
+property 
+ Perfect 10, Inc. v. Amazon.com, Inc. (2007)
+ Viacom International, Inc. v. YouTube, Inc. (2010)
+ Lenz v. Universal Music Corp. (2015)
+ Authors Guild, Inc. v. Google, Inc. (2015)
+ Field v. Google, Inc. (2016)
+ Google LLC v. Oracle America, Inc. (2021)
+ Smartphone patent wars 
+ Privacy 
+ Rocky Mountain Bank v. Google, Inc. (2009)
+ Hibnick v. Google, Inc. (2010)
+ United States v. Google Inc. (2012)
+ Judgement of the German Federal Court of Justice on Google's autocomplete function (2013)
+ Joffe v. Google, Inc. (2013)
+ Mosley v SARL Google (2013)
+ Google Spain v AEPD and Mario Costeja González (2014)
+ Frank v. Gaos (2019)
+ Other 
+ Garcia v. Google, Inc. (2015)
+ Google LLC v Defteros (2020)
+ Gonzalez v. Google LLC (2022)
+ Related 
+ Concepts 
+ " Don't be evil "
+ Gayglers 
+ Google as a verb 
+ Google bombing 
+ 2004 U.S. presidential election 
+ Google effect 
+ Googlefight 
+ Google hacking 
+ Google tax 
+ Googlewhack 
+ Googlization 
+ Illegal flower tribute 
+ Objectives and key results 
+ Rooting 
+ Search engine manipulation effect 
+ Side project time 
+ Sitelink 
+ Site reliability engineering 
+ YouTube 
+ BookTube 
+ BreadTube 
+ StudyTube 
+ YouTube Poop 
+ YouTuber 
+ list 
+ Beauty YouTuber 
+ VTuber 
+ Products Android 
+ Booting process 
+ Custom distributions 
+ Features 
+ Recovery mode 
+ Software development 
+ Street View 
+ Africa 
+ Antarctica 
+ Asia 
+ Israel 
+ Europe 
+ North America 
+ Canada 
+ United States 
+ Oceania 
+ South America 
+ Argentina 
+ Chile 
+ Colombia 
+ YouTube 
+ Channels
+ Most-subscribed 
+ Most-viewed 
+ Copyright strike 
+ Education 
+ Features 
+ Moderation 
+ Official channel 
+ Original programming 
+ Social impact 
+ Videos
+ Most-disliked 
+ Most-liked 
+ Most-viewed 
+ Other 
+ Maps pin 
+ Most downloaded Google Play applications 
+ Stadia games 
+ Documentaries 
+ AlphaGo 
+ Google: Behind the Screen 
+ Google Maps Road Trip 
+ Google and the World Brain 
+ The Creepy Line 
+ Books 
+ Google Hacks 
+ The Google Story 
+ Googled: The End of the World as We Know It 
+ How Google Works 
+ I'm Feeling Lucky 
+ In the Plex 
+ The MANIAC 
+ Popular culture 
+ Google Feud 
+ Google Me (film)
+ " Google Me " (Kim Zolciak song)
+ " Google Me " (Teyana Taylor song)
+ Is Google Making Us Stupid? 
+ Proceratium google 
+ Matt Nathanson: Live at Google 
+ The Billion Dollar Code 
+ The Internship 
+ Where on Google Earth is Carmen Sandiego? 
+ Other 
+ " Attention Is All You Need "
+ elgooG 
+ Generative pre-trained transformer 
+ " Me at the zoo "
+ Predictions of the end 
+ Relationship with Wikipedia 
+ " Reunion "
+ Italics denote discontinued products .
+ Category 
+ Outline 
+ v 
+ t 
+ e 
+ Artificial intelligence (AI) 
+ History 
+ timeline 
+ Glossary 
+ Lists
+ Algorithms 
+ Companies 
+ Institutions 
+ Projects 
+ Software
+ Open-source 
+ Proprietary 
+ Concepts 
+ Automated reasoning 
+ Automated planning 
+ Constraint satisfaction 
+ Knowledge representation 
+ Parameter 
+ Hyperparameter 
+ Loss functions 
+ Regression 
+ Bias–variance tradeoff 
+ Double descent 
+ Overfitting 
+ Clustering 
+ Gradient descent 
+ SGD 
+ Quasi-Newton method 
+ Conjugate gradient method 
+ Backpropagation 
+ Attention 
+ Convolution 
+ Normalization 
+ Batchnorm 
+ Activation 
+ Softmax 
+ Sigmoid 
+ Rectifier 
+ Gating 
+ Weight initialization 
+ Regularization 
+ Datasets 
+ Augmentation 
+ Prompt engineering 
+ Reinforcement learning 
+ Q-learning 
+ SARSA 
+ Imitation 
+ Policy gradient 
+ Diffusion 
+ Latent diffusion model 
+ Autoregression 
+ Adversary 
+ RAG 
+ Uncanny valley 
+ LLM post-training 
+ RLHF 
+ Self-supervised learning 
+ Reflection 
+ Recursive self-improvement 
+ Hallucination 
+ Word embedding 
+ Vibe coding 
+ Blended AI 
+ Open-source AI 
+ Sovereign AI 
+ Symbolic AI 
+ Neuro-symbolic AI 
+ Situated approach 
+ Actor-critic algorithm 
+ Applications 
+ Automated theorem proving 
+ General game playing 
+ Machine learning 
+ In-context learning 
+ Artificial neural network 
+ Deep learning 
+ Language model 
+ Large 
+ NMT 
+ Reasoning 
+ Model Context Protocol 
+ Intelligent agent 
+ AI agent 
+ Artificial human companion 
+ Humanity's Last Exam 
+ Lethal autonomous weapons (LAWs) 
+ Generative AI 
+ Weak AI 
+ Hypothetical
+ Artificial general intelligence (AGI) 
+ Artificial superintelligence (ASI) 
+ Agent2Agent protocol 
+ Implementations Audio–visual 
+ AlexNet 
+ WaveNet 
+ Human image synthesis 
+ HWR 
+ OCR 
+ Computer vision 
+ R-CNN 
+ Speech synthesis 
+ 15.ai 
+ ElevenLabs 
+ Speech recognition 
+ Whisper 
+ Facial recognition 
+ AlphaFold 
+ Text-to-image models 
+ Aurora 
+ DALL-E 
+ Firefly 
+ Flux 
+ GPT Image 
+ Ideogram 
+ Imagen 
+ Midjourney 
+ Recraft 
+ Stable Diffusion 
+ Text-to-video models 
+ Dream Machine 
+ Runway Gen 
+ Hailuo AI 
+ Kling 
+ Sora 
+ Seedance 
+ Veo 
+ Music generation 
+ Riffusion 
+ Suno 
+ Udio 
+ World models 
+ Genie 
+ Oasis 
+ Text 
+ List of large language models 
+ Project Debater 
+ IBM Watson 
+ IBM Watsonx 
+ Decisional 
+ AlphaGo 
+ AlphaZero 
+ OpenAI Five 
+ Self-driving car 
+ MuZero 
+ Action selection 
+ AutoGPT 
+ Robot control 
+ Reasoning systems 
+ Deductive classifiers 
+ Expert systems 
+ Inference engines 
+ Knowledge-based systems 
+ Logic programs 
+ Procedural reasoning systems 
+ Semantic reasoners 
+ Rule-based systems 
+ Cognitive architectures 
+ ACT-R 
+ Soar 
+ CLARION 
+ LIDA 
+ OpenCog 
+ Knowledge bases 
+ ConceptNet 
+ Wikidata 
+ DBpedia 
+ YAGO 
+ People 
+ Alan Turing 
+ Warren Sturgis McCulloch 
+ Walter Pitts 
+ John von Neumann 
+ Christopher D. Manning 
+ Claude Shannon 
+ Shun'ichi Amari 
+ Kunihiko Fukushima 
+ Takeo Kanade 
+ Marvin Minsky 
+ John McCarthy 
+ Nathaniel Rochester 
+ Allen Newell 
+ Cliff Shaw 
+ Herbert A. Simon 
+ Oliver Selfridge 
+ Frank Rosenblatt 
+ Bernard Widrow 
+ Joseph Weizenbaum 
+ Seymour Papert 
+ Seppo Linnainmaa 
+ Paul Werbos 
+ Geoffrey Hinton 
+ John Hopfield 
+ Jürgen Schmidhuber 
+ Yann LeCun 
+ Yoshua Bengio 
+ Lotfi A. Zadeh 
+ Stephen Grossberg 
+ Alex Graves 
+ James Goodnight 
+ Andrew Ng 
+ Fei-Fei Li 
+ Alex Krizhevsky 
+ Ilya Sutskever 
+ Oriol Vinyals 
+ Quoc V. Le 
+ Ian Goodfellow 
+ Demis Hassabis 
+ David Silver 
+ Andrej Karpathy 
+ Ashish Vaswani 
+ Noam Shazeer 
+ Aidan Gomez 
+ John Schulman 
+ Mustafa Suleyman 
+ Jan Leike 
+ Daniel Kokotajlo 
+ François Chollet 
+ Neural network
+architectures 
+ Neural Turing machine 
+ Differentiable neural computer 
+ Transformer 
+ Vision transformer (ViT) 
+ Recurrent neural network (RNN) 
+ Long short-term memory (LSTM) 
+ Gated recurrent unit (GRU) 
+ Echo state network 
+ Multilayer perceptron (MLP) 
+ Convolutional neural network (CNN) 
+ Residual neural network (RNN) 
+ Highway network 
+ Mamba 
+ Autoencoder 
+ Variational autoencoder (VAE) 
+ Generative adversarial network (GAN) 
+ Graph neural network (GNN) 
+ Political 
+ AI Cold War 
+ AI in government 
+ AI safety ( Alignment )
+ AI takeover 
+ Elections 
+ Ethics of AI 
+ EU AI Act 
+ Nationalism 
+ Precautionary principle 
+ Regulation of AI 
+ US 
+ Virtual politician 
+ Propaganda 
+ Anti-AI movement 
+ Opposition to AI data centers 
+ Social
+and economic 
+ AI boom 
+ AI bubble 
+ AI data center 
+ AI effect 
+ AI infrastructure 
+ AI literacy 
+ AI slop 
+ AI winter 
+ Anthropomorphism 
+ Arms race 
+ Competition 
+ Environmental impact 
+ Explainable AI 
+ Generative engine optimization 
+ In architecture 
+ In education 
+ In fiction 
+ In healthcare 
+ psychosis 
+ In marketing 
+ In video games 
+ In visual art 
+ Military applications 
+ AI warfare 
+ Workplace impact 
+ Category 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Google_Brain&oldid=1387063339 " 
+ Categories : 2011 establishments in California 
+ 2023 disestablishments in California 
+ Applied machine learning 
+ Artificial intelligence researchers 
+ Defunct organizations based in California 
+ Google 
+ American companies disestablished in 2023 
+ Hidden categories: Articles with short description 
+ Short description is different from Wikidata 
+ Use mdy dates from November 2024 
+ Articles containing potentially dated statements from 2021 
+ All articles containing potentially dated statements 
+ Search 
+ Search 
+ Google Brain 
+ 18 languages 
+ Add topic

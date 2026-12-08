@@ -1,0 +1,919 @@
+{
+ "date": "2026-12-09",
+ "days": 7,
+ "summary": "YouTube確認: 30/30チャンネル、新着73本",
+ "checked": [
+  {
+   "channel_id": "UC5qxlwEKM7-5YZudb24l0bg",
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "channel_id": "UCXi7Hg2nSB40ujzM2CMtF-Q",
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+   "name": "TBPN",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+   "name": "a16z",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "channel_id": "UCWrF0oN6unbXrWsTN7RctTw",
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UC6t1O76G0jYXOAoYCm153dA",
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+   "name": "Latent Space",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "name": "OpenAI",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "channel_id": "UCCb9_Kn8F_Opb3UCGm-lILQ",
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 15
+  },
+  {
+   "channel_id": "UCM1guA1E-RHLO2OyfQPOkEQ",
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "channel_id": "UCG_oqDSlIYEspNpd2H4zWhw",
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "channel_id": "UC8yHePe_RgUBE-waRWy6olw",
+   "name": "PIVOT",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 15
+  },
+  {
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 10
+  },
+  {
+   "channel_id": "UCamllJQ7YaqaDNMCWgonj2w",
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCIBgYfDjtWlbJhg--Z4sOgQ",
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "channel_id": "UCmeNQxKCoV3cULPuPbcj7Ag",
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "lJZCN_1tUb0",
+   "channel": "Colin and Samir",
+   "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+   "kind": "起業・クリエイター",
+   "title": "The 4 Types of Shows (According to The Try Guys)",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=lJZCN_1tUb0",
+   "description": ""
+  },
+  {
+   "id": "wWvvTEZN1SU",
+   "channel": "Y Combinator",
+   "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+   "kind": "起業",
+   "title": "Thank you for an amazing time Taipei 🇹🇼",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=wWvvTEZN1SU",
+   "description": ""
+  },
+  {
+   "id": "S_BFYJ7uN0w",
+   "channel": "20VC with Harry Stebbings",
+   "channel_id": "UCf0PBRjhf0rF8fWBIxTuoWA",
+   "kind": "VC",
+   "title": "Why One Buyer Wouldn’t Even Test an Nvidia Rival’s Chip",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=S_BFYJ7uN0w",
+   "description": "What if your customers won’t even try your chip? \n\nSteve Jurvetson, co-founder of Future Ventures, says one buyer feared that testing a startup’s chips could put their next Nvidia allocation at risk. \nNobody at Nvidia had told them that."
+  },
+  {
+   "id": "yR8UCrQQ-os",
+   "channel": "TBPN",
+   "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+   "kind": "AI・テック",
+   "title": "Encryption Research Pause, California AI Safety Audit Force, Jensen's 2nd Act, TBPN in GQ",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=yR8UCrQQ-os",
+   "description": "00:01:05 OpenAI and Anthropic Tighten Security\n00:06:25 Clav and Lil Pump Weigh in on Crypto Security\n00:17:23 OpenAI Doubles Down on Ads\n00:22:02 California Seeks to Audit AI Labs\n00:34:32 TBPN Makes GQ Debut\n00:37:19 The Future of Britain's Who's Who\n00:46:35 Wall Street's Elite Tailor\n00:49:16 The King of Xmas Goes to War\n00:56:18 Martin Escobarri is co-president and head of global growth equity at General Atlantic, with experience as both an entrepreneur and investor. Martin discusses his career journey, lessons from past technology cycles, disciplined growth-equity investing, AI’s transformative potential, portfolio diversification, and emerging AI opportunities in Latin America.\n01:17:47 Allie Kline discusses her role as interim CEO of Known, her passion for the Boston Celtics, and h"
+  },
+  {
+   "id": "9ajqQ1u5pfI",
+   "channel": "TBPN",
+   "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+   "kind": "AI・テック",
+   "title": "The Tesla-SpaceX Merger Is Cancelled",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=9ajqQ1u5pfI",
+   "description": "Sign up for TBPN’s daily newsletter at TBPN.com\n\nFollow TBPN:\nhttps://TBPN.com\nhttps://x.com/tbpn\nhttps://open.spotify.com/show/2L6WMqY3GUPCGBD0dX6p00?si=674252d53acf4231\nhttps://podcasts.apple.com/us/podcast/technology-brothers/id1772360235\nhttps://www.youtube.com/@TBPNLive"
+  },
+  {
+   "id": "2tPJ6bfIc8U",
+   "channel": "TBPN",
+   "channel_id": "UC-DRzaGnL_vtBUpCFH5M0tg",
+   "kind": "AI・テック",
+   "title": "SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta’s New App: IRL | Diet TBPN",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=2tPJ6bfIc8U",
+   "description": "Sign up for TBPN’s daily newsletter at TBPN.com\n\nDiet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after.\n\nDescribed by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella.\n\nTBPN is made possible by:\nRamp - https://ramp.com\nPublic - https://public.com\nCisco - https://www.cisco.com\nConsole - https://www.console.com\nCrowdStrike - https://www.crowdstrike.com\nFigma - https://www.figma.com\nLambda - https://lambda.ai\nMongoDB - https://www.mongodb.com\nNYSE - https://www.nyse.com\nRailway - https://railway.com\nShopify - http"
+  },
+  {
+   "id": "Y90vhs_35ZI",
+   "channel": "All-In Podcast",
+   "channel_id": "UCESLZhusAkFfsNsApnjF_Cg",
+   "kind": "VC・テック",
+   "title": "Databricks CEO: Companies Are Afraid to Unleash AI",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=Y90vhs_35ZI",
+   "description": "Thanks to our partner for making this possible:\n\nAirwallex is a leading global payments and financial platform for modern businesses, offering trusted solutions to manage everything from business accounts, payments, treasury, and spend management to embedded finance. Learn more at https://airwallex.com/allin\n\nFollow the besties: \nhttps://x.com/chamath\nhttps://x.com/Jason\nhttps://x.com/DavidSacks\nhttps://x.com/friedberg\n\nFollow on X:\nhttps://x.com/theallinpod\n\nFollow on Instagram:\nhttps://www.instagram.com/theallinpod\n\nFollow on TikTok:\nhttps://www.tiktok.com/@allin\n\nFollow on LinkedIn: \nhttps://www.linkedin.com/company/allinpod\n\nIntro Music Credit:\nhttps://rb.gy/tppkzl\nhttps://x.com/yung_spielburg\n\nIntro Video Credit:\nhttps://x.com/TheZachEffect\n\n#allin #tech #news"
+  },
+  {
+   "id": "HqgS4PBNJdY",
+   "channel": "a16z",
+   "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+   "kind": "VC",
+   "title": "Mark Hyman rarely snacks.",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=HqgS4PBNJdY",
+   "description": "Mark Hyman, co-founder of Function Health, on staying out of what he calls a food emergency.\n\nThe idea is that once blood sugar drops, willpower rarely wins, so the fix is to pack food before it happens.\n\nHe’s joined by a16z partner Daisy Wolf to share the routine he follows.\n\nWatch the full episode on The a16z Show."
+  },
+  {
+   "id": "ly7cXmnB1-Y",
+   "channel": "a16z",
+   "channel_id": "UC9cn0TuPq4dnbTY-CBsm8XA",
+   "kind": "VC",
+   "title": "Why AI Could Launch a New Generation of Movie Studios | Jeffrey Katzenberg",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=ly7cXmnB1-Y",
+   "description": "When Jeffrey Katzenberg first saw Pixar’s Luxo Jr., he saw a new creative medium. Decades later, an AI-generated animated scene gave him the same feeling.\n\nKatzenberg looks back at the resistance Pixar faced inside Hollywood, including the fight to get Toy Story made, and argues that today’s backlash to AI follows a familiar pattern. His case is not that AI will make movies on its own, but that new tools can dramatically expand what artists are able to make and who can afford to make it.\n\nHe also explains why Silicon Valley and Hollywood need each other, where AI companies have mishandled the story, and why consent, ownership, and compensation have to be part of the next creative era.\n\nTimestamps:\n00:00 Intro\n00:56 The AI scene that felt like Luxo Jr.\n03:21 Trying to buy Pixar from Steve J"
+  },
+  {
+   "id": "RgKcyG61-3Y",
+   "channel": "Latent Space",
+   "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+   "kind": "AI技術",
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+   "description": "Apify paid developers over $2 million in October, four times what it paid a year earlier. What are people buying? Often it’s a small piece of software that does one job, like pulling event listings from Luma.\n\nAt AI Engineer CODE, Apify cofounder and CEO Jan Čurn joins swyx to talk about who builds those tools, how they get paid, and what changes when the customer is an AI agent.\n\n• How Jan got into the AI Engineer MCP track using MCP\n• What makes a scraper worth maintaining for just 20 customers\n• Why an agent might need a wallet when it already has an API key\n• How to quote a price before you know how many results a job will return\n• The three-digit invoice number that capped Apify at 1,000 invoices a day\n• Is Apify the OpenRouter for tools?\n\nThanks to Jira by Atlassian for sponsoring th"
+  },
+  {
+   "id": "Ra9R_egIXLQ",
+   "channel": "Latent Space",
+   "channel_id": "UCxBcwypKK-W3GHd_RZ9FZrQ",
+   "kind": "AI技術",
+   "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+   "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44\n\nA single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is for one patient. How do you get the economics of mass production when the batch size stays at one?\n\nWe visited Fred Parietti, MIT robotics PhD and cofounder and CEO of Multiply Labs, to see his answer. Multiply builds robots that can work with equipment drugmakers already use. As Fred puts it, “Our motto is never mess with biology.”\n\nWhere does physical AI earn its keep? Fred says his team can hand-code most of the work. It’s the last 5–10% of oddball tasks that make learning from demonstrations worth the trouble. Even collecting those demonstrations poses a problem. Give an expert a joystick an"
+  },
+  {
+   "id": "xs5EmF0Wg_g",
+   "channel": "OpenAI",
+   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "kind": "AI企業(公式)",
+   "title": "How Sierra used Codex to test 100+ pull requests",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+   "description": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work would have taken him at least three months without it.\n\nAllen explains how Codex agents wrote pull requests in parallel and how he had Codex test each one in a browser. Before rolling out 80 permissions across Sierra, he could see which scenarios Codex had checked.\n\nRead Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
+  },
+  {
+   "id": "jMTZpXBFiaw",
+   "channel": "OpenAI",
+   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "kind": "AI企業(公式)",
+   "title": "How Sierra built role-based access control in 2 days with Codex",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=jMTZpXBFiaw",
+   "description": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen estimates the overhaul would have taken him at least three months without Codex.\n\nRead Sierra’s story: https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
+  },
+  {
+   "id": "bZEEQGVNAdA",
+   "channel": "OpenAI",
+   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+   "kind": "AI企業(公式)",
+   "title": "How ChatGPT saved my wedding",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA",
+   "description": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites.\n\nLearn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/"
+  },
+  {
+   "id": "Np09kWcQXzU",
+   "channel": "Google DeepMind",
+   "channel_id": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+   "kind": "AI企業(公式)",
+   "title": "Nano Banana 3: Built for creative work",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "description": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt.\n\nNano Banana 3 is rolling out globally across Google products including the Gemini app, the Gemini API, Gemini for business and more. Features, limits and availability vary by product, country, and plan (18+). \n\nLearn more: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\n\nStart building in Google AI Studio: https://aistudio.google.com/"
+  },
+  {
+   "id": "rlro5E4qhkw",
+   "channel": "NVIDIA",
+   "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "kind": "半導体(公式)",
+   "title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=rlro5E4qhkw",
+   "description": "“RTX Spark is the first system where I don’t have to compromise.”\n\nGerardo uses on-device AI to turn his family's ideas into personalized bedtime stories, all on the same laptop he takes on the road for work and gaming.\n\nLearn more about RTX Spark: https://www.nvidia.com/en-us/products/rtx-spark/"
+  },
+  {
+   "id": "3GC2Km67WVk",
+   "channel": "NVIDIA",
+   "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "kind": "半導体(公式)",
+   "title": "How Emerging Technologies Are Driving Scientific Breakthroughs",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=3GC2Km67WVk",
+   "description": "\"Explore how the Genesis Mission is bringing accelerated computing, scientific software, and open models to national labs and universities. This GTC Washington, D.C. fireside chat looks at how those capabilities and research partnerships can help address challenges in energy, health, and national security.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/\""
+  },
+  {
+   "id": "QBOMbphmJQI",
+   "channel": "NVIDIA",
+   "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "kind": "半導体(公式)",
+   "title": "Reindustrializing America: Advanced Semiconductors and AI Supply Chains",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=QBOMbphmJQI",
+   "description": "Explore how NVIDIA and its partners are investing in U.S. semiconductor manufacturing and the AI supply chain. This GTC Washington, D.C. panel looks at how bringing advanced manufacturing closer to home can strengthen supply chains, create jobs, and support local communities.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/"
+  },
+  {
+   "id": "Jc46W--7qZ8",
+   "channel": "NVIDIA",
+   "channel_id": "UCHuiy8bXnmK5nisYHUd1J5g",
+   "kind": "半導体(公式)",
+   "title": "Securing AI Agents With Open Models and Real-Time Controls",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+   "description": "\"How can teams control what AI agents access and do? This GTC Washington, D.C. panel explores limited permissions, real-time monitoring, and intervention to stop unsafe actions and how open models can give cyber defenders a speed and cost advantage.\n\nWatch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/\""
+  },
+  {
+   "id": "evocl6-6RsY",
+   "channel": "Microsoft Research",
+   "channel_id": "UCCb9_Kn8F_Opb3UCGm-lILQ",
+   "kind": "AI企業(公式)",
+   "title": "Once in a life time chance to rebuild education # #science #ai #microsoftresearch",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=evocl6-6RsY",
+   "description": ""
+  },
+  {
+   "id": "4fDnDFHC0PU",
+   "channel": "Microsoft Research",
+   "channel_id": "UCCb9_Kn8F_Opb3UCGm-lILQ",
+   "kind": "AI企業(公式)",
+   "title": "Children are natural learners. Are schools holding them back? #microsoftresearch",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=4fDnDFHC0PU",
+   "description": ""
+  },
+  {
+   "id": "6pVLnW3qsts",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "We have many questions and inadequate answers from Nvidia, says Sen. Dave McCormick",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=6pVLnW3qsts",
+   "description": "Three defendants were charged with conspiring to divert computer servers using Nvidia’s technology to China, the Department of Justice announced. Sen. Dave McCormick, R-Pa., joins 'Power Lunch' to discuss this news along with Nvidia CEO Jensen Huang's Hill testimony last week."
+  },
+  {
+   "id": "WwY_ltkJtEo",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "FDIC's Travis Hill: We're very focused on interest rate risk",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=WwY_ltkJtEo",
+   "description": "CNBC’s Leslie Picker and Travis Hill, FDIC Chairman, join 'Closing Bell' to discuss Indiana-based United Fidelity being put into FDIC receivership, a potential Fed rate hike this week, cyber risks, and more."
+  },
+  {
+   "id": "qQNyPGpiDBk",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Market Close: Stocks Post Gains, Tesla Down As Merger Talks End, Fed Poised For Rate Hike",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=qQNyPGpiDBk",
+   "description": "The CNBC Business News Update with Jill Schneider features market numbers & news with CNBC expert analysis and sound from top business names. Updated throughout the business day. Visit https://www.cnbc.com/ for more.\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\n\nTurn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide.\n\nConnect with CNBC News Online\nGet the latest news: http://www.cnbc.com/\nFollow CNBC on LinkedIn: https://cnb.cx/LinkedInCNBC\nFollow CNBC News on Ins"
+  },
+  {
+   "id": "J6DTFkBUgEE",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Big Technology's Alex Kantrowitz: Congress' questions to Sec. Lutnick will be 'pretty harsh'",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=J6DTFkBUgEE",
+   "description": "Big Technology founder Alex Kantrowitz joins \"Squawk on the Street' to discuss Jensen Huang's congressional testimony, chip export policy, and more."
+  },
+  {
+   "id": "HXXFEB7Ti8Q",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Anthropic to prohibit using Claude for work on breaking cryptography",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=HXXFEB7Ti8Q",
+   "description": "CNBC's Kate Rooney has an update on Anthropic's new announcement on cyber safeguards."
+  },
+  {
+   "id": "WZ4qUUS4Pyk",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Republicans make final push to pass a congressional stock trading ban this session",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=WZ4qUUS4Pyk",
+   "description": "Republicans are making a final push to ban congressional stock trading this term, but previous efforts to do so have failed. Democrats say next Congress will be different. CNBC's Justin Papp went to Capitol Hill to speak with Rep. Seth Magaziner (D-RI), a long-time proponent of a congressional stock ban, about why legislation has been so hard to pass and whether the incoming Congress will finally succeed in passing a ban."
+  },
+  {
+   "id": "TBX0YVw1Bb8",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Direct TPU sales help Alphabet bypass power bottleneck",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=TBX0YVw1Bb8",
+   "description": "CNBC's MacKenzie Sigalos reports on what in part is driving Google's push into Nvidia's territory."
+  },
+  {
+   "id": "J-wtTMkjcvI",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Squawk Pod: New rules: AI frameworks, NYC taxes, alts in 401(k)s - 12/08/26 | Audio Only",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=J-wtTMkjcvI",
+   "description": "Microsoft has released its first update in three years: a new framework for AI. Microsoft President and Vice Chair Brad Smith discusses regulation, safety, and the tech giant’s five guiding principles for AI. As Microsoft’s former General Counsel, Smith weighs in on the Nvidia hearings on Capitol Hill, including Jensen Huang’s and Tim Teter’s contradictory testimonies. Tesla and SpaceX shares are under pressure after talks of a merger ended over valuation disagreements. The Department of Labor is launching an initiative to bring alternative assets to 401(k)s, and Labor Secretary Keith Sonderling shares the details. Plus, New York Mayor Zohran Mamdani has unveiled his plan to tax the rich, and U.S. Rep. Alexandria Ocasio-Cortez (D-NY) has announced her plan to run for Senate in 2028.\n\nIn th"
+  },
+  {
+   "id": "KABDMBvjIqE",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Market Midday: Stocks Turn Positive, Nvidia Slides Again, Tesla Slips After Merger Talks End",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=KABDMBvjIqE",
+   "description": "The CNBC Business News Update with Jill Schneider features market numbers & news with CNBC expert analysis and sound from top business names. Updated throughout the business day. Visit https://www.cnbc.com/ for more.\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\n\nTurn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide.\n\nConnect with CNBC News Online\nGet the latest news: http://www.cnbc.com/\nFollow CNBC on LinkedIn: https://cnb.cx/LinkedInCNBC\nFollow CNBC News on Ins"
+  },
+  {
+   "id": "-u3nv1bOccQ",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Nvidia general counsel Teter: Nvidia added Megaspeed to its no-sell list in October 2025",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=-u3nv1bOccQ",
+   "description": "CNBC's Eamon Javers reports the latest news surrounding Nvidia general counsel Tim Teter's congressional testimony."
+  },
+  {
+   "id": "MvFUMYt1fpE",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "We need rules around AI security and safety, says former assistant attorney general Jonathan Kanter",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=MvFUMYt1fpE",
+   "description": "Jonathan Kanter, former assistant attorney general, joins 'Squawk on the Street' to discuss cybersecurity policy, competition between artificial intelligence companies, and more."
+  },
+  {
+   "id": "19ktjAAf_lE",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "The Woman Reskilling America for AI: Bijal Shah, CEO of Guild",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=19ktjAAf_lE",
+   "description": "Guild CEO Bijal Shah joins CNBC’s Julia Boorstin to discuss how employers can prepare workers for AI through upskilling, reskilling and new career pathways. Shah explains why AI adoption takes more than access to tools, and how peer learning can help. She warns that unequal access could widen gender and socioeconomic gaps, and reflects on stepping into the CEO role during a sudden leadership transition."
+  },
+  {
+   "id": "P9XYj5BWku0",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "U.S. Treasury Secretary Scott Bessent holds press conference on Iran sanctions — 12/08/2026",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=P9XYj5BWku0",
+   "description": "Secretary Scott Bessent delivers remarks on the U.S.'s Operation Outcast plan to tighten sanctions on Iran.\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\nTurn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide.\n\nConnect with CNBC News Online\nGet the latest news: http://www.cnbc.com/\nFollow CNBC on LinkedIn: https://cnb.cx/LinkedInCNBC\nFollow CNBC News on Instagram: https://cnb.cx/InstagramCNBC\nFollow CNBC News on Facebook: https://cnb.cx/LikeCNBC\nFollow CNBC on Thre"
+  },
+  {
+   "id": "pgco60zZAHE",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Fed rate decision: What to expect in the bond market",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=pgco60zZAHE",
+   "description": "How to position your portfolio in the bond market ahead of Fed Chair Kevin Warsh's next signal on rates amid stock market jitters, according to Pimco's Jerome Schneider and Wolfe Research's Stephanie Roth."
+  },
+  {
+   "id": "tURgg7wwaKQ",
+   "channel": "CNBC Television",
+   "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+   "kind": "経済ニュース",
+   "title": "Market Open: Stocks Higher, Tesla Shares Under Pressure, Fed Meeting Begins",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=tURgg7wwaKQ",
+   "description": "The CNBC Business News Update with Jill Schneider features market numbers & news with CNBC expert analysis and sound from top business names. Updated throughout the business day. Visit https://www.cnbc.com/ for more.\n\nFor access to live and exclusive video from CNBC subscribe to CNBC PRO: https://cnb.cx/42d859g\n\n» Subscribe to CNBC TV: https://cnb.cx/SubscribeCNBCtelevision\n» Subscribe to CNBC: https://cnb.cx/SubscribeCNBC\n» Watch CNBC on the go with CNBC+: https://www.cnbc.com/WatchCNBCPlus\n\n\nTurn to CNBC TV for the latest stock market news and analysis. From market futures to live price updates CNBC is the leader in business news worldwide.\n\nConnect with CNBC News Online\nGet the latest news: http://www.cnbc.com/\nFollow CNBC on LinkedIn: https://cnb.cx/LinkedInCNBC\nFollow CNBC News on Ins"
+  },
+  {
+   "id": "YhyYccfh-PU",
+   "channel": "NewsPicks",
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "kind": "経済ニュース(日本語)",
+   "title": "【大腸がん予防】歯周病と大腸がんの関係性とは？　#大腸がん #歯周病 #腸内環境 #腸活 #健康習慣 #HEALTHHACKER #NewsPicks #医師解説",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=YhyYccfh-PU",
+   "description": "HEALTH HACKER:大腸がん予防は「口」から？歯周病とがんの新常識\n\nこのショート動画の本編は、\nこのチャンネルのプロフィールページのリンクから視聴いただけます。\n\nNewsPicksで\n大腸がん予防は「口」から？歯周病とがんの新常識\nで検索することで、本編動画がみつかります。\n\n本編動画のURLはこちら\nhttps://newspicks.com/live-movie/7957\n\n#大腸がん #歯周病 #腸内環境 #腸活 #健康習慣 #HEALTHHACKER #NewsPicks #医師解説"
+  },
+  {
+   "id": "hcI2ET1RdTs",
+   "channel": "NewsPicks",
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "kind": "経済ニュース(日本語)",
+   "title": "【167年の難問】数学者とClaudeがたった6週間で解いた #数学 #リーマン予想 #Claude #OpenAI #囲碁",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=hcI2ET1RdTs",
+   "description": "NewsPicksで\n【絶望】アンソロピック、まもなくノーベル賞を超えます\nで検索することで、本編動画がみつかります。\n\n本編動画のURLはこちら\nhttps://newspicks.com/live-movie/8053/\n\n#数学 #リーマン予想 #Claude #OpenAI #囲碁\n\nプロフィールページのリンクから、NewsPicksオリジナル記事と動画が見放題になる10日間無料トライアルに申し込めます。"
+  },
+  {
+   "id": "qZaVSg8UC6Y",
+   "channel": "NewsPicks",
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "kind": "経済ニュース(日本語)",
+   "title": "目に寿命はない？100歳まで見える目を保つための最新眼科医療【山本康博/Dr.もさり×出原佳代子×梶原一人】HEALTH HACKER",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=qZaVSg8UC6Y",
+   "description": "番組のフル視聴はこちらから\nhttps://npx.me/s/YKFkDnvT\n\n10日間無料トライアル実施中\nhttps://s.npx.me/ySXyEJt8\n_____\n\nあなたのパフォーマンスを最新の科学と実践でアップデートする、超・実践的ヘルスケア新番組『HEALTH HACKER』\n近くの文字がかすむ、黒板やモニターが急にぼやける——若い世代に増えている「スマホ老眼」。\n一時的なピントのずれは、遠くを見る習慣で戻せる？\n\n目は体の中で唯一、血管を直接見られる組織。目の検査からは、日本人の失明原因第1位とされる緑内障だけでなく、糖尿病や全身の血管の状態まで見えてくるという。\nレーシックとICLの違い、ブルーベリーやルテインの本当の役割まで、眼科医が解説する。\nさらに、ブルーライトカットメガネや「視力が上がる」トレーニングは、眼科医の目から見ると意味がないという。\n「目には寿命はない」。温めとまばたきから始める、100歳まで見える目をつくるアイケアハック術に迫る。\n\n※全編はプレミアム会員のみご視聴いただけます。\n\n＜出演者＞\n ・山本康博/Dr.もさり（総合内科・呼吸器専門医／富裕層専門パーソナルドクター）\n https://note.com/mosarinko\n https://x.com/drmosari\n ・出原佳代子（株式会社ワールドフィット）\n https://instagram.com/kayochanlifestyle\n ・梶原一人（眼科かじわらアイ・ケア・クリニック院長）\n\n#目の健康 #スマホ老眼 #眼科医 #HEALTHHACKER #NewsPicks"
+  },
+  {
+   "id": "pjtOqnWEtLM",
+   "channel": "NewsPicks",
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "kind": "経済ニュース(日本語)",
+   "title": "【石丸伸二絶賛】地方ビジネスの成功モデルを確立/資本金10万円の無謀なホテル事業を成功に導いた「3%戦略」【石丸伸二×山中大介】THE BOOSTERS.",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=pjtOqnWEtLM",
+   "description": "番組のフル視聴（48分）はこちらから\nhttps://npx.me/s/UVKQsPRq\n\n10日間無料トライアル実施中\nhttps://s.npx.me/ySXyEJt8\n_____\n\n「人生最大のリスクは、死ぬ時に後悔すること」\n\n大手・三井不動産を辞め、縁もゆかりもない山形・庄内へ移住。\n資本金わずか10万円で立ち上げた会社を、\n累計約75億円を調達するグループへと成長させたのが、\n株式会社SHONAI代表の山中大介氏である。\n\n新幹線も通らない\"陸の孤島\"の田んぼのど真ん中に、\nなぜ世界的建築家とホテルを建てることができたのか？\n\n銀行から「お金は貸せません」と突き返された状態から、\nどうやって地域を巻き込み、圧倒的な実績を叩き出していったのか？\n\nその裏にあるのは、常識にとらわれないユニークなキャリア形成と\n経営手腕、そしてゼロから仲間を増やす独自の「3%理論」だった。\n\nさらに、幼少期のオランダでの原体験や大学時代のアメフト挑戦など、\n逆境の中で培われた「ある生存本能」が、\nそのまま現在のビジネスを動かす突破力へと繋がっていく。\n\n地方創生のリアルと、何もない場所から熱狂を生み出すための思考法に迫る。\n\n【目次】\n00:00 オープニング\n01:44 田んぼのホテル「水田テラス」とは\n05:55 三井不動産を辞め、山形で「社内ニート」に\n18:26 資本金10万円から始めたホテル開業\n31:26 「3%：94%：3%」の法則\n37:40 体育会系の原点、オランダとアメフト\n\n※全編はプレミアム会員のみご視聴いただけます。\n\nゲスト：山中大介（株式会社SHONAI 代表取締役）\n\n#石丸伸二 #地方移住 #脱サラ #起業 #THEBOOSTERS #NewsPicks"
+  },
+  {
+   "id": "z7fzmX1o0oI",
+   "channel": "NewsPicks",
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "kind": "経済ニュース(日本語)",
+   "title": "【マンネリ夫婦】実は幸せの形？#newspicks",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=z7fzmX1o0oI",
+   "description": "新たなスマホ特化型オリジナル番組「IN MY OPINION」。\n「IN MY OPINION」は、直近で話題になったニュース、トピックスなどを、NewsPicksのプロピッカーや有識者たちが、各々の得意分野・独自の視点を交えながら１分で解説配信する番組です。\n\n#shorts  #newspicks #inmyopinion"
+  },
+  {
+   "id": "gvkrKi38IAY",
+   "channel": "NewsPicks",
+   "channel_id": "UCfTnJmRQP79C4y_BMF_XrlA",
+   "kind": "経済ニュース(日本語)",
+   "title": "【前田裕二×田中渓】人格競争の時代  #前田裕二 #田中渓 #NewsPicks #人間力 #キャリア戦略 #ビジネススキル #自己啓発 #MONEYandMATE",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=gvkrKi38IAY",
+   "description": "MONEY&MATE：ライバルを凌駕する「最強人材」の条件【前田裕二×田中渓】\n\nこのショート動画の本編は、\nこのチャンネルのプロフィールページのリンクから視聴いただけます。\n\nNewsPicksで\nライバルを凌駕する「最強人材」の条件【前田裕二×田中渓】\nで検索することで、本編動画がみつかります。\n\n本編動画のURLはこちら\nhttps://newspicks.com/live-movie/7949\n\n#前田裕二 #田中渓 #NewsPicks #人間力 #キャリア戦略 #ビジネススキル #自己啓発 #MONEYandMATE"
+  },
+  {
+   "id": "vmICxm5ybS0",
+   "channel": "ReHacQ-リハック-",
+   "channel_id": "UCG_oqDSlIYEspNpd2H4zWhw",
+   "kind": "経済・政治(日本語)",
+   "title": "【特別出演！黒田前日銀総裁】激白！これまでの日本経済！デフレ脱却への覚悟とは？安倍総理との秘話とは？【ReHacQ後藤達也vs物価高】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=vmICxm5ybS0",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n後藤達也MC「あつまれ！経済の森」！\n今回は、日銀前総裁・黒田東彦さんにお越しいただき、\n「安倍総理からの突然の総裁任命」\n「デフレ脱却への覚悟の任期10年間」\n「安倍総理との2人きりの秘話」\n「デフレ脱却への覚悟」\n「異次元の金融緩和の本音」\nなど、たっぷりとお時間いただき、詳しくお話をお伺いしました。\n\n出演者：\n黒田東彦 (日本銀行前総裁)\n後藤達也（元日経新聞記者　ジャーナリスト）\n\n▼黒田さんの著書はこちら▼\n独白―デフレとの闘い　異次元緩和の10年と物価安定の真実\nhttps://amzn.asia/d/02M0SzoO\n\n▼おすすめ動画▼\n【後藤達也vs今野忍】初対談！政治＆経済記者が高市内閣を徹底深掘り【ReHacQ】\nhttps://youtu.be/rcV7lBYsVHk\n\n【後藤達也vs安倍晋三のブレーン】高市政権への提言！サナエノミクス今後どうなる？【ReHacQ高橋弘樹vs本田悦朗】\nhttps://youtu.be/ts5L6Gr-GwU\n\n【高市早苗のブレーン】緊急出演！責任ある積極財政…真の意味とは？【後藤達也vs藤井聡vsReHacQ高橋弘樹】\nhttps://youtu.be/NnEZ6wVBVEM\n\n●ReHacQアプリ　登録お願いします！\n＜無料会員登録＞\n・iOS版URL\nhttps://apps.apple.com/jp/app/rehacq/id6738078112\n・Android版URL\nhttps://play.google.com/store/apps/details?id=jp.co.tonari.rehacq\n・WEB版URL\nhttps://rehacq.com/home\n\n＜有料会員登録はこちらから↓＞\nhttps://rehacq.co"
+  },
+  {
+   "id": "id0u5MmuTIE",
+   "channel": "ReHacQ-リハック-",
+   "channel_id": "UCG_oqDSlIYEspNpd2H4zWhw",
+   "kind": "経済・政治(日本語)",
+   "title": "【重度障害の性】赤裸々告白！恋愛・性行為…28歳手足動かない…どうしてる？なぜ一人暮らし？稼ぎは？【ReHacQ vs乙武洋匡vsウッディ】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=id0u5MmuTIE",
+   "description": "新たな視点で経済・社会を見つめ直すビジネス動画メディア「ReHacQ」！\n\n新番組【ReHacQ大満足！】\nこの番組は、人とはちょっとだけ変わった境遇や試練を抱えているけれど、人生を大満足なくらい生ききったり、楽しんでいる人たちとまったり雑談する番組です！\n\n今回は、乙武洋匡さんと、\n筋力低下と筋萎縮を引き起こす進行性の難病「脊髄性筋萎縮症(SMA)」 を生後間もなく発症し、現在は、ほぼ寝たきりで一人暮らし生活を送る28歳のウッディさんにお越しいただき、\n障がい者の性のリアルとは？\n恋愛は？\n誹謗中傷への思い…\nこれからの夢は？\nなど、幅広くお話しいただきました\n\n出演者：\nウッディ\n乙武洋匡\n\n▼ウッディさんの著書はこちら▼\n右手の指先だけで夢をかなえる 寝たきり系男子ウッディの日々\nhttps://amzn.asia/d/0dq5fZT9\n\n▼この動画の前編はこちら▼\n【ReHacQvs重度障害】両手両足動かない…28歳難病との闘い！人生幸せ…なぜ？仕事はどうしている？【乙武洋匡vsウッディ】\nhttps://youtu.be/VCzn9kFhy1Q\n\n▼おすすめ動画▼\n【辞め文藝春秋vs東留伽】マスメディア報じない…日本ではなぜ着床前診断が規制されるのか？障害者と遺伝病患者の知られざる歴史【ReHacQ】\nhttps://youtu.be/_G3BCWPi0qM\n\nこの動画の前編はこちら\n【高橋弘樹vs濱田祐太郎】盲目芸人の本音！今が1番楽しい...なぜ？テレビ業界の光と影...人生の幸福論とは【ReHacQ】\nhttps://youtu.be/AUGL1hwSnKc\n\n【ひろゆきvs乙武洋匡】人生恨んだことがない！根っからのポジティブ思考…なぜ？【西田亮介ReHacQ】\nhttps://youtu.be/cxsbMe0Tsi0\n\n●ReHacQアプリ　登録お願いしま"
+  },
+  {
+   "id": "KVAo0_XpxmQ",
+   "channel": "PIVOT",
+   "channel_id": "UC8yHePe_RgUBE-waRWy6olw",
+   "kind": "ビジネス(日本語)",
+   "title": "【中国は倒れない。中国崩壊論への警鐘と日本の戦略】「日本の90年代」との違い／3つの神話／不動産、借金、内需／中国への依存が上昇／日本主導の経済版NATO／半導体素材という最強カード／報復への備え",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=KVAo0_XpxmQ",
+   "description": "━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=274hot9w&redirect=https://pivotmedia.co.jp/movie/15397\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15397&display_type=article&override=true\n\n＜ゲスト＞\n田村耕太郎｜シンガポール国立大学 リー・クアンユー公共政策大学院 兼任教授\n早大卒、慶大MBA、イエール大院等修了。山一證券、大阪日日新聞社長を経て参院議員。\n14年よりシンガポール国立大兼任教授。22年～26年一橋大ビジネススクールICS客員教授。22年よりカリフォルニア大で「アメリカ地政学プログラム」を主宰。メルマガを配信中:https://www.mag2.com/m/0001374391\n\n＜目次＞\n00:00　中国崩壊論からの脱却\n04:38　倒れない中国製造業の実態\n11:53　経済版NATO構想の全貌\n16:37　急所の技術を外交カードへ\n22:42　激動の世界で日本が生き残る道\n\nサムネイル\n写真：iStock\n\n#日本 #中国 #崩壊 #警鐘 #戦略 #90年代 #神話 #不動産 #借金 #内需"
+  },
+  {
+   "id": "KBobvzng-V8",
+   "channel": "PIVOT",
+   "channel_id": "UC8yHePe_RgUBE-waRWy6olw",
+   "kind": "ビジネス(日本語)",
+   "title": "【2027年日銀利上げは2%台まで？】“ミスター経済指標“藤代宏一が予測/日経平均7万円再び？/植田総裁の会見を読み解く/杉村太蔵が聞く【セクター超分析】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=KBobvzng-V8",
+   "description": "収録日：12月4日（金）\n\n▼続きはこちら（12/9 20時 公開）：\n\n━━━━━━━━━━━━━━━━━━━━\n▼【通勤・移動中に聴く】PIVOTアプリが便利\n・バックグラウンド再生（画面を閉じても聴ける）\n・ダウンロード機能（オフラインで再生）\n・音声再生（耳だけで学べる）\nすべて無料｜ダウンロードはこちら↓\nhttps://pivot.go.link/?adj_t=27yf7f9v&redirect=https://pivotmedia.co.jp/movie/15396\n━━━━━━━━━━━━━━━━━━━━\n視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。\n▼ 今月の特典一覧はこちら\nhttps://pivotmedia.co.jp/app/mile/benefit\n▼【5分で理解】 この動画の「記事」「AI要約」はこちら\nhttps://pivotmedia.co.jp/launch_app?path=movie/15396&display_type=article&override=true\n\n＜目次＞\n00:00　ダイジェスト\n00:58　2027年日本経済の展望\n05:07　半導体市場とAI投資の行方\n10:11　基本の米国3大指標\n19:18　金利と株価の力学とプロ級指標\n32:06　日銀利上げと株価7万円シナリオ\n45:27　次回予告\n\n【セクター超分析】\n経済ニュースを起点に注目セクター及び関連銘柄を複数のゲスト有識者と共に超分析していくトーク番組。\n\n＜ゲスト＞\n藤代宏一| 第一ライフ資産運用経済研究所 経済調査部 主席エコノミスト\n 2005年に第一生命保険に入社し、みずほ証券への出向を経て、内閣府で『経済財政白書』の執筆や月例経済報告の作成を担当。早稲田大学大学院経営管理研究科修了（MBA）。日本証券アナリスト協会検定会員（C"
+  },
+  {
+   "id": "SMQdaT2RQ2o",
+   "channel": "PIVOT",
+   "channel_id": "UC8yHePe_RgUBE-waRWy6olw",
+   "kind": "ビジネス(日本語)",
+   "title": "【AIで生産性は上がったのに利益は変わらない】AI格差の正体とは／データ基盤×AIエージェントで強いチームをつくる方法／kintoneのプロセスAIエージェント",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=SMQdaT2RQ2o",
+   "description": "【Sponsored by サイボウズ】\n注目すべき企業やプロジェクトのトップランナーを招き、キーワードをもとに掘り下げていく番組「& questions」。\n今回は、「AI格差を防ぎ 強いチームをつくるには？」をテーマに、サイボウズ 執行役員の栗山圭太さん、POSTS 代表の梶谷健人さんに話を聞きました。\n\n▼「kintone」の詳細はこちら\nhttps://bit.ly/49H4pRC\n\n▼ 目次\n00:00 ダイジェスト\n00:52 オープニング\n02:41 AI格差の壁\n07:49 AIの自律性\n12:01 データ基盤の設計\n18:07 AIがチームの一員\n30:05 視聴者へのメッセージ\n\n▼出演者情報\n栗山圭太｜サイボウズ 執行役員 事業戦略本部長 マーケティング本部長 兼 グローバル事業本部長\n証券会社を経て、2003年にサイボウズ入社。公共営業や大阪営業所長など、営業畑を歩む。現在は事業戦略室とマーケティング本部を担当。\n\n梶谷健人｜POSTS 代表\nVASILY、MESON代表を経てPOSTS創業。生成AIを事業成長に繋げる戦略パートナー。\n\n#kintone #AI #AIエージェント #AI活用 #AI格差 #業務改善 #DX #ノーコード #マネジメント #サイボウズ #pivot"
+  },
+  {
+   "id": "37-hG6IWbEw",
+   "channel": "PIVOT",
+   "channel_id": "UC8yHePe_RgUBE-waRWy6olw",
+   "kind": "ビジネス(日本語)",
+   "title": "【9日12:00〜生配信】金利引き上げ後のドル円&2027年のドル円予測",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=37-hG6IWbEw",
+   "description": "9日（水）12:00~の生配信で、ふくおかフィナンシャルグループ チーフ・ストラテジストの佐々木融氏をお招きして、金利引き上げ後のドル円と2027年のドル円を予測します。\n\n「通知をONにする」ボタンより登録してお待ちください🔔\n\n＜ゲスト＞\n佐々木融｜ふくおかフィナンシャルグループ チーフ・ストラテジスト\n1992年上智大卒、日銀入行。国際局為替課で介入実務を担い、NY駐在時は米連銀との情報交換に従事。03年よりJPモルガンを経て23年12月より現職。ヴェリタス等の調査で通算5回の首位に輝く為替分析の第一人者。"
+  },
+  {
+   "id": "AcjsYc3ZR2o",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "冬のニオイを屋台で消臭 花王 冬の売上増狙う【WBS】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=AcjsYc3ZR2o",
+   "description": "花王は消臭剤ブランドの「リセッシュ」を使った体験型の屋台を8日からあわせて9日間、開催します。気になる臭いに合わせて無料の券売機で、好みの「リセッシュ」を選び、コートやスーツなどを消臭できます。花王の調査によると冬場にまわりの人の臭いが気になった経験がある人は7割を超える一方、臭いへの対策をしている人の割合は半数を下回ります。花王は冬の期間に落ち込む消臭剤の売上アップにつなげる狙いです。\n\n#花王 #リセッシュ #ニオイ #冬\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "PyIdCPcAXh8",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "明治 チョコ包装を紙に 100周年で“脱アルミ”試行【WBS】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=PyIdCPcAXh8",
+   "description": "明治は2026年で発売から100年を迎えた「明治ミルクチョコレート」の包装材を、アルミ箔を使わない紙に切り替え数量限定で発売すると発表しました。三井化学などと共同で開発し、アルミ箔と同じレベルでチョコレートの品質保持が可能だといいます。日本はアルミニウムの原料を100％輸入していることから、安定調達できる包装材の新たな選択肢として開発したということです。\n\n#明治 #明治ミルクチョコレート #三井化学 #アルミ\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "GEY_Rq9BXcY",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "消費支出11カ月連続減 実質賃金 伸び縮小【WBS】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=GEY_Rq9BXcY",
+   "description": "総務省が発表した10月の家計調査によりますと、1世帯当たりの消費支出は31万784円で物価変動の影響を除いた実質で1年前と比べて1.4％減少しました。マイナスは11カ月連続です。気温が低かったため冷房の使用が抑えられ、電気代が14.7％のマイナスとなったことが全体に影響しました。一方、厚生労働省によりますと、物価の変動を考慮した1人当たりの10月の実質賃金は1年前に比べ0.9％増えました。10カ月連続のプラスですが、物価上昇の加速により伸び率は前の月に比べ縮小しました。\n\n#家計調査 #消費支出 #実質賃金 #総務省 #厚労省 #毎月勤労統計\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "5ChvQBOuV9k",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "街角景気2カ月連続悪化 免税新制度で百貨店売上減【WBS】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=5ChvQBOuV9k",
+   "description": "内閣府が発表した11月の景気ウオッチャー調査によりますと、足元の景気実感を示す現状判断指数は、前の月より0.4ポイント低い45.7で2カ月連続で悪化しました。物価高に加え、11月に始まった免税制度のリファンド方式により、一部の百貨店で、インバウンドの売上が減少したことなどが影響しました。内閣府は現状の基調判断を「持ち直しの動きが緩やかになっている」と、3月以来8カ月ぶりに下方修正しました。\n\n#景気ウォッチャー調査 #景気 #物価高 #インバウンド #リファンド方式\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "ZUCczRDhM10",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "JR東「運転士なし」導入へ 山手線など 2035年ごろ【WBS】",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=ZUCczRDhM10",
+   "description": "JR東日本は、山手線と上越新幹線で運転士が乗務しない「ドライバレス運転」を2035年ごろに導入すると発表しました。ドライバレス運転では、自動列車運転装置が出発から停車、列車間隔の調整までを行います。また、車両前方のカメラで200メートル以上先の障害物を検知して自動ブレーキをかける機能などで安全性を確保します。当初はドアの開け閉めや案内放送を行う係員が乗車しますが、将来的には完全な無人運転を目指します。JR東日本は、「ドライバレス運転」の実現で、人手不足への対応だけでなく省エネルギー化や列車が遅延した際の早期回復も見込めるとしています。\n\n#JR東日本 #山手線 #上越新幹線 #ドライバレス運転 #運転士 #無人運転 #自動運転\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "0N5YqSsXCo8",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "楽しそうに盆栽を鑑賞される皇后さま63歳の誕生日映像…音声はないが天皇陛下の身振りで分かる！「爺（じい）」と呼ばれた理由／意外…医師団見解は診断書ではない？【皇室ちょっといい話】(282)",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=0N5YqSsXCo8",
+   "description": "■「皇室ちょっといい話」はコチラから全話ご覧いただけます（無料でお試し）\nhttps://txbiz.tv-tokyo.co.jp/series?id=16\n■皇室映像を宮内庁担当記者が解説する。新見多一（皇室担当デスク）×水原恵理（「皇室の窓SP」）。\n■2026年12月9日皇后さまが63歳の誕生日を迎えられた。誕生日映像を見ると天皇陛下が「爺（じい）」と呼ばれた理由が分かる。皇后誕生日に公表される「医師団見解」の意外な性質とは？\n\n#皇后　#63歳　#誕生日　#医師団見解　#天皇　#愛子さま　#宮内庁　#皇室　#新見多一　#水原恵理　#皇室ちょっといい話　#盆栽　#じい　#爺\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "NX1Ztd2nqMA",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "渋谷パルコ ザ ジョジョワールド#カンブリア宮殿 #パルコ #渋谷 #ジョジョの奇妙な冒険",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=NX1Ztd2nqMA",
+   "description": ""
+  },
+  {
+   "id": "Vo0YPYt73uw",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "なぜ官僚に？女性事務次官誕生の秘密 えん罪事件が転機に【村木厚子】　「池上彰がいま話を聞きたい30人」",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=Vo0YPYt73uw",
+   "description": "▼フルバージョン（21分）はこちらから（27年1月8日まで初回登録14日間無料！）▼\nhttps://txbiz.tv-tokyo.co.jp/ikegami30/vod/post_353862?utm_source=youtube&utm_medium=video&utm_campaign=ikegami30_261207_yt_Vo0YPYt73uw\n\n▼「池上彰がいま話を聞きたい30人」ほかエピソードはこちら▼\nhttps://txbiz.tv-tokyo.co.jp/ikegami30?utm_source=youtube&utm_medium=video&utm_campaign=ikegami30_261207_yt_Vo0YPYt73uw\n\n池上彰がいま話を聞きたい30人。元厚生労働事務次官で全国社会福祉協議会会長の村木厚子さんの最終話。官僚になった理由や“えん罪事件のその後”を語り合う。現在の厚生労働省に入った理由は「就職先がなかったから」　男女格差があった昭和の就職・職場環境とは？村木さんが力を入れている障がい者や女性への支援活動。きっかけは、やはりえん罪事件だという…さらに、現在の日本社会の課題や、司法制度改革についても語る。\n\n#村木厚子 #厚生労働事務次官 #男女雇用機会均等法 #全国社会福祉協議会 #官僚 #池上彰 #池上彰がいま話を聞きたい30人 #テレ東BIZ"
+  },
+  {
+   "id": "NNx5IdK86u8",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "暖冬東京　12月に20度超え3回目",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=NNx5IdK86u8",
+   "description": "7日とは打って変わって季節外れの暖かさとなりました。8日の東京都心は朝は雨が降りましたが日中は日が差し、最高気温が21.9度と、10月中旬ごろの暖かさとなりました。12月に20度を超えるのは2026年3回目で、1890年以来136年ぶりの最多タイ記録となりました。ただ、9日は、平年通りの寒さに戻りそうです。\n\n#東京　#暖冬\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "hBJxSAO0je8",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "世田谷一家殺人事件 発生からまもなく26年　新たなポスター公開",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=hBJxSAO0je8",
+   "description": "東京・世田谷区の住宅で一家4人が殺害された事件が未解決のまま、まもなく26年となるのを前に警視庁は犯人が履いていたとみられる靴などを掲載した新たなポスターを発表しました。イギリスのスポーツブランド「スラセンジャー」の靴で1998年から2000年にかけて韓国で製造されたものです。サイズは当時日本で販売されていなかったもので、流通が限られていることから警視庁は情報提供を呼び掛けています。\n\n#世田谷一家殺人事件　#スラセンジャー　#未解決　#警視庁"
+  },
+  {
+   "id": "RriTxm8DV3g",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "板チョコ包装の銀紙を紙へ 明治 安定調達に向け新たな包装材開発",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=RriTxm8DV3g",
+   "description": "チョコレートで100年続いた定番の包装に、新たな選択肢が登場しました。2026年、発売から100年を迎えた明治のミルクチョコレート。アルミ箔の銀紙で包まれているのがスタンダードですが、明治は8日、アルミ箔を使わない新たな包装材を発表しました。三井化学などと共同で開発した紙の包装材は、酸素や水蒸気、光などを通さずアルミ箔と同じレベルでチョコレートの品質保持に必要な性能を備えています。日本はアルミニウムの原料を100％輸入していることから、安定調達できる包装材の新たな選択肢として開発したということです。\n明治 カカオイノベーション部 桧垣薫戦略グループ長「選択肢を増やすことで、より安定的に客にチョコレートを届けることができるのではないか」\n明治は、23日からの100周年イベントなどで紙包装のチョコレートを試験的に販売し、他の商品への展開を検討するとしています。\n\n#チョコレート　#明治　#ミルクチョコレート　#アルミ箔　#銀紙　#包装材　#三井化学　#アルミニウム　#100周年\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "wKgOgri25SU",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "オルツ前社長に実刑判決 AI会社粉飾決算 東京地裁",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=wKgOgri25SU",
+   "description": "AI開発を手掛けた「オルツ」の粉飾決算事件で、金融商品取引法違反の罪に問われた前の社長に対して東京地裁は、実刑判決を言い渡しました。前社長の日置友輔被告は、元社長らと共謀して、売上高を水増ししたウソの有価証券届出書を関東財務局に提出したなどとして、金融商品取引法違反の罪に問われていました。東京地裁は判決で、架空の売上高はおよそ110億円に及ぶと指摘し、「本来であれば到底承認されなかった新規上場を果たし、およそ44億円の資金を調達」するなど、「証券市場に与えた影響は甚大」だとして日置被告に対し懲役2年6カ月の実刑判決を言い渡しました。\n\n#オルツ　#粉飾決算　#日置友輔\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "Y3ZdD9K7aYM",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "中国貿易統計　2026年は過去最高黒字か",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=Y3ZdD9K7aYM",
+   "description": "中国当局が発表した11月の貿易統計によりますと、輸出は1年前に比べ30.2％プラスの4297億ドル＝およそ69兆円でした。プラスは13カ月連続です。輸出から輸入を差し引いた貿易収支は1175億ドルの黒字でした。AIブームを背景にIC＝集積回路の輸出額が2倍を超えたほか、自動車も5割以上増えました。1月から11月の貿易黒字の累計は1兆1595億ドルに膨らみ、2026年は通年で過去最高を更新する見通しです。\n\n#中国　#貿易統計\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "Ud-H0g_VcqA",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "国境を越えた組織的詐欺に対抗 国際詐欺対策会議を都内で開催",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=Ud-H0g_VcqA",
+   "description": "国境を越えて協力し組織的詐欺に対抗します。国境を越えて行われる詐欺への対策を話し合う国際会議が、東京都内で開催されました。会議には日本を含む15カ国と2つの国際機関が集まりました。警察庁の楠芳伸長官は組織的詐欺は、もはや一国の問題にとどまらず、世界各国・地域における治安対策上の重要課題となっていると指摘した上で、卑劣な犯罪に対して国境を越えて協力していくことが求められていると訴えました。\n\n#国際詐欺対策会議\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "SiMDvPjdld8",
+   "channel": "テレ東BIZ",
+   "channel_id": "UCkKVQ_GNjd8FbAuT6xDcWgg",
+   "kind": "経済ニュース(日本語)",
+   "title": "11月の景気ウオッチャー調査　現状判断指数が2カ月連続の低下",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=SiMDvPjdld8",
+   "description": "内閣府が発表した11月の景気ウオッチャー調査で、「街角景気」の現状を示す現状判断指数は、2カ月連続の低下となりました。現状判断指数は、前の月より0.4ポイント低い45.7でした。物価高に加え、11月に始まった免税制度のリファンド方式により、一部百貨店でインバウンドの売上が減少したことなどが影響しました。内閣府では現状の基調判断を「持ち直しの動きが緩やかになっている」と、2026年3月以来8カ月ぶりに下方修正しました。\n\n#内閣府　#11月　#景気ウオッチャー調査　#現状判断指数　#2カ月連続　#低下　#現状判断指数　#物価高　#免税制度　#リファンド方式　#基調判断\n\n仕事や投資に役立つ経済メディア『テレ東BIZ』。\nWBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実\n\n▼▼「テレ東BIZ」はこちら▼▼\nhttps://txbiz.tv-tokyo.co.jp/lp/?utm_source=youtube&utm_medium=video"
+  },
+  {
+   "id": "_EppILl40kI",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【皇后さま63歳に 被災者の懸命な姿に「心動かされ」】 #Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=_EppILl40kI",
+   "description": "#ニュース #日経電子版 #皇室 #皇后さま"
+  },
+  {
+   "id": "QCKt2yi_Yqk",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【先行給付の支援金、年収112万円でも2.5万円】 #Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=QCKt2yi_Yqk",
+   "description": "政府は2027年度から、低・中所得の就業者を対象に支援金を導入する予定です。「年収の壁」に対応する特例加算により、対象者には満額の2万5000円を支給します。\n\n#年収の壁 #年収 #給付金 #ニュース #日経電子版"
+  },
+  {
+   "id": "Nh9YDU0GSKU",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【日本で大型ミニバンEV】現代自動車「スターリア」 #Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=Nh9YDU0GSKU",
+   "description": "#現代自動車 #EV #スターリア #ミニバン #日経電子版 #ニュース"
+  },
+  {
+   "id": "q2P9CPIWEHE",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【中国のロボット兵士】国際航空宇宙ショーで初披露、爆発物処理など想定",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=q2P9CPIWEHE",
+   "description": "中国広東省珠海市で開催中の国際航空宇宙ショーで、軍事用の人型ロボット兵士の試作機が初めて展示されました。将来は戦場で人間の代わりに危険な任務に投入する想定です。\n\n【日経電子版映像ページ】 http://www.nikkei.com/video/\r\n※日本経済新聞社の動画について改ざんや、許可なく商用・営利 目的で利用することを禁じます。\n\n#ロボット #人型ロボット #ai"
+  },
+  {
+   "id": "bp62kmXWkeI",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【運転手、トラックからタクシーへ】 #Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=bp62kmXWkeI",
+   "description": "#転職 #タクシー運転手 #トラック運転手 #日経電子版 #ニュース"
+  },
+  {
+   "id": "rMeliWln-v4",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【明治の板チョコ、101年目の包装刷新】#Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=rMeliWln-v4",
+   "description": "明治は12月8日、アルミ箔を使わない紙の一重包装を採用した「明治ミルクチョコレート」を試験販売すると発表しました。\n\n#明治 #チョコレート #環境 #ニュース #日経電子版"
+  },
+  {
+   "id": "scLceChR5p4",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【東京都心の年間降水量88年ぶり更新】 #shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=scLceChR5p4",
+   "description": "#雨 #天気 #東京 #ニュース"
+  },
+  {
+   "id": "w6xGxp_t0Co",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【男性の育休取得「収入不安」なくす】#Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=w6xGxp_t0Co",
+   "description": "男性の育児休業取得が一般的になりつつある中、足かせとなっているのが収入面に関する不安です。育休取得時の収入を素早く試算する生成AIツールの開発など、企業の動きが広がっています。　#男性の育休 #収入 #AI #日経電子版"
+  },
+  {
+   "id": "IvPrTk0wI14",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【所得連動給付「年収上限480万円」】 #Shorts",
+   "published": "2026-12-08",
+   "url": "https://www.youtube.com/watch?v=IvPrTk0wI14",
+   "description": ""
+  },
+  {
+   "id": "KjE9h12h9PQ",
+   "channel": "日本経済新聞",
+   "channel_id": "UCHL12woHGeiqAqLrK-pJe7g",
+   "kind": "経済ニュース(日本語)",
+   "title": "【東京23区の新築戸建て価格、平均1億円超え】 #戸建て #住宅ローン #ニュース #shorts",
+   "published": "2026-12-07",
+   "url": "https://www.youtube.com/watch?v=KjE9h12h9PQ",
+   "description": ""
+  }
+ ]
+}

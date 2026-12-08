@@ -17,7 +17,9 @@ const PAGES=[
 const {spawnSync}=require('child_process');
 const seo=spawnSync('python3',[require('path').join(__dirname,'seo.py'),'--check'],{encoding:'utf8'});
 console.log((seo.status===0?'OK  ':'NG  ')+'共有カード用 meta(seo.py --check)'+(seo.status===0?'':'\n'+seo.stdout+'→ python3 scripts/seo.py で直せます'));
-(async()=>{const srv=await start(8123);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});let bad=seo.status===0?0:1;
+const ws=spawnSync('python3',[require('path').join(__dirname,'watchdog.py'),'--check-status'],{encoding:'utf8'});
+console.log((ws.status===0?'OK  ':'NG  ')+'見張りの表示(watchstatus.js)が最新の記録と合っているか'+(ws.status===0?'':'\n'+ws.stdout));
+(async()=>{const srv=await start(8123);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});let bad=(seo.status===0?0:1)+(ws.status===0?0:1);
  for(const [p,act] of PAGES){for(const w of [1280,390]){const pg=await b.newPage({viewport:{width:w,height:900}});const errs=[];
   pg.on('pageerror',e=>errs.push(e.message));
   await pg.goto('http://localhost:8123/'+p,{waitUntil:'load',timeout:120000});await pg.waitForTimeout(1500);

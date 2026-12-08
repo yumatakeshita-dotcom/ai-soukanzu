@@ -35961,7 +35961,7 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-07';
+const LAST_CHECK='2026-12-08';
 const UPDATES=[
  {d:'2026-12-02',co:['meta','gdm'],cf:'報道',t:'Metaが、Google・Blackstone系のCrux AIからGoogle製チップ(TPU)を借りる契約で交渉中と報道。数百億ドル規模とされ、未契約・金額は報道ベース',src:['Bloomberg(2026-12-02)','https://bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture']},
  {d:'2026-12-01',co:['nvidia','xai'],cf:'公式',t:'NVIDIAがSpaceXと共同設計した宇宙向けAI基盤「Kyber Galaxy」(Rubin GPU 72基)を発表。SpaceXの衛星に載せ2027年に打ち上げ予定。金額は非公表',src:['NVIDIA公式発表(GTC Washington、2026-12-01)','https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex']},
@@ -35995,8 +35995,8 @@ document.addEventListener('DOMContentLoaded',()=>{const e=document.getElementByI
 document.addEventListener('DOMContentLoaded',()=>{try{
   const e=document.getElementById('watchchk');if(!e||typeof WATCH_STATUS==='undefined')return;
   const S=WATCH_STATUS,t=new Date(S.t.replace(' ','T')+':00+09:00'),old=(Date.now()-t)>2*864e5;
-  const col=old?'var(--muted)':({g:'var(--active)',y:'var(--deal)',r:'var(--conflict)'}[S.level]||'var(--muted)');
-  const lab=old?'記録が古い':({g:'毎朝の作業は順調',y:'注意あり',r:'問題あり'}[S.level]||'');
+  const col=old?'var(--conflict)':({g:'var(--active)',y:'var(--deal)',r:'var(--conflict)'}[S.level]||'var(--muted)');
+  const lab=old?'更新が止まっています':({g:'毎朝の作業は順調',y:'注意あり',r:'問題あり'}[S.level]||'');
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   e.innerHTML=`<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${col};margin-right:6px;vertical-align:baseline" aria-hidden="true"></span><b style="color:${col}">見張り: ${lab}</b> <span style="color:var(--muted)">(問題${S.p}・注意${S.w}・順調${S.ok} / ${esc(S.t)}の確認)</span>`+(S.items&&S.items.length?`<details style="margin-top:3px"><summary style="cursor:pointer;color:var(--muted)">くわしく</summary><ul style="margin:4px 0 0;padding-left:18px">${S.items.map(i=>`<li><b style="color:${i[0]==='問題'?'var(--conflict)':'var(--deal)'}">${esc(i[0])}</b> ${esc(i[1])}: ${esc(i[2])}</li>`).join('')}</ul></details>`:'');
   e.hidden=false;
@@ -39849,7 +39849,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-07 10:09';
+const BUILT='2026-12-08 16:08';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;
@@ -39861,6 +39861,7 @@ function showHome(){
   const cards=[
     ['company','企業の相関図',`${nCo}社。社長・経営陣・出資者のつながり`,'openai'],
     ['common','2社の共通のつながり','2社を選ぶと、共通の出資者・人物・取引先と最短ルート。営業先との接点探しに'],
+    ['compare','2社の比較','2社を並べて、つながりの数・出資・主な人・最近の動きを比べる。CSV保存つき'],
     ['invest','出資の一覧','どの企業が、どの企業に出資しているか。会社を選ぶと、出資者と出資先が並ぶ'],
     ['rank','時価総額ランキング','米国200社と日本188社'],
     ['uni','スタートアップ',`ユニコーン${UNI.length}社の一覧と、上場申請`],
@@ -39886,7 +39887,7 @@ function showHome(){
     ['ipo','資金調達ニュース','日本と世界の調達・ユニコーン候補']
   ];
   /* 2026/11/22: 上のメニューの選択欄(#topsel)と同じグループ分け・同じ並びで出す。jp・ipoは選択欄にないので近いグループに置く */
-  const HOMEGROUPS0=[['見る・調べる',['company','common','invest','rank']],['企業の一覧',['su','uni','jpsu','world','all','vc','jp']],['お金と人の動き',['rel','money','move','extl','musk','flow','outfit','ipo']],['調査・解説',['finds','cf','xlearn','agents']],['その他',['interview','fun']]];
+  const HOMEGROUPS0=[['見る・調べる',['company','common','compare','invest','rank']],['企業の一覧',['su','uni','jpsu','world','all','vc','jp']],['お金と人の動き',['rel','money','move','extl','musk','flow','outfit','ipo']],['調査・解説',['finds','cf','xlearn','agents']],['その他',['interview','fun']]];
   const aiKW=/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|NVIDIA|エヌビディア|半導体|GPU|チップ|データセンター|TSMC|ソフトバンク|xAI|スタートアップ|資金調達|買収|出資|LLM|ロボット|chip|startup|funding|acquir|raises/i;const aiNews=RELNEWS.filter(h=>h.a===undefined?aiKW.test(h.t):h.a===1);const news=(aiNews.length>=6?aiNews:RELNEWS).slice(0,6); /* 2026/11/20: AI・半導体・資金調達に関係する見出しだけ。足りなければ全部 */
   /* 2026/11/22: グループ見出しを押すと、そのグループだけ開閉する。閉じたグループは覚えておく(ブラウザに保存。使えなければ今の画面の間だけ) */
   /* グループの開閉(2026/11/22): 閉じたグループと、よく開く入口の回数はブラウザに覚える。スマホ幅で初めて開いたときは「見る・調べる」だけ開く */
@@ -39908,7 +39909,7 @@ function showHome(){
    <h3 style="margin:28px 0 8px;font-size:15px">最近のニュース</h3>
    ${news.length?`<ul style="list-style:none;padding:0;margin:0">${news.map(h=>`<li style="padding:7px 0;border-bottom:1px solid var(--line)"><small style="color:var(--muted)">${esc(h.d)} ${esc(h.s)}</small><br><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></li>`).join('')}</ul><p style="margin:8px 0"><a href="#" id="homenews">ニュースをすべて見る ▸</a></p>`:'<p class="note">ニュースはまだありません。</p>'}
    <p class="note" style="margin-top:22px">${esc(upd)}</p></div>`;
-  const go={company:()=>build('openai'),common:()=>showCommon(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
+  const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
   FEEDEL.querySelectorAll('button[data-h]').forEach(b=>b.addEventListener('click',()=>{HOMEUSE[b.dataset.h]=(HOMEUSE[b.dataset.h]||0)+1;lsSet('homeUse',JSON.stringify(HOMEUSE));ctrail=[];go[b.dataset.h]()}));
   const setGrp=(b,open)=>{const gi=+b.dataset.g,name=HOMEGROUPS[gi][0],grid=FEEDEL.querySelector(`.hggrid[data-g="${gi}"]`);
     b.setAttribute('aria-expanded',String(open));grid.hidden=!open;b.querySelector('.hgarrow').style.transform=`rotate(${open?90:0}deg)`;

@@ -1,0 +1,102 @@
+# 分からない点の一覧(2026-12-09_discovery-loop)
+
+作った日: 2026-12-07。上の「自動」は `deep_post.py gaps` が作り直す。下の「手で足した問い」は残る。
+
+## 自動(91件)
+
+- [ ] Andrew Ng: 「前職」の事実カードが無い
+- [ ] Andrew Ng: 「入社」の事実カードが無い
+- [ ] Andrew Ng: 「役割」が報道1本だけ(F005)。本人・公式・2本目の報道で確かめる
+- [ ] Andrew Ng: 「退社」の事実カードが無い
+- [ ] Andrew Ng: 「行き先」の事実カードが無い
+- [ ] Craig Chambers: 「前職」が報道1本だけ(F001)。本人・公式・2本目の報道で確かめる
+- [ ] Craig Chambers: 「入社」の事実カードが無い
+- [ ] Craig Chambers: 「役割」の事実カードが無い
+- [ ] Craig Chambers: 「退社」の事実カードが無い
+- [ ] Craig Chambers: 「行き先」の事実カードが無い
+- [ ] Demis Hassabis: 「前職」の事実カードが無い
+- [ ] Demis Hassabis: 「入社」の事実カードが無い
+- [ ] Demis Hassabis: 「退社」の事実カードが無い
+- [ ] Demis Hassabis: 「行き先」の事実カードが無い
+- [ ] Discovery Loop: 「前職」の事実カードが無い
+- [ ] Discovery Loop: 「入社」の事実カードが無い
+- [ ] Discovery Loop: 「役割」の事実カードが無い
+- [ ] Discovery Loop: 「退社」の事実カードが無い
+- [ ] Discovery Loop: 「行き先」の事実カードが無い
+- [ ] Fei-Fei Li: 「前職」の事実カードが無い
+- [ ] Fei-Fei Li: 「入社」の事実カードが無い
+- [ ] Fei-Fei Li: 「役割」の事実カードが無い
+- [ ] Fei-Fei Li: 「退社」の事実カードが無い
+- [ ] Fei-Fei Li: 「行き先」の事実カードが無い
+- [ ] Geoffrey Hinton: 「前職」の事実カードが無い
+- [ ] Geoffrey Hinton: 「入社」の事実カードが無い
+- [ ] Geoffrey Hinton: 「役割」の事実カードが無い
+- [ ] Geoffrey Hinton: 「退社」の事実カードが無い
+- [ ] Geoffrey Hinton: 「行き先」の事実カードが無い
+- [ ] Greg Corrado: 「前職」の事実カードが無い
+- [ ] Greg Corrado: 「入社」の事実カードが無い
+- [ ] Greg Corrado: 「役割」が報道1本だけ(F005)。本人・公式・2本目の報道で確かめる
+- [ ] Greg Corrado: 「退社」の事実カードが無い
+- [ ] Greg Corrado: 「行き先」の事実カードが無い
+- [ ] Ilya Sutskever: 「前職」が報道1本だけ(F006)。本人・公式・2本目の報道で確かめる
+- [ ] Ilya Sutskever: 「入社」の事実カードが無い
+- [ ] Ilya Sutskever: 「役割」の事実カードが無い
+- [ ] Ilya Sutskever: 「退社」の事実カードが無い
+- [ ] Ilya Sutskever: 「行き先」の事実カードが無い
+- [ ] Jeff Dean: 「入社」の事実カードが無い
+- [ ] Jeff Dean: 「行き先」の事実カードが無い
+- [ ] Jennifer Doudna: 「前職」の事実カードが無い
+- [ ] Jennifer Doudna: 「入社」の事実カードが無い
+- [ ] Jennifer Doudna: 「役割」の事実カードが無い
+- [ ] Jennifer Doudna: 「退社」の事実カードが無い
+- [ ] Jennifer Doudna: 「行き先」の事実カードが無い
+- [ ] John Hennessy: 「前職」の事実カードが無い
+- [ ] John Hennessy: 「入社」の事実カードが無い
+- [ ] John Hennessy: 「役割」の事実カードが無い
+- [ ] John Hennessy: 「退社」の事実カードが無い
+- [ ] John Hennessy: 「行き先」の事実カードが無い
+- [ ] Koray Kavukcuoglu: 「前職」の事実カードが無い
+- [ ] Koray Kavukcuoglu: 「入社」の事実カードが無い
+- [ ] Koray Kavukcuoglu: 「役割」が報道1本だけ(F014)。本人・公式・2本目の報道で確かめる
+- [ ] Koray Kavukcuoglu: 「退社」の事実カードが無い
+- [ ] Koray Kavukcuoglu: 「行き先」の事実カードが無い
+- [ ] Noam Shazeer: 「前職」の事実カードが無い
+- [ ] Noam Shazeer: 「入社」の事実カードが無い
+- [ ] Noam Shazeer: 「役割」が報道1本だけ(F010)。本人・公式・2本目の報道で確かめる
+- [ ] Noam Shazeer: 「退社」の事実カードが無い
+- [ ] Noam Shazeer: 「行き先」の事実カードが無い
+- [ ] Oriol Vinyals: 「入社」の事実カードが無い
+- [ ] Oriol Vinyals: 「行き先」の事実カードが無い
+- [ ] Quoc Le: 「前職」が報道1本だけ(F006)。本人・公式・2本目の報道で確かめる
+- [ ] Quoc Le: 「入社」の事実カードが無い
+- [ ] Quoc Le: 「退社」の事実カードが無い
+- [ ] Quoc Le: 「行き先」の事実カードが無い
+- [ ] Radical Ventures: 「前職」の事実カードが無い
+- [ ] Radical Ventures: 「入社」の事実カードが無い
+- [ ] Radical Ventures: 「役割」の事実カードが無い
+- [ ] Radical Ventures: 「退社」の事実カードが無い
+- [ ] Radical Ventures: 「行き先」の事実カードが無い
+- [ ] Raquel Urtasun: 「前職」の事実カードが無い
+- [ ] Raquel Urtasun: 「入社」の事実カードが無い
+- [ ] Raquel Urtasun: 「役割」の事実カードが無い
+- [ ] Raquel Urtasun: 「退社」の事実カードが無い
+- [ ] Raquel Urtasun: 「行き先」の事実カードが無い
+- [ ] Sanjay Ghemawat: 「入社」の事実カードが無い
+- [ ] Sanjay Ghemawat: 「役割」の事実カードが無い
+- [ ] Sanjay Ghemawat: 「退社」の事実カードが無い
+- [ ] Sanjay Ghemawat: 「行き先」の事実カードが無い
+- [ ] Vint Cerf: 「前職」の事実カードが無い
+- [ ] Vint Cerf: 「入社」の事実カードが無い
+- [ ] Vint Cerf: 「役割」の事実カードが無い
+- [ ] Vint Cerf: 「退社」の事実カードが無い
+- [ ] Vint Cerf: 「行き先」の事実カードが無い
+- [ ] Yann LeCun: 「前職」の事実カードが無い
+- [ ] Yann LeCun: 「入社」の事実カードが無い
+- [ ] Yann LeCun: 「役割」の事実カードが無い
+- [ ] Yann LeCun: 「退社」の事実カードが無い
+- [ ] Yann LeCun: 「行き先」の事実カードが無い
+
+## 手で足した問い
+- 
+- [ ] (12/7夜 追記) 解決: 4人の共著の線(seq2seq=サツケバー・ヴィニャルス・レ、蒸留=ヒントン・ヴィニャルス・ディーン、TensorFlow=ディーン・ゲマワット、MoE=レ・ヒントン・ディーン)をカード化。Radical・Khosla公式サイトを確認
+- [ ] (12/7夜 追記) 未確認: 4人が同時に去った理由(本人の説明)、Googleの出資額・クラウド契約の中身、評価額、WSJ・NYT・Wiredの本文(読めない)、「224 Ventures」とルカン氏の基金の関係
