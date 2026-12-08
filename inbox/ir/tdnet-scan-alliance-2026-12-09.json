@@ -1,0 +1,42 @@
+{
+ "items": [
+  {
+   "d": "2026-12-08",
+   "time": "11:30",
+   "market": "TDnet(日本)",
+   "code": "441A",
+   "co": "Ｇ－ＮＥ",
+   "title": "Agentic Commerceの社会実装に向けた協業開始に関するお知らせ",
+   "cat": "提携",
+   "url": "https://www.release.tdnet.info/inbs/140120261204592100.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 20
+   },
+   "snippet": "5 月に発表した MUFG と Google のリ テール領域における戦略的提携※に基づき、Google Cloud より、AI およびクラウドベースのソリュ ーションの設計、開発、導入に関する技術的な助言を得て今回の検討・検証を進めます。 ※…「MUFG と Google のリテール領域における戦略的提携について（2026 年 5 月 7 日 発表）」 (2) Agentic Commerce の具体的な購買・決済体験の実証実験 三菱 UFJ 銀行と NE／大塚商会は、一般消費者向け／企業間取引向けの Agentic Commerce の実証実験を開始します。具体的には、各社のサービスと Agentic Payment として検討する仕組み を接続し、 AI エージェントを介した購買から決済までの一連の流れや",
+   "import": "自動(inbox/money)",
+   "deal": {
+    "from": "NE",
+    "to": "三菱UFJ銀行",
+    "kind": "提携",
+    "amount": "",
+    "partner_from": "本文(定義)"
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "co": "ペプチドリーム",
+   "title": "Novartis社との提携プログラムに関するアップデートのお知らせ",
+   "url": "https://www.release.tdnet.info/inbs/140120261208593306.pdf",
+   "why": "本文にAI企業名・AI・DX・半導体などの語がない(または少ない)"
+  }
+ ],
+ "date": "2026-12-09",
+ "kind": "ir-scan-alliance",
+ "list_rows": 180,
+ "shortlist": 2,
+ "not_opened_over_limit": 0,
+ "retry_queued": 0
+}

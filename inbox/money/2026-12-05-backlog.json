@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-05",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "GIC・Sequoia(共同リード)、a16z・Coatue・Conviction・Elad Gil・Evantic・Kleiner Perkins",
+   "to": "Harvey",
+   "kind": "出資",
+   "amount": "$200M(評価額 $110億)",
+   "date": "2026-03-25",
+   "note": "法務AIのHarveyの調達。2025年12月の評価額$80億から約3か月で上がった。過去の動画・番組(20VC)の手がかりから探し、Harvey公式ブログとCNBC・Bloombergの検索結果が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Harvey 公式ブログ(2026/03/25)", "https://www.harvey.ai/blog/harvey-raises-growth-round-at-dollar11-billion-valuation-co-led-by-gic-and-sequoia"],
+    ["CNBC(2026/03/25)", "https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html"]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  }
+ ]
+}

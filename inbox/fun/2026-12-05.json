@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-05",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "name",
+   "p": "NVIDIA",
+   "en": "NVIDIA",
+   "t": "社名は、ラテン語で「うらやみ」を意味する「invidia」から",
+   "note": "最初は「次の版(next version)」の頭文字で、ファイル名を「NV」と呼んでいた。社名にNVisionも考えたが、すでにトイレットペーパーの会社が使っていた。ラテン語のinvidiaをもとにした社名は、共同創業者のプリエムとジェンスン・ファンの2人とも、自分の案だと言っている(Wikipediaの記載。Fortuneのインタビューが出典)。",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/05",
+   "src": [
+    [
+     "Wikipedia「Nvidia」(社名の由来の節)",
+     "https://en.wikipedia.org/wiki/Nvidia"
+    ]
+   ],
+   "link": "nvidia"
+  },
+  {
+   "cat": "name",
+   "p": "Qualcomm",
+   "en": "Qualcomm",
+   "t": "社名は「Quality Communications(質の高い通信)」を縮めたもの",
+   "note": "Wikipediaに「Qualcommは『Quality Communications』から名づけられた」とある。出典は2014年のInvestor's Business Daily。",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/05",
+   "src": [
+    [
+     "Wikipedia「Qualcomm」",
+     "https://en.wikipedia.org/wiki/Qualcomm"
+    ]
+   ],
+   "link": "qualcomm"
+  },
+  {
+   "cat": "name",
+   "p": "Intel",
+   "en": "Intel",
+   "t": "社名は「Integrated Electronics(集積電子工学)」の略。名前は買い取った",
+   "note": "1968年7月に「NM Electronics」として創業したが、同じ月のうちに社名をIntelに変えた。ただし「Intel」はホテルチェーンのIntelcoがすでに商標にしていたため、権利を買い取った、とWikipediaにある。",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/05",
+   "src": [
+    [
+     "Wikipedia「Intel」(歴史の節)",
+     "https://en.wikipedia.org/wiki/Intel"
+    ]
+   ],
+   "link": "intel"
+  }
+ ],
+ "notes": "土=社名。Geminiは無料枠切れ(retry列に積み済み)。Wikipediaの原文(raw)を開いて本文確認(chk=o)。候補はNVIDIA・Qualcomm・Intel。Cerebras等は見た範囲で由来が見つからず外した。"
+}

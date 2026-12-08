@@ -1,0 +1,410 @@
+{
+ "date": "2026-12-07",
+ "summary": "過去動画の取得: 29/30チャンネル、新しく36本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "a16z",
+   "ok": false,
+   "error": "読めない:'NoneType' object has no attribute 'group'"
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 5
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 15
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "kikUN3UGO20",
+   "title": "Jason Calacanis: Put Your Politics Aside, America Needs Jensen",
+   "age": "5h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=kikUN3UGO20"
+  },
+  {
+   "id": "Xa6rrKzNTIg",
+   "title": "Why the fastest-growing tech role is forward deployed engineers | Jack Gaul (Founding Deployed SWE)",
+   "age": "8h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=Xa6rrKzNTIg"
+  },
+  {
+   "id": "msX_xrSKo0Y",
+   "title": "Pausing AI now probably won't help alignment - Ege Erdil",
+   "age": "3h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=msX_xrSKo0Y"
+  },
+  {
+   "id": "w-qJVSKI0zk",
+   "title": "The 2026 AI Reading List for Engineers — From Recursive Language Models to DeepSeek",
+   "age": "5h ago",
+   "channel": "Latent Space",
+   "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk"
+  },
+  {
+   "id": "Y9tF2qx87Go",
+   "title": "Allyson Berent on neuroplasticity",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Y9tF2qx87Go"
+  },
+  {
+   "id": "1y2pHZ74sHE",
+   "title": "【灘・桜蔭 出身】友達の重要性 #ベテランち #東大 #就活 #ミス東大 #土居明莉 #東大生 #キャリア #就職 #MONEYMATE #NewsPicks",
+   "age": "21 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=1y2pHZ74sHE"
+  },
+  {
+   "id": "7jKcciPtGQE",
+   "title": "[Yuji Maeda x Kei Tanaka] How to Master English #YujiMaeda #KeiTanaka #NewsPicks #HumanPotential ...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=7jKcciPtGQE"
+  },
+  {
+   "id": "5ibC76-HUPQ",
+   "title": "The Traps Investors Fall Into When Their Wealth Grows, and Why Bonds Are the Answer Now【Ultra-Hig...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=5ibC76-HUPQ"
+  },
+  {
+   "id": "FmKiN_00GXE",
+   "title": "[Mt. Fuji's ¥4,000 Entry Fee] Japan's National Parks: The Barriers to Implementing Admission Fees...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=FmKiN_00GXE"
+  },
+  {
+   "id": "LMQW4gCf3zY",
+   "title": "[Hiroki Azuma x Yasuchu Oshima x Michiaki Matsushima] What is the appeal of magazines? #HirokiAzu...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=LMQW4gCf3zY"
+  },
+  {
+   "id": "mymGZDaRxD4",
+   "title": "【須賀川拓vsカルロス・ゴーン】直撃再び！逮捕の知られざる舞台裏…「もうやめよう」取材中になぜ苛立った？日産の今「未来も希望もない」【ReHacQ】",
+   "age": "11h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=mymGZDaRxD4"
+  },
+  {
+   "id": "eTKqacem3AU",
+   "title": "【徹底解説：FDEとは何か？】求人は10倍超に／SIと何が違う？／パランティアは2000年代から／一人でなく二人の組み合わせ／エコーとデルタ／日本企業と相性いい／FDEを事業改革につなげる方法",
+   "age": "22 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=eTKqacem3AU"
+  },
+  {
+   "id": "ulkDelOb33Y",
+   "title": "【小泉悠×佐藤正久】ウクライナ軍の攻勢拡大／ロシア軍死傷者140万人／クリミア大橋攻撃・エネルギー輸出網寸断・ビバルディ作戦／中国・ロシア・アメリカ間の関係が緊密化？／記者拘束とJT接収【政策超分析】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=ulkDelOb33Y"
+  },
+  {
+   "id": "WdXqZbPfOwE",
+   "title": "【令和の旅トレンド「メンパ旅」】これからの旅の形／海外コア層半減とアジア集中／SNS疲れと安全な想定外／タイパ・コスパの先にある心理／最新旅行データ分析【PIVOT LIFE】",
+   "age": "19h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=WdXqZbPfOwE"
+  },
+  {
+   "id": "K2CGjBh8iYQ",
+   "title": "【日本2050：日本が壊れる、その前にすべきこと】教育と中間層の没落／パランティアの国家論／共同体とは何か／多様性の本質／佐久間象山と異才／正論が現場で機能しない／手触り感と身体性／偉人伝のパワー",
+   "age": "【日本2050：日本が壊れる、その前にすべきこと】教育と中間層の没落／パランティアの国家論／共同体とは何か／多様性の本質／佐久間象山と異才／正論が現場で機能しない／手触り感と身体性／偉人伝のパワー",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=K2CGjBh8iYQ"
+  },
+  {
+   "id": "VSWfF6LFOek",
+   "title": "Calling All Regional Revitalization Eccentrics [Atsushi Tamura’s TaMaRiBa]",
+   "age": "2h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=VSWfF6LFOek"
+  },
+  {
+   "id": "nZIS2FerbgQ",
+   "title": "Over 23% Annual Return!? The Investment Strategy Revealed by Research That Exploits the \"Gap Betw...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=nZIS2FerbgQ"
+  },
+  {
+   "id": "LizDADAeo-g",
+   "title": "Vulnerability Found in Encryption Technology, But \"No Imminent Threat\" – OpenAI and Anthropic Iss...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=LizDADAeo-g"
+  },
+  {
+   "id": "Xq3AS0X3gN0",
+   "title": "20261206 tn ns105",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Xq3AS0X3gN0"
+  },
+  {
+   "id": "6T1IHR5FTBo",
+   "title": "Parents' Letters to Santa: Wishing for a Special Christmas to Support Families in Need",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=6T1IHR5FTBo"
+  },
+  {
+   "id": "p-hXg3puYwM",
+   "title": "Record-Breaking Heavy Rain in Kyushu: Level 4 Heavy Rain Warning Issued Briefly; Remain Alert for...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=p-hXg3puYwM"
+  },
+  {
+   "id": "lDppXwpwaJ0",
+   "title": "Assistant Secretary to hold talks following Secretary Hegseth's Japan visit postponement",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=lDppXwpwaJ0"
+  },
+  {
+   "id": "vZpejnmRxVM",
+   "title": "Defense Secretary Hegseth: \"Japan must increase defense spending\"",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=vZpejnmRxVM"
+  },
+  {
+   "id": "jDkZ4AFdq3o",
+   "title": "アメリカ株23時間取引開始【モヤモヤサテライト】",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=jDkZ4AFdq3o"
+  },
+  {
+   "id": "eTI2T1vfGhQ",
+   "title": "The Fragrance that Connects Us #010 New Soba (Ina City, Nagano Prefecture)",
+   "age": "14h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=eTI2T1vfGhQ"
+  },
+  {
+   "id": "ItDumOAAuIc",
+   "title": "AKB48が突撃！お宅で１番のＤＸはなんですか？～可愛いペットも老舗工場もDX！",
+   "age": "14h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=ItDumOAAuIc"
+  },
+  {
+   "id": "8inB38BV-cA",
+   "title": "Don't Let the Flame Go Out! Okinawa's Legacy Tofu Shop x IT Firm's Unique M&A: Abandoned School T...",
+   "age": "14h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=8inB38BV-cA"
+  },
+  {
+   "id": "A-wGSk-BopM",
+   "title": "[Money Learning Digest] Surge in Unauthorized Access! Asset Protection Tips You Can Use Right Now",
+   "age": "17h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=A-wGSk-BopM"
+  },
+  {
+   "id": "7jLLZlk0JV0",
+   "title": "[Prioritizing Defense Spending] Taro Kono (LDP) | Sunday Salon",
+   "age": "19h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=7jLLZlk0JV0"
+  },
+  {
+   "id": "euL8xG66XK4",
+   "title": "衰退する街はアートの力で甦るか～前橋出身の起業家が仕掛ける芸術祭～【河﨑太郎のアートBIZ】",
+   "age": "衰退する街はアートの力で甦るか～前橋出身の起業家が仕掛ける芸術祭～【河﨑太郎のアートBIZ】",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=euL8xG66XK4"
+  },
+  {
+   "id": "-LxAg6q9YtQ",
+   "title": "【入場料990円の書店開業】大垣書店が12月4日、京都市中京区に開業しました。 #Shorts",
+   "age": "9h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=-LxAg6q9YtQ"
+  },
+  {
+   "id": "barxyUjWMHw",
+   "title": "【年末年始の海外旅行費、過去最高35.5万円】 #Shorts",
+   "age": "11h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=barxyUjWMHw"
+  },
+  {
+   "id": "caC16qSvP4k",
+   "title": "【「研究費0円」大学教員の2割、学会旅費は自腹も】　#shorts",
+   "age": "13h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=caC16qSvP4k"
+  },
+  {
+   "id": "MZ90EGHkh9k",
+   "title": "【スズキ、「ロボットの足」を事業化　電動台車を27年2月から出荷】 #Shorts",
+   "age": "16h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=MZ90EGHkh9k"
+  },
+  {
+   "id": "Kg-SHSqZHxc",
+   "title": "【我ら社会人芸人】売れる度外視で好き追究 #Shorts",
+   "age": "18h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Kg-SHSqZHxc"
+  },
+  {
+   "id": "vkoA86ggRPg",
+   "title": "【オルセー展を解説】「落穂拾い」に見るアート革命 #Shorts",
+   "age": "22h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=vkoA86ggRPg"
+  }
+ ]
+}

@@ -117,6 +117,7 @@ Gemini API で調べても、Geminiアプリ・NotebookLM の履歴には残ら�
 
 #### ホームの色表示と共有リンクへの公開(2026/11/23追加)
 - 見張り役は記録を書くたびに、最新の結果を `site/data/watchstatus.js`(`WATCH_STATUS`)にも書く。ホームの見出しの下に、緑=順調・黄=注意・赤=問題で出る(`site/index.html`)。2日以上古い記録は灰色
+- **見張りの commit には3つ入れる(2026/12/7追加)**: `inbox/watchdog/日付.md`・`site/data/watchstatus.js`・`site/agents/status.json`。.md だけ push すると、ホームの色表示が古いまま止まる(11/23〜12/7に起きた)。定期タスクは `python3 scripts/watchdog.py --git-add` で動かし、`git status` で3つが入っているか確かめてから commit・push する。実行後に `コミットに入れるファイル(git add する): …` と表示が出る
 - **`site/data/watchstatus.js` が変わったら、共有リンクのアーティファクトにも公開する**(毎朝9:41の自動公開は index.html と finds.js だけのため。公開しないと共有リンク側の色が止まる)。見張り番の定期タスクは `python3 scripts/watchdog.py` のあと、`git status` で `site/data/watchstatus.js` が変わっていれば、本体の共有リンク(CLAUDE.md の「大事な前提」の共有リンク)に `data/watchstatus.js` を files に足して公開し直す。ほかのファイルは変えない・消さない(足すだけ)
 - 古い記録から作り直すとき: `python3 scripts/watchdog.py --status-from-md inbox/watchdog/日付.md`
 

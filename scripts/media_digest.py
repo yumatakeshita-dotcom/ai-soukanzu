@@ -71,6 +71,15 @@ def main(days=3):
     json.dump({"date": today, "days": days, "summary": summary, "leads": leads}, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(base + ".md", "w", encoding="utf-8") as f:
         f.write(f"# 動画・番組の手がかり {today}\n\n{summary}\n\n手がかりです。確かめる前は相関図に入れません。\n\n| 日付 | 種類 | 番組・チャンネル | タイトル | 言葉 | 会社 |\n|---|---|---|---|---|---|\n")
+        pass
+    # 朝の1枚(要点): 会社名と言葉が多い順に上位8本。新着が多い日でもここだけ読めばよい
+    top = sorted(leads, key=lambda l: -(len(l['companies']) * 2 + len(l['words'])))[:8]
+    with open(base + "_morning.md", "w", encoding="utf-8") as f:
+        f.write(f"# 朝の1枚 {today}\n\n{summary}\n\n## 要点(上位{len(top)}本)\n\n")
+        for l in top:
+            f.write(f"- [{l['source']}] {l['title'][:70]}  会社: {', '.join(l['companies'])} / 言葉: {', '.join(l['words'])}  {l['url']}\n")
+        f.write("\n手がかりです。確かめる前は相関図に入れません。全件は同じ日の .md を見る。\n")
+    with open(base + ".md", "a", encoding="utf-8") as f:
         for l in leads:
             f.write(f"| {l['published']} | {l['type']} | {l['source']} | [{l['title'].replace('|','/')}]({l['url']}) | {', '.join(l['words'])} | {', '.join(l['companies'])} |\n")
     print(summary); print("記録:", os.path.relpath(base + ".md", ROOT))
@@ -79,11 +88,13 @@ def main(days=3):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--days", type=int, default=3)
-    main(ap.parse_args().days)
-    # インタビュー集(site/data/interviews_data.js)も同じ回で作り直す。失敗しても手がかりのまとめは止めない
-    try:
-        import subprocess
-        r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "interviews_build.py"), "--verify"], cwd=ROOT, capture_output=True, text=True, timeout=240)
-        print("インタビュー集:", "更新" if r.returncode == 0 else "失敗 " + r.stderr[-200:])
-    except Exception as e:
-        print("インタビュー集: 失敗", e)
+    ap.add_argument("--interviews", action="store_true", help="インタビュー集(site/data)も作り直す。毎朝の動画・音声係では付けない(site/を変えないため)")
+    args = ap.parse_args()
+    main(args.days)
+    if args.interviews:
+        try:
+            import subprocess
+            r = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "interviews_build.py"), "--verify"], cwd=ROOT, capture_output=True, text=True, timeout=240)
+            print("インタビュー集:", "更新" if r.returncode == 0 else "失敗 " + r.stderr[-200:])
+        except Exception as e:
+            print("インタビュー集: 失敗", e)

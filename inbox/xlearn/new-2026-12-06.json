@@ -1,0 +1,30 @@
+{
+ "new": [
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a",
+   "text": "Stop Baking Facts into Weights: ColdWeight Takes a 35B Model from 20 to 56 Without Training SeaWolf-AI • about 16 hours ago • 8"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b",
+   "text": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference & Broader Language Coverage for Document Parsing PaddlePaddle • 1 day ago • 6"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+   "text": "CoRe: Jointly Learning Contextual Representations for Understanding and Generation"
+  }
+ ],
+ "failed": []
+}

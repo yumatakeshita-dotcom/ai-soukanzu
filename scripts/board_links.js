@@ -16,9 +16,56 @@ const MANUAL=[
   ['Amazon 投資家向けサイト 取締役の紹介(ウェンデル・ウィークス)','https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=23163ac5-9ede-4917-ad81-8c152448be62','o']],
  ['figma','us_NOW','ビル・マクダーモット','Bill McDermott','Figma 取締役(2025年6月〜)','ServiceNow 会長兼CEO(取締役会の議長)','bd_figma',
   ['Figma 投資家向けサイト 取締役会(ビル・マクダーモット)','http://investor.figma.com/governance/board-of-directors/default.aspx','o']],
- ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役の候補(2026/12/8の株主総会で選ばれた場合、同日から就任。2026/12/4時点ではまだ取締役ではない)','Stripe 社長・共同創業者・取締役','bd_msft26',null]
+ ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役','Stripe 社長・共同創業者・取締役','bd_msft26',null],
+ // ---- 2026/12/7 追加: 時価総額12位以降も含む米国の会社。人物の他社の役職は、各社の委任状説明書(SEC DEF 14A)・目論見書の本文で確認したもの。
+ // 末尾の文は確かめた範囲(片方の会社の書類だけのものは、その旨を書く)。
+ ...[
+  ['meta','doordash','トニー・シュー','Tony Xu','Meta 取締役(2022年〜)','DoorDash 会長(2020年〜)兼CEO','meta_proxy_dir','Metaの招集通知(2026/4/16)に記載。DoorDash側の書類は未確認'],
+  ['us_TSLA','us_SPCX','アイラ・エーレンプレイス','Ira Ehrenpreis','Tesla 取締役(2007年〜)','SpaceX 社外取締役(2026年2月〜)','tsla_proxy,spcx_424b4','Teslaの委任状(2026/10/19)とSpaceXの目論見書(2026/6/12)の両方に記載'],
+  ['us_JPM','us_BRK','スティーブン・バーク','Stephen Burke','JPMorgan Chase 筆頭社外取締役(2004年〜)','Berkshire Hathaway 取締役(2009年〜)','jpm_proxy,brk_proxy','JPMorganの委任状(2026/4/6)とBerkshireの委任状(2026/3/13)の両方に記載'],
+  ['us_JPM','us_AAPL','アレックス・ゴルスキー','Alex Gorsky','JPMorgan Chase 社外取締役(2022年〜)','Apple 社外取締役(2021年〜)','jpm_proxy,aapl_proxy','JPMorganの委任状(2026/4/6)とAppleの委任状(2026/1/8)の両方に記載'],
+  ['us_JPM','us_IBM','アレックス・ゴルスキー','Alex Gorsky','JPMorgan Chase 社外取締役(2022年〜)','IBM 取締役(2014年〜)','jpm_proxy','JPMorganの委任状(2026/4/6)に記載。IBM側の書類は未確認'],
+  ['us_AAPL','us_IBM','アレックス・ゴルスキー','Alex Gorsky','Apple 社外取締役(2021年〜)','IBM 取締役(2014年〜)','aapl_proxy,jpm_proxy','Appleの委任状(2026/1/8)とJPMorganの委任状(2026/4/6)に記載。IBM側の書類は未確認'],
+  ['us_JPM','us_JNJ','マーク・ワインバーガー','Mark Weinberger','JPMorgan Chase 社外取締役(2024年〜)','Johnson & Johnson 社外取締役(2019年〜)','jpm_proxy,jnj_proxy','JPMorganの委任状(2026/4/6)とJ&Jの委任状(2026/3/11)の両方に記載'],
+  ['us_JPM','us_GD','フィービー・ノバコビッチ','Phebe Novakovic','JPMorgan Chase 社外取締役(2020年〜)','General Dynamics 会長兼CEO(2013年〜)','jpm_proxy','JPMorganの委任状(2026/4/6)に記載。General Dynamics側の書類は未確認'],
+  ['us_WMT','us_PEP','セサル・コンデ','Cesar Conde','Walmart 社外取締役(2019年〜)','PepsiCo 取締役(2016年〜)','wmt_proxy','Walmartの委任状(2026/4/23)に記載。PepsiCo側の書類は未確認'],
+  ['us_WMT','us_CVX','トム・ホートン','Thomas Horton','Walmart 社外取締役(2014年〜)','Chevron 取締役(2026年1月〜)','wmt_proxy,bd_cvx','Walmartの委任状(2026/4/23)とChevronの委任状(2026年。2026/1/27に取締役に選任と記載)の両方に記載'],
+  ['us_WMT','us_T','マリッサ・メイヤー','Marissa Mayer','Walmart 社外取締役(2012年〜)','AT&T 取締役(2024年〜)','wmt_proxy,bd_hilton','Walmartの委任状(2026/4/23)とHiltonの取締役紹介(AT&T 2024年〜と記載)に記載'],
+  ['us_WMT','us_HLT','マリッサ・メイヤー','Marissa Mayer','Walmart 社外取締役(2012年〜)','Hilton 取締役(2025年5月〜)','wmt_proxy,bd_hilton','Walmartの委任状(2026/4/23)とHiltonの公式の取締役紹介の両方に記載'],
+  ['us_WMT','us_SBUX','マリッサ・メイヤー','Marissa Mayer','Walmart 社外取締役(2012年〜)','Starbucks 取締役(2025年6月〜)','wmt_proxy,bd_sbux','Walmartの委任状(2026/4/23)とStarbucksの公式発表(2025/6)の両方に記載'],
+  ['us_WMT','us_SPOT','シシル・メロートラ','Shishir Mehrotra','Walmart 社外取締役(2026年1月〜)','Spotify 取締役(2017年〜)','wmt_proxy','Walmartの委任状(2026/4/23)に記載。Spotify側の書類は未確認'],
+  ['us_WMT','us_SPGI','ボブ・モリッツ','Bob Moritz','Walmart 社外取締役(2024年〜)','S&P Global 取締役(2026年2月〜)','wmt_proxy','Walmartの委任状(2026/4/23)に記載。S&P Global側の書類は未確認'],
+  ['us_BRK','us_COST','スーザン・デッカー','Susan Decker','Berkshire Hathaway 取締役(2007年〜)','Costco 取締役','brk_proxy','Berkshireの委任状(2026/3/13)に記載。Costco側の書類は未確認'],
+  ['us_BRK','us_KO','クリストファー・デイビス','Christopher Davis','Berkshire Hathaway 取締役(2021年〜)','Coca-Cola 取締役','brk_proxy','Berkshireの委任状(2026/3/13)に記載。Coca-Cola側の書類は未確認'],
+  ['us_BRK','vc_airbnb','ケネス・チェノールト','Kenneth Chenault','Berkshire Hathaway 取締役(2020年〜)','Airbnb 取締役','brk_proxy','Berkshireの委任状(2026/3/13)に記載。Airbnb側の書類は未確認'],
+  ['us_TSLA','vc_airbnb','ジョー・ゲビア','Joe Gebbia','Tesla 取締役(2022年〜)','Airbnb 共同創業者・取締役(2009年〜)','tsla_proxy','Teslaの委任状(2026/10/19)に記載。Airbnb側の書類は未確認'],
+  ['us_AMD','us_LRCX','アビ・タルワルカー','Abhi Talwalkar','AMD 社外取締役(2017年〜)','Lam Research 会長(2019年〜)','amd_proxy','AMDの委任状(2026/3/27)に記載。Lam Research側の書類は未確認'],
+  ['us_AMD','jp_6758','ノラ・デンゼル','Nora Denzel','AMD 筆頭社外取締役','ソニーグループ 取締役(2025年6月〜)','amd_proxy','AMDの委任状(2026/3/27)に記載。ソニー側の書類は未確認'],
+  ['us_AMD','us_GS','KC・マクルーア','KC McClure','AMD 社外取締役(2026年1月〜)','Goldman Sachs 取締役','amd_proxy','AMDの委任状(2026/3/27)に記載。Goldman Sachs側の書類は未確認'],
+  ['us_MU','us_EOG','リン・ダグル','Lynn Dugle','Micron 筆頭社外取締役(2020年〜)','EOG Resources 取締役','mu_proxy','Micronの委任状(2026/11/24)に記載。EOG側の書類は未確認'],
+  ['us_MU','us_ADP','ロバート・スワン','Robert Swan','Micron 社外取締役(2024年〜)','ADP 取締役','mu_proxy','Micronの委任状(2026/11/24)に記載。ADP側の書類は未確認'],
+  ['us_V','msft','テリ・リスト','Teri List','Visa 社外取締役(2022年〜)','Microsoft 取締役(2014年〜)','v_proxy,msft_proxy','Visaの委任状(2025/12/8)とMicrosoftの委任状(2026/10/21)の両方に記載'],
+  ['us_V','us_DHR','テリ・リスト','Teri List','Visa 社外取締役(2022年〜)','Danaher 取締役','v_proxy','Visaの委任状(2025/12/8)に記載。Danaher側の書類は未確認'],
+  ['us_V','us_CRM','メイナード・ウェッブ','Maynard Webb','Visa 社外取締役(2014年〜)','Salesforce 取締役','v_proxy','Visaの委任状(2025/12/8)に記載。Salesforce側の書類は未確認'],
+  ['us_XOM','us_AXP','マイケル・アンジェラキス','Michael Angelakis','ExxonMobil 社外取締役(2021年〜)','American Express 取締役','xom_proxy','Exxonの委任状(2026/4/8)に記載。American Express側の書類は未確認'],
+  ['us_XOM','us_BAM','アンジェラ・ブラリー','Angela Braly','ExxonMobil 社外取締役(2016年〜)','Brookfield Asset Management 取締役(2025年3月〜)','xom_proxy','Exxonの委任状(2026/4/8)に記載。Brookfield側の書類は未確認'],
+  ['us_XOM','us_AMGN','グレゴリー・ガーランド','Gregory Garland','ExxonMobil 社外取締役(2025年11月〜)','Amgen 取締役(2013年〜)','xom_proxy','Exxonの委任状(2026/4/8)に記載。Amgen側の書類は未確認'],
+  ['us_XOM','us_CSCO','ジョン・D・ハリス2世','John Harris II','ExxonMobil 社外取締役(2023年〜)','Cisco 取締役','xom_proxy','Exxonの委任状(2026/4/8)に記載。Cisco側の書類は未確認'],
+  ['us_XOM','us_AMAT','アレクサンダー・カースナー','Alexander Karsner','ExxonMobil 社外取締役(2021年〜)','Applied Materials 取締役(2008年〜)','xom_proxy','Exxonの委任状(2026/4/8)に記載。Applied Materials側の書類は未確認'],
+  ['us_JNJ','us_CVX','マリリン・ヒューソン','Marillyn Hewson','Johnson & Johnson 筆頭社外取締役(2019年〜)','Chevron 取締役(2021年〜)','jnj_proxy,bd_cvx','J&Jの委任状(2026/3/11)に記載。Chevronの2026年5月の株主総会の結果(8-K、SEC)にも候補として載る(出典はChevronの2026年の委任状)'],
+  ['us_LLY','us_MA','ガブリエル・サルツバーガー','Gabrielle Sulzberger','Eli Lilly 社外取締役(2021年〜)','Mastercard 社外取締役(2018年〜)','lly_proxy,ma_proxy','Lillyの委任状(2026/3/20)とMastercardの委任状(2026/4/27)の両方に記載'],
+  ['us_LLY','us_PG','ジョン・モエラー','Jon Moeller','Eli Lilly 社外取締役(2024年〜)','Procter & Gamble 執行会長(2026年3月時点)','lly_proxy','Lillyの委任状(2026/3/20)に記載。P&G側の書類は未確認'],
+  ['us_SPCX','st_neuralink','アントニオ・グラシアス','Antonio Gracias','SpaceX 社外取締役(2010年〜)','Neuralink 取締役(2026年5月〜)','spcx_424b4','SpaceXの目論見書(2026/6/12)に記載。Neuralink側の書類は未確認'],
+  ['us_SPCX','st_boring','アントニオ・グラシアス','Antonio Gracias','SpaceX 社外取締役(2010年〜)','The Boring Company 取締役(2026年5月〜)','spcx_424b4','SpaceXの目論見書(2026/6/12)に記載。The Boring Company側の書類は未確認'],
+  ['us_GOOGL','us_CRM','ロビン・ワシントン','Robin Washington','Alphabet 取締役','Salesforce 社長兼最高執行・財務責任者','goog_proxy','Alphabetの委任状(2026/4/24)に記載。Salesforce側の書類は未確認']
+ ].map(a=>a.length===8?[a[0],a[1],a[2],a[3],a[4],a[5],a[6],null,a[7]]:a),
 ];
 
+const EXTRA_DS={
+ bd_hilton:['Hilton 投資家向けサイト 取締役会(マリッサ・メイヤー。AT&T・Starbucksの取締役も記載)','https://ir.hilton.com/governance/board-of-directors','o'],
+ bd_sbux:['Starbucks 公式発表「Dambisa MoyoとMarissa Mayerを取締役に選任」(2025/6)','https://about.starbucks.com/press/2025/starbucks-elects-dambisa-moyo-and-marissa-mayer-to-its-board-of-directors/','o'],
+ bd_cvx:['Chevron 2026年 委任状説明書(2026/1/27にThomas W. Hortonを取締役に選任と記載)','https://www.chevron.com/-/media/shared-media/documents/chevron-proxy-statement-2026.pdf','f']
+};
 const EXCLUDE=new Set(['jp_6448|'+'小池利和']);
 const BADROLE=/元|前|名誉|相談役|顧問|親会社|未確認|外部サイト|Wikidata|情報サイト|参照|^―|注|-取締役/;
 const clean=r=>String(r||'').replace(/^所有株式数[（(][^）)]*[）)]/,'');
@@ -59,8 +106,8 @@ for(const [key,v] of [...pairs].sort()){const [A,B]=key.split('|');v.sort((x,y)=
   const names=v.map(x=>x.nm);const label='取締役が共通('+(names.length<=2?names.join('・'):names[0]+'ほか'+(names.length-1)+'人')+')';
   const desc=v.map(x=>`${x.nm}さんは、${x.an}の${x.a}であり、${x.bn}の${x.b}でもあります。`).join('')+'(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)';
   L.push([A,B,'link',label,2026,desc,['bd_jp']])}
-for(const [A,B,nm,en,ra,rb,src] of MANUAL){
-  L.push([A,B,'link','取締役が共通('+nm+(/候補/.test(ra+rb)?'・候補':'')+')',2026,`${nm}さん(${en})は、${ra}、${rb}です。(2026/11/29、出典のページで確認)`,[src]])}
+for(const [A,B,nm,en,ra,rb,src,so,note] of MANUAL){
+  L.push([A,B,'link','取締役が共通('+nm+')',2026,`${nm}さん(${en})は、${ra}、${rb}です。(${note?'2026/12/7、'+note:'2026/11/29、出典のページで確認'})`,String(src).split(',')])}
 
 console.log('日本の会社の組み合わせ',pairs.size,'件 / 人',[...by.values()].filter(m=>m.size>=2).length,'人 / 海外',MANUAL.length,'件');
 if(!APPLY){L.slice(0,200).forEach(x=>console.log(x[0],x[1],x[3]));await Promise.resolve();return}
@@ -71,7 +118,7 @@ const block=`/*BOARD_START*/
 // scripts/board_links.js が作る。手で直さない(直すときは scripts/board_links.js の MANUAL か、元の人物の役職を直して作り直す)
 Object.assign(DS,{
  bd_jp:['各社の有価証券報告書「役員の状況」(2026年。kabutore.bizの転記を自動で読み取ったもの)','https://disclosure2.edinet-fsa.go.jp/','f'],
-${MANUAL.filter(m=>m[7]).map(m=>` ${m[6]}:${q(m[7])}`).join(',\n')}
+${MANUAL.filter(m=>m[7]).map(m=>` ${m[6]}:${q(m[7])}`).concat(Object.entries(EXTRA_DS).map(([k,v])=>` ${k}:${q(v)}`)).join(',\n')}
 });
 const BOARDLINKS=[
 ${L.map(x=>' '+q(x)).join(',\n')}

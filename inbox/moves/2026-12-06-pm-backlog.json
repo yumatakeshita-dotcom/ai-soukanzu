@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-06",
+ "kind": "moves",
+ "notes": "過去分の手がかり(inbox/backlog)午後の回。",
+ "items": [
+  {
+   "name_en": "Ethan He",
+   "name_ja": "イーサン・ヒー",
+   "from": "NVIDIA(Cosmos世界モデル、スタッフエンジニア)",
+   "to": "xAI",
+   "role": "研究者(Grok Imagine)",
+   "date": "2025-10",
+   "backfill": true,
+   "note": "2025年10月、FTが「xAIがNVIDIAからZeeshan PatelとEthan Heを採用」と報道。月までの確認で日付は月単位。のちLatent Spaceに出演し、xAIでGrok Imagineを3か月で作ったと語った。出所は過去の番組(Latent Space)の手がかり。報道ベース。",
+   "src": [
+    [
+     "PC Gamer(2025/10)",
+     "https://www.pcgamer.com/software/ai/elon-musk-has-been-snapping-up-ex-nvidia-specialists-to-help-make-ai-world-models-which-is-fine-but-please-keep-away-from-our-games/"
+    ],
+    [
+     "The Week(2025/10/12)",
+     "https://www.theweek.in/news/sci-tech/2025/10/12/why-is-elon-musk-s-xai-joining-the-world-models-race-after-meta-google.amp.html"
+    ],
+    [
+     "Latent Space",
+     "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_video_agent_models_are_next_ethan_he_xai_grok_imagine"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
