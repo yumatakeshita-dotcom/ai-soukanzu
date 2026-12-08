@@ -1,6 +1,6 @@
 # 年表と共通の相手(2026-12-10_musk-openai)
 
-作った日: 2026-12-08(`deep_post.py timeline` が facts.jsonl から作る。手で直さない)
+作った日: 2026-12-09(`deep_post.py timeline` が facts.jsonl から作る。手で直さない)
 
 ## 1. 年表(日付順)
 
@@ -9,17 +9,28 @@
 | 2015 | Elon Musk・Greg Brockman・Sam Altman | OpenAIの説明(2024年3月): 設立時、ブロックマン氏とアルトマン氏は最初1億ドルを集める予定だったが、マスク氏が「1億ドルでは希望がなさそうに聞こえる。10億ドルの約束と発表しよう。ほかが出さない分は私が出す」と書いた。非営利が集めた額は、マスク氏から4,500万ドル未満、ほかの寄付者から9,000万ドル超(OpenAI側の主張) | 公式(本文) | [OpenAI「OpenAI and Elon Musk」(2024-03-05)](https://openai.com/index/openai-elon-musk/) `F003` |
 | 2015-11-20 | Elon Musk・Sam Altman | OpenAIが公表したメール(2015年11月20日): マスク氏はアルトマン氏に「YCの子会社のように聞こえず、YCから独立したものに」「構造は最適に見えない。標準的なC社(営利会社)と並行する非営利のほうがよいだろう」と書いた(OpenAI側の公表文書) | 公式(本文) | [OpenAI「Elon Musk wanted an OpenAI for-profit」(2024-12-13)](https://openai.com/index/elon-musk-wanted-an-openai-for-profit/) `F001` |
 | 2015-12-11 | OpenAI・Elon Musk・Sam Altman・Ilya Sutskever・Greg Brockman | 2015年12月11日、OpenAIは設立を発表。共同議長はアルトマン氏とマスク氏、研究責任者はサツケバー氏、CTOはブロックマン氏。支援者が合計10億ドルを約束するが、今後数年で使うのはごく一部と書いた | 公式(本文) | [OpenAI公式「Introducing OpenAI」(2015-12-11)](https://openai.com/index/introducing-openai/) `F002` |
+| 2017 | Elon Musk・Andrej Karpathy・Ilya Sutskever・Greg Brockman | OpenAI側の主張: 2017年初め、マスク氏はTeslaの自動運転(Autopilot)の立て直しにOpenAIのチームを送るよう頼み、スコット・グレイ氏、サツケバー氏、ブロックマン氏、アンドレイ・カルパシー氏がかなりの時間を割いた。それが縁でマスク氏はカルパシー氏をTeslaの常勤に引き抜いた(OpenAI側の主張、本文は読めた) | 公式(本文) | [OpenAI「The truth Elon left out」](https://openai.com/index/the-truth-elon-left-out/) `F050` |
 | 2017-01 | OpenAI・Elon Musk | OpenAIの説明: 2017年初めに、AGIには膨大な計算資源が要ると気づき、年に数十億ドルが必要だが、非営利ではそれほど集められないと全員(特にマスク氏)が考えていた、という(OpenAI側の説明) | 公式(本文) | [OpenAI「OpenAI and Elon Musk」(2024-03-05)](https://openai.com/index/openai-elon-musk/) `F004` |
 | 2017-09 | Reid Hoffman・Elon Musk | OpenAIの説明: マスク氏が営利化の話し合いの途中で資金を止め、リード・ホフマン氏が給与と運営費の穴を埋めた(OpenAI側の主張) | 公式(本文) | [OpenAI「OpenAI and Elon Musk」(2024-03-05)](https://openai.com/index/openai-elon-musk/) `F006` |
+| 2017-09-13 | Elon Musk・Ilya Sutskever・Greg Brockman | OpenAIの営利化を話し合っていた2017年9月13日のメール(マスク氏→サツケバー氏): 『優先株Aの投資ラウンド(私が圧倒的多数)が取締役4席を指名できる。私は最初は間違いなく会社を支配するが、それは急速に変わる』。12〜16人の取締役会を目標に、16人なら7票で自分の影響力は25%、これが『最低限の安心できる線』と書いた(提出書類のメール記録) | 報道(本文) | [OpenAIメール記録(Musk v. Altman提出書類のLessWrong転載)](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman) `F046` |
 | 2017-09-15 | Elon Musk | OpenAIの説明: 2017年9月15日、マスク氏は公益法人「Open Artificial Intelligence Technologies, Inc.」をつくり、OpenAIの将来の構造の案とした。マスク氏は過半の株式・絶対的な支配・CEOの座を求め、OpenAI側はそれを断った(OpenAI側の主張) | 公式(本文) | [OpenAI「Elon Musk wanted an OpenAI for-profit」(2024-12-13)](https://openai.com/index/elon-musk-wanted-an-openai-for-profit/) `F005` |
+| 2017-09-20 | Ilya Sutskever・Greg Brockman・Elon Musk | 2017年9月20日のサツケバー氏のメール(ブロックマン氏との連名の趣旨): 『現在の構造は、あなたがAGIを一手に支配できる道筋をつくる。交渉中、あなたにとって絶対的な支配が非常に重要だと示された』『CEOになりたいと言うが、CEOは嫌いだとも言う。理由が変わる』『AGIの独裁者になりうる構造をつくるのは悪い案』。アルトマン氏には『あなたはマスク氏への釣り合いの重しだった』と書いた | 報道(本文) | [OpenAIメール記録(Musk v. Altman提出書類のLessWrong転載)](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman) `F047` |
+| 2017-09-20 | Elon Musk | 同日、マスク氏の返信: 『もう十分だ。これが最後の一撃だ。自分たちで何かやるか、非営利のままOpenAIを続けるか。確かなコミットメントがなければ、私は無料で資金を出してお前たちのスタートアップをつくる愚か者になる。話し合いは終わりだ』『これは以前話した案をのめという最後通告ではない。それはもう無い』。アルトマン氏は翌日『非営利の構造に熱意は変わらない!』と返した。訴状はこの文を「創設合意が守られた証拠」として引く | 報道(本文) | [OpenAIメール記録(Musk v. Altman提出書類のLessWrong転載)](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman) `F048` |
+| 2017-11-06 | Greg Brockman・Ilya Sutskever | ブロックマン氏の私的な日記(2017年11月6日、裁判で証拠に): 『非営利をマスク氏から盗むのは間違い。マスク氏抜きでB-corpに転換するのは相当に道徳的に破綻している。彼は決して愚かではない』。OpenAI側は同じ日の日記から、『本当は営利のB-corpがいい。でもTeslaに行くくらいなら非営利がいい』『選択肢は[1]適切な支配構造のB-corp [2]資金の潤沢な非営利 [3]自分たちで辞めて独立』とも書かれていたと公表している | 公式(本文) | [OpenAI「The truth Elon left out」(Guardian 2026-05-05の検索結果も参照)](https://openai.com/index/the-truth-elon-left-out/) `F049` |
 | 2018 | Elon Musk | Wikipedia: マスク氏は2018年に取締役を退いた。理由は、Teslaの自動運転のAI開発との「将来の利益相反の可能性」。OpenAIは、マスク氏の拠出は4,500万ドル未満だったと述べる | 報道(本文) | [Wikipedia「OpenAI」](https://en.wikipedia.org/wiki/OpenAI) `F009` |
+| 2018-01-31 | Elon Musk | 2018年1月31日のマスク氏のメール(サツケバー氏・ブロックマン氏・アルトマン氏宛て): 『OpenAIはGoogleに対して確実な失敗の道を進んでいる』『ICO(コインでの資金調達)は支持しない』『道は、OpenAIの大幅拡大とTesla AIの大幅拡大。両方同時でもよい』『改善しなければ私の関与はほぼゼロになり、公に関係を減らす』。OpenAI側は、同月半ばにはマスク氏がICOでの100億ドル調達に賛成していたと書く | 報道(本文) | [OpenAIメール記録(Musk v. Altman提出書類のLessWrong転載)](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman) `F051` |
+| 2018-01-31 | Andrej Karpathy・Elon Musk | 「Tesla に付ける案」の書き手: カルパシー氏(当時OpenAI、のちTesla)が2018年1月31日にマスク氏へ書いたメール(原文)に『最も有望なのは、OpenAIがTeslaに稼ぎ頭(cash cow)として付くこと』とある。マスク氏は2018年2月1日にこれをサツケバー氏・ブロックマン氏に転送し『アンドレイの言うとおり。Teslaは、Googleに並べる可能性のある唯一の道だ。それでも対抗できる確率は小さい。ただし、ゼロではない』と書いた。つまり「キャッシュカウ」は、マスク氏本人の言葉ではなく転送したカルパシー氏の案 | 報道(本文) | [OpenAIメール記録(Musk v. Altman提出書類のLessWrong転載)](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman) `F052` |
 | 2018-02 | Elon Musk | OpenAIの説明: 2018年2月初め、マスク氏は「OpenAIはTeslaに『キャッシュカウ(稼ぎ頭)』として付くべきだ」というメールを転送した。その後「成功確率は0」と言い、TeslaのなかでAGIの対抗馬をつくると言って、2月下旬に去った(OpenAI側の主張) | 公式(本文) | [OpenAI「OpenAI and Elon Musk」(2024-03-05)](https://openai.com/index/openai-elon-musk/) `F007` |
 | 2018-02 | Elon Musk | Wikipedia: 2018年初め、マスク氏は、営利の子会社の過半の株式を持つか、OpenAIをTeslaに組み込むかで、直接の支配を提案した。アルトマン氏・ブロックマン氏・サツケバー氏らは断った。2018年2月に取締役を退き、表向きはTeslaのAIとの利益相反を理由にしたが、のちの報道は争いの中身は支配権だったと伝える(OpenAI側の主張と同じ筋) | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F032` |
 | 2018-02-20 | OpenAI・Reid Hoffman・Greg Brockman・Ilya Sutskever・Holden Karnofsky・Sam Altman | 2018年2月20日のOpenAI公式「OpenAI supporters」: 新しい寄付者(ジェド・マケイレブ、ゲイブ・ニューウェルら)を紹介し、リード・ホフマン氏が拠出を大きく増やすと書く。取締役会は、ブロックマン氏・サツケバー氏・ホールデン・カーノフスキー氏・アルトマン氏の4人。マスク氏の名前は載っていない | 公式(本文) | [OpenAI公式「OpenAI supporters」(2018-02-20)](https://openai.com/index/openai-supporters/) `F008` |
+| 2018-02-21 | Elon Musk | 訴状(マスク氏側): 2018年2月21日にOpenAI, Inc.の共同議長を退いた。その後も2018年に約350万ドルを寄付し、アルトマン氏から更新情報を受け取り続け、同年4月にはアルトマン氏が送ったOpenAI憲章の案に『問題なさそうだ(Sounds fine)』と返事した(メール記録で確認) | 開示(本文) | [マスク氏の訴状(サンフランシスコ上級裁判所、2024-02-29)](https://www.courthousenews.com/wp-content/uploads/2024/02/musk-v-altman-openai-complaint-sf.pdf) `F053` |
 | 2018-12 | Elon Musk | OpenAIが公表したメール(2018年12月): マスク氏は「数億ドルを集めても足りない。いますぐ年に数十億ドルが要る。さもなければ忘れろ」と書いた(OpenAI側の公表文書) | 公式(本文) | [OpenAI「OpenAI and Elon Musk」(2024-03-05)](https://openai.com/index/openai-elon-musk/) `F010` |
+| 2018-12-26 | Elon Musk・Ilya Sutskever・Greg Brockman | 2018年12月26日のマスク氏のメール(サツケバー氏・ブロックマン氏宛て、アルトマン氏とZilis氏がcc): 『大幅に実行と資源が変わらないままOpenAIがDeepMind/Googleに対して意味を持つ確率は0%。1%ではない』『数億ドルを集めても足りない。いますぐ年に数十億ドルが要る、さもなければ忘れろ』『OpenAIは、ベゾスとBlue Originを思わせる。SpaceXにはるかに遅れているのに、自分は違うと思っている』 | 報道(本文) | [OpenAIメール記録(Musk v. Altman提出書類のLessWrong転載)](https://www.lesswrong.com/posts/5jjk4CDnj9tA7ugxr/openai-email-archives-from-musk-v-altman) `F054` |
 | 2019-03-11 | OpenAI | 2019年3月11日、OpenAIは「capped-profit(利益に上限のある)」会社OpenAI LPを発表。非営利OpenAI(OpenAI Inc.)が無限責任の出資者(GP)として支配し、投資家・従業員の利益には上限を置く。「今後数年で数十億ドルを大規模クラウド計算・人材・AIスーパーコンピューターに投じる必要がある」と書く | 公式(本文) | [OpenAI公式「OpenAI LP」(2019-03-11)](https://openai.com/index/openai-lp/) `F011` |
 | 2023-03 | Elon Musk | xAIは2023年3月9日に法人として設立され、2023年7月12日に公表された(Wikipedia)。創業者はマスク氏 | 報道(本文) | [Wikipedia「xAI (company)」](https://en.wikipedia.org/wiki/XAI_(company)) `F012` |
 | 2024-02-29 | Elon Musk・Sam Altman | 2024年2月29日、マスク氏はOpenAIとアルトマン氏を、公益から利益追求に軸足を移したとして提訴。OpenAIは「筋が通らない」「軽薄」と反論し、マスク氏は同年8月に訴えを起こし直した。2024年4月9日、OpenAIは「悪意の戦術で進歩を遅らせた」として反訴した(Wikipedia) | 報道(本文) | [Wikipedia「OpenAI」](https://en.wikipedia.org/wiki/OpenAI) `F013` |
+| 2024-02-29 | Elon Musk | マスク氏の訴状の主張(マスク氏側): アルトマン氏、ブロックマン氏、マスク氏の3人が、OpenAIは「人類のための非営利」で「技術を公開する(オープンソース)」という『創設合意(Founding Agreement)』を結んだ。マスク氏は最初の数年の資金の過半を出し、イリヤ・サツケバー氏ら一流の研究者を口説いて呼んだ。『マスク氏がいなければOpenAIは存在しなかった』と書いている | 開示(本文) | [マスク氏の訴状(サンフランシスコ上級裁判所、2024-02-29)](https://www.courthousenews.com/wp-content/uploads/2024/02/musk-v-altman-openai-complaint-sf.pdf) `F043` |
+| 2024-02-29 | Elon Musk | 訴状の数字(マスク氏側): 2016年だけで1,500万ドル超、2017年に約2,000万ドル、2016年〜2020年9月に合計4,400万ドル超を拠出した、いずれも他のどの寄付者よりも多い。また、マスク氏の会社(Musk Industries LLC)がサンフランシスコの最初のオフィス(Pioneer Building)を借りて月々の賃料を払った。2018年にも約350万ドル、2019年にも348万ドルを寄付したと書く | 開示(本文) | [マスク氏の訴状(サンフランシスコ上級裁判所、2024-02-29)](https://www.courthousenews.com/wp-content/uploads/2024/02/musk-v-altman-openai-complaint-sf.pdf) `F044` |
 | 2024-03-05 | OpenAI・Elon Musk | OpenAIは2024年3月5日の公式文書で、「かつて深く敬服し、高い目標を持たせてくれた人が、私たちは失敗すると言って競合を始め、私たちが進歩を始めると提訴した」と書いた。OpenAIは訴えをすべて却下するよう求める意向を示した | 公式(本文) | [OpenAI「OpenAI and Elon Musk」(2024-03-05)](https://openai.com/index/openai-elon-musk/) `F014` |
 | 2024-11 | Elon Musk | 2024年11月、マスク氏は、営利への転換を止める仮差し止めを求めた。マスク氏の拠出は2016〜2020年で計4,400万ドルと書かれる。2025年2月、ゴンザレス・ロジャース判事は、回復できない損害という主張は「無理がある」と述べた | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F033` |
 | 2024-12-13 | OpenAI・Elon Musk | OpenAIは2024年12月13日の公式文書で、マスク氏の最新の訴えを「1年足らずで4回目の枠組みの変更」と呼び、「訴訟でAGIにはたどり着けない」と書いた(OpenAI側の主張) | 公式(本文) | [OpenAI「Elon Musk wanted an OpenAI for-profit」(2024-12-13)](https://openai.com/index/elon-musk-wanted-an-openai-for-profit/) `F015` |
@@ -33,8 +44,15 @@
 | 2026-04 | Elon Musk | 2026年4月、マスク氏は訴えを修正し、OpenAIの会社再編の取り消しを求めた(Wikipedia) | 報道(本文) | [Wikipedia「OpenAI」](https://en.wikipedia.org/wiki/OpenAI) `F019` |
 | 2026-04 | Elon Musk | Wikipedia: 2026年4月の裁判で、マスク氏は、xAIのGrokの開発に、OpenAIのモデルからの「知識の蒸留」を「部分的に」使ったと述べ、「一般にAI企業は他のAI企業から蒸留している」と主張した | 報道(本文) | [Wikipedia「xAI (company)」](https://en.wikipedia.org/wiki/XAI_(company)) `F020` |
 | 2026-04-27 | Elon Musk・William Savitt・Steven Molo | 2026年4月27日に陪審の選定、28日からマスク氏が3日間証言した。OpenAI側の弁護士はウィリアム・サヴィット氏、マスク氏側はスティーブン・モロ氏。次の証人はジャレッド・バーチャル氏、ほかにジリス氏も証言した | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F038` |
+| 2026-04-29 | Elon Musk | 食い違い: 拠出額は、訴状とWikipediaは「4,400万ドル超」、裁判のCBS/AP報道とDaily Journalは「3,800万ドル(2015年12月〜2017年5月)」、OpenAI側は「4,500万ドル未満」。期間の切り方(寄付の時期・オフィス賃料などを含むか)で数字が変わるとみられるが、各社の数え方の内訳は確かめていない | 報道(本文) | [訴状ほか(CBS 2026-04-29、OpenAI 2024-03-05)](https://www.courthousenews.com/wp-content/uploads/2024/02/musk-v-altman-openai-complaint-sf.pdf) `F045` |
+| 2026-04-29 | Elon Musk | 裁判でのマスク氏の証言(2026年4月29日、CBS/AP): 『愚か者だった』とOpenAIに資金を出したことを振り返り、アルトマン氏の確約を信じて資金を出し続けたが、疑いが生まれ、のちに裏切られたと感じた。自分の見方は3段階(最初の期待→信頼の低下→2022年末に『この人たちは約束を裏切っている』と気づく)と述べた。当初は取締役7席のうち4席と過半数の株を望んだが、成長して株主が増えれば薄まる前提だった、とも述べた(Teslaでの自分の持ち分が当初の過半数から今は約15%になった例を挙げた)。OpenAI側は、そうした薄まる保証はなかったと主張 | 報道(本文) | [CBS News/AP(2026-04-29)](https://www.cbsnews.com/news/elon-musk-sam-altman-openai-trial-oakland/) `F055` |
 | 2026-04-30 | Elon Musk | 4月30日の反対尋問で、xAIがOpenAIのモデルを蒸留してGrokを訓練したかと聞かれ、マスク氏は「AI企業の一般的な慣行」と述べ、はっきり聞かれて「部分的に(Partly)」と答えた | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F039` |
+| 2026-05-05 | Greg Brockman・Elon Musk | ブロックマン氏の証言(2026年5月5日、ABC7): 会議でマスク氏は最初アルトマン氏がCEOになることに前向きに見えたが、最後は『自分が責任者だと皆に知られる必要がある』と言った。会議でマスク氏が怒って机のまわりを歩き回り、殴られるかもしれないと思った。マスク氏はOpenAIに『見切りをつけた』と述べた。マスク氏側は、ブロックマン氏が日記で『非営利を盗むのは道徳的に破綻』と書いた点を追及し、ブロックマン氏の持ち分は約300億ドルと推定される | 報道(本文) | [ABC7(2026-05-05)](https://abc7news.com/live-updates/elon-musk-sam-altman-live-updates-trial-enters-2nd-week-focus-shifting-openai-president-greg-brockman/19036397/) `F056` |
+| 2026-05-05 | Greg Brockman・Elon Musk | ブロックマン氏の証言(ABC7): マスク氏はブロックマン氏に無料のTeslaを提供し、ブロックマン氏はそれを影響力を狙った申し出と受け止めたが、1台受け取った。OpenAI側の弁護士は『ヒーローに実際に会うと大変だ、という教訓の話だ』と評した | 報道(本文) | [ABC7(2026-05-05)](https://abc7news.com/live-updates/elon-musk-sam-altman-live-updates-trial-enters-2nd-week-focus-shifting-openai-president-greg-brockman/19036397/) `F057` |
+| 2026-05-06 | Shivon Zilis・Elon Musk・Sam Altman | ZilisのOpenAIとの関わり(ABC7、2026-05-06の証言): 2020年から2023年までOpenAI取締役。マスク氏とは交際があり、子ども4人がいる(最近は2025年2月)。2017〜18年の資金調達を巡る話し合いで、情報をマスク氏とSam Teller氏に伝えていた。マスク氏が取締役を去った後も、マスク氏に『近くにいて情報を流し続けるか、距離を置くか』と尋ね、『近くに』という答えだった。2022年7月、報道が出る前にアルトマン氏とブロックマン氏に子どもの父親がマスク氏だと伝え、取締役会は在任を認めた。2023年のMicrosoftとの契約には賛成票を投じた | 報道(本文) | [ABC7(2026-05-06)](https://abc7news.com/live-updates/elon-musk-sam-altman-live-updates-trial-enters-2nd-week-focus-shifting-openai-president-greg-brockman/19036397/) `F058` |
+| 2026-05-06 | Shivon Zilis・Elon Musk | ZilisのOpenAI側の反対尋問(ABC7): マスク氏がOpenAIの社員数人をTeslaに引き抜くことを検討したメールがあり、OpenAIの営利子会社の設立をマスク氏が知っていて投資も検討した(最終的に断り『気持ちの上では支持』と答えた)。Zilis氏は、非営利のままにする約束があったかは知らないと認めた | 報道(本文) | [ABC7(2026-05-06)](https://abc7news.com/live-updates/elon-musk-sam-altman-live-updates-trial-enters-2nd-week-focus-shifting-openai-president-greg-brockman/19036397/) `F059` |
 | 2026-05-11 | Satya Nadella・Elon Musk | 5月11日、MicrosoftのナデラCEOが、MicrosoftのOpenAIへの投資が約束に反するという懸念を、マスク氏が自分に示したことはなかったと証言した | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F040` |
+| 2026-05-12 | Sam Altman・Elon Musk | アルトマン氏の証言(Daily Journal): 『私は誠実で信頼できる事業家だと信じている』。マスク氏側のモロ弁護士は『人が聞きたいことを、本当かどうかにかかわらず言う人か』などと繰り返し追及。アルトマン氏は『嘘をつくことはたまにある』と認め、2023年11月の解任については『全部の理由とは思わない。翌朝には戻ってくれと言われた』と述べた。アルトマン氏は、マスク氏が営利部門の支配権を求め、断られるとTeslaへの統合を試みたと証言 | 報道(本文) | [Daily Journal(2026-05)](https://www.dailyjournal.com/articles/391361-musk-lawyer-presses-altman-on-honesty-in-openai-trial-testimony) `F060` |
 | 2026-05-18 | OpenAI・Elon Musk・Sam Altman・Greg Brockman | 2026年5月18日、米カリフォルニア州の連邦地裁(オークランド)の陪審9人は全会一致で、マスク氏の訴えは期限に遅れて起こされたと評決した。陪審の審議は2時間足らず。マスク氏は、アルトマン氏、ブロックマン氏、OpenAI、Microsoftが「慈善団体を盗んだ」と主張していた | 報道(本文) | [TechCrunch(2026-05-18)](https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/) `F021` |
 | 2026-05-18 | OpenAI | TechCrunch: OpenAIが主張した出訴期限の抗弁(2021年より前に損害があった)が通った。期限の日は請求ごとに違い、第1の請求は2021年8月5日以前、第2は2022年8月5日、第3は2021年11月14日だった。評決は中身の是非には踏み込んでいない | 報道(本文) | [TechCrunch(2026-05-18)](https://techcrunch.com/2026/05/18/elon-musk-has-lost-his-lawsuit-against-sam-altman-and-openai/) `F022` |
 | 2026-05-18 | Yvonne Gonzalez Rogers・Elon Musk | PBS(AP): 陪審は助言の役割で、イヴォンヌ・ゴンザレス・ロジャース判事が評決を裁判所の判断として受け入れ、訴えを退けた。3週間の裁判。マスク氏は初期の数年に3,800万ドルを出資したと書かれる | 報道(本文) | [PBS NewsHour(AP、2026-05-18)](https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time) `F023` |
@@ -47,22 +65,26 @@
 | 2026-05-18 | Elon Musk・Sam Altman | PBS(AP): マスク氏は、2023年にOpenAIの取締役会がアルトマン氏をCEOから解任し、数日後に復帰したことを引き合いに、資金を止めたのは取締役会が気づいた不誠実な行為への対応だと説明している(マスク氏側の主張。報道による) | 報道(本文) | [PBS NewsHour(AP、2026-05-18)](https://www.pbs.org/newshour/nation/jury-sides-with-openai-saying-elon-musks-lawsuit-was-not-filed-on-time) `F031` |
 | 2026-05-18 | Yvonne Gonzalez Rogers | 最終日の証言で、モロ氏がサヴィット氏の追及を「皮肉だ」と言うと、判事は「この裁判全体が、巨大な皮肉だ」と述べた | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F041` |
 | 2026-05-18 | Elon Musk・Sam Altman | Wikipedia(Sam Altman・Greg Brockmanの項目): マスク氏の拠出は4,500万ドル未満というOpenAIの説明と、4,400万ドルというMusk v. Altmanの項目の記述がある。数字は資料により少し違う(★) | 報道(本文) | [Wikipedia「Musk v. Altman」](https://en.wikipedia.org/wiki/Musk_v._Altman) `F042` |
+| 2026-05-18 | Elon Musk・Microsoft | 評決の中身(Daily Journal): 陪審9人が評決用紙の最初の問いを超えず、2時間足らずで『慈善信託の違反』と『不当利得』の請求は出訴期限切れと判断。Microsoftへの請求も同じ理由。判事は助言の評決を受け入れると述べた。モロ弁護士は『信託違反については認定がなく、証拠は有利だ』と言い控訴予定。OpenAI側のサビット弁護士は『技術的ではなく中身の判断だ。請求が遅すぎ、競争相手への武器にするため温めていた』と述べた。『出訴期限』の判断には、2017年に直接の寄付が止まり、2019年に営利会社ができたというOpenAI側と、2023年のMicrosoft投資で上限が外れるまで完了していなかったとするマスク氏側の時系列の対立があり、判事は事実の争いとして陪審に任せた | 報道(本文) | [Daily Journal(2026-05-18)](https://dailyjournal.com/articles/391572-jurors-never-reached-musk-s-allegations-that-openai-abandoned-nonprofit-mission) `F061` |
+| 2026-05-18 | Elon Musk | 裁判の損害額: マスク氏側の損害の専門家(C. Paul Wazzan氏)は、OpenAIの価値のうち1,340億ドルがマスク氏の寄付に由来すると算定した。この証言の1時間後に評決が出た。裁判前のマスク氏の請求は1,000億ドル超とも報じられた(Business Insiderの要約) | 報道(本文) | [Daily Journal(2026-05-18)](https://dailyjournal.com/articles/391572-jurors-never-reached-musk-s-allegations-that-openai-abandoned-nonprofit-mission) `F062` |
+| 2026-05-18 | Elon Musk | 結末の整理(Cranfill Sumner、2026-07-06): 元の訴状は26の請求(米連邦のRICO法、慈善信託違反、詐欺、虚偽広告、自己取引、不当利得、契約違反など)を含んでいたが、陪審に問われたのは2つ(慈善信託違反と不当利得が出訴期限切れか)だけで、答えは全員一致で『切れている』。評議は約90分。判事が採用して請求を退けたので、中身の判断は出ていない。マスク氏はXで第9巡回区控訴裁判所へ控訴すると述べた | 報道(本文) | [Cranfill Sumner LLP(2026-07-06)](https://www.cshlaw.com/resources/musk-v-altman-statute-of-limitations-ends-high-stakes-ai-litigation/) `F063` |
 | 2026-08 | Elon Musk | Wikipedia: 2026年8月、OpenAIは、SpaceX傘下のCursorにモデルを提供するのをやめると発表した。マスク氏側の会社の契約違反を理由とした。OpenAIはこの制限を2026年12月2日に解いた | 報道(本文) | [Wikipedia「xAI (company)」](https://en.wikipedia.org/wiki/XAI_(company)) `F026` |
 
 ## 2. 人ごと(欄の埋まり方)
 
 | 人 | 前職 | 入社 | 役割 | 退社 | 行き先 | カード数 |
 |---|---|---|---|---|---|---|
-| Elon Musk | — | — | — | ○報公報 | — | 32 |
-| Greg Brockman | — | — | — | — | — | 6 |
+| Andrej Karpathy | — | — | ○公 | — | — | 2 |
+| Elon Musk | — | — | ○公報 | ○報公報 | — | 52 |
+| Greg Brockman | — | — | ○公 | — | — | 13 |
 | Holden Karnofsky | — | — | — | — | — | 1 |
-| Ilya Sutskever | — | — | — | — | — | 2 |
-| Microsoft | — | — | — | — | — | 3 |
+| Ilya Sutskever | — | — | ○公 | — | — | 7 |
+| Microsoft | — | — | — | — | — | 4 |
 | OpenAI | — | — | — | — | — | 10 |
 | Reid Hoffman | — | — | — | — | — | 2 |
-| Sam Altman | — | — | — | — | — | 12 |
+| Sam Altman | — | — | ○報 | — | — | 14 |
 | Satya Nadella | — | — | — | — | — | 2 |
-| Shivon Zilis | — | — | — | — | — | 1 |
+| Shivon Zilis | — | — | ○報 | — | — | 3 |
 | Steven Molo | — | — | — | — | — | 1 |
 | William Savitt | — | — | — | — | — | 1 |
 | Yvonne Gonzalez Rogers | — | — | — | — | — | 3 |
@@ -71,4 +93,4 @@
 
 ## 3. 共通の相手(2人以上の線に出てくる会社・組織)
 
-- **OpenAI**(13人): Elon Musk、Greg Brockman、Holden Karnofsky、Ilya Sutskever、Microsoft、OpenAI、Reid Hoffman、Sam Altman、Satya Nadella、Shivon Zilis、Steven Molo、William Savitt、Yvonne Gonzalez Rogers
+- **OpenAI**(14人): Andrej Karpathy、Elon Musk、Greg Brockman、Holden Karnofsky、Ilya Sutskever、Microsoft、OpenAI、Reid Hoffman、Sam Altman、Satya Nadella、Shivon Zilis、Steven Molo、William Savitt、Yvonne Gonzalez Rogers
