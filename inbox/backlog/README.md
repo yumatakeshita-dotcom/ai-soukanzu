@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-07
+更新: 2026-12-08
 
-checked 542 / done 62 / todo 135 / unverified 37
+checked 561 / done 62 / todo 119 / unverified 38
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -13,6 +13,7 @@ checked 542 / done 62 / todo 135 / unverified 37
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
+- 2026-10-30 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資の宇宙合体衛星やAI回路設計はどう未来を変えるのか？」: Rendezvous Roboticsの2,000万ドル(MaC・Toyota Ventures主導)は集計サイト中心の報道で、相関図の対象(AI・半導体)外のため入れず
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず
 - 2026-09-28 20VC「20VC: $1BN ARR in 18 Months; The Untold Story of Higgsfield | Spending」: Higgsfieldの$80億評価額は『報道によると』で、公式・複数報道で未確認
 - 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 複数話題のまとめで、トヨタの出資の新しい動きを特定できず
