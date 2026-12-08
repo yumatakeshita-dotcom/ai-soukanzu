@@ -829,6 +829,57 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-07"
+  },
+  {
+   "id": "2026-12-07-cohere-transcribe-2",
+   "kind": "新モデル",
+   "company": "Cohere",
+   "date": "2026-12-07",
+   "title_en": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
+   "title_ja": "Cohereが、公開型の音声文字起こしモデル「Transcribe 2」と軽量版「Nano」を発表",
+   "translation_ja": "公式ブログより:「Transcribe 2は、Open ASRリーダーボードで最も精度の高い公開重み(オープンウェイト)モデルです。Transcribe 2 Nanoは4.5億パラメータで、端末側でも素早く正確に文字起こしできます。単語ごとのタイムスタンプ、言語の自動判定、逐語/整文の切り替えが標準で使えます。Apache 2.0で公開し、重みはHugging Faceにあります。」",
+   "what_ja": "音声を文字にするAIの新版です。本体は20億パラメータ、Nanoは4.5億パラメータで、日本語を含む14言語で学習されています。公式の発表では、英語7つの公開データの平均で誤り率(WER)4.39%で、OpenAIのWhisper large-v3より3.45ポイント低く、旧版(2026/3)より1.87ポイント低いとのことです。NanoはElevenLabs Scribe v3などの商用APIを英語で上回るとされ、誤り率は5.22%です。数字はいずれもCohere自身の公式発表(自社の評価)で、第三者による再確認は未確認です。単語ごとの時刻、言語の自動判定、逐語/整文の切り替えが新しく使えます。ライセンスはApache 2.0で、自分のパソコンや自社クラウドでも動かせます。",
+   "howto": [
+    "Hugging FaceのSpace(公式のデモ)で自分の音声を試す",
+    "Hugging Faceから重みをダウンロードして自分の環境で動かす",
+    "Cohere API または Model Vault(専用の推論サービス)から使う。モデルIDは cohere-transcribe-2.0 と cohere-transcribe-2.0-nano",
+    "Superwhisper、Handy、Spokenly などの音声入力アプリでも使える(公式に記載)"
+   ],
+   "howto_note": "手順は公式ブログの記載のみ。実際の動作や日本語の精度は未確認です。",
+   "sources": [
+    [
+     "Cohere公式ブログ(2026/12/7)",
+     "https://cohere.com/blog/transcribe-2"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-github-copilot-fusion",
+   "kind": "新機能",
+   "company": "GitHub",
+   "date": "2026-12-07",
+   "title_en": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+   "title_ja": "GitHub Copilotが、作業ごとに最適なAIモデルを自動で選ぶ「Copilot Fusion」を全プランで提供開始",
+   "translation_ja": "GitHub公式ブログより:「Copilot Fusionは、コーディング作業のターンごとに、使うモデル・進め方・考える深さを選びます。独立機関Artificial AnalysisのCoding Agent Indexで、Copilot Fusion Maxは1位となり、1タスクあたりの費用はClaude Code(Claude Opus 5.5・max)の約3分の1でした。」",
+   "what_ja": "1つの作業の中でAIに何百回も問い合わせる場面で、簡単な手順は安いモデル、難しい手順は強いモデル、と自動で振り分ける仕組みです。強さは Standard / High / Max の3段階で選びます。GitHubの発表では、Artificial AnalysisのCoding Agent Index(2026/12/4時点)でFusion Maxは17個中1位・スコア60、1タスク4.13ドル(Claude Code+Claude Opus 5.5 は58点・12.61ドル)です。Terminal-Bench 4.1では71.2%で、Claude Opus 5.5・Fable 5.2より5.4ポイント上と書かれています。これらはGitHub自身の発表で、第三者の指標を引用したものです。ベータだった研究版(Project HydraFusion)から正式提供になりました。",
+   "howto": [
+    "Copilotのクライアントを更新する",
+    "モデル選択(model picker)で「Copilot Fusion」を選ぶ",
+    "努力レベル(Standard / High / Max)を選ぶ。日常の修正はStandard、ふつうの開発はHigh、大きな改修や難しい作業はMax(公式の目安)",
+    "料金は使われた各モデルの通常料金で、2026/12/31まで有料プランは30%引き(公式に記載)",
+    "管理者は使えるモデルの制限や既定の設定ができる"
+   ],
+   "howto_note": "手順は公式ブログの記載のみ。実際の画面や料金は未確認です。",
+   "sources": [
+    [
+     "GitHub公式ブログ(2026/12/7)",
+     "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-08"
   }
  ]
 }

@@ -35961,7 +35961,7 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-07';
+const LAST_CHECK='2026-12-08';
 const UPDATES=[
  {d:'2026-12-02',co:['meta','gdm'],cf:'報道',t:'Metaが、Google・Blackstone系のCrux AIからGoogle製チップ(TPU)を借りる契約で交渉中と報道。数百億ドル規模とされ、未契約・金額は報道ベース',src:['Bloomberg(2026-12-02)','https://bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture']},
  {d:'2026-12-01',co:['nvidia','xai'],cf:'公式',t:'NVIDIAがSpaceXと共同設計した宇宙向けAI基盤「Kyber Galaxy」(Rubin GPU 72基)を発表。SpaceXの衛星に載せ2027年に打ち上げ予定。金額は非公表',src:['NVIDIA公式発表(GTC Washington、2026-12-01)','https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex']},
@@ -39811,7 +39811,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-07 16:08';
+const BUILT='2026-12-08 16:08';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;
