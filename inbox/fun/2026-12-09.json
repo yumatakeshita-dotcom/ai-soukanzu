@@ -21,23 +21,6 @@
   },
   {
    "cat": "name",
-   "p": "Cisco",
-   "en": "Cisco",
-   "t": "社名は「San Francisco」の後半から。初期は小文字の「cisco」にこだわった",
-   "note": "ロゴは金門橋(ゴールデンゲートブリッジ)の2本の塔を図案化したもの(Wikipediaの記載)。",
-   "y": "1987",
-   "cf": "r",
-   "chk": "o",
-   "asof": "2026/12/09",
-   "src": [
-    [
-     "Wikipedia: Cisco",
-     "https://en.wikipedia.org/wiki/Cisco"
-    ]
-   ]
-  },
-  {
-   "cat": "name",
    "p": "Adobe",
    "en": "Adobe",
    "t": "社名は、共同創業者ジョン・ワーノックの家の裏を流れた小川「アドビ・クリーク」から",
@@ -54,5 +37,5 @@
    ]
   }
  ],
- "notes": "水曜=name。Geminiは枠切れ(やり直し列に追加済み)。WebSearchは使わず、Wikipediaを直接開いて確認。Cerebras・Perplexityは該当記述が見つからず外した。"
+ "notes": "水曜=name。Geminiは枠切れ(やり直し列に追加済み)。WebSearchは使わず、Wikipediaを直接開いて確認。Cerebras・Perplexityは該当記述が見つからず外した。 Ciscoは fun.js に既にあったため外した(最初に入れてしまい、同日中に直した)。"
 }
