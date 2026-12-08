@@ -1,0 +1,80 @@
+{
+ "new": [
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/qgallouedec/open-source-good-intentions",
+   "text": "The Road to Open Source Hell Is Paved With Good Intentions qgallouedec • Sep 23 • 17"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/sergiopaniego/rl-environments-2026",
+   "text": "One sandbox per rollout, or how labs run RL for agents in 2026 sergiopaniego • Sep 11 • 17"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "text": "rl trl agents Harness Adapters for All, Now! 28 December 7, 2026"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "text": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+   "text": "Ideas Dec 7, 2026 How Perplexity defends at machine speed How Perplexity uses agents to triage alerts, patch vulnerabilities, and contain threats with human approval."
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/deterministic-ai",
+   "text": "Dec 7, 2026 Deterministic AI: definitions, limits, and how close a model can get Explore what deterministic AI is, how it differs from probabilistic AI, where it works best, and how close language mod"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+   "text": "Rubrics as Privileged Information for Open-Ended Generation"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+   "text": "How Cohere’s AI helps Lemy support frontline workers With Embed and Rerank models behind the scenes, Lemy helps frontline teams stay focused on human care. Dec 07, 2026 4 min read"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "text": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition More accurate, nuanced audio transcription that runs wherever you need it. Now available in Nano for greater speed and fl"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization",
+   "text": "Platform December 7, 2026 Accelerating Vector Search in the Lakehouse with Vector Optimization 6 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie",
+   "text": "Platform December 7, 2026 How Verana Health accelerated clinical research and patient treatments with Databricks Genie 7 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data",
+   "text": "Platform December 7, 2026 LTAP in action: Lakebase Postgres now supports real-time analytics on live operational data 8 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
+   "text": "LLM API Key Leaked? What to Do Now If your LLM API key leaked in a public repository, a client-side bundle, or a deployment log, anyone holding that string can spend your credits until the key stops w"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/llm-refusal-fallback/",
+   "text": "LLM Refusal: How to Detect It and Fall Back to Another Model When an LLM refuses a request, your application doesn't always receive an API error. Sometimes the response comes back with HTTP 200 and `f"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/semantic-caching/",
+   "text": "Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer Semantic caching lets your app reuse an answer it has already paid for. When a user asks something your bot has answered bef"
+  }
+ ],
+ "failed": []
+}

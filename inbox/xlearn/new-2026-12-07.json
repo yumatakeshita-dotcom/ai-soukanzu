@@ -1,0 +1,30 @@
+{
+ "new": [
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "text": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI."
+  },
+  {
+   "company": "Cursor",
+   "url": "https://cursor.com/changelog/multiplayer-slack",
+   "text": "Dec 7, 2026 Multiplayer Agents Everywhere you Work"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
+   "text": "AI Video Generation API Pricing per Second: 28 Models Compared HeyGen Video and Grok Imagine Video 1.5 Lite (Grok Lite) tied at $0.02 per second at 480p in our November 18, 2026 snapshot of OpenRouter"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+   "text": "DeepSeek vs Claude: Price, Quality and Real Usage Compared If you are weighing DeepSeek vs Claude for a coding agent, we recommend DeepSeek V4.1 Flash 1017 for routine, well-specified agent work and C"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/tutorials/rag-evaluation/",
+   "text": "How to Evaluate a RAG Pipeline A user tells you your RAG bot gave a wrong answer, and now you have to work out why. RAG evaluation is how you find out. December 7, 2026"
+  }
+ ],
+ "failed": []
+}

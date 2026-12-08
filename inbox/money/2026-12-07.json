@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-07",
+ "kind": "money",
+ "items": [
+  {
+   "from": "F5",
+   "to": "Zenity(イスラエルのAIエージェント安全対策会社)",
+   "kind": "買収",
+   "amount": "約7億ドル(購入対価。従業員つなぎとめの追加株式あり。報道ベースで9億ドル超の見方も)",
+   "date": "2026-12-03",
+   "note": "F5がAIエージェントの安全対策のZenityを約7億ドルで買収。完了は2027年度第2四半期の見込み",
+   "src": [
+    [
+     "F5の開示資料(SEC提出、2026-12-03)",
+     "https://www.sec.gov/Archives/edgar/data/0001048695/000104869526000080/exhibit991-december2026.htm"
+    ],
+    [
+     "AI Funding Tracker(2026-12-04)",
+     "https://aifundingtracker.com/ai-funding-news-december-3-4-2026/"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ],
+ "notes": "YouTube(4ch)はRSSで確認: 新着(7日)YC 6本・Cheeky Pint 4本・Colin and Samir 6本・Meta 0本(最新は10/12)。字幕は3本(FZcj_5EorEU, O2NZbIlHUB4, 4fKew5K9Ez0)を試してロボット確認で断られ yt_retry.txt に足した。説明文はRSSで確認: YC『He Helped Build Grok』=River AIが10億ドル超調達(2026-08の既出)、Hubble Network評価額16億ドル(AIではない)、RATLOG(YC F26)は打ち上げ予約38億ドル(出資ではない)。過去分の遡りはロボット確認のため字幕が取れず見送り。新しい字幕が取れた本数0。記事: Cognition(780億ドル評価で30億ドル超)・Baseten(シリーズG30億ドル)は2026-12-04.jsonに既出なので除外。Aikido Security(3.7億ドル・評価額40億ドル・サイバー安全)はAI企業ではないので除外。Discovery Loop(Jeff Dean)の12億ドルシードは1つの集計サイトにしかなく他で確認できず除外。Pangram(a16z主導5,000万ドル)・Hiverge(4,000万ドル)は本文未確認のため除外。X: 対象(money)アカウント約19件以上。記事からたどった投稿0件(x_from_news未実行・対象記事にXの投稿リンクが見つからず)、うち対象アカウントの投稿0件。"
+}

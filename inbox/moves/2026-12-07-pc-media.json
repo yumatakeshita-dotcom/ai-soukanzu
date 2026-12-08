@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-07",
+ "kind": "moves",
+ "notes": "PCのブラウザでYouTubeの文字起こし8本を読み(20VC 12/3・12/5、All-In 12/5、TBPN 12/1・12/2・12/4、Latent Space 12/4、No Priors 12/3)、出てきた話を公式発表・本人の投稿・報道で確かめた。文字起こしだけでは足していない。",
+ "items": [
+  {
+   "name_en": "Mark Elliot",
+   "name_ja": "マーク・エリオット",
+   "from": "Palantir(商用部門CTO)",
+   "to": "Lumaril(共同創業者)",
+   "role": "共同創業者",
+   "date": "2025",
+   "region": "米国",
+   "note": "Palantirに10年以上いて、Foundryを作った一人。2025年にBen DuffieldとLumarilを創業(創業の年は報道ベース)。",
+   "src": [
+    [
+     "No Priors 本人の出演回(2026/12/3)",
+     "https://www.youtube.com/watch?v=ml0IsJkoBsw&t=75s"
+    ],
+    [
+     "Lumaril公式(2026/10/27)",
+     "https://lumaril.substack.com/p/nothing-is-built-from-nothing"
+    ],
+    [
+     "FourWeekMBA(2026/11/1)",
+     "https://fourweekmba.com/ai-palantir-foundry-creators-lumaril-raises-66m-at-400m/"
+    ]
+   ],
+   "confidence": "本人の発言"
+  },
+  {
+   "name_en": "Ben Duffield",
+   "name_ja": "ベン・ダフィールド",
+   "from": "Palantir(Foundryのグループ責任者)",
+   "to": "Lumaril(共同創業者)",
+   "role": "共同創業者",
+   "date": "2025",
+   "region": "米国",
+   "note": "Palantirに10年以上いて、欧州の民間向け事業の立ち上げとFoundryに関わった。2025年にMark ElliotとLumarilを創業(創業の年は報道ベース)。",
+   "src": [
+    [
+     "No Priors 本人の出演回(2026/12/3)",
+     "https://www.youtube.com/watch?v=ml0IsJkoBsw&t=75s"
+    ],
+    [
+     "Lumaril公式(2026/10/27)",
+     "https://lumaril.substack.com/p/nothing-is-built-from-nothing"
+    ],
+    [
+     "FourWeekMBA(2026/11/1)",
+     "https://fourweekmba.com/ai-palantir-foundry-creators-lumaril-raises-66m-at-400m/"
+    ]
+   ],
+   "confidence": "本人の発言"
+  }
+ ]
+}
