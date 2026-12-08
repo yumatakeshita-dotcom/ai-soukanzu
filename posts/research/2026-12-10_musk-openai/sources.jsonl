@@ -15,3 +15,9 @@
 {"url": "https://en.wikipedia.org/wiki/OpenAI", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 152520, "date": "2026-12-07", "file": "013_en-wikipedia-org.txt"}
 {"url": "https://en.wikipedia.org/wiki/XAI_(company)", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 52307, "date": "2026-12-07", "file": "014_en-wikipedia-org.txt"}
 {"url": "https://x.com/elonmusk", "host": "x.com", "via": "curl", "code": 200, "status": "ok", "chars": 2198, "date": "2026-12-07", "file": "015_x-com.txt"}
+{"url": "https://x.com/OpenAI", "host": "x.com", "via": "curl", "code": 200, "status": "ok", "chars": 2519, "date": "2026-12-08", "file": "016_x-com.txt"}
+{"url": "https://en.wikipedia.org/wiki/Elon_Musk_v._OpenAI", "host": "en.wikipedia.org", "via": "curl", "code": 404, "status": "blocked", "chars": 1389, "date": "2026-12-08"}
+{"url": "https://en.wikipedia.org/wiki/Musk_v._Altman", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 14956, "date": "2026-12-08", "file": "017_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Sam_Altman", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 69415, "date": "2026-12-08", "file": "018_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Greg_Brockman", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 16123, "date": "2026-12-08", "file": "019_en-wikipedia-org.txt"}
+{"url": "https://openai.com/index/openai-board-update/", "host": "openai.com", "via": "curl", "code": 404, "status": "blocked", "chars": 6, "date": "2026-12-08"}
