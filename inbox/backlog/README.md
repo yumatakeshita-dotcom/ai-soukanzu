@@ -2,7 +2,7 @@
 
 更新: 2026-12-09
 
-checked 570 / done 62 / todo 111 / unverified 39
+checked 578 / done 63 / todo 101 / unverified 40
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -48,3 +48,4 @@ checked 570 / done 62 / todo 111 / unverified 39
 - 2025-07-23 TBPN「Apple Goes Full Throttle on F1, Meme Stocks Make a Comeback, Amazon's 」: Vanta Series D .5億は説明文のみ。今回は確認せず
 - 2025-07-22 TBPN「OpenAI's New CEO of Applications Shares Optimistic Memo, Stargate Hits」: Musk側近のxAI 20億調達は説明文の1行のみで、日付・出資者が確かめられず
 - 2025-07-12 Big Technology Podcast「OpenAI’s Windsurf Crash, Grok’s Wild Week, Replace Tim Cook? — With Aa」: 出典URLなし。Windsurf取引は別に既出の可能性
+- 2025-07-11 Latent Space「Personalized AI Language Education — with Andrew Hsu, Speak」: Speak の出資の金額・日付を今回確かめきれず
