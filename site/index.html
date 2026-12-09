@@ -224,6 +224,21 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
   .panel{padding:14px 0 0}
 }
 .tabs,.tabgroup{min-width:0}
+/* 2026/12/09 スマホで説明文と凡例を畳む(足すだけ) */
+.foldbtn{display:none}
+@media (max-width:720px){
+  .foldbtn{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:40px;padding:6px 12px;text-align:left;margin:6px 0}
+  .fold-collapsed{display:none!important}
+}
+/* 2026/12/06 スマホで会社の一覧を畳む・タップしやすく(足すだけ) */
+.roomtoggle{display:none}
+@media (max-width:720px){
+  .roomtoggle{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:44px;padding:8px 12px;text-align:left}
+  .roomtoggle b{font-weight:700}
+  .room.rt-collapsed .tabs{display:none}
+  .tabs button{min-height:36px;padding:6px 8px}
+  #topsel{min-height:44px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -40571,4 +40586,42 @@ navSync();
 if(!h0||h0==='home')showHome();else if(h0==='rank')showRank(1);else if(h0==='rel')showRel();else if(h0==='money')showMoney();else if(h0==='move')showMove();else if(h0==='finds')showFinds();else if(h0==='common')showCommon();else if(h0==='invest')showInvest();else if(h0==='outfit')showOutfit();else if(h0==='fun')showFun();else if(h0==='interview')showInterviews();else if(h0==='musk')showMuskCommon();else if(h0==='rankjp')showRankJp('l',1);else build(COMPANIES[h0]?h0:'openai');
 </script>
 
+<script>
+/* 2026/12/06 UI改善(足すだけ): スマホでは会社の一覧を畳み、今の会社名つきのボタンで開く。検索欄の案内文も短くする */
+(function(){
+  const mq=matchMedia('(max-width:720px)');
+  const room=document.getElementById('tabs')&&document.getElementById('tabs').closest('.room');
+  const q=document.getElementById('q');
+  const full=q?q.getAttribute('placeholder'):'';
+  function ph(){if(q)q.setAttribute('placeholder',mq.matches?'人・企業を検索(例: 孫正義)':full)}
+  ph();mq.addEventListener&&mq.addEventListener('change',ph);
+  if(!room)return;
+  const btn=document.createElement('button');btn.type='button';btn.className='roomtoggle';btn.setAttribute('aria-expanded','false');
+  const lab=room.querySelector('.label');
+  function cur(){const b=room.querySelector('#tabs button[aria-pressed="true"]');if(b)return b.textContent.trim();const t=document.getElementById('title');return t?t.textContent.replace(/\s*相関図.*$/,'').trim()||'会社を選ぶ':'会社を選ぶ'}
+  function paint(){const open=!room.classList.contains('rt-collapsed');btn.setAttribute('aria-expanded',String(open));
+    btn.innerHTML='<span>相関図の会社: <b></b></span><span aria-hidden="true">'+(open?'▲ 閉じる':'▼ ほかの会社')+'</span>';btn.querySelector('b').textContent=cur()}
+  room.classList.add('rt-collapsed');
+  room.insertBefore(btn,lab?lab.nextSibling:room.firstChild);
+  btn.addEventListener('click',()=>{room.classList.toggle('rt-collapsed');paint()});
+  room.querySelector('#tabs').addEventListener('click',e=>{if(e.target.closest('button')){room.classList.add('rt-collapsed');setTimeout(paint,60)}});
+  new MutationObserver(paint).observe(room.querySelector('#tabs'),{attributes:true,attributeFilter:['aria-pressed'],subtree:true,childList:true});
+  paint();
+})();
+</script>
+<script>
+/* 2026/12/09 UI改善(足すだけ): スマホでは会社ページの説明文と凡例を、ボタンで開閉できるようにする */
+(function(){
+  function fold(el,label){if(!el||el.dataset.foldDone)return;el.dataset.foldDone='1';
+    const b=document.createElement('button');b.type='button';b.className='foldbtn';
+    function paint(){const c=el.classList.contains('fold-collapsed');b.setAttribute('aria-expanded',String(!c));
+      b.innerHTML='<span>'+label+'</span><span aria-hidden="true">'+(c?'▼ 開く':'▲ 閉じる')+'</span>'}
+    el.classList.add('fold-collapsed');el.parentNode.insertBefore(b,el);
+    b.addEventListener('click',()=>{el.classList.toggle('fold-collapsed');paint()});paint()}
+  const hdr=document.querySelector('header');
+  const intro=hdr&&[...hdr.querySelectorAll(':scope > p')].find(p=>!p.id);
+  fold(intro,'この図の見かた');
+  fold(document.querySelector('.legend:not(#plegend)'),'凡例(色と線の意味)');
+})();
+</script>
 </body></html>
