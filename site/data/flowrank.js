@@ -84,11 +84,12 @@ const FR_CSS=`<style>
   .frd ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}.frd li{overflow-wrap:anywhere}
   .frl .tops a,.frpr a{color:inherit;text-decoration:underline;text-decoration-color:var(--line)}
   .frsel{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 12px}
-  .frsel select{min-width:0;max-width:100%;flex:1 1 200px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+  .frsel select{min-width:0;max-width:calc(100vw - 32px);width:100%;flex:1 1 200px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
   .frpv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px;max-width:900px;margin:0 0 14px}
   .frpv>div{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 12px;min-width:0;font-size:13px}
   .frpv h3{margin:0 0 6px;font-size:15px;overflow-wrap:anywhere}.frpv h3 b{font-size:22px;color:var(--active);font-variant-numeric:tabular-nums}
   .frpv ul{margin:0;padding:0;list-style:none;display:grid;gap:5px}.frpv li{overflow-wrap:anywhere}
+  .frpv a,.frd a,.frpv li *,.frd li *{overflow-wrap:anywhere;word-break:break-word}
   .frtalk{border:1px solid var(--line);border-left:4px solid var(--invest);border-radius:8px;background:var(--surface);padding:10px 12px;max-width:900px;margin:0 0 14px;font-size:14px;overflow-wrap:anywhere}
   .frpr{list-style:none;margin:0;padding:0;display:grid;gap:5px;max-width:900px}
   .frpr li{display:grid;grid-template-columns:2em minmax(0,1fr) auto;gap:8px;align-items:center;border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:7px 10px;font-size:13.5px}
