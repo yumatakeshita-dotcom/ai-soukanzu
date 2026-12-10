@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-11",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Iconiq(主導)・Index Ventures・Creandum",
+   "to": "Conduct(元Palantir幹部が創業した英国のAI企業)",
+   "kind": "出資",
+   "amount": "1億ドル、評価額13.5億ドル(TechCrunch本文で確認。報道ベース)",
+   "date": "2026-12-10",
+   "note": "企業の古いソフトをAIで把握・更新するConductが1億ドルを調達。半年前の評価額3億ドルから4.5倍",
+   "src": [
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Sands Capital・Altimeter Capital(主導)",
+   "to": "Baseten",
+   "kind": "出資",
+   "amount": "30億ドル(シリーズG)、評価額260億〜300億ドル(2回に分けて。報道ベース)",
+   "date": "2026-12-03",
+   "note": "AIの推論基盤Basetenが30億ドルを調達。NVIDIA・CapitalG・Greylockなども参加と報道。累計50億ドル超",
+   "src": [
+    [
+     "Pulse 2(2026-12-03頃)",
+     "https://pulse2.com/baseten-raises-3-billion-at-up-to-30-billion-valuation-to-expand-enterprise-ai-platform/"
+    ],
+    [
+     "Forbes(2026-12-07)",
+     "https://forbes.com/sites/renanaashkenazi/2026/12/07/basetens-30-billion-valuation-shows-companies-want-a-second-ai-supplier"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "F5",
+   "to": "Zenity(AIエージェントの安全対策、イスラエル・米国)",
+   "kind": "買収",
+   "amount": "約7億ドル(現金。社員定着用の株式が別途。SecurityWeekは最大9億ドルとも報道。完了はF5の2027年度第2四半期の見込み)",
+   "date": "2026-12-03",
+   "note": "F5がAIエージェントの管理・保護を手がけるZenityの買収を発表。F5のAI安全対策で3件目の買収",
+   "src": [
+    [
+     "F5公式ブログ(2026-12-03)",
+     "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent"
+    ],
+    [
+     "SDxCentral(2026-12)",
+     "https://www.sdxcentral.com/news/f5-to-acquire-ai-agent-security-startup-zenity-for-700m/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "追加の回(v4b)。YouTube: 字幕のやり直しは時間切れ(ロボット確認で取れず)、4チャンネルの新着一覧は日付が取れず(NA)新しい動画の特定ができなかったため見た動画0本・過去分の処理もなし(seen_videos.txtは変更なし)。記事: Conduct(TechCrunch本文で金額・評価額を確認)、Basetenは本文で主導投資家と評価額を確認(Pulse 2)、ZenityはF5公式ブログの発表日を確認し金額は報道ベース。Cognition(12/3)は既に12-04のファイルにあり重複のため除外。X: 対象アカウントは記事からたどる投稿を探したが、今回の記事にXの投稿の埋め込みはなく、確かめた投稿は0本。"
+}
