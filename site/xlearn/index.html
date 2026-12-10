@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/08 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/10 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -50,6 +50,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>1つの作業の中でAIに何百回も問い合わせる場面で、簡単な手順は安いモデル、難しい手順は強いモデル、と自動で振り分ける仕組みです。強さは Standard / High / Max の3段階で選びます。GitHubの発表では、Artificial AnalysisのCoding Agent Index(2026/12/4時点)でFusion Maxは17個中1位・スコア60、1タスク4.13ドル(Claude Code+Claude Opus 5.5 は58点・12.61ドル)です。Terminal-Bench 4.1では71.2%で、Claude Opus 5.5・Fable 5.2より5.4ポイント上と書かれています。これらはGitHub自身の発表で、第三者の指標を引用したものです。ベータだった研究版(Project HydraFusion)から正式提供になりました。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>Copilotのクライアントを更新する</li><li>モデル選択(model picker)で「Copilot Fusion」を選ぶ</li><li>努力レベル(Standard / High / Max)を選ぶ。日常の修正はStandard、ふつうの開発はHigh、大きな改修や難しい作業はMax(公式の目安)</li><li>料金は使われた各モデルの通常料金で、2026/12/31まで有料プランは30%引き(公式に記載)</li><li>管理者は使えるモデルの制限や既定の設定ができる</li></ol><p class="note">手順は公式ブログの記載のみ。実際の画面や料金は未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener" target="_blank">GitHub公式ブログ(2026/12/7)</a></div>
+</article>
+<article class="card" data-co="NVIDIA">
+<div class="meta"><span class="co">NVIDIA</span><span class="kind">新モデル</span><span>2026-12-07</span><span class="cf cf-公式">公式</span></div>
+<h2>NVIDIAがNeurIPSで公開モデルを紹介(Nemotron-Labs-Sigma、Alpamayo 2 Edge、GR00T 2 など)</h2><p class="en">NVIDIA Open Models Invite Researchers to Break Ground Across Fields</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>NVIDIA公式ブログより:「NeurIPSで、研究者が自分のものとして使い、調整できるオープンなモデルを紹介します。Nemotron-Labs-Sigmaは、文章を1語ずつではなく、ノイズからブロック単位で磨き上げて書くモデルで、8Bクラスでは初めてNemotronの資料・ツールで作られ、Hugging Faceで公開されています。数学とコーディングで1回の処理あたり16トークン超を書けます。Alpamayo 2 Edgeは20億パラメータのロボット向け視覚・言語・行動モデル、GR00T 2はヒューマノイドの複数段階の操作向けのオープンな世界行動モデルです。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>NVIDIAが学会NeurIPS(シドニー、12月12日まで)に合わせて、公開モデルをまとめて紹介した公式ブログです。目玉は、文章を「ブロックごとに一気に書く」Nemotron-Labs-Sigma(8Bクラス)で、公式によると1回の処理で16トークン超を書け、AIエージェントの待ち時間を減らせるといいます。ほかに、ロボット向けのAlpamayo 2 Edge(2B)とGR00T 2、自動運転の安全評価ツールHalosも紹介されています。順位やダウンロード数(2週間で4万回超)はいずれもNVIDIA自身の記載で、第三者の検証は未確認です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Nemotron-Labs-Sigma は Hugging Face で公開されていると公式に書かれている(モデルのページは公式ブログのリンクから開く)</li><li>Nemotron-Cascade(14B)のモデルと学習データも Hugging Face で公開と記載</li><li>NeMo User Sim は、シミュレートした利用者でエージェントを試すオープンソースの枠組み(NeurIPS Parisでワークショップ)</li></ol><p class="note">具体的な導入手順(コードや必要な機材)は、この記事には書かれていないため未確認です。Alpamayo 2 Edge と GR00T 2 の入手方法も未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener" target="_blank">NVIDIA Blog(2026/12/7)</a></div>
 </article>
 <article class="card" data-co="Mistral">
 <div class="meta"><span class="co">Mistral</span><span class="kind">新モデル</span><span>2026-12-04</span><span class="cf cf-公式">公式</span></div>
