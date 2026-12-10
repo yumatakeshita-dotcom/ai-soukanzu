@@ -1,17 +1,17 @@
 {
- "date": "2026-11-24",
- "at": "2026-11-24 15:50",
+ "date": "2026-12-10",
+ "at": "2026-12-10 10:31",
  "tz": "日本時間",
  "agents": {
   "daily": {
    "state": "ok",
    "label": "動いた",
-   "detail": "LAST_CHECK = 2026-11-24"
+   "detail": "LAST_CHECK = 2026-12-10"
   },
   "merge": {
    "state": "ok",
    "label": "動いた",
-   "detail": "BUILT = 2026-11-24"
+   "detail": "BUILT = 2026-12-10"
   },
   "gemini": {
    "state": "ok",
@@ -24,14 +24,14 @@
    "detail": "引き抜き調査"
   },
   "money": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "お金の流れ調査"
+  },
+  "fund": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
-  },
-  "fund": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "LP・VC調査"
   },
   "disclosure": {
    "state": "ok",
@@ -39,9 +39,9 @@
    "detail": "決算資料・適時開示(IR)"
   },
   "media": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "YouTube確認(inbox/youtube/2026-11-24.json が無い)(動かなかったか、まだ push されていない)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "YouTube確認"
   },
   "world": {
    "state": "off",
@@ -69,34 +69,34 @@
    "detail": "曜日の予定に入っていない"
   },
   "watch": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "見張り役の記録"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "見張り役の記録(10:31の予定)"
   },
   "quality": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "品質チェック"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "品質チェック(9:05の予定)"
   },
   "hiring": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "採用・求人"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "jp_alliance": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の提携"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "jp_hr": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の人事"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "jp_funding": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の資金調達"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "datacenter": {
    "state": "off",
@@ -114,9 +114,9 @@
    "detail": "inbox/x_accounts.txt を今日 commit した"
   },
   "xlearn": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "inbox/xlearn/items.json を今日 commit した"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "9:19の予定"
   },
   "publish": {
    "state": "na",
