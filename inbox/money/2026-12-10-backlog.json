@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-10",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {"from":"CoreWeave","to":"OpenPipe","kind":"買収","amount":"非公表","date":"2025-09-03",
+   "note":"強化学習でAIエージェントを訓練するOpenPipe(YC出身)をCoreWeaveが買収と発表。条件は非公表。過去の番組(Latent Space)の手がかりから確認。",
+   "quote":"","video":"",
+   "src":[["CoreWeave 公式発表(2025/9/3)","https://www.coreweave.com/news/coreweave-to-acquire-openpipe-leader-in-reinforcement-learning"],["TechCrunch(2025/9/3)","https://techcrunch.com/2025/09/03/coreweave-acquires-agent-training-startup-openpipe/"]],
+   "confidence":"公式","via":"backlog"},
+  {"from":"Gusto","to":"Guideline","kind":"買収","amount":"約$6億(報道ベース・非公式)","date":"2025-08-27",
+   "note":"給与・人事のGustoが、小規模企業向け401(k)のGuidelineを買収と発表。金額は報道のみ。Guidelineの一部事業は別会社に分かれたと報じられている。過去の番組(TBPN)の手がかりから確認。",
+   "quote":"","video":"",
+   "src":[["Guideline 公式(Guideline has joined Gusto)","https://www.guideline.com/education/articles/its-official-guideline-and-gusto"],["Finovate(2025/8)","https://finovate.com/gusto-to-acquire-retirement-specialist-guideline/"]],
+   "confidence":"報道","via":"backlog"}
+ ]
+}

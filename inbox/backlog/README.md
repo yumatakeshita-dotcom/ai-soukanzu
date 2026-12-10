@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-09
+更新: 2026-12-10
 
-checked 578 / done 63 / todo 101 / unverified 40
+checked 584 / done 65 / todo 92 / unverified 42
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -42,6 +42,8 @@ checked 578 / done 63 / todo 101 / unverified 40
 - 2025-12-18 TBPN「$DJT Goes Nuclear, OpenAI in talks at $750B, 2025 Model Wars in Review」: OpenAI評価額50Bは交渉中の段階で確定した動きではない
 - 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: General CatalystのAnthropic出資(評価額600億ドル時)は説明文のみ。金額・日付を公式や複数報道で確認できず
 - 2025-09-18 20VC「20VC: Opendoor's CEO on The Greatest Turnaround in Tech | OpenAI and O」: Replit調達額の検索確認をしていない・動きが特定できず
+- 2025-09-02 Masters of Scale「Grab’s rise from rideshare to superapp in Asia, with Anthony Tan」: 日付が古い紹介回で、具体的な動きが特定できない
+- 2025-08-19 TBPN「Chamath Is Back With New SPAC, AI Scrutiny, China’s Moon Push | Pete D」: 具体的な辞任・取引が説明文から特定できない
 - 2025-08-14 20VC「20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir 」: n8n B・Perplexity Chrome入札の本回確認は未了
 - 2025-07-31 20VC「20VC: Benchmark Loses Another Partner | Elad Gil Raises a Monster $1.5」: Elad Gilのファンド最終額が報道で食い違い($1.5B目標→約$3B目標)。確定せず
 - 2025-07-24 20VC「20VC: Lovable Raises at $2BN & Hits $100M ARR | Is Cursor Worth $28BN 」: Lovable B調達の公式確認まで至らず(本回では未検索)
