@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-12",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Miles Brundage",
+   "name_ja": "マイルズ・ブランデージ",
+   "from": "OpenAI",
+   "to": "独立(移籍先なし)",
+   "role": "AGI Readiness担当シニアアドバイザーを退任し、独立して研究",
+   "date": "2024-10-23",
+   "backfill": true,
+   "note": "OpenAIのAGI Readinessチームは解散と報道。独立の研究のため退社(本人の理由は報道ベース)",
+   "src": [
+    [
+     "CNBC(2024-10-24)",
+     "https://www.cnbc.com/2024/10/24/openai-disbands-another-safety-team-head-advisor-for-agi-readiness-resigns.html"
+    ],
+    [
+     "Wikipedia: Miles Brundage(本文確認2026-12-12)",
+     "https://en.wikipedia.org/wiki/Miles_Brundage"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "IR: 開示を確かめた4件・自動でmoneyに足した2件・役員人事で足した0件(SOMPOの2027年4月の社長交代は国内保険会社でAI相関図の対象外のため見送り)。SGXは取引所側が自動取得を断り読めない。過去48時間のWeb検索ではAI企業の新しい移籍の記事は見つからず。さかのぼり2024-10: Durk Kingma(Anthropic入社)は本体に既にあり除外、Brundageのみ追加。YouTube: 30/30チャンネル確認、新着2本、字幕のやり直し待ちなし。Xの対象アカウントからの確かめた投稿は0件(記事に埋め込まれたX投稿なし)。"
+}
