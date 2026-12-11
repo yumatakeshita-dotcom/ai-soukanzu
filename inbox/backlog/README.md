@@ -1,14 +1,16 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-10
+更新: 2026-12-11
 
-checked 593 / done 66 / todo 82 / unverified 42
+checked 599 / done 68 / todo 78 / unverified 44
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
+- 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
+- 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
 - 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず
 - 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す
