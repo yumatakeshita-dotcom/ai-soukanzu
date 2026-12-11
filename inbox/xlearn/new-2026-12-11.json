@@ -1,0 +1,105 @@
+{
+ "new": [
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "text": "Reconstructing molecular structures with AI Research Dec 10, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/FINAL-Bench/a-35b-reasoning-model-that-answers-on-a-plain-cpu",
+   "text": "A 35B reasoning model that answers on a plain CPU FINAL-Bench • about 20 hours ago • 7"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/FINAL-Bench/darwin-35b-ztc-coldweight",
+   "text": "Darwin-35B-ZTC-ColdWeight: A 3B-Active Model That Knows When to Think Harder FINAL-Bench • 1 day ago • 6"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/FINAL-Bench/try-to-break-an-ai-agents-security-kernel",
+   "text": "Try to break an AI agent's security kernel FINAL-Bench • 1 day ago • 5"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/turintech/artemis-decision",
+   "text": "Artemis-Decision-9B: Picking the Best Decision Model for Software Optimization turintech • 1 day ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "text": "The Open Data Behind Nemotron Models 7 December 10, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "text": "Training the next Olmo with Google Cloud TPUs 8 December 10, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "text": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU 16 December 10, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "text": "audio speech leaderboard Phonon TTS now speaks 15 languages +1 8 December 10, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/color-speech",
+   "text": "audio case-studies open-source-collab Accelerating Color’s beta development with open models December 10, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "text": "evaluation research ethics Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations 5 December 10, 2026"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/mcp-resources",
+   "text": "Dec 10, 2026 What Are MCP Resources? Core Components, Types, and Protocol Methods Explained Learn what MCP resources are, how they differ from tools and prompts, their core architecture and protocol m"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "text": "Dec 10, 2026 Introducing the browser in the Agent API Agents in the Agent API can now use a Chromium browser to reach pages that search and fetch can't, reading them as text. Dec 10, 2026"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+   "text": "A Unified Framework for Probability Estimation of Data-Dependent Events"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/knack-sample-efficient-learning",
+   "text": "Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/genie-for-financial-services",
+   "text": "const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one",
+   "text": "Industries December 10, 2026 Turn usage signals into answers with Computer, by DevRev, in Genie One 6 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies",
+   "text": "Industries December 10, 2026 Power Genie Agents with SNOMED CT and other industry ontologies 10 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+   "text": "Platform December 10, 2026 Genie Code CLI is Generally Available: A local coding agent for data and AI 7 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog",
+   "text": "Platform December 10, 2026 Surface and govern cloud secrets with Unity Catalog 4 min read"
+  }
+ ],
+ "failed": []
+}

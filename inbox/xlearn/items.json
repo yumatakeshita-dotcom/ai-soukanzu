@@ -904,6 +904,31 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-10"
+  },
+  {
+   "id": "2026-12-10-databricks-genie-code-cli",
+   "kind": "新機能",
+   "company": "Databricks",
+   "date": "2026-12-10",
+   "title_en": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+   "title_ja": "Databricksが手元のパソコンで動くAIコーディング助手「Genie Code CLI」を一般提供",
+   "translation_ja": "Databricksの公式ブログより:「Genie Code CLIが一般提供(GA)になりました。Databricksの全ユーザーが、データとAIの仕事に特化したローカルのコーディングエージェントをすぐ使えます。設定は不要で、手元のプロジェクトとDatabricksの両方で動き、Databricksが書いた手順書(スキル)と会社の業務の文脈を参照します。別のモデル契約は要らず、毎月の無料のGenie利用枠も使え、画面のGenie Codeと同じ予算・管理で運用できます。」",
+   "what_ja": "Databricks(データ基盤の会社)が、ターミナルで動くAIコーディング助手を正式に公開しました。手元のファイルを直し、Databricks上で検索(クエリ)やコマンドを実行し、表・ダッシュボード・アプリ・パイプライン・モデルの配備まで頼めます。会社の表の意味や指標の定義(Genie Ontology)を知っているので、正しいデータを選んで作業できるとされています。モデルはUnity Gateway経由の最先端モデルで、別契約は不要です。操作は本人の権限の範囲内に限られます。公式は『他の最先端エージェントより正確で、トークンは半分未満』と書いていますが、これはDatabricks自身の調査で、数字の根拠はこの記事では確認できていません。モデルの切り替えや効果の強さの選択は『近日対応』です。",
+   "howto": [
+    "macOS/Linux: ターミナルで curl -fsSL https://github.com/databricks/genie-code-cli/releases/latest/download/install.sh | bash を実行(公式の記載)",
+    "Windows: PowerShellで powershell -ExecutionPolicy Bypass -c \"irm https://github.com/databricks/genie-code-cli/releases/latest/download/install.ps1 | iex\" を実行(公式の記載)",
+    "作業したいフォルダで genie と入力して起動",
+    "料金は、Genieの従量課金と同じ予算管理。毎月の無料枠も使える(公式の記載)"
+   ],
+   "howto_note": "Databricksのワークスペースがある人向けです。詳しい手順は公式ドキュメントを確認してください(この確認では読んでいません)。",
+   "sources": [
+    [
+     "Databricks Blog(2026/12/10)",
+     "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-11"
   }
  ]
 }
