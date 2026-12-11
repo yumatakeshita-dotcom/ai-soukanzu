@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-12",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Soluna Holdings・Applied Digital(合弁、Applied 51%/Soluna 49%)",
+   "to": "ChronoScale(米ハイパースケーラー向け)",
+   "kind": "支援",
+   "amount": "10年リース、基本賃料の合計 約10.53億ドル(会社発表の契約額)、第1期52.8MW、敷地の上限300MW(計画)",
+   "date": "2026-12-11",
+   "note": "テキサス州Dorothy 3のAIデータセンター貸し出し契約が成立(10月の意向書から)",
+   "src": [
+    [
+     "Soluna 8-K 付属書(2026-12-11)",
+     "https://www.sec.gov/Archives/edgar/data/0000064463/000149315226056297/ex99-1.htm"
+    ],
+    [
+     "Market Intel Labs(2026-12-11)",
+     "https://marketintellabs.com/research/soluna-applied-digital-dorothy-3-105b-ai-data-center-lease"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "from": "CoreWeave(Fontainebleau Digital・Warfield 18 と開発)",
+   "to": "フロリダ州Indiantown AIデータセンター用地(旧製鉄所跡)",
+   "kind": "支援",
+   "amount": "192.5MW(計画)、投資額は非公表。承認・電力会社の審査・最終契約しだい",
+   "date": "2026-12-10",
+   "note": "電力はFPLが供給予定。数字は報道ベース、本文はInvesting.comのみ確認",
+   "src": [
+    [
+     "Investing.com(2026-12-10)",
+     "https://www.investing.com/news/company-news/coreweave-plans-1925-mw-ai-data-center-in-indiantown-florida-93CH-5079608"
+    ],
+    [
+     "TradingView News(2026-12-10)",
+     "https://www.tradingview.com/news/tradingview:8404b1deafdd7:0-coreweave-inc-crwv-proposes-192-5-mw-florida-data-center-campus/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "過去7日。日本国内(九州・北海道・関西)・中東・インド・欧州は12月の新しい発表が検索で見つからず0件。JASM熊本第2は10月の計画変更が最新で既出扱いのため外した。CoreWeaveは2媒体だが同一リリースの転載の可能性あり。"
+}
