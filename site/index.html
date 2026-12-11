@@ -279,6 +279,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
       <span><i class="ln" style="border-color:var(--conflict);border-top-style:dotted"></i>対立</span>
       <span><i class="ln" style="border-color:var(--deal);border-top-width:3px"></i>取引(クラウド・GPU契約)</span>
       <span><i class="ln" style="border-color:var(--uses);border-top-style:dotted;border-top-width:3px"></i>AIを使う(導入)</span>
+      <span><i class="ln" style="border-color:var(--org);border-top-style:dashed"></i>取締役が共通(同じ人が両社の取締役) <label style="white-space:nowrap"><input type="checkbox" id="bdshow" checked aria-label="取締役が共通の線を表示する"> 表示</label></span>
       <span class="cfbox" title="線の数字や事実を、何で確かめられるかで分けた印です"><span><i class="cf cf-o">公式</i><i class="cf cf-f">開示</i><i class="cf cf-s">本人</i><i class="cf cf-r">報道</i><i class="cf cf-e">推定</i>確かさ</span>
         <select id="cfmode" aria-label="確かさで線を絞り込む"><option value="all">すべての線</option><option value="fade">報道・本人の発言・推定の線を薄く</option><option value="strict">公式・開示の線だけ</option></select></span>
     </div>
@@ -36537,6 +36538,8 @@ function cfSummaryHtml(){
   return `<h3 style="margin:14px 0 6px;font-size:14px">この図の線の確かさ</h3><p style="margin:0 0 4px"><b style="font-size:26px;color:var(--active);font-variant-numeric:tabular-nums">${pct}%</b> <span style="font-size:13px">が公式・開示で確かめた線(${c.f+c.o+sp}/${tot}本${sp?`。うち人の動き${sp}本は本人の投稿で確認`:''})</span></p><p style="font-size:13px;margin:0">${['o','f','s','r','e'].filter(k=>c[k]).map(k=>`${cfBadge(k)}${c[k]}本`).join(' ')}${none?` ・ 出典なし ${none}本`:''}</p><p class="note">公式=会社・政府の発表、開示=法定の書類や投資家向け資料、本人=本人の発言だけ、報道=報道だけ(数字は報道ベース)、推定=推定・試算。線の上の「・報道」「・推定」も同じ意味です。上の「確かさ」で、報道だけの線を薄くしたり隠したりできます。</p>`;
 }
 (function(){const s=document.getElementById('cfmode');if(!s)return;s.value=cfMode;s.addEventListener('change',()=>{cfMode=s.value;try{localStorage.setItem('cfmode',cfMode)}catch(e){}if(typeof draw==='function'&&N&&N.length)draw()})})();
+let bdShow=true;try{if(localStorage.getItem('bdshow')==='0')bdShow=false}catch(e){}
+(function(){const c=document.getElementById('bdshow');if(!c)return;c.checked=bdShow;c.addEventListener('change',()=>{bdShow=c.checked;try{localStorage.setItem('bdshow',bdShow?'1':'0')}catch(e){}if(typeof draw==='function'&&N&&N.length)draw()})})();
 // 人の動きの確かめ直し(2026/11/18): 調査タスクが足した線(finds.js)は書き換えず、図を作るときに確かめた出典を足す
 // [人の名前, 相手の会社名の一部(空なら、その人のすべての線), 出典キー, 説明に足すひとこと, ...続き]
 // 続き(順番は自由・省いてよい): 確かめた日 '2026/11/19'(省くと2026/11/18)、付ける会社の図の一覧 ['openai']、線の種類 'from'(出身)か'moved'(移籍先)
@@ -37824,7 +37827,7 @@ function draw(){
   if(layout==='pyramid')layoutPyramidCompany();else{gBG.replaceChildren();setViewBox(720)}
   nodeEls.forEach(o=>{
     const s=stateOf(o.n,year);o.s=s;
-    o.g.classList.toggle('hidden',s==='hidden');
+    o.g.classList.toggle('hidden',s==='hidden'||(!bdShow&&String(o.n.id).startsWith('bd_')));
     o.c.setAttribute('fill',`var(${colorVar[s]||'--org'})`);
     o.c.setAttribute('opacity',s==='left'?.8:1);
     const [px,py]=pos(o.n);
@@ -37840,6 +37843,7 @@ function draw(){
     if(e.k==='moved'&&e.a==='schulman'&&e.b==='anthropic'&&year>=2025)show=false;
     if(e.k==='conflict'&&e.a==='musk'&&e.b==='altman'&&year<2024)show=false;
     if(e.k==='conflict'&&e.b==='sutskever'&&year<2023)show=false;
+    if(e.bd&&!bdShow)show=false;
     const weak=o.cf==='r'||o.cf==='s'||o.cf==='e';if(cfMode==='strict'&&weak)show=false;
     o.g.classList.toggle('cfweak',cfMode==='fade'&&weak);
     o.g.classList.toggle('hidden',!show);
@@ -37852,6 +37856,7 @@ function draw(){
     if(e.k==='conflict'){col='var(--conflict)';dash='2 4'}
     if(e.k==='deal'){col='var(--deal)';w=2.4}
     if(e.k==='uses'){col='var(--uses)';dash='2 3';w=2.2}
+    if(e.bd){col='var(--org)';dash='8 3';w=1.8}
     const [ax,ay]=pos(A),[bx,by]=pos(B);
     o.p.setAttribute('x1',ax);o.p.setAttribute('y1',ay);o.p.setAttribute('x2',bx);o.p.setAttribute('y2',by);
     o.p.setAttribute('stroke',col);o.p.setAttribute('stroke-dasharray',dash);o.p.setAttribute('stroke-width',w);
@@ -37910,6 +37915,7 @@ function renderPanel(id){
     if(e.fd){if(e.since<=year){const fl={member:e.a===id?'所属':'人',from:e.a===id?'出身元':'出身者',moved:e.a===id?'行き先':'出身',invest:e.a===id?'出資先':'出資者',owns:e.a===id?'傘下':'親会社',deal:'取引'}[e.k]||'';rel.push(`<li style="display:block"><b>${fl}</b> ${o.id===CENTER?o.name:o.kind==='p'?o.name:orgRef(o.name,id)}${e.lb?' ・ '+e.lb:''}<br><small>${e.d}<br>出典: ${dealSrcHtml(e.src,e.cf)}(調査タスクで追加)</small></li>`)}return}
     if(e.k==='uses'){if(e.since<=year)rel.push(`<li style="display:block"><b style="color:var(--uses)">${e.a===id?'使うAI':'利用企業'}</b> ${o.id===CENTER?o.name:o.kind==='p'?o.name:orgRef(o.name,id)} ・ ${e.label}<br><small>${e.d}<br>出典: ${dealSrcHtml(e.src)}</small></li>`);return}
     if(e.k==='deal'&&e.since<=year){rel.push(`<li style="display:block"><b style="color:var(--deal)">取引</b> ${o.id===CENTER?o.name:o.kind==='p'?o.name:orgRef(o.name,id)} ・ ${e.label}<br><small>${e.d}<br>出典: ${dealSrcHtml(e.src)}</small></li>`);return}
+    if(e.bd){rel.push(`<li style="display:block"><b style="min-width:0">取締役が共通</b> ${o.name} ${e.label.replace(/^取締役が共通/,'')} ${cfBadge(edgeCf(e))}<br><small>${id===CENTER?e.d+'<br>':''}出典: ${dealSrcHtml(e.src)}</small></li>`);return}
     if(o.id===CENTER)return;
     const lab={from:e.a===id?'出身元':'出身者',govern:'信託',owns:e.a===id?'傘下':'親会社',moved:e.a===id?'行き先':'出身',invest:'出資',invest2:'出資',conflict:'対立',member:'',deal:'取引'}[e.k];
     if(e.k==='deal'){rel.push(`<li style="display:block"><b style="color:var(--deal)">取引</b> ${o.kind==='p'?o.name:orgRef(o.name,id)} ・ ${e.label}<br><small>${e.d}<br>出典: ${dealSrcHtml(e.src)}</small></li>`);return}
