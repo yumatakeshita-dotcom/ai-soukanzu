@@ -73,3 +73,12 @@
 - Chevronの兼任6本は相手側の委任状でも確認済みに更新(Apple・Microsoftは未確認のまま)。
 - 未着手: 21位以降のほかの約120社(委任状のテキストは /tmp にしか無い。書式が会社ごとに違い、日本語名・略歴を1人ずつ書く必要がある)。PR #178側の兼任線の両側確認も未。外国の会社(TD, RY, UBS等)はDEF 14Aなし。
 - 2026-12-07: 取締役の兼任の線を米国に42組追加(scripts/board_links.js の MANUAL。委任状・公式ページで確認、片方の書類だけのものは線の説明に「未確認」と明記)。中国: Zhipuの上場目論見書(HKEX 2025/12/30)でTencent・Meituan・Antの出資に出典(site/data/investsrc.js、AlibabaとXiaomiは目論見書に見当たらず出典なし)。電力: Entergy×Meta/Google/Amazon、Southern(Georgia Power)×Google、Duke×Amazon/Google/Microsoft(index.html の POWER ブロック)。注意: Netflixのリード・ヘイスティングスは2026年6月で取締役を退任(Netflixの図の「会長(執行)」は古い)。investsrc.js を変えたので共有リンクにも公開が必要
+
+## 2026/12/9 追加(PR #180)
+- 兼任の線の「相手側は未確認」を、相手側の委任状でも確認して更新(PR178分21本・PR180分12本)。Meta–AccentureのTravis氏は2026年総会で退任と判明し「過去の兼任」と明記。Visa–SalesforceのWebb氏は再選に立たず退任と明記。
+- P&Gの取締役11人(pg_dir)と兼任4本(McDonald's・FedEx・KKR・Medtronic)を追加。
+- 残り: 21位以降のうち取締役が未入力の約110社(委任状の本文は/tmpのみ。再取得は data.sec.gov の submissions から)。外国の会社は未着手。未確認のまま: Sony・Brookfield・Spotify・Neuralink・Boring・DoorDash。
+
+## 2026/12/12 追加(PR #180)
+- OracleとPalantirの取締役13人を委任状で追加(orcl_dir・pltr_dir)。Synopsys–Oracleの線のChizen氏の肩書きを訂正(筆頭ではなくガバナンス委員長)。
+- 取締役が未入力の会社は残り約107社(MRK・UNH・HD・BAC・GE・PM・INTC・MS…の順)。委任状は data.sec.gov の submissions から取り直す(/tmpは消える)。
