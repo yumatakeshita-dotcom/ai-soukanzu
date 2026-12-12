@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-13",
+ "summary": "過去動画の取得: 29/30チャンネル、新しく41本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": false,
+   "error": "読めない:'NoneType' object has no attribute 'group'"
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 5
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 14
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "YpNnUfXKhHI",
+   "title": "Factory CRO: Why the Best Sales Reps Only Need One Account & How to Close $10M Deals",
+   "age": "7h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=YpNnUfXKhHI"
+  },
+  {
+   "id": "C43DoeRn4k4",
+   "title": "Lobster Salad Controversy",
+   "age": "2h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=C43DoeRn4k4"
+  },
+  {
+   "id": "JPdD4A_g13U",
+   "title": "Instinct Is Betting It Can Take a 30% Affiliate Fee",
+   "age": "17h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=JPdD4A_g13U"
+  },
+  {
+   "id": "_7D2xRTjLbg",
+   "title": "Jason Calacanis on Anthropic: “I don’t trust them. They’re using fear tactics to stop open source.”",
+   "age": "5h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=_7D2xRTjLbg"
+  },
+  {
+   "id": "6wnC6cTiHW0",
+   "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "age": "20h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=6wnC6cTiHW0"
+  },
+  {
+   "id": "ZiRbNb7coWA",
+   "title": "How FDEs Avoid Feature Bloat",
+   "age": "22h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=ZiRbNb7coWA"
+  },
+  {
+   "id": "HcaejOboGlk",
+   "title": "AI labs shouldn’t get to keep the best AI for themselves",
+   "age": "2h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=HcaejOboGlk"
+  },
+  {
+   "id": "K-7ml6dpVJo",
+   "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+   "age": "20h ago",
+   "channel": "No Priors",
+   "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo"
+  },
+  {
+   "id": "l7pE40IdoNE",
+   "title": "Scott Boras on if the MLB will miss games this season",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=l7pE40IdoNE"
+  },
+  {
+   "id": "YEEyZyy5MdA",
+   "title": "Mad Money: Cramer’s Must-Know Rules for New Investors 12/11/26 - Audio Only",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=YEEyZyy5MdA"
+  },
+  {
+   "id": "WiXeNOBlYRo",
+   "title": "If Fed has to raise rates more it could be very damaging to bank stocks, says RBC's Gerard Cassidy",
+   "age": "23h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=WiXeNOBlYRo"
+  },
+  {
+   "id": "ZCTILtFE2Ec",
+   "title": "[Creator of the iPad] Steve Jobs also \"restricted use\" for his children #AcademicAbility #Educati...",
+   "age": "22 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=ZCTILtFE2Ec"
+  },
+  {
+   "id": "83AR_jMXxv4",
+   "title": "[Nobuko Nakano x Rina Kuroiwa] Do People Over 40 Want More Alone Time? #LonelyDeath #Loneliness #...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=83AR_jMXxv4"
+  },
+  {
+   "id": "N7aNVGJooO4",
+   "title": "\"Study for 2 Hours, Game Unlimited\": The Matsumaru Family's \"Reverse Thinking\" Rule [Tii-sensei /...",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=N7aNVGJooO4"
+  },
+  {
+   "id": "e9Yu4VNSjc0",
+   "title": "[Yamanashi’s \"Ultra-C\" Move] How the 4,000 Yen Mt. Fuji Entry Fee Works #MtFuji #EntryFee #Yamana...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=e9Yu4VNSjc0"
+  },
+  {
+   "id": "bMZNwSIFkq0",
+   "title": "[Japanese viewers take note] Behind the AI bubble, a tragic incident was unfolding",
+   "age": "19h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=bMZNwSIFkq0"
+  },
+  {
+   "id": "5h47u5XVTDg",
+   "title": "[Yuji Maeda x Kei Tanaka] Is Conversation a Form of \"Stanning\"? #YujiMaeda #KeiTanaka #HabitForma...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=5h47u5XVTDg"
+  },
+  {
+   "id": "M7UfIAFYGPk",
+   "title": "【ReHacQ生配信】投資家まったり忘年会2026！【テスタvs井村俊哉vs高橋弘樹】",
+   "age": "Streamed 8h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=M7UfIAFYGPk"
+  },
+  {
+   "id": "ObOx5ErzLcI",
+   "title": "【素直なバカになれ】世界一過酷なレースで見た人間の本質／お金より好奇心で生きろ／腹を括れば道は開ける／極限で強いチームの条件／アドベンチャーレーサー田中正人の７つの掟【MY LAWS】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=ObOx5ErzLcI"
+  },
+  {
+   "id": "QR7t87DMdqM",
+   "title": "【経営者に知ってほしい女性社員の本音】上司に言いにくい女性の健康課題／鍵は無償生理用品の設置／職場に与える影響は？",
+   "age": "15h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=QR7t87DMdqM"
+  },
+  {
+   "id": "WzjZZmfWn4M",
+   "title": "【心を動かす音をどうつくるか？】Marshallが目指す「最前列の音」とは？　斎藤幸平が現地社員に直撃／最新モデル「Milton A.N.C.」の魅力／機能が横並びの時代　心を動かす音とは",
+   "age": "【心を動かす音をどうつくるか？】Marshallが目指す「最前列の音」とは？　斎藤幸平が現地社員に直撃／最新モデル「Milton A.N.C.」の魅力／機能が横並びの時代　心を動かす音とは",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=WzjZZmfWn4M"
+  },
+  {
+   "id": "keYOSXi56Mo",
+   "title": "【オルカンの父が提言する\"こどもNISA”の本当の使い方】来年1月開始の新制度/親子で学ぶオルカン投資戦略/18歳以降は成人向けNISAへ自動移行/お金を「守る」と「育てる」に分けるべき",
+   "age": "19h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=keYOSXi56Mo"
+  },
+  {
+   "id": "Mo-L1OoOCSk",
+   "title": "【速報解説：ホンダは復活するのか？「失われた18年」の終わり】49歳四竈新社長の人物像／12月発表の理由／日産との統合に近づくか？／ソニー型復活は可能か？／カギは米国とインド／三部体制を採点すると？",
+   "age": "22h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=Mo-L1OoOCSk"
+  },
+  {
+   "id": "BUXtcxfpV4Y",
+   "title": "Planting roots by age 45 #Career from age 47 #Yu Sato #45 years old #Retirement #Learning recipes...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=BUXtcxfpV4Y"
+  },
+  {
+   "id": "EdGjRc0aqYk",
+   "title": "Self-proclaimed DJ arrested for cocaine possession",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=EdGjRc0aqYk"
+  },
+  {
+   "id": "JzLY090BA5U",
+   "title": "US Government Shutdown Avoided as Senate Passes Budget Bill",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=JzLY090BA5U"
+  },
+  {
+   "id": "lBzIBi-qSLg",
+   "title": "Police Seek Information on Setagaya Family Murder Case",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=lBzIBi-qSLg"
+  },
+  {
+   "id": "BrF_B0svsD8",
+   "title": "Symposium on the Abduction Issue",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=BrF_B0svsD8"
+  },
+  {
+   "id": "vLjL_MKaep4",
+   "title": "20261212 tn ns102",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=vLjL_MKaep4"
+  },
+  {
+   "id": "reD3-dJx1FM",
+   "title": "20261212 tn ns101",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=reD3-dJx1FM"
+  },
+  {
+   "id": "xu-SUbH8_nU",
+   "title": "An 82-year-old's struggle! The secret to reviving the Jiba FOOD rice ball and pork miso soup rest...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=xu-SUbH8_nU"
+  },
+  {
+   "id": "VXjq2UTofnU",
+   "title": "Professor Kenjiro Kimura’s \"World First\" Breakthrough! What is the \"Inverse Problem of Wave Scatt...",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=VXjq2UTofnU"
+  },
+  {
+   "id": "GDFAXB-cYxk",
+   "title": "The Door of Mercurius: Behind the Scenes of SEGA's \"STRANGER THAN HEAVEN\" Global Strategy [Sponso...",
+   "age": "14h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GDFAXB-cYxk"
+  },
+  {
+   "id": "Vtm-C-ccgL4",
+   "title": "[Morning Satellite Saturday] Crude Oil Prices Plummet... What’s the Outlook for 2027?",
+   "age": "17h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Vtm-C-ccgL4"
+  },
+  {
+   "id": "drsbIU9JxUY",
+   "title": "[Corporate-Founded Schools] Editing Skills Over Processing Skills / Setting \"Failure\" as a School...",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=drsbIU9JxUY"
+  },
+  {
+   "id": "hrx5c5D3JJk",
+   "title": "entaku#125 For TVer and TV Tokyo BIZ Promotion",
+   "age": "19h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=hrx5c5D3JJk"
+  },
+  {
+   "id": "sw1rjpmLskM",
+   "title": "Beware the \"January Jinx\"? Early New Year Risks and Countermeasures [I Don't Get Mosate]",
+   "age": "21h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=sw1rjpmLskM"
+  },
+  {
+   "id": "Kb-AYsK0-j0",
+   "title": "【万博EVバス販売元が破産へ】導入ありき、リスク管理怠った大阪メトロ #Shorts",
+   "age": "12h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Kb-AYsK0-j0"
+  },
+  {
+   "id": "i7vqbM86k4M",
+   "title": "【スクイーズ、レンジ加熱は危険】子どもがやけどや誤飲をする事故が起きています。 #スクイーズ #消費者庁 #ニュース #shorts",
+   "age": "17h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=i7vqbM86k4M"
+  },
+  {
+   "id": "DVNawy-gOrA",
+   "title": "【訪日客憧れの｢回るすし｣が2階建てバスと合体】エンタメ性を重視したSUSHI BUSが東京を走る #Shorts",
+   "age": "19h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=DVNawy-gOrA"
+  },
+  {
+   "id": "2S4b4LiVKLI",
+   "title": "【動物カフェ大国・日本　｢癒し｣の裏に感染症や密輸の懸念】訪日客にも人気の動物カフェを環境省が初めて実態調査に乗り出す #Shorts",
+   "age": "22h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=2S4b4LiVKLI"
+  }
+ ]
+}
