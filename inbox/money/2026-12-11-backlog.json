@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-11",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {
+   "from": "Coatue・Jeff Bezos(共同リード)・Amazon・Nvidia・OpenAI・Accel・Fidelity・Khosla Ventures ほか",
+   "to": "Blue Origin",
+   "kind": "出資",
+   "amount": "100億ドル超(初の外部調達・評価額1,400億ドル超。報道ベース)",
+   "date": "2026-12-07",
+   "note": "7月の報道(約1,300億ドル評価)の調達が完了。会社が12/7に発表と伝えられる。個別の出資額は未確認。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026/12/07)",
+     "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
+    ],
+    [
+     "Quartz",
+     "https://qz.com/blue-origin-raises-10-billion-series-a-valuation-120726"
+    ],
+    [
+     "Fox Business",
+     "https://www.foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "機関投資家など(LP)",
+   "to": "Andreessen Horowitz(a16z)",
+   "kind": "出資",
+   "amount": "150億ドル超(5本のファンド。成長ファンド約67.5億ドル)",
+   "date": "2026-01-09",
+   "note": "a16zが新ファンド計150億ドル超の組成完了を発表。運用資産は900億ドル超。内訳は報道で数字に少しずれあり。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "a16z公式(Why did we raise $15B)",
+     "https://a16z.com/why-did-we-raise-15b/"
+    ],
+    [
+     "Axios(2026/01/09)",
+     "https://www.axios.com/2026/01/09/andreessen-horowitz-15-billion-for-new-funds"
+    ],
+    [
+     "Forbes(2026/01/09)",
+     "https://www.forbes.com/sites/iainmartin/2026/01/09/a16zs-15-billion-fund-vacuumed-up-a-fifth-of-venture-dollars-raised-last-year/"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  },
+  {
+   "from": "DoorDash",
+   "to": "Metis",
+   "kind": "買収",
+   "amount": "非公表(X上の未確認の報では$150M)",
+   "date": "2026-03-18",
+   "note": "DoorDashがAI研究ラボMetisを買収、DoorDash AI Researchに合流。金額は公表されておらず報道ベース。過去の動画・番組(Decoder・Big Technology・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(2026-12-11、記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Dealroom(2026/3)",
+     "https://app.dealroom.co/news/feed/doordash-acquires-metis-to-accelerate-agentic-commerce-and-physical-intelligence-development"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ]
+}

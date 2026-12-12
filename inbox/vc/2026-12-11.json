@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-11",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "Samsung、LG、Shinsegae、Dongsung、NEC、住友、リコー、電通ベンチャーズ(発表資料に記載のLP・共同出資者)",
+   "fund": "SAV(Scale Asia Ventures)ファンドII",
+   "gp": "Scale Asia Ventures",
+   "size": "4,500万ドル(最終クローズ。別にLP向け共同投資枠1億ドル。発表資料ベース)",
+   "startup": "CAST AI・Higgsfield・Databricks・Crusoe など(既存の出資先)",
+   "date": "2026-12-09",
+   "note": "日韓の大企業をLPに持つ米国のVC。AI企業を日本・韓国へつなぐのが特徴",
+   "src": [
+    [
+     "Business Wire発表 via Yahoo Finance(2026-12-09)",
+     "https://finance.yahoo.com/technology/ai/articles/sav-scale-asia-ventures-closes-220000331.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "lp": "",
+   "fund": "MV Core Tech Fund II",
+   "gp": "Mela Ventures(インド)",
+   "size": "初回クローズ 440 Cr(約44億ルピー)。目標1,000 Cr、署名済み523 Cr(報道ベース)",
+   "startup": "Flo Mobility・Solinas・altM",
+   "date": "2026-12-08",
+   "note": "インドのディープテック系VCの第2号。LPの9割超が国内。初回クローズ",
+   "src": [
+    [
+     "Inc42(2026-12-08)",
+     "https://inc42.com/buzz/mela-ventures-announces-first-close-of-fund-ii-at-%E2%82%B9440-cr"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "火曜の回(2026-12-08)と重複しない新しいものだけ。T. Rowe Priceの約8.8億ドルのファンドは12-04に記録済みで除外。Sauce VC(インド、第4号660 Cr)は検索の要約のみで本文未確認のため入れず。Milton Streetは未公開株(PE)のため対象外。さかのぼりは火曜の回だけが進めるため今回は実施せず。Xの対象アカウントは今回は使わず(確かめた投稿0件)。"
+}

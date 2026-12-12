@@ -547,10 +547,10 @@
    ],
    "desc": "Chad Peets is one of the most straight-talking, no BS sales leaders of our time. Today, he partners with founders of the fastest growing companies in the world, like Harvey, Factory to build the best sales teams in a world of AI. Chris Degnan is a legendary technology sales leader who achieved the historic feat of scaling Snowflake from $0 to $4BN in ARR. AGENDA: 00:00 – The $100M CRO Packages Nob",
    "id": "0ace9b181b",
-   "note": "",
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
    "published": "2026-05-23",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20Sales: The $100M CRO Bubble: Why Anthropic Are Causing a Comp Crisis | Why You Should Never Hire From Salesforce or Service Now | How to Hire, Train and Forecase in a World of AI with Chad Peets and Chris Degnan",
    "url": "https://thetwentyminutevc.libsyn.com/20sales-the-100m-cro-bubble-why-anthropic-are-causing-a-comp-crisis-why-you-should-never-hire-from-salesforce-or-service-now-how-to-hire-train-and-forecase-in-a-world-of-ai-with-chad-peets-and-chris-degnan",
    "words": [
@@ -623,6 +623,26 @@
    "words": [
     "出資",
     "調達"
+   ]
+  },
+  "0c2ee5b00b": {
+   "companies": [
+    "Altman",
+    "Meta",
+    "SpaceX",
+    "Zuckerberg"
+   ],
+   "desc": "Sign up for TBPN’s daily newsletter at TBPN.com Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zucke",
+   "id": "0c2ee5b00b",
+   "newnames": [],
+   "note": "Blue Origin 0B調達の評価額は7月報道300億(調達前)と9月の400億が食い違い、400億は報道1件のみ。SpaceX-Tesla合併協議終了は裏付けなし",
+   "published": "2026-12-08",
+   "source": "TBPN",
+   "status": "unverified",
+   "title": "SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta’s New App: IRL | Diet TBPN",
+   "url": "https://www.youtube.com/watch?v=2tPJ6bfIc8U",
+   "words": [
+    "raises"
    ]
   },
   "0c41d535b9": {
@@ -969,10 +989,10 @@
    ],
    "desc": "Robert Hackett speaks with the general partners at a16z crypto about the launch of their fifth crypto fund and the current state of the industry. They reflect on how crypto has evolved from an ideological movement into a more pragmatic, product-focused ecosystem, shaped by real-world use cases and increasing regulatory clarity. The conversation covers the rise of stablecoins, onchain finance, and ",
    "id": "13a35a6118",
-   "note": "",
+   "note": "a16z crypto第5号ファンド.2B(報道一致)だが出資者(LP)が不明で会社間の線にならない",
    "published": "2026-05-07",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Crypto Fund 5: We Raised $2.2B. Here’s Why.",
    "url": "https://a16z.simplecast.com/episodes/crypto-fund-5-we-raised-22b-heres-why-___CC391",
    "words": [
@@ -1212,10 +1232,10 @@
    ],
    "desc": "Back in the early days of ecommerce, Marc Lore took a classic retail loss leader–diapers– and turned it into a DTC giant– Diapers.com. It did so well that it attracted the attention of Amazon, which slashed prices on its own diapers until Marc was forced to sell them his business. It was not a happy moment, but it was a galvanizing one: Marc went on to launch another ecommerce company, jet.com. Wi",
    "id": "1894e24681",
-   "note": "",
+   "note": "2021年の古い回",
    "published": "2026-03-23",
    "source": "How I Built This",
-   "status": "todo",
+   "status": "checked",
    "title": "diapers.com: Marc Lore. The ecommerce visionary who lost to Amazon but still made billions (2021)",
    "url": "",
    "words": [
@@ -1681,10 +1701,10 @@
    ],
    "desc": "Grab is a rideshare service-turned superapp, not available in the US but rapidly growing in Southeast Asia. It’s even outmaneuvered global players like Uber to reach a valuation north of $20 billion. Grab’s co-founder and CEO Anthony Tan joins Rapid Response to share how the platform has successfully expanded into food delivery and fintech, while also investing in the future of electric vehicles a",
    "id": "202d89db2d",
-   "note": "",
+   "note": "日付が古い紹介回で、具体的な動きが特定できない",
    "published": "2025-09-02",
    "source": "Masters of Scale",
-   "status": "todo",
+   "status": "unverified",
    "title": "Grab’s rise from rideshare to superapp in Asia, with Anthony Tan",
    "url": "",
    "words": [
@@ -1713,10 +1733,10 @@
    ],
    "desc": "This is our full conversation with Ryan Cohen, recorded live on TBPN. We discuss his $125/share bid to acquire eBay through a half cash, half stock deal and why he believes combining it with GameStop could unlock massive value, how he plans to cut billions in costs, operate with an owner mindset, and use GameStop’s physical store footprint to authenticate collectibles and drive growth, and why he ",
    "id": "208f22503d",
-   "note": "",
+   "note": "GameStop→eBay買収提案(報道複数)を入れた",
    "published": "2026-05-05",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "FULL INTERVIEW: GameStop’s Ryan Cohen on Why He’s Buying eBay",
    "url": "https://share.transistor.fm/s/93d08af3",
    "words": [
@@ -1968,6 +1988,31 @@
     "join"
    ]
   },
+  "28187354c7": {
+   "companies": [
+    "AMD",
+    "Amazon",
+    "Cursor",
+    "NVIDIA",
+    "OpenAI",
+    "Perplexity"
+   ],
+   "desc": "Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised approximately $200M from Salesforce and NVIDIA, reaching a $1.5BN valuation. Before that, he served as Chief Scientist at Salesforce. Alongside building companies, he is an investor with standout early i",
+   "id": "28187354c7",
+   "newnames": [
+    "Uninvestable"
+   ],
+   "note": "すでにある(Recursive・NVIDIA CEO交代は inbox/exectl に既出)",
+   "published": "2026-12-05",
+   "source": "20VC",
+   "status": "checked",
+   "title": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive",
+   "words": [
+    "raised",
+    "valuation"
+   ]
+  },
   "285d1dc898": {
    "companies": [
     "Google",
@@ -2203,10 +2248,10 @@
    ],
    "desc": "Dmitri Dolgov, co-CEO of Waymo, joins Sequoia partner Konstantine Buhler at AI Ascent 2026 to talk about the 20-year arc from the DARPA Grand Challenge to fully autonomous service in eleven cities and counting. He explains how Waymo persisted through every AV hype cycle by treating safety as the non-negotiable foundation, why exponential scaling is finally here (10 of Waymo's 20 million autonomous",
    "id": "2a6e2acbed",
-   "note": "",
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
    "published": "2026-05-04",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "Waymo's Dmitri Dolgov: 20 Million Rides and the Road to Full Autonomy",
    "url": "",
    "words": [
@@ -2340,10 +2385,10 @@
    ],
    "desc": "If you can’t robustly protect your secrets, you can’t have reliable AI agents. In this episode, Truffle Security cofounder and CEO Dylan Ayrey joins a16z partner Joel de la Garza to discuss the emergent security stack for AI agents, why leaks are actually getting worse, and how Truffle evolved from an open-source side project to a major VC-backed startup. Follow Dylan here: https://x.com/InsecureN",
    "id": "2dc4a904df",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-11-11",
    "source": "AI + a16z",
-   "status": "todo",
+   "status": "checked",
    "title": "TruffleHog Creator: You Can’t Have AI Agents Without Secrets",
    "url": "https://ai-a16z.simplecast.com/episodes/trufflehog-creator-you-cant-have-ai-agents-without-secrets-t7dDFmLO",
    "words": [
@@ -2407,10 +2452,10 @@
    ],
    "desc": "Most companies still rely on dashboards to understand their data, even though AI now offers new ways to ask questions and explore information. Barry McCardel, CEO of Hex and former engineer at Palantir, joins a16z General Partner Sarah Wang to discuss how agent workflows, conversational interfaces, and context-aware models are reshaping analysis. Barry also explains how Hex aims to make everyone a",
    "id": "2e8e66c2fc",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-12-05",
    "source": "AI + a16z",
-   "status": "todo",
+   "status": "checked",
    "title": "The Death of Data Gatekeeping: AI Makes Everyone An Analyst | Hex Cofounder",
    "url": "https://ai-a16z.simplecast.com/episodes/the-death-of-data-gatekeeping-ai-makes-everyone-an-analyst-hex-cofounder-N4Bdzn4C",
    "words": [
@@ -2551,10 +2596,10 @@
    ],
    "desc": "Mati Staniszewski is the co-founder of ElevenLabs, the research company making audio accessible across languages and voices. He sits down with John to discuss the \"voice Turing Test\" and why AI has conquered text but still struggles with conversational speech. They discuss the future of human-computer interaction, including why we still can't get our phones to read a PDF properly and the massive p",
    "id": "31f55a5d75",
-   "note": "",
+   "note": "動きではない",
    "published": "2026-04-14",
    "source": "Cheeky Pint",
-   "status": "todo",
+   "status": "checked",
    "title": "The world of voice AI, with Mati Staniszewski of ElevenLabs",
    "url": "https://share.transistor.fm/s/d3182e01",
    "words": [
@@ -2649,10 +2694,10 @@
    ],
    "desc": "a16z general partner Erik Torenberg speaks with Balaji Srinivasan, angel investor and entrepreneur, about why AI simultaneously reduces the cost of creation and increases the cost of verification, and what that tension means for the shape of the AI economy. They discuss why AI drives companies toward the \"trusted tribe\" model of the Chinese internet, why physical world tasks are easier to automate",
    "id": "3442fbb5e0",
-   "note": "",
+   "note": "動きではない",
    "published": "2026-04-07",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Balaji on Why AI Raises the Cost of Verification",
    "url": "https://a16z.simplecast.com/episodes/balaji-on-why-ai-raises-the-cost-of-verification-zv_t3DDF",
    "words": [
@@ -2737,10 +2782,10 @@
    "desc": "【👆️「フォロー」で更新時に通知が届きます】 🎧️Podcast ウィジェットのご紹介🎧️ 番組のウィジェットができました。ホーム画面から最新の話題をチェックできます。 https://npx.me/s/FvHTvjIm 注目ニュースのコメント欄とNewsPicksの最新オリジナルコンテンツなどを紹介するAI音声番組。 ◇ニュースキャッチアップ◇ エヌビディアのフアンCEO、議会証言 https://npx.me/s/tRFhIDBZ ◇オリジナルコンテンツ◇ 【完全解説】エヌビディアが黙殺した「半導体密輸」の舞台裏 https://npx.me/s/23tj0nen 【究極】カラオケ全振りで「まねきねこ」が急成長していた https://npx.me/s/ZbrQ5m58 【謎】楽天・三木谷氏も出資。シリコンバレー発「全自動の家」 https://npx.me/s/Rdwr88MD 2秒",
    "id": "3518fd43a1",
    "newnames": [],
-   "note": "",
+   "note": "楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず",
    "published": "2026-12-01",
    "source": "NewsPicks Daily Briefing",
-   "status": "todo",
+   "status": "unverified",
    "title": "【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他",
    "url": "https://podcasters.spotify.com/pod/show/takahiro-nomura/episodes/122-e3tcdhr",
    "words": [
@@ -3022,10 +3067,10 @@
    "desc": "上場の数時間後に緊急収録。2兆ドルから値段を下げたのに、初日は83ドル→115ドル。Anthropic（アンソロピック）のIPOはなぜうまくいったのか？SpaceXの前例から読む株価のこの先、予測市場が当てていた初日の高値、時価総額10兆ドルという強気な見立てまで、元外資系証券マンの久保田さんと語ります。 ▼久保田雅也さんとの月1対談シリーズはこちら https://youtube.com/playlist?list=PLGT8p6zOZYbM&si=IVbK2vmfi6mEfSH4 Chapter 0:00 オープニング：収録の数時間前にアンソロピックが上場 1:48 評価額を下げての上場、初日の値動きは？ 4:37 「申し込み8倍」の噂と、買えなかった海外の投資家たち 5:35 昔からの投資家が高値でさらに買い増した理由 8:04 2兆ドルのあとの1.5兆ドルは、割安に見えた？ 9:0",
    "id": "39a1407a79",
    "newnames": [],
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2026-12-02",
    "source": "スタートアップ オフレコ対談(XTech Ventures)",
-   "status": "todo",
+   "status": "checked",
    "title": "Claude開発元・Anthropic（アンソロピック）上場・IPOの舞台裏と、OpenAIへの牽制｜久保田 雅也 氏",
    "url": "https://podcasters.spotify.com/pod/show/xtech-ventures/episodes/ClaudeAnthropicIPOOpenAI-e3taosa",
    "words": [
@@ -3231,10 +3276,10 @@
    ],
    "desc": "Christopher Mims and Tim Higgins of the Wall Street Journal sit down with a16z General Partner Martin Casado on WSJ’s Bold Names to ask whether the AI spending boom is a bubble waiting to burst. Martin explains why the fundamentals differ dramatically from the dot-com era—when WorldCom had $40 billion in debt versus today's tech giants with hundreds of billions on their balance sheets—and why a sp",
    "id": "3c7e602327",
-   "note": "",
+   "note": "動きではない",
    "published": "2026-02-03",
    "source": "AI + a16z",
-   "status": "todo",
+   "status": "checked",
    "title": "Why This Isn't the Dot-Com Bubble | Martin Casado on WSJ's BOLD NAMES",
    "url": "https://ai-a16z.simplecast.com/episodes/why-this-isnt-the-dot-com-bubble-martin-casado-on-wsjs-bold-names-u9crQXPt",
    "words": [
@@ -3276,6 +3321,25 @@
    "url": "https://share.transistor.fm/s/7f50a410",
    "words": [
     "buys"
+   ]
+  },
+  "3ddffd1222": {
+   "companies": [
+    "Meta"
+   ],
+   "desc": "00:00:55 SpaceXSITesla on Hold 00:20:43 Blue Origin Raise 00:26:30 Letterboxd to NYT 00:35:15 Meta's New App: IRL 00:49:23 Eli Lilly's New Trial 00:55:10 A24 Raises $400M 01:06:20 Molly Cantillon discusses launching Caspian, an AI personal assistant that users text to complete real-world tasks, including making phone calls, scheduling appointments, and coordinating services. The founder and CEO of",
+   "id": "3ddffd1222",
+   "newnames": [],
+   "note": "Blue Origin調達完了を追加",
+   "published": "2026-12-07",
+   "source": "TBPN",
+   "status": "done",
+   "title": "SpaceXSITesla on Hold, Blue Origin Raise, Letterboxd to NYT",
+   "url": "https://www.youtube.com/watch?v=XFjOfaJCi_o",
+   "words": [
+    "appointments",
+    "raise",
+    "raises"
    ]
   },
   "3e88c4f6c2": {
@@ -3365,10 +3429,10 @@
    ],
    "desc": "(00:24) - The Metis List of Top AI Researchers (06:19) - High-Schoolers Beat Top AI Models (34:47) - New iPhone Spotted in the Wild (45:18) - GPT-5 Might Arrive Next Week (50:14) - Ryan Petersen, founder and CEO of Flexport, discusses the company's acquisition of Convoy's technology in November 2023, its subsequent revitalization, and the recent sale of the enhanced platform to DAT Freight & Analy",
    "id": "4033cfc1f1",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2025-07-29",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "The Metis List of Top AI Researchers, High Schoolers Beat AI At Math Olympiad, Apple Might Ditch Camera Bump, GPT-5 Rumors Heating Up | Ryan Petersen, Ty Haney, Antonio García Martínez, Ian Webster, Ori Eldarov, Aaron Tan",
    "url": "https://share.transistor.fm/s/ac30bba6",
    "words": [
@@ -3827,10 +3891,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (05:54) - H200s Are Going to China (18:27) - 𝕏 Timeline Reactions (27:33) - Apple Cracks Down on Vibe Coding Apps (37:36) - Peptide Debate (46:17) - 𝕏 Timeline Reactions (54:50) - Private Credit Meets the AI Shift (01:05:44) - Andy Fang, co-founder and head of consumer engineering at DoorDash, discusses the company's recent acquisition of Metis, an a",
    "id": "480131851f",
-   "note": "",
+   "note": "DoorDash/Metis買収を確認(金額は非公表)",
    "published": "2026-03-18",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "H200s in China, Apple Blocks Vibe Coding, Peptide Debates | Andy Fang, Matt Jayson, Dr. Cameron Sepah, Chris Gadek, Chris Hladczuk, Georgios Konstantopoulos, Matt Huang",
    "url": "https://share.transistor.fm/s/680c3c8c",
    "words": [
@@ -3861,10 +3925,10 @@
    ],
    "desc": "(00:43) - Netflix to Acquire Warner Bros. (21:04) - 𝕏 Timeline Reactions (40:44) - Keith Rabois is a veteran Silicon Valley operator and investor, known for senior roles at PayPal, LinkedIn, and Square, and as a general partner at top venture firms including Khosla Ventures and Founders Fund. He’s recognized for his sharp strategic instincts, contrarian takes on markets and company building, and f",
    "id": "4828a0bc45",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-12-05",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Live @ NYSE, Netflix to Acquire Warner Bros. | Keith Rabois, Emily Sundberg, Adam Faze",
    "url": "https://share.transistor.fm/s/e0991d19",
    "words": [
@@ -3982,10 +4046,10 @@
    "newnames": [
     "Meeks"
    ],
-   "note": "",
+   "note": "動きではない(解説・相場コメント)",
    "published": "2026-11-27",
    "source": "CNBC Television",
-   "status": "todo",
+   "status": "checked",
    "title": "I would buy Nvidia 'with both hands,' says Freedom Capital Markets' Paul Meeks",
    "url": "https://www.youtube.com/watch?v=03X4bvM8Ijo",
    "words": [
@@ -4076,10 +4140,10 @@
    "desc": "【Sponsored by 商工組合中央金庫】 ビジネスのリアルな現場を取材し、そのヒントを探るドキュメンタリー番組「&DOCUMENTARY」。 今回は、2024年に発足した商工中金のスタートアップ営業部に1日密着。エクイティによる調達が主流のスタートアップに、なぜ融資（デット）で挑むのか。急拡大するベンチャーデットの最前線と、起業家と同じ船に乗る金融のプロたちの仕事に迫ります。 ▼「商工中金」の詳細はこちら https://bit.ly/4tuFppT ▼目次 00:00 ダイジェスト 01:11 オープニング 02:06 スタートアップ営業部とは？ 04:20 融資先のスタートアップへ 16:04 融資先を決める検討会 21:45 スタートアップ営業部が目指す未来 ▼出演者情報 髙橋幸一｜商工組合中央金庫 スタートアップ営業部 部長 メガバンクにて大企業営業や企業再生、投資銀行業務等",
    "id": "4b97e979bf",
    "newnames": [],
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2026-12-03",
    "source": "PIVOT",
-   "status": "todo",
+   "status": "checked",
    "title": "【密着取材】堅いイメージを覆す、商工中金のスタートアップ営業部／VTuberアプリから金属リサイクルまで／リスクの塊に挑む／ベンチャーデットの最前線",
    "url": "https://www.youtube.com/watch?v=AkkYZD_EcNQ",
    "words": [
@@ -4196,6 +4260,30 @@
     "raise"
    ]
   },
+  "4df9d85124": {
+   "companies": [
+    "AMD",
+    "Anthropic",
+    "NVIDIA",
+    "OpenAI",
+    "Perplexity"
+   ],
+   "desc": "Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised approximately $200M from Salesforce and NVIDIA, reaching a $1.5BN valuation. Before that, he served as Chief Scientist at Salesforce. Alongside building companies, he is an investor with standout early i",
+   "id": "4df9d85124",
+   "newnames": [
+    "Uninvestable"
+   ],
+   "note": "すでにある(Recursive・NVIDIA CEO交代は inbox/exectl に既出)",
+   "published": "2026-12-05",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "Why New Chip Companies are Uninvestable & World Models Are Overrated with Richard Socher @ Recursive",
+   "url": "https://www.youtube.com/watch?v=YjTriVKrMnI",
+   "words": [
+    "raised",
+    "valuation"
+   ]
+  },
   "4e0ba834d6": {
    "companies": [
     "OpenAI",
@@ -4254,10 +4342,10 @@
    ],
    "desc": "So a lot of people think AI is a bubble. So we sent Verge senior reporter Liz Lopatto out to report on the AI bubble — whether it's real, how it might pop, and what all of this means. She’s joining the show today to talk about a particular company that sits right in the middle of all of it. That company is called CoreWeave, and Liz has spent considerable time diving into its history, its financial",
    "id": "4ee40bd03d",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-11-13",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "The company at the heart of the AI bubble",
    "url": "",
    "words": [
@@ -4318,10 +4406,10 @@
    ],
    "desc": "Alex Rampell is a General Partner at Andressen Horowitz, where he leads their $1.7BN apps fund. Just last week, a16z announced they had raised $15BN for their latest funds, over 20% of all capital raised by venture firms. At a16z, Alex has led deals into Plaid, Mercury and OpenDoor to name a few. AGENDA: 04:55 How to Do 5x on a $15BN Fund Pool? 09:21 What Two Groups of Funds Will Win the Next Deca",
    "id": "4f55172ac1",
-   "note": "",
+   "note": "a16z 150億ドルを追加",
    "published": "2026-01-12",
    "source": "20VC",
-   "status": "todo",
+   "status": "done",
    "title": "20VC: a16z's $15BN Fundraise with Alex Rampell | The Best Companies Have Hostages Not Customers | The Best Founders Materialise Capital, Customers and Labour | Mid-Sized Funds with Die and The Future of Venture Capital",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-a16zs-15bn-fundraise-with-alex-rampell-the-best-companies-have-hostages-not-customers-the-best-founders-materialise-capital-customers-and-labour-mid-sized-funds-with-die-and-the-future-of-venture-capital",
    "words": [
@@ -4593,10 +4681,10 @@
    ],
    "desc": "Dara Ladjevardian, founder and CEO of Delphi, is creating digital minds that allow people to scale their thoughts and availability without replacing human connection. Inspired by Ray Kurzweil’s theory of mind as a hierarchy of pattern recognizers, Dara built an adaptive temporal knowledge graph that captures how people think and reason. From helping CEOs train new hires to enabling coaches to mone",
    "id": "54d221dc3e",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2025-08-12",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "Delphi’s Dara Ladjevardian: How AI Digital Minds Can Scale Human Connection",
    "url": "",
    "words": [
@@ -4684,10 +4772,10 @@
    ],
    "desc": "Cleo founder and CEO Barney Hussey-Yeo joins Stripe CEO John Collison for a fireside chat at Tour London. Register for Stripe Tour 2026: https://stripetour.com",
    "id": "55516871a5",
-   "note": "",
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
    "published": "2026-06-10",
    "source": "Stripe",
-   "status": "todo",
+   "status": "checked",
    "title": "Barney Hussey-Yeo in conversation with John Collison",
    "url": "https://www.youtube.com/watch?v=70kWqOOWlAA",
    "words": [
@@ -4977,10 +5065,10 @@
    ],
    "desc": "Alan cofounder and CTO joins Stripe French country lead Laurent Curny for a fireside chat at Tour Paris. Register for Stripe Tour 2026: https://stripetour.com",
    "id": "5a8576ee39",
-   "note": "",
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
    "published": "2026-06-16",
    "source": "Stripe",
-   "status": "todo",
+   "status": "checked",
    "title": "A conversation with Alan cofounder and CTO Charles Gorintin",
    "url": "https://www.youtube.com/watch?v=WkktooN6s-w",
    "words": [
@@ -5187,10 +5275,10 @@
    "desc": "Jason Lemkin (Founder, SaaStr) on why Jensen leaving Nvidia was the better situation",
    "id": "5e663100e2",
    "newnames": [],
-   "note": "",
+   "note": "すでにある(Recursive・NVIDIA CEO交代は inbox/exectl に既出)",
    "published": "2026-11-27",
    "source": "20VC with Harry Stebbings",
-   "status": "todo",
+   "status": "checked",
    "title": "Why Nvidia Needed Jensen to Step Down",
    "url": "https://www.youtube.com/watch?v=t85E7CrXZpc",
    "words": [
@@ -5534,10 +5622,10 @@
    ],
    "desc": "Today, we’re talking about the future of Xbox. Phil Spencer, a two-time Decoder guest who’s led Xbox for more than a decade, is stepping down. But in a shocking twist, his deputy long-assumed successor Sarah Bond is also out too, and the Xbox division is now in the hands of an Asha Sharma, one of Microsoft’s AI executives with no prior game industry experience. There is no better person to talk to",
    "id": "675b0ff1e8",
-   "note": "",
+   "note": "Xbox人事を確認",
    "published": "2026-02-26",
    "source": "Decoder with Nilay Patel",
-   "status": "todo",
+   "status": "done",
    "title": "Inside Xbox's executive shakeup",
    "url": "",
    "words": [
@@ -5799,10 +5887,10 @@
    ],
    "desc": "Models, Modalities, and Memes: Creating Compelling AI Characters In this episode of AI + a16z , Hedra founder and CEO Michael Lingelbach joins a16z partners Justine Moore and Matt Bornstein to talk about building AI-native video — and why the next wave of generative content is all about characters, not just clips. They discuss how Hedra’s expressive, full-body, dialogue-centric video models are po",
    "id": "6c4e740f10",
-   "note": "",
+   "note": "動きではない(出演・対談の紹介)",
    "published": "2025-08-14",
    "source": "AI + a16z",
-   "status": "todo",
+   "status": "checked",
    "title": "Models, Modalities, and Memes: Creating Compelling AI Characters",
    "url": "https://ai-a16z.simplecast.com/episodes/models-modalities-and-memes-creating-compelling-ai-characters-_sIjegvt",
    "words": [
@@ -5983,6 +6071,25 @@
     "joins",
     "raises",
     "valuation"
+   ]
+  },
+  "6f454cd04a": {
+   "companies": [
+    "NVIDIA",
+    "ソニー"
+   ],
+   "desc": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ hhttps://pivot.go.link/?adj_t=27q8yege&redirect=https://pivotmedia.co.jp/movie/15393 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?path=movie/15393&di",
+   "id": "6f454cd04a",
+   "newnames": [],
+   "note": "Nvidia CEO退任の見立てで事実の動きではない",
+   "published": "2026-12-07",
+   "source": "PIVOT",
+   "status": "unverified",
+   "title": "【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が社内を調査／次の標的はラトニック／今後トランプが切るカード",
+   "url": "https://www.youtube.com/watch?v=RlZXkHwQxow",
+   "words": [
+    "入社",
+    "退任"
    ]
   },
   "70000fbfad": {
@@ -6226,10 +6333,10 @@
    ],
    "desc": "In its first six years from 1998 to 2004, Google built one of the greatest products of all time (and certainly the greatest business of all time) with Search. Then in its next six years from 2005 to 2011, Google built seven (!) more billion+ user products: Gmail, Maps, Drive and Docs, YouTube, Chrome, Android, and Photos — all either started from scratch internally or acquired as startups that wer",
    "id": "73c57a9dd3",
-   "note": "",
+   "note": "動きではない(出演・対談の紹介)",
    "published": "2025-08-26",
    "source": "Acquired",
-   "status": "todo",
+   "status": "checked",
    "title": "Google Part II: Alphabet",
    "url": "https://www.acquired.fm/episodes/alphabet-inc",
    "words": [
@@ -6356,10 +6463,10 @@
    "desc": "収録日：11月24日 14:00 ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26dqisol&redirect=https://pivotmedia.co.jp/movie/15328 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?pat",
    "id": "75c380bb03",
    "newnames": [],
-   "note": "",
+   "note": "動きではない(解説・相場コメント)",
    "published": "2026-11-25",
    "source": "PIVOT",
-   "status": "todo",
+   "status": "checked",
    "title": "【AI相場は半導体の実需を見よ】NVIDIA騒動でもハードの需要は揺るがない／フアンCEOのフレンドリーさと脇の甘さ／シンガポールウォッシングの実態／台湾企業“毎月10日“に見る市場動向",
    "url": "https://www.youtube.com/watch?v=yqZlxgsqL-A",
    "words": [
@@ -6417,6 +6524,29 @@
     "bought",
     "leave",
     "raises"
+   ]
+  },
+  "76097c1083": {
+   "companies": [
+    "Meta",
+    "Musk",
+    "OpenAI",
+    "SoftBank",
+    "SpaceX"
+   ],
+   "desc": "Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time. One of Elon Musk's closest friends and longtime confidants, he has served on SpaceX's board since 2009 and sat on Tesla's board from 2009 to 2020, witnessing their transformation from ambitious startups into global giants. AGENDA: 04:00 Why Controlling Superintelligent AI Is Impos",
+   "id": "76097c1083",
+   "newnames": [
+    "Underpriced"
+   ],
+   "note": "動きではない(ゲスト回)",
+   "published": "2026-12-07",
+   "source": "20VC",
+   "status": "checked",
+   "title": "20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case & Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson",
+   "words": [
+    "raise"
    ]
   },
   "76167d5bcc": {
@@ -6877,10 +7007,10 @@
    "desc": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok. Now he’s building River AI for founders whose token bills are growing and whose own customer data could help them train a better model. River has raised over $1 billion and recently surpassed $100 million in annual recurring revenue. In this episode of Lightcone, Ja",
    "id": "7fa2cb79fb",
    "newnames": [],
-   "note": "",
+   "note": "River AIの調達($1.1B)はすでにinboxにある。ARR $100Mは報道で確認できず",
    "published": "2026-12-02",
    "source": "Y Combinator",
-   "status": "todo",
+   "status": "checked",
    "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
    "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
    "words": [
@@ -6975,10 +7105,10 @@
    ],
    "desc": "(02:11) - Meta AI Vibes Reactions (45:21) - ChatGPT Pulse Reactions (01:12:00) - 𝕏 Timeline Reactions (01:35:06) - Friend OOH Campaign Reactions (01:46:28) - 𝕏 Timeline Reactions (01:52:26) - Roon, an anonymous and influential online poster, discusses the transformative impact of AI tools like Codex and Claude code on software development, emphasizing their potential to significantly enhance produ",
    "id": "811bc155d7",
-   "note": "",
+   "note": "動きではない(出演・対談の紹介)",
    "published": "2025-09-26",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Meta AI Vibes & ChatGPT Pulse Reactions, Friend’s Billboard Blitz | Roon",
    "url": "https://share.transistor.fm/s/0fad0fbe",
    "words": [
@@ -7115,10 +7245,10 @@
    ],
    "desc": "In this deep dive with Kyle Corbitt, co-founder and CEO of OpenPipe (recently acquired by CoreWeave), we explore the evolution of fine-tuning in the age of AI agents and the critical shift from supervised fine-tuning to reinforcement learning. Kyle sha...",
    "id": "83c699d473",
-   "note": "",
+   "note": "CoreWeaveのOpenPipe買収(公式・TechCrunch)",
    "published": "2025-10-16",
    "source": "Latent Space",
-   "status": "todo",
+   "status": "done",
    "title": "Why RL Won — Kyle Corbitt, OpenPipe (acq. CoreWeave)",
    "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_rl_won_kyle_corbitt_openpipe_acq_coreweave",
    "words": [
@@ -7359,10 +7489,10 @@
    ],
    "desc": "Jonathan Swanson has built two rare successes: Thumbtack, the home-services marketplace, and Athena, the fast-growing platform that pairs ambitious people with world-class personal assistants. Today he runs a 4,000-person company, invests on the side, and raises four kids — all by designing his life around leverage. a16z General Partner, Erik Torenberg, sits down with Jonathan to unpack what that ",
    "id": "89864c8559",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-12-10",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "How the Best CEOs Delegate",
    "url": "https://a16z.simplecast.com/episodes/how-the-best-ceos-delegate-Pnh3gU21",
    "words": [
@@ -7826,10 +7956,10 @@
    ],
    "desc": "Zoom out from continuing tariff turmoil and Trump’s recent attacks on the Fed and the Bureau of Labor Statistics, and you’ll see a broader new economic order is forming. Political economist and Brown University professor Mark Blyth joins Rapid Response to reveal why outdated models still underpin much of our economic understanding, and what we still misunderstand – and underestimate – about China.",
    "id": "8fd391bb23",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2025-08-12",
    "source": "Masters of Scale",
-   "status": "todo",
+   "status": "checked",
    "title": "Is it ‘economic Halloween’ in the US? with political economist Mark Blyth",
    "url": "",
    "words": [
@@ -7895,10 +8025,10 @@
    ],
    "desc": "Anish Acharya speaks with Microsoft VP of Design John Maeda and Impeccable founder and CEO Paul Bakaus about how AI is changing the practice of design. The conversation explores the relationship between design and technology, the rise of AI-powered creative tools, and whether automation raises the floor, the ceiling, or both. Maeda and Bakaus discuss software craftsmanship, taste, creative judgmen",
    "id": "9102a57a06",
-   "note": "",
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
    "published": "2026-06-24",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "What Happens to Design After AI?",
    "url": "https://a16z.simplecast.com/episodes/what-happens-to-design-after-ai-F7dGiPRT",
    "words": [
@@ -7927,10 +8057,10 @@
    ],
    "desc": "Customer support platforms lacked adequate solutions for B2B companies - until Pylon entered the scene. We sat down with Pylon cofounders Marty Kausas, Advith Chelikani, and Robert Eng to discuss why they went into B2B, how they plan to beat huge competitors, and why they still live together in a windowless apartment and work 9-9-6 hours despite having raised tens of millions. Follow Pylon on X: h",
    "id": "918836e716",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-10-31",
    "source": "AI + a16z",
-   "status": "todo",
+   "status": "checked",
    "title": "Pylon: Reimagining B2B Customer Support",
    "url": "https://ai-a16z.simplecast.com/episodes/pylon-reimagining-b2b-customer-support-FvlnyIhs",
    "words": [
@@ -8210,10 +8340,10 @@
    ],
    "desc": "Mistral has been on an absolute tear - with frequent successful model launches it is easy to forget that they raised the largest European AI round in history last year. We were long overdue for a Mistral episode, and we were very fortunate to work with...",
    "id": "957b27b605",
-   "note": "",
+   "note": "すでにある(Mistral出資)・新しい動きなし",
    "published": "2026-03-30",
    "source": "Latent Space",
-   "status": "todo",
+   "status": "checked",
    "title": "Mistral: Voxtral TTS, Forge, Leanstral, & what's next for Mistral 4 — w/ Pavan Kumar Reddy & Guillaume Lample",
    "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/mistral_voxtral_tts_forge_leanstral_what_s_next_for_mistral_4_w_pavan_kumar_reddy_guillaume_lample",
    "words": [
@@ -8354,10 +8484,10 @@
    "desc": "収録日：11月26日 12:15 ━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26yk6du9&redirect=https://pivotmedia.co.jp/movie/15341 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?pat",
    "id": "9775277bd5",
    "newnames": [],
-   "note": "",
+   "note": "動きではない(解説・相場コメント)",
    "published": "2026-11-26",
    "source": "PIVOT",
-   "status": "todo",
+   "status": "checked",
    "title": "【NVIDIA問題は泥沼化する トランプ暴走の代償】対中タカ派の逆襲／司法長官の問題／お友達取締役会／ラトニック親子の財テク／バンスvsルビオ／議会で超党派の追及／刑事訴追vs刑事告発／メディアの役割",
    "url": "https://www.youtube.com/watch?v=q7T6glgNyzQ",
    "words": [
@@ -8574,10 +8704,10 @@
    ],
    "desc": "Zach Abrams, the CEO and cofounder of Bridge, the leading stablecoin orchestration platform, and Henri Stern, CEO and cofounder of Privy, the leading crypto wallet infrastructure, sit down with John to discuss the future of stablecoins, issuing, and what it will take for crypto to become ubiquitous. Both companies recently joined Stripe, and are uniquely positioned to dissect how crypto is changin",
    "id": "9eacdf85d2",
-   "note": "",
+   "note": "StripeによるPrivy・Bridge買収を報道で確認",
    "published": "2025-11-04",
    "source": "Cheeky Pint",
-   "status": "todo",
+   "status": "done",
    "title": "Stablecoin special: Zach Abrams (Bridge) and Henri Stern (Privy)",
    "url": "https://share.transistor.fm/s/0c751d48",
    "words": [
@@ -8721,10 +8851,10 @@
    ],
    "desc": "David Cahn is a Partner at Sequoia Capital and one of the world's leading AI investors. At Sequoia David has led investments in Clay, Juicebox, Sesame, Kela, Stark, etc.. Before Sequoia, David was a General Partner @ Coatue where he led investments in Notion and Hugging Face. AGENDA: 00:00 We Are in an AI Bubble 05:04 Why Building Physical Data Centres is a Moat 13:58 Winners and Losers in a World",
    "id": "a01e25a56f",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-10-27",
    "source": "20VC",
-   "status": "todo",
+   "status": "checked",
    "title": "20VC: Sequoia's David Cahn on The Winners and Losers in AI | The $0-$100M Revenue Club: Is Triple, Triple, Double, Double Dead? | The Future of Defence: Who Wins and Who Loses | How to Analyse Margins and Growth Rates in a World of AI",
    "url": "https://thetwentyminutevc.libsyn.com/20vc-sequoias-david-cahn-on-the-winners-and-losers-in-ai-the-0-100m-revenue-club-is-triple-triple-double-double-dead-the-future-of-defence-who-wins-and-who-loses-how-to-analyse-margins-and-growth-rates-in-a-world-of-ai",
    "words": [
@@ -9096,10 +9226,10 @@
    ],
    "desc": "Vercel CEO Guillermo Rauch has spent years obsessing over reducing the friction between having an idea and getting it online. Now with AI, he's achieving something even more ambitious: making software creation accessible to anyone with a keyboard. Guillermo explains how v0 has grown to 3 million users by focusing on reliability and quality, why ChatGPT has become their fastest-growing customer acq",
    "id": "a502b1b610",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2025-08-05",
    "source": "Training Data (Sequoia)",
-   "status": "todo",
+   "status": "checked",
    "title": "Vercel CEO Guillermo Rauch: Building the Generative Web with AI",
    "url": "",
    "words": [
@@ -9511,10 +9641,10 @@
    ],
    "desc": "Nathan Labenz is one of the clearest voices analyzing where AI is headed, pairing sharp technical analysis with his years of work on The Cognitive Revolution. In this episode, Nathan joins a16z’s Erik Torenberg to ask a pressing question: is AI progress actually slowing down, or are we just getting used to the breakthroughs? They discuss the debate over GPT-5, the state of reasoning and automation",
    "id": "aaf28cb25c",
-   "note": "",
+   "note": "動きではない(出演・対談の紹介)",
    "published": "2025-10-14",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Is AI Slowing Down? Nathan Labenz Says We're Asking the Wrong Question",
    "url": "https://a16z.simplecast.com/episodes/is-ai-slowing-down-nathan-labenz-says-were-asking-the-wrong-question-fBZj_7FC",
    "words": [
@@ -9543,10 +9673,10 @@
    ],
    "desc": "Christopher Mims and Tim Higgins of the Wall Street Journal sit down with a16z General Partner Martin Casado on WSJ’s Bold Names to ask whether the AI spending boom is a bubble waiting to burst. Martin explains why the fundamentals differ dramatically from the dot-com era—when WorldCom had $40 billion in debt versus today's tech giants with hundreds of billions on their balance sheets—and why a sp",
    "id": "ab752a1540",
-   "note": "",
+   "note": "動きではない",
    "published": "2026-02-05",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Why This Isn't the Dot-Com Bubble | Martin Casado on WSJ's BOLD NAMES",
    "url": "https://a16z.simplecast.com/episodes/why-this-isnt-the-dot-com-bubble-martin-casado-on-wsjs-bold-names-lpintmla",
    "words": [
@@ -9663,10 +9793,10 @@
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com Follow TBPN: https://TBPN.com https://x.com/tbpn https://open.spotify.com/show/2L6WMqY3GUPCGBD0dX6p00?si=674252d53acf4231 https://podcasts.apple.com/us/podcast/technology-brothers/id1772360235 https://www.youtube.com/@TBPNLive",
    "id": "ad8a39e5e5",
    "newnames": [],
-   "note": "",
+   "note": "すでにある(Recursive・NVIDIA CEO交代は inbox/exectl に既出)",
    "published": "2026-11-24",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Has Jensen's Leather Jacket Resigned?",
    "url": "https://www.youtube.com/watch?v=8zA7C3cqISw",
    "words": [
@@ -9797,6 +9927,26 @@
    "url": "",
    "words": [
     "joins"
+   ]
+  },
+  "b0bf405f6b": {
+   "companies": [
+    "Jensen",
+    "Microsoft",
+    "Nvidia",
+    "SpaceX"
+   ],
+   "desc": "Microsoft has released its first update in three years: a new framework for AI. Microsoft President and Vice Chair Brad Smith discusses regulation, safety, and the tech giant’s five guiding principles for AI. As Microsoft’s former General Counsel, Smith weighs in on the Nvidia hearings on Capitol Hill, including Jensen Huang’s and Tim Teter’s contradictory testimonies. Tesla and SpaceX shares are ",
+   "id": "b0bf405f6b",
+   "newnames": [],
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
+   "published": "2026-12-08",
+   "source": "CNBC Television",
+   "status": "checked",
+   "title": "Squawk Pod: New rules: AI frameworks, NYC taxes, alts in 401(k)s - 12/08/26 | Audio Only",
+   "url": "https://www.youtube.com/watch?v=J-wtTMkjcvI",
+   "words": [
+    "valuation"
    ]
   },
   "b0d1e69fb3": {
@@ -10507,10 +10657,10 @@
    ],
    "desc": "Dylan Field is co-founder and CEO of Figma, a beloved tool used by every modern product team. Founded in 2012, Figma has expanded from a single design tool to a comprehensive platform including FigJam, Slides, Dev Mode, and, most recently, Figma Make. After a $20 billion acquisition by Adobe fell through due to regulatory pushback, Dylan led the company to a successful IPO in 2025. What you’ll lea",
    "id": "bd23e67c99",
-   "note": "",
+   "note": "動きではない(出演・対談の紹介)",
    "published": "2025-10-16",
    "source": "Lenny's Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Figma’s CEO: Why AI makes design, craft, and quality the new moat for startups | Dylan Field",
    "url": "https://www.lennysnewsletter.com/p/why-ai-makes-design-craft-and-quality-the-new-moat",
    "words": [
@@ -10523,10 +10673,10 @@
    ],
    "desc": "Colin Angle didn’t start out trying to clean people’s floors. He started out trying to shape the future–with robots. In the early days of iRobot, there was no business model. No steady funding. No clear customer. Just a belief that robotic technology would one day make the world a better place. In the early days, the company built babbling toy dolls for Hasbro, and roving bomb-detectors for the mi",
    "id": "bd278712f7",
-   "note": "",
+   "note": "古い回(iRobot)",
    "published": "2026-04-06",
    "source": "How I Built This",
-   "status": "todo",
+   "status": "checked",
    "title": "iRobot: Colin Angle. How The Roomba Became a Household Icon",
    "url": "",
    "words": [
@@ -10539,10 +10689,10 @@
    ],
    "desc": "What if America tried to eliminate crime instead of just reacting to it? Not with slogans, but with staffing, technology, and strategy scaled to the problem. In this episode, Erik Torenberg speaks with Garrett Langley, founder and CEO of Flock Safety, and Ben Horowitz, cofounder of a16z, about what is happening in the cities that are trying. Flock now works with over 5,000 communities to detect cr",
    "id": "bd8bf9991a",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-12-17",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "The Crime Crisis In America and How Technology Fixes It",
    "url": "https://a16z.simplecast.com/episodes/the-crime-crisis-in-america-how-technology-fixes-it-_8hsRCbO",
    "words": [
@@ -10760,10 +10910,10 @@
    ],
    "desc": "(00:11) - SpaceX Launch Reactions (16:35) - History of SpaceX (29:53) - Mature Startups Get Venture-Debt Boost (41:38) - Timeline Reactions (01:28:52) - Josh Reeves, CEO of Gusto, discusses the company's acquisition of Guideline, a retirement benefits provider, to enhance services for small businesses. He highlights the long-standing partnership between the two companies and emphasizes the potenti",
    "id": "c2dd832e40",
-   "note": "",
+   "note": "GustoのGuideline買収(公式・報道。金額は報道ベース)",
    "published": "2025-08-27",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "SpaceX Launch: Deep Dive & Reactions | Josh Reeves, Keller Cliffton, Will Brown, Julia Steinberg, Olivia Moore, Flo Crivello",
    "url": "https://share.transistor.fm/s/962ded69",
    "words": [
@@ -10900,10 +11050,10 @@
    ],
    "desc": "(00:30) - Chamath is Back with New SPAC (31:33) - Timeline (01:01:23) - TBPN Substack (01:16:35) - Gong of the Day (01:26:14) - Timeline (01:59:29) - Pete DeJoy, co-founder and interim CEO of Astronomer, discusses the company's evolution from its inception in Cincinnati, Ohio, to becoming a leader in data orchestration with its Apache Airflow-powered platform, Astro. He highlights the company's si",
    "id": "c4e3327496",
-   "note": "",
+   "note": "具体的な辞任・取引が説明文から特定できない",
    "published": "2025-08-19",
    "source": "TBPN",
-   "status": "todo",
+   "status": "unverified",
    "title": "Chamath Is Back With New SPAC, AI Scrutiny, China’s Moon Push | Pete DeJoy, Marty Kausas, Matteo Franceschetti, Abdul Al-Asaad, Derek Lo, Alex Telford",
    "url": "https://share.transistor.fm/s/3e490666",
    "words": [
@@ -11081,14 +11231,36 @@
    ],
    "desc": "Speak (https://speak.com) may not be very well known to native English speakers, but they have come from a slow start in 2016 to emerge as one of the favorite partners of OpenAI, with their Startup Fund leading and joining their Series B and C as one o...",
    "id": "c9a134e1af",
-   "note": "",
+   "note": "Speak の出資の金額・日付を今回確かめきれず",
    "published": "2025-07-11",
    "source": "Latent Space",
-   "status": "todo",
+   "status": "unverified",
    "title": "Personalized AI Language Education — with Andrew Hsu, Speak",
    "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/personalized_ai_language_education_with_andrew_hsu_speak",
    "words": [
     "series b"
+   ]
+  },
+  "c9d9303171": {
+   "companies": [
+    "Meta"
+   ],
+   "desc": "(00:55) - SpaceXSITesla on Hold (20:43) - Blue Origin Raise (26:30) - Letterboxd to NYT (35:15) - Meta's New App: IRL (49:23) - Eli Lilly's New Trial (55:10) - A24 Raises $400M (01:06:20) - Molly Cantillon discusses launching Caspian, an AI personal assistant that users text to complete real-world tasks, including making phone calls, scheduling appointments, and coordinating services. The founder ",
+   "id": "c9d9303171",
+   "newnames": [
+    "Cantillon",
+    "Morcos"
+   ],
+   "note": "すでに同じ話題(3ddffd1222)で入れた",
+   "published": "2026-12-07",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "SpaceXSITesla on Hold, Blue Origin Raise, Letterboxd to NYT | Molly Cantillon, Sir Peter Beck, Ari Morcos, David Tuttle, Alex Mashrabov",
+   "url": "https://share.transistor.fm/s/5519bdc9",
+   "words": [
+    "appointments",
+    "raise",
+    "raises"
    ]
   },
   "ca18308bd9": {
@@ -11589,10 +11761,10 @@
    "desc": "Dan Ives, Partner and Senior Managing Director at Yorkville Ives & Co., and Steve Sosnick, Interactive Brokers chief strategist, join 'Power Lunch' to discuss Jensen Huang's reinstatement as Nvidia CEO and its impact on the markets.",
    "id": "d14168147c",
    "newnames": [],
-   "note": "",
+   "note": "すでにある(Recursive・NVIDIA CEO交代は inbox/exectl に既出)",
    "published": "2026-11-23",
    "source": "CNBC Television",
-   "status": "todo",
+   "status": "checked",
    "title": "Dan Ives: Shareholder activism was the groundswell to bringing Jensen Huang back",
    "url": "https://www.youtube.com/watch?v=DaYx5j0uAgQ",
    "words": [
@@ -11639,10 +11811,10 @@
    ],
    "desc": "Joanna Stern is the ex-WSJ senior personal technology columnist and author of I Am Not a Robot. News of Tim Cook stepping down as CEO of Apple broke as Stern and I were recording a forthcoming episode of Big Technology Podcast. In this episode, we discuss Cook's exit, his successor, John Ternus, and his legacy. Tune in for a quick but substantial look at what's next for Apple after Cook's exit. --",
    "id": "d1adfc1cb2",
-   "note": "",
+   "note": "Cook退任・Ternus就任を確認",
    "published": "2026-04-21",
    "source": "Big Technology Podcast",
-   "status": "todo",
+   "status": "done",
    "title": "Tim Cook Steps Down — With Joanna Stern",
    "url": "",
    "words": [
@@ -11869,10 +12041,10 @@
    ],
    "desc": "(00:00) - - John & Patrick Collison, the co-founders of Stripe, discuss the significant surge in new business creation, noting a 71% year-over-year increase in Q1, attributing this growth to AI's role in simplifying entrepreneurship. They highlight Stripe's initiatives like agentic commerce, enabling AI agents to perform tasks such as purchasing domains and deploying websites autonomously. Additio",
    "id": "d7089fe23d",
-   "note": "",
+   "note": "動きではない",
    "published": "2026-04-30",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "🟣 The Collison Brothers LIVE on TBPN | John Collison, Patrick Collison, Henri Stern, Jeff Weinstein, & Zach Abrams",
    "url": "https://share.transistor.fm/s/2a82e8c4",
    "words": [
@@ -11895,6 +12067,24 @@
    "url": "https://a16z.simplecast.com/episodes/the-80-year-bet-why-naveen-rao-is-rebuilding-the-computer-from-scratch-wLonZe7I",
    "words": [
     "acquired"
+   ]
+  },
+  "d7a18d2b35": {
+   "companies": [
+    "Jensen",
+    "Nvidia"
+   ],
+   "desc": "Nvidia reportedly hires executive recruitment firm Russell Reynolds to fill the company’s first-ever chief compliance officer role that will report to CEO Jensen Huang. CNBC’s Seema Mody has the details.",
+   "id": "d7a18d2b35",
+   "newnames": [],
+   "note": "人名なし(最高コンプライアンス責任者の採用探し・報道のみ)",
+   "published": "2026-12-07",
+   "source": "CNBC Television",
+   "status": "unverified",
+   "title": "Nvidia reportedly hires recruiter to find firm's first-ever chief compliance officer",
+   "url": "https://www.youtube.com/watch?v=aAqI5g2Ath0",
+   "words": [
+    "hires"
    ]
   },
   "d7c4fdd72f": {
@@ -11927,10 +12117,10 @@
    "desc": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26kr1fpu&redirect=https://pivotmedia.co.jp/movie/15330 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?path=movie/15330&dis",
    "id": "d823b3324c",
    "newnames": [],
-   "note": "",
+   "note": "動きではない(解説・相場コメント)",
    "published": "2026-11-27",
    "source": "PIVOT",
-   "status": "todo",
+   "status": "checked",
    "title": "【AI時代の言論危機】言論空間A、B、Cとは？／国家と生成AIによる支配／全てが週刊文春化／意見を支配する力／政治家のメディア化／言論空間Xの可能性／司会者の哲学／台本なしで話す／YouTubeが最強",
    "url": "https://www.youtube.com/watch?v=xCrxA8MUL-8",
    "words": [
@@ -12024,10 +12214,10 @@
    ],
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com (01:52) - Citrini Memo Reactions (09:35) - Is Doordash Cooked? (12:51) - 𝕏 Timeline Reactions (20:59) - Kim K Enters Energy Drinks (22:23) - 𝕏 Timeline Reactions (29:01) - Jane Street Sued (40:17) - Patrick Collison is the co-founder and CEO of Stripe, the global payments and financial infrastructure company powering millions of businesses. A longtim",
    "id": "dadd228d9a",
-   "note": "",
+   "note": "動きではない(雑談まとめ)",
    "published": "2026-02-24",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Citrini Memo Reactions, Kim K Enters Energy Drinks, Jane Street Sued | Patrick & John Collison, Bill Gurley, James Cadwallader, Scott Wu, Ivan Zhao, Stefano Ermon, Rune Kvist, Reiner Pope, Devansh Pandey",
    "url": "https://share.transistor.fm/s/e1dbaed0",
    "words": [
@@ -12056,10 +12246,10 @@
    ],
    "desc": "In this episode, we’re sharing a conversation with David George, General Partner at a16z on the firm’s growth investing team. David has been involved in backing many of the defining companies of this era and is now investing behind a new wave of AI startups. This discussion goes deep into how the a16z growth practice operates: how the team hires and develops a “Yankees-level” culture, how investme",
    "id": "db5254b1c3",
-   "note": "",
+   "note": "動きではない",
    "published": "2025-12-18",
    "source": "The a16z Show",
-   "status": "todo",
+   "status": "checked",
    "title": "Do Revenue and Margins Still Matter in AI?",
    "url": "https://a16z.simplecast.com/episodes/do-revenue-and-margins-still-matter-in-ai-fH83AB_n",
    "words": [
@@ -12144,10 +12334,10 @@
    ],
    "desc": "(00:31) - Isaacman Back in Cockpit at NASA (20:44) - Google Takes AI to Space (26:09) - 𝕏 Timeline Reactions (01:18:31) - Cliff Obrecht, co-founder and COO of Canva, discusses the company's growth to 260 million monthly active users and nearly $4 billion in revenue, emphasizing their focus on delivering user value through an integrated creative operating system. He highlights Canva's strategic inc",
    "id": "dcb73d65f4",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(または相関図の範囲外)",
    "published": "2025-11-05",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Isaacman Back in the Cockpit at NASA, Google Takes AI to Space, 𝕏 Timeline Reactions | Cliff Obrecht, Jerry Murdock, SHL0MS, Shehzan Maredia, Mina Fahmi, Alessandro Chesser, John Maslin, Eugenia Kuyda, Anish Acharya, David Risher & Erin Brewer",
    "url": "https://share.transistor.fm/s/a4b39a6f",
    "words": [
@@ -12176,10 +12366,10 @@
    ],
    "desc": "Brendan Foody is the CEO and co-founder of Mercor, the fastest-growing company in history to go from $1M to $500M in revenue (in just 17 months!). At 22, he is also the youngest American unicorn founder ever. Mercor works with 6 of the Magnificent 7 and all top 5 AI labs to help them hire experts to create evaluations and training data that improve their models. In this conversation, Brendan expla",
    "id": "dd3109c159",
-   "note": "",
+   "note": "動きではない(Mercor創業者の対談)",
    "published": "2025-09-18",
    "source": "Lenny's Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Why experts writing AI evals is creating the fastest-growing companies in history | Brendan Foody (CEO of Mercor)",
    "url": "https://www.lennysnewsletter.com/p/experts-writing-ai-evals-brendan-foody",
    "words": [
@@ -12280,10 +12470,10 @@
    ],
    "desc": "(02:57) - Linda Yaccarino Steps Down as CEO of X (06:01) - Grok Spreads Antisemitic Rants on X (16:00) - Tariff Deadline Pushed to August (17:54) - F1's Red Bull Fires Christian Horner (26:54) - Cloudflare Locks Down AI Crawlers (30:07) - Timeline (57:51) - David Marcus, co-founder and CEO of Lightspark, has an extensive background in financial services and technology, including leadership roles a",
    "id": "dedddb3a13",
-   "note": "",
+   "note": "具体的な移籍・出資・買収の動きではない(対談・まとめ回)",
    "published": "2025-07-09",
    "source": "TBPN",
-   "status": "todo",
+   "status": "checked",
    "title": "Linda Yaccarino Steps Down as CEO of X, F1's Red Bull Fires Christian Horner | Ben Thompson, Scott Belsky, David Marcus, Nathan Lambert, Richard Socher, Naeem Talukdar",
    "url": "https://share.transistor.fm/s/40407464",
    "words": [
@@ -12371,6 +12561,23 @@
    "words": [
     "調達",
     "買収"
+   ]
+  },
+  "e08d45c803": {
+   "companies": [
+    "Anthropic"
+   ],
+   "desc": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it has become so much more. It’s a canvas for artists. It’s the premier experiential platform for top-tier global IP like Star Wars, Formula 1 and Nike. And LEGO itself has become one of the world’s most i",
+   "id": "e08d45c803",
+   "newnames": [],
+   "note": "",
+   "published": "2026-12-06",
+   "source": "Acquired",
+   "status": "todo",
+   "title": "LEGO",
+   "url": "https://www.acquired.fm/episodes/lego",
+   "words": [
+    "acquired"
    ]
   },
   "e14708a1c4": {
@@ -12905,6 +13112,26 @@
     "leave"
    ]
   },
+  "ea3c46df57": {
+   "companies": [
+    "Altman",
+    "Meta",
+    "SpaceX",
+    "Zuckerberg"
+   ],
+   "desc": "Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zuckerberg, Sam Altman, Mark Cuban, and Satya Nadella",
+   "id": "ea3c46df57",
+   "newnames": [],
+   "note": "3ddffd1222と同じ回",
+   "published": "2026-12-07",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta’s New App: IRL | Diet TBPN",
+   "url": "https://share.transistor.fm/s/383e4afc",
+   "words": [
+    "raises"
+   ]
+  },
   "ea5f44f386": {
    "companies": [
     "a16z"
@@ -13229,10 +13456,10 @@
    ],
    "desc": "(00:09) - Astronomer CEO Affair at Coldplay Concert (11:31) - New Tesla Model Y L Breakdown (16:18) - JUUL Approved by the FDA (01:02:49) - Is AI Causing Historic Crashouts? (01:29:16) - Chris Power, founder and CEO of Hadrian, discusses the company's recent $260 million funding round led by Founders Fund and Lux Capital, which will support the expansion of their manufacturing capabilities, includ",
    "id": "f375bc7a68",
-   "note": "",
+   "note": "Hadrian $260M Series C を公式・CNBCで確認し入れた",
    "published": "2025-07-17",
    "source": "TBPN",
-   "status": "todo",
+   "status": "done",
    "title": "Astronomer CEO Affair at Coldplay Concert, JUUL Approved by the FDA, Is AI Causing Historic Crashouts? | Chris Power, Jeremie Eliahou, Chris Best, Alex Mashrabov, Jesse Pollak, Billy Thalheimer, Jonathan Mortensen, Douwe Kiela & More",
    "url": "https://share.transistor.fm/s/92b70fff",
    "words": [
@@ -13484,10 +13711,10 @@
    ],
    "desc": "Investor and tech analyst Philipp Klöckner joins Stripe EMEA CRO Conor McNamara for a fireside chat at Tour Berlin.",
    "id": "f8fa282dd4",
-   "note": "",
+   "note": "移籍・出資・買収の動きではない(出演・議論の回)",
    "published": "2026-06-30",
    "source": "Stripe",
-   "status": "todo",
+   "status": "checked",
    "title": "Tech analyst Philipp Klöckner in conversation with Conor McNamara",
    "url": "https://www.youtube.com/watch?v=5bjkprj4lpU",
    "words": [

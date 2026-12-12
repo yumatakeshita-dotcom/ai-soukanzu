@@ -20,13 +20,29 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/08 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/12 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-11</span><span class="cf cf-公式">公式</span></div>
+<h2>GPT-6.3 Astra が登場(音声・動画を直接理解、長時間作業の「持続モード」)</h2><p class="en">Introducing GPT-6.3 Astra</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAIの発表(公式)より:「最も難しい仕事向けの新しい最上位モデル GPT-6.3 Astra を発表します。より賢く、速く、頼れる相談相手です。コーディング、画面デザイン、専門的な仕事で新しい水準に達しました。Astraは初めて、動きと音を直接とらえられます。」「今日から、ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise の全利用者に順次提供し、APIでは gpt-6.3-astra で使えます。APIの料金は GPT-6.2 Astra から変わりません(100万トークンあたり入力8ドル、キャッシュ入力0.40ドル、出力40ドル)。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>OpenAIの最上位モデルの新版です。大きな変化は3つです。(1) 音声と動画をそのまま理解できます。これまでは文字起こしや静止画に変えてから読んでいましたが、声の調子や背景の音、細かい動きも拾えるとされています。(2) 「持続モード」(Codex・Responses API)で、1つの依頼に何時間、ときに1日以上かけて試行錯誤できます。(3) ChatGPTの利用枠をGPT-6.2 Astraの3倍に増やし、APIの応答速度も25%上げたとしています。ベンチマークの数字(例: Terminal-Bench 4.1で67.3%、Vals Code Migrationで89.6%)は、OpenAIが公式ページに載せた自社の比較で、第三者の確認はまだです。公式ページは、価格・速度の比較相手の数字も同じ表で示しています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>ChatGPTまたはCodexで、動画や音声の録音を入れて質問するだけで使える(公式の記載。順次提供)</li><li>開発者はAPIで gpt-6.3-astra を指定。音声・動画の理解は Responses API と Agents API から使える(公式の記載)</li><li>持続モードは Codex の設定で有効にする(公式の記載)</li><li>API料金は100万トークンあたり、入力8ドル・キャッシュ入力0.40ドル・出力40ドル(GPT-6.2 Astraと同じ、公式の記載)</li></ol><p class="note">順次提供のため、すぐ見えない場合があります。料金・範囲は公式ページで最新を確認してください。持続モードの料金や上限はこの確認では読んでいません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/11)</a></div>
+</article>
+<article class="card" data-co="Databricks">
+<div class="meta"><span class="co">Databricks</span><span class="kind">新機能</span><span>2026-12-10</span><span class="cf cf-公式">公式</span></div>
+<h2>Databricksが手元のパソコンで動くAIコーディング助手「Genie Code CLI」を一般提供</h2><p class="en">Genie Code CLI is Generally Available: A local coding agent for data and AI</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Databricksの公式ブログより:「Genie Code CLIが一般提供(GA)になりました。Databricksの全ユーザーが、データとAIの仕事に特化したローカルのコーディングエージェントをすぐ使えます。設定は不要で、手元のプロジェクトとDatabricksの両方で動き、Databricksが書いた手順書(スキル)と会社の業務の文脈を参照します。別のモデル契約は要らず、毎月の無料のGenie利用枠も使え、画面のGenie Codeと同じ予算・管理で運用できます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Databricks(データ基盤の会社)が、ターミナルで動くAIコーディング助手を正式に公開しました。手元のファイルを直し、Databricks上で検索(クエリ)やコマンドを実行し、表・ダッシュボード・アプリ・パイプライン・モデルの配備まで頼めます。会社の表の意味や指標の定義(Genie Ontology)を知っているので、正しいデータを選んで作業できるとされています。モデルはUnity Gateway経由の最先端モデルで、別契約は不要です。操作は本人の権限の範囲内に限られます。公式は『他の最先端エージェントより正確で、トークンは半分未満』と書いていますが、これはDatabricks自身の調査で、数字の根拠はこの記事では確認できていません。モデルの切り替えや効果の強さの選択は『近日対応』です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>macOS/Linux: ターミナルで curl -fsSL https://github.com/databricks/genie-code-cli/releases/latest/download/install.sh | bash を実行(公式の記載)</li><li>Windows: PowerShellで powershell -ExecutionPolicy Bypass -c &quot;irm https://github.com/databricks/genie-code-cli/releases/latest/download/install.ps1 | iex&quot; を実行(公式の記載)</li><li>作業したいフォルダで genie と入力して起動</li><li>料金は、Genieの従量課金と同じ予算管理。毎月の無料枠も使える(公式の記載)</li></ol><p class="note">Databricksのワークスペースがある人向けです。詳しい手順は公式ドキュメントを確認してください(この確認では読んでいません)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai" rel="noopener" target="_blank">Databricks Blog(2026/12/10)</a></div>
+</article>
 <article class="card" data-co="Cursor">
 <div class="meta"><span class="co">Cursor</span><span class="kind">新機能</span><span>2026-12-07</span><span class="cf cf-公式">公式</span></div>
 <h2>Cursorが、チームで一緒に動かせる「マルチプレイヤー・エージェント」を公開</h2><p class="en">Multiplayer Agents Everywhere you Work</p>
@@ -50,6 +66,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>1つの作業の中でAIに何百回も問い合わせる場面で、簡単な手順は安いモデル、難しい手順は強いモデル、と自動で振り分ける仕組みです。強さは Standard / High / Max の3段階で選びます。GitHubの発表では、Artificial AnalysisのCoding Agent Index(2026/12/4時点)でFusion Maxは17個中1位・スコア60、1タスク4.13ドル(Claude Code+Claude Opus 5.5 は58点・12.61ドル)です。Terminal-Bench 4.1では71.2%で、Claude Opus 5.5・Fable 5.2より5.4ポイント上と書かれています。これらはGitHub自身の発表で、第三者の指標を引用したものです。ベータだった研究版(Project HydraFusion)から正式提供になりました。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>Copilotのクライアントを更新する</li><li>モデル選択(model picker)で「Copilot Fusion」を選ぶ</li><li>努力レベル(Standard / High / Max)を選ぶ。日常の修正はStandard、ふつうの開発はHigh、大きな改修や難しい作業はMax(公式の目安)</li><li>料金は使われた各モデルの通常料金で、2026/12/31まで有料プランは30%引き(公式に記載)</li><li>管理者は使えるモデルの制限や既定の設定ができる</li></ol><p class="note">手順は公式ブログの記載のみ。実際の画面や料金は未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" rel="noopener" target="_blank">GitHub公式ブログ(2026/12/7)</a></div>
+</article>
+<article class="card" data-co="NVIDIA">
+<div class="meta"><span class="co">NVIDIA</span><span class="kind">新モデル</span><span>2026-12-07</span><span class="cf cf-公式">公式</span></div>
+<h2>NVIDIAがNeurIPSで公開モデルを紹介(Nemotron-Labs-Sigma、Alpamayo 2 Edge、GR00T 2 など)</h2><p class="en">NVIDIA Open Models Invite Researchers to Break Ground Across Fields</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>NVIDIA公式ブログより:「NeurIPSで、研究者が自分のものとして使い、調整できるオープンなモデルを紹介します。Nemotron-Labs-Sigmaは、文章を1語ずつではなく、ノイズからブロック単位で磨き上げて書くモデルで、8Bクラスでは初めてNemotronの資料・ツールで作られ、Hugging Faceで公開されています。数学とコーディングで1回の処理あたり16トークン超を書けます。Alpamayo 2 Edgeは20億パラメータのロボット向け視覚・言語・行動モデル、GR00T 2はヒューマノイドの複数段階の操作向けのオープンな世界行動モデルです。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>NVIDIAが学会NeurIPS(シドニー、12月12日まで)に合わせて、公開モデルをまとめて紹介した公式ブログです。目玉は、文章を「ブロックごとに一気に書く」Nemotron-Labs-Sigma(8Bクラス)で、公式によると1回の処理で16トークン超を書け、AIエージェントの待ち時間を減らせるといいます。ほかに、ロボット向けのAlpamayo 2 Edge(2B)とGR00T 2、自動運転の安全評価ツールHalosも紹介されています。順位やダウンロード数(2週間で4万回超)はいずれもNVIDIA自身の記載で、第三者の検証は未確認です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Nemotron-Labs-Sigma は Hugging Face で公開されていると公式に書かれている(モデルのページは公式ブログのリンクから開く)</li><li>Nemotron-Cascade(14B)のモデルと学習データも Hugging Face で公開と記載</li><li>NeMo User Sim は、シミュレートした利用者でエージェントを試すオープンソースの枠組み(NeurIPS Parisでワークショップ)</li></ol><p class="note">具体的な導入手順(コードや必要な機材)は、この記事には書かれていないため未確認です。Alpamayo 2 Edge と GR00T 2 の入手方法も未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://blogs.nvidia.com/blog/neurips-open-models-research/" rel="noopener" target="_blank">NVIDIA Blog(2026/12/7)</a></div>
 </article>
 <article class="card" data-co="Mistral">
 <div class="meta"><span class="co">Mistral</span><span class="kind">新モデル</span><span>2026-12-04</span><span class="cf cf-公式">公式</span></div>

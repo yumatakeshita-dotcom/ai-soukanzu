@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-10",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた午後の回。",
+ "items": [
+  {
+   "from": "Stripe",
+   "to": "Privy",
+   "kind": "買収",
+   "amount": "非公表",
+   "date": "2025-06-11",
+   "note": "暗号資産ウォレット基盤のPrivy(創業者Henri Stern)をStripeが買収。Privyは独立した製品として続ける。Cheeky Pintの回(両社の創業者)の手がかりから、複数の報道で確認(条件は非公表)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "CoinDesk(2025/6/11)",
+     "https://www.coindesk.com/business/2025/06/11/stripe-to-acquire-crypto-wallet-startup-privy-in-bid-to-expand-web3-capabilities"
+    ],
+    [
+     "Silicon Republic(2025/6)",
+     "https://www.siliconrepublic.com/business/stripe-privy-acquisition-crypto-wallet-infrastructure"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Stripe",
+   "to": "Bridge",
+   "kind": "買収",
+   "amount": "約$11億(報道ベース)",
+   "date": "2024-10-21",
+   "note": "ステーブルコイン基盤のBridge(Zach Abrams ほか)をStripeが買収。CEOのPatrick Collisonが2024/10/21にXで計画を認めた。完了は2025年2月と報じられた。金額は報道ベース。Cheeky Pintの回の手がかりから確認。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Bloomberg(2024/10/21)",
+     "https://www.bloomberg.com/news/articles/2024-10-21/stripe-confirms-plans-to-acquire-stablecoin-platform-bridge"
+    ],
+    [
+     "The Block(2024/10/21)",
+     "https://www.theblock.co/news/deals/2024-10-20-stripe-acquires-stablecoin-platform-bridge-for-1-1-billion-in-cryptos-largest-acquisition-techcrunch-322144"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

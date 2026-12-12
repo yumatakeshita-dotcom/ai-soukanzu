@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-11",
+ "kind": "moves",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "name_en": "Asha Sharma",
+   "name_ja": "アーシャ・シャルマ",
+   "from": "Microsoft(CoreAI 社長)",
+   "to": "Microsoft Gaming(Xbox)",
+   "role": "Microsoft Gaming CEO(EVP)",
+   "date": "2026-02-20",
+   "region": "米国",
+   "backfill": true,
+   "note": "Microsoftが2026/2/20発表、2/23就任。ゲーム業界の経験なしのAI幹部。過去の動画・番組(Decoder・Big Technology・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(2026-12-11、記事の本文は開けず)。",
+   "src": [
+    [
+     "Video Games Chronicle(2026/2)",
+     "https://www.videogameschronicle.com/news/huge-xbox-shakeup-phil-spencer-retiring-sarah-bond-resigns-microsoft-ai-boss-becomes-new-microsoft-gaming-ceo/"
+    ],
+    [
+     "Push Square(2026/2)",
+     "https://www.pushsquare.com/news/2026/02/phil-spencer-stepping-down-sarah-bond-leaving-microsoft-in-huge-xbox-shake-up"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Phil Spencer",
+   "name_ja": "フィル・スペンサー",
+   "from": "Microsoft Gaming(CEO)",
+   "to": "退任(2026夏まで顧問)",
+   "role": "Microsoft Gaming CEOを退任",
+   "date": "2026-02-23",
+   "region": "米国",
+   "backfill": true,
+   "note": "過去の動画・番組(Decoder・Big Technology・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(2026-12-11、記事の本文は開けず)。",
+   "src": [
+    [
+     "Video Games Chronicle(2026/2)",
+     "https://www.videogameschronicle.com/news/huge-xbox-shakeup-phil-spencer-retiring-sarah-bond-resigns-microsoft-ai-boss-becomes-new-microsoft-gaming-ceo/"
+    ],
+    [
+     "The Information(2026/2)",
+     "https://www.theinformation.com/briefings/phil-spencer-steps-xbox-ceo-xbox-president-bond-depart"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Sarah Bond",
+   "name_ja": "サラ・ボンド",
+   "from": "Microsoft(Xbox 社長)",
+   "to": "退社",
+   "role": "Xbox社長を辞任",
+   "date": "2026-02-20",
+   "region": "米国",
+   "backfill": true,
+   "note": "過去の動画・番組(Decoder・Big Technology・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(2026-12-11、記事の本文は開けず)。",
+   "src": [
+    [
+     "Push Square(2026/2)",
+     "https://www.pushsquare.com/news/2026/02/phil-spencer-stepping-down-sarah-bond-leaving-microsoft-in-huge-xbox-shake-up"
+    ],
+    [
+     "The Information(2026/2)",
+     "https://www.theinformation.com/briefings/phil-spencer-steps-xbox-ceo-xbox-president-bond-depart"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "John Ternus",
+   "name_ja": "ジョン・ターナス",
+   "from": "Apple(ハードウェア担当SVP)",
+   "to": "Apple(CEO)",
+   "role": "CEOに就任(2026/9/1)",
+   "date": "2026-04-20",
+   "region": "米国",
+   "backfill": true,
+   "note": "Appleが2026/4/20発表、9/1交代。過去の動画・番組(Decoder・Big Technology・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(2026-12-11、記事の本文は開けず)。",
+   "src": [
+    [
+     "TechCrunch(2026/4/20)",
+     "https://techcrunch.com/2026/04/20/tim-cook-stepping-down-as-apple-ceo-john-ternus-taking-over/"
+    ],
+    [
+     "MacRumors(2026/4/20)",
+     "https://www.macrumors.com/2026/04/20/tim-cook-stepping-down/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Tim Cook",
+   "name_ja": "ティム・クック",
+   "from": "Apple(CEO)",
+   "to": "Apple(会長)",
+   "role": "CEOを退き執行会長に",
+   "date": "2026-04-20",
+   "region": "米国",
+   "backfill": true,
+   "note": "2026/9/1にCEO退任。過去の動画・番組(Decoder・Big Technology・TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(2026-12-11、記事の本文は開けず)。",
+   "src": [
+    [
+     "The Washington Post(2026/4/20)",
+     "https://www.washingtonpost.com/technology/2026/04/20/tim-cook-apple-ceo-john-ternus/"
+    ],
+    [
+     "The Apple Post(2026/9/1)",
+     "https://www.theapplepost.com/2026/09/01/71252/tim-cook-officially-steps-down-as-apple-ceo-as-john-ternus-takes-over/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ]
+}

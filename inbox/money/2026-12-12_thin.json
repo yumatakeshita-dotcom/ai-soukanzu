@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-12",
+ "kind": "money",
+ "items": [
+  {
+   "from": "(複数の投資家。国有系・産業系を含む。報道は具体名を出していない)",
+   "to": "AgiBot(智元機器人・上海)",
+   "kind": "出資",
+   "amount": "数十億元(約数百億円)、評価額は600億元超(約90億ドル)。いずれも報道ベース、会社の確認なし",
+   "date": "2026-12-02",
+   "region": "中国",
+   "note": "ヒト型ロボットの会社。10月時点は10〜15億元を500億元前後の評価額で調達中と報じられていた。既存の出資者はTencent・BYD・JD.com・Hillhouse・HongShan。金額・評価額は会社が確認していない報道ベース。",
+   "src": [
+    [
+     "TechNode(Caijing引用、2026-12-02)",
+     "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Northzone(主導)・DST Global・Creator Fund・Forward One・Graduate Ventures・Inception Fund・ZeroPrime・DCG・Illusian・s16vc ほか",
+   "to": "LatentWorlds(スイス・オランダ。ロボット向けデータ基盤)",
+   "kind": "出資",
+   "amount": "シード 3,100万ドル(約28億円。ユーロ報道は2,800万ユーロ)",
+   "date": "2026-12-09",
+   "region": "欧州",
+   "note": "ロボットや自動運転の動画・センサーのデータを扱う基盤の会社。創業者はCristian Meo(デルフト工科大の博士)とAlejandro Daniel Noel(元Google)。本社はサイトによって違い(チューリッヒ/デルフト)確認できず。Northzoneの公式ページで金額・主導・投資家を確認。",
+   "src": [
+    [
+     "Northzone: Partnering with LatentWorlds(2026-12-09)",
+     "https://northzone.com/insights/partnering-with-latentworlds-to-build-the-data-infrastructure-for-physical-ai"
+    ],
+    [
+     "Business Wire経由 financialcontent(2026-12-09)",
+     "https://www.financialcontent.com/article/bizwire-2026-12-9-latentworlds-raises-31m-seed-to-build-the-modern-data-infrastructure-stack-for-physical-ai"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "(香港の機関投資家。名前は報道なし)",
+   "to": "Zhipu AI(智譜・Z.ai、香港上場)",
+   "kind": "出資",
+   "amount": "約314億香港ドル(約40億ドル)のH株の新株売り出し。1株1,588香港ドル、約19.78百万株(報道ベース)",
+   "date": "2026-07",
+   "region": "中国",
+   "backfill": true,
+   "note": "2026年1月上場の6か月の売却禁止が7月8日に切れた直後に実施と報道。月のみ確認(日付は不明)。数字は二次報道ベース。",
+   "src": [
+    [
+     "Crypto Briefing(2026-09-13)",
+     "https://cryptobriefing.com/zhipu-ai-hong-kong-lockup-placement/"
+    ],
+    [
+     "BigGo Finance",
+     "https://finance.biggo.com/news/6303bebf-62e9-4ade-bde6-3a922afc09cf"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "中国: TechNode・Crypto Briefing・BigGoで2件(AgiBot、Zhipuはさかのぼり)。他にSimate・Approaching.AI(10月)は日付や既存で外した。韓国: 2025年12月1日の政府成長ファンドの10兆ウォン超は、検索では2次報道のみで本文未確認のため外した。FuriosaAI(10/29)・Rebellionsは14日より前。欧州: LatentWorlds1件。外したもの(名前だけ): Viktor(12/8の調査に既にあり)、Hiverge(既存)、Arondite(AI企業か確認できず)、Granter AI(小規模)、Gojiberry。バックフィル2026-07: Zhipuの1件。Moonshot IPO予定(Japan Times 7/19)は本文が有料で開けず外した。"
+}

@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-11",
+ "kind": "money",
+ "items": [
+  {
+   "from": "ニッセイ・キャピタル(リード)、Gazelle Capital、ディー・サイン、Z Venture Capital",
+   "to": "株式会社ディグロス",
+   "kind": "出資",
+   "amount": "3億円(発表ベース・シリーズA)",
+   "date": "2026-12-10",
+   "note": "営業AI「AIテレアポ」。第三者割当増資で初のエクイティ調達。発表本文を確認",
+   "src": [
+    [
+     "PR TIMES ディグロス(2026-12-10)",
+     "https://prtimes.jp/main/html/rd/p/000000018.000137600.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "グローバル・ブレイン9号ファンド(リード)、RICOH Innovation Fund、ジェネシア・ベンチャーズ ほか",
+   "to": "株式会社Entaar",
+   "kind": "出資",
+   "amount": "約14億円(発表ベース・シリーズA。融資を含む総額)",
+   "date": "2026-12-02",
+   "note": "AIネイティブなIT流通。増資と銀行融資の合計額で、増資分だけの額ではない",
+   "src": [
+    [
+     "PR TIMES Entaar(2026-12-02)",
+     "https://prtimes.jp/main/html/rd/p/000000034.000143654.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Atinum Investment、KRAFTON、Kiwoom Investment",
+   "to": "株式会社Channel Corporation",
+   "kind": "出資",
+   "amount": "約35億円(発表ベース。累計約96億円)",
+   "date": "2026-12-03",
+   "note": "AIエージェント「チャネルトーク」。本社は東京。為替は2026-11-25時点",
+   "src": [
+    [
+     "PR TIMES Channel Corporation(2026-12-03)",
+     "https://prtimes.jp/main/html/rd/p/000000197.000029184.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "見た範囲: PR TIMES・STARTUP LOG・時事等の過去約10日。3件ともPR TIMESの発表本文を開いて会社名・金額・日付を確認。外した: バク(12-08既出)、GenerativeX(2026-06発表で古い)、Cognition・Mecka(海外)、Starlight Engine(核融合でAI外)。12-02/03発表は7日よりやや前だが未記録のため入れた。"
+}

@@ -1,0 +1,122 @@
+https://www.theregister.com/2025/10/01/arms_last_legal_claim_against/
+
+Judge dismisses Arm's last legal claim against Qualcomm 
+ Jump to main content 
+ Search 
+ Search 
+ REG AD 
+ Systems 
+ Judge dismisses Arm's last legal claim against Qualcomm in licensing spat
+ Chip designer tells The Reg it plans to appeal
+ Dan Robinson 
+ Dan 
+ Robinson 
+ Published 
+ wed 1 Oct 2025 // 11:20 UTC 
+ Make us preferred on Google 
+ Qualcomm is claiming complete victory over Arm in their licensing spat, after a court in Delaware ruled it has not breached the terms of any architecture license agreement (ALA) with the chip designer.
+ This latest verdict [PDF] follows the court case at the end of last year, when a jury found largely in favor of the California chipmaker . This legal row concerned whether Qualcomm had broken the terms of its licenses with Arm when it acquired Nuvia , a startup developing Arm-based processors for the datacenter, and incorporated its technology into Qualcomm chips.
+ In those hearings, the jury was unable to reach a consensus on whether Nuvia had breached its own ALA with Arm. The final ruling this week by District Judge Maryellen Noreika finds in favor of Nuvia and Qualcomm, that Nuvia did not in fact breach its ALA with the UK-based chip designer.
+ REG AD 
+ This means that for the three issues raised in the December trial, the court has come down on the side of Qualcomm's in each case. As detailed previously, these were:
+ REG AD 
+ Did Arm prove that Nuvia had breached the terms of its architecture license agreement (ALA) with Arm?
+ Did Arm prove that Qualcomm breached the terms of Nuvia's ALA?
+ Did Qualcomm prove that its CPUs that include designs acquired in the Nuvia acquisition were licensed under its ALA?
+ "With the Court's decision today, Qualcomm and its subsidiary Nuvia have achieved a full victory," said Qualcomm's General Counsel & Corporate Secretary Ann Chaplin.
+ "This decision follows Qualcomm's December 2024 jury trial win and is a full and final judgment in Qualcomm's favor. Our right to innovate prevailed in this case and we hope Arm will return to fair and competitive practices in dealing with the Arm ecosystem," she added.
+ However, Arm indicated that it intends to appeal against the verdict.
+ "Arm remains confident in its position in its ongoing dispute with Qualcomm and will immediately file an appeal seeking to overturn the judgment," the company said in a statement sent to The Register .
+ This would seem to be at odds with Qualcomm's view of things, as its CEO Cristiano Amon told a conference call for investors earlier this year that Arm "has no current plan to terminate the Qualcomm Architecture License Agreement."
+ The crux of this legal battle centered on whether Qualcomm had the right to use Nuvia's technology after acquiring the company, despite Qualy already having licenses of its own.
+ Arm took the view that the licenses it had granted to Nuvia to design its own Arm-based chips could not simply be transferred to Qualcomm without its permission, and this would breach the license terms.
+ REG AD 
+ The Brit-based biz claimed Qualcomm had not obtained consent or a new licensing agreement, despite lengthy negotiations, but had pushed ahead with incorporating Nuvia technology into its chips, such as the Snapdragon X Elite used in laptops.
+ For its part, Qualcomm alleged Arm's lawsuit was "payback" for its earlier opposition to Nvidia's bid to buy the UK chip designer , which ultimately failed. It has also claimed Arm is aiming to produce its own datacenter processors , and sought to nobble Qualcomm as a potential rival in this market.
+ MORE CONTEXT
+ Qualcomm says license fight was because Arm wants to make its own server chips
+ Arm's $66bn sale to Nvidia is off: Deal collapses after world's competition regulators raise concerns
+ Arm gives up on killing off Qualcomm's vital chip license
+ Jury spares Qualcomm's AI PC ambitions, but Arm eyes a retrial
+ Neil Shah, Research VP at Counterpoint Research, said this court ruling is "monumental for Qualcomm," clearing the way for it to accelerate deployment of custom Nuvia-based CPU cores across a much broader spectrum of applications from PCs, smartphones, and automotive to high-performance computing domains like AI servers.
+ "While Arm's decision to pursue legal action was an understandable measure to protect its business, it was an unfortunate necessity that strained its relationship with a premier customer and partner," he said.
+ "Moving forward, it is imperative for Arm to seize this opportunity to mend fences and rebuild trust with Qualcomm," Shahn added, as it is a critical player in the Arm market.
+ Qualcomm's counter lawsuit against Arm for breach of contract and improper interference, which it filed [PDF] in April 2024, is still ongoing, with a trial expected in March 2026, so this entire saga is not over just yet. ®
+ arm 
+ systems 
+ on_prem 
+ Make us preferred on Google 
+ REG AD 
+ OpenWrt shrinks security support window, citing its small and part-time team
+ This is not great news, given the open-source router OS is widely used by commercial vendors
+ Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus
+ Chaebol clearly thinks the datacenter boom has years to run
+ AWS European Sovereign Cloud: architecture, assurance, and compliance
+ PARTNER CONTENT: How to evaluate sovereign cloud infrastructure beyond certifications
+ AI may have become dangerously radioactive, Microsoft president warns
+ Calls for government to take over research and cloudy rivals to vet users
+systems approach
+ The best heretical ideas in networking (so far)
+ Gigabit networks seemed impractical, and buffer sizing debates raged for ages
+ Disgruntled Claude user gins up benchmark to nab nerfing AIs
+ Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies
+ TOP STORIES
+ Starlink raises the safety bar, sending 1,000 satellites back to Earth
+ Microsoft updates Teams with unexpected meeting avoidance feature
+ Tiny Hat puts old PCs back in the game
+ Google doubles API prices for Gemini coding models
+ Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms
+ Capita pensions fiasco leaves nearly 100,000 waiting until 2029 for benefit options
+ AI 
+ Disgruntled Claude user gins up benchmark to nab nerfing AIs
+ Biotech CEO tries to prove Claude is sabotaging his code, a charge Anthropic denies
+ 11 hours ago 
+ AI companies are trying to avoid scrutiny by banning benchmark tests
+ Academic researchers say the prevalence of benchmark gag clauses has surged
+ 19 hours ago 
+ UPDATED
+ Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks
+ AI agent helps intruder raid a logistics firm and two insurers in 5 days
+ 1 day ago 
+ AI giants try to solve problem of too many agent standards by creating yet another standards group
+ Another competing standard? More like the IEEE of agentic AI
+ 1 day ago 
+ Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks
+ Plus a new LLM touting Gemma 4-like performance
+ 1 day ago 
+ Infosec 
+ OpenWrt shrinks security support window, citing its small and part-time team
+ This is not great news, given the open-source router OS is widely used by commercial vendors
+ 5 hours ago 
+ AI may have become dangerously radioactive, Microsoft president warns
+ Calls for government to take over research and cloudy rivals to vet users
+ 9 hours ago 
+ Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days
+ Record-setting year for Redmond's security flaws
+ 13 hours ago 
+ Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic
+ Here's hoping you're in a kernel update-level holiday lull right about now
+ 16 hours ago 
+ Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion
+ Security biz insists customer data is safe, but questions remain over blanket license revocation
+ 18 hours ago 
+ FOSS 
+ LibreOffice downloads and donations surge as Europe grows wary of US tech
+ Maybe threats, tariffs, and capricious policies aren't great for business
+ 14 hours ago 
+ SQLite 3.55.0 ends the database's entirely human-written run
+ Creator turns to coding assistants as AI-generated bug reports swamp small team
+ 17 hours ago 
+ LLMs are driving Lisp OS experimentation
+ Claude and kin lend a hand to computing's more unconventional projects
+ 18 hours ago 
+ Alpine Linux gives the all clear for AI-assisted code 
+ New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban
+ 23 hours ago 
+ Good news, everyone! Fortnite on Linux is in beta
+ Commercial reality pushes for signed, sealed kernels and more
+ 4 days ago 
+ Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap
+ Scott Hanselman's open source Calendar and People alternatives offer somewhere to go after December 16 retirement
+ 5 days ago 
+ ✕

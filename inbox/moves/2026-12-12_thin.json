@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-12",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Wu Yonghui (and Seed leadership: Xiang Liang, Shi Guang, Zhu Wenjia)",
+   "name_ja": "ウー・ヨンホイ(ByteDance Seedの幹部)",
+   "from": "ByteDance Seed(トップ)",
+   "to": "ByteDance Seed(CEOの梁汝波(Liang Rubo)の直属に)",
+   "role": "Seedのトップだったウー氏ら幹部が、CEOの直属になった。CEO自身がSeedを直接みる体制に",
+   "date": "2026-12-08",
+   "region": "中国",
+   "note": "人の出入りではなく体制の変更。ウー氏はGoogle DeepMindから2025年に移った人で、Seedに残る(Caixin、TechNodeの記述)。Seed担当の幹部名は Caixin転載の報道ベース。TechNodeは製品戦略をZhi Ying(TikTokの製品・運営責任者)、技術開発をLiang Yuming、共通のアルゴリズムをLiu Zuotaoが担当と報道(IT Home引用)。既存の続報(ウー氏の移籍は既に図にある)。",
+   "src": [
+    [
+     "Caixin Global: ByteDance CEO Takes Charge of AI Model Division in Overhaul(2026-12-08)",
+     "https://www.caixinglobal.com/2026-12-08/bytedance-ceo-takes-charge-of-ai-model-division-in-overhaul-102513336.html"
+    ],
+    [
+     "TechNode: ByteDance reorganizes for AI and bets on homegrown models(2026-12-09)",
+     "https://technode.com/2026/12/09/bytedance-reorganizes-for-ai-and-bets-on-homegrown-models"
+    ],
+    [
+     "Crypto Briefing(Caixin引用、2026-12)",
+     "https://cryptobriefing.com/bytedance-ceo-takes-control-seed-ai/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "中国: Caixin・TechNode・Crypto Briefing で1件。Caixin本文は有料で開けず見出しと二次報道で確認。韓国: 過去14日で新しい人の動きなし。欧州: LeCunのAMI Labs等の採用は日付不明で外した。DeepSeek・Moonshot・Zhipuの役員の動きは見つからず。外したもの(名前だけ): Tencent AI Lab解散(9か月前)、Yu Dong退社(日付確認できず)。"
+}

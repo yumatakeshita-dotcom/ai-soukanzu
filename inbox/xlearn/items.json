@@ -880,6 +880,80 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-nvidia-neurips-open-models",
+   "kind": "新モデル",
+   "company": "NVIDIA",
+   "date": "2026-12-07",
+   "title_en": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "title_ja": "NVIDIAがNeurIPSで公開モデルを紹介(Nemotron-Labs-Sigma、Alpamayo 2 Edge、GR00T 2 など)",
+   "translation_ja": "NVIDIA公式ブログより:「NeurIPSで、研究者が自分のものとして使い、調整できるオープンなモデルを紹介します。Nemotron-Labs-Sigmaは、文章を1語ずつではなく、ノイズからブロック単位で磨き上げて書くモデルで、8Bクラスでは初めてNemotronの資料・ツールで作られ、Hugging Faceで公開されています。数学とコーディングで1回の処理あたり16トークン超を書けます。Alpamayo 2 Edgeは20億パラメータのロボット向け視覚・言語・行動モデル、GR00T 2はヒューマノイドの複数段階の操作向けのオープンな世界行動モデルです。」",
+   "what_ja": "NVIDIAが学会NeurIPS(シドニー、12月12日まで)に合わせて、公開モデルをまとめて紹介した公式ブログです。目玉は、文章を「ブロックごとに一気に書く」Nemotron-Labs-Sigma(8Bクラス)で、公式によると1回の処理で16トークン超を書け、AIエージェントの待ち時間を減らせるといいます。ほかに、ロボット向けのAlpamayo 2 Edge(2B)とGR00T 2、自動運転の安全評価ツールHalosも紹介されています。順位やダウンロード数(2週間で4万回超)はいずれもNVIDIA自身の記載で、第三者の検証は未確認です。",
+   "howto": [
+    "Nemotron-Labs-Sigma は Hugging Face で公開されていると公式に書かれている(モデルのページは公式ブログのリンクから開く)",
+    "Nemotron-Cascade(14B)のモデルと学習データも Hugging Face で公開と記載",
+    "NeMo User Sim は、シミュレートした利用者でエージェントを試すオープンソースの枠組み(NeurIPS Parisでワークショップ)"
+   ],
+   "howto_note": "具体的な導入手順(コードや必要な機材)は、この記事には書かれていないため未確認です。Alpamayo 2 Edge と GR00T 2 の入手方法も未確認です。",
+   "sources": [
+    [
+     "NVIDIA Blog(2026/12/7)",
+     "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "2026-12-10-databricks-genie-code-cli",
+   "kind": "新機能",
+   "company": "Databricks",
+   "date": "2026-12-10",
+   "title_en": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+   "title_ja": "Databricksが手元のパソコンで動くAIコーディング助手「Genie Code CLI」を一般提供",
+   "translation_ja": "Databricksの公式ブログより:「Genie Code CLIが一般提供(GA)になりました。Databricksの全ユーザーが、データとAIの仕事に特化したローカルのコーディングエージェントをすぐ使えます。設定は不要で、手元のプロジェクトとDatabricksの両方で動き、Databricksが書いた手順書(スキル)と会社の業務の文脈を参照します。別のモデル契約は要らず、毎月の無料のGenie利用枠も使え、画面のGenie Codeと同じ予算・管理で運用できます。」",
+   "what_ja": "Databricks(データ基盤の会社)が、ターミナルで動くAIコーディング助手を正式に公開しました。手元のファイルを直し、Databricks上で検索(クエリ)やコマンドを実行し、表・ダッシュボード・アプリ・パイプライン・モデルの配備まで頼めます。会社の表の意味や指標の定義(Genie Ontology)を知っているので、正しいデータを選んで作業できるとされています。モデルはUnity Gateway経由の最先端モデルで、別契約は不要です。操作は本人の権限の範囲内に限られます。公式は『他の最先端エージェントより正確で、トークンは半分未満』と書いていますが、これはDatabricks自身の調査で、数字の根拠はこの記事では確認できていません。モデルの切り替えや効果の強さの選択は『近日対応』です。",
+   "howto": [
+    "macOS/Linux: ターミナルで curl -fsSL https://github.com/databricks/genie-code-cli/releases/latest/download/install.sh | bash を実行(公式の記載)",
+    "Windows: PowerShellで powershell -ExecutionPolicy Bypass -c \"irm https://github.com/databricks/genie-code-cli/releases/latest/download/install.ps1 | iex\" を実行(公式の記載)",
+    "作業したいフォルダで genie と入力して起動",
+    "料金は、Genieの従量課金と同じ予算管理。毎月の無料枠も使える(公式の記載)"
+   ],
+   "howto_note": "Databricksのワークスペースがある人向けです。詳しい手順は公式ドキュメントを確認してください(この確認では読んでいません)。",
+   "sources": [
+    [
+     "Databricks Blog(2026/12/10)",
+     "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-11"
+  },
+  {
+   "id": "2026-12-11-openai-gpt-6-3-astra",
+   "kind": "新モデル",
+   "company": "OpenAI",
+   "date": "2026-12-11",
+   "title_en": "Introducing GPT-6.3 Astra",
+   "title_ja": "GPT-6.3 Astra が登場(音声・動画を直接理解、長時間作業の「持続モード」)",
+   "translation_ja": "OpenAIの発表(公式)より:「最も難しい仕事向けの新しい最上位モデル GPT-6.3 Astra を発表します。より賢く、速く、頼れる相談相手です。コーディング、画面デザイン、専門的な仕事で新しい水準に達しました。Astraは初めて、動きと音を直接とらえられます。」「今日から、ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise の全利用者に順次提供し、APIでは gpt-6.3-astra で使えます。APIの料金は GPT-6.2 Astra から変わりません(100万トークンあたり入力8ドル、キャッシュ入力0.40ドル、出力40ドル)。」",
+   "what_ja": "OpenAIの最上位モデルの新版です。大きな変化は3つです。(1) 音声と動画をそのまま理解できます。これまでは文字起こしや静止画に変えてから読んでいましたが、声の調子や背景の音、細かい動きも拾えるとされています。(2) 「持続モード」(Codex・Responses API)で、1つの依頼に何時間、ときに1日以上かけて試行錯誤できます。(3) ChatGPTの利用枠をGPT-6.2 Astraの3倍に増やし、APIの応答速度も25%上げたとしています。ベンチマークの数字(例: Terminal-Bench 4.1で67.3%、Vals Code Migrationで89.6%)は、OpenAIが公式ページに載せた自社の比較で、第三者の確認はまだです。公式ページは、価格・速度の比較相手の数字も同じ表で示しています。",
+   "howto": [
+    "ChatGPTまたはCodexで、動画や音声の録音を入れて質問するだけで使える(公式の記載。順次提供)",
+    "開発者はAPIで gpt-6.3-astra を指定。音声・動画の理解は Responses API と Agents API から使える(公式の記載)",
+    "持続モードは Codex の設定で有効にする(公式の記載)",
+    "API料金は100万トークンあたり、入力8ドル・キャッシュ入力0.40ドル・出力40ドル(GPT-6.2 Astraと同じ、公式の記載)"
+   ],
+   "howto_note": "順次提供のため、すぐ見えない場合があります。料金・範囲は公式ページで最新を確認してください。持続モードの料金や上限はこの確認では読んでいません(未確認)。",
+   "sources": [
+    [
+     "OpenAI公式発表(2026/12/11)",
+     "https://openai.com/index/introducing-gpt-6-3-astra/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-12"
   }
  ]
 }

@@ -1,14 +1,18 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-08
+更新: 2026-12-12
 
-checked 561 / done 62 / todo 119 / unverified 38
+checked 614 / done 72 / todo 60 / unverified 45
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
+- 2026-12-08 TBPN「SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta」: Blue Origin 0B調達の評価額は7月報道300億(調達前)と9月の400億が食い違い、400億は報道1件のみ。SpaceX-Tesla合併協議終了は裏付けなし
+- 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
+- 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
+- 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず
 - 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない
@@ -41,9 +45,12 @@ checked 561 / done 62 / todo 119 / unverified 38
 - 2025-12-18 TBPN「$DJT Goes Nuclear, OpenAI in talks at $750B, 2025 Model Wars in Review」: OpenAI評価額50Bは交渉中の段階で確定した動きではない
 - 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: General CatalystのAnthropic出資(評価額600億ドル時)は説明文のみ。金額・日付を公式や複数報道で確認できず
 - 2025-09-18 20VC「20VC: Opendoor's CEO on The Greatest Turnaround in Tech | OpenAI and O」: Replit調達額の検索確認をしていない・動きが特定できず
+- 2025-09-02 Masters of Scale「Grab’s rise from rideshare to superapp in Asia, with Anthony Tan」: 日付が古い紹介回で、具体的な動きが特定できない
+- 2025-08-19 TBPN「Chamath Is Back With New SPAC, AI Scrutiny, China’s Moon Push | Pete D」: 具体的な辞任・取引が説明文から特定できない
 - 2025-08-14 20VC「20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir 」: n8n B・Perplexity Chrome入札の本回確認は未了
 - 2025-07-31 20VC「20VC: Benchmark Loses Another Partner | Elad Gil Raises a Monster $1.5」: Elad Gilのファンド最終額が報道で食い違い($1.5B目標→約$3B目標)。確定せず
 - 2025-07-24 20VC「20VC: Lovable Raises at $2BN & Hits $100M ARR | Is Cursor Worth $28BN 」: Lovable B調達の公式確認まで至らず(本回では未検索)
 - 2025-07-23 TBPN「Apple Goes Full Throttle on F1, Meme Stocks Make a Comeback, Amazon's 」: Vanta Series D .5億は説明文のみ。今回は確認せず
 - 2025-07-22 TBPN「OpenAI's New CEO of Applications Shares Optimistic Memo, Stargate Hits」: Musk側近のxAI 20億調達は説明文の1行のみで、日付・出資者が確かめられず
 - 2025-07-12 Big Technology Podcast「OpenAI’s Windsurf Crash, Grok’s Wild Week, Replace Tim Cook? — With Aa」: 出典URLなし。Windsurf取引は別に既出の可能性
+- 2025-07-11 Latent Space「Personalized AI Language Education — with Andrew Hsu, Speak」: Speak の出資の金額・日付を今回確かめきれず

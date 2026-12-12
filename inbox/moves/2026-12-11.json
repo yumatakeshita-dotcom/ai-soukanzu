@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-11",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Masato Shikama",
+   "name_ja": "四竈 真人",
+   "from": "本田技研工業(取締役 執行役)",
+   "to": "本田技研工業",
+   "role": "代表執行役社長(2027-04-01付。三部敏宏氏は取締役会長に)",
+   "date": "2026-12-10",
+   "note": "Honda、社長交代を決定(2027/4/1付)。適時開示で確認",
+   "src": [
+    [
+     "適時開示(本田技研工業 2026-12-10)",
+     "https://www.release.tdnet.info/inbs/140120261209593733.pdf"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "name_en": "Yasushi Omura",
+   "name_ja": "大村 泰志",
+   "from": "積水ハウス(専務執行役員)",
+   "to": "積水ハウス",
+   "role": "代表取締役兼CEO社長執行役員(2027-02-01付。仲井嘉浩氏は代表取締役会長に)",
+   "date": "2026-12-10",
+   "note": "積水ハウス、CEO交代を決定。適時開示で確認",
+   "src": [
+    [
+     "適時開示(積水ハウス 2026-12-10)",
+     "https://www.release.tdnet.info/inbs/140120261209594102.pdf"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "name_en": "Yoshinori Hirai",
+   "name_ja": "平井 良典",
+   "from": "AGC(代表取締役社長CEO)",
+   "to": "AGC",
+   "role": "取締役兼会長(2027-01-01付で代表取締役兼会長)",
+   "date": "2026-12-10",
+   "note": "AGC、代表取締役の異動を内定。適時開示で確認。後任社長は本文に記載なし",
+   "src": [
+    [
+     "適時開示(AGC 2026-12-10)",
+     "https://www.release.tdnet.info/inbs/140120261209593786.pdf"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "name_en": "François Chollet",
+   "name_ja": "フランソワ・ショレ",
+   "from": "Google",
+   "to": "(独立。のちNdeaを共同創業)",
+   "role": "Keras作者。Googleを離れる",
+   "date": "2024-11-13",
+   "note": "Googleが公式ブログで退社を発表。Ndea創業は2025-01(報道)",
+   "src": [
+    [
+     "Google Developers Blog(2024-11-13)",
+     "https://developers.googleblog.com/en/farewell-and-thank-you-for-the-continued-partnership-francois-chollet/"
+    ]
+   ],
+   "confidence": "公式",
+   "backfill": true
+  }
+ ],
+ "notes": "過去48時間のAI企業の新規移籍は、検索では新しい確かな記事なし(Tulloch氏のMeta退社は12-10に記録済み)。さかのぼり: 2024-11 済み(1件)=ショレ。IR: 開示を確かめた5件・自動で足した0件・役員人事で足した3件(AGC・積水ハウス・本田)・SGXは読めず(取引所側が403)。YouTube新着0本(30ch)、ポッドキャスト新着0本。字幕やり直し対象なし。Xは対象アカウント133、記事からたどった投稿0。"
+}

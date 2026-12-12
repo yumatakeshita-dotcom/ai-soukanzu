@@ -1,0 +1,82 @@
+# 分からない点の一覧(2026-12-11_nuvacore)
+
+作った日: 2026-12-10。上の「自動」は `deep_post.py gaps` が作り直す。下の「手で足した問い」は残る。
+
+## 自動(73件)
+
+- [ ] Apple: 「前職」の事実カードが無い
+- [ ] Apple: 「入社」の事実カードが無い
+- [ ] Apple: 「役割」の事実カードが無い
+- [ ] Apple: 「退社」の事実カードが無い
+- [ ] Apple: 「行き先」の事実カードが無い
+- [ ] Arm: 「前職」の事実カードが無い
+- [ ] Arm: 「入社」の事実カードが無い
+- [ ] Arm: 「役割」の事実カードが無い
+- [ ] Arm: 「退社」の事実カードが無い
+- [ ] Arm: 「行き先」の事実カードが無い
+- [ ] Coatue: 「前職」の事実カードが無い
+- [ ] Coatue: 「入社」の事実カードが無い
+- [ ] Coatue: 「役割」の事実カードが無い
+- [ ] Coatue: 「退社」の事実カードが無い
+- [ ] Coatue: 「行き先」の事実カードが無い
+- [ ] Cristiano Amon: 「前職」の事実カードが無い
+- [ ] Cristiano Amon: 「入社」の事実カードが無い
+- [ ] Cristiano Amon: 「役割」の事実カードが無い
+- [ ] Cristiano Amon: 「退社」の事実カードが無い
+- [ ] Cristiano Amon: 「行き先」の事実カードが無い
+- [ ] Gerard Williams: 「前職」の事実カードが無い
+- [ ] Gerard Williams: 「入社」の事実カードが無い
+- [ ] Gerard Williams: 「退社」の事実カードが無い
+- [ ] Gerard Williams: 「行き先」の事実カードが無い
+- [ ] John Bruno: 「前職」の事実カードが無い
+- [ ] John Bruno: 「入社」の事実カードが無い
+- [ ] John Bruno: 「退社」の事実カードが無い
+- [ ] John Bruno: 「行き先」の事実カードが無い
+- [ ] Manu Gulati: 「前職」の事実カードが無い
+- [ ] Manu Gulati: 「入社」の事実カードが無い
+- [ ] Manu Gulati: 「役割」が報道1本だけ(F018)。本人・公式・2本目の報道で確かめる
+- [ ] Manu Gulati: 「退社」の事実カードが無い
+- [ ] Manu Gulati: 「行き先」の事実カードが無い
+- [ ] Maryellen Noreika: 「前職」の事実カードが無い
+- [ ] Maryellen Noreika: 「入社」の事実カードが無い
+- [ ] Maryellen Noreika: 「役割」の事実カードが無い
+- [ ] Maryellen Noreika: 「退社」の事実カードが無い
+- [ ] Maryellen Noreika: 「行き先」の事実カードが無い
+- [ ] Neil Shah: 「前職」の事実カードが無い
+- [ ] Neil Shah: 「入社」の事実カードが無い
+- [ ] Neil Shah: 「役割」の事実カードが無い
+- [ ] Neil Shah: 「退社」の事実カードが無い
+- [ ] Neil Shah: 「行き先」の事実カードが無い
+- [ ] Nuvacore: 「前職」の事実カードが無い
+- [ ] Nuvacore: 「入社」の事実カードが無い
+- [ ] Nuvacore: 「役割」の事実カードが無い
+- [ ] Nuvacore: 「退社」の事実カードが無い
+- [ ] Nuvacore: 「行き先」の事実カードが無い
+- [ ] Nuvia: 「前職」の事実カードが無い
+- [ ] Nuvia: 「入社」の事実カードが無い
+- [ ] Nuvia: 「役割」の事実カードが無い
+- [ ] Nuvia: 「退社」の事実カードが無い
+- [ ] Nuvia: 「行き先」の事実カードが無い
+- [ ] Qualcomm: 「前職」の事実カードが無い
+- [ ] Qualcomm: 「入社」の事実カードが無い
+- [ ] Qualcomm: 「役割」の事実カードが無い
+- [ ] Qualcomm: 「退社」の事実カードが無い
+- [ ] Qualcomm: 「行き先」の事実カードが無い
+- [ ] Ram Srinivasan: 「前職」の事実カードが無い
+- [ ] Ram Srinivasan: 「入社」の事実カードが無い
+- [ ] Ram Srinivasan: 「役割」が報道1本だけ(F003)。本人・公式・2本目の報道で確かめる
+- [ ] Ram Srinivasan: 「退社」の事実カードが無い
+- [ ] Ram Srinivasan: 「行き先」の事実カードが無い
+- [ ] Sequoia Capital: 「前職」の事実カードが無い
+- [ ] Sequoia Capital: 「入社」の事実カードが無い
+- [ ] Sequoia Capital: 「役割」が報道1本だけ(F006)。本人・公式・2本目の報道で確かめる
+- [ ] Sequoia Capital: 「退社」の事実カードが無い
+- [ ] Sequoia Capital: 「行き先」の事実カードが無い
+- [ ] Thomas Laffont: 「前職」の事実カードが無い
+- [ ] Thomas Laffont: 「入社」の事実カードが無い
+- [ ] Thomas Laffont: 「役割」が報道1本だけ(F006)。本人・公式・2本目の報道で確かめる
+- [ ] Thomas Laffont: 「退社」の事実カードが無い
+- [ ] Thomas Laffont: 「行き先」の事実カードが無い
+
+## 手で足した問い
+- 
