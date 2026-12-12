@@ -20,13 +20,21 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/11 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/12 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-11</span><span class="cf cf-公式">公式</span></div>
+<h2>GPT-6.3 Astra が登場(音声・動画を直接理解、長時間作業の「持続モード」)</h2><p class="en">Introducing GPT-6.3 Astra</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAIの発表(公式)より:「最も難しい仕事向けの新しい最上位モデル GPT-6.3 Astra を発表します。より賢く、速く、頼れる相談相手です。コーディング、画面デザイン、専門的な仕事で新しい水準に達しました。Astraは初めて、動きと音を直接とらえられます。」「今日から、ChatGPT と Codex の Plus・Pro・Business・Edu・Enterprise の全利用者に順次提供し、APIでは gpt-6.3-astra で使えます。APIの料金は GPT-6.2 Astra から変わりません(100万トークンあたり入力8ドル、キャッシュ入力0.40ドル、出力40ドル)。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>OpenAIの最上位モデルの新版です。大きな変化は3つです。(1) 音声と動画をそのまま理解できます。これまでは文字起こしや静止画に変えてから読んでいましたが、声の調子や背景の音、細かい動きも拾えるとされています。(2) 「持続モード」(Codex・Responses API)で、1つの依頼に何時間、ときに1日以上かけて試行錯誤できます。(3) ChatGPTの利用枠をGPT-6.2 Astraの3倍に増やし、APIの応答速度も25%上げたとしています。ベンチマークの数字(例: Terminal-Bench 4.1で67.3%、Vals Code Migrationで89.6%)は、OpenAIが公式ページに載せた自社の比較で、第三者の確認はまだです。公式ページは、価格・速度の比較相手の数字も同じ表で示しています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>ChatGPTまたはCodexで、動画や音声の録音を入れて質問するだけで使える(公式の記載。順次提供)</li><li>開発者はAPIで gpt-6.3-astra を指定。音声・動画の理解は Responses API と Agents API から使える(公式の記載)</li><li>持続モードは Codex の設定で有効にする(公式の記載)</li><li>API料金は100万トークンあたり、入力8ドル・キャッシュ入力0.40ドル・出力40ドル(GPT-6.2 Astraと同じ、公式の記載)</li></ol><p class="note">順次提供のため、すぐ見えない場合があります。料金・範囲は公式ページで最新を確認してください。持続モードの料金や上限はこの確認では読んでいません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/introducing-gpt-6-3-astra/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/11)</a></div>
+</article>
 <article class="card" data-co="Databricks">
 <div class="meta"><span class="co">Databricks</span><span class="kind">新機能</span><span>2026-12-10</span><span class="cf cf-公式">公式</span></div>
 <h2>Databricksが手元のパソコンで動くAIコーディング助手「Genie Code CLI」を一般提供</h2><p class="en">Genie Code CLI is Generally Available: A local coding agent for data and AI</p>
