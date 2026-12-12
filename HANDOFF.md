@@ -78,3 +78,7 @@
 - 兼任の線の「相手側は未確認」を、相手側の委任状でも確認して更新(PR178分21本・PR180分12本)。Meta–AccentureのTravis氏は2026年総会で退任と判明し「過去の兼任」と明記。Visa–SalesforceのWebb氏は再選に立たず退任と明記。
 - P&Gの取締役11人(pg_dir)と兼任4本(McDonald's・FedEx・KKR・Medtronic)を追加。
 - 残り: 21位以降のうち取締役が未入力の約110社(委任状の本文は/tmpのみ。再取得は data.sec.gov の submissions から)。外国の会社は未着手。未確認のまま: Sony・Brookfield・Spotify・Neuralink・Boring・DoorDash。
+
+## 2026/12/12 追加(PR #180)
+- OracleとPalantirの取締役13人を委任状で追加(orcl_dir・pltr_dir)。Synopsys–Oracleの線のChizen氏の肩書きを訂正(筆頭ではなくガバナンス委員長)。
+- 取締役が未入力の会社は残り約107社(MRK・UNH・HD・BAC・GE・PM・INTC・MS…の順)。委任状は data.sec.gov の submissions から取り直す(/tmpは消える)。
