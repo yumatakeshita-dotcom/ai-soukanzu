@@ -1,17 +1,17 @@
 {
- "date": "2026-12-11",
- "at": "2026-12-11 10:31",
+ "date": "2026-12-12",
+ "at": "2026-12-12 10:31",
  "tz": "日本時間",
  "agents": {
   "daily": {
    "state": "ok",
    "label": "動いた",
-   "detail": "LAST_CHECK = 2026-12-11"
+   "detail": "LAST_CHECK = 2026-12-12"
   },
   "merge": {
    "state": "ok",
    "label": "動いた",
-   "detail": "BUILT = 2026-12-11"
+   "detail": "BUILT = 2026-12-12"
   },
   "gemini": {
    "state": "ok",
@@ -24,14 +24,14 @@
    "detail": "引き抜き調査"
   },
   "money": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "お金の流れ調査"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "fund": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "LP・VC調査"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "disclosure": {
    "state": "ok",
@@ -44,14 +44,14 @@
    "detail": "YouTube確認"
   },
   "world": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "薄いところ調査"
+  },
+  "deep": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
-  },
-  "deep": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "深堀り調査"
   },
   "fun": {
    "state": "ok",
@@ -79,29 +79,29 @@
    "detail": "品質チェック(9:05の予定)"
   },
   "hiring": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "採用・求人"
-  },
-  "jp_alliance": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の提携"
-  },
-  "jp_hr": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の人事"
-  },
-  "jp_funding": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の資金調達"
-  },
-  "datacenter": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
+  },
+  "jp_alliance": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "jp_hr": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "jp_funding": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "datacenter": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "データセンター・電力"
   },
   "column": {
    "state": "off",
