@@ -1,14 +1,15 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-11
+更新: 2026-12-12
 
-checked 606 / done 71 / todo 68 / unverified 44
+checked 614 / done 72 / todo 60 / unverified 45
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
+- 2026-12-08 TBPN「SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta」: Blue Origin 0B調達の評価額は7月報道300億(調達前)と9月の400億が食い違い、400億は報道1件のみ。SpaceX-Tesla合併協議終了は裏付けなし
 - 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
 - 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
 - 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず

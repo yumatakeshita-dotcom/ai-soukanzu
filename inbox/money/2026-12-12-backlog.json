@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-12",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {
+   "from": "GameStop",
+   "to": "eBay",
+   "kind": "買収",
+   "amount": "1株$125(現金・株式半々、約$555〜560億)の買収提案(未成立・敵対的)",
+   "date": "2026-05-03",
+   "note": "GameStopのRyan Cohen CEOがeBayへ非公開の提案なしに買収提案。TD銀行から約$200億の融資の意向書。GameStopはeBay株約5%を保有。成立はしていない。 過去の動画(TBPN)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["CBS News(2026/5/4)", "https://www.cbsnews.com/news/gamestop-ebay-takeover-bid-ryan-cohen/"],
+    ["Fortune(2026/5/3)", "https://fortune.com/2026/05/03/gamestop-56-billion-takeover-offer-ebay-stock-price-125/"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
