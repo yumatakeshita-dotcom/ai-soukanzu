@@ -2,7 +2,7 @@
 
 更新: 2026-12-12
 
-checked 614 / done 72 / todo 60 / unverified 45
+checked 622 / done 73 / todo 50 / unverified 46
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -27,6 +27,7 @@ checked 614 / done 72 / todo 60 / unverified 45
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: Index/Town・Anthropic/Descartesの報道を本回では確認できず
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: エヌビディアのパープレキシティ出資協議は報道(The Information)の協議段階のみ。成立・金額の確認ができない
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: Anthropic上場報道($2T)は検索で確認できず
+- 2026-08-12 TBPN「Kushner and Iger Buy The Lakers, Grok 4.6 Launch, NVIDIA Nemotron | Da」: レイカーズ売却は対象外、他は説明文だけでは具体的な動きが特定できない
 - 2026-07-23 20VC「20VC: OpenAI and Anthropic Threatened by Kimi? | Should the US Ban Chi」: Stripe/PayPal買収など報道1件も確認できていない
 - 2026-07-16 20VC「20VC: Apple Sues OpenAI | Zuckerberg Back on X and Challenging Codex a」: Calacanis退任は動画の題名のみで、本人・会社の確認や報道が見つからない
 - 2026-07-02 TBPN「SpaceX Phone, U.S. Stake in OpenAI, Jersey Mike's IPO | Andrew Collins」: 米国のOpenAI出資の具体(金額・相手)を今回確かめきれず

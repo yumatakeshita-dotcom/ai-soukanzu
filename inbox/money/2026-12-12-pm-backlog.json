@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-12",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "NVIDIA",
+   "to": "Hugging Face",
+   "kind": "買収",
+   "amount": "約$119億(現金等)+従業員の定着策で最大約$10億。ジェンスン・ファン氏のブログでは$129.3億。2027年前半の完了予定",
+   "date": "2026-09-02",
+   "note": "NVIDIAが2026/9/2付の8-K(臨時報告書)で正式合意を開示。未完了で規制当局の承認待ち。過去の番組(NewsPicks 8/28回)の手がかりから探し、検索結果の要約(8-K・複数報道)が一致した範囲を確認(8-Kの本文は開けず)。8/26-27の段階はThe Information報道のみだった。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "NVIDIA 8-K(2026/9/2)",
+     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000078/nvda-20260902.htm",
+     "f"
+    ],
+    [
+     "Phoronix(2026/9)",
+     "https://www.phoronix.com/news/NVIDIA-Hugging-Face"
+    ],
+    [
+     "CRN Australia(2026/9)",
+     "https://www.crn.com.au/news/2026/ai/nvidia-acquires-hugging-face-us12-billion-mega-deal"
+    ]
+   ],
+   "confidence": "開示",
+   "via": "backlog"
+  }
+ ]
+}
