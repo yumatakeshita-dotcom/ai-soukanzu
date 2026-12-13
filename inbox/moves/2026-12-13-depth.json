@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-13",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Karandeep Anand",
+   "name_ja": "",
+   "from": "Character.AI(CEO)",
+   "to": "Disney",
+   "role": "初の最高技術責任者(CTO)",
+   "date": "2026-10-02",
+   "note": "報道ベース(一部の解説サイトの情報。大手報道の本文は未確認)。後任はColin Adamsと報じられた。Wikipediaにはこの退任の記載がなく、確認が取れていない。(深掘り)",
+   "src": [
+    [
+     "HR Chief Magazine",
+     "https://hrchiefmagazine.com/editorial/disney-recruits-character-ai-workforce-after-ceo-exit"
+    ],
+    [
+     "CNBC(2026-10-13・破産申請)",
+     "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  }
+ ]
+}
