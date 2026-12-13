@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-13",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "Lux Capital(主導)・Natural Capital(主導)・Founders Fund・Khosla Ventures・General Catalyst ほか",
+   "to": "Varda Space Industries",
+   "kind": "出資",
+   "amount": "$251M(Series D・評価額 約$16億はReuters報道)",
+   "date": "2026-09-30",
+   "note": "宇宙での医薬品製造のVardaの調達。累計調達は約$5.98億。評価額は報道ベース。 過去の動画・番組(TBPN・10分でわかるスタートアップ・資金調達ニュース等)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Fierce Pharma(2026/9/30)",
+     "https://www.fiercepharma.com/pharma/varda-brings-home-251m-series-d-fuel-space-based-drug-manufacturing"
+    ],
+    [
+     "Los Angeles Business Journal(2026/9/30)",
+     "https://labusinessjournal.com/manufacturing/varda-raises-250-million-in-series-d/"
+    ],
+    [
+     "Tech Funding News",
+     "https://techfundingnews.com/varda-raises-251m-led-by-lux-capital-and-natural-capital-to-make-medicines-in-orbit/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Trace Capital(主導)・Innovation X(主導)・Fidelity・ARK Invest・T. Rowe Price・Sandisk・Cadence Ventures",
+   "to": "Tenstorrent",
+   "kind": "出資",
+   "amount": "$15億(Series E・評価額 $62億・出資後)",
+   "date": "2026-10-19",
+   "note": "AI半導体のTenstorrent(Jim Keller率いる)の調達。IntelやQualcommから買収の関心があったが売却せず調達を選んだと報じられた(報道ベース)。 過去の動画・番組(TBPN・10分でわかるスタートアップ・資金調達ニュース等)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "DCD(2026/10)",
+     "https://www.datacenterdynamics.com/en/news/ai-chip-startup-tenstorrent-raises-15bn-at-62bn-valuation/"
+    ],
+    [
+     "Bloomberg(Yahoo Finance転載)",
+     "https://finance.yahoo.com/technology/ai/articles/chipmaker-tenstorrent-raises-1-5-131144990.html"
+    ],
+    [
+     "Jon Peddie Research",
+     "https://www.jonpeddie.com/news/tenstorrent-raises-1-5-billion/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "General Catalyst(Customer Value Fund)",
+   "to": "Otter.ai",
+   "kind": "出資",
+   "amount": "$3.2億(株式ではない資金提供・評価額は非公表)",
+   "date": "2026-10-20",
+   "note": "議事録AIのOtter.aiへの資金提供。株式でなく、売上で返す形(Reuters報道)。 過去の動画・番組(TBPN・10分でわかるスタートアップ・資金調達ニュース等)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Reuters(Investing.com転載)(2026/10/20)",
+     "https://www.investing.com/news/stock-market-news/otterai-raises-320-million-in-nonequity-financing-to-expand-enterprise-business-4960744"
+    ],
+    [
+     "The Next Web",
+     "https://thenextweb.com/news/otter-ai-320m-general-catalyst"
+    ],
+    [
+     "The Tech Portal(2026/10/20)",
+     "https://thetechportal.com/2026/10/20/otter-ai-320-million-general-catalyst-customer-value-fund/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "UK Sovereign AI Fund・British Business Bank・Thrive Capital・Founders Fund・Lightspeed・Redpoint ほか",
+   "to": "Fractile",
+   "kind": "出資",
+   "amount": "$720M(Series C・評価額は報道で$65〜70億と幅あり)",
+   "date": "2026-11-12",
+   "note": "英国のAI推論チップFractileの調達。Anthropicと初回$2.5億のチップ契約があると報じられた。評価額・契約額は報道ベース。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Silicon UK(2026/11)",
+     "https://www.silicon.co.uk/cloud/ai/fractile-funding-round-2-632302"
+    ],
+    [
+     "eWeek",
+     "https://www.eweek.com/news/uk-fractile-720m-ai-chips-nvidia-emea/"
+    ],
+    [
+     "WOWTALE(2026/11/12)",
+     "https://en.wowtale.net/2026/11/12/235971/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Andreessen Horowitz(主導)・Union Square Ventures・Neo",
+   "to": "Tutor Intelligence",
+   "kind": "出資",
+   "amount": "$75M(Series B・累計$117M)",
+   "date": "2026-11-02",
+   "note": "工場・倉庫向けロボットのTutor Intelligenceの調達。評価額は非公表。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "The Robot Report",
+     "https://www.therobotreport.com/tutor-intelligence-raises-series-b-to-scale-model-training-robot-deployments/"
+    ],
+    [
+     "The Next Web",
+     "https://thenextweb.com/news/tutor-intelligence-75m-series-b-a16z-robot-workers"
+    ],
+    [
+     "Robotics & Automation News(2026/11/3)",
+     "https://roboticsandautomationnews.com/2026/11/03/tutor-intelligence-raises-75-million-to-scale-robot-workforce/106645/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
