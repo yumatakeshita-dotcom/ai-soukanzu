@@ -21,7 +21,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, 'inbox', 'queue.json')
 STATES = ('未', '調査済', '保留')
-COOLDOWN_DAYS = {'固定': 30, '会社': 120, '重要': 45, '薄い人物': 60}   # 調査済みの項目が、また選ばれるまでの日数
+COOLDOWN_DAYS = {'固定': 30, '会社': 120, '重要': 45, '薄い人物': 60, '追跡': 1}   # 調査済みの項目が、また選ばれるまでの日数
 JST = datetime.timezone(datetime.timedelta(hours=9))
 
 
