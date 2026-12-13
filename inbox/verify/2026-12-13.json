@@ -1,0 +1,8 @@
+{"date":"2026-12-13","checked":[
+{"what":"OpenAI×TensorWave(取引)","label":"AMD GPU 457MW","result":"確認","src":["TensorWave公式ブログ(2026/11/16)","https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure"]},
+{"what":"Accel→Modal","label":"シリーズD 7.5億ドル","result":"確認","src":["Modal公式ブログ(2026/10/14)","https://modal.com/blog/1-billion-annualized-run-rate-series-d"]},
+{"what":"a16z・ICONIQ→ElevenLabs","label":"シリーズD 5億ドル","result":"確認(NvidiaとBlackRockは公式の投資家一覧に無く出典は足していない)","src":["ElevenLabs公式ブログ(2026/2/4)","http://elevenlabs.io/blog/series-d"]},
+{"what":"Sequoia・a16z・Jane Street・Diffusion・Argo・SK hynix→Etched","label":"3億ドル","result":"確認","src":["Etched公式発表(2026/7/23)","https://www.etched.com/progress/accelerating-inference"]},
+{"what":"Nvidia→Baseten","label":"30億ドル、評価額300億ドル","result":"確認(2回に分け評価額260億ドルと300億ドル)","src":["Baseten公式発表(2026/12/3)","https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html"]},
+{"what":"Poolside→CoreWeave(Pecos郡2GW)","label":"2GWの敷地","result":"一部のみ(2GWの敷地とCoreWeaveが最初の250MWの入居先は公式。線の文面と合うか未確認のため出典は足していない)","src":["Poolside公式ブログ(2025/10/15)","http://poolside.ai/blog/announcing-project-horizon"]}
+],"notes":"6件調べ5件確認。投資の線はfinds由来のため site/data/investsrc.js で出典を足した。Etchedは2026/8に7億ドルの追加調達もあり(別の数字)。"}

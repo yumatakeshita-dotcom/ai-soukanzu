@@ -35775,7 +35775,7 @@ DATA.tensorwave=mk('tensorwave','TensorWave',[
  {id:'amdv',name:'AMD Ventures',kind:'i',from:2024,role:'シリーズA 共同主導',desc:'AMDの投資部門。SAFE(2024年)とシリーズA(2025年5月)に出資。',src:['pw_tw']},
  {id:'p7',name:'Prosperity7(アラムコ)',kind:'i',from:2025,role:'シリーズA',desc:'サウジアラムコの投資部門。2025年5月のシリーズAから参加。',src:['pw_tw']}
 ],[
- {a:'openai',b:'tensorwave',k:'deal',label:'AMD GPU 457MW',since:2027,d:'2026年11月16日、AMDのMI455X(Heliosラック)で457MW分の計算資源を6年契約。2027年前半から稼働。金額は非公表。',src:['oaitw']},
+ {a:'openai',b:'tensorwave',k:'deal',label:'AMD GPU 457MW',since:2027,d:'2026年11月16日、AMDのMI455X(Heliosラック)で457MW分の計算資源を6年契約。2027年前半から稼働。金額は非公表。(2026-12-13、TensorWaveの公式ブログで確認)',src:['oaitw','v_oaitw']},
  {a:'amd',b:'tensorwave',k:'deal',label:'GPUを供給',since:2024,d:'AMDのInstinct GPU(MI300X・MI325X、のちにMI455X)だけで設備を作っています。',src:['pw_tw']},
  {a:'amdv',b:'amd',k:'owns',label:'投資部門'}
 ],{EN:{horton:'Darrick Horton',tomasik:'Piotr Tomasik',tatarchuk:'Jeff Tatarchuk'},WEB:{tensorwave:'https://tensorwave.com'}});
@@ -36077,6 +36077,8 @@ const DS={
  v_oaisbe:['OpenAI公式発表(2026/1/9)','https://openai.com/index/stargate-sb-energy-partnership/','o'],
  oaisbe:['Axios(2026-08-17)','https://axios.com/2026/08/17/openai-nvidia-ohio-data-center-sb-energy'],
  oaitw:['The Next Web(2026-11-16)','https://thenextweb.com/news/tensorwave-openai-457mw-amd-helios'],
+ // 2026/12/13 確かめ直し: OpenAI×TensorWave
+ v_oaitw:['TensorWave公式ブログ(2026/11/16、OpenAIと6年契約・457MW・AMD MI455X。金額は非公表)','https://tensorwave.com/blog/tensorwave-to-provide-openai-with-457-megawatts-of-amd-powered-ai-infrastructure','o'],
  msoai:['Microsoft公式ブログ(2025/10/28)','https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/'],
  oaitrack:['OpenAI計算資源の契約まとめ(presenc.ai, 2026/5)','https://presenc.ai/research/openai-compute-commitments-tracker-2026'],
  sboai:['ソフトバンクグループ公式発表(2025/11/5)','https://group.softbank/en/news/press/20251105'],
@@ -36147,7 +36149,7 @@ const DEALS={
   ['nvidia','Nvidia','GPU 10GW → 出資$30B',2025,'2025年9月に10GW分の基本合意と、最大1,000億ドルの段階的な出資を発表。2026年2月にこの計画をやめ、300億ドルの直接出資に切り替えたと報じられています。(2026/11/18、OpenAIの公式発表で300億ドルの出資を確認)',['nv30','v_oai110']],
   ['amd','AMD','GPU 6GW',2025,'2025年10月、6GW分のGPU(MI450世代から)。OpenAIはAMD株を最大1億6,000万株(約10%)取得できる権利も得ました。最初の1GWは2026年後半から。',['oaiamd','v_oaiamd']],
   ['sbenergy','SB Energy','オハイオ 約8GW賃貸',2026,'2026年8月17日、NVIDIAの公式発表で、オハイオ州パイク郡のPORTS-Pike Technology Campus(8 IT-GW分)のお客さんはOpenAI、SB Energyが建設・所有・運営し、OpenAIに20年で賃貸すると確認。最初の800MWは2028年、2032年まで拡張の予定。NVIDIAはこのキャンパスで計算基盤を独占的に提供し、最初の約4.25 IT-GW分について「残存価値保証」(OpenAIが借り手としての支払いをできなくなったとき、保証された最低賃料との差額をNVIDIAが払う仕組み)を出しました。NVIDIAの支払いの上限は累計1,050億ドルで、残りの約3.8GW分は任意で追加できます。SEC提出の8-K(2026/8/17)で確認。OpenAIはNVIDIAが払った分を返す約束です。SB Energyが約55億ドル相当のワラントをOpenAIに付与した点は報道ベースです。契約年数はAxiosだけ10年と報じましたが、NVIDIAの公式発表は20年です。8GWはIT容量で、電源は10GWとする報道もあります。(2026/11/23、NVIDIA公式発表・SEC 8-Kで確認)(2026-11-29、NVIDIAの公式発表ページを開いて、8 IT-GW・お客さんはOpenAI・20年賃貸を確認。最初の800MWの時期は未確認)',['oaisbe','v_nvsbe']],
-  ['tensorwave','TensorWave','AMD GPU 457MW',2027,'2026年11月16日、AMDのMI455X(Heliosラック)で457MW分の計算資源を6年契約。米国の複数拠点で2027年前半から稼働、2028年初めに全面稼働の予定。金額は非公表。',['oaitw']],
+  ['tensorwave','TensorWave','AMD GPU 457MW',2027,'2026年11月16日、AMDのMI455X(Heliosラック)で457MW分の計算資源を6年契約。米国の複数拠点で2027年前半から稼働、2028年初めに全面稼働の予定。金額は非公表。(2026-12-13、TensorWaveの公式ブログで確認)',['oaitw','v_oaitw']],
   ['broadcom','Broadcom','自社チップ 10GW',2025,'2025年10月、OpenAI独自のAIチップを共同開発し、10GW分を導入する契約。2026年後半から導入。',['oaiavgo','v_oaiavgo']],
   ['cerebras','Cerebras','推論 750MW',2026,'2026年1月、応答を速くする推論用に750MW・100億ドル超の契約。2028年までに導入。',['oaicbrs']],
   ['googlecloud','Google Cloud','クラウド',2025,'2025年に供給元に追加(規模は非公表)。Microsoftだけに頼る体制が終わりました。',['oaigcp']]

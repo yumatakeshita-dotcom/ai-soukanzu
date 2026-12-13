@@ -43,7 +43,11 @@ const INVSRC_DS={
  iv_pia:['Prime Intellect公式ブログ(2026/7/8、シリーズA 1.3億ドル。Radical Venturesが主導、NVIDIA Ventures・Intel Capital・Dell Technologies Capitalなどが参加)','https://www.primeintellect.ai/blog/series-a','o'],
  iv_lova:['Lovable公式ブログ(2025/7/17、シリーズA 2億ドル・評価額18億ドル。Accelが主導、20VC・byFounders・Creandum・Hummingbird・Visionaries Clubなどが参加)','https://lovable.dev/blog/200m-series-a-fundraise','o'],
  v_ant424:['Anthropic 424B4 目論見書(SEC、2026/11/19提出。1株83ドル。同時の私募の内訳・主要株主・転換社債の条件。2026/11/29に本文を開いて確認)','https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm','f'],
- iv_xaic:['xAI公式発表(2024/12/23、シリーズC。NVIDIA・AMDが参加)','https://x.ai/news/series-c','o']
+ iv_xaic:['xAI公式発表(2024/12/23、シリーズC。NVIDIA・AMDが参加)','https://x.ai/news/series-c','o'],
+ v_modald:['Modal公式ブログ(2026/10/14、シリーズD 7.5億ドル・評価額157.5億ドル、Accelが主導)','https://modal.com/blog/1-billion-annualized-run-rate-series-d','o'],
+ v_el4:['ElevenLabs公式ブログ(2026/2/4、シリーズD 5億ドル・評価額110億ドル。Sequoia主導、a16z・ICONIQが参加)','http://elevenlabs.io/blog/series-d','o'],
+ v_etc300:['Etched公式発表(2026/7/23、3億ドル・評価額103億ドル。Sequoia主導、a16z・Jane Street・Diffusion・Argo・SK hynixが参加)','https://www.etched.com/progress/accelerating-inference','o'],
+ v_bseg:['Baseten公式発表(2026/12/3、シリーズG 30億ドル。2回に分け評価額260億ドルと300億ドル。NVIDIAなどが参加)','https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html','o'],
 };
 const INVSRC=[
  /* 2026/12/07 中国勢: Zhipuの上場目論見書で確かめた出資者(AlibabaとXiaomiは目論見書に見当たらず、出典は足していない) */
@@ -222,4 +226,15 @@ const INVSRC=[
  ['アリババ','Moonshot',['dg_aliabr'],'2023年度(〜2024年3月)に約8億ドルを出資し、約36%の持ち分(優先株)を持つ(Alibabaの年次報告書)','2026/12/07'],
  ['アリババ','MiniMax',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
  ['アリババ','MiniMax Group',['dg_mmpro'],'関係会社を通じて約13.66%を保有する主要株主(上場前、目論見書)。上場後は約12.52%(オーバーアロットメント等を除く)','2026/12/07'],
+ /* 2026/12/13 確かめ直し(毎週): 公式発表で確かめた資金調達 */
+ ['Accel','Modal',['v_modald'],'シリーズD 7.5億ドルを主導(Modal公式ブログ)','2026/12/13'],
+ ['a16z','ElevenLabs',['v_el4'],'シリーズD 5億ドルに参加(ElevenLabs公式ブログ)','2026/12/13'],
+ ['ICONIQ','ElevenLabs',['v_el4'],'シリーズD 5億ドルに参加(ElevenLabs公式ブログ)','2026/12/13'],
+ ['Sequoia Capital','Etched',['v_etc300'],'3億ドルを主導(Etched公式発表)','2026/12/13'],
+ ['a16z','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
+ ['Jane Street','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
+ ['Diffusion','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
+ ['Argo','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
+ ['SK hynix','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
+ ['Nvidia','Baseten',['v_bseg'],'シリーズG 30億ドルに参加(Baseten公式発表。評価額は260億ドルと300億ドルの2回)','2026/12/13'],
 ];
