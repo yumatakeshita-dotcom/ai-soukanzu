@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-14",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Bessemer Venture Partners・General Catalyst(共同主導)ほか",
+   "to": "Rogo",
+   "kind": "出資",
+   "amount": "4億ドル(シリーズE、評価額37.5億ドル。会社発表ベース)",
+   "date": "2026-12-10",
+   "note": "金融向けAIのRogoが評価額37.5億ドルで調達。ARR1億ドル超(自社発表)",
+   "src": [
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    ],
+    [
+     "PR Newswire(2026-12-10)",
+     "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Menlo Ventures(主導)・TCV・Tiger Global・Sapphire Ventures ほか",
+   "to": "Exa",
+   "kind": "出資",
+   "amount": "5億ドル(シリーズD、評価額70億ドル。会社発表ベース)",
+   "date": "2026-12-09",
+   "note": "AIエージェント向け検索のExaが評価額70億ドルで調達。年間売上1億ドル超は自社・出資者の主張",
+   "src": [
+    [
+     "Exa公式ブログ(2026-12)",
+     "https://exa.ai/blog/announcing-series-d"
+    ],
+    [
+     "Dealroom(2026-12)",
+     "https://dealroom.co/news/180330-exa-raises-500m-series-d-at-7b-for-its-ai-agent-search-engine/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "YouTube: 字幕は全件ロボット確認で断られ取得不可(やり直し待ちキュー5本も同様)。RSS説明文のみ確認: YC『He Helped Build Grok』(78uR65ljtUU, River AI 10億ドル超調達=既に12/03に記録済み)、YC『Building Rockets to Industrialize Space』(FZcj_5EorEU, RATLOG 打上げ予約38億ドルのみで出資情報なし)ほか。Cheeky Pint・AI at Meta・Colin and Samirは新しいお金の話なし。動画: 新しい約10本(説明文のみ)/過去0本(字幕不可のため)/やり直し5本失敗。字幕取得0本。ExaのDealroom記事は本文未確認(Exa公式ブログで確認)。RogoのTechCrunch本文で数字確認済み。既出のためCognition・Baseten・Eon・Aikido等は除外。X: 対象アカウント未確認、記事からたどった投稿0件(x_from_news未実行)。"
+}
