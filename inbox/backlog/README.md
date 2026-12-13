@@ -1,14 +1,15 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-12
+更新: 2026-12-13
 
-checked 622 / done 73 / todo 50 / unverified 46
+checked 631 / done 73 / todo 41 / unverified 47
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
+- 2026-12-09 10分でわかるスタートアップ・資金調達ニュース「宇宙データセンターに100億ドル超が集まる理由は？」: Blue Origin の外部調達は報道あり(約$100億)が、Amazon・Nvidia・OpenAIの参画は検索で確認できず。Discovery Loopはすでにある
 - 2026-12-08 TBPN「SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta」: Blue Origin 0B調達の評価額は7月報道300億(調達前)と9月の400億が食い違い、400億は報道1件のみ。SpaceX-Tesla合併協議終了は裏付けなし
 - 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
 - 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
