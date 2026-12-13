@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-13",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Parkway Venture Capital(主導)・Brookfield・Nvidia・Macquarie Capital・Intel Capital・Align Ventures・Tamarack・LG Technology Ventures・Salesforce・T-Mobile Ventures・Qualcomm Ventures",
+   "to": "Figure AI",
+   "kind": "出資(Series C)",
+   "amount": "10億ドル超の出資確約(評価額 出資後390億ドル)",
+   "date": "2025-09-16",
+   "note": "公式発表ページを開いて確認。既存の出資者も継続。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Figure公式 Series C (2025-09-16)",
+     "https://www.figure.ai/news/series-c"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Cathay Innovation・Greycroft・Hiro Capital・HV Capital・Bezos Expeditions(共同主導)、Nvidia・Samsung・Toyota Ventures・Temasek ほか",
+   "to": "AMI Labs",
+   "kind": "出資(シード)",
+   "amount": "10.3億ドル(出資前の評価額35億ドル)",
+   "date": "2026-03-10",
+   "note": "報道ベース(日付は3/9〜3/10で報道が分かれる)。創業者はヤン・ルカン、CEOはAlexandre LeBrun。出資者の持ち分は非公開。公式発表のページは開けておらず未確認。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Silicon Republic",
+     "https://www.siliconrepublic.com/start-ups/yann-lecuns-ai-start-up-ami-raises-seed-funding-world-model"
+    ],
+    [
+     "Wikipedia(NYT・Crunchbase News等を引用)",
+     "https://en.wikipedia.org/wiki/Advanced_Machine_Intelligence_Labs"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Disney",
+   "to": "Character.AI",
+   "kind": "買収の入札(破産手続き中)",
+   "amount": "2000万ドル(技術・知財の非独占の永続ライセンス、他社の上回る入札があり得る最初の入札)",
+   "date": "2026-10-12",
+   "note": "Character Technologiesが2026/10/12にデラウェア州でChapter 11を申請。ディズニーの入札は会社全体ではなく知財・技術のライセンス(報道で表現に差あり)。売却は11月末〜12月初の見込みとされたが、結果は未確認。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "CNBC(2026-10-13)",
+     "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html"
+    ],
+    [
+     "Deadline(2026-10)",
+     "https://deadline.com/2026/10/disney-character-ai-chapter-11-bankruptcy-1237155582/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  }
+ ]
+}
