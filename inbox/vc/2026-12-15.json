@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-15",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "韓国産業銀行(KDB)・国民年金公団(NPS)・IBK企業銀行(主なLP)",
+   "fund": "Atinum Growth Investment Fund 2026",
+   "gp": "Atinum Investment(韓国)",
+   "size": "1兆ウォン(約7.6億ドル、報道ベース)。韓国のVC単独ファンドで過去最大",
+   "startup": "",
+   "date": "2026-12-10",
+   "note": "韓国最大のVCファンド。KDB・年金公団・IBKが主なLP。AI・ディープテックなどに投資",
+   "src": [
+    [
+     "Seoul Economic Daily(2026-12-10)",
+     "https://en.sedaily.com/business/2026/12/10/atinum-investment-closes-record-1-trillion-won-venture-fund"
+    ],
+    [
+     "HedgeCo(2026-12-10)",
+     "https://hedgeco.net/news/12/2026/atinum-investment-closes-a-krw-1-trillion-growth-fund-the-largest-single-venture-fund-ever-raised-by-a-south-korean-vc.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "lp": "",
+   "fund": "Merantix Capital AI Fund",
+   "gp": "Merantix Capital(ドイツ・ベルリン)",
+   "size": "1.03億ユーロ(報道ベース)",
+   "startup": "",
+   "date": "2026-06-04",
+   "note": "初期のAI新興約40社に出資するAI特化ファンドを組成(本文未確認)",
+   "backfill": true,
+   "src": [
+    [
+     "BeBeez(2026-06-04、検索結果の見出しのみ・本文未確認)",
+     "https://bebeez.eu/2026/06/04/german-vc-merantix-capital-closes-e103-million-fund-for-early-stage-ai-startups/"
+    ],
+    [
+     "AltAssets(2026-06、本文未確認)",
+     "https://www.altassets.net/private-equity-news/by-region/europe-by-region/western-europe-europe-by-region/germany-western-europe-europe-by-region/merantix-capital-closes-e103m-ai-fund-to-back-early-stage-european-startups.html"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "Xの対象アカウント(vc)約25件。今回は記事からたどったXの投稿は0件(確かめた投稿0、対象アカウントの投稿0)。a16z等の大手の12月の新ファンドは見つからず。SAV・Mudita・Sitaraなどは既出。ANOBAKA4号(60億円、2026-11-20)・大成建設とペガサスの240億円は過去7日の外か既出。さかのぼり2026-06: Merantixのみ(本文取得できず)。Menlo 30億ドルなどは一次情報未確認のため入れず。"
+}
