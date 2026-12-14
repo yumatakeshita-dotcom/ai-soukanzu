@@ -207,10 +207,10 @@
    "desc": "If an AI buys your plane ticket, it shouldn’t come back with a new car. Red Hat’s Chris Wright explains why AI agents need clear limits.",
    "id": "05aec3ab95",
    "newnames": [],
-   "note": "",
+   "note": "動きではない(対談・紹介)",
    "published": "2026-11-23",
    "source": "NVIDIA",
-   "status": "todo",
+   "status": "checked",
    "title": "Tomorrow on the NVIDIA AI Podcast.",
    "url": "https://www.youtube.com/watch?v=oF2xi9BaHco",
    "words": [
@@ -1112,10 +1112,10 @@
    "desc": "━━━━━━━━━━━━━━━━━━━━ ▼【通勤・移動中に聴く】PIVOTアプリが便利 ・バックグラウンド再生（画面を閉じても聴ける） ・ダウンロード機能（オフラインで再生） ・音声再生（耳だけで学べる） すべて無料｜ダウンロードはこちら↓ https://pivot.go.link/?adj_t=26kkdz5n&redirect=https://pivotmedia.co.jp/movie/15332 ━━━━━━━━━━━━━━━━━━━━ 視聴ごとにマイルが貯まり、図書カードなどの特典に応募できます。 ▼ 今月の特典一覧はこちら https://pivotmedia.co.jp/app/mile/benefit ▼【5分で理解】 この動画の「記事」「AI要約」はこちら https://pivotmedia.co.jp/launch_app?path=movie/15332&dis",
    "id": "1636a02b97",
    "newnames": [],
-   "note": "",
+   "note": "動きではない(対談・紹介)",
    "published": "2026-11-25",
    "source": "PIVOT",
-   "status": "todo",
+   "status": "checked",
    "title": "【中国はなぜ怒るのか？垂秀夫・前駐中国大使に聞く】APEC、高市外交の評価／中国の非礼をどう見るか？／怒りは戦略／中国の土俵に乗るな／米中露と力の時代／日本のナラティブを語れ／米中AI戦争の行方",
    "url": "https://www.youtube.com/watch?v=oEW1S4zR2xA",
    "words": [
@@ -1497,10 +1497,10 @@
    "desc": "※AIによる自動音声でお伝えします。 アメリカの半導体大手エヌビディアのジェンスン・フアン前CEOの不倫相手で、中国のスパイ疑惑がある女性が、親族らの関連企業を通じて中国の軍事企業とつながりを持っていたと、ニューヨーク・タイムズは20日報じました。中国人女性のアリス・フアン氏の妹や夫とされる男性の関与する企業が一時期、大手電子機器メーカーとデータセンター関連企業に共同出資していました。このメーカーは、レーダーやミサイルシステムの部品を製造する軍事企業を傘下に持っていて、データセンター関連企業は、複数の軍事企業にサービスを提供していたということです。 #エヌビディア #ジェンスンフアン #アリスフアン #中国軍事企業 仕事や投資に役立つ経済メディア『テレ東BIZ』。 WBSやモーサテほか、他では見られない記者解説やオリジナル番組が充実 ▼▼「テレ東BIZ」はこちら▼▼ https://txb",
    "id": "1c41b4c32f",
    "newnames": [],
-   "note": "",
+   "note": "報道1件・出資の相手と日付が説明文だけで未確認",
    "published": "2026-11-21",
    "source": "テレ東BIZ",
-   "status": "todo",
+   "status": "unverified",
    "title": "中国軍事企業とつながりか エヌビディア問題の女性",
    "url": "https://www.youtube.com/watch?v=dUlKb0yRjrk",
    "words": [
@@ -3204,10 +3204,10 @@
    ],
    "desc": "本エピソードでは、コード開発から宇宙インフラまで広がる最新テクノロジーの大型資金調達動向を特集します。元アンソロピック研究者が立ち上げ、AIエージェントがコードの99％超を作成する体制で10億ドルを調達したミレンディルや、企業のセキュリティ運用を自律化する防御型AIのCormaなど、AI自身が開発や防御を担う最前線を解説。さらに、宇宙空間で分散コンピューティング網の構築を目指す独NeuralSatや、ロボットによる宇宙建築を進めるSpace Quarters、年産1万台のヒューマノイド量産を目指し約800億円を調達したAgile Robotsなど、宇宙や物理世界へ越境する先端テックの現在地を紐解きます。ソフトウェアの自律化から軌道上インフラまで、直近の資金調達が切り拓く産業構造の変革をお届けします。",
    "id": "3bfb7307fb",
-   "note": "",
+   "note": "Mirendil $10億を inbox/money/2026-12-14-backlog.json に追加",
    "published": "2026-11-18",
    "source": "10分でわかるスタートアップ・資金調達ニュース",
-   "status": "todo",
+   "status": "done",
    "title": "AIがコードや軌道上計算網を担う？最新の大型調達は何を変えるか",
    "url": "",
    "words": [
@@ -3340,6 +3340,32 @@
    "url": "https://share.transistor.fm/s/7f50a410",
    "words": [
     "buys"
+   ]
+  },
+  "3d9e11c20d": {
+   "companies": [
+    "Jensen",
+    "Meta",
+    "OpenAI",
+    "Sequoia",
+    "SpaceX"
+   ],
+   "desc": "AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spending Hits $45 Billion 24:20 Meta's Muse Takes Aim at ChatGPT 27:00 Bitcoin Falls on AI Encryption Fears: Is the Panic Justified? 36:20 Cognition Raises $3 Billion at a $78 Billion Valuation 37:30 Vinted Raising at $16BN 39:00 Higgsfield at $15 Billion and $1.5BN ARR 54:40 Salesforce Dr",
+   "id": "3d9e11c20d",
+   "newnames": [
+    "Spends",
+    "Meltdown"
+   ],
+   "note": "すでにある(Cognition調達=inbox/money 12-04、Christiano=人物データにあり)",
+   "published": "2026-12-10",
+   "source": "20VC",
+   "status": "checked",
+   "title": "20VC: Jensen Huang Grilled By Senate: Can He Come Back? | OpenAI Spends $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Reportedly Off | Cyber Chaos Causes Bitcoin Meltdown",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown",
+   "words": [
+    "hires",
+    "raises",
+    "valuation"
    ]
   },
   "3ddffd1222": {
@@ -5485,10 +5511,10 @@
    ],
    "desc": "Paul Christiano is head of the Alignment Research Center. Previously, he was head of AI safety at the US AI Safety Institute. Before that, he led alignment at OpenAI, where he invented RLHF. He’s recently joined OpenAI’s board (though here he is speaking as a private citizen). Paul thinks that on the current trajectory (absent any slowing down), there is a 1 in 3 chance that we could have superint",
    "id": "633d127681",
-   "note": "",
+   "note": "すでにある(Cognition調達=inbox/money 12-04、Christiano=人物データにあり)",
    "published": "2026-11-16",
    "source": "Dwarkesh Patel",
-   "status": "todo",
+   "status": "checked",
    "title": "AIs might overthrow the government within a year – Paul Christiano",
    "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
    "words": [
@@ -6735,10 +6761,10 @@
    ],
    "desc": "Why doesn't this AI founder hire from OpenAI? Diogo Almeida, Founder & CEO of TypeSafe AI, explains why he believes OpenAI researchers prioritise algorithms and scaling over data, and why that makes them a poor fit for his company.",
    "id": "7859429573",
-   "note": "",
+   "note": "動きではない(対談・紹介)",
    "published": "2026-11-17",
    "source": "20VC with Harry Stebbings",
-   "status": "todo",
+   "status": "checked",
    "title": "Why This AI Founder Won't Hire From OpenAI",
    "url": "https://www.youtube.com/watch?v=Qopc3Q6LuV0",
    "words": [
@@ -11394,10 +11420,10 @@
    ],
    "desc": "Paul Christiano is head of the Alignment Research Center. Previously, he was head of AI safety at the US AI Safety Institute. Before that, he led alignment at OpenAI, where he invented RLHF. He’s recently joined OpenAI’s board (though here he is speaking as a private citizen). Paul thinks that on the current trajectory (absent any slowing down), there is a 1 in 3 chance that we could have superint",
    "id": "cc9d9dbd1b",
-   "note": "",
+   "note": "すでにある(Cognition調達=inbox/money 12-04、Christiano=人物データにあり)",
    "published": "2026-11-16",
    "source": "Dwarkesh Podcast",
-   "status": "todo",
+   "status": "checked",
    "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
    "url": "https://www.dwarkesh.com/p/paul-christiano-2",
    "words": [
@@ -12515,6 +12541,25 @@
    "words": [
     "acquisition",
     "joins"
+   ]
+  },
+  "dfc5b9e89a": {
+   "companies": [
+    "Anthropic",
+    "Jensen",
+    "OpenAI"
+   ],
+   "desc": "My guest today is Noah Feldman, a Harvard constitutional law professor who designed two of the most unusual corporate governance experiments in tech: Facebook's Oversight Board and Anthropic's Long-Term Benefit Trust. Now that Anthropic is public, and in the wake of the Jensen Huang saga, I wanted to stress-test that structure with the person who built it. We got into why OpenAI's board failed, wh",
+   "id": "dfc5b9e89a",
+   "newnames": [],
+   "note": "動きではない(対談・紹介)",
+   "published": "2026-12-10",
+   "source": "Decoder with Nilay Patel",
+   "status": "checked",
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "url": "",
+   "words": [
+    "joins(役職)"
    ]
   },
   "dfc84baf57": {
@@ -13637,6 +13682,24 @@
    "url": "https://www.youtube.com/watch?v=kBJe4H_WobA",
    "words": [
     "joins"
+   ]
+  },
+  "f618649f13": {
+   "companies": [
+    "サイバーエージェント"
+   ],
+   "desc": "【Sponsored by TISSOT】 ビジネスシーンから休日まで役立つファッションの基本や最新トレンドを学ぶ番組「&TREND」。 今回は「170年続くスイス時計に学ぶ 大人の1本の選び方」をテーマに、HODINKEE Japan 副編集長の和田将治さん、メンズファッションディレクターの西口修平さんに話を聞きました。 ▼「TISSOT」の詳細はこちら https://bit.ly/4Az44MD ▼ 目次 00:00 ダイジェスト 01:05 オープニング 08:23 170年続くスイス時計TISSOTとは 14:24 その時計どう着けこなす？ビジネスのオン･オフ活用 16:56 スーツに合う時計①ジェントルマン38mm 21:39 スーツに合う時計②バラードCOSC39mm 26:07 ジャケパンに合う時計①PRXパワーマティック80チタニウム38mm 32:13 ジャケパンに合う",
+   "id": "f618649f13",
+   "newnames": [],
+   "note": "動きではない(対談・紹介)",
+   "published": "2026-12-10",
+   "source": "PIVOT",
+   "status": "checked",
+   "title": "【差がつく大人の本格スイス時計】170年で数々の世界初を生んだTISSOT／機械式･クォーツ･ソーラー／時計とファッションのプロが教える、大人の1本の選び方と着けこなし",
+   "url": "https://www.youtube.com/watch?v=b3K2wMsSjWs",
+   "words": [
+    "入社",
+    "就任"
    ]
   },
   "f65e723b83": {

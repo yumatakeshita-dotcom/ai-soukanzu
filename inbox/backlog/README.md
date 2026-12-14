@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-13
+更新: 2026-12-14
 
-checked 647 / done 77 / todo 19 / unverified 49
+checked 655 / done 78 / todo 12 / unverified 50
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -17,6 +17,7 @@ checked 647 / done 77 / todo 19 / unverified 49
 - 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない
+- 2026-11-21 テレ東BIZ「中国軍事企業とつながりか エヌビディア問題の女性」: 報道1件・出資の相手と日付が説明文だけで未確認
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
 - 2026-11-01 The a16z Show「How Bending Spoons Built a $20 Billion Compounder | Luca Ferrari」: Bending Spoonsの$200億という数字を報道で確認できない(IPO時$184億・資料で食い違い)
 - 2026-10-30 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資の宇宙合体衛星やAI回路設計はどう未来を変えるのか？」: Rendezvous Roboticsの2,000万ドル(MaC・Toyota Ventures主導)は集計サイト中心の報道で、相関図の対象(AI・半導体)外のため入れず

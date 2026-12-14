@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-14",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {
+   "from": "Kleiner Perkins・Clearlake Capital(共同主導)・Battery Ventures・Doerr Capital・Google・M13・Pear VC・S32",
+   "to": "Mirendil",
+   "kind": "出資",
+   "amount": "$10億(Series A)。評価額は非公表(Bloomberg は9月に$50億で交渉中と報道)",
+   "date": "2026-11-12",
+   "note": "元Anthropic研究者が創業したAI研究のMirendilが2026/11/12に発表。2026/6の$2億シードはa16zとKleiner Perkinsが共同主導。複数の報道の検索結果が一致した範囲(記事本文は未確認)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Dealroom(2026/11)",
+     "https://dealroom.co/news/172414-ex-anthropic-researchers-mirendil-raises-1b-series-a-led-by-kleiner-perk/"
+    ],
+    [
+     "WOWTALE(2026/11/14)",
+     "https://en.wowtale.net/2026/11/14/235991/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
