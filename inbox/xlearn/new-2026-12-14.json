@@ -1,0 +1,41 @@
+{
+ "new": [
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/Rockerleo/partial-credit",
+   "text": "Partial Credit: open models that tell when a source only partly supports a claim Rockerleo • about 17 hours ago • 7"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/FINAL-Bench/the-brain-teaching-challenge-how-would-you-teach-1",
+   "text": "The Brain Teaching Challenge: How Would You Teach 1,024 Digital Neurons? FINAL-Bench • 1 day ago • 7"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/k21993/spike-hijacking",
+   "text": "MaxSim, Explained: Why One Line of Text Can Hijack ColPali k21993 • 7 days ago • 5"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/rick00767/homeguard",
+   "text": "Teaching gpt-oss-20b to run a smart home safely rick00767 • 4 days ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/darkc0de/beyond-free-speech-why-controlling-your-ai-is-a-fi",
+   "text": "Beyond Free Speech: Why Controlling Your AI Is a Fight for Free Thought darkc0de • about 13 hours ago • 3"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks",
+   "text": "Platform December 12, 2026 Placer.ai goes real-time with Databricks 11 min read"
+  }
+ ],
+ "failed": [
+  [
+   "Microsoft AI",
+   "https://microsoft.ai/news/",
+   "The read operation timed out / curl 000"
+  ]
+ ]
+}
