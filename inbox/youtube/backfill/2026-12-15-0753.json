@@ -1,0 +1,193 @@
+{
+ "date": "2026-12-15",
+ "summary": "過去動画の取得: 29/30チャンネル、新しく5本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": false,
+   "error": "読めない:'NoneType' object has no attribute 'group'"
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "HyCI00V-rDA",
+   "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+   "age": "18s ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=HyCI00V-rDA"
+  },
+  {
+   "id": "ZU0pfWFhdpU",
+   "title": "Principal: Customers can view accounts after outage, full functionality not yet restored",
+   "age": "7 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ZU0pfWFhdpU"
+  },
+  {
+   "id": "YyXmI0PaZtw",
+   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+   "age": "22 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=YyXmI0PaZtw"
+  },
+  {
+   "id": "Sy0ApmU5kXg",
+   "title": "Steve Liesman and Scott Wapner weigh stock exposure's growing role in Fed policy",
+   "age": "27 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Sy0ApmU5kXg"
+  },
+  {
+   "id": "-CTWpqV2zx0",
+   "title": "Principal Financial CEO: Customers can now log in and view their accounts",
+   "age": "29 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=-CTWpqV2zx0"
+  }
+ ]
+}
