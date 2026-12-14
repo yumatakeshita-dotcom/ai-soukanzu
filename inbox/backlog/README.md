@@ -2,7 +2,7 @@
 
 更新: 2026-12-14
 
-checked 655 / done 78 / todo 12 / unverified 50
+checked 661 / done 79 / todo 2 / unverified 53
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -13,9 +13,12 @@ checked 655 / done 78 / todo 12 / unverified 50
 - 2026-12-08 TBPN「SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta」: Blue Origin 0B調達の評価額は7月報道300億(調達前)と9月の400億が食い違い、400億は報道1件のみ。SpaceX-Tesla合併協議終了は裏付けなし
 - 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
 - 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
+- 2026-12-03 テレ東BIZ「フアンCEO公聴会前に書面公開 副社長「女性スパイがエヌビディア入社を希望」」: 入社希望の話は報道の確認が1件のみ・動きではない
 - 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず
 - 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
+- 2026-11-26 PIVOT「【NVIDIAフアンCEO電撃復帰の理由】トランプ直接介入の裏側／株価30%急落で政権が動いた？／対中迂回輸出規制と公聴会の行方／AI開発競」: フアンCEO復帰は検索で確認できず
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す
+- 2026-11-25 PIVOT「【26日(木)12:00~生配信】NVIDIAフアンCEO復帰でマーケットはどう動く／決算超えでも戻らぬ株価の正体／トランプ政権の異例介入／」: フアンCEO復帰は検索で確認できず(公聴会・Megaspeed報道のみ)
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない
 - 2026-11-21 テレ東BIZ「中国軍事企業とつながりか エヌビディア問題の女性」: 報道1件・出資の相手と日付が説明文だけで未確認
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない

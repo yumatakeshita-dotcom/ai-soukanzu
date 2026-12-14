@@ -1,28 +1,28 @@
 {
  "date": "2026-12-14",
  "kind": "money",
- "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分(午後の回)。",
  "items": [
   {
-   "from": "Kleiner Perkins・Clearlake Capital(共同主導)・Battery Ventures・Doerr Capital・Google・M13・Pear VC・S32",
-   "to": "Mirendil",
+   "from": "Anthropic・Blackstone・Hellman & Friedman",
+   "to": "Ode with Anthropic(AI導入支援会社)",
    "kind": "出資",
-   "amount": "$10億(Series A)。評価額は非公表(Bloomberg は9月に$50億で交渉中と報道)",
-   "date": "2026-11-12",
-   "note": "元Anthropic研究者が創業したAI研究のMirendilが2026/11/12に発表。2026/6の$2億シードはa16zとKleiner Perkinsが共同主導。複数の報道の検索結果が一致した範囲(記事本文は未確認)。",
+   "amount": "$1.5B(報道ベース。各社の内訳は1媒体のみで未確認)",
+   "date": "2026-07-15",
+   "note": "Anthropic・Blackstone・Hellman & Friedmanが出資するAI導入支援会社Odeの正式発足。5月に買収した応用AI会社が中核。内訳(各約$300M、Goldman約$150M)は1媒体のみの報道で、報道ベース。 Latent Spaceの動画の手がかりから確認。",
    "quote": "",
-   "video": "",
+   "video": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
    "src": [
     [
-     "Dealroom(2026/11)",
-     "https://dealroom.co/news/172414-ex-anthropic-researchers-mirendil-raises-1b-series-a-led-by-kleiner-perk/"
+     "Hellman & Friedman 発表(2026/07/15)",
+     "https://hf.com/?p=13999"
     ],
     [
-     "WOWTALE(2026/11/14)",
-     "https://en.wowtale.net/2026/11/14/235991/"
+     "The Next Web(2026)",
+     "https://thenextweb.com/news/ode-anthropic-blackstone-ai-implementation"
     ]
    ],
-   "confidence": "報道",
+   "confidence": "公式",
    "via": "backlog"
   }
  ]
