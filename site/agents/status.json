@@ -1,17 +1,17 @@
 {
- "date": "2026-12-14",
- "at": "2026-12-14 10:31",
+ "date": "2026-12-15",
+ "at": "2026-12-15 10:31",
  "tz": "日本時間",
  "agents": {
   "daily": {
    "state": "ok",
    "label": "動いた",
-   "detail": "LAST_CHECK = 2026-12-14"
+   "detail": "LAST_CHECK = 2026-12-15"
   },
   "merge": {
    "state": "ok",
    "label": "動いた",
-   "detail": "BUILT = 2026-12-14"
+   "detail": "BUILT = 2026-12-15"
   },
   "gemini": {
    "state": "ok",
@@ -24,19 +24,19 @@
    "detail": "引き抜き調査"
   },
   "money": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "お金の流れ調査"
-  },
-  "fund": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
-  },
-  "disclosure": {
    "state": "ng",
    "label": "記録なし",
-   "detail": "決算資料・適時開示(IR)(inbox/ir/2026-12-14.json が無い)(動かなかったか、まだ push されていない)"
+   "detail": "お金の流れ調査(inbox/money/2026-12-15.json が無い)(動かなかったか、まだ push されていない)"
+  },
+  "fund": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "LP・VC調査"
+  },
+  "disclosure": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "決算資料・適時開示(IR)"
   },
   "media": {
    "state": "ok",
@@ -64,9 +64,9 @@
    "detail": "曜日の予定に入っていない"
   },
   "weekly": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "週のまとめ(9:37の予定)"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "watch": {
    "state": "wait",
@@ -79,24 +79,24 @@
    "detail": "品質チェック(9:05の予定)"
   },
   "hiring": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "採用・求人"
   },
   "jp_alliance": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "日本の提携"
-  },
-  "jp_hr": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
   },
-  "jp_funding": {
+  "jp_hr": {
    "state": "ok",
    "label": "動いた",
-   "detail": "日本の資金調達"
+   "detail": "日本の人事"
+  },
+  "jp_funding": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "datacenter": {
    "state": "off",
