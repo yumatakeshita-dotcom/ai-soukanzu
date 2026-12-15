@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "at": "2026-12-15 10:31",
+ "at": "2026-12-15 12:28",
  "tz": "日本時間",
  "agents": {
   "daily": {
@@ -69,14 +69,14 @@
    "detail": "曜日の予定に入っていない"
   },
   "watch": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "見張り役の記録(10:31の予定)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "見張り役の記録"
   },
   "quality": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "品質チェック(9:05の予定)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "品質チェック"
   },
   "hiring": {
    "state": "ok",
@@ -114,9 +114,9 @@
    "detail": "inbox/x_accounts.txt を今日 commit した"
   },
   "xlearn": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "9:19の予定"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "inbox/xlearn/items.json を今日 commit した"
   },
   "publish": {
    "state": "na",
