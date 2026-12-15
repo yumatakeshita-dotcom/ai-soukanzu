@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-16",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "name",
+   "p": "Snowflake",
+   "en": "Snowflake",
+   "t": "社名は、創業チームのスキー好きにちなんで投資家が付けた",
+   "note": "Fortuneによると、初期の出資者マイク・スパイザー氏が、チームのスキー好きにちなんで社名を考えた。共同創業者のデイジュヴィル氏は「雪は雲から来る。クラウドとの連想もある。白くて純粋で、雪の結晶は1つずつ違う」と話している(要約)。",
+   "y": "2020",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/16",
+   "src": [
+    [
+     "Fortune「Meet Snowflake, one of the buzziest tech IPOs ever」(2020/09/15)",
+     "https://fortune.com/2020/09/15/snowflake-ipo-database-oracle-frank-slootman/"
+    ]
+   ]
+  },
+  {
+   "cat": "name",
+   "p": "Perplexity",
+   "en": "Perplexity AI",
+   "t": "社名は、機械学習の指標「パープレキシティ(perplexity)」から",
+   "note": "IIT Madras卒業生向けの紹介記事は、社名は機械学習の指標 perplexity に由来すると書く。創業者のスリニバス氏は「ドメインが100ドルで買えた」とも話したと伝えられる(記事は同じページ内)。",
+   "y": "2022",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/16",
+   "src": [
+    [
+     "IIT Madras Joy of Giving「The Machine Learning Mogul from IIT Madras」",
+     "https://joyofgiving.alumni.iitm.ac.in/alma-matters/campus-musings/the-machine-learning-mogul-from-iit-madras"
+    ]
+   ]
+  }
+ ],
+ "notes": "今日の欄=社名の由来(水)。Geminiは無料枠の上限(429)で使えず、WebSearchだけで3件探した。採用2件(Snowflake=Fortune本文で確認、Perplexity=IIT Madrasの記事本文で確認、どちらもchk=o)。外したもの: Groq(2026-12-02に既出)。"
+}
