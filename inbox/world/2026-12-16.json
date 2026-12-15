@@ -1,0 +1,4 @@
+{"date":"2026-12-16","kind":"world","items":[
+{"type":"更新","country":"オーストラリア","title":"ABN一括データのページ更新日は2026/12/16","detail":"data.gov.auのABN Bulk Extractが12/16に更新。ライセンスはCC BY 3.0 AU。","url":"https://data.gov.au/data/dataset/abn-bulk-extract","license":"CC BY 3.0 Australia","src":[["data.gov.au ABN Bulk Extract(2026-12-16確認)","https://data.gov.au/data/dataset/abn-bulk-extract"]],"confidence":"公式"},
+{"type":"新しい国","country":"マレーシア","title":"SSMの登記は無料の一括公開が確認できず","detail":"OpenCorporates上は約131万社だが公開度は低く、一括無料DLは見当たらない。","url":"https://opencorporates.com/registers/149","license":"不明(一括公開なし)","src":[["OpenCorporates 登記所一覧(2026-12-16確認)","https://opencorporates.com/registers/149"]],"confidence":"報道"}
+],"notes":"台湾は最新更新日が不定期表記で確認できず(前回と同じ)。韓国は公式の一括無料公開の確証なし(前回同様)。台湾・豪の新しい大型調達で日付・出典が確かなものは見つからず0件。ニュージーランド・タイ・インドは調査済みのため繰り返さず。"}
