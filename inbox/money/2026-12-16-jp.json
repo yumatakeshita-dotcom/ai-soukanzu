@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-16",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Anthropic",
+   "to": "NEC・野村総合研究所・クラスメソッド・KDDIアイレット・サーバーワークス",
+   "kind": "支援",
+   "amount": "",
+   "date": "2026-12-15",
+   "note": "Claude Partner Networkのリセラー開始。日本5社が日本円でClaudeを販売",
+   "src": [
+    [
+     "Impress Watch(2026-12-15)",
+     "https://www.watch.impress.co.jp/docs/news/2164692.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "NEC",
+   "to": "Anthropic",
+   "kind": "支援",
+   "amount": "",
+   "date": "2026-12-04",
+   "note": "Claude Codeで基幹システム刷新支援を12月開始。日本総研で工数約7割減(本文未確認)",
+   "src": [
+    [
+     "ビジネス+IT(2026-12)",
+     "https://www.sbbit.jp/article/cont1/189034"
+    ],
+    [
+     "mediadogs(2026-12-05)",
+     "https://mediadogs.jp/2026/12/05/nec-claude-code-modernization/"
+    ],
+    [
+     "EnterpriseZine",
+     "https://enterprisezine.jp/news/detail/25661"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "TDnet自動で足した3件(IWI・クロスマーケティング・イトクロ、inbox/money/2026-12-16-tdnet.json)・手動確認0件・再確認待ち1件(ナレルグループ)。外したもの: 第一生命のMythos採用(一次発表未確認・日経のみ)、GMO/富士通などの古い提携。NEC Claude Codeは3媒体一致だが本文未確認。"
+}
