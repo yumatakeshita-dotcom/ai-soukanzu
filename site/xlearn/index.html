@@ -20,13 +20,21 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/12 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/15 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新機能</span><span>2026-12-14</span><span class="cf cf-公式">公式</span></div>
+<h2>Skydive が登場(声や文字で頼むと、パソコンを従来の約5倍の速さで操作)</h2><p class="en">Meet Skydive</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAIの発表(公式)より:「Skydiveは、言葉を行動に変えるパソコンの新しい操作画面です。話すか入力して頼むだけで、ChatGPTの従来のコンピューター操作より10倍以上の速さで、リアルタイムに実行される様子を見られます。」「今日から、ChatGPTのmacOS向けデスクトップアプリで、EEA・英国・スイス以外のProユーザー全員と、世界中のBusiness Premiumユーザー全員に順次提供します。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>ChatGPTのMac版アプリから使える、パソコン操作の新機能です。画面を見て、クリック・入力・アプリの切り替えを代わりにやってくれます。声で頼むこともでき、途中で文字と声を切り替えられます。従来は『画面を撮る→送る→結果を見る』の繰り返しでしたが、Skydiveは画面全体のライブ映像と声を連続でモデルに送るため速い、と公式は説明しています。OpenAIの自社測定では、同じモデル(GPT-6.1 Terra)の従来のコンピューター操作に比べ、反応が17倍(標準)または26倍(最速)速く、OSWorld 2.1では正確さはほぼ同じで1件あたり約2分(従来は約11分)でした。画面に丸や文字を重ねて『ここをクリック』と教えることもできます。制限:ページやアプリの読み込みを待つ必要があり、速度はその影響を受けます。第三者の確認はまだです。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>ChatGPTのMacデスクトップアプリを最新版にし、左下のプロフィールの右にある新しいアイコンをクリックして始める(公式の記載)</li><li>2回目以降は、ChatGPTのアイコン、Dockの同じアイコン、またはキーボードショートカットで開始できる(公式の記載)</li><li>やめるときは、画面の停止ボタン、Escキーを2回、または開始と同じショートカット(公式の記載)</li><li>メッセージ送信やファイルの完全削除など一部の操作は、数秒止まって確認を求める(公式の記載)</li></ol><p class="note">提供範囲は、Macのみ・Pro(EEA/英国/スイス除く)とBusiness Premiumのみ。Windowsと欧州は『まもなく』とされ、日付は未確認。使える時間は契約ごとに違い、Pro 100で週5時間、Pro 200で週10時間、Business Premiumで週5時間(公式の記載)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/meet-skydive/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/14)</a></div>
+</article>
 <article class="card" data-co="OpenAI">
 <div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-11</span><span class="cf cf-公式">公式</span></div>
 <h2>GPT-6.3 Astra が登場(音声・動画を直接理解、長時間作業の「持続モード」)</h2><p class="en">Introducing GPT-6.3 Astra</p>
@@ -170,6 +178,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>Ai2(アレン人工知能研究所)の公式ブログです。調べ物を繰り返しこなす小さなAI(40億パラメータ)で、学習用に本物のウェブ検索ではなく、事前に集めたページを手元で使う疑似環境を使っています。ブログによると、検索の費用は疑似環境で17.52ドル、実際のウェブで4,548ドル。数字はいずれもAi2自身の測定です。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>モデル名は DR-Tulu2-4B。Hugging Face の allenai/DR-Tulu2-4B で入手できる</li><li>ブログ内にTech Report・Models・Data・Codeへのリンクがある</li></ol><p class="note">動かし方の細かい手順は今回確かめていません(未確認)。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/allenai/dr-tulu2" rel="noopener" target="_blank">Ai2 公式ブログ(Hugging Face, 2026/12/1)</a></div>
+</article>
+<article class="card" data-co="Amazon">
+<div class="meta"><span class="co">Amazon</span><span class="kind">新モデル</span><span>2026-12-01</span><span class="cf cf-公式">公式</span></div>
+<h2>Amazon Ergo が登場(コーディング・エージェント向けの、速くて安い重み公開モデル)</h2><p class="en">Introducing Amazon Ergo: A fast, cost-effective open-weights model</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Amazonの発表(公式)より:「本日、実務向けのエージェント型推論モデル Amazon Ergo を発表します。企業向けのエージェント業務やソフト開発に強く、現在最も速く低コストなモデルの1つになるよう設計しました。Ergoは重みを完全に公開するモデルとして公開します。」「報告している7つのコーディング指標すべてで、米国の重み公開モデルの中で1位です。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>AmazonのFrontier Model Research部門が作った、重み(モデルの中身)を公開した大型モデルです。ソフト開発と、AIが自分で作業を進める用途向けです。仕様は、全体1.1兆パラメータの専門家混合型で、1トークンあたり使うのは550億、入力の長さは100万トークン、最大出力12.8万トークン。料金はBedrockで100万トークンあたり入力1ドル・出力3ドル・キャッシュ入力0.03ドル。速度は毎秒400トークン(限定プレビューのTurboモードは2,200)。ベンチマークの順位(例: DeepSWEで2位、Terminal-Bench Science 0.1で4位)は、Amazon自身が公式ページに載せた比較です(独立の公開ランキングの結果には印が付いています)。ライセンスは独自の『Amazon Ergo Open-Weights License』で、商用利用できますが、モデルをAPIで他人に提供する事業で関連会社を含む売上が年2,000万ドルを超える場合は別契約が必要、と公式FAQにあります。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Amazon Bedrockで使える(公式の記載)</li><li>重みはHugging Faceから無料でダウンロードでき、自分で動かせる(公式の記載)</li><li>Claude Code、OpenAI Codex、OpenCode、Kiroなど、普段のコーディングツールから使える(公式ページの記載。接続の手順は未確認)</li><li>SageMaker AIで自分のデータで追加学習ができる(公式の記載)</li></ol><p class="note">Turboモードは限定プレビュー。日本のリージョンで使えるかは確認していません(未確認)。ライセンスの細部は公式のライセンス文を読んでください。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://aboutamazon.com/amazon-ergo" rel="noopener" target="_blank">Amazon公式発表(2026/12/01)</a><a href="https://aws.amazon.com/products/ergo/" rel="noopener" target="_blank">AWS製品ページ Amazon Ergo</a></div>
 </article>
 <article class="card" data-co="Mistral AI">
 <div class="meta"><span class="co">Mistral AI</span><span class="kind">新モデル</span><span>2026-11-30</span><span class="cf cf-公式">公式</span></div>
