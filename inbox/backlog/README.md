@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-15
+更新: 2026-12-16
 
-checked 663 / done 79 / unverified 53
+checked 664 / done 80 / unverified 53
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`

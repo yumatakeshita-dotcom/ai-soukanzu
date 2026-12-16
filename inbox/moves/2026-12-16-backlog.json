@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-16",
+ "kind": "moves",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "name_en": "Masato Shikama",
+   "name_ja": "四竈 真人",
+   "from": "ホンダ(取締役執行役・企業変革責任者)",
+   "to": "ホンダ",
+   "role": "取締役代表執行役社長(2027/4/1付)",
+   "date": "2026-12-10",
+   "region": "日本",
+   "backfill": true,
+   "note": "ホンダが2026/12/10に発表。三部敏宏氏は取締役会長へ。四竈氏は49歳、2002年入社、自動運転・SDV開発を担当。過去の動画・番組(PIVOT)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "src": [
+    ["NHK(2026/12/10)", "https://news.web.nhk/newsweb/na/nd-20261210de89367"],
+    ["Car Watch(2026/12/10)", "https://car.watch.impress.co.jp/docs/news/2163442.html"],
+    ["ITmedia ビジネスオンライン(2026/12/10)", "https://www.itmedia.co.jp/business/articles/2612/10/news082.html"]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
