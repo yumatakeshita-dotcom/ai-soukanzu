@@ -24,6 +24,16 @@ try:
         m = re.search(re.escape(k) + r"\s*([\d,]+)社", html)
         n = int(m.group(1).replace(",", "")) if m else None
         ok = n is not None and n >= lo
+        if n is None and k == "シンガポール":
+            # トップに社数が出ない作り(SGはD1)。国の欄が出ていて、検索で実際に会社が返れば正常とみなす
+            try:
+                _, sh = get(B + "/search?q=" + urllib.parse.quote("DBS Bank"))
+                ok = (k + "</b>") in html and "DBS BANK" in sh.upper()
+            except Exception:
+                ok = False
+            lines.append(f"- {k}: 社数は表示なし。国の欄と検索「DBS Bank」で確認" + ("(正常)" if ok else " ★異常"))
+            if not ok: problems.append(f"{k}の国の欄か検索が読めない")
+            continue
         lines.append(f"- {k}: {n if n is not None else '読めず'}社(下限 {lo:,})" + ("" if ok else " ★異常"))
         if not ok: problems.append(f"{k}の社数が下限を下回るか読めない({n})")
 except Exception as e:
