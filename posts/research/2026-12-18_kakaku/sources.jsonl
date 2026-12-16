@@ -8,3 +8,7 @@
 {"url": "https://www.watch.impress.co.jp/docs/news/2108381.html", "host": "www.watch.impress.co.jp", "via": "curl", "code": 200, "status": "ok", "chars": 2358, "date": "2026-12-15", "file": "007_www-watch-impress-co-jp.txt"}
 {"url": "https://www.sbbit.jp/article/cont1/189150", "host": "www.sbbit.jp", "via": "curl", "code": 403, "status": "blocked", "chars": 36, "date": "2026-12-15"}
 {"url": "https://www.sbbit.jp/article/cont1/188834", "host": "www.sbbit.jp", "via": "curl", "code": 403, "status": "blocked", "chars": 36, "date": "2026-12-15"}
+{"url": "https://news.yahoo.co.jp/articles/f5ea17c0777b13176798168b6e9bed5178c56a8b", "host": "news.yahoo.co.jp", "via": "curl", "code": 200, "status": "ok", "chars": 2616, "date": "2026-12-16", "file": "008_news-yahoo-co-jp.txt"}
+{"url": "https://news.yahoo.co.jp/articles/7f80c280e9dfa680a115fc14eb9d9650b8d5e070", "host": "news.yahoo.co.jp", "via": "curl", "code": 404, "status": "blocked", "chars": 99, "date": "2026-12-16"}
+{"url": "https://toyokeizai.net/articles/-/946114?display=b", "host": "toyokeizai.net", "via": "curl", "code": 200, "status": "ok", "chars": 6645, "date": "2026-12-16", "file": "009_toyokeizai-net.txt"}
+{"url": "https://research.nicoxz.com/articles/eqt-kakakucom-tob-privatization", "host": "research.nicoxz.com", "via": "curl", "code": 200, "status": "ok", "chars": 10912, "date": "2026-12-16", "file": "010_research-nicoxz-com.txt"}
