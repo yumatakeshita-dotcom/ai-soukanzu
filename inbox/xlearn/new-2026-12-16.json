@@ -1,0 +1,130 @@
+{
+ "new": [
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "text": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine"
+  },
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "text": "Policy principles for embedding independent evaluators in frontier AI companies"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/the-judgement-bubble/",
+   "text": "The judgement bubble Intelligence Age Dec 15, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "text": "Dynamic Weird Machine Programming Research Dec 15, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "text": "AI use is accelerating. So is the gap between companies. Company Dec 15, 2026"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/ai-security-agent-stack/",
+   "text": "AI Security Is an Engineering Problem — How to Solve It at Every Layer of the Agent Stack"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/nvidia-crowdstrike-fal-con-2026/",
+   "text": "NVIDIA and CrowdStrike Strengthen Agentic Cybersecurity Frontier"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/ai-storage-fms/",
+   "text": "As AI Increases Demands on Memory, Storage Steps Up"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/tag/cybersecurity/",
+   "text": "View All AI Safety and Security"
+  },
+  {
+   "company": "NVIDIA",
+   "url": "https://blogs.nvidia.com/blog/cvpr-research-grasping-driving-agent-training/",
+   "text": "NVIDIA Research Unlocks Advanced Grasping, Smarter Autonomous Driving and Agent Training at Scale"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/Kreflux/kreflux-reward-9b",
+   "text": "Kreflux-Reward-9B: A Fast Single-Pass Scalar Reward Model on Qwen3.5-9B Kreflux • about 23 hours ago • 33"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/litert-community/qwen4-16gb-24gb-litertlm",
+   "text": "Qwen4-35B-A3B on 16 GB and 24 GB Laptops: Up to 10K tok/s on RTX, Full Context, One File litert-community • about 8 hours ago • 13"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "text": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs 16 December 15, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "text": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation 11 December 15, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "text": "Building Robust and Domain-Adapted Tabular Foundation Models 18 December 15, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "text": "announcement diffusers.js diffusers Introducing Diffusers.js: local image, video and music generation in your browser 16 December 15, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "text": "audio speech on-device Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB +2 9 December 15, 2026"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "text": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/no-code-ai-agent-builder",
+   "text": "Dec 15, 2026 9 Best No-Code AI Agent Builders and How to Pick One Compare 9 top no-code AI agent builders—including features, pricing, and how each works—plus an 8-question checklist to pick the right"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/air-gapped-ai",
+   "text": "Air-gapped AI: How it works, security benefits, and limitations Dec 16, 2026 8 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/how-eos-built-ai-agent-field-service",
+   "text": "Industries December 15, 2026 How EOS built an AI agent for field service 9 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow",
+   "text": "Platform December 15, 2026 Building self-improving agents with Issue Detection powered by MLflow 5 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/ask-dont-wait-four-ways-organizations-are-putting-databricks-genie-work",
+   "text": "Platform December 15, 2026 Ask don’t wait: four ways organizations are putting Databricks Genie to work 5 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert",
+   "text": "Platform December 14, 2026 Real-time speed, real-world results: What’s new in Lakehouse//RT 10 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
+   "text": "Decisions API v1: Decisions and Extractions, one endpoint Decisions API v1 unifies calibrated judgments and typed extractions behind a single endpoint: one keyed questions map, sixteen question types,"
+  }
+ ],
+ "failed": []
+}

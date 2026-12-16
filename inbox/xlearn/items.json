@@ -1008,6 +1008,30 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-15"
+  },
+  {
+   "id": "2026-12-15-openrouter-decisions-api-v1",
+   "kind": "新機能",
+   "company": "OpenRouter",
+   "date": "2026-12-15",
+   "title_en": "Decisions API v1: Decisions and Extractions, one endpoint",
+   "title_ja": "OpenRouterの Decisions API が正式版(v1)に(判定と抜き出しを1回の呼び出しで)",
+   "translation_ja": "OpenRouter公式ブログ(2026/12/15)より:「Decisions API が v1 になり、Decisions(判定)と Extractions(抜き出し)を1つのエンドポイントにまとめました。POST /api/v1/decisions への1回のリクエストで、文書を判定し(『これは請求書か』『支払条件は何か』)、型付きの値を抜き出す(『請求書番号は』『合計は』)ことが、1回の生成・1つのスキーマ・1つの請求でできます。」",
+   "what_ja": "OpenRouterのAPIで、文書に対する『質問のセット』を1回で投げられるようになりました。これまでは判定用と抜き出し用で別々のエンドポイント(alpha版)でしたが、v1では1つに統合され、質問の種類は16種類(確率つきの判定、選択、スコア、画像の枠、文字・数値・日付などの抜き出し、予測の分布など)です。公式の例では、Liquid D1.2というモデルが請求書1枚に7つの質問(判定3・抜き出し4)に1回で答え、費用は約0.0000133ドル(公式ブログの記載。1,000枚で約1.3セント)でした。モデルによって答えられる質問の種類が違い、Perplexity Decider v1.3 などは無料(テキストのみ)と公式表にあります。旧alpha版の判定リクエストはURLを変えるだけで動き、抜き出しは項目名の書き換えが必要です。",
+   "howto": [
+    "OpenRouterのAPIキーを取得する(公式の記載)",
+    "文書を state、質問を questions に入れて https://openrouter.ai/api/v1/decisions に POST する。混在した質問にはまず liquid/d1.2 を使う(公式の案内)",
+    "使えるモデルは GET https://openrouter.ai/api/v1/models?output_modalities=decisions で調べられる(公式の記載)"
+   ],
+   "howto_note": "開発者向けのAPIで、コードを書く前提です。実際に動かして確かめてはいません(未確認)。料金・無料枠はモデルごとに違うため、各モデルの料金表を見てください。",
+   "sources": [
+    [
+     "OpenRouter公式ブログ(2026/12/15)",
+     "https://openrouter.ai/blog/announcements/decisions-api-v1/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-16"
   }
  ]
 }
