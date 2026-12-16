@@ -1,17 +1,17 @@
 {
- "date": "2026-12-15",
- "at": "2026-12-15 12:28",
+ "date": "2026-12-16",
+ "at": "2026-12-16 10:31",
  "tz": "日本時間",
  "agents": {
   "daily": {
    "state": "ok",
    "label": "動いた",
-   "detail": "LAST_CHECK = 2026-12-15"
+   "detail": "LAST_CHECK = 2026-12-16"
   },
   "merge": {
    "state": "ok",
    "label": "動いた",
-   "detail": "BUILT = 2026-12-15"
+   "detail": "BUILT = 2026-12-16"
   },
   "gemini": {
    "state": "ok",
@@ -24,14 +24,14 @@
    "detail": "引き抜き調査"
   },
   "money": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "お金の流れ調査(inbox/money/2026-12-15.json が無い)(動かなかったか、まだ push されていない)"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "fund": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "LP・VC調査"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "disclosure": {
    "state": "ok",
@@ -44,9 +44,9 @@
    "detail": "YouTube確認"
   },
   "world": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "世界企業調査"
   },
   "deep": {
    "state": "off",
@@ -69,39 +69,39 @@
    "detail": "曜日の予定に入っていない"
   },
   "watch": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "見張り役の記録"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "見張り役の記録(10:31の予定)"
   },
   "quality": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "品質チェック"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "品質チェック(9:05の予定)"
   },
   "hiring": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "採用・求人"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "jp_alliance": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
-  },
-  "jp_hr": {
    "state": "ok",
    "label": "動いた",
-   "detail": "日本の人事"
+   "detail": "日本の提携"
+  },
+  "jp_hr": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "jp_funding": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の資金調達"
   },
   "datacenter": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "データセンター・電力"
   },
   "column": {
    "state": "off",
@@ -114,9 +114,9 @@
    "detail": "inbox/x_accounts.txt を今日 commit した"
   },
   "xlearn": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "inbox/xlearn/items.json を今日 commit した"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "9:19の予定"
   },
   "publish": {
    "state": "na",
@@ -130,8 +130,16 @@
   }
  },
  "retry": {
-  "n_waiting": 0,
+  "n_waiting": 1,
   "n_last_chance": 0,
-  "items": []
+  "items": [
+   {
+    "co": "Ｇ－ナレルグループ",
+    "title": "株式会社AP97による株式会社ナレルグループ（証券コード：9163）の株券等に対",
+    "market": "TDnet(日本)",
+    "tries": 2,
+    "first": "2026-12-16"
+   }
+  ]
  }
 }
