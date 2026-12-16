@@ -11,11 +11,30 @@
    "url": "https://www.release.tdnet.info/inbs/140120261214596409.pdf",
    "time": "16:00",
    "key": "",
-   "tries": 2,
+   "tries": 3,
    "first": "2026-12-16",
    "why": "本文が短すぎる",
    "day": "2026-12-15"
+  },
+  {
+   "market": "HKEX(香港)",
+   "tkey": "HKX2|/listedco/listconews/sehk/2026/1216/2026121600881.pdf",
+   "code": "06661",
+   "co": "HUZHOU GAS",
+   "co_list": "HUZHOU GAS",
+   "title": "2027-2029 Natural Gas Framework Agreement",
+   "cat": "出資",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600881.pdf",
+   "time": "18:30",
+   "key": "",
+   "in_map": false,
+   "hk_cat": "Documents on Display",
+   "multi": false,
+   "day": "2026-12-16",
+   "tries": 0,
+   "first": "2026-12-17",
+   "why": "PDFが開けない"
   }
  ],
- "updated": "2026-12-16T08:15:10+09:00"
+ "updated": "2026-12-17T07:30:05+09:00"
 }

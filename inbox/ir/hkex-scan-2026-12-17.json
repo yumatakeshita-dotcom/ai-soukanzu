@@ -1,0 +1,47 @@
+{
+ "items": [
+  {
+   "d": "2026-12-16",
+   "time": "19:11",
+   "market": "HKEX(香港)",
+   "code": "03986",
+   "co": "GIGADEVICE",
+   "title": "INDICATIVE ANNOUNCEMENT ON CHANGES IN THE EQUITY INTERESTS OF SHAREHOLDERS HOLDING 5% OR MORE SHARES REACHING 1% THRESHOLD",
+   "hk_cat": "Announcements and Notices - [Change in Shareholding / Other - Miscellaneous]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121601017.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 3
+   },
+   "snippet": "are advised to pay close attention to investment risks. By order of the Board GigaDevice Semiconductor Inc. Mr. Zhu Yiming Chairman of the Board and Executive Director Beijing, the PRC, December 16, 2026 As at the date of this announcement, the Board comprises: (i) Mr. Zhu Yiming, Mr. He Wei and Mr. Hu Hong as executive directors; (ii) Ms. Wen Tian as a non-",
+   "import": "手動(表題から相手が決められない)"
+  }
+ ],
+ "skipped": [
+  {
+   "co": "XIN YUAN ENT",
+   "title": "CLARIFICATION ANNOUNCEMENT IN RESPECT OF THE JOINT ANNOUNCEMENT OF (1) ACQUISITION OF APPROXIMATELY 21.94% OF THE TOTAL ISSUED SHARES BY THE OFFEROR AND (2) MANDATORY UNCONDITIONAL CASH OFFER BY ICBC INTERNATIONAL CAPITAL LIMITED FOR AND ON BEHALF OF THE OFFEROR",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121601417.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "DYNASTY DIGITAL",
+   "title": "SUPPLEMENTAL ANNOUNCEMENT PURSUANT TO RULE 13.51B(2) OF THE LISTING RULES INVESTIGATION INVOLVING A DIRECTOR",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121601085.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "GCL TECH",
+   "title": "SUPPLEMENTAL ANNOUNCEMENT PURSUANT TO RULE 13.51B(2) OF THE LISTING RULES INVESTIGATION INVOLVING A DIRECTOR",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1216/2026121600883.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  }
+ ],
+ "date": "2026-12-17",
+ "kind": "ir-scan-hkex",
+ "list_rows": 730,
+ "shortlist": 5,
+ "not_opened_over_limit": 0,
+ "retry_queued": 1
+}
