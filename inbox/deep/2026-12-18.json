@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-18",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Runlayer",
+   "company_ja": "ランレイヤー",
+   "founded": "2025年(ステルス脱出は2025-11)",
+   "hq": "ニューヨーク",
+   "what": "AIエージェントが使うツール(MCP)の安全管理",
+   "people": [
+    {
+     "name": "Andrew (Andy) Berman",
+     "role": "CEO・共同創業者",
+     "prev": "Nanit・Vowel(2024年にZapierが買収)の共同創業者、元Zapier AI部門ディレクター",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      ],
+      [
+       "Runlayer公式(2026-12)",
+       "https://www.runlayer.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Tal Peretz",
+     "role": "共同創業者",
+     "prev": "元Zapier(Zapier MCPを作った)、イスラエル空軍で機械学習を率いた",
+     "src": [
+      [
+       "Runlayer公式(2026-12)",
+       "https://www.runlayer.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Vitor Balocco",
+     "role": "共同創業者",
+     "prev": "元Zapier スタッフAIエンジニア",
+     "src": [
+      [
+       "Runlayer公式(2026-12)",
+       "https://www.runlayer.com/about"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Iconiq",
+     "round": "シリーズB(主導)",
+     "amount": "9,000万ドル、評価額8.5億ドル(会社がTechCrunchに語った数字)",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      ]
+     ]
+    },
+    {
+     "name": "Satya Nadella・Mustafa Suleyman・Jeff Weiner",
+     "round": "シリーズB(個人出資)",
+     "amount": "非公表",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      ]
+     ]
+    },
+    {
+     "name": "Khosla Ventures",
+     "round": "シードなど(2025-11のステルス脱出時から)",
+     "amount": "累計1.32億ドル(会社発表ベース、全体)",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "AppLovin・Baseten・Decagon・Gusto・Klaviyo・Lemonade・PagerDuty・Hertz",
+     "what": "顧客(TechCrunchが名を挙げたもの)",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+      ]
+     ]
+    }
+   ],
+   "note": "元Zapier3人が創業。1年で3回調達、累計1.32億ドル(会社発表)。創業年は公式に明記なし。",
+   "src": [
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Rogo",
+   "company_ja": "ロゴ",
+   "founded": "未確認",
+   "hq": "ニューヨーク",
+   "what": "金融機関向けのAIエージェント(調査・分析・資料づくり)",
+   "people": [
+    {
+     "name": "Gabe Stengel",
+     "role": "共同創業者・CEO",
+     "prev": "未確認",
+     "src": [
+      [
+       "PR Newswire(2026-12-10)",
+       "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Bessemer Venture Partners・General Catalyst",
+     "round": "シリーズE(共同主導)",
+     "amount": "4億ドル、評価額37.5億ドル(会社発表)",
+     "src": [
+      [
+       "PR Newswire(2026-12-10)",
+       "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+      ],
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+      ]
+     ]
+    },
+    {
+     "name": "Sapphire Ventures・Pershing Square・Hedosophia・Geodesic Capital",
+     "round": "シリーズE(参加)",
+     "amount": "非公表",
+     "src": [
+      [
+       "PR Newswire(2026-12-10)",
+       "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+      ]
+     ]
+    },
+    {
+     "name": "Sequoia・Khosla・Thrive・Kleiner Perkins・J.P. Morgan Growth Equity ほか",
+     "round": "既存出資者",
+     "amount": "非公表(2026年4月の1.6億ドルは評価額20億ドルと報道)",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "Rothschild & Co・Jefferies・Lazard・Moelis・Nomura",
+     "what": "顧客(500社超のうち報じられたもの。大手投資銀行8社中7社が顧客と自社発表)",
+     "src": [
+      [
+       "TechCrunch(2026-12-10)",
+       "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+      ],
+      [
+       "PR Newswire(2026-12-10)",
+       "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+      ]
+     ]
+    }
+   ],
+   "note": "年間売上(ARR)1億ドル超は自社発表。1月から約6倍。創業年・創業者の経歴は未確認。",
+   "src": [
+    [
+     "PR Newswire(2026-12-10)",
+     "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+    ],
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Zenity",
+   "company_ja": "ゼニティ",
+   "founded": "未確認(2021-11にステルス脱出)",
+   "hq": "イスラエル・米国",
+   "what": "AIエージェントの管理・防御(F5が買収を発表)",
+   "people": [
+    {
+     "name": "Ben Kliger",
+     "role": "共同創業者・CEO",
+     "prev": "未確認",
+     "src": [
+      [
+       "Zenity公式(2026-12)",
+       "https://zenity.io/company"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Bargury",
+     "role": "共同創業者・CTO",
+     "prev": "未確認",
+     "src": [
+      [
+       "Zenity公式(2026-12)",
+       "https://zenity.io/company"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Norwest",
+     "round": "シリーズC(主導)",
+     "amount": "1.25億ドル(2026-08、累計約1.85億ドルと報道)",
+     "src": [
+      [
+       "Business Wire(2026-08-03)",
+       "https://www.businesswire.com/news/home/20260803963850/en/Zenity-Raises-$125-Million-to-Secure-the-Era-of-1-Billion-AI-Agents"
+      ]
+     ]
+    },
+    {
+     "name": "Qumra Capital・SoftBank Vision Fund 2・Hitachi Ventures・LG Technology Ventures",
+     "round": "シリーズC(新規)",
+     "amount": "非公表",
+     "src": [
+      [
+       "Business Wire(2026-08-03)",
+       "https://www.businesswire.com/news/home/20260803963850/en/Zenity-Raises-$125-Million-to-Secure-the-Era-of-1-Billion-AI-Agents"
+      ]
+     ]
+    },
+    {
+     "name": "DTCP・Vertex Ventures・Third Point Ventures・Intel Capital",
+     "round": "既存",
+     "amount": "非公表",
+     "src": [
+      [
+       "Business Wire(2026-08-03)",
+       "https://www.businesswire.com/news/home/20260803963850/en/Zenity-Raises-$125-Million-to-Secure-the-Era-of-1-Billion-AI-Agents"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "F5",
+     "what": "買収(約7億ドル現金、完了は2027年度の見込み)",
+     "src": [
+      [
+       "F5公式ブログ(2026-12-03)",
+       "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent"
+      ]
+     ]
+    }
+   ],
+   "note": "2026年8月に1.25億ドル調達の4か月後、F5が約7億ドルで買収を発表。投資家名は検索結果の要約で確認、Business Wire本文は未確認。",
+   "src": [
+    [
+     "F5公式ブログ(2026-12-03)",
+     "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent"
+    ],
+    [
+     "Business Wire(2026-08-03)",
+     "https://www.businesswire.com/news/home/20260803963850/en/Zenity-Raises-$125-Million-to-Secure-the-Era-of-1-Billion-AI-Agents"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "選んだ会社: Runlayer, Rogo, Zenity(直近のmoney調査にあり相関図に未掲載)。requests.txtなし。Xの対象アカウント(deep)200件。記事からたどって確かめた投稿は0件(PR Newswire・F5の記事にX投稿なし。TechCrunchはcurlで403のためWebFetchで本文確認)。Zenity・Rogoの創業者の経歴、Rogoの創業年は未確認。Zenityの投資家はBusiness Wire本文を開けず検索要約のみ(本文未確認)。"
+}
