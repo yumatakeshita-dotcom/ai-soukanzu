@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-18",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "KfW Capital・EIFO(デンマーク)・REWEグループ(継続)、欧州投資基金・Provinzial・BarmeniaGothaer・年金基金Abendrot(新規)",
+   "fund": "Planet A 第2号ファンド",
+   "gp": "Planet A(ドイツ・ベルリン)",
+   "size": "2億ユーロ(クローズ。報道ベース)",
+   "startup": "Aris Machina・GAMA・Stær など",
+   "date": "2026-12-16",
+   "note": "気候専用をやめ欧州のディープテックとAIへ広げた2号ファンドが2億ユーロで締め切り",
+   "src": [
+    [
+     "vegconomist(2026-12-16、本文を開いて確認)",
+     "https://vegconomist.com/investments-finance/rewe-backed-planet-a-closes-200m-second-fund-drops-climate-only-mandate/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "lp": "SIDBI・DSPファミリーオフィス・Shahiグループ",
+   "fund": "Artha India Ventures 第2号ファンド(AVF II)",
+   "gp": "Artha India Ventures(インド)",
+   "size": "₹619 Cr(約6.2億ルピーではなく619クロール=61.9億ルピー。目標₹500 Cr+上積み枠₹100 Cr。報道ベース)",
+   "startup": "",
+   "date": "2026-12-17",
+   "note": "ディープテック・宇宙・半導体・AI応用に資金の6割を向ける2号ファンドが目標超えで締め切り",
+   "src": [
+    [
+     "Inc42(2026-12-17、本文を開いて確認)",
+     "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%E2%82%B9619-cr/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "重複を避け、12/11・12/15の回(SAV、Mela、Atinum、Merantix)は除外。T. RowePriceの約8.8億ドルのファンドはページが開けず、Cogenuity・Bullhound・Unboundは本文未確認のため入れない。Xの対象アカウント(vc対象は約20件)を確認、記事2本からたどったXの投稿は6件でうち対象アカウントの投稿は0件(引用に使えるものなし)。さかのぼりは火曜の回だけが進めるため、この回は行わない。"
+}
