@@ -20,13 +20,37 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/16 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/17 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="Cohere">
+<div class="meta"><span class="co">Cohere</span><span class="kind">新機能</span><span>2026-12-17</span><span class="cf cf-公式">公式</span></div>
+<h2>Cohereが企業向けのAIコーディング基盤「North Code」を発表</h2><p class="en">Introducing North Code: The sovereign AI coding platform, built for enterprise control</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Cohere公式ブログ(2026/12/17)より:「North Codeでは、エージェントがコードを作り、レビューし、脆弱性を見つけ、会社が選んだモデルの上で動きます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Cohereの企業向けAI基盤Northに加わるコーディング用の製品です。公式の要約文では、エージェントがコードの作成・レビュー・脆弱性の発見を行い、使うモデルは企業が選べるとあります。記事本文(対応環境・価格・提供開始時期)はクラウドから読み込めず、確認できていません(未確認)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>公式ブログ末尾の案内では、詳細はデモの依頼かCohereの担当者への連絡(公式の記載)</li></ol><p class="note">企業向け製品で、個人がすぐ試せるかは未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://cohere.com/blog/introducing-north-code" rel="noopener" target="_blank">Cohere公式ブログ(2026/12/17)</a></div>
+</article>
+<article class="card" data-co="Anthropic">
+<div class="meta"><span class="co">Anthropic</span><span class="kind">新機能</span><span>2026-12-16</span><span class="cf cf-公式">公式</span></div>
+<h2>AnthropicとArmが、AIエージェントが実機を安全に操作する規格「MHS」を広げる</h2><p class="en">Advancing the Model Hardware Standard with Arm</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Anthropic公式(2026/12/16)より:「この1年、AnthropicとHHMIジャネリア研究所は、計算基盤の会社Armと協力し、モデル・ハードウェア・スタンダード(MHS)をセンサーからロボットまで幅広い機器に広げてきました。MHSは、AIエージェントが物理的な機器を安全に操作できるようにする仕様です。」「MHSは現在リサーチプレビューで、1つの窓口から種類の違う機器を、機器ごとの安全上限つきで動かせます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>AIエージェントが工場のロボットやセンサーなどの実機を、機器ごとに決めた安全の上限を守りながら操作するための共通規格MHSの進展です。公式によると、Armが1台から大量の機器(フリート)への拡張とネットワーク機能を担い、メモリや電力の小さい機器(例:温度センサーのチップ)でも動くようにしました。連携例として、Infineonがチップを対応させ、NXPは対応を検討中、Universal Robotsはロボットのプログラミングにエージェントを使い、AWSはStrands AgentsにMHS対応を追加中、Oracleは検討中と書かれています。現在はリサーチプレビューで、Arm・HHMIジャネリアと共に今後オープンソース化する準備をしており、詳細は「近く共有する」とのことです(公式の記載)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>現時点で一般向けの使い方は公式ページに書かれていません</li><li>事例は公式ページのケーススタディ(創薬・神経科学・量子計算)と、Armの発表ページから読めます(公式の案内)</li></ol><p class="note">規格は研究プレビュー段階で、公開された試し方は確認できませんでした(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://www.anthropic.com/news/model-hardware-standard-arm" rel="noopener" target="_blank">Anthropic公式ニュース(2026/12/16)</a></div>
+</article>
+<article class="card" data-co="Cohere">
+<div class="meta"><span class="co">Cohere</span><span class="kind">新モデル</span><span>2026-12-16</span><span class="cf cf-公式">公式</span></div>
+<h2>Cohereの文書読み取りモデル「Parse 5.1」(80言語対応、処理量が約4倍に)</h2><p class="en">Parse 5.1 — faster, smarter enterprise parsing in 80 languages</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Cohere公式ブログ(2026/12/16)より:「Parse 5.1 — 80言語に対応した、より速く賢い企業向け文書解析。当社の文書解析モデルは、最先端レベルのコスト性能と、ほぼ4倍のスループットを実現しました。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Cohereの文書解析(PDFなどの文書を読み取って構造化する)モデルの新版です。公式の要約文では、80言語に対応し、処理量(スループット)がほぼ4倍になったとあります。記事の本文(ベンチマークの数字・価格・提供方法)はクラウドから読み込めず、確認できていません(未確認)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>使い方は記事本文を確認できていません(未確認)。公式ブログ(出典)を見てください</li></ol><p class="note">試し方は記事本文を確認できていないため記載しません(未確認)。公式ブログ(出典)を見てください。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://cohere.com/blog/parse-5-1" rel="noopener" target="_blank">Cohere公式ブログ(2026/12/16)</a></div>
+</article>
 <article class="card" data-co="OpenRouter">
 <div class="meta"><span class="co">OpenRouter</span><span class="kind">新機能</span><span>2026-12-15</span><span class="cf cf-公式">公式</span></div>
 <h2>OpenRouterの Decisions API が正式版(v1)に(判定と抜き出しを1回の呼び出しで)</h2><p class="en">Decisions API v1: Decisions and Extractions, one endpoint</p>

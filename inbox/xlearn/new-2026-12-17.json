@@ -1,0 +1,90 @@
+{
+ "new": [
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "text": "Advancing the Model Hardware Standard with Arm"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ProsusAI/commerce-model-distillation",
+   "text": "Smaller, faster, specialised: distilling a 9B commerce model for push and home-page recommendations ProsusAI • about 15 hours ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "text": "Hugging Face Memo Series 14 December 16, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "text": "announcement tokenizers tokenization tokenizers v1.0.0: Faster. Correct. Everywhere. 43 December 16, 2026"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "text": "How to use evals to make GitHub Copilot more effective"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+   "text": "Research Dec 16, 2026 Hydra: Scaling multi-agent reinforcement learning for research Training multi-agent systems for open-ended research on the live web"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+   "text": "Dec 16, 2026 Perplexity Guardian 1 Decider for cybersecurity How we train, evaluate, and use a specialized decision model for security detection and agent monitoring. Dec 16, 2026"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/context-poisoning",
+   "text": "Dec 16, 2026 Context poisoning: why AI chats go wrong and how to recover How wrong information takes hold in an AI conversation, how to spot it, and how to restart without losing progress. Dec 16, 202"
+  },
+  {
+   "company": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility",
+   "text": "Dec 16, 2026 Perplexity integrates with CrowdStrike Falcon for added sandbox visibility Run a CrowdStrike Falcon sensor inside Perplexity Computer sandboxes and review each agent session in the Falcon"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+   "text": "PhotoPeel: Decomposing Photos into Multiple Layers"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/introducing-north-code",
+   "text": "Introducing North Code: The sovereign AI coding platform, built for enterprise control With North Code, agents build and review code, catch vulnerabilities, and run on the models your company chooses."
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/ai-workflow-exceptions",
+   "text": "Improving AI productivity: How exceptions reveal opportunities to save more time Dec 16, 2026 4 min read"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/parse-5-1",
+   "text": "Parse 5.1 — faster, smarter enterprise parsing in 80 languages. Dec 16, 2026 4 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "text": "const t=\"undefined\"!=typeof HTMLImageElement&&\"loading\"in HTMLImageElement.prototype;if(t){const t=document.querySelectorAll(\"img[data-main-image]\");for(let e of t){e.dataset.src&&(e.setAttribute(\"src"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake",
+   "text": "Engineering December 16, 2026 Just-in-time audiences with Iterable and CustomerLake: Reach customers while their intent is fresh 10 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology",
+   "text": "Platform December 16, 2026 Introducing Ontology Manager: The control plane for your enterprise ontology 9 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine",
+   "text": "Engineering December 15, 2026 Building Databricks’ cross-cloud billing and rating engine 11 min read"
+  }
+ ],
+ "failed": []
+}

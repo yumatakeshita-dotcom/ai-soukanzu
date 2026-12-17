@@ -1032,6 +1032,73 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-16"
+  },
+  {
+   "id": "2026-12-16-anthropic-mhs-arm",
+   "kind": "新機能",
+   "company": "Anthropic",
+   "date": "2026-12-16",
+   "title_en": "Advancing the Model Hardware Standard with Arm",
+   "title_ja": "AnthropicとArmが、AIエージェントが実機を安全に操作する規格「MHS」を広げる",
+   "translation_ja": "Anthropic公式(2026/12/16)より:「この1年、AnthropicとHHMIジャネリア研究所は、計算基盤の会社Armと協力し、モデル・ハードウェア・スタンダード(MHS)をセンサーからロボットまで幅広い機器に広げてきました。MHSは、AIエージェントが物理的な機器を安全に操作できるようにする仕様です。」「MHSは現在リサーチプレビューで、1つの窓口から種類の違う機器を、機器ごとの安全上限つきで動かせます。」",
+   "what_ja": "AIエージェントが工場のロボットやセンサーなどの実機を、機器ごとに決めた安全の上限を守りながら操作するための共通規格MHSの進展です。公式によると、Armが1台から大量の機器(フリート)への拡張とネットワーク機能を担い、メモリや電力の小さい機器(例:温度センサーのチップ)でも動くようにしました。連携例として、Infineonがチップを対応させ、NXPは対応を検討中、Universal Robotsはロボットのプログラミングにエージェントを使い、AWSはStrands AgentsにMHS対応を追加中、Oracleは検討中と書かれています。現在はリサーチプレビューで、Arm・HHMIジャネリアと共に今後オープンソース化する準備をしており、詳細は「近く共有する」とのことです(公式の記載)。",
+   "howto": [
+    "現時点で一般向けの使い方は公式ページに書かれていません",
+    "事例は公式ページのケーススタディ(創薬・神経科学・量子計算)と、Armの発表ページから読めます(公式の案内)"
+   ],
+   "howto_note": "規格は研究プレビュー段階で、公開された試し方は確認できませんでした(未確認)。",
+   "sources": [
+    [
+     "Anthropic公式ニュース(2026/12/16)",
+     "https://www.anthropic.com/news/model-hardware-standard-arm"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "2026-12-16-cohere-parse-5-1",
+   "kind": "新モデル",
+   "company": "Cohere",
+   "date": "2026-12-16",
+   "title_en": "Parse 5.1 — faster, smarter enterprise parsing in 80 languages",
+   "title_ja": "Cohereの文書読み取りモデル「Parse 5.1」(80言語対応、処理量が約4倍に)",
+   "translation_ja": "Cohere公式ブログ(2026/12/16)より:「Parse 5.1 — 80言語に対応した、より速く賢い企業向け文書解析。当社の文書解析モデルは、最先端レベルのコスト性能と、ほぼ4倍のスループットを実現しました。」",
+   "what_ja": "Cohereの文書解析(PDFなどの文書を読み取って構造化する)モデルの新版です。公式の要約文では、80言語に対応し、処理量(スループット)がほぼ4倍になったとあります。記事の本文(ベンチマークの数字・価格・提供方法)はクラウドから読み込めず、確認できていません(未確認)。",
+   "howto": [
+    "使い方は記事本文を確認できていません(未確認)。公式ブログ(出典)を見てください"
+   ],
+   "howto_note": "試し方は記事本文を確認できていないため記載しません(未確認)。公式ブログ(出典)を見てください。",
+   "sources": [
+    [
+     "Cohere公式ブログ(2026/12/16)",
+     "https://cohere.com/blog/parse-5-1"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-17"
+  },
+  {
+   "id": "2026-12-17-cohere-north-code",
+   "kind": "新機能",
+   "company": "Cohere",
+   "date": "2026-12-17",
+   "title_en": "Introducing North Code: The sovereign AI coding platform, built for enterprise control",
+   "title_ja": "Cohereが企業向けのAIコーディング基盤「North Code」を発表",
+   "translation_ja": "Cohere公式ブログ(2026/12/17)より:「North Codeでは、エージェントがコードを作り、レビューし、脆弱性を見つけ、会社が選んだモデルの上で動きます。」",
+   "what_ja": "Cohereの企業向けAI基盤Northに加わるコーディング用の製品です。公式の要約文では、エージェントがコードの作成・レビュー・脆弱性の発見を行い、使うモデルは企業が選べるとあります。記事本文(対応環境・価格・提供開始時期)はクラウドから読み込めず、確認できていません(未確認)。",
+   "howto": [
+    "公式ブログ末尾の案内では、詳細はデモの依頼かCohereの担当者への連絡(公式の記載)"
+   ],
+   "howto_note": "企業向け製品で、個人がすぐ試せるかは未確認です。",
+   "sources": [
+    [
+     "Cohere公式ブログ(2026/12/17)",
+     "https://cohere.com/blog/introducing-north-code"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-17"
   }
  ]
 }
