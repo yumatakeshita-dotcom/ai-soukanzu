@@ -35961,8 +35961,12 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-17';
+const LAST_CHECK='2026-12-18';
 const UPDATES=[
+ {d:'2026-12-16',co:['anthropic','nvidia'],cf:'報道',t:'Anthropicが、Nvidia製チップ購入のため約170億ドルの借入をGoldman・Apollo・Blackstoneと協議と報道。初期段階で金額・条件は変わりうる',src:['Bloomberg(2026-12-16)','https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic']},
+ {d:'2026-12-16',co:['anthropic'],cf:'報道',t:'TeraWulf子会社が、Anthropic向けケンタッキー州データセンター用に52.5億ドルの社債を発行条件決定。利払いの一部(1.6875pt)はAnthropicが負担と報道',src:['FlopSource(2026-12-17)','https://flopsource.com/guides/news-2026-12-17']},
+ {d:'2026-12-16',co:['meta'],cf:'報道',t:'ルイジアナ州の規制当局が、Metaのリッチランド郡データセンター向けに約5,300MWの新規発電設備を承認(Entergy発表)',src:['FlopSource(2026-12-17)','https://flopsource.com/guides/news-2026-12-17']},
+ {d:'2026-12-16',co:['samsung'],cf:'報道',t:'Samsungが、米テキサス州の半導体投資が最大1,330億ドルになりうると発表。テイラーに工場3棟を追加する計画と報道',src:['BunCosmos(2026-12-17)','https://buncosmos.ai/news/global-ai-intelligence-briefing-17-december-2026']},
  {d:'2026-12-11',co:['softbank','nvidia'],cf:'報道',t:'ソフトバンクが、データセンター企業SkyVaultを買収後すぐ売却したとWSJが報道。元Megaspeed幹部との関係の懸念が理由で、関係者の話(未確認)',src:['Reuters(2026-12-11、WSJ報道の転電)','https://www.reuters.com/business/media-telecom/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-2026-12-12/']},
  {d:'2026-12-02',co:['meta','gdm'],cf:'報道',t:'Metaが、Google・Blackstone系のCrux AIからGoogle製チップ(TPU)を借りる契約で交渉中と報道。数百億ドル規模とされ、未契約・金額は報道ベース',src:['Bloomberg(2026-12-02)','https://bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture']},
  {d:'2026-12-01',co:['nvidia','xai'],cf:'公式',t:'NVIDIAがSpaceXと共同設計した宇宙向けAI基盤「Kyber Galaxy」(Rubin GPU 72基)を発表。SpaceXの衛星に載せ2027年に打ち上げ予定。金額は非公表',src:['NVIDIA公式発表(GTC Washington、2026-12-01)','https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex']},
