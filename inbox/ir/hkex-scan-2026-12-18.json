@@ -1,0 +1,105 @@
+{
+ "items": [
+  {
+   "d": "2026-12-18",
+   "time": "06:14",
+   "market": "HKEX(香港)",
+   "code": "03917",
+   "co": "KUNLUN MATERIAL",
+   "title": "GLOBAL OFFERING",
+   "hk_cat": "Listing Documents - [Offer for Subscription]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1218/2026121800021.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 13
+   },
+   "snippet": "in this prospectus. Prior to making an investment decision, prospective investors should carefully consider all of the information set out in this prospectus, in particular, the risk factors set out in the section headed “Risk Factors”. Pursuant to the termination provisions contained in the Hong Kong Underwriting Agreement in respect of the Hong Kong Offer ",
+   "import": "手動(表題から相手が決められない)"
+  },
+  {
+   "d": "2026-12-17",
+   "time": "22:53",
+   "market": "HKEX(香港)",
+   "code": "01783",
+   "co": "ENVISION GREEN",
+   "title": "VOLUNTARY ANNOUNCEMENT FRAMEWORK AGREEMENT WITH HARDWARE SUPPLIER",
+   "hk_cat": "Announcements and Notices - [Other - Business Update]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701605.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 7
+   },
+   "snippet": "pany (the “Shareholders”) and potential investors. The board (the “Board”) of directors (the “Directors”) of the Company is pleased to announce that the Company entered into a procurement framework agreement (the “Procurement Framework Agreement”) with a major high performance intelligent computing hardware provider (“Intelligent Computing Hardware Provider”",
+   "import": "手動(相手の名前(HARDWARE SUPPLIER)が本文に2回以上出てこない)"
+  },
+  {
+   "d": "2026-12-17",
+   "time": "19:26",
+   "market": "HKEX(香港)",
+   "code": "00147",
+   "co": "IB SETTLEMENT",
+   "title": "SUPPLEMENTAL ANNOUNCEMENT IN RELATION TO ACQUISITION OF THE TARGET COMPANY",
+   "hk_cat": "Announcements and Notices - [Discloseable Transaction]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701217.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 18,
+    "word": 221
+   },
+   "snippet": "aluate prevailing market trends, assess investment and operational risks, and monitor capital deployment. All strategic decisions, investments or capital expenditure relating to the business operations of the Target Group will be reviewed and assessed by the Committee, taking into consideration, as a whole, factors such as the prevailing financial performanc",
+   "import": "手動(表題の相手が「Target Company」とだけあり、本文からも決められない(呼び名「TARGET COMPANY」が本文に3回以上出てこない))"
+  }
+ ],
+ "skipped": [
+  {
+   "co": "LUXSHARE ICT",
+   "title": "CONNECTED TRANSACTION IN RELATION TO THE ACQUISITION OF EQUITY INTEREST IN A NON-WHOLLY OWNED SUBSIDIARY",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701601.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "LOPAL TECH",
+   "title": "DISCLOSEABLE TRANSACTION SUBSCRIPTION OF WEALTH MANAGEMENT PRODUCTS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701599.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "TIANQI LITHIUM",
+   "title": "INSIDE INFORMATION - ANNOUNCEMENT ON THE PROGRESS OF CAPITAL INCREASE AND SHARE EXPANSION OF THE COMPANY'S FORMER WHOLLY-OWNED SUBSIDIARY AND THE INTRODUCTION OF STRATEGIC INVESTORS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701595.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "EASTROC",
+   "title": "DISCLOSEABLE TRANSACTION SUBSCRIPTIONS OF WEALTH MANAGEMENT PRODUCTS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701451.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "WEIGAO GROUP",
+   "title": "FURTHER ANNOUNCEMENT CONNECTED TRANSACTION ACQUISITION OF SHANGHAI REBONE BY WEIGAO ORTHOPAEDIC",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121701323.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "CR BEVERAGE",
+   "title": "RESIGNATION OF NON-EXECUTIVE DIRECTOR AND MEMBER OF THE STRATEGY AND INVESTMENT COMMITTEE",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700816.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "TRULY INT'L",
+   "title": "UPDATE ON POSSIBLE MAJOR TRANSACTION ACQUISITION OF EQUITY INTERESTS IN TRULY RS THROUGH PUBLIC TENDERS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1217/2026121700680.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  }
+ ],
+ "date": "2026-12-18",
+ "kind": "ir-scan-hkex",
+ "list_rows": 812,
+ "shortlist": 10,
+ "not_opened_over_limit": 0,
+ "retry_queued": 0
+}
