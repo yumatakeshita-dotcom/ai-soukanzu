@@ -461,3 +461,10 @@
 @pinecone | money,deep | ベクトル検索Pinecone公式
 @qdrant_engine | money,deep | ベクトル検索Qdrant公式
 @SkildAI | money,moves | ロボット基盤AIのSkild AI公式
+
+# --- 自動で追加 (2026-12-19) --- x_check.py はXの仕様変更で中身を返さず、WebSearchで公式・本人の確認
+@DecagonAI | money,deep | 顧客対応AIのDecagon公式
+@perplexitydevs | money,deep | Perplexity開発者向け公式
+@eric_seufert | deep,money | 広告・AI分析家。Mobile Dev Memo
+@wandb | money,deep | AI開発基盤Weights & Biases公式
+@forstartups | vc,money | フォースタートアップス公式。STARTUP DB
