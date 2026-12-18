@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/17 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/18 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -34,6 +34,30 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>Cohereの企業向けAI基盤Northに加わるコーディング用の製品です。公式の要約文では、エージェントがコードの作成・レビュー・脆弱性の発見を行い、使うモデルは企業が選べるとあります。記事本文(対応環境・価格・提供開始時期)はクラウドから読み込めず、確認できていません(未確認)。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>公式ブログ末尾の案内では、詳細はデモの依頼かCohereの担当者への連絡(公式の記載)</li></ol><p class="note">企業向け製品で、個人がすぐ試せるかは未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://cohere.com/blog/introducing-north-code" rel="noopener" target="_blank">Cohere公式ブログ(2026/12/17)</a></div>
+</article>
+<article class="card" data-co="Mistral">
+<div class="meta"><span class="co">Mistral</span><span class="kind">新モデル</span><span>2026-12-17</span><span class="cf cf-公式">公式</span></div>
+<h2>Mistralが小型の公開モデル「Mistral 5 Nano」と「Flash」のプレビューを発表</h2><p class="en">Mistral 5. Nano and Flash</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Mistral公式ブログ(2026/12/17)より:「Mistral 5 NanoとMistral 5 Flashのプレビューを発表します。NVIDIAとNemotron Coalitionとの提携で開発しました。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Nanoは950億パラメータ(動かす部分は70億)で、NVIDIA Hopper GPU1枚で動かせるとあります。Flashは4220億(同240億)で、公式はDeepSeek・GLM・Qwenの最新モデルに並ぶ性能と説明しています。FlashはAA Intelligence Indexで40.4点(公式発表の数字。Artificial Analysisの指標を会社自身が引用したもの)。どちらもプレビューで、重みはHugging Faceで公開、ライセンスはMistral Ecosystem Open-Weight 5(修正MIT)。価格は100万トークンあたり、Flashが入力$0.21・出力$0.60、Nanoが入力$0.105・出力$0.30(公式)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Faceから重みをダウンロードする(公式の案内)</li><li>OpenRouterまたはMistralのプラットフォームのAPIで使う(公式の案内)</li><li>Mistral Vibeでは有料ユーザーが使える(公式の案内)</li></ol><p class="note">ライセンスの利用条件の細部は本文末尾が長く、ここでは確認していません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://mistral.ai/news/mistral-5/" rel="noopener" target="_blank">Mistral公式ブログ(2026/12/17)</a></div>
+</article>
+<article class="card" data-co="Anthropic">
+<div class="meta"><span class="co">Anthropic</span><span class="kind">新機能</span><span>2026-12-17</span><span class="cf cf-公式">公式</span></div>
+<h2>Anthropicが、Claudeが見つけた生物学の「推測」を集めた公開カタログと最大1億ドルの助成を発表</h2><p class="en">Introducing Claude Conjectures</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Anthropic公式(2026/12/17)より:「数か月のあいだ、科学者がClaudeと協力して公開データから注目すべきパターンを探し、生物学で数万件の発見候補が生まれました。有望なものを公開カタログで共有し、最大1億ドルの助成を用意します。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>公開ゲノム・タンパク質データをClaudeのエージェントが探して出した候補のうち、厳選した数百件をカタログにしたものです。「推測」は強い証拠はあるが実験では未確認のものを指します。研究者は各項目の証拠を見て、助成に申し込めます。Anthropic自身の実験では4件に予備的な裏づけがあったと公式は書いています。あわせてタンパク質の形を高速・高精度で比べる公開ツール「VIA-align」と、データベース mgdb の公開版(Claude用コネクタ)も出ています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>カタログで各推測の証拠を読み、各項目にある申込フォームから助成に応募する(公式の案内)</li><li>mgdb の公開版はClaudeのコネクタとして使える(公式の案内)</li></ol><p class="note">応募の資格や締切は本文の「How to apply」にあり、ここでは確認していません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://www.anthropic.com/conjectures" rel="noopener" target="_blank">Anthropic公式(2026/12/17)</a></div>
+</article>
+<article class="card" data-co="Stability AI">
+<div class="meta"><span class="co">Stability AI</span><span class="kind">新機能</span><span>2026-12-17</span><span class="cf cf-公式">公式</span></div>
+<h2>Stability AIが、自分の音源でStable Audio 3を調整できる「Signature Models」を発表</h2><p class="en">Make an audio model yours: Introducing Signature Models</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Stability AI公式(2026/12/17)より:「Signature Modelsで、あなたの音楽や効果音を参考にStable Audio 3を自分の音に合わせられます。数分で学習を始められます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>自分が権利を持つ音声ファイルを上げると、その音の特徴に合わせたモデルを学習でき、モデル学習の経験は不要とのことです。複数のSignature Modelsを混ぜて新しい音も作れます(いずれも公式の説明)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>StableAudio.comで学習する(公式の案内)</li><li>Signature ModelsのAPIエンドポイントでアプリに組み込む(公式の案内)</li></ol><p class="note">料金や学習に必要な音源の量は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://stability.ai/news-updates/introducing-stable-audio-signature-models" rel="noopener" target="_blank">Stability AI公式(2026/12/17)</a></div>
 </article>
 <article class="card" data-co="Anthropic">
 <div class="meta"><span class="co">Anthropic</span><span class="kind">新機能</span><span>2026-12-16</span><span class="cf cf-公式">公式</span></div>

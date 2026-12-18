@@ -1099,6 +1099,76 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-17"
+  },
+  {
+   "id": "2026-12-17-mistral-5-nano-flash",
+   "kind": "新モデル",
+   "company": "Mistral",
+   "date": "2026-12-17",
+   "title_en": "Mistral 5. Nano and Flash",
+   "title_ja": "Mistralが小型の公開モデル「Mistral 5 Nano」と「Flash」のプレビューを発表",
+   "translation_ja": "Mistral公式ブログ(2026/12/17)より:「Mistral 5 NanoとMistral 5 Flashのプレビューを発表します。NVIDIAとNemotron Coalitionとの提携で開発しました。」",
+   "what_ja": "Nanoは950億パラメータ(動かす部分は70億)で、NVIDIA Hopper GPU1枚で動かせるとあります。Flashは4220億(同240億)で、公式はDeepSeek・GLM・Qwenの最新モデルに並ぶ性能と説明しています。FlashはAA Intelligence Indexで40.4点(公式発表の数字。Artificial Analysisの指標を会社自身が引用したもの)。どちらもプレビューで、重みはHugging Faceで公開、ライセンスはMistral Ecosystem Open-Weight 5(修正MIT)。価格は100万トークンあたり、Flashが入力$0.21・出力$0.60、Nanoが入力$0.105・出力$0.30(公式)。",
+   "howto": [
+    "Hugging Faceから重みをダウンロードする(公式の案内)",
+    "OpenRouterまたはMistralのプラットフォームのAPIで使う(公式の案内)",
+    "Mistral Vibeでは有料ユーザーが使える(公式の案内)"
+   ],
+   "howto_note": "ライセンスの利用条件の細部は本文末尾が長く、ここでは確認していません(未確認)。",
+   "sources": [
+    [
+     "Mistral公式ブログ(2026/12/17)",
+     "https://mistral.ai/news/mistral-5/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "2026-12-17-anthropic-claude-conjectures",
+   "kind": "新機能",
+   "company": "Anthropic",
+   "date": "2026-12-17",
+   "title_en": "Introducing Claude Conjectures",
+   "title_ja": "Anthropicが、Claudeが見つけた生物学の「推測」を集めた公開カタログと最大1億ドルの助成を発表",
+   "translation_ja": "Anthropic公式(2026/12/17)より:「数か月のあいだ、科学者がClaudeと協力して公開データから注目すべきパターンを探し、生物学で数万件の発見候補が生まれました。有望なものを公開カタログで共有し、最大1億ドルの助成を用意します。」",
+   "what_ja": "公開ゲノム・タンパク質データをClaudeのエージェントが探して出した候補のうち、厳選した数百件をカタログにしたものです。「推測」は強い証拠はあるが実験では未確認のものを指します。研究者は各項目の証拠を見て、助成に申し込めます。Anthropic自身の実験では4件に予備的な裏づけがあったと公式は書いています。あわせてタンパク質の形を高速・高精度で比べる公開ツール「VIA-align」と、データベース mgdb の公開版(Claude用コネクタ)も出ています。",
+   "howto": [
+    "カタログで各推測の証拠を読み、各項目にある申込フォームから助成に応募する(公式の案内)",
+    "mgdb の公開版はClaudeのコネクタとして使える(公式の案内)"
+   ],
+   "howto_note": "応募の資格や締切は本文の「How to apply」にあり、ここでは確認していません(未確認)。",
+   "sources": [
+    [
+     "Anthropic公式(2026/12/17)",
+     "https://www.anthropic.com/conjectures"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "2026-12-17-stability-signature-models",
+   "kind": "新機能",
+   "company": "Stability AI",
+   "date": "2026-12-17",
+   "title_en": "Make an audio model yours: Introducing Signature Models",
+   "title_ja": "Stability AIが、自分の音源でStable Audio 3を調整できる「Signature Models」を発表",
+   "translation_ja": "Stability AI公式(2026/12/17)より:「Signature Modelsで、あなたの音楽や効果音を参考にStable Audio 3を自分の音に合わせられます。数分で学習を始められます。」",
+   "what_ja": "自分が権利を持つ音声ファイルを上げると、その音の特徴に合わせたモデルを学習でき、モデル学習の経験は不要とのことです。複数のSignature Modelsを混ぜて新しい音も作れます(いずれも公式の説明)。",
+   "howto": [
+    "StableAudio.comで学習する(公式の案内)",
+    "Signature ModelsのAPIエンドポイントでアプリに組み込む(公式の案内)"
+   ],
+   "howto_note": "料金や学習に必要な音源の量は未確認です。",
+   "sources": [
+    [
+     "Stability AI公式(2026/12/17)",
+     "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-18"
   }
  ]
 }
