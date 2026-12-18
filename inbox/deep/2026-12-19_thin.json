@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-19",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Devotion AI Labs",
+   "company_ja": "デボーション・エーアイ・ラボ",
+   "founded": "2026ごろ(ステルス解除は2026-12-08。設立年は未確認)",
+   "hq": "英国ロンドン",
+   "what": "大企業の仕事のやり方・暗黙知を学び、既存の大型AIへの指示を精度よく補う「条件づけモデル」を作る研究所。企業の内部に置ける形",
+   "people": "Mark Girolami(共同創業者・ケンブリッジ大教授・元アラン・チューリング研究所の主任科学者)、Frank Faricy(共同創業者・元XGEN AI)、Ian Murrin(元Digiterre CEO)、Tamás Madarász(元Meta)、Kevin Li(元Google DeepMind)",
+   "investors": "未公表",
+   "partners": "欧州の大手上場企業(銀行・防衛・コンサル)と商談中。助言者にFiona Murray(NATO Innovation Fund議長)、Liam Maxwell",
+   "region": "欧州",
+   "note": "創業チーム公表の記事で確認。資金調達額は未公表。",
+   "src": [
+    [
+     "IT Brief UK(2026-12-08)",
+     "https://itbrief.co.uk/story/devotion-ai-labs-unveils-founding-team-as-it-emerges"
+    ],
+    [
+     "Devotion Labs 公式サイト(2026-12-19確認)",
+     "https://devotionlabs.ai/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Calcore",
+   "company_ja": "カルコア",
+   "founded": "2025",
+   "hq": "フランス・パリ",
+   "what": "発電所の近くに、電力優先でAIデータセンターを建てて運営する会社。既存の送電設備のある工業用地を使い、着工から約24か月で稼働を目指す",
+   "people": "Louis Lacaille(共同創業者・CEO)、Jacques Song、Bertrand de Williencourt",
+   "investors": "Serena(主導)、Impala(Jacques Veyratの持株会社)",
+   "partners": "独立系の発電事業者と共同開発",
+   "region": "欧州",
+   "note": "2026-12-15にシード3,100万ユーロ。800MW超の計画。",
+   "src": [
+    [
+     "EU-Startups(2026-12-15)",
+     "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "中国・韓国は新しい会社の候補なし(出典の本文を開けたもののみ採用)。"
+}

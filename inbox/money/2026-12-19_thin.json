@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-19",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Serena(主導)・Impala(Jacques Veyratの持株会社)ほか",
+   "to": "Calcore(パリ)",
+   "kind": "出資",
+   "amount": "3,100万ユーロ(シード。約50億円。報道・会社の発表)",
+   "date": "2026-12-15",
+   "region": "欧州",
+   "note": "電力のある場所に計算(データセンター)を持っていく、電力優先のAIデータセンター会社。2025年創業、創業者Louis Lacaille(CEO)・Jacques Song・Bertrand de Williencourt。最初の案件はノルマンディーの22MW(2027年12月引き渡し予定)。800MW超の計画。記事はNscaleが電力で苦労している例にも触れる。",
+   "src": [
+    [
+     "EU-Startups(2026-12-15)",
+     "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Kunpeng Capital・Hunan Energy Group・Guoxin Capital・Tianqi Capital・既存株主Guozhong Capitalほか",
+   "to": "Daimon Robotics(深圳・Daimeng Robotics)",
+   "kind": "出資",
+   "amount": "数億元(戦略的ラウンド。正確な金額は未公表)",
+   "date": "2026-12-14",
+   "region": "中国",
+   "note": "触覚AIモデルとフィジカルAI用のデータ基盤を作る会社。投資家の名前は記事によって違う(検索要約はAnt・China Mobile等を挙げたが、本文で確認できたのは左の名前のみ)。金額は会社が公表していない。",
+   "src": [
+    [
+     "The AI Insider(2026-12-14)",
+     "https://theaiinsider.tech/2026/12/14/chinas-daimon-robotics-raises-hundreds-of-millions-of-yuan-in-funding-for-physical-ai-development/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "DeepSeek",
+   "to": "上海文于瓦力科技(Shanghai Wenyu Wali Technology。ロボット関連)",
+   "kind": "出資",
+   "amount": "金額は記事に無し(未確認)",
+   "date": "2026-12-08",
+   "region": "中国",
+   "note": "DeepSeekがロボット企業に出資した、3か月で3件目のロボット関連の動きと報じられた。相手は2026年8月設立。出資日・金額は記事になく、記事日付を日付とした。以前のUnitreeへの出資とは別。",
+   "src": [
+    [
+     "AIbase(2026-12-08)",
+     "https://news.aibase.com/flash/27101459343532792"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Liang Wenfeng(創業者、約200億元を自己負担)・Tencent(約100億元を検討)・CATL(約50億元を検討)・IDG Capital・Monolith Capital(候補)",
+   "to": "DeepSeek",
+   "kind": "出資",
+   "amount": "約500億元(約74億ドル)、評価額520億〜590億ドル。初の外部資金。関係者の話に基づく報道で、協議・検討段階",
+   "date": "2026-06-03",
+   "region": "中国",
+   "backfill": true,
+   "note": "2026-06の分。『数週間以内に完了の見込み』との報道。会社の公式発表は確認できず。後の報道に別の数字や完了日があり、数字に幅がある(既存の10月の第2ラウンドの記録とは別の話)。",
+   "src": [
+    [
+     "The Next Web(2026-06-03)",
+     "https://thenextweb.com/news/deepseek-7-billion-maiden-fundraising"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "中国: TechNode・Caixin・The AI Insider・AIbase・The Next Web。MeridianLightyearは既存のgemini記録にあり、Gestala・Beijing Luchenは出典の本文を開けず外した。韓国: 12/15の国の無料AIサービス開始(Upstage・Rebellions・FuriosaAI等参加)は資金・取引ではなく外した。欧州: EU-Startups。Cenotian・Aikido・Hivergeは既存。Nscaleのアンナスケール買収中止・IPO延期の記事は403で本文を開けず外した。バックフィル2026-06: DeepSeek初の外部資金1件。"
+}
