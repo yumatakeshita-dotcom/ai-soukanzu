@@ -39929,11 +39929,11 @@ function showFeed(kind,reset){
     const ref=new Date((all[0]?all[0].d:'2026-01-01')+'T00:00:00Z'),cutoff=feedState.per?new Date(ref.getTime()-(feedState.per-1)*864e5).toISOString().slice(0,10):'';
     const chips=[['all','すべて'],['ai','AIモデル'],['money','お金'],['semi','半導体'],['jp','日本']];
     const cnt=k=>k==='all'?all.length:all.filter(h=>newsCats(h).includes(k)).length;
-    const rows=feedState.sv?nsLoad().filter(x=>!nq||norm(x.t).includes(nq)):all.filter(h=>(feedState.f==='all'||newsCats(h).includes(feedState.f))&&(!feedState.co||(NEWSCO.find(c=>c[0]===feedState.co)[2]).test(h.t))&&(!feedState.per||h.d>=cutoff)&&(!nq||norm(h.t+' '+h.s).includes(nq)));
+    const rows=feedState.sv?nsLoad().filter(x=>!nq||norm(x.t).includes(nq)):all.filter(h=>(feedState.f==='all'||newsCats(h).includes(feedState.f))&&(!feedState.co||feedState.co.split(',').some(k=>{const c=NEWSCO.find(x=>x[0]===k);return c&&c[2].test(h.t)}))&&(!feedState.per||h.d>=cutoff)&&(!nq||norm(h.t+' '+h.s).includes(nq)));
     html=`<div class="pf-filter">${chips.map(c=>`<button type="button" data-f="${c[0]}" aria-pressed="${feedState.f===c[0]}">${c[1]} ${cnt(c[0])}</button>`).join('')}
      <input type="search" id="fq" placeholder="見出しで絞り込み" value="${esc(feedState.q)}" style="flex:1 1 200px;font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)"></div>
-     <div class="pf-filter" id="newsper" aria-label="期間で絞り込み">${[[0,'全期間'],[1,'今日'],[7,'7日'],[30,'30日']].map(([n,l])=>`<button type="button" data-per="${n}" aria-pressed="${feedState.per===n}">${l}</button>`).join('')}<button type="button" id="newssv" aria-pressed="${feedState.sv}">★ 保存した記事 <span id="nssavedn">${nsLoad().length}</span></button></div>
-     <div class="pf-filter" id="newsco" aria-label="会社で絞り込み">${NEWSCO.filter(c=>COMPANIES[c[0]]).slice(0,26).map(c=>`<button type="button" data-co="${c[0]}" aria-pressed="${feedState.co===c[0]}">${esc(c[1])}</button>`).join('')}</div>
+     <div class="pf-filter" id="newsper" aria-label="期間で絞り込み">${[[0,'全期間'],[1,'今日'],[7,'7日'],[30,'30日']].map(([n,l])=>`<button type="button" data-per="${n}" aria-pressed="${feedState.per===n}">${l}</button>`).join('')}<button type="button" id="newssv" aria-pressed="${feedState.sv}">★ 保存した記事 <span id="nssavedn">${nsLoad().length}</span></button>${feedState.sv?`<button type="button" id="nscopy">テキストをコピー</button><button type="button" id="nstxt">.txtで保存</button><span class="note" id="nsmsg" aria-live="polite"></span>`:''}</div>
+     <div class="pf-filter" id="newsco" aria-label="会社で絞り込み(複数選べます)">${NEWSCO.filter(c=>COMPANIES[c[0]]).slice(0,26).map(c=>`<button type="button" data-co="${c[0]}" aria-pressed="${feedState.co.split(',').includes(c[0])}">${esc(c[1])}</button>`).join('')}</div>
      <p class="note">${rows.length}件${rows.length>feedState.lim?`。新しい順に${feedState.lim}件を表示`:''}</p>
      <table class="rtable newslist"><thead><tr><th>日付</th><th>出どころ</th><th>見出し(元記事へ)</th><th>保存</th></tr></thead><tbody>${rows.slice(0,feedState.lim).map(h=>{nsReg(h);return `<tr><td>${esc(h.d)}</td><td>${esc(h.s)}</td><td><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></td><td><button type="button" class="nsave" data-u="${esc(h.u)}" aria-pressed="${nsHas(h.u)}" title="後で読むために、このブラウザに保存します">${nsHas(h.u)?'★':'☆'}</button></td></tr>`}).join('')}</tbody></table>
      ${rows.length>feedState.lim?'<p><button type="button" id="fmore">さらに100件を表示</button></p>':''}`;
@@ -39975,8 +39975,11 @@ function showFeed(kind,reset){
   }
   FEEDEL.innerHTML=html;
   FEEDEL.querySelectorAll('button[data-f]').forEach(b=>b.addEventListener('click',()=>{feedState.f=b.dataset.f;feedState.lim=100;showFeed(null)}));
-  FEEDEL.querySelectorAll('#newsco button').forEach(b=>b.addEventListener('click',()=>{feedState.co=feedState.co===b.dataset.co?'':b.dataset.co;feedState.lim=100;showFeed(null)}));
+  FEEDEL.querySelectorAll('#newsco button').forEach(b=>b.addEventListener('click',()=>{{const cur=feedState.co?feedState.co.split(','):[],k=b.dataset.co;feedState.co=(cur.includes(k)?cur.filter(x=>x!==k):cur.concat(k)).join(',')}feedState.lim=100;showFeed(null)}));
   FEEDEL.querySelectorAll('#newsper button').forEach(b=>b.addEventListener('click',()=>{feedState.per=+b.dataset.per;feedState.lim=100;showFeed(null)}));
+  {const txt=()=>nsLoad().map(x=>`${x.d} ${x.s}\n${x.t}\n${x.u}`).join('\n\n');const msg=t=>{const m=document.getElementById('nsmsg');if(m)m.textContent=t};
+   const cp=document.getElementById('nscopy');if(cp)cp.addEventListener('click',()=>{const t=txt();if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>msg('コピーしました'),()=>msg('コピーできませんでした'));else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');msg('コピーしました')}catch(e){msg('コピーできませんでした')}a.remove()}});
+   const tx=document.getElementById('nstxt');if(tx)tx.addEventListener('click',()=>saveTextFile('saved-news.txt',txt(),msg))}
   nsBind(FEEDEL);{const sv=document.getElementById('newssv');if(sv)sv.addEventListener('click',()=>{feedState.sv=!feedState.sv;feedState.lim=100;showFeed(null)})}
   if(feedState.k==='all'){try{history.replaceState(null,'','#news/'+[feedState.f,feedState.co||'-',feedState.per,feedState.sv?1:0].join('/')+(feedState.q?'/'+encodeURIComponent(feedState.q):''))}catch(e){}}
   const sp=document.getElementById('fspac');if(sp)sp.addEventListener('change',()=>{feedState.spac=sp.checked;showFeed(null)});
