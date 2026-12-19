@@ -362,6 +362,27 @@ body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
 #note{font-family:var(--font-body)}
 #note:not([data-joke]){border-left:2px solid var(--line);padding-left:12px}
 @media (prefers-reduced-motion:reduce){.hm-root .hm-ph{transition:none}}
+/* 2026/12/19 UI改善⑨: 人物ページの台帳風の見出し(.pl)、注目ニュースの絞り込み(.hm-flt) */
+.pl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding-bottom:12px;border-bottom:3px double var(--rule)}
+.pl-ph{width:96px;height:120px;background:var(--vm);box-shadow:5px 5px 0 var(--ind);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pl-ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.pl-ini{font-family:var(--font-head);font-weight:800;font-size:34px;color:var(--vm-ink)}
+.pl-tx h2{border:0!important;padding:0!important;margin:0;font-size:26px!important}
+.pl-tx h2::after{display:none!important}
+.pl-en{margin:2px 0 8px;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
+.pl-n{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px}
+.pl-n li{display:flex;align-items:baseline;gap:5px}
+.pl-n b{font-family:var(--font-head);font-weight:800;font-size:22px;line-height:1;color:var(--vm)}
+.pl-n span{font-size:11.5px;color:var(--muted)}
+.pl-cr{margin:6px 0 10px;font-family:var(--font-mono);font-size:10.5px;color:var(--muted);overflow-wrap:anywhere}
+.hm-root .hm-flt{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 12px;padding:0}
+.hm-root .hm-flt button{font:inherit;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:4px 0;color:var(--muted);cursor:pointer}
+.hm-root .hm-flt button:hover{color:var(--fg);border-bottom-color:var(--edge)}
+.hm-root .hm-flt button[aria-pressed="true"]{color:var(--fg);font-weight:700;border-bottom-color:var(--vm)}
+.hm-root .hm-hot-card[hidden]{display:none}
+.hm-root .hm-flt-n{margin-left:5px;font-size:10px;opacity:.7}
+.hm-root .hm-hot-empty{padding:18px 0;color:var(--muted);font-family:var(--kura);font-size:17px}
+@media (max-width:600px){.pl{grid-template-columns:76px minmax(0,1fr)}.pl-ph{width:76px;height:96px}}
 @media (max-width:760px){
  .hm-root .hm-hero{grid-template-columns:minmax(0,1fr);gap:26px}
  .hm-root .hm-hero-r{order:3;max-width:420px;margin:0 auto;width:100%}
@@ -38377,6 +38398,15 @@ function faceHtml(en,jp,col){
   const s=faceSrc(en);
   return s?`<img class="face" src="${s}" alt="${jp}の顔写真" style="border-color:${col}">`:`<div class="face ph" style="background:${col};border-color:${col}">${ini(en,jp)}</div>`;
 }
+/* 2026/12/19 人物ページの台帳風の見出し: 写真(自由ライセンスの記録があればそれ、なければ今までの顔写真)・名前・つながりの数・写真の出典 */
+function ledgerHead(en,jp,counts){
+  const P=(typeof PORTRAITS!=='undefined'&&PORTRAITS[en])||null,esc2=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const src=P?'portraits/'+P.f:faceSrc(en);
+  const img=src?`<img src="${esc2(src)}" alt="${esc2(jp)}の顔写真" width="96" height="120">`:`<span class="pl-ini" aria-hidden="true">${esc2(ini(en,jp))}</span>`;
+  const cr=P?`写真: ${esc2(P.by)} / <a href="${esc2(P.src)}" target="_blank" rel="noopener">${esc2(P.lic)}</a>(Wikimedia Commons)`:(src?'写真の出典: <a href="credits.html">クレジット一覧</a>':'');
+  const nums=GORDER.filter(g=>counts[g]).map(g=>`<li><b>${counts[g]}</b><span>${esc2(GROUPS[g].label)}</span></li>`).join('');
+  return `<div class="pl"><div class="pl-ph">${img}</div><div class="pl-tx"><h2>${esc2(jp)}</h2><p class="pl-en">${esc2(en)}</p>${nums?`<ul class="pl-n" aria-label="この図のつながりの数">${nums}</ul>`:''}</div></div>${cr?`<p class="pl-cr">${cr}</p>`:''}`;
+}
 function renderPersonPanel(){
   const en=pSel,n=pNodes.find(x=>x.en===en)||pNodes[0];
   if(n.g==='self'){
@@ -38388,10 +38418,9 @@ function renderPersonPanel(){
     if(IDX.wiki[en])L.push(`<a href="${IDX.wiki[en]}" target="_blank" rel="noopener">Wikipedia</a>`);
     const cr=(IDX.career[en]||[]).map(([y,t])=>`<li><b>${y}</b>${orgLinkify(t)}</li>`).join('');
     const counts={};pNodes.forEach(x=>{if(x.g!=='self')counts[x.g]=(counts[x.g]||0)+1});
-    panel.innerHTML=`<div class="who">${faceHtml(en,n.jp,col)}<div><h2>${n.jp}</h2></div></div>
+    panel.innerHTML=`${ledgerHead(en,n.jp,counts)}
     <span class="tag" style="background:${col}">中心の人物</span>
     ${info.map(i=>`<p class="meta">${i.co}: ${i.role||''} ${i.from}年〜${i.to?i.to+'年':'現在'}</p><p>${i.desc}</p>`).join('')}
-    <p class="meta">この図の人数: ${GORDER.filter(g=>counts[g]).map(g=>`${GROUPS[g].label} ${counts[g]}`).join(' / ')}</p>
     ${cr?`<h3 class="sub">経歴</h3><ul class="career">${cr}</ul>`:''}
     <div class="links">${L.join('')}</div>
     <p class="hint">周りの人をクリックすると、その人との関係を表示します。</p>`;
@@ -40119,10 +40148,11 @@ function showHome(){
     const names=Object.entries(PORTRAITS),seen=new Set(),out=[];
     const jaOk=(t,a)=>{const i=t.indexOf(a);if(i<0)return false;if(a.length>=5)return true;return /^(氏|CEO|社長|会長|代表|さん|博士|教授|最高|創業)/.test(t.slice(i+a.length))};
     const items=RELNEWS.filter(h=>h.d>='2026-12-01'&&h.a!==0).sort((a,b)=>b.d.localeCompare(a.d));
-    for(const h of items){if(out.length>=12)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
+    for(const h of items){if(out.length>=24)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
       for(const [k,v] of names){const last=k.split(' ').pop();if(h.t.includes(k)||(last.length>=6&&h.t.includes(last))||(v.ja||[]).some(a=>jaOk(h.t,a))){seen.add(key);out.push({h,k,v});break}}}
     return out}catch(e){return[]}})();
-  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
+  const hotCat=h=>{const t=h.t,c=[];if(/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|LLM|xAI|NVIDIA|Nvidia|エヌビディア/i.test(t))c.push('ai');if(/半導体|GPU|チップ|TSMC|NVIDIA|Nvidia|エヌビディア|chip|semiconductor|ASML|Broadcom|AMD|Intel|インテル/i.test(t))c.push('semi');if(h.r==='j'||/[ぁ-ん]/.test(t))c.push('jp');return c.join(' ')};
+  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-flt" id="hotflt" role="group" aria-label="ニュースの絞り込み">${[['','すべて'],['ai','AI'],['semi','半導体'],['jp','日本']].map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===''}">${l}<span class="hm-flt-n">${k?hotNews.filter(({h})=>hotCat(h).split(' ').includes(k)).length:hotNews.length}</span></button>`).join('')}</div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card" data-cat="${hotCat(h)}"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
   /* 2026/12/19 UI改善⑦: ホームの絵。自由ライセンスの人物写真を、手描き風の線でつなぐ(相関図そのものを見せる)。写真の撮影者・ライセンスは各写真の下に必ず出す */
   const heroArt=(()=>{try{if(typeof PORTRAITS==='undefined')return'';
     /* 日替わりの3人: 日付から決まる(同じ日は同じ顔ぶれ)。人物どうしの関係を示すものではない(画面にも書く) */
@@ -40158,7 +40188,8 @@ function showHome(){
   const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
   const JOKES=['友だちの友だちを順にたどると、だいたい出資者に着きます。','社長の名前を知らなくても、線をたどれば会えます(たぶん)。','AIの話は、お金の流れを見ると急に腑に落ちます。','点を押すたびに、出典が出てきます。うわさ話は入れません。','移籍マップを見ると、人材の引っ越しシーズンがわかります。','1,923社の「だれと仲良し?」を一気に見られます。'];
   const jt=document.getElementById('hmjoketx');if(jt){jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)];const jp=document.getElementById('hmjoke');jp.addEventListener('click',()=>{jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)]});jp.setAttribute('role','button');jp.tabIndex=0;jp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jp.click()}})}
-  {const tr=document.getElementById('hottrack');if(tr){const st=()=>Math.max(200,tr.querySelector('.hm-hot-card').offsetWidth+12);const pv=document.getElementById('hotprev'),nx=document.getElementById('hotnext');if(pv)pv.addEventListener('click',()=>tr.scrollBy({left:-st(),behavior:'smooth'}));if(nx)nx.addEventListener('click',()=>tr.scrollBy({left:st(),behavior:'smooth'}))}}
+  {const fl=document.getElementById('hotflt'),tr0=document.getElementById('hottrack');if(fl&&tr0){fl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.f;let n=0;tr0.querySelectorAll('.hm-hot-card').forEach(c=>{const ok=!f||(c.dataset.cat||'').split(' ').includes(f);c.hidden=!ok;if(ok)n++});let em=tr0.querySelector('.hm-hot-empty');if(!n&&!em){em=document.createElement('p');em.className='hm-hot-empty';em.textContent='この絞り込みの記事は、いまありません。';tr0.append(em)}else if(n&&em)em.remove();tr0.scrollTo({left:0})}))}}
+  {const tr=document.getElementById('hottrack');if(tr){const st=()=>Math.max(200,((tr.querySelector('.hm-hot-card:not([hidden])')||{}).offsetWidth||288)+12);const pv=document.getElementById('hotprev'),nx=document.getElementById('hotnext');if(pv)pv.addEventListener('click',()=>tr.scrollBy({left:-st(),behavior:'smooth'}));if(nx)nx.addEventListener('click',()=>tr.scrollBy({left:st(),behavior:'smooth'}))}}
   FEEDEL.querySelectorAll('.hm-ph[data-q]').forEach(f=>{const go=()=>{const q=document.getElementById('q');if(q){q.value=f.dataset.q;q.dispatchEvent(new Event('input',{bubbles:true}));q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}};f.addEventListener('click',go);f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
   const hs=document.getElementById('hmsearch');if(hs)hs.addEventListener('click',()=>{const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}});
   FEEDEL.querySelectorAll('button[data-h]').forEach(b=>b.addEventListener('click',()=>{HOMEUSE[b.dataset.h]=(HOMEUSE[b.dataset.h]||0)+1;lsSet('homeUse',JSON.stringify(HOMEUSE));ctrail=[];go[b.dataset.h]()}));
