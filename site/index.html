@@ -271,8 +271,8 @@ body:has(#feedview:not([hidden]) .hm-root) #title::after{content:"";display:bloc
 .hm-root .hm-hero-r .hm-l2{stroke:var(--vm);stroke-dasharray:none;stroke-width:.9}
 .hm-root .hm-hero-r .hm-l3{stroke:var(--ind)}
 .hm-root .hm-d{fill:var(--vm)}
-.hm-root .hm-lb{position:absolute;font-family:var(--kura);font-size:clamp(13px,1.5vw,17px);color:var(--vm);background:var(--bg);padding:0 6px;transform:rotate(-4deg)}
-.hm-root .hm-lb1{left:42%;top:19%}.hm-root .hm-lb2{left:70%;top:58%;transform:rotate(5deg)}.hm-root .hm-lb3{left:1%;top:52%;transform:rotate(-8deg);color:var(--ind)}
+.hm-root .hm-lb{z-index:3;position:absolute;font-family:var(--kura);font-size:clamp(13px,1.5vw,17px);color:var(--vm);background:var(--bg);padding:0 6px;transform:rotate(-4deg)}
+.hm-root .hm-lb1{left:42%;top:19%}.hm-root .hm-lb2{left:70%;top:58%;transform:rotate(5deg)}.hm-root .hm-lb3{left:-2%;top:47%;transform:rotate(-8deg);color:var(--ind)}
 .hm-root .hm-ph{position:absolute;margin:0;width:31%;background:var(--surface);padding:6px 6px 8px;border:1px solid var(--line);box-shadow:4px 4px 0 color-mix(in srgb,var(--fg) 16%,transparent)}
 .hm-root .hm-ph-im{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--vm)}
 .hm-root .hm-ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;filter:grayscale(.15) contrast(1.02);mix-blend-mode:multiply}
@@ -340,9 +340,32 @@ body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
 #uxguide summary{font-family:var(--font-head);font-size:17px!important}
 .hm-root .hm-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
 .hm-root .hm-ph{width:30%}
+/* 2026/12/19 UI改善⑧: 企業ページの上の部分・図に台帳の罫線と見出し。ホームの絵は日替わりの3人(関係は断定しない) */
+.hm-root .hm-ph{cursor:pointer;transition:transform .2s}
+.hm-root .hm-ph:hover,.hm-root .hm-ph:focus-visible{transform:rotate(0) translateY(-4px)}
+.hm-root .hm-cap{position:absolute;left:0;right:0;bottom:-30px;margin:0;font-family:var(--font-mono);font-size:10px;letter-spacing:.02em;color:var(--muted);text-align:right}
+.hm-root .hm-hero-r{margin-bottom:34px}
+.room{border-top:1px solid var(--rule);padding-top:10px}
+.room .label{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--vm);font-weight:600;min-width:7em;padding-top:4px}
+.tabs button{font-family:var(--font-body)}
+.tabs button[aria-pressed="true"]{border-bottom:3px solid var(--vm);color:var(--fg)}
+.tabs button:hover{border-bottom-color:var(--vm)}
+.legend{padding:8px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--line)}
+.legend span{font-family:var(--font-body)}
+.stage{background-image:linear-gradient(color-mix(in srgb,var(--line) 55%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--line) 55%,transparent) 1px,transparent 1px);background-size:48px 48px;background-position:-1px -1px;background-color:transparent;position:relative}
+.stage::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,var(--bg) 70%,transparent);pointer-events:none}
+.stage svg{position:relative}
+.panel h2{font-family:var(--font-head);font-weight:800;font-size:24px;padding-bottom:8px;border-bottom:3px double var(--rule)}
+.panel h3{font-family:var(--font-head);font-weight:800}
+.panel .meta,.panel dt{font-family:var(--font-mono)}
+.panel h2::after{content:"";display:block;width:56px;height:4px;margin-top:8px;background:var(--vm)}
+#note{font-family:var(--font-body)}
+#note:not([data-joke]){border-left:2px solid var(--line);padding-left:12px}
+@media (prefers-reduced-motion:reduce){.hm-root .hm-ph{transition:none}}
 @media (max-width:760px){
  .hm-root .hm-hero{grid-template-columns:minmax(0,1fr);gap:26px}
  .hm-root .hm-hero-r{order:3;max-width:420px;margin:0 auto;width:100%}
+ .hm-root .hm-lb2,.hm-root .hm-lb3{display:none}
  .hm-root .hm-stats>div{padding:12px 8px}
  .hm-root .hm-toc{grid-template-columns:minmax(0,1fr)}
  .hm-root .hm-toc li:first-child .hm-no{font-size:48px}
@@ -40102,12 +40125,15 @@ function showHome(){
   const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
   /* 2026/12/19 UI改善⑦: ホームの絵。自由ライセンスの人物写真を、手描き風の線でつなぐ(相関図そのものを見せる)。写真の撮影者・ライセンスは各写真の下に必ず出す */
   const heroArt=(()=>{try{if(typeof PORTRAITS==='undefined')return'';
-    const pref=['Sam Altman','Demis Hassabis','Masayoshi Son','Satya Nadella','Sundar Pichai','Mark Zuckerberg','Ilya Sutskever'].filter(k=>PORTRAITS[k]);
-    if(pref.length<3)return'';
-    for(let i=pref.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[pref[i],pref[r]]=[pref[r],pref[i]]}
-    const pos=[['a','出資'],['b','元同僚'],['c','取引']];
-    const ph=pref.slice(0,3).map((k,n)=>{const v=PORTRAITS[k];return `<figure class="hm-ph hm-ph-${pos[n][0]}"><span class="hm-ph-im"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="120" height="150" loading="eager"></span><figcaption><b>${esc(k)}</b><small>写真: ${esc(v.by)} / ${esc(v.lic)}</small></figcaption></figure>`}).join('');
-    return `<div class="hm-hero-r" aria-label="人物を線でつなぐ図"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path class="hm-l1" d="M26 25 C 40 20, 52 34, 71 38"/><path class="hm-l2" d="M72 46 C 68 62, 56 70, 41 78"/><path class="hm-l3" d="M30 36 C 24 52, 30 62, 36 70"/><circle class="hm-d" cx="48" cy="29" r="1.6"/><circle class="hm-d" cx="62" cy="62" r="1.6"/><circle class="hm-d" cx="27" cy="54" r="1.6"/></svg><span class="hm-lb hm-lb1">${pos[0][1]}</span><span class="hm-lb hm-lb2">${pos[1][1]}</span><span class="hm-lb hm-lb3">${pos[2][1]}</span>${ph}</div>`}catch(e){return''}})();
+    /* 日替わりの3人: 日付から決まる(同じ日は同じ顔ぶれ)。人物どうしの関係を示すものではない(画面にも書く) */
+    const keys=Object.keys(PORTRAITS).filter(k=>PORTRAITS[k]&&PORTRAITS[k].f).sort();
+    if(keys.length<3)return'';
+    const d=new Date(Date.now()+9*3600*1000),seed=d.getUTCFullYear()*372+d.getUTCMonth()*31+d.getUTCDate();
+    const rnd=(n=>()=>{n=(n*1664525+1013904223)%4294967296;return n/4294967296})(seed);
+    const pref=keys.slice();for(let i=pref.length-1;i>0;i--){const r=Math.floor(rnd()*(i+1));[pref[i],pref[r]]=[pref[r],pref[i]]}
+    const pos=[['a','今日の3人'],['b','押すと検索'],['c','写真は例です']];
+    const ph=pref.slice(0,3).map((k,n)=>{const v=PORTRAITS[k];return `<figure class="hm-ph hm-ph-${pos[n][0]}" data-q="${esc(k)}" role="button" tabindex="0" title="押すと「${esc(k)}」を検索します"><span class="hm-ph-im"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="120" height="150" loading="eager"></span><figcaption><b>${esc(k)}</b><small>写真: ${esc(v.by)} / ${esc(v.lic)}</small></figcaption></figure>`}).join('');
+    return `<div class="hm-hero-r" aria-label="人物を線でつなぐ図"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path class="hm-l1" d="M26 25 C 40 20, 52 34, 71 38"/><path class="hm-l2" d="M72 46 C 68 62, 56 70, 41 78"/><path class="hm-l3" d="M30 36 C 24 52, 30 62, 36 70"/><circle class="hm-d" cx="48" cy="29" r="1.6"/><circle class="hm-d" cx="62" cy="62" r="1.6"/><circle class="hm-d" cx="27" cy="54" r="1.6"/></svg><span class="hm-lb hm-lb1">${pos[0][1]}</span><span class="hm-lb hm-lb2">${pos[1][1]}</span><span class="hm-lb hm-lb3">${pos[2][1]}</span>${ph}<p class="hm-cap">日替わりの3人です。線は飾りで、人物どうしの関係を示すものではありません。</p></div>`}catch(e){return''}})();
   const HMICON={company:'🏢',common:'🤝',compare:'⚖️',invest:'💰',rank:'📈',uni:'🦄',rel:'📰',money:'🔄',move:'🚀',outfit:'👔',flow:'🌊',musk:'🛰️',extl:'🕰️',cf:'✅',interview:'🎙️',fun:'✨',xlearn:'🤖',agents:'🛠️',finds:'🔎',su:'🌱',jpsu:'🗾',all:'📚',world:'🌏',vc:'🏦',jp:'🏯',ipo:'🔔'};
   FEEDEL.innerHTML=`<div class="hm-root" style="padding:8px 0 40px">
    <section class="hm-hero">
@@ -40133,6 +40159,7 @@ function showHome(){
   const JOKES=['友だちの友だちを順にたどると、だいたい出資者に着きます。','社長の名前を知らなくても、線をたどれば会えます(たぶん)。','AIの話は、お金の流れを見ると急に腑に落ちます。','点を押すたびに、出典が出てきます。うわさ話は入れません。','移籍マップを見ると、人材の引っ越しシーズンがわかります。','1,923社の「だれと仲良し?」を一気に見られます。'];
   const jt=document.getElementById('hmjoketx');if(jt){jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)];const jp=document.getElementById('hmjoke');jp.addEventListener('click',()=>{jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)]});jp.setAttribute('role','button');jp.tabIndex=0;jp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jp.click()}})}
   {const tr=document.getElementById('hottrack');if(tr){const st=()=>Math.max(200,tr.querySelector('.hm-hot-card').offsetWidth+12);const pv=document.getElementById('hotprev'),nx=document.getElementById('hotnext');if(pv)pv.addEventListener('click',()=>tr.scrollBy({left:-st(),behavior:'smooth'}));if(nx)nx.addEventListener('click',()=>tr.scrollBy({left:st(),behavior:'smooth'}))}}
+  FEEDEL.querySelectorAll('.hm-ph[data-q]').forEach(f=>{const go=()=>{const q=document.getElementById('q');if(q){q.value=f.dataset.q;q.dispatchEvent(new Event('input',{bubbles:true}));q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}};f.addEventListener('click',go);f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
   const hs=document.getElementById('hmsearch');if(hs)hs.addEventListener('click',()=>{const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}});
   FEEDEL.querySelectorAll('button[data-h]').forEach(b=>b.addEventListener('click',()=>{HOMEUSE[b.dataset.h]=(HOMEUSE[b.dataset.h]||0)+1;lsSet('homeUse',JSON.stringify(HOMEUSE));ctrail=[];go[b.dataset.h]()}));
   const setGrp=(b,open)=>{const gi=+b.dataset.g,name=HOMEGROUPS[gi][0],grid=FEEDEL.querySelector(`.hggrid[data-g="${gi}"]`);
