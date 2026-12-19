@@ -174,6 +174,23 @@ h2,h3{font-weight:700;letter-spacing:0}
 .hm-root .hggrid>button .hmic{background:color-mix(in srgb,var(--grp,var(--pop)) 28%,var(--surface))}
 .hm-root .hggrid>button:hover,.hm-root .hggrid>button:focus-visible{border-color:var(--grp,var(--pop))!important}
 .hm-root #hgall,.hm-root #hgnone{border-radius:999px!important}
+/* 2026/12/19 UI改善④: 有名企業トップページに共通する型(大きな見出し・短い補足・主従2つのボタン・数字の帯・広い余白)を取り入れた。画像・文章・コードは使っていない */
+body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(36px,6.4vw,68px);line-height:1.08;letter-spacing:-.02em;font-weight:800}
+.hm-root .hm-hero{margin:8px 0 44px;padding-top:8px}
+.hm-root .hm-lead{font-size:clamp(18px,2.2vw,24px);font-weight:700;line-height:1.5;margin:0 0 10px;max-width:none}
+.hm-root .hm-sub{font-size:clamp(15px,1.7vw,18px);color:var(--muted);line-height:1.8;margin:0 0 24px;max-width:36em}
+.hm-root .hm-cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 32px}
+.hm-root .hm-btn{font:inherit;font-size:16px;font-weight:700;min-height:48px;padding:0 26px;border-radius:999px;cursor:pointer;border:1.5px solid var(--fg);transition:transform .12s,opacity .12s}
+.hm-root .hm-btn1{background:var(--fg);color:var(--bg)}
+.hm-root .hm-btn2{background:transparent;color:var(--fg)}
+.hm-root .hm-btn:hover,.hm-root .hm-btn:focus-visible{transform:translateY(-2px);opacity:.88}
+.hm-root .hm-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0;padding:20px 0 0;border-top:1px solid var(--line)}
+.hm-root .hm-stats dt{font-size:clamp(28px,4vw,44px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.hm-root .hm-stats dd{margin:4px 0 0;font-size:13px;color:var(--muted);line-height:1.5}
+.hm-root .hm-tiles{margin-top:8px}
+.hm-root h3:has(.hgtoggle){margin-top:48px!important}
+@media (prefers-reduced-motion:reduce){.hm-root .hm-btn{transition:none}}
+@media (max-width:600px){.hm-root .hm-hero{margin-bottom:32px}.hm-root .hm-cta{flex-direction:column}.hm-root .hm-btn{width:100%}.hm-root .hm-stats{gap:8px}.hm-root .hm-stats dd{font-size:11.5px}}
 /* 2026/12/19 UI改善③: トップに大きな色つきタイル(主な入口6つ)。文字は濃い色で固定し、ライト・ダークで読める */
 .hm-root .hm-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 10px}
 .hm-root .hm-tile{position:relative;text-align:left;font:inherit;display:flex;flex-direction:column;gap:4px;min-height:140px;padding:18px 18px 16px;border:0;border-radius:24px;background:var(--tc);color:var(--pop-ink);cursor:pointer;transition:transform .12s,box-shadow .12s;overflow:hidden}
@@ -39912,7 +39929,10 @@ function showHome(){
   const upd=BUILT?`このページのデータの時点: ${BUILT}`:'';
   const HMICON={company:'🏢',common:'🤝',compare:'⚖️',invest:'💰',rank:'📈',uni:'🦄',rel:'📰',money:'🔄',move:'🚀',outfit:'👔',flow:'🌊',musk:'🛰️',extl:'🕰️',cf:'✅',interview:'🎙️',fun:'✨',xlearn:'🤖',agents:'🛠️',finds:'🔎',su:'🌱',jpsu:'🗾',all:'📚',world:'🌏',vc:'🏦',jp:'🏯',ipo:'🔔'};
   FEEDEL.innerHTML=`<div class="hm-root" style="max-width:880px;margin:0 auto;padding:8px 0 40px">
-   <p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで見られるサイトです。上の検索欄で人や会社を探すか、下の入口から始めてください。</p>
+   <section class="hm-hero"><p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで。</p>
+    <p class="hm-sub">会社や人を選ぶと、だれが・どこに・いくら出資したか、どこからどこへ移ったかが、線でつながって見えます。</p>
+    <div class="hm-cta"><button type="button" class="hm-btn hm-btn1" id="hmsearch">会社・人を探す</button><button type="button" class="hm-btn hm-btn2" data-h="company">OpenAIの相関図を開く →</button></div>
+    <dl class="hm-stats"><div><dt>${nCo.toLocaleString()}</dt><dd>社の相関図</dd></div><div><dt>10万超</dt><dd>名の人物</dd></div><div><dt>5種類</dt><dd>の確かさの印<br>(公式・開示・本人・報道・推定)</dd></div></dl></section>
    <div style="display:flex;gap:8px;margin:0 0 4px"><button type="button" id="hgall" data-o="1" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて開く</button><button type="button" id="hgnone" data-o="0" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて閉じる</button></div>
    <div class="hm-tiles" role="group" aria-label="主な入口">${[['company','企業の相関図','社長・経営陣・出資者のつながり','--pop'],['common','2社の共通のつながり','営業先との接点探しに','--sky'],['move','AI人材の移籍マップ','だれがどこへ移ったか','--sun'],['money','AIマネーの循環','お金の流れを図で','--berry'],['extl','幹部の年表','入社・退社を時系列で','--lemon'],['invest','出資の一覧','だれがどこに出資したか','--pop']].map(t=>`<button type="button" class="hm-tile" data-h="${t[0]}" style="--tc:var(${t[3]})"><span class="hmic" aria-hidden="true">${HMICON[t[0]]||''}</span><b>${t[1]}</b><small>${t[2]}</small><span class="hm-go" aria-hidden="true">→</span></button>`).join('')}</div>
    ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><span class="hmic" aria-hidden="true">${HMICON[c[0]]||'•'}</span><b style="font-size:16px">${c[1]}</b><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
@@ -39922,6 +39942,7 @@ function showHome(){
    ${news.length?`<ul style="list-style:none;padding:0;margin:0">${news.map(h=>`<li style="padding:7px 0;border-bottom:1px solid var(--line)"><small style="color:var(--muted)">${esc(h.d)} ${esc(h.s)}</small><br><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></li>`).join('')}</ul><p style="margin:8px 0"><a href="#" id="homenews">ニュースをすべて見る ▸</a></p>`:'<p class="note">ニュースはまだありません。</p>'}
    <p class="note" style="margin-top:22px">${esc(upd)}</p></div>`;
   const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
+  const hs=document.getElementById('hmsearch');if(hs)hs.addEventListener('click',()=>{const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}});
   FEEDEL.querySelectorAll('button[data-h]').forEach(b=>b.addEventListener('click',()=>{HOMEUSE[b.dataset.h]=(HOMEUSE[b.dataset.h]||0)+1;lsSet('homeUse',JSON.stringify(HOMEUSE));ctrail=[];go[b.dataset.h]()}));
   const setGrp=(b,open)=>{const gi=+b.dataset.g,name=HOMEGROUPS[gi][0],grid=FEEDEL.querySelector(`.hggrid[data-g="${gi}"]`);
     b.setAttribute('aria-expanded',String(open));grid.hidden=!open;b.querySelector('.hgarrow').style.transform=`rotate(${open?90:0}deg)`;

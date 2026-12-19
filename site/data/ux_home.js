@@ -77,7 +77,7 @@
     busy=true;
     try{
       const first=!LS.get('uxGuideSeen')&&innerWidth>600; /* 2026/12/19 スマホ幅では最初から閉じて、入口カードを先に見せる */
-      const p=box.querySelector('p');
+      const p=box.querySelector('.hm-hero')||box.querySelector('p'); /* 2026/12/19 ヒーロー(.hm-hero)があればその直後に入れる */
       const wrap=document.createElement('div');wrap.innerHTML=guideHtml(first)+favHtml();
       if(p)p.insertAdjacentElement('afterend',wrap);else box.insertBefore(wrap,box.firstChild);
       /* 開いた/閉じたを覚える(初回に見せたら、次からは閉じた状態) */
