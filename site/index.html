@@ -382,6 +382,7 @@ body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
 .hm-root .hm-hot-card[hidden]{display:none}
 .hm-root .hm-flt-n{margin-left:5px;font-size:10px;opacity:.7}
 .hm-root .hm-hot-empty{padding:18px 0;color:var(--muted);font-family:var(--kura);font-size:17px}
+.pl-ev{margin:6px 0 0;font:11px/1.5 'IBM Plex Mono',monospace;color:var(--muted)}
 @media (max-width:600px){.pl{grid-template-columns:76px minmax(0,1fr)}.pl-ph{width:76px;height:96px}}
 /* UI改善⑩: 会社ページの台帳ヘッダー */
 .cl{margin:2px 0 10px;padding:10px 0 8px;border-top:1px solid var(--line);border-bottom:3px double var(--rule)}
@@ -497,7 +498,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 
 <div class="wrap">
   <div class="searchbox">
-    <a class="logo" href="#home" aria-label="iM.....a ホームへ"><svg viewBox="0 0 44 30" aria-hidden="true"><path class="lg-l" d="M7 22 L21 7 L37 20 M21 7 L26 26"/><circle class="lg-d2" cx="7" cy="22" r="4"/><circle class="lg-d" cx="21" cy="7" r="5"/><circle class="lg-d2" cx="37" cy="20" r="3.4"/><circle class="lg-d2" cx="26" cy="26" r="2.6"/></svg><span><b>iM.....a</b><small>SOUKANZU LEDGER</small></span></a>
+    <a class="logo" href="#home" aria-label="iM.....a ホームへ"><svg viewBox="0 0 44 30" aria-hidden="true"><path class="lg-l" d="M7 22 L21 7 L37 20 M21 7 L26 26"/><circle class="lg-d2" cx="7" cy="22" r="4"/><circle class="lg-d" cx="21" cy="7" r="5"/><circle class="lg-d2" cx="37" cy="20" r="3.4"/><circle class="lg-d2" cx="26" cy="26" r="2.6"/></svg><span><b>iM.....a</b></span></a>
     <nav id="topnav" aria-label="メインメニュー"><label class="navsel"><span>メニュー</span><select id="topsel" aria-label="ページを選ぶ"><optgroup label="見る・調べる"><option value="home">ホーム</option><option value="company">企業の相関図</option><option value="common">共通のつながり</option><option value="invest">出資の一覧</option><option value="rank">ランキング</option></optgroup><optgroup label="企業の一覧"><option value="su">スタートアップ一覧</option><option value="uni">ユニコーン</option><option value="jpsu">日本のスタートアップ</option><option value="world">世界の企業</option><option value="all">全企業リスト</option><option value="vc">VC・投資家</option></optgroup><optgroup label="お金と人の動き"><option value="rel">ニュース</option><option value="money">お金の流れ</option><option value="move">人材の移籍</option><option value="extl">幹部の年表</option><option value="musk">マスク関連の共通点</option><option value="flow">人材の流れ</option><option value="outfit">装いとブランド</option></optgroup><optgroup label="調査・解説"><option value="finds">調査の新着</option><option value="cf">確かさの一覧</option><option value="xlearn">AIの新着解説</option><option value="agents">調査エージェント</option></optgroup><optgroup label="その他"><option value="interview">インタビュー集</option><option value="fun">おもしろ</option></optgroup></select></label><button type="button" data-h="home">ホーム</button><button type="button" data-h="company">企業の相関図</button><button type="button" data-h="common">共通のつながり</button><button type="button" data-h="invest">出資の一覧</button><button type="button" data-h="rank">ランキング</button><button type="button" data-h="su">スタートアップ一覧</button><button type="button" data-h="uni">ユニコーン</button><button type="button" data-h="jpsu">日本のスタートアップ</button><button type="button" data-h="world">世界の企業</button><button type="button" data-h="all">全企業リスト</button><button type="button" data-h="vc">VC・投資家</button><button type="button" data-h="rel">ニュース</button><button type="button" data-h="money">お金の流れ</button><button type="button" data-h="move">人材の移籍</button><button type="button" data-h="extl">幹部の年表</button><button type="button" data-h="flow">人材の流れ</button><button type="button" data-h="finds">調査の新着</button><button type="button" data-h="cf">確かさの一覧</button><button type="button" data-h="xlearn">AIの新着解説</button><button type="button" data-h="interview">インタビュー集</button><button type="button" data-h="fun">おもしろ</button><button type="button" data-h="agents">調査エージェント</button></nav>
     <input type="search" id="q" placeholder="人・企業を検索(例: 孫正義 / Altman / Apple)  「/」キーで移動" autocomplete="off" aria-label="人・企業を検索" role="combobox" aria-expanded="false" aria-controls="qres">
     <ul id="qres" role="listbox" hidden></ul>
@@ -38416,7 +38417,12 @@ function ledgerHead(en,jp,counts){
   const img=src?`<img src="${esc2(src)}" alt="${esc2(jp)}の顔写真" width="96" height="120">`:`<span class="pl-ini" aria-hidden="true">${esc2(ini(en,jp))}</span>`;
   const cr=P?`写真: ${esc2(P.by)} / <a href="${esc2(P.src)}" target="_blank" rel="noopener">${esc2(P.lic)}</a>(Wikimedia Commons)`:(src?'写真の出典: <a href="credits.html">クレジット一覧</a>':'');
   const nums=GORDER.filter(g=>counts[g]).map(g=>`<li><b>${counts[g]}</b><span>${esc2(GROUPS[g].label)}</span></li>`).join('');
-  return `<div class="pl"><div class="pl-ph">${img}</div><div class="pl-tx"><h2>${esc2(jp)}</h2><p class="pl-en">${esc2(en)}</p>${nums?`<ul class="pl-n" aria-label="この図のつながりの数">${nums}</ul>`:''}</div></div>${cr?`<p class="pl-cr">${cr}</p>`:''}`;
+  /* 2026/12/19 UI改善⑪: この人について出典で確かめられるもの(経歴の件数と本人のX・Wikipediaなど。数えるだけで、データは足さない) */
+  const nCr=((typeof IDX!=='undefined'&&IDX.career&&IDX.career[en])||[]).length,nLk=((typeof IDX!=='undefined'&&IDX.links&&IDX.links[en])||[]).length;
+  const hasX=!!(typeof IDX!=='undefined'&&IDX.x&&IDX.x[en]),hasW=!!(typeof IDX!=='undefined'&&IDX.wiki&&IDX.wiki[en]);
+  const evp=[nCr?`経歴${nCr}件`:'',hasX?'本人のX':'',hasW?'Wikipedia':'',nLk?`出典リンク${nLk}件`:''].filter(Boolean);
+  const ev=`<p class="pl-ev">確かめられる出典: ${evp.length?esc2(evp.join(' ・ ')):'まだ記録なし(わかっている範囲で足していきます)'}</p>`;
+  return `<div class="pl"><div class="pl-ph">${img}</div><div class="pl-tx"><h2>${esc2(jp)}</h2><p class="pl-en">${esc2(en)}</p>${nums?`<ul class="pl-n" aria-label="この図のつながりの数">${nums}</ul>`:''}${ev}</div></div>${cr?`<p class="pl-cr">${cr}</p>`:''}`;
 }
 function renderPersonPanel(){
   const en=pSel,n=pNodes.find(x=>x.en===en)||pNodes[0];
