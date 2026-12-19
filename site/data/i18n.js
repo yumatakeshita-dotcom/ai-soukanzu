@@ -5,16 +5,18 @@
  * - 辞書に無い文言は日本語のまま出る(足すだけ。ここに足せば英語になる) */
 (function(){
 var KEY='lang';
-function detect(){try{var s=localStorage.getItem(KEY);if(s==='ja'||s==='en')return s}catch(e){}
-  var l=(navigator.languages&&navigator.languages[0])||navigator.language||'ja';return /^ja/i.test(l)?'ja':'en'}
+var LANGS=[['ja','日本語'],['en','English'],['zh','简体中文'],['ko','한국어'],['es','Español'],['fr','Français'],['de','Deutsch']];
+function ok(c){return LANGS.some(function(x){return x[0]===c})}
+function detect(){try{var s=localStorage.getItem(KEY);if(s&&ok(s))return s}catch(e){}
+  var l=(navigator.languages&&navigator.languages[0])||navigator.language||'ja';var p=String(l).slice(0,2).toLowerCase();return ok(p)?p:'en'}
 var LANG=detect();window.LANG=LANG;
-document.documentElement.lang=LANG;
+document.documentElement.lang=LANG==='zh'?'zh-Hans':LANG;
 function addBtn(){
-  var sb=document.querySelector('.searchbox');if(!sb||document.getElementById('langbtn'))return;
-  var b=document.createElement('button');b.type='button';b.id='langbtn';b.className='langbtn';
-  b.textContent=LANG==='ja'?'English':'日本語';b.setAttribute('aria-label',LANG==='ja'?'Switch to English':'日本語に切り替える');
-  b.addEventListener('click',function(){try{localStorage.setItem(KEY,LANG==='ja'?'en':'ja')}catch(e){}location.reload()});
-  sb.appendChild(b);
+  var sb=document.querySelector('.searchbox');if(!sb||document.getElementById('langsel'))return;
+  var s=document.createElement('select');s.id='langsel';s.className='langbtn';s.setAttribute('aria-label','Language / 言語');
+  LANGS.forEach(function(x){var o=document.createElement('option');o.value=x[0];o.textContent=x[1];if(x[0]===LANG)o.selected=true;s.appendChild(o)});
+  s.addEventListener('change',function(){try{localStorage.setItem(KEY,s.value)}catch(e){}location.reload()});
+  sb.appendChild(s);
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addBtn);else addBtn();
 if(LANG==='ja')return;
@@ -47,7 +49,7 @@ var D={
 '社長・経営陣・出資者のつながりを、線でたどる':'Follow the links among executives and investors','2社の共通のつながり':'Common ground of two companies','営業先との接点探しに':'Find a way in to a prospect','AI人材の移籍マップ':'AI talent moves map','だれがどこへ移ったか':'Who moved where','AIマネーの循環':'AI money circulation','お金の流れを図で':'Money flows as a diagram','入社・退社を時系列で':'Hires and exits over time','だれがどこに出資したか':'Who invested in what',
 '時価総額ランキング':'Market-cap ranking','米国200社と日本188社':'200 US and 188 Japanese companies','スタートアップ':'Startups','ユニコーン644社の一覧と、上場申請':'644 unicorns and IPO filings','日本の企業価値':'Japanese valuations','上場企業と未上場ユニコーン':'Listed companies and unlisted unicorns','ニュースから関係を見る':'Relations from the news','提携・買収・出資を、記事から相関図に':'Partnerships, acquisitions and investments, from articles','資金調達ニュース':'Funding news','日本と世界の調達・ユニコーン候補':'Raises in Japan and worldwide, unicorn candidates','おもしろ情報':'Fun facts',
 '最近のニュース':'Recent news','ニュースをすべて見る ▸':'See all news ▸','AIに聞く':'Ask AI','AIに質問(いま開いているページについて)':'Ask AI (about the page you are viewing)',
-'人・企業を検索':'Search people & companies','ホームへ':'to Home','メインメニュー':'Main menu','ページを選ぶ':'Choose a page','会社を選ぶ':'Choose a company','表示の形を選ぶ':'Choose a layout','年':'Year','確かさで線を絞り込む':'Filter lines by confidence','人物を線でつなぐ図':'Network of people','閉じる ':'Close','主な入口':'Main entries','ニュースの絞り込み':'News filter',
+'人・企業を検索':'Search people & companies','人・企業を検索(例: 孫正義 / Apple)':'Search people & companies (e.g. Altman / Apple)','ホームへ':'to Home','メインメニュー':'Main menu','ページを選ぶ':'Choose a page','会社を選ぶ':'Choose a company','表示の形を選ぶ':'Choose a layout','年':'Year','確かさで線を絞り込む':'Filter lines by confidence','人物を線でつなぐ図':'Network of people','閉じる ':'Close','主な入口':'Main entries','ニュースの絞り込み':'News filter',
 /* 人物ページ */
 '中心の人物 ':'Central person','周りの人をクリックすると、その人との関係を表示します。':'Click a person around the center to see how they are related.','この図のつながりの数':'Number of connections in this map',
 /* 共有・メモ */
@@ -102,7 +104,10 @@ var RX=[
  [/^(\d+)社$/,function(m){return m[1]+' companies'}],
  [/^このページのデータの時点: (.+)$/,function(m){return 'Data as of: '+m[1]}],
  [/^人・企業を検索\(人物 ([\d,]+)名\)\s+例: 孫正義 \/ Altman \/ Apple\s+「\/」キーで移動$/,function(m){return 'Search people & companies ('+m[1]+' people) e.g. Altman / Apple — press “/” to jump'}],
- [/^双方の記録が一致 (\d+)\/(\d+)人\((\d+)%\) ・ (.*)$/,function(m){return 'Mutual records '+m[1]+'/'+m[2]+' people ('+m[3]+'%) · '+tr(m[4])}],
+ [/^公式で確認 (\d+)\/(\d+)人\((\d+)%\) ・ (.*)$/,function(m){return 'Official source '+m[1]+'/'+m[2]+' people ('+m[3]+'%) · '+(tr0(m[4])||m[4])}],
+ [/^公式で確認: .*。出典:$/,function(){return 'Confirmed by an official source. Source:'}],
+ [/^\((\d{4}\/\d+\/\d+)確認\)$/,function(m){return '(checked '+m[1]+')'}],
+ [/^双方の記録が一致 (\d+)\/(\d+)人\((\d+)%\) ・ (.*)$/,function(m){return 'Mutual records '+m[1]+'/'+m[2]+' people ('+m[3]+'%) · '+(tr0(m[4])||m[4])}],
  [/^線の濃さ: 濃い=双方の記録が一致 \/ 薄い=片方のみ\(出典の確認ではありません\)$/,function(){return 'Line weight: dark = recorded on both sides, light = one side only (not a source check)'}],
  [/^確かめられる出典: (.*)$/,function(m){return 'Sources: '+m[1].replace(/経歴(\d+)件/,'$1 career items').replace(/出典リンク(\d+)件/,'$1 source links').replace('本人のX','own X account').replace(/ ・ /g,' · ')}],
  [/^記録の一致: 双方の記録にあります\(出典の確認ではありません\)$/,function(){return 'Record match: present on both sides (not a source check)'}],
@@ -112,13 +117,17 @@ var REV=null;
 function nameEn(t){/* 人物名(カタカナ)→ 英語名。人物データ(IDX.jp)の対応から引く */
   if(REV===null){REV={};try{if(typeof IDX!=='undefined'&&IDX.jp)Object.keys(IDX.jp).forEach(function(k){var j=IDX.jp[k];if(j&&!REV[j])REV[j]=k})}catch(e){}}
   return REV[t]||null}
-function tr(s){
+var MORE=(window.I18N_MORE&&window.I18N_MORE[LANG])||null;
+function tr0(s){
   var t=s.replace(/\s+/g,' ').trim();if(!t)return null;
   if(Object.prototype.hasOwnProperty.call(D,t))return D[t];
   for(var i=0;i<RX.length;i++){var m=RX[i][0].exec(t);if(m)return RX[i][1](m)}
   var nm=nameEn(t);if(nm)return nm;
   return null;
 }
+function tr(s){var r=tr0(s);
+  if(r!=null&&MORE){var pm=/^Search people & companies \(([\d,]+) people\) e\.g\./.exec(r);if(pm&&MORE['Search people & companies'])return MORE['Search people & companies']+' ('+pm[1]+') '+({zh:'例:',ko:'예:',es:'ej.:',fr:'ex. :',de:'z. B.'}[LANG]||'e.g.')+' Altman / Apple'}
+  if(r!=null&&MORE&&Object.prototype.hasOwnProperty.call(MORE,r))return MORE[r];return r}
 window.i18nTr=tr;
 var ATTRS=['placeholder','aria-label','title','label','alt'];
 function doText(n){var v=n.nodeValue;if(!v||n.__en===v||!/[぀-ヿ㐀-鿿]/.test(v))return;var r=tr(v);if(r!=null){var lead=(v.match(/^\s*/)||[''])[0],trail=(v.match(/\s*$/)||[''])[0];n.__ja=v;n.__en=lead+r+trail;n.nodeValue=n.__en}}
