@@ -27,7 +27,11 @@ def get(url):
     return None
 def jget(url):
     b = get(url); return json.loads(b) if b else None
-def strip(s): return html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
+def strip(s):
+    t = html.unescape(re.sub(r'<[^>]+>', '', s or '')).strip()
+    t = re.sub(r'https?://\S+', '', t)            # 作者欄に入っているURLは外す
+    t = re.sub(r'[\[\]]', '', t)
+    return re.sub(r'\s{2,}', ' ', t).strip(' /,;')
 QID = {'Elon Musk': 'Q317521', 'Geoffrey Hinton': 'Q92894'}  # 検索で出ない人は番号を直接指定
 def find(name):
     if name in QID: return QID[name]
@@ -66,9 +70,9 @@ def main():
     except Exception: pass
     for name, ja in PEOPLE:
         r, why = one(name)
-        if not r and why in ('Wikidataで見つからない', 'Commonsで読めない', '画像を取れない'):
+        if not r and why in ('Wikidataで見つからない', 'Commonsで読めない', '画像を取れない', '画像なし'):
             time.sleep(3); r, why = one(name)
-        if not r and name in old and why.startswith(('Wikidata', 'Commons', '画像を取')) and os.path.exists(os.path.join(OUT, old[name]['f'])): r = old[name]  # 通信の失敗のときは前回の記録を残す
+        if not r and name in old and why.startswith(('Wikidata', 'Commons', '画像を取', '画像なし')) and os.path.exists(os.path.join(OUT, old[name]['f'])): r = old[name]  # 通信の失敗のときは前回の記録を残す
         if r: r['ja'] = ja; res[name] = r; print('OK ', name, r['lic'], '|', r['by'][:30])
         else: ng.append((name, why)); print('NG ', name, why)
         time.sleep(0.4)
