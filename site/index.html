@@ -47,15 +47,16 @@
 <title>AI企業の相関図</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kurenaido&display=swap">
 <style>
 /* 台帳・紙の資料風(2026/11/26 作り直し)。人と金の流れを、印刷された台帳を読むように見せる。
    色は必ず変数で。ライト・ダークの両方で読めるように、意味の色(--active など)は JS が使うので残してある。 */
 :root{
-  --bg:#fff7e3; --surface:#fffdf6; --fg:#14181f; --muted:#5a616c; --line:#dccfa8; --rule:#14181f; --edge:#b4a57c;
+  --bg:#f3ead6; --surface:#faf4e4; --fg:#1b2030; --muted:#5d5a52; --line:#d6c8a4; --rule:#1b2030; --edge:#a89a78;
+  --vm:#cf3f26; --vm-ink:#fff6e6; --ind:#27396b; --must:#c4922b; --kura:"Zen Kurenaido","Yomogi","Hiragino Maru Gothic ProN",cursive;
   --active:#1d7a64; --left:#a8601f; --invest:#2c5b8a; --org:#7a818c; --core:#14181f;
   --conflict:#e0452b; --pink:#9e3d70; --deal:#86650f; --uses:#3a7a39;
-  --ink-soft:#fbeec8; --accent:#e0452b;
+  --ink-soft:#eadfc2; --accent:#e0452b;
   --pop:#0fa88a; --pop-ink:#06352c; --lemon:#e9f25a; --sky:#5aa9e6; --sun:#f5a623; --berry:#d8508f;
   --font-head:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --font-body:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
@@ -64,11 +65,11 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f1317; --surface:#161b21; --fg:#e9e6dd; --muted:#959ca6; --line:#2b323b; --rule:#e9e6dd;
   --active:#38c4a5; --left:#f0a060; --invest:#8fa6e8; --org:#959ca6; --core:#e9e6dd; --conflict:#f2735a; --pink:#f08cbc; --deal:#e6bd55; --uses:#7fcb84;
-  --ink-soft:#1d232a; --accent:#f2735a; --edge:#2b323b; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}}
+  --ink-soft:#1d232a; --accent:#f2735a; --edge:#2b323b; --vm:#ff7d5f; --vm-ink:#1a1411; --ind:#9fb2f0; --must:#e6bd55; --kura:"Zen Kurenaido","Yomogi","Hiragino Maru Gothic ProN",cursive; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1317; --surface:#161b21; --fg:#e9e6dd; --muted:#959ca6; --line:#2b323b; --rule:#e9e6dd;
   --active:#38c4a5; --left:#f0a060; --invest:#8fa6e8; --org:#959ca6; --core:#e9e6dd; --conflict:#f2735a; --pink:#f08cbc; --deal:#e6bd55; --uses:#7fcb84;
-  --ink-soft:#1d232a; --accent:#f2735a; --edge:#2b323b; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}
+  --ink-soft:#1d232a; --accent:#f2735a; --edge:#2b323b; --vm:#ff7d5f; --vm-ink:#1a1411; --ind:#9fb2f0; --must:#e6bd55; --kura:"Zen Kurenaido","Yomogi","Hiragino Maru Gothic ProN",cursive; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14.5px;line-height:1.7;
   padding-block:28px 56px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
@@ -158,8 +159,8 @@ body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(30px,5vw,46px)
 @media (prefers-reduced-motion:reduce){.hm-root .hggrid>button{transition:none}}
 @media (max-width:600px){.hm-root .hggrid{grid-template-columns:1fr 1fr!important;gap:10px!important}.hm-root .hggrid>button{min-height:96px;padding:12px!important}.hm-root .hggrid>button small{font-size:11.5px}}
 /* 2026/12/19 UI改善②: 配色と文字の刷新。差し色(--pop など)は変数。見出しは太いゴシック、確かさの印は丸い札 */
-:root{--font-head:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
-header h1{font-weight:800;letter-spacing:0}
+:root{--font-head:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif}
+header h1{font-weight:800;letter-spacing:.01em}
 h2,h3{font-weight:700;letter-spacing:0}
 .cf{border-radius:999px;padding:0 8px;background:color-mix(in srgb,currentColor 11%,var(--surface));font-size:11px}
 .hm-root .hm-lead b{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--lemon) 75%,transparent) 55%)}
@@ -237,6 +238,119 @@ body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(36px,6.4vw,68p
 @media (prefers-reduced-motion:reduce){.hm-root .hm-hot-track{scroll-behavior:auto}.hm-root .hm-hot-nav button{transition:none}}
 body:has(.main:not([hidden])) #note[data-joke]::before{content:attr(data-joke);display:block;width:fit-content;max-width:100%;margin:0 0 8px;padding:6px 14px;border-radius:999px 999px 999px 6px;background:var(--lemon);color:var(--pop-ink);font-weight:700;font-size:13px;box-shadow:0 3px 0 color-mix(in srgb,var(--pop-ink) 30%,transparent)}
 body:has(.main:not([hidden])) #title{background:linear-gradient(transparent 70%,color-mix(in srgb,var(--lemon) 55%,transparent) 70%);width:fit-content;max-width:100%}
+/* 2026/12/19 UI改善⑦: 独自のデザイン。台帳(紙・インク・朱)の世界観。明朝の見出し+ゴシックの本文+等幅の注記、朱色1色+藍、写真と線で「つながり」を見せる。
+   丸いカード・パステル・絵文字をやめ、目次の一覧・罫線・朱の印・手書きの欄外メモにした。色は変数、ダークは朱を明るい朱に */
+.cf{border-radius:2px;background:transparent;border-width:1.5px;font-size:10.5px;padding:0 5px;letter-spacing:.04em}
+.logo{display:inline-flex;align-items:center;gap:10px;margin:0 0 10px;text-decoration:none;color:var(--fg)}
+.logo svg{width:44px;height:30px;flex:none}
+.logo b{font-family:var(--font-head);font-size:22px;font-weight:800;letter-spacing:.06em;line-height:1}
+.logo small{font-family:var(--font-mono);font-size:10px;letter-spacing:.22em;color:var(--muted);display:block;margin-top:3px}
+.logo .lg-l{stroke:var(--fg);stroke-width:2;fill:none;stroke-linecap:round}
+.logo .lg-d{fill:var(--vm)}.logo .lg-d2{fill:var(--fg)}
+body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(28px,6vw,64px);line-height:1.12;letter-spacing:.01em;font-weight:800;background:none;border-bottom:0;padding-bottom:6px;display:block}
+body:has(#feedview:not([hidden]) .hm-root) #title::after{content:"";display:block;width:84px;height:6px;margin-top:10px;background:var(--vm)}
+.hm-root{padding-top:4px}
+.hm-root .hm-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:8px 40px;align-items:center;margin:20px 0 56px;padding:28px 0 0;border-top:3px double var(--rule)}
+.hm-root .hm-hero::before{display:none}
+.hm-root .hm-kicker{font-family:var(--font-mono);font-size:12px;letter-spacing:.16em;color:var(--vm);margin:0 0 14px;font-weight:600}
+.hm-root .hm-lead{font-family:var(--font-head);font-size:clamp(22px,2.8vw,32px);font-weight:700;line-height:1.55;margin:0 0 14px}
+.hm-root .hm-lead b{background:none;color:var(--vm);font-weight:800;border-bottom:3px solid var(--vm)}
+.hm-root .hm-sub{font-size:15px;color:var(--muted);line-height:1.9;margin:0 0 24px;max-width:34em}
+.hm-root .hm-cta{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:0 0 26px}
+.hm-root .hm-btn{font:inherit;font-weight:700;cursor:pointer;border-radius:0;transition:transform .15s,box-shadow .15s}
+.hm-root .hm-btn1{background:var(--fg);color:var(--bg);border:2px solid var(--fg);min-height:50px;padding:0 24px;font-size:16px;letter-spacing:.04em;box-shadow:5px 5px 0 var(--vm);display:inline-flex;align-items:center;gap:12px}
+.hm-root .hm-btn1:hover,.hm-root .hm-btn1:focus-visible{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--vm);opacity:1}
+.hm-root .hm-btn1:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--vm)}
+.hm-root .hm-btn2{background:none;border:0;border-bottom:2px solid var(--fg);padding:4px 0;min-height:0;font-size:15px;color:var(--fg)}
+.hm-root .hm-btn2:hover{color:var(--vm);border-color:var(--vm);opacity:1;transform:none}
+.hm-root .hm-joke{display:block;margin:0;padding:6px 0 0 18px;max-width:28em;background:none;box-shadow:none;border-radius:0;border-left:2px solid var(--vm);font-family:var(--kura);font-weight:400;font-size:18px;line-height:1.7;color:var(--fg);transform:rotate(-1deg);cursor:pointer}
+.hm-root .hm-joke:active{transform:rotate(-1deg) translateY(1px);box-shadow:none}
+.hm-root .hm-hero-r{position:relative;aspect-ratio:1/.98;min-width:0}
+.hm-root .hm-hero-r svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hm-root .hm-hero-r path{fill:none;stroke:var(--fg);stroke-width:.7;stroke-linecap:round;stroke-dasharray:1.6 1.2}
+.hm-root .hm-hero-r .hm-l2{stroke:var(--vm);stroke-dasharray:none;stroke-width:.9}
+.hm-root .hm-hero-r .hm-l3{stroke:var(--ind)}
+.hm-root .hm-d{fill:var(--vm)}
+.hm-root .hm-lb{position:absolute;font-family:var(--kura);font-size:clamp(13px,1.5vw,17px);color:var(--vm);background:var(--bg);padding:0 6px;transform:rotate(-4deg)}
+.hm-root .hm-lb1{left:42%;top:19%}.hm-root .hm-lb2{left:70%;top:58%;transform:rotate(5deg)}.hm-root .hm-lb3{left:1%;top:52%;transform:rotate(-8deg);color:var(--ind)}
+.hm-root .hm-ph{position:absolute;margin:0;width:31%;background:var(--surface);padding:6px 6px 8px;border:1px solid var(--line);box-shadow:4px 4px 0 color-mix(in srgb,var(--fg) 16%,transparent)}
+.hm-root .hm-ph-im{display:block;aspect-ratio:4/5;overflow:hidden;background:var(--vm)}
+.hm-root .hm-ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;filter:grayscale(.15) contrast(1.02);mix-blend-mode:multiply}
+.hm-root .hm-ph figcaption{margin-top:5px;line-height:1.35}
+.hm-root .hm-ph b{display:block;font-family:var(--font-head);font-size:13px}
+.hm-root .hm-ph small{display:block;font-family:var(--font-mono);font-size:8.5px;color:var(--muted);overflow-wrap:anywhere}
+.hm-root .hm-ph-a{left:2%;top:4%;transform:rotate(-3deg)}
+.hm-root .hm-ph-b{right:0;top:30%;transform:rotate(2.5deg)}
+.hm-root .hm-ph-b .hm-ph-im{background:var(--ind)}
+.hm-root .hm-ph-c{left:20%;bottom:0;transform:rotate(-1.5deg)}
+.hm-root .hm-ph-c .hm-ph-im{background:var(--must)}
+.hm-root .hm-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:34px 0 0;padding:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.hm-root .hm-stats>div{padding:16px 18px;border-left:1px solid var(--line)}
+.hm-root .hm-stats>div:first-child{border-left:0;padding-left:0}
+.hm-root .hm-stats dt{font-family:var(--font-head);font-size:clamp(30px,4.4vw,50px);font-weight:800;line-height:1.05;color:var(--fg);letter-spacing:0}
+.hm-root .hm-stats dd{margin:6px 0 0;font-family:var(--font-mono);font-size:11px;letter-spacing:.04em;color:var(--muted);line-height:1.6}
+.hm-root .hm-toc{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;counter-reset:none}
+.hm-root .hm-toc li{border-top:1px solid var(--rule)}
+.hm-root .hm-toc li:first-child{grid-column:1/-1;border-top:3px double var(--rule);margin-bottom:6px}
+.hm-root .hm-toc-i{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 18px;align-items:baseline;text-align:left;font:inherit;background:none!important;border:0!important;border-radius:0!important;padding:18px 4px!important;color:var(--fg);cursor:pointer;position:relative}
+.hm-root .hm-no{font-family:var(--font-head);font-weight:800;font-size:34px;line-height:1;color:var(--vm);min-width:1.6em}
+.hm-root .hm-tt b{display:block;font-family:var(--font-head);font-size:20px;font-weight:800;line-height:1.3}
+.hm-root .hm-tt small{display:block;margin-top:3px;font-size:13px;color:var(--muted)}
+.hm-root .hm-ar{font-family:var(--font-mono);font-size:20px;transition:transform .15s}
+.hm-root .hm-toc-i:hover .hm-tt b,.hm-root .hm-toc-i:focus-visible .hm-tt b{box-shadow:inset 0 -.4em 0 color-mix(in srgb,var(--vm) 30%,transparent)}
+.hm-root .hm-toc-i:hover .hm-ar{transform:translateX(6px);color:var(--vm)}
+.hm-root .hm-toc li:first-child .hm-no{font-size:64px}
+.hm-root .hm-toc li:first-child .hm-tt b{font-size:clamp(26px,3.4vw,38px)}
+.hm-root .hm-toc li:first-child .hm-tt small{font-size:15px}
+.hm-root .hm-hot{margin:0 0 56px}
+.hm-root .hm-hot-head{border-top:3px double var(--rule);padding-top:12px}
+.hm-root .hm-hot-head h3{font-size:24px;font-weight:800}
+.hm-root .hm-hot-head small{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em}
+.hm-root .hm-hot-nav button{border-radius:0;border:1.5px solid var(--fg);background:var(--surface);width:44px;height:38px;font-family:var(--font-mono)}
+.hm-root .hm-hot-nav button:hover{background:var(--vm);color:var(--vm-ink);transform:none}
+.hm-root .hm-hot-card{border-radius:0;border:0;border-top:1px solid var(--rule);background:transparent;padding:14px 4px 4px 0;display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:14px;row-gap:4px;align-content:start}
+.hm-root .hm-hot-card:nth-child(n){border-top-color:var(--rule)}
+.hm-root .hm-hot-who{display:contents}
+.hm-root .hm-hot-who img{grid-row:1/4;width:84px;height:104px;border-radius:0;border:0;box-shadow:5px 5px 0 var(--vm);object-fit:cover;object-position:center 18%;background:var(--vm);mix-blend-mode:normal;margin-bottom:6px}
+.hm-root .hm-hot-card:nth-child(even) .hm-hot-who img{box-shadow:5px 5px 0 var(--ind)}
+.hm-root .hm-hot-card:nth-child(3n) .hm-hot-who img{box-shadow:5px 5px 0 var(--must)}
+.hm-root .hm-hot-who b{grid-column:2;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;color:var(--vm);font-weight:600}
+.hm-root .hm-hot-t{grid-column:2;font-family:var(--font-head);font-size:15.5px;font-weight:700;line-height:1.6}
+.hm-root .hm-hot-m{grid-column:2}
+.hm-root .hm-hot-c{grid-column:1/-1;margin-top:6px;padding-top:6px;border-top:1px dotted var(--line)}
+.hm-root h3:has(.hgtoggle){margin:38px 0 6px!important;padding:0 0 6px;border-bottom:1px solid var(--rule)}
+.hm-root .hgtoggle{border:0!important;padding:4px 0!important;font-family:var(--font-head)!important;font-size:21px!important;font-weight:800!important}
+.hm-root .hgtoggle small{font-family:var(--font-mono);font-size:11px!important}
+.hm-root .hggrid{gap:0 40px!important;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))!important}
+.hm-root .hggrid>button{display:block;min-height:0;border:0!important;border-bottom:1px dotted var(--edge)!important;border-radius:0!important;background:none!important;padding:12px 2px!important;box-shadow:none;transform:none!important;position:relative}
+.hm-root .hggrid>button b{font-family:var(--font-head);font-size:16px!important}
+.hm-root .hggrid>button small{display:block;margin-top:2px;font-size:12.5px}
+.hm-root .hggrid>button::after{content:"→";position:absolute;right:2px;top:12px;font-family:var(--font-mono);color:var(--vm);opacity:0;transition:opacity .15s,transform .15s}
+.hm-root .hggrid>button:hover::after,.hm-root .hggrid>button:focus-visible::after{opacity:1;transform:translateX(4px)}
+.hm-root .hggrid>button:hover b{box-shadow:inset 0 -.4em 0 color-mix(in srgb,var(--vm) 28%,transparent)}
+.hm-root .hggrid>button .hmic{display:none}
+.hm-root #hgall,.hm-root #hgnone{border-radius:0!important;font-family:var(--font-mono)!important;font-size:11px!important}
+body:has(.main:not([hidden])) #note[data-joke]::before{border-radius:0;background:none;box-shadow:none;color:var(--fg);font-family:var(--kura);font-weight:400;font-size:16px;padding:2px 0 2px 12px;border-left:2px solid var(--vm);transform:rotate(-.6deg)}
+.hm-root .hm-lead b{background:none!important}
+.hm-root .hm-btn1{box-shadow:5px 5px 0 var(--vm)!important}.hm-root .hm-btn1:hover,.hm-root .hm-btn1:focus-visible{box-shadow:7px 7px 0 var(--vm)!important}.hm-root .hm-btn1:active{box-shadow:1px 1px 0 var(--vm)!important}
+.hm-root .hm-stats dt{color:var(--fg)!important}
+body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
+#uxguide{border-radius:0!important;border:1px solid var(--rule)!important;border-left:6px solid var(--vm)!important;background:var(--surface)!important}
+#uxguide a,#uxfavbox span{border-radius:0!important}
+#uxguide summary{font-family:var(--font-head);font-size:17px!important}
+.hm-root .hm-hero{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.hm-root .hm-ph{width:30%}
+@media (max-width:760px){
+ .hm-root .hm-hero{grid-template-columns:minmax(0,1fr);gap:26px}
+ .hm-root .hm-hero-r{order:3;max-width:420px;margin:0 auto;width:100%}
+ .hm-root .hm-stats>div{padding:12px 8px}
+ .hm-root .hm-toc{grid-template-columns:minmax(0,1fr)}
+ .hm-root .hm-toc li:first-child .hm-no{font-size:48px}
+ .hm-root .hm-no{font-size:28px}
+ .hm-root .hm-hot-card{flex-basis:min(330px,88%)}
+ .hm-root .hggrid{grid-template-columns:minmax(0,1fr)!important}
+}
+@media (prefers-reduced-motion:reduce){.hm-root .hm-btn,.hm-root .hm-ar,.hm-root .hggrid>button::after{transition:none}}
 @media (prefers-reduced-motion:reduce){.hm-root .hm-joke-ic{animation:none}.hm-root .hm-tile,.hm-root .hm-tile .hmic,.hm-root .hggrid>button,.hm-root .hggrid>button .hmic{transition:none}.hm-root .hm-tile:hover,.hm-root .hm-tile:nth-child(even):hover{transform:none}.hm-root .hm-tile:hover .hmic,.hm-root .hggrid>button:hover .hmic{transform:none}}
 /* 2026/12/19 UI改善③: トップに大きな色つきタイル(主な入口6つ)。文字は濃い色で固定し、ライト・ダークで読める */
 .hm-root .hm-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 10px}
@@ -334,6 +448,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 
 <div class="wrap">
   <div class="searchbox">
+    <a class="logo" href="#home" aria-label="AI相関図 ホームへ"><svg viewBox="0 0 44 30" aria-hidden="true"><path class="lg-l" d="M7 22 L21 7 L37 20 M21 7 L26 26"/><circle class="lg-d2" cx="7" cy="22" r="4"/><circle class="lg-d" cx="21" cy="7" r="5"/><circle class="lg-d2" cx="37" cy="20" r="3.4"/><circle class="lg-d2" cx="26" cy="26" r="2.6"/></svg><span><b>AI相関図</b><small>SOUKANZU LEDGER</small></span></a>
     <nav id="topnav" aria-label="メインメニュー"><label class="navsel"><span>メニュー</span><select id="topsel" aria-label="ページを選ぶ"><optgroup label="見る・調べる"><option value="home">ホーム</option><option value="company">企業の相関図</option><option value="common">共通のつながり</option><option value="invest">出資の一覧</option><option value="rank">ランキング</option></optgroup><optgroup label="企業の一覧"><option value="su">スタートアップ一覧</option><option value="uni">ユニコーン</option><option value="jpsu">日本のスタートアップ</option><option value="world">世界の企業</option><option value="all">全企業リスト</option><option value="vc">VC・投資家</option></optgroup><optgroup label="お金と人の動き"><option value="rel">ニュース</option><option value="money">お金の流れ</option><option value="move">人材の移籍</option><option value="extl">幹部の年表</option><option value="musk">マスク関連の共通点</option><option value="flow">人材の流れ</option><option value="outfit">装いとブランド</option></optgroup><optgroup label="調査・解説"><option value="finds">調査の新着</option><option value="cf">確かさの一覧</option><option value="xlearn">AIの新着解説</option><option value="agents">調査エージェント</option></optgroup><optgroup label="その他"><option value="interview">インタビュー集</option><option value="fun">おもしろ</option></optgroup></select></label><button type="button" data-h="home">ホーム</button><button type="button" data-h="company">企業の相関図</button><button type="button" data-h="common">共通のつながり</button><button type="button" data-h="invest">出資の一覧</button><button type="button" data-h="rank">ランキング</button><button type="button" data-h="su">スタートアップ一覧</button><button type="button" data-h="uni">ユニコーン</button><button type="button" data-h="jpsu">日本のスタートアップ</button><button type="button" data-h="world">世界の企業</button><button type="button" data-h="all">全企業リスト</button><button type="button" data-h="vc">VC・投資家</button><button type="button" data-h="rel">ニュース</button><button type="button" data-h="money">お金の流れ</button><button type="button" data-h="move">人材の移籍</button><button type="button" data-h="extl">幹部の年表</button><button type="button" data-h="flow">人材の流れ</button><button type="button" data-h="finds">調査の新着</button><button type="button" data-h="cf">確かさの一覧</button><button type="button" data-h="xlearn">AIの新着解説</button><button type="button" data-h="interview">インタビュー集</button><button type="button" data-h="fun">おもしろ</button><button type="button" data-h="agents">調査エージェント</button></nav>
     <input type="search" id="q" placeholder="人・企業を検索(例: 孫正義 / Altman / Apple)  「/」キーで移動" autocomplete="off" aria-label="人・企業を検索" role="combobox" aria-expanded="false" aria-controls="qres">
     <ul id="qres" role="listbox" hidden></ul>
@@ -37923,7 +38038,7 @@ function build(key,drill){
   const C=COMPANIES[key];
   document.getElementById('title').textContent=C.min>=2026?`${C.name} 経営陣の図(2026年11月時点)`:`${C.name} 相関図 ${C.min} → 2026`;
   document.getElementById('note').textContent=C.note;
-  {const CJ=['点を押すと、その人の経歴と出典が出ます。','線の色は関係の種類。まずは金色(取引)に注目すると面白いです。','ドラッグで点を動かせます。好きな並べ方にどうぞ。','出資の線をたどると、意外な「ご近所さん」が見つかります。'];document.getElementById('note').dataset.joke='💡 '+CJ[Math.floor(Math.random()*CJ.length)]}
+  {const CJ=['点を押すと、その人の経歴と出典が出ます。','線の色は関係の種類。まずは金色(取引)に注目すると面白いです。','ドラッグで点を動かせます。好きな並べ方にどうぞ。','出資の線をたどると、意外な「ご近所さん」が見つかります。'];document.getElementById('note').dataset.joke='ひとこと: '+CJ[Math.floor(Math.random()*CJ.length)]}
   document.title=`${C.name} 相関図`;
   slider.min=C.min;year=2026;slider.value=year;sel=null;
   const root=ctrail[0]||key;
@@ -39984,16 +40099,29 @@ function showHome(){
     for(const h of items){if(out.length>=12)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
       for(const [k,v] of names){const last=k.split(' ').pop();if(h.t.includes(k)||(last.length>=6&&h.t.includes(last))||(v.ja||[]).some(a=>jaOk(h.t,a))){seen.add(key);out.push({h,k,v});break}}}
     return out}catch(e){return[]}})();
-  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>🔥 注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
+  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
+  /* 2026/12/19 UI改善⑦: ホームの絵。自由ライセンスの人物写真を、手描き風の線でつなぐ(相関図そのものを見せる)。写真の撮影者・ライセンスは各写真の下に必ず出す */
+  const heroArt=(()=>{try{if(typeof PORTRAITS==='undefined')return'';
+    const pref=['Sam Altman','Demis Hassabis','Masayoshi Son','Satya Nadella','Sundar Pichai','Mark Zuckerberg','Ilya Sutskever'].filter(k=>PORTRAITS[k]);
+    if(pref.length<3)return'';
+    for(let i=pref.length-1;i>0;i--){const r=Math.floor(Math.random()*(i+1));[pref[i],pref[r]]=[pref[r],pref[i]]}
+    const pos=[['a','出資'],['b','元同僚'],['c','取引']];
+    const ph=pref.slice(0,3).map((k,n)=>{const v=PORTRAITS[k];return `<figure class="hm-ph hm-ph-${pos[n][0]}"><span class="hm-ph-im"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="120" height="150" loading="eager"></span><figcaption><b>${esc(k)}</b><small>写真: ${esc(v.by)} / ${esc(v.lic)}</small></figcaption></figure>`}).join('');
+    return `<div class="hm-hero-r" aria-label="人物を線でつなぐ図"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path class="hm-l1" d="M26 25 C 40 20, 52 34, 71 38"/><path class="hm-l2" d="M72 46 C 68 62, 56 70, 41 78"/><path class="hm-l3" d="M30 36 C 24 52, 30 62, 36 70"/><circle class="hm-d" cx="48" cy="29" r="1.6"/><circle class="hm-d" cx="62" cy="62" r="1.6"/><circle class="hm-d" cx="27" cy="54" r="1.6"/></svg><span class="hm-lb hm-lb1">${pos[0][1]}</span><span class="hm-lb hm-lb2">${pos[1][1]}</span><span class="hm-lb hm-lb3">${pos[2][1]}</span>${ph}</div>`}catch(e){return''}})();
   const HMICON={company:'🏢',common:'🤝',compare:'⚖️',invest:'💰',rank:'📈',uni:'🦄',rel:'📰',money:'🔄',move:'🚀',outfit:'👔',flow:'🌊',musk:'🛰️',extl:'🕰️',cf:'✅',interview:'🎙️',fun:'✨',xlearn:'🤖',agents:'🛠️',finds:'🔎',su:'🌱',jpsu:'🗾',all:'📚',world:'🌏',vc:'🏦',jp:'🏯',ipo:'🔔'};
-  FEEDEL.innerHTML=`<div class="hm-root" style="max-width:880px;margin:0 auto;padding:8px 0 40px">
-   <section class="hm-hero"><p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで。</p>
-    <p class="hm-sub">会社や人を選ぶと、だれが・どこに・いくら出資したか、どこからどこへ移ったかが、線でつながって見えます。</p>
-    <p class="hm-joke" id="hmjoke"><span class="hm-joke-ic" aria-hidden="true">💡</span><span id="hmjoketx"></span></p>
-    <div class="hm-cta"><button type="button" class="hm-btn hm-btn1" id="hmsearch">会社・人を探す</button><button type="button" class="hm-btn hm-btn2" data-h="company">OpenAIの相関図を開く →</button></div>
-    <dl class="hm-stats"><div><dt>${nCo.toLocaleString()}</dt><dd>社の相関図</dd></div><div><dt>10万超</dt><dd>名の人物</dd></div><div><dt>5種類</dt><dd>の確かさの印<br>(公式・開示・本人・報道・推定)</dd></div></dl></section>
+  FEEDEL.innerHTML=`<div class="hm-root" style="padding:8px 0 40px">
+   <section class="hm-hero">
+    <div class="hm-hero-l">
+     <p class="hm-kicker">企業と人の相関図 ― 出典つきの台帳</p>
+     <p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで。</p>
+     <p class="hm-sub">会社や人を選ぶと、だれが・どこに・いくら出資したか、どこからどこへ移ったかが、線でつながって見えます。</p>
+     <div class="hm-cta"><button type="button" class="hm-btn hm-btn1" id="hmsearch">会社・人を探す<span aria-hidden="true">→</span></button><button type="button" class="hm-btn hm-btn2" data-h="company">OpenAIの相関図を開く</button></div>
+     <p class="hm-joke" id="hmjoke" role="button" tabindex="0"><span id="hmjoketx"></span></p>
+    </div>
+    ${heroArt}
+    <dl class="hm-stats"><div><dt>${nCo.toLocaleString()}</dt><dd>社の相関図</dd></div><div><dt>10万超</dt><dd>名の人物</dd></div><div><dt>5種類</dt><dd>の確かさの印<br>公式・開示・本人・報道・推定</dd></div></dl></section>
    <div style="display:flex;gap:8px;margin:0 0 4px"><button type="button" id="hgall" data-o="1" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて開く</button><button type="button" id="hgnone" data-o="0" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて閉じる</button></div>
-   <div class="hm-tiles" role="group" aria-label="主な入口">${[['company','企業の相関図','社長・経営陣・出資者のつながり','--pop'],['common','2社の共通のつながり','営業先との接点探しに','--sky'],['move','AI人材の移籍マップ','だれがどこへ移ったか','--sun'],['money','AIマネーの循環','お金の流れを図で','--berry'],['extl','幹部の年表','入社・退社を時系列で','--lemon'],['invest','出資の一覧','だれがどこに出資したか','--pop']].map(t=>`<button type="button" class="hm-tile" data-h="${t[0]}" style="--tc:var(${t[3]})"><span class="hmic" aria-hidden="true">${HMICON[t[0]]||''}</span><b>${t[1]}</b><small>${t[2]}</small><span class="hm-go" aria-hidden="true">→</span></button>`).join('')}</div>
+   <ol class="hm-toc" aria-label="主な入口">${[['company','企業の相関図','社長・経営陣・出資者のつながりを、線でたどる'],['common','2社の共通のつながり','営業先との接点探しに'],['move','AI人材の移籍マップ','だれがどこへ移ったか'],['money','AIマネーの循環','お金の流れを図で'],['extl','幹部の入れ替わり年表','入社・退社を時系列で'],['invest','出資の一覧','だれがどこに出資したか']].map((t,n)=>`<li><button type="button" class="hm-toc-i" data-h="${t[0]}"><span class="hm-no" aria-hidden="true">${String(n+1).padStart(2,'0')}</span><span class="hm-tt"><b>${t[1]}</b><small>${t[2]}</small></span><span class="hm-ar" aria-hidden="true">→</span></button></li>`).join('')}</ol>
    ${hotHtml}
    ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><span class="hmic" aria-hidden="true">${HMICON[c[0]]||'•'}</span><b style="font-size:16px">${c[1]}</b><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
    <h3 style="margin:28px 0 8px;font-size:15px">調査のようす</h3>
@@ -40002,7 +40130,7 @@ function showHome(){
    ${news.length?`<ul style="list-style:none;padding:0;margin:0">${news.map(h=>`<li style="padding:7px 0;border-bottom:1px solid var(--line)"><small style="color:var(--muted)">${esc(h.d)} ${esc(h.s)}</small><br><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></li>`).join('')}</ul><p style="margin:8px 0"><a href="#" id="homenews">ニュースをすべて見る ▸</a></p>`:'<p class="note">ニュースはまだありません。</p>'}
    <p class="note" style="margin-top:22px">${esc(upd)}</p></div>`;
   const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
-  const JOKES=['ひとこと: 友だちの友だちを順にたどると、だいたい出資者に着きます。','ひとこと: 社長の名前を知らなくても、線をたどれば会えます(たぶん)。','ひとこと: AIの話は、お金の流れを見ると急に腑に落ちます。','ひとこと: 点を押すたびに、出典が出てきます。うわさ話は入れません。','ひとこと: 移籍マップを見ると、人材の引っ越しシーズンがわかります。','ひとこと: 1,923社の「だれと仲良し?」を一気に見られます。'];
+  const JOKES=['友だちの友だちを順にたどると、だいたい出資者に着きます。','社長の名前を知らなくても、線をたどれば会えます(たぶん)。','AIの話は、お金の流れを見ると急に腑に落ちます。','点を押すたびに、出典が出てきます。うわさ話は入れません。','移籍マップを見ると、人材の引っ越しシーズンがわかります。','1,923社の「だれと仲良し?」を一気に見られます。'];
   const jt=document.getElementById('hmjoketx');if(jt){jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)];const jp=document.getElementById('hmjoke');jp.addEventListener('click',()=>{jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)]});jp.setAttribute('role','button');jp.tabIndex=0;jp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jp.click()}})}
   {const tr=document.getElementById('hottrack');if(tr){const st=()=>Math.max(200,tr.querySelector('.hm-hot-card').offsetWidth+12);const pv=document.getElementById('hotprev'),nx=document.getElementById('hotnext');if(pv)pv.addEventListener('click',()=>tr.scrollBy({left:-st(),behavior:'smooth'}));if(nx)nx.addEventListener('click',()=>tr.scrollBy({left:st(),behavior:'smooth'}))}}
   const hs=document.getElementById('hmsearch');if(hs)hs.addEventListener('click',()=>{const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}});
