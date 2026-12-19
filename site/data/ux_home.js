@@ -10,7 +10,7 @@
   const saveFavs=a=>LS.set('uxFavs',JSON.stringify(a.slice(0,50)));
   const HOME_TITLE='企業と人のつながりを見る';
   const curLabel=()=>{const t=(document.getElementById('title')||{}).textContent||'';return t.replace(/\s*相関図.*$/,'').replace(/\s*プロフィール$/,'').trim()||location.hash};
-  const isHome=()=>(document.getElementById('title')||{}).textContent===HOME_TITLE;
+  const isHome=()=>(document.getElementById('title')||{}).textContent===HOME_TITLE||(document.getElementById('title')||{}).textContent==='iM.....a';
   /* ---- ★ボタン ---- */
   let fb=null;
   function paintFav(){

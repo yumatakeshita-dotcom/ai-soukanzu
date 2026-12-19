@@ -366,7 +366,7 @@ body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
 .pl{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding-bottom:12px;border-bottom:3px double var(--rule)}
 .pl-ph{width:96px;height:120px;background:var(--vm);box-shadow:5px 5px 0 var(--ind);overflow:hidden;display:flex;align-items:center;justify-content:center}
 .pl-ph img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
-.pl-ini{font-family:var(--font-head);font-weight:800;font-size:34px;color:var(--vm-ink)}
+.pl-ini{font-family:var(--font-head);font-weight:800;font-size:34px;color:var(--vm-ink);display:flex;align-items:center;justify-content:center;width:100%;height:100%}
 .pl-tx h2{border:0!important;padding:0!important;margin:0;font-size:26px!important}
 .pl-tx h2::after{display:none!important}
 .pl-en{margin:2px 0 8px;font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;color:var(--muted)}
@@ -389,6 +389,21 @@ body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
 .cl .pl-n{gap:6px 22px}.cl .pl-n b small{font-size:13px;margin-left:1px}
 body:has(#feedview:not([hidden])) #cledger{display:none}
 .cl-s{margin-top:6px;font:11px/1.4 'IBM Plex Mono',monospace;color:var(--muted)}
+/* UI改善⑫: ホームは検索欄が一番大きい / 「広げる」ボタン / スマホで点を押しやすく・説明を下に出す / 頭文字の色分け / 人物の線の濃さ */
+body:has(#feedview:not([hidden]) .hm-root) #q{font-size:clamp(18px,2.4vw,24px);padding:18px 20px;border:2px solid var(--fg);background:var(--surface);box-shadow:5px 5px 0 var(--vm)}
+body:has(#feedview:not([hidden]) .hm-root) .searchbox{padding:14px 0 24px}
+body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(22px,3.2vw,30px)!important;margin-top:18px}
+.expbtn{font:700 13px/1 var(--font-head,inherit);padding:9px 14px;border:2px solid var(--fg);background:var(--surface);color:var(--fg);cursor:pointer;box-shadow:3px 3px 0 var(--vm);margin:6px 8px 6px 0}
+.expbtn[hidden]{display:none}
+.node circle.hit{fill:transparent!important;stroke:none!important;pointer-events:none}
+.sheet-x{display:none}
+.pl-ini.pc0{background:var(--vm);color:var(--vm-ink)}.pl-ini.pc1{background:var(--ind);color:#fff}.pl-ini.pc2{background:var(--must);color:#1b2030}
+.pl-ini.pc3{background:color-mix(in srgb,var(--vm) 55%,var(--ind));color:#fff}.pl-ini.pc4{background:color-mix(in srgb,var(--ind) 60%,var(--must));color:#fff}.pl-ini.pc5{background:color-mix(in srgb,var(--must) 55%,var(--vm));color:#1b2030}
+@media (max-width:760px){
+  .node circle.hit{pointer-events:all}
+  body.sel-open #panel{position:fixed;left:0;right:0;bottom:0;max-height:46vh;overflow:auto;z-index:60;background:var(--surface);border-top:3px double var(--rule);box-shadow:0 -8px 24px rgba(0,0,0,.2);padding:12px 16px 20px;margin:0;width:auto}
+  body.sel-open .sheet-x{display:block;position:sticky;top:0;margin:0 0 8px auto;font:700 13px/1 inherit;padding:8px 12px;border:2px solid var(--fg);background:var(--surface);color:var(--fg);z-index:2}
+}
 @media (max-width:760px){
  .hm-root .hm-hero{grid-template-columns:minmax(0,1fr);gap:26px}
  .hm-root .hm-hero-r{order:3;max-width:420px;margin:0 auto;width:100%}
@@ -585,7 +600,6 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/world.js"></script>
 <script src="data/websites.js"></script>
 <script src="data/exits.js"></script>
-<script src="data/relnews.js"></script>
 <script src="data/movelab.js"></script>
 <script src="data/finds.js"></script>
 <script src="data/watchstatus.js"></script>
@@ -608,6 +622,12 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/fun.js"></script>
 <script src="data/interviews_data.js"></script>
 <script src="data/interviews.js"></script>
+<script>
+/* 2026/12/19 UI改善⑫: ニュース見出し(約10MB)は、最初の表示のあとで読み込む。読み込めるまでは空として扱う */
+var __relP=null;
+function loadRelnews(){if(typeof RELNEWS!=='undefined')return Promise.resolve();if(!__relP)__relP=new Promise(function(res){var sc=document.createElement('script');sc.src='data/relnews.js';sc.onload=res;sc.onerror=res;document.head.appendChild(sc)});return __relP}
+function RN(){return typeof RELNEWS!=='undefined'?RELNEWS:[]}
+</script>
 <script>
 const LEGACY={"openai": {"nodes": [{"id": "pang", "name": "ルオミン・パン", "kind": "p", "from": 2026, "desc": "元AppleからMetaを経て、2026年2月にOpenAIへ移ったと報じられています(AIの基盤の責任者)。", "role": "AI基盤"}, {"id": "zoph", "name": "バレット・ゾフ", "kind": "p", "from": 2026, "desc": "2026年1月にThinking Machines Labから戻ったと報じられています。", "role": "復帰"}, {"id": "metz", "name": "ルーク・メッツ", "kind": "p", "from": 2026, "desc": "2026年1月にThinking Machines Labから戻ったと報じられています。", "role": "復帰"}, {"id": "schoenholz", "name": "サム・ショーンホルツ", "kind": "p", "from": 2026, "desc": "2026年1月にThinking Machines Labから戻ったと報じられています。", "role": "復帰"}, {"id": "meta", "name": "Meta", "kind": "o", "from": 2025, "desc": "パンが2025年に移った先。", "role": "元の移籍先"}, {"id": "periodic", "name": "Periodic Labs", "kind": "o", "from": 2025, "desc": "元OpenAIのVPリアム・フェダスらが設立し、2025年9月に約3億ドルのシードで表に出た、AIで科学の発見を自動化する会社。ダブルクリックで図を開きます。", "role": "元VPが設立"}, {"id": "adept", "name": "Adept", "kind": "o", "from": 2022, "desc": "OpenAIの元VPデビッド・ルアンらが共同創業したAIエージェントの会社。2024年6月にAmazonが創業者5人を採用。ダブルクリックで図を開きます。", "role": "元VPが創業"}, {"id": "covariant", "name": "Covariant", "kind": "o", "from": 2017, "desc": "OpenAIの元研究者ピーター・アビールらが2017年に創業した、ロボット向けAIの会社。2024年にAmazonが技術ライセンスと人材を獲得。ダブルクリックで図を開きます。", "role": "元研究者が創業"}, {"id": "appliedcompute", "name": "Applied Compute", "kind": "o", "from": 2025, "desc": "OpenAIの技術系の元社員3人が2025年に起こした、企業向けAIエージェントの会社。ダブルクリックで図を開きます。", "role": "元社員が創業"}], "en": {"pang": "Ruoming Pang", "zoph": "Barret Zoph", "metz": "Luke Metz", "schoenholz": "Sam Schoenholz"}, "patch": {"altman": {"desc": "1985年シカゴ生まれ。2005年にスタンフォード大学を中退(2年在籍)し、同年にLooptを共同創業してCEOに(2012年3月にGreen Dotが4,340万ドルで買収)。2011年にY Combinatorのパートナー、2014年2月にポール・グレアムの後任で社長(2019年3月に退任)。2014年にはRedditのCEOを8日間務めました。2015年にOpenAIを共同創業し、2019年3月に専任CEOに。2023年11月17日に取締役会に解任され、同月21日までに復帰が決まりました(従業員約770人のうち700人超が、復帰を求める書簡に署名)。2024年2月にマスクに提訴され、2026年5月に陪審が、時効を理由にマスクの請求を退けました。Helion Energyの会長、Worldcoin(Tools for Humanity)の共同創業者でもあります。"}, "brockman": {"desc": "1987年ノースダコタ州生まれ。ハーバード大学、のちMITに進み、2010年にMITを中退してStripeへ(2013年に初代CTO)。2015年5月にStripeを離れ、同年12月にOpenAIを共同創業(最初は自宅の居間で活動し、創業チームの採用を率いました)。2023年11月17日に、アルトマン解任に合わせて退社を表明し、数日後に復帰。2024年8〜11月は休職。2026年には、フィジー・シモの休職後、製品を含む役割を引き継ぎました。2019年11月に結婚(スツケバーが司式)。AI関連の政治団体などへの高額の寄付が報じられています(額・年の記載は資料で食い違っています)。"}, "pachocki": {"desc": "1991年、ポーランドのグダニスク生まれ。ワルシャワ大学を出て、カーネギーメロン大学で博士号(指導教官はゲイリー・ミラー)。2012年にGoogle Code Jamで優勝し、ICPC世界大会では銀メダル。ハーバード大学とシモンズ研究所のポスドクを経て、2017年にOpenAIに入社。2021年に研究ディレクターとして、GPT-4とOpenAI Fiveの開発を率い、2024年5月に、スツケバーの退社後のチーフサイエンティストに(アルトマンは「世代を代表する頭脳の一人」と評しました)。"}, "friar": {"desc": "1972年、北アイルランド生まれ。オックスフォード大学で冶金学・経済・経営を学び、スタンフォードでMBA。Arthur Andersen、McKinsey、Goldman Sachs(エクイティリサーチ)、Salesforceを経て、Squareの初代CFO(2012〜2018年)、Nextdoor CEO(2018〜2024年、2021年にSPACで上場)。2024年6月にOpenAIの初代CFOに就任(Reutersが同年6月10日に報道)。WalmartとConsenSysの取締役。2019年にOBE(大英帝国勲章)、2026年にTime100に選ばれました。"}, "simo": {"desc": "1985年、フランス・セート生まれ。HEC Paris卒。eBay(2007〜2011年)を経て2011年にFacebookへ入り、約10年、Facebookアプリの責任者(VP)。2021年7月にInstacartのCEO(2023年9月の上場後は取締役会長)。2024年3月にOpenAIの取締役、2025年5月に、最初の「アプリケーション担当CEO」として発表され、同年8月に就任(のち「AGIデプロイメント担当CEO」に改称)。2026年1月にChatGPT Healthを主導。2026年7月にフルタイムを退き、非常勤のアドバイザーになったと報じられています。Shopifyの取締役、Metrodora Instituteの共同創業者。"}}, "career": {"altman": [["1985", "シカゴに生まれる"], ["2005", "スタンフォード大学を中退し、Looptを共同創業"], ["2012", "3月、Looptを、Green Dotが買収"], ["2014", "Y Combinatorの社長に(〜2019年)"], ["2015", "OpenAIを共同創業"], ["2019", "3月、専任のCEOに"], ["2023", "11月17日に解任、21日までに復帰が決まる"], ["2024", "2月、マスクが提訴"], ["2026", "5月、陪審がマスクの請求を、時効を理由に退ける"]], "brockman": [["1987", "ノースダコタ州に生まれる"], ["2010", "MITを中退し、Stripeへ(2013年に初代CTO)"], ["2015", "5月にStripeを離れ、12月にOpenAIを共同創業"], ["2019", "11月に結婚(スツケバーが司式)"], ["2023", "11月17日に退社を表明、数日後に復帰"], ["2024", "8〜11月、休職"], ["2026", "シモの休職後、製品を含む役割を引き継ぐ"]], "pachocki": [["1991", "ポーランドのグダニスクに生まれる"], ["2012", "Google Code Jamで優勝"], ["2017", "OpenAIに入社"], ["2021", "研究ディレクターに(GPT-4、OpenAI Five)"], ["2024", "5月、チーフサイエンティストに"]], "friar": [["2012", "Squareの初代CFOに(〜2018年)"], ["2018", "Nextdoor CEOに(〜2024年)"], ["2021", "NextdoorがSPACで上場"], ["2024", "6月、OpenAIの初代CFOに"]], "simo": [["2007", "eBayに入社(〜2011年)"], ["2011", "Facebookに入社"], ["2021", "7月、InstacartのCEOに"], ["2024", "3月、OpenAIの取締役に"], ["2025", "8月、アプリケーション担当CEOに就任"], ["2026", "1月にChatGPT Healthを主導。7月にフルタイムを退くと報じられる"]]}, "edges": [{"a": "zoph", "b": "tml", "k": "from"}, {"a": "metz", "b": "tml", "k": "from"}, {"a": "schoenholz", "b": "tml", "k": "from"}, {"a": "pang", "b": "meta", "k": "from"}, {"a": "openai", "b": "periodic", "k": "link", "label": "元VPが設立"}, {"a": "openai", "b": "covariant", "k": "link", "label": "元研究者が創業"}, {"a": "openai", "b": "adept", "k": "link", "label": "元VPが創業"}, {"a": "openai", "b": "appliedcompute", "k": "link", "label": "元社員が創業"}]}, "anthropic": {"nodes": [{"id": "cherny", "name": "ボリス・チェルニー", "kind": "p", "from": 2024, "desc": "Claude Codeの生みの親で、責任者(2026年2月のポッドキャストでの肩書き)。以前はMetaで約5年、プリンシパルエンジニア。著書に『Programming TypeScript』。2024年9月にAnthropicに入り、副業のように始めたClaude Codeを育てたと報じられています。(2026/11/24 経歴を足した)", "role": "Claude Code責任者"}, {"id": "askell", "name": "アマンダ・アスケル", "kind": "p", "from": 2021, "desc": "哲学者で、Claudeの性格づけに取り組むと紹介されています。", "role": "Claudeの性格設計"}, {"id": "jumper", "name": "ジョン・ジャンパー", "kind": "p", "from": 2026, "desc": "AlphaFoldでノーベル化学賞を受けた研究者。2026年6月にGoogle DeepMindから移ったと報じられています。", "role": "研究者"}, {"id": "deepmind", "name": "Google DeepMind", "kind": "o", "from": 2021, "desc": "ジャンパーの出身元。", "role": "出身元"}, {"id": "mirendil", "name": "Mirendil", "kind": "o", "from": 2025, "desc": "Anthropicの元研究者2人(ベナム・ネイシャブール、ハーシュ・メータ)が2025年12月ごろに離れて起こした、科学研究のAIの会社。ダブルクリックで図を開きます。", "role": "元研究者が設立"}, {"id": "humans", "name": "humans&", "kind": "o", "from": 2025, "desc": "元Anthropic研究者のアンディ・ペンらが2025年に作った会社。2026年1月に4.8億ドルのシードを発表。ダブルクリックで図を開きます。", "role": "元研究者が共同創業"}], "en": {"cherny": "Boris Cherny", "askell": "Amanda Askell", "jumper": "John Jumper"}, "patch": {"dario": {"desc": "1983年、サンフランシスコ生まれ。カリフォルニア工科大学からスタンフォード大学へ移り、2006年に物理学の学士、2011年にプリンストン大学で生物物理学・計算神経科学の博士号。2014年11月〜2015年10月にBaidu、2015年にGoogle Brain、2016年にOpenAIへ(AI安全のチームとスケーリング則のチームを率い、GPT-2、GPT-3、人間のフィードバックによる強化学習に貢献)。2020年に、ブロックマンやアルトマンとの対立の末、妹ダニエラらとOpenAIを離れ、2021年にAnthropicを共同創業しました。2023年11月に、OpenAIの取締役会から、アルトマンの後任と合併を打診されましたが、断りました。2024年10月にエッセイ「Machines of Loving Grace」、2026年1月に「The Adolescence of Technology」を発表。2026年2月、大量の国内監視や完全自律兵器へのClaudeの使用を禁じる契約条項を外すことを拒み、国防総省が「サプライチェーン上のリスク」と指定したと報じられ、3月26日に連邦地裁が一時差止めを命じました。"}, "daniela": {"desc": "1987年、サンフランシスコ生まれ。UCサンタクルーズで英文学を学び、政治・国際保健の分野を経て、ペンシルベニア州選出の下院議員の広報を担当。2013年にStripeに初期の社員として入社し、2018年にOpenAIへ(GPT-2の開発期のチームを管理し、のち安全・政策担当VP)。兄ダリオらとOpenAIを離れ、Anthropicの共同創業者で社長に(離れた時期は、資料により2020年または2021年)。安全性とモデルの整合性のチームを率います。2023年9月に、ダリオとともにTimeの「AI分野で最も影響力のある100人」に選ばれました。"}, "kaplan": {"desc": "イリノイ数学科学アカデミーを2001年に卒業。スタンフォード大学で物理学・数学の学士、ハーバード大学で物理学の博士号(2009年、指導教官はニマ・アルカニ=ハメド)。SLACとスタンフォードでポスドクを経て、2012年からジョンズ・ホプキンス大学の物理学の教員(現在は准教授と記載)。2019年にOpenAIの研究者となり、2020年1月に「Scaling Laws for Neural Language Models」を共著、GPT-3の論文にも参加。Anthropicの共同創業者でチーフサイエンス・オフィサー。2024年10月に「Responsible Scaling Officer」に就くと発表されました。2025年12月のGuardianのインタビューで、AIに自分自身を改良させるかどうかを、2030年までに人類が決める必要があると述べました。"}, "clark": {"desc": "Anthropicの共同創業者(法人化は2021年1月26日)。肩書きは「共同創業者、公益担当責任者(Head of Public Benefit)、元・政策責任者」。2026年3月に発足した、AIを研究するシンクタンク「Anthropic Institute」を率います。元ジャーナリスト(Bloomberg、The Register)で、OpenAIの政策ディレクターを務めたのち、Anthropicへ。ニュースレター「Import AI」の発行者でもあります。"}, "olah": {"desc": "1991〜92年ごろ、カナダ生まれ(Forbesによる)。トロントの大学で数学を1年学んで中退し、2012年にティール・フェローシップを得ました。2015年にGoogle Brainのインターン、のち研究者(DeepDreamなど、ニューラルネットの可視化に関与)。2017年3月に、機械学習の解説誌「Distill」を共同創刊。2018年にOpenAIの解釈可能性チームの責任者になり、2020年にOpenAIを離れ、Anthropicを共同創業。2024年5月には、モデルの内部の「特徴」を地図にする成果が報じられました。2025年にForbesが、Anthropicの持ち株で億万長者になったと報じています。"}, "leike": {"desc": "1986または87年生まれ。フライブルク大学で学び、オーストラリア国立大学で機械学習の博士号(指導教官はマーカス・ハッター)。人類の未来研究所のポスドクを経てDeepMindでAI安全の実証研究に。2021年にOpenAIへ入り、2023年にスツケバーとともに「スーパーアラインメント」の共同責任者になりました。2024年5月に退社を表明し、安全の文化と手順が、華やかな製品の後回しになってきたと書き、経営陣への信頼を徐々に失ったと述べました。同月、Anthropicに参加しました(The Vergeの報道は5月28日)。"}}, "career": {"cherny": [["〜2024", "Metaでプリンシパルエンジニア(約5年)。著書『Programming TypeScript』"], ["2024", "9月ごろAnthropicに入り、Claude Codeを副業のように作り始める"], ["2025", "2月、Claude Codeが公開され、責任者に"]], "dario": [["1983", "サンフランシスコに生まれる"], ["2006", "スタンフォード大学を卒業(物理学)"], ["2011", "プリンストン大学で博士号"], ["2014", "11月、Baiduへ(〜2015年10月)"], ["2015", "Google Brainへ"], ["2016", "OpenAIへ(AI安全・スケーリング則を率いる)"], ["2020", "OpenAIを離れる"], ["2021", "Anthropicを共同創業"], ["2023", "11月、OpenAIの取締役会からの打診を断る"], ["2024", "10月、エッセイ「Machines of Loving Grace」"], ["2026", "1月にエッセイ。2月に国防総省と対立、3月に連邦地裁が一時差止め"]], "daniela": [["2013", "Stripeに入社"], ["2018", "OpenAIへ(のち安全・政策担当VP)"], ["2021", "Anthropicを共同創業(社長)"], ["2023", "9月、Time「AI分野の100人」に"]], "kaplan": [["2009", "ハーバード大学で博士号"], ["2012", "ジョンズ・ホプキンス大学の物理学の教員に"], ["2019", "OpenAIの研究者に"], ["2020", "1月、スケーリング則の論文を共著"], ["2021", "Anthropicを共同創業(チーフサイエンス・オフィサー)"], ["2024", "10月、Responsible Scaling Officerに"]], "clark": [["〜", "ジャーナリスト(Bloomberg、The Register)を経て、OpenAIの政策ディレクターに"], ["2021", "Anthropicを共同創業"], ["2026", "3月、Anthropic Instituteを率いる"]], "olah": [["2012", "ティール・フェローシップ"], ["2015", "Google Brainに"], ["2017", "3月、Distillを共同創刊"], ["2018", "OpenAIの解釈可能性チームの責任者に"], ["2020", "OpenAIを離れる"], ["2021", "Anthropicを共同創業"], ["2024", "5月、モデルの特徴を地図化する成果"]], "leike": [["2021", "OpenAIに入社"], ["2023", "スーパーアラインメントの共同責任者に"], ["2024", "5月、OpenAIを退社し、Anthropicに参加"]]}, "edges": [{"a": "jumper", "b": "deepmind", "k": "from", "since": 2026}, {"a": "anthropic", "b": "mirendil", "k": "link", "label": "元研究者が設立"}, {"a": "anthropic", "b": "humans", "k": "link", "label": "元研究者が共同創業"}]}, "xai": {"nodes": [{"id": "liberatore", "name": "マイク・リベラトーレ", "kind": "p", "from": 2025, "desc": "元CFO。2025年4月に入り、同年7月ごろに退いたと報じられています(理由は不明)。", "role": "元CFO", "to": 2025}, {"id": "armstrong", "name": "アンソニー・アームストロング", "kind": "p", "from": 2025, "desc": "元CFO。2025年10月から2026年4月まで在任と報じられています。", "role": "元CFO", "to": 2026}, {"id": "nicolls", "name": "マイケル・ニコルス", "kind": "p", "from": 2026, "desc": "SpaceX出身。2026年4月に社長になったと報じられています。(2026/11/18追記)SpaceXでStarlinkの上級副社長も務め、社内メモで「xAIは競合にはっきり遅れている」と書き、技術チームを組み直したと報じられています。", "role": "社長", "src": ["r_xaiorg"]}, {"id": "shulkin", "name": "ジョナサン・シュルキン", "kind": "p", "from": 2026, "desc": "最高売上責任者(CRO)と報じられています。", "role": "CRO"}, {"id": "johnsen", "name": "ブレット・ジョンセン", "kind": "p", "from": 2026, "desc": "SpaceXのCFO。財務はSpaceX経由で運営されると報じられています。", "role": "SpaceX CFO"}], "en": {"liberatore": "Mike Liberatore", "armstrong": "Anthony Armstrong", "nicolls": "Michael Nicolls", "shulkin": "Jonathan Shulkin", "johnsen": "Bret Johnsen"}, "patch": {"musk": {"desc": "1971年6月28日、南アフリカのプレトリア生まれ。1995年にZip2を共同創業(1999年にCompaqが3.07億ドルで買収)。1999年にX.comを共同創業し、2000年にConfinityと合併してPayPalに(2002年にeBayが約15億ドルで買収)。2002年5月にSpaceXを創業(CEO・チーフエンジニア)。2004年2月にTeslaの出資を主導して会長となり、2008年にCEOに(2020年5月に会長を退任)。2015年12月にOpenAIを共同創業(10億ドルを約束し、約5,000万ドルを拠出)、2018年に取締役を退任。2016年にNeuralink、2017年にThe Boring Companyを創業。2022年10月27日に約440億ドルでTwitterを買収し、2023年にXへ改称。2023年7月ごろにxAIを設立し、同年11月にGrokを公開。2024年にOpenAIとアルトマンを提訴し、2026年5月に陪審が時効を理由に請求を退けました。2025年1月20日〜5月30日は、政府効率化省(DOGE)の上級顧問。2025年11月に、Teslaが10年で最大1兆ドルの報酬案を承認しました。2026年にはxAIがSpaceXの子会社になり、SpaceXが6月に上場したと、同ページの冒頭にあります(詳細は未確認)。"}, "yaccarino": {"desc": "1963年12月21日、ニューヨーク州ロングアイランド生まれ。ペンシルベニア州立大学(1985年、電気通信)。Turner Entertainmentに約15年(EVP兼COO)、2011年10月にNBCUniversalの広告販売責任者に(のち、グローバル広告・提携の会長、〜2023年)。2023年5月12日にNBCUniversalを辞め、同日にマスクが、X CorpのCEOに就くと発表し、6月6日に就任。2023年7月23日にTwitterがXへ改称。2024年6月には、マスクとの緊張をFinancial Timesが報じました。2025年7月9日に理由を示さず辞任を発表し、同年8月に、マイアミ拠点のオンライン診療会社eMedのCEOに就任しました。"}}, "career": {"musk": [["1971", "南アフリカのプレトリアに生まれる"], ["1995", "Zip2を共同創業"], ["1999", "X.comを共同創業(2000年にPayPalに)"], ["2002", "5月、SpaceXを創業"], ["2004", "Teslaに出資(2008年にCEO)"], ["2015", "OpenAIを共同創業(2018年に取締役を退任)"], ["2022", "10月27日、Twitterを買収(2023年にXへ)"], ["2023", "7月ごろxAIを設立、11月にGrok"], ["2024", "OpenAIとアルトマンを提訴"], ["2025", "1〜5月、政府効率化省の上級顧問"], ["2026", "5月、陪審がOpenAI訴訟で時効を理由に請求を退ける"]], "yaccarino": [["1985", "ペンシルベニア州立大学を卒業"], ["2011", "10月、NBCUniversalの広告販売責任者に"], ["2023", "6月6日、X CorpのCEOに"], ["2025", "7月9日に辞任を発表。8月にeMedのCEOに"]]}, "edges": [{"a": "nicolls", "b": "spacex", "k": "from"}, {"a": "johnsen", "b": "spacex", "k": "link", "label": "CFO"}]}, "meta": {"nodes": [{"id": "beyer", "name": "ルーカス・ベイヤー", "kind": "p", "from": 2025, "desc": "2025年にOpenAIのチューリッヒ拠点からMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "kolesnikov", "name": "アレクサンダー・コレスニコフ", "kind": "p", "from": 2025, "desc": "2025年にOpenAIからMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "zhai", "name": "シャオファ・ザイ", "kind": "p", "from": 2025, "desc": "2025年にOpenAIからMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "hren", "name": "ホンユー・レン", "kind": "p", "from": 2025, "desc": "2025年にOpenAIからMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "jyu", "name": "ジアフイ・ユー", "kind": "p", "from": 2025, "desc": "2025年にOpenAIからMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "jwei", "name": "ジェイソン・ウェイ", "kind": "p", "from": 2025, "desc": "2025年7月にOpenAIからMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "hwchung", "name": "ヒョンウォン・チョン", "kind": "p", "from": 2025, "desc": "2025年7月にOpenAIからMSLへ移ったと報じられています。", "role": "研究者"}, {"id": "psun", "name": "ペイ・スン", "kind": "p", "from": 2025, "desc": "Googleの研究者から、2025年にMSLへ移ったと報じられています。", "role": "研究者"}], "en": {"beyer": "Lucas Beyer", "kolesnikov": "Alexander Kolesnikov", "zhai": "Xiaohua Zhai", "hren": "Hongyu Ren", "jyu": "Jiahui Yu", "jwei": "Jason Wei", "hwchung": "Hyung Won Chung", "psun": "Pei Sun"}, "patch": {"pang": {"to": 2026, "role": "元MSLの研究者", "desc": "元Apple。2025年に巨額の報酬でMetaへ移り、2026年2月にOpenAIへ移ったと報じられています。"}}, "career": {}, "edges": [{"a": "beyer", "b": "openai", "k": "from"}, {"a": "kolesnikov", "b": "openai", "k": "from"}, {"a": "zhai", "b": "openai", "k": "from"}, {"a": "hren", "b": "openai", "k": "from"}, {"a": "jyu", "b": "openai", "k": "from"}, {"a": "jwei", "b": "openai", "k": "from"}, {"a": "hwchung", "b": "openai", "k": "from"}, {"a": "pang", "b": "openai", "k": "moved"}]}};
 const DATA={
@@ -37933,8 +37953,10 @@ gPE.classList.add('hidden');gPN.classList.add('hidden');
 const gBG=document.createElementNS(NS,'g');
 svg.append(gBG,gE,gN,gPE,gPN);
 function el(tag,attrs,parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);parent&&parent.append(e);return e}
-function stateOf(n,y){
+let LIM=null;/* 2026/12/19 UI改善⑫: 最初は中心と、つながりの多い点だけ表示。「広げる」で増やす */
+function stateOf(n,y,raw){
   if(n.id===CENTER)return'core';
+  if(!raw&&LIM&&!LIM.has(n.id))return'hidden';
   if(n.from>y)return'hidden';
   if(n.kind==='i')return'invest';
   if(n.kind==='o')return'org';
@@ -38052,6 +38074,12 @@ function build(key,drill){
   comp=key;const d=DATA[key]();
   N=d.N;E=d.E;PH=d.PH;WIKI=d.WIKI;EN=d.EN;X=d.X;WEB=d.WEB;CAREER=d.CAREER;LINKS=d.LINKS;CENTER=d.center;
   byId=Object.fromEntries(N.map(n=>[n.id,n]));
+  document.body.classList.remove('sel-open');
+  {const deg={};E.forEach(e=>{deg[e.a]=(deg[e.a]||0)+1;deg[e.b]=(deg[e.b]||0)+1});
+   LIM=null;const rest=N.filter(n=>n.id!==CENTER).sort((a,b)=>(deg[b.id]||0)-(deg[a.id]||0));
+   window.__limRest=rest;
+   if(rest.length>26){LIM=new Set([CENTER,...rest.slice(0,20).map(n=>n.id)])}
+   syncExpandBtn()}
   const rnd=seedRand();
   N.forEach(n=>{
     const z=n.id===CENTER?zone.c:n.kind==='i'?zone.i:n.kind==='o'?zone.o:(n.to?zone.pleft:zone.pcur);
@@ -38069,6 +38097,7 @@ function build(key,drill){
   });
   nodeEls=N.map(n=>{
     const g=el('g',{class:'node',tabindex:0,role:'button','aria-label':n.name},gN);
+    el('circle',{r:radius(n)+10,class:'hit'},g);
     const c=el('circle',{r:radius(n)},g);
     const rr=radius(n)-3;
     if(PH[n.id]){
@@ -38105,6 +38134,15 @@ function build(key,drill){
   draw();
 }
 
+function syncExpandBtn(){
+  let b=document.getElementById('expandbtn');
+  if(!LIM){if(b)b.hidden=true;return}
+  if(!b){b=document.createElement('button');b.type='button';b.id='expandbtn';b.className='expbtn';
+    b.addEventListener('click',()=>{const add=(window.__limRest||[]).filter(n=>!LIM.has(n.id)).slice(0,24);add.forEach(n=>LIM.add(n.id));if((window.__limRest||[]).every(n=>LIM.has(n.id)))LIM=null;syncExpandBtn();draw()});
+    document.getElementById('controls').insertBefore(b,document.getElementById('controls').children[1]||null)}
+  const left=(window.__limRest||[]).filter(n=>!LIM.has(n.id)).length;
+  b.hidden=false;b.textContent=`広げる(あと${left}件)`;
+}
 function draw(){
   if(layout==='pyramid')layoutPyramidCompany();else{gBG.replaceChildren();setViewBox(720)}
   nodeEls.forEach(o=>{
@@ -38145,6 +38183,8 @@ function draw(){
   applyDim();
   document.getElementById('yearLabel').textContent=year;
   if(sel)renderPanel(sel);else renderOverview();
+  document.body.classList.toggle('sel-open',!!sel);
+  if(sel){const x=document.createElement('button');x.type='button';x.className='sheet-x';x.textContent='閉じる ×';x.addEventListener('click',()=>{sel=null;draw()});panel.prepend(x)}
 }
 function neighbors(id){const s=new Set([id]);E.forEach(e=>{if(e.a===id)s.add(e.b);if(e.b===id)s.add(e.a)});return s}
 function applyDim(){
@@ -38152,10 +38192,10 @@ function applyDim(){
   nodeEls.forEach(o=>o.g.classList.toggle('dim',!!nb&&!nb.has(o.n.id)));
   edgeEls.forEach(o=>o.g.classList.toggle('dim',!!nb&&!(o.e.a===sel||o.e.b===sel)));
 }
-function select(id){sel=sel===id?null:id;draw()}
+function select(id){if(LIM&&id&&!LIM.has(id)){LIM.add(id);syncExpandBtn()}sel=sel===id?null:id;draw()}
 const panel=document.getElementById('panel');
 function counts(){
-  let a=0,l=0,i=0;N.forEach(n=>{const s=stateOf(n,year);if(n.kind==='p'){if(s==='active')a++;if(s==='left')l++}if(n.kind==='i'&&s!=='hidden')i++});
+  let a=0,l=0,i=0;N.forEach(n=>{const s=stateOf(n,year,true);if(n.kind==='p'){if(s==='active')a++;if(s==='left')l++}if(n.kind==='i'&&s!=='hidden')i++});
   return{a,l,i};
 }
 function coNews(name){
@@ -38320,6 +38360,7 @@ function buildPerson(key){
     if(r)add(k2,IDX.jp[k2]||k2,r[0],REVLABEL[r[0]],'');
   });
   const items=[...map.values()];
+  items.forEach(it=>{it.mutual=!!(PERSONAL[it.en]&&PERSONAL[it.en].some(r=>r[2]===key))});
   // 配置: グループごとの扇形に並べ、重なりをほぐす
   const cx0=W/2,cy0=H/2,rx=370,ry=265,total=items.length||1;
   let ang=-Math.PI/2;
@@ -38347,7 +38388,7 @@ function buildPerson(key){
   gPE.replaceChildren();gPN.replaceChildren();
   items.forEach(it=>{
     const l=el('line',{x1:cx0,y1:cy0,x2:it.x,y2:it.y,stroke:`var(${GROUPS[it.g].color})`,'stroke-width':1.6,'stroke-dasharray':it.g==='org'?'4 4':''},gPE);
-    l.setAttribute('class','edge');
+    l.setAttribute('class','edge');if(!it.mutual)l.setAttribute('opacity','.45');
     const t=el('text',{x:(cx0+it.x*2)/3,y:(cy0+it.y*2)/3-3,class:'elabel'},gPE);t.textContent=it.rels.join('・');
   });
   // 候補同士のつながり(家族・友人など、お互いの記載がある場合)
@@ -38414,18 +38455,19 @@ function faceHtml(en,jp,col){
 function ledgerHead(en,jp,counts){
   const P=(typeof PORTRAITS!=='undefined'&&PORTRAITS[en])||null,esc2=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const src=P?'portraits/'+P.f:faceSrc(en);
-  const img=src?`<img src="${esc2(src)}" alt="${esc2(jp)}の顔写真" width="96" height="120">`:`<span class="pl-ini" aria-hidden="true">${esc2(ini(en,jp))}</span>`;
+  const img=src?`<img src="${esc2(src)}" alt="${esc2(jp)}の顔写真" width="96" height="120">`:`<span class="pl-ini pc${[...String(en)].reduce((h,c)=>(h*31+c.charCodeAt(0))>>>0,7)%6}" aria-hidden="true">${esc2(ini(en,jp))}</span>`;
   const cr=P?`写真: ${esc2(P.by)} / <a href="${esc2(P.src)}" target="_blank" rel="noopener">${esc2(P.lic)}</a>(Wikimedia Commons)`:(src?'写真の出典: <a href="credits.html">クレジット一覧</a>':'');
   const nums=GORDER.filter(g=>counts[g]).map(g=>`<li><b>${counts[g]}</b><span>${esc2(GROUPS[g].label)}</span></li>`).join('');
   /* 2026/12/19 UI改善⑪: この人について出典で確かめられるもの(経歴の件数と本人のX・Wikipediaなど。数えるだけで、データは足さない) */
   const nCr=((typeof IDX!=='undefined'&&IDX.career&&IDX.career[en])||[]).length,nLk=((typeof IDX!=='undefined'&&IDX.links&&IDX.links[en])||[]).length;
   const hasX=!!(typeof IDX!=='undefined'&&IDX.x&&IDX.x[en]),hasW=!!(typeof IDX!=='undefined'&&IDX.wiki&&IDX.wiki[en]);
   const evp=[nCr?`経歴${nCr}件`:'',hasX?'本人のX':'',hasW?'Wikipedia':'',nLk?`出典リンク${nLk}件`:''].filter(Boolean);
-  const ev=`<p class="pl-ev">確かめられる出典: ${evp.length?esc2(evp.join(' ・ ')):'まだ記録なし(わかっている範囲で足していきます)'}</p>`;
+  const ev=`<p class="pl-ev">線の濃さ: 濃い=双方の記録が一致 / 薄い=片方のみ(出典の確認ではありません)<br>確かめられる出典: ${evp.length?esc2(evp.join(' ・ ')):'まだ記録なし(わかっている範囲で足していきます)'}</p>`;
   return `<div class="pl"><div class="pl-ph">${img}</div><div class="pl-tx"><h2>${esc2(jp)}</h2><p class="pl-en">${esc2(en)}</p>${nums?`<ul class="pl-n" aria-label="この図のつながりの数">${nums}</ul>`:''}${ev}</div></div>${cr?`<p class="pl-cr">${cr}</p>`:''}`;
 }
 function renderPersonPanel(){
   const en=pSel,n=pNodes.find(x=>x.en===en)||pNodes[0];
+  document.body.classList.toggle('sel-open',n.g!=='self');
   if(n.g==='self'){
     const col='var(--core)',info=IDX.info[en]||[];
     const L=[];
@@ -38457,6 +38499,7 @@ function renderPersonPanel(){
   panel.innerHTML=`<div class="who">${n.g==='org'?'':faceHtml(en,n.jp,col)}<div><h2>${n.jp}</h2></div></div>
   ${n.rels.map(r=>`<span class="tag multi" style="background:${col}">${r}</span>`).join('')}
   <p class="meta">${GROUPS[n.g].label}</p>
+  ${n.g==='org'?'':`<p class="meta pl-cf">記録の一致: ${n.mutual?'双方の記録にあります(出典の確認ではありません)':'片方の記録のみです(出典は未確認)'}</p>`}
   ${n.descs.map(d=>`<p>${orgLinkify(d)}</p>`).join('')||'<p class="meta">この人の側からの記載です。詳しくはその人の相関図で確認できます。</p>'}
   <div class="links">${L.join('')}</div>
   ${nav?`<p class="hint">ダブルクリックで、${n.jp}の人物相関図へ移ります。</p><div class="links"><a href="#" id="gonav">${n.jp}の相関図を開く</a></div>`:''}`;
@@ -39787,7 +39830,7 @@ function showOrg(name,from,backFn){
   ${(()=>{const r=vcsOf(name);if(!r.vcs.length&&!r.news.length)return '';
     return `<div class="pf-sec"><h3>投資したVC・投資家(記録)</h3>${r.vcs.length?`<div class="pf-co">${r.vcs.map(k=>`<div><b><a href="#" data-vcd="${k}">${esc(vcName(k))}</a></b><small>${esc(VCS[k].country||'国は未確認')}の${esc(VCS[k].kind)}(投資先の記録)</small></div>`).join('')}</div>`:''}${r.news.length?`<p class="note">ニュースで見つかった投資</p><ul class="pf-tl">${r.news.slice(0,8).map(x=>`<li style="--c:var(--muted)">${esc(x.d)} ${x.v.map(esc).join('、')} <small>${esc(x.s)}</small><br><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a></li>`).join('')}</ul>`:''}</div>`})()}
   ${(()=>{const rs=[];Object.values(relLoad()).forEach(e=>(e.rels||[]).forEach(r=>{if(norm(relCanon(r.s))===n||norm(relCanon(r.t))===n)rs.push(r)}));
-    const arts=RELNEWS.filter(h=>relMentions(h).some(m=>norm(m.n)===n)||norm(h.t).includes(n)&&n.length>=4).slice(0,12);
+    const arts=RN().filter(h=>relMentions(h).some(m=>norm(m.n)===n)||norm(h.t).includes(n)&&n.length>=4).slice(0,12);
     const bad=s=>esc(s);
     return (rs.length||arts.length)?`<div class="pf-sec"><h3>ニュースでの登場</h3>${rs.length?`<ul class="pf-tl">${rs.slice(0,15).map(r=>`<li style="--c:var(--muted)"><b>${bad(r.type)}</b> ${bad(r.s)} → ${bad(r.t)}<br>${bad(r.sum||'')} <small>${bad(r.date||'')} <a href="${bad(r.url)}" target="_blank" rel="noopener">${bad(r.title||'元の記事')}</a></small></li>`).join('')}</ul>`:''}${arts.length?`<p class="note">この会社の名前が出てくる最近のニュース</p><ul class="pf-tl">${arts.map(h=>`<li style="--c:var(--muted)">${bad(h.d)} <a href="${bad(h.u)}" target="_blank" rel="noopener">${bad(h.t)}</a> <small>${bad(h.s)}</small></li>`).join('')}</ul>`:''}</div>`:''})()}
   ${(()=>{const pr=[];Object.entries(ACQ).forEach(([k,rows])=>{const r=rows.find(x=>norm(x[0])===n);if(r&&COMPANIES[k])pr.push([k,r])});
@@ -39977,7 +40020,7 @@ function qSearch(){
 function newsCoItems(){
   const cnt={};
   Object.values(relLoad()).forEach(e=>(e.rels||[]).forEach(r=>[r.s,r.t].forEach(n=>{const c=relCanon(n);if(c)cnt[c]=(cnt[c]||0)+1})));
-  RELNEWS.forEach(h=>relMentions(h).forEach(m=>{cnt[m.n]=(cnt[m.n]||0)+1}));
+  RN().forEach(h=>relMentions(h).forEach(m=>{cnt[m.n]=(cnt[m.n]||0)+1}));
   NEWS.forEach(h=>{if(h.cn)cnt[h.cn]=(cnt[h.cn]||0)+1});
   JPSU.forEach(r=>{cnt[r.n]=(cnt[r.n]||0)+1});      /* 日本のスタートアップ(東証グロース上場・未上場) */      /* 資金調達のニュースに出た会社(小さなスタートアップを含む) */
   return Object.entries(cnt).map(([n,c])=>{const k=uniKeyOf(n);return{t:k?'c':'n',key:k,name:n,sub:`ニュースに${c}件登場`,s:norm(n)}}).filter(it=>it.t==='n');
@@ -40148,7 +40191,7 @@ function showHome(){
   ];
   /* 2026/11/22: 上のメニューの選択欄(#topsel)と同じグループ分け・同じ並びで出す。jp・ipoは選択欄にないので近いグループに置く */
   const HOMEGROUPS0=[['見る・調べる',['company','common','compare','invest','rank']],['企業の一覧',['su','uni','jpsu','world','all','vc','jp']],['お金と人の動き',['rel','money','move','extl','musk','flow','outfit','ipo']],['調査・解説',['finds','cf','xlearn','agents']],['その他',['interview','fun']]];
-  const aiKW=/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|NVIDIA|エヌビディア|半導体|GPU|チップ|データセンター|TSMC|ソフトバンク|xAI|スタートアップ|資金調達|買収|出資|LLM|ロボット|chip|startup|funding|acquir|raises/i;const aiNews=RELNEWS.filter(h=>h.a===undefined?aiKW.test(h.t):h.a===1);const news=(aiNews.length>=6?aiNews:RELNEWS).slice(0,6); /* 2026/11/20: AI・半導体・資金調達に関係する見出しだけ。足りなければ全部 */
+  const aiKW=/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|NVIDIA|エヌビディア|半導体|GPU|チップ|データセンター|TSMC|ソフトバンク|xAI|スタートアップ|資金調達|買収|出資|LLM|ロボット|chip|startup|funding|acquir|raises/i;const aiNews=RN().filter(h=>h.a===undefined?aiKW.test(h.t):h.a===1);const news=(aiNews.length>=6?aiNews:RN()).slice(0,6); /* 2026/11/20: AI・半導体・資金調達に関係する見出しだけ。足りなければ全部 */
   /* 2026/11/22: グループ見出しを押すと、そのグループだけ開閉する。閉じたグループは覚えておく(ブラウザに保存。使えなければ今の画面の間だけ) */
   /* グループの開閉(2026/11/22): 閉じたグループと、よく開く入口の回数はブラウザに覚える。スマホ幅で初めて開いたときは「見る・調べる」だけ開く */
   const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -40164,7 +40207,7 @@ function showHome(){
   const hotNews=(()=>{try{if(typeof PORTRAITS==='undefined'||typeof RELNEWS==='undefined')return[];
     const names=Object.entries(PORTRAITS),seen=new Set(),out=[];
     const jaOk=(t,a)=>{const i=t.indexOf(a);if(i<0)return false;if(a.length>=5)return true;return /^(氏|CEO|社長|会長|代表|さん|博士|教授|最高|創業)/.test(t.slice(i+a.length))};
-    const items=RELNEWS.filter(h=>h.d>='2026-12-01'&&h.a!==0).sort((a,b)=>b.d.localeCompare(a.d));
+    const items=RN().filter(h=>h.d>='2026-12-01'&&h.a!==0).sort((a,b)=>b.d.localeCompare(a.d));
     for(const h of items){if(out.length>=24)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
       for(const [k,v] of names){const last=k.split(' ').pop();if(h.t.includes(k)||(last.length>=6&&h.t.includes(last))||(v.ja||[]).some(a=>jaOk(h.t,a))){seen.add(key);out.push({h,k,v});break}}}
     return out}catch(e){return[]}})();
@@ -40544,7 +40587,7 @@ function navSync(){
   if(!MAINEL.hidden||!PROFEL.hidden)cur='company';
   else if(!RANKEL.hidden)cur='rank';
   else if(!UNIEL.hidden)cur='uni';
-  else if(!FEEDEL.hidden){const t=document.getElementById('title').textContent;cur=t==='企業と人のつながりを見る'?'home':/ニュースから企業の関係/.test(t)?'rel':/ベンチャーキャピタル/.test(t)?'vc':/^日本のスタートアップ/.test(t)?'jpsu':/^世界の企業/.test(t)?'world':/^全企業リスト/.test(t)?'all':/^スタートアップ一覧/.test(t)?'su':/^AIマネーの循環/.test(t)?'money':/^AI人材の移籍/.test(t)?'move':/^人材の流れ/.test(t)?'flow':/^調査の新着/.test(t)?'finds':/^2社の共通/.test(t)?'common':/^出資の一覧/.test(t)?'invest':/^確かさの一覧/.test(t)?'cf':/^幹部の年表/.test(t)?'extl':/^マスク関連の共通点/.test(t)?'musk':/^装いとブランド/.test(t)?'outfit':/^おもしろ情報/.test(t)?'fun':/^インタビュー集/.test(t)?'interview':'uni'}
+  else if(!FEEDEL.hidden){const t=document.getElementById('title').textContent;cur=(t==='iM.....a'||t==='企業と人のつながりを見る')?'home':/ニュースから企業の関係/.test(t)?'rel':/ベンチャーキャピタル/.test(t)?'vc':/^日本のスタートアップ/.test(t)?'jpsu':/^世界の企業/.test(t)?'world':/^全企業リスト/.test(t)?'all':/^スタートアップ一覧/.test(t)?'su':/^AIマネーの循環/.test(t)?'money':/^AI人材の移籍/.test(t)?'move':/^人材の流れ/.test(t)?'flow':/^調査の新着/.test(t)?'finds':/^2社の共通/.test(t)?'common':/^出資の一覧/.test(t)?'invest':/^確かさの一覧/.test(t)?'cf':/^幹部の年表/.test(t)?'extl':/^マスク関連の共通点/.test(t)?'musk':/^装いとブランド/.test(t)?'outfit':/^おもしろ情報/.test(t)?'fun':/^インタビュー集/.test(t)?'interview':'uni'}
   document.querySelectorAll('#topnav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.h===cur)));
   {const ts=document.getElementById('topsel');if(ts){ts.dataset.cur=[...ts.options].some(o=>o.value===cur)?cur:'company';ts.value=ts.dataset.cur}}
   document.querySelectorAll('.wrap > .room').forEach(r=>{r.hidden=MAINEL.hidden});
@@ -40608,7 +40651,7 @@ function relGraph(){
     const ek=ka<kb?ka+'|'+kb:kb+'|'+ka;
     (edges[ek]||(edges[ek]={id:ek,a:ka,b:kb,rels:[]})).rels.push(r);
   }));
-  if(relState.typ.has('同時登場'))RELNEWS.forEach(h=>{
+  if(relState.typ.has('同時登場'))RN().forEach(h=>{
     const ms=relMentions(h);if(ms.length<2||ms.length>5)return;
     for(let i=0;i<ms.length;i++)for(let j=i+1;j<ms.length;j++){
       const a=ms[i].n,b=ms[j].n,q=norm(relState.q);if(q&&!norm(a+' '+b).includes(q))continue;
@@ -40684,6 +40727,7 @@ function showFinds(){
   document.getElementById('findq').addEventListener('input',e=>{findsQ=e.target.value;draw()});
 }
 function showRel(){
+  if(typeof RELNEWS==='undefined'){loadRelnews().then(showRel);return}
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;
   document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k==='__rel__')));
@@ -40695,7 +40739,7 @@ function relDraw(){
   const ex=relLoad(),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const G=relGraph();relLayout(G);relState.layout=G;
   const nIdx={};G.nodes.forEach(n=>nIdx[n.id]=n);
-  const done=RELNEWS.filter(h=>ex[h.u]).length,rest=RELNEWS.length-done,nrel=Object.values(ex).reduce((s,e)=>s+(e.rels||[]).length,0);
+  const done=RN().filter(h=>ex[h.u]).length,rest=RN().length-done,nrel=Object.values(ex).reduce((s,e)=>s+(e.rels||[]).length,0);
   const sel=relState.sel;
   const nb=new Set();if(sel&&sel.k==='n'){G.edges.forEach(e=>{if(e.a===sel.id)nb.add(e.b);if(e.b===sel.id)nb.add(e.a)});nb.add(sel.id)}
   const ecol=e=>{const c={};e.rels.forEach(r=>c[r.type]=(c[r.type]||0)+1);return RELCOL[Object.entries(c).sort((x,y)=>y[1]-x[1])[0][0]]||'#888'};
@@ -40711,7 +40755,7 @@ function relDraw(){
     panel=`<h3 style="margin:0">${esc(n.name)}</h3>${n.key?`<p><a href="#" data-k="${n.key}">${esc(COMPANIES[n.key].name)}の図を開く ▸</a>${ACQ[n.key]?` / <a href="#" data-acq="${n.key}">買収・子会社の一覧 ▸</a>`:''}</p>`:`<p><a href="#" data-org="${esc(n.name)}">組織ページ ▸</a></p>`}<p class="note">${rs.length}件の関係</p><ul style="list-style:none;padding:0;margin:0">${rs.map(relRow).join('')}</ul>`}
   else if(sel&&sel.k==='e'){const e=G.edges.find(x=>x.id===sel.id);if(e){panel=`<h3 style="margin:0">${esc(nIdx[e.a].name)} ⇄ ${esc(nIdx[e.b].name)}</h3><ul style="list-style:none;padding:0;margin:0">${e.rels.sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(relRow).join('')}</ul>`}}
   const st=h=>ex[h.u]?((ex[h.u].rels||[]).length?`${ex[h.u].rels.length}件を抽出`:'関係なし'):'未抽出';
-  FEEDEL.innerHTML=`<p class="note">素材のニュース${RELNEWS.length}件(過去30日、毎朝更新。Google News・PR TIMES・THE BRIDGE・TechCrunch・Crunchbase Newsの見出しと抜粋)のうち、${done}件を抽出済み、${rest}件が未抽出です。抽出した関係は${nrel}件。結果はこのブラウザに保存されます。</p>
+  FEEDEL.innerHTML=`<p class="note">素材のニュース${RN().length}件(過去30日、毎朝更新。Google News・PR TIMES・THE BRIDGE・TechCrunch・Crunchbase Newsの見出しと抜粋)のうち、${done}件を抽出済み、${rest}件が未抽出です。抽出した関係は${nrel}件。結果はこのブラウザに保存されます。</p>
   <div class="pf-filter" style="margin:8px 0"><button type="button" id="relrun" ${relState.busy?'':''}>${relState.busy?'抽出を止める':'未抽出の記事から関係を抽出(8件×2回)'}</button><button type="button" id="relclr">抽出結果を消す</button><input id="relq" type="search" placeholder="会社名で絞り込み" value="${esc(relState.q)}" style="padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)"></div>
   <div class="pf-filter" id="reltypes" style="margin:6px 0">${RELALL.map(t=>`<button type="button" data-t="${t}" aria-pressed="${relState.typ.has(t)}" style="border-left:6px solid ${RELCOL[t]}">${t}</button>`).join('')}</div>
   <p class="note" id="relmsg">${esc(relState.msg||'抽出は、あなたのClaude利用枠を使います(最初の1回は許可の確認が出ます)。見出しと抜粋に書かれた関係だけを取り出し、推測はしません。')}</p>
@@ -40726,7 +40770,7 @@ function relDraw(){
      <a href="https://x.com/search?q=${encodeURIComponent('raised seed round led by')}&f=live" target="_blank" rel="noopener">海外のシード調達</a></span></div></details>
   <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:flex-start"><div style="flex:2 1 460px;min-width:0">${svg}</div><div style="flex:1 1 260px;min-width:240px;max-height:70vh;overflow:auto" id="relpanel">${panel}</div></div>
   <h3 style="margin:18px 0 6px">素材のニュース</h3>
-  <table class="rtable"><thead><tr><th>日付</th><th>出どころ</th><th>見出し</th><th>出てきた企業</th><th>状態</th><th></th></tr></thead><tbody>${RELNEWS.slice(0,150).map((h,i)=>`<tr><td>${esc(h.d)}</td><td>${esc(h.s)}</td><td><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a>${h.x?`<br><small>${esc(h.x.slice(0,120))}</small>`:''}</td><td>${(()=>{const seen=new Set(),L=[];relMentions(h).forEach(m=>{seen.add(norm(m.n));L.push(m.k?`<a href="#" data-tk="${m.k}">${esc(m.n)}</a>`:`<a href="#" data-tn="${esc(m.n)}">${esc(m.n)}</a>`)});((ex[h.u]||{}).rels||[]).forEach(r=>[r.s,r.t].forEach(nm=>{if(seen.has(norm(nm)))return;seen.add(norm(nm));const k=uniKeyOf(nm);L.push(k?`<a href="#" data-tk="${k}">${esc(nm)}</a>`:`<a href="#" data-tn="${esc(nm)}">${esc(nm)}</a>`)}));return L.join('、')||'<small>—</small>'})()}</td><td>${st(h)}</td><td><button type="button" data-i="${i}">この1件を抽出</button></td></tr>`).join('')}</tbody></table>`;
+  <table class="rtable"><thead><tr><th>日付</th><th>出どころ</th><th>見出し</th><th>出てきた企業</th><th>状態</th><th></th></tr></thead><tbody>${RN().slice(0,150).map((h,i)=>`<tr><td>${esc(h.d)}</td><td>${esc(h.s)}</td><td><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a>${h.x?`<br><small>${esc(h.x.slice(0,120))}</small>`:''}</td><td>${(()=>{const seen=new Set(),L=[];relMentions(h).forEach(m=>{seen.add(norm(m.n));L.push(m.k?`<a href="#" data-tk="${m.k}">${esc(m.n)}</a>`:`<a href="#" data-tn="${esc(m.n)}">${esc(m.n)}</a>`)});((ex[h.u]||{}).rels||[]).forEach(r=>[r.s,r.t].forEach(nm=>{if(seen.has(norm(nm)))return;seen.add(norm(nm));const k=uniKeyOf(nm);L.push(k?`<a href="#" data-tk="${k}">${esc(nm)}</a>`:`<a href="#" data-tn="${esc(nm)}">${esc(nm)}</a>`)}));return L.join('、')||'<small>—</small>'})()}</td><td>${st(h)}</td><td><button type="button" data-i="${i}">この1件を抽出</button></td></tr>`).join('')}</tbody></table>`;
   const $=s=>FEEDEL.querySelectorAll(s);
   $('#reltypes button').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.t;if(relState.typ.has(t))relState.typ.delete(t);else relState.typ.add(t);relDraw()}));
   const q=document.getElementById('relq');q.addEventListener('change',()=>{relState.q=q.value;relState.sel=null;relDraw()});
@@ -40737,8 +40781,8 @@ function relDraw(){
     relExtract(chunks.map((s,i)=>({u:'paste:'+now+'-'+i,t:s.replace(/\s+/g,' ').slice(0,100),x:s.replace(/\s+/g,' ').slice(0,700),d:day,s:'貼り付け'})));
   });
   document.getElementById('relclr').addEventListener('click',ev=>{const b=ev.currentTarget;if(b.dataset.ok!=='1'){b.dataset.ok='1';b.textContent='もう一度押すと、結果をすべて消します';setTimeout(()=>{b.dataset.ok='';b.textContent='抽出結果を消す'},4000);return}relState.ex={};relSave();relState.sel=null;relState.msg='消しました。';relDraw()});
-  document.getElementById('relrun').addEventListener('click',()=>{if(relState.busy&&relState.ctl){relState.ctl.abort();return}relExtract(RELNEWS.filter(h=>!relLoad()[h.u]).slice(0,16))});
-  $('button[data-i]').forEach(b=>b.addEventListener('click',()=>{if(!relState.busy)relExtract([RELNEWS[+b.dataset.i]])}));
+  document.getElementById('relrun').addEventListener('click',()=>{if(relState.busy&&relState.ctl){relState.ctl.abort();return}relExtract(RN().filter(h=>!relLoad()[h.u]).slice(0,16))});
+  $('button[data-i]').forEach(b=>b.addEventListener('click',()=>{if(!relState.busy)relExtract([RN()[+b.dataset.i]])}));
   $('svg g[data-n]').forEach(g=>g.addEventListener('click',()=>{relState.sel={k:'n',id:g.dataset.n};relDraw()}));
   $('svg line[data-e]').forEach(l=>l.addEventListener('click',()=>{relState.sel={k:'e',id:l.dataset.e};relDraw()}));
   const sv=document.getElementById('relsvg');if(sv)sv.addEventListener('click',ev=>{if(ev.target===sv){relState.sel=null;relDraw()}});
@@ -40857,7 +40901,7 @@ async function relExtract(items){
       YCS.forEach(r=>{if(hit(r[0]+' '+r[4]))add(`Y Combinator ${r[3]} ${r[0]}(${r[2]}) ${r[5]||''} ${r[6]||''}: ${(r[4]||'').slice(0,120)}`)});
       JPSU.forEach(r=>{if(hit(r.n+' '+(r.rep||'')+' '+(r.ind||'')))add(`日本のスタートアップ ${r.n}: ${[r.mkt,r.ind,r.est?'設立'+r.est:'',r.hq,r.rep?'代表 '+r.rep:'',(r.vcs||[]).length?'VC '+r.vcs.slice(0,5).join('・'):''].filter(Boolean).join(' / ')}`)});
       NEWS.forEach(n=>{if(hit(n.t+' '+(n.cn||'')))add(`ニュース ${n.d} ${n.s}: ${n.t}${n.cn?' [会社 '+n.cn+(n.rd?' '+n.rd:'')+']':''}${n.a?' '+n.a:''}`)});
-      RELNEWS.forEach(n=>{if(hit(n.t))add(`提携・買収ニュース ${n.d} ${n.s}: ${n.t}`)});
+      RN().forEach(n=>{if(hit(n.t))add(`提携・買収ニュース ${n.d} ${n.s}: ${n.t}`)});
       if(allState.data)allState.data.rows.forEach(r=>{if(lines.length<140&&hit(r[0]+' '+r[1]))add(`企業 ${r[0]}${r[1]?'('+r[1]+')':''} ${r[2]||''} ${r[3]||''}${r[4]?' 設立'+r[4]:''}`)});
       if(typeof WPALL!=='undefined'&&WPALL)WPALL.forEach(p=>{if(hit(p.en+' '+p.ja))add(`人物 ${p.ja||p.en}(${p.en}): ${p.roles.slice(0,4).map(x=>x[0]+' '+(WPRL[x[1]]||x[1])).join(' / ')}${p.d?' - '+p.d:''}${p.x?' '+p.x.slice(0,200):''}`)});
     }catch(e){}
@@ -40906,6 +40950,9 @@ async function relExtract(items){
 const h0=location.hash.slice(1);
 navSync();
 if(!h0||h0==='home')showHome();else if(h0==='rank')showRank(1);else if(h0==='rel')showRel();else if(h0==='money')showMoney();else if(h0==='move')showMove();else if(h0==='finds')showFinds();else if(h0==='common')showCommon();else if(h0==='invest')showInvest();else if(h0==='outfit')showOutfit();else if(h0==='fun')showFun();else if(h0==='interview')showInterviews();else if(h0==='musk')showMuskCommon();else if(h0==='rankjp')showRankJp('l',1);else build(COMPANIES[h0]?h0:'openai');
+
+/* 2026/12/19: 最初の表示のあとでニュース見出しを読み込み、ホームが開いたままなら注目ニュースを出す */
+setTimeout(function(){loadRelnews().then(function(){try{var t=(document.getElementById('title')||{}).textContent,q=document.getElementById('q');if(t==='iM.....a'&&window.scrollY<150&&!(q&&q.value)&&typeof showHome==='function')showHome()}catch(e){}})},1200);
 </script>
 
 </body></html>
