@@ -52,10 +52,10 @@
 /* 台帳・紙の資料風(2026/11/26 作り直し)。人と金の流れを、印刷された台帳を読むように見せる。
    色は必ず変数で。ライト・ダークの両方で読めるように、意味の色(--active など)は JS が使うので残してある。 */
 :root{
-  --bg:#eceee7; --surface:#f7f8f3; --fg:#14181f; --muted:#5a616c; --line:#c7ccc2; --rule:#14181f;
+  --bg:#fff7e3; --surface:#fffdf6; --fg:#14181f; --muted:#5a616c; --line:#e6d9b8; --rule:#14181f;
   --active:#1d7a64; --left:#a8601f; --invest:#2c5b8a; --org:#7a818c; --core:#14181f;
   --conflict:#e0452b; --pink:#9e3d70; --deal:#86650f; --uses:#3a7a39;
-  --ink-soft:#dfe3da; --accent:#e0452b;
+  --ink-soft:#fbeec8; --accent:#e0452b;
   --pop:#0fa88a; --pop-ink:#06352c; --lemon:#e9f25a; --sky:#5aa9e6; --sun:#f5a623; --berry:#d8508f;
   --font-head:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --font-body:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
@@ -191,6 +191,30 @@ body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(36px,6.4vw,68p
 .hm-root h3:has(.hgtoggle){margin-top:48px!important}
 @media (prefers-reduced-motion:reduce){.hm-root .hm-btn{transition:none}}
 @media (max-width:600px){.hm-root .hm-hero{margin-bottom:32px}.hm-root .hm-cta{flex-direction:column}.hm-root .hm-btn{width:100%}.hm-root .hm-stats{gap:8px}.hm-root .hm-stats dd{font-size:11.5px}}
+/* 2026/12/19 UI改善⑤: 明るく楽しく。背景はクリーム色、見出しに色の下線、ひとこと(押すと変わる)、触れると跳ねる動き。色は変数、動きは「動きを減らす」設定で止まる */
+.hm-root .hm-hero::before{content:"";position:absolute;inset:-30px -40px -10px;z-index:-1;border-radius:36px;background:radial-gradient(circle at 8% 0,color-mix(in srgb,var(--lemon) 45%,transparent) 0,transparent 42%),radial-gradient(circle at 100% 20%,color-mix(in srgb,var(--sky) 30%,transparent) 0,transparent 40%)}
+.hm-root .hm-hero{position:relative;z-index:0}
+.hm-root .hm-joke{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:8px 16px;border-radius:999px 999px 999px 6px;background:var(--lemon);color:var(--pop-ink);font-size:14px;font-weight:700;line-height:1.5;cursor:pointer;box-shadow:0 3px 0 color-mix(in srgb,var(--pop-ink) 30%,transparent);user-select:none}
+.hm-root .hm-joke:active{transform:translateY(2px);box-shadow:none}
+.hm-root .hm-joke-ic{font-size:18px;animation:hmwig 3.2s ease-in-out infinite;display:inline-block}
+@keyframes hmwig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-14deg)}95%{transform:rotate(12deg)}}
+.hm-root .hm-tile{transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .2s}
+.hm-root .hm-tile:hover,.hm-root .hm-tile:focus-visible{transform:translateY(-6px) rotate(-1.2deg) scale(1.02)}
+.hm-root .hm-tile:nth-child(even):hover{transform:translateY(-6px) rotate(1.2deg) scale(1.02)}
+.hm-root .hm-tile .hmic{transition:transform .3s cubic-bezier(.34,1.56,.64,1)}
+.hm-root .hm-tile:hover .hmic{transform:scale(1.25) rotate(-10deg)}
+.hm-root .hggrid>button{transition:transform .25s cubic-bezier(.34,1.56,.64,1),border-color .12s,box-shadow .12s}
+.hm-root .hggrid>button:hover .hmic{transform:scale(1.2) rotate(-8deg)}
+.hm-root .hggrid>button .hmic{transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.hm-root .hm-btn1{background:var(--pop);color:var(--pop-ink);border-color:var(--pop-ink);box-shadow:0 4px 0 var(--pop-ink)}
+.hm-root .hm-btn1:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--pop-ink);opacity:1}
+.hm-root .hm-btn1:active{transform:translateY(3px);box-shadow:0 1px 0 var(--pop-ink)}
+.hm-root .hm-btn2{background:var(--surface)}
+.hm-root .hm-stats dt{color:var(--pop-ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-root .hm-stats dt{color:var(--pop)}:root:not([data-theme="light"]) .hm-root .hm-btn1{box-shadow:0 4px 0 color-mix(in srgb,var(--pop) 45%,#000)}}
+:root[data-theme="dark"] .hm-root .hm-stats dt{color:var(--pop)}
+@media (max-width:600px){.hm-root .hm-hero::before{inset:-24px -10px -10px}}
+@media (prefers-reduced-motion:reduce){.hm-root .hm-joke-ic{animation:none}.hm-root .hm-tile,.hm-root .hm-tile .hmic,.hm-root .hggrid>button,.hm-root .hggrid>button .hmic{transition:none}.hm-root .hm-tile:hover,.hm-root .hm-tile:nth-child(even):hover{transform:none}.hm-root .hm-tile:hover .hmic,.hm-root .hggrid>button:hover .hmic{transform:none}}
 /* 2026/12/19 UI改善③: トップに大きな色つきタイル(主な入口6つ)。文字は濃い色で固定し、ライト・ダークで読める */
 .hm-root .hm-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 10px}
 .hm-root .hm-tile{position:relative;text-align:left;font:inherit;display:flex;flex-direction:column;gap:4px;min-height:140px;padding:18px 18px 16px;border:0;border-radius:24px;background:var(--tc);color:var(--pop-ink);cursor:pointer;transition:transform .12s,box-shadow .12s;overflow:hidden}
@@ -39931,6 +39955,7 @@ function showHome(){
   FEEDEL.innerHTML=`<div class="hm-root" style="max-width:880px;margin:0 auto;padding:8px 0 40px">
    <section class="hm-hero"><p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで。</p>
     <p class="hm-sub">会社や人を選ぶと、だれが・どこに・いくら出資したか、どこからどこへ移ったかが、線でつながって見えます。</p>
+    <p class="hm-joke" id="hmjoke"><span class="hm-joke-ic" aria-hidden="true">💡</span><span id="hmjoketx"></span></p>
     <div class="hm-cta"><button type="button" class="hm-btn hm-btn1" id="hmsearch">会社・人を探す</button><button type="button" class="hm-btn hm-btn2" data-h="company">OpenAIの相関図を開く →</button></div>
     <dl class="hm-stats"><div><dt>${nCo.toLocaleString()}</dt><dd>社の相関図</dd></div><div><dt>10万超</dt><dd>名の人物</dd></div><div><dt>5種類</dt><dd>の確かさの印<br>(公式・開示・本人・報道・推定)</dd></div></dl></section>
    <div style="display:flex;gap:8px;margin:0 0 4px"><button type="button" id="hgall" data-o="1" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて開く</button><button type="button" id="hgnone" data-o="0" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて閉じる</button></div>
@@ -39942,6 +39967,8 @@ function showHome(){
    ${news.length?`<ul style="list-style:none;padding:0;margin:0">${news.map(h=>`<li style="padding:7px 0;border-bottom:1px solid var(--line)"><small style="color:var(--muted)">${esc(h.d)} ${esc(h.s)}</small><br><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></li>`).join('')}</ul><p style="margin:8px 0"><a href="#" id="homenews">ニュースをすべて見る ▸</a></p>`:'<p class="note">ニュースはまだありません。</p>'}
    <p class="note" style="margin-top:22px">${esc(upd)}</p></div>`;
   const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
+  const JOKES=['ひとこと: 友だちの友だちを順にたどると、だいたい出資者に着きます。','ひとこと: 社長の名前を知らなくても、線をたどれば会えます(たぶん)。','ひとこと: AIの話は、お金の流れを見ると急に腑に落ちます。','ひとこと: 点を押すたびに、出典が出てきます。うわさ話は入れません。','ひとこと: 移籍マップを見ると、人材の引っ越しシーズンがわかります。','ひとこと: 1,923社の「だれと仲良し?」を一気に見られます。'];
+  const jt=document.getElementById('hmjoketx');if(jt){jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)];const jp=document.getElementById('hmjoke');jp.addEventListener('click',()=>{jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)]});jp.setAttribute('role','button');jp.tabIndex=0;jp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jp.click()}})}
   const hs=document.getElementById('hmsearch');if(hs)hs.addEventListener('click',()=>{const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}});
   FEEDEL.querySelectorAll('button[data-h]').forEach(b=>b.addEventListener('click',()=>{HOMEUSE[b.dataset.h]=(HOMEUSE[b.dataset.h]||0)+1;lsSet('homeUse',JSON.stringify(HOMEUSE));ctrail=[];go[b.dataset.h]()}));
   const setGrp=(b,open)=>{const gi=+b.dataset.g,name=HOMEGROUPS[gi][0],grid=FEEDEL.querySelector(`.hggrid[data-g="${gi}"]`);
