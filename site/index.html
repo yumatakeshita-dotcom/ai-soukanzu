@@ -36262,8 +36262,11 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-19';
+const LAST_CHECK='2026-12-20';
 const UPDATES=[
+ {d:'2026-12-17',co:['tsmc'],cf:'開示',t:'TSMCが米テキサス州ブラゾス郡の土地を1.815億ドルで取得。2nmの新工場(総投資226億ドル)の準備を開始',src:['Taipei Times(2026-12-18)','https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869651']},
+ {d:'2026-12-18',co:['openai'],cf:'報道',t:'OpenAIが安全チームをマーク・チェン氏の下に戻し、Saachi Jain氏が直接報告と報道。7月の再編を元に戻す形',src:['Crypto Briefing(WSJ報道を引用)(2026-12-18)','https://cryptobriefing.com/openai-mark-chen-retakes-safety-oversight/']},
+ {d:'2026-12-18',co:['gdm'],cf:'報道',t:'Google DeepMindの解釈可能性リードのニール・ナンダ氏が退社し、METRへ移ると報道',src:['AI daily jtxyh(2026-12-18)','https://www.jtxyh.com/en/daily/2026-12-18/']},
  {d:'2026-12-16',co:['anthropic','nvidia'],cf:'報道',t:'Anthropicが、Nvidia製チップ購入のため約170億ドルの借入をGoldman・Apollo・Blackstoneと協議と報道。初期段階で金額・条件は変わりうる',src:['Bloomberg(2026-12-16)','https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic']},
  {d:'2026-12-16',co:['anthropic'],cf:'報道',t:'TeraWulf子会社が、Anthropic向けケンタッキー州データセンター用に52.5億ドルの社債を発行条件決定。利払いの一部(1.6875pt)はAnthropicが負担と報道',src:['FlopSource(2026-12-17)','https://flopsource.com/guides/news-2026-12-17']},
  {d:'2026-12-16',co:['meta'],cf:'報道',t:'ルイジアナ州の規制当局が、Metaのリッチランド郡データセンター向けに約5,300MWの新規発電設備を承認(Entergy発表)',src:['FlopSource(2026-12-17)','https://flopsource.com/guides/news-2026-12-17']},
