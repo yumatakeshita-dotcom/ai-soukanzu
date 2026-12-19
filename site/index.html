@@ -312,6 +312,7 @@ body:has(#feedview:not([hidden]) .hm-root) #title::after{content:"";display:bloc
 .hm-root .hm-hot-card:nth-child(n){border-top-color:var(--rule)}
 .hm-root .hm-hot-who{display:contents}
 .hm-root .hm-hot-who img{grid-row:1/4;width:84px;height:104px;border-radius:0;border:0;box-shadow:5px 5px 0 var(--vm);object-fit:cover;object-position:center 18%;background:var(--vm);mix-blend-mode:normal;margin-bottom:6px}
+.hm-root .hm-hot-ph{grid-row:1/4;width:84px;height:104px;font-size:34px;border:2px solid var(--fg);box-shadow:5px 5px 0 var(--line);background:var(--surface)}
 .hm-root .hm-hot-card:nth-child(even) .hm-hot-who img{box-shadow:5px 5px 0 var(--ind)}
 .hm-root .hm-hot-card:nth-child(3n) .hm-hot-who img{box-shadow:5px 5px 0 var(--must)}
 .hm-root .hm-hot-who b{grid-column:2;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;color:var(--vm);font-weight:600}
@@ -379,7 +380,7 @@ body:has(#feedview:not([hidden]) .hm-root) header #lastchk{margin-top:18px}
 .hm-root .hm-flt button{font:inherit;font-family:var(--font-mono);font-size:12px;letter-spacing:.08em;background:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:4px 0;color:var(--muted);cursor:pointer}
 .hm-root .hm-flt button:hover{color:var(--fg);border-bottom-color:var(--edge)}
 .hm-root .hm-flt button[aria-pressed="true"]{color:var(--fg);font-weight:700;border-bottom-color:var(--vm)}
-.hm-root .hm-hot-card[hidden]{display:none}
+.hm-root .hm-hot-card[hidden]{display:none}.hm-root .hm-hot-ph{display:grid;place-items:center;width:56px;height:56px;border:2px solid var(--fg);background:var(--surface);font:800 22px/1 'Shippori Mincho B1',serif;color:var(--vm)}
 .hm-root .hm-flt-n{margin-left:5px;font-size:10px;opacity:.7}
 .hm-root .hm-hot-empty{padding:18px 0;color:var(--muted);font-family:var(--kura);font-size:17px}
 .pl-ev{margin:6px 0 0;font:11px/1.5 'IBM Plex Mono',monospace;color:var(--muted)}
@@ -40198,7 +40199,7 @@ function showHome(){
   ];
   /* 2026/11/22: 上のメニューの選択欄(#topsel)と同じグループ分け・同じ並びで出す。jp・ipoは選択欄にないので近いグループに置く */
   const HOMEGROUPS0=[['見る・調べる',['company','common','compare','invest','rank']],['企業の一覧',['su','uni','jpsu','world','all','vc','jp']],['お金と人の動き',['rel','money','move','extl','musk','flow','outfit','ipo']],['調査・解説',['finds','cf','xlearn'].concat(SHOW_RESEARCH?['agents']:[])],['その他',['interview','fun']]];
-  const aiKW=/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|NVIDIA|エヌビディア|半導体|GPU|チップ|データセンター|TSMC|ソフトバンク|xAI|スタートアップ|資金調達|買収|出資|LLM|ロボット|chip|startup|funding|acquir|raises/i;const aiNews=RN().filter(h=>h.a===undefined?aiKW.test(h.t):h.a===1);const news=(aiNews.length>=6?aiNews:RN()).slice(0,6); /* 2026/11/20: AI・半導体・資金調達に関係する見出しだけ。足りなければ全部 */
+  const aiKW=/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|NVIDIA|エヌビディア|半導体|GPU|チップ|データセンター|TSMC|ソフトバンク|xAI|スタートアップ|資金調達|買収|出資|LLM|ロボット|chip|startup|funding|acquir|raises/i;const aiNews=RN().filter(h=>h.a===undefined?aiKW.test(h.t):h.a===1);const news=(aiNews.length>=10?aiNews:RN()).slice(0,10); /* 2026/11/20: AI・半導体・資金調達に関係する見出しだけ。足りなければ全部 */
   /* 2026/11/22: グループ見出しを押すと、そのグループだけ開閉する。閉じたグループは覚えておく(ブラウザに保存。使えなければ今の画面の間だけ) */
   /* グループの開閉(2026/11/22): 閉じたグループと、よく開く入口の回数はブラウザに覚える。スマホ幅で初めて開いたときは「見る・調べる」だけ開く */
   const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}},lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -40217,9 +40218,17 @@ function showHome(){
     const items=RN().filter(h=>h.d>='2026-12-01'&&h.a!==0).sort((a,b)=>b.d.localeCompare(a.d));
     for(const h of items){if(out.length>=24)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
       for(const [k,v] of names){const last=k.split(' ').pop();if(h.t.includes(k)||(last.length>=6&&h.t.includes(last))||(v.ja||[]).some(a=>jaOk(h.t,a))){seen.add(key);out.push({h,k,v});break}}}
+    /* 2026/12/19 ニュースを増やす: 人物の写真つきの記事は先頭、そのあとに、AI・半導体・お金・日本の記事(写真なし)を、絞り込みごとに十分な件数になるまで足す。足すだけ(元の一覧は消さない) */
+    const catOf=h=>{const t=h.t,c=[];if(/生成AI|AGI|LLM|大規模言語|言語モデル|新モデル|ChatGPT|Claude|Gemini|GPT-?\d|Llama|Grok|エージェント|agent|モデルを(発表|公開|投入)|model/i.test(t))c.push('ai');if(/調達|出資|資金|評価額|投資|上場|IPO|買収|ドル|億円|raise|funding|valuation|invest|acquire|billion/i.test(t))c.push('money');if(/半導体|GPU|チップ|TSMC|NVIDIA|Nvidia|エヌビディア|chip|semiconductor|ASML|Broadcom|AMD|Intel|インテル/i.test(t))c.push('semi');if(h.r==='j'||/[ぁ-ん]/.test(t))c.push('jp');return c};
+    const have={ai:0,money:0,semi:0,jp:0};out.forEach(o=>catOf(o.h).forEach(c=>have[c]++));
+    const pool=RN().filter(h=>h.d>='2026-11-20'&&(h.a===1||(h.a===undefined&&aiKW.test(h.t)))).sort((a,b)=>b.d.localeCompare(a.d));
+    const TARGET=26;let extra=0;
+    for(const h of pool){if(out.length>=110||extra>=90)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
+      const cs=catOf(h);if(!cs.some(c=>have[c]<TARGET)&&out.length>=40)continue;
+      seen.add(key);cs.forEach(c=>have[c]++);out.push({h,k:null,v:null});extra++}
     return out}catch(e){return[]}})();
   const hotCat=h=>{const t=h.t,c=[];if(/生成AI|AGI|LLM|大規模言語|言語モデル|新モデル|ChatGPT|Claude|Gemini|GPT-?\d|Llama|Grok|エージェント|agent|モデルを(発表|公開|投入)|model/i.test(t))c.push('ai');if(/調達|出資|資金|評価額|投資|上場|IPO|買収|ドル|億円|raise|funding|valuation|invest|acquire|billion/i.test(t))c.push('money');if(/半導体|GPU|チップ|TSMC|NVIDIA|Nvidia|エヌビディア|chip|semiconductor|ASML|Broadcom|AMD|Intel|インテル/i.test(t))c.push('semi');if(h.r==='j'||/[ぁ-ん]/.test(t))c.push('jp');return c.join(' ')};
-  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-flt" id="hotflt" role="group" aria-label="ニュースの絞り込み">${[['','すべて'],['ai','AIモデル'],['money','お金'],['semi','半導体'],['jp','日本']].map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===''}">${l}<span class="hm-flt-n">${k?hotNews.filter(({h})=>hotCat(h).split(' ').includes(k)).length:hotNews.length}</span></button>`).join('')}</div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card" data-cat="${hotCat(h)}"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
+  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>注目ニュース <small>人物の写真つきの記事が先頭</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-flt" id="hotflt" role="group" aria-label="ニュースの絞り込み">${[['','すべて'],['ai','AIモデル'],['money','お金'],['semi','半導体'],['jp','日本']].map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===''}">${l}<span class="hm-flt-n">${k?hotNews.filter(({h})=>hotCat(h).split(' ').includes(k)).length:hotNews.length}</span></button>`).join('')}</div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card" data-cat="${hotCat(h)}">${v?`<div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div>`:`<div class="hm-hot-who"><span class="hm-hot-ph" aria-hidden="true">${esc((h.s||'N').trim().slice(0,1))}</span><b>${esc(h.s||'')}</b></div>`}<a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small>${v?`<small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small>`:''}</article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。<a href="credits.html">写真のクレジット一覧</a></p></section>`:'';
   /* 2026/12/19 UI改善⑦: ホームの絵。自由ライセンスの人物写真を、手描き風の線でつなぐ(相関図そのものを見せる)。写真の撮影者・ライセンスは各写真の下に必ず出す */
   const heroArt=(()=>{try{if(typeof PORTRAITS==='undefined')return'';
     /* 日替わりの3人: 日付から決まる(同じ日は同じ顔ぶれ)。人物どうしの関係を示すものではない(画面にも書く) */
