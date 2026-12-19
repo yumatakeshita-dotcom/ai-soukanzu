@@ -48,14 +48,26 @@ def find(name):
         if (e.get('description') or '') and re.search(r'(entrepreneur|executive|businessperson|business|CEO|computer scientist|researcher|engineer|investor|scientist|chairman|founder|technology|semiconductor|billionaire|artificial|professor|programmer|manager)', e['description'], re.I):
             return e['id']
     return None
+def csearch(name):
+    """Wikidataに画像が無い人: Commonsで名前を検索し、ファイル名に姓名の両方が入るものだけ候補にする(別人を避ける)"""
+    toks = [re.sub(r'[^a-z]', '', x.lower()) for x in name.replace('-', ' ').split()]
+    toks = [x for x in toks if x]
+    d = jget('https://commons.wikimedia.org/w/api.php?action=query&format=json&list=search&srnamespace=6&srlimit=12&srsearch=' + urllib.parse.quote('"' + name + '"'))
+    for r in ((d or {}).get('query') or {}).get('search', []):
+        t = r['title']; tl = re.sub(r'[^a-z ]', '', t.lower())
+        if t.lower().endswith(('.jpg', '.jpeg', '.png')) and all(x in tl for x in toks) and not re.search(r'logo|signature|autograph|book|cover|book|with |and ', tl):
+            return t
+    return None
 def one(name):
+    t = None
     q = find(name)
-    if not q: return None, 'Wikidataで見つからない'
-    c = jget(f'https://www.wikidata.org/w/api.php?action=wbgetentities&ids={q}&props=claims&format=json')
-    cl = (c or {}).get('entities', {}).get(q, {}).get('claims', {}).get('P18')
-    if not cl: return None, '画像なし'
-    fn = cl[0]['mainsnak']['datavalue']['value']
-    t = 'File:' + fn
+    if q:
+        c = jget(f'https://www.wikidata.org/w/api.php?action=wbgetentities&ids={q}&props=claims&format=json')
+        cl = (c or {}).get('entities', {}).get(q, {}).get('claims', {}).get('P18')
+        if cl: t = 'File:' + cl[0]['mainsnak']['datavalue']['value']
+    if not t:
+        t = csearch(name)
+        if not t: return None, ('画像なし' if q else 'Wikidataで見つからない')
     m = jget('https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata|url&iiurlwidth=240&titles=' + urllib.parse.quote(t))
     pg = list(((m or {}).get('query') or {}).get('pages', {}).values())
     if not pg or 'imageinfo' not in pg[0]: return None, 'Commonsで読めない'
