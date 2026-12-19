@@ -20,13 +20,29 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/18 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/19 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-18</span><span class="cf cf-公式">公式</span></div>
+<h2>OpenAIが、聞く・話す・見るを同時にできる音声モデル「GPT-Live-1.2」を発表</h2><p class="en">Introducing GPT-Live-1.2 with full-duplex video</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAI公式(2026/12/18)より:「GPT-Live-1.2は、これまでで最も賢く自然な音声モデルで、全二重(同時)ビデオに対応します。ChatGPTは聞く・話す・見るを同時にでき、これまでのGPT-Liveと同じ自然なやりとりができます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>スマホのカメラ映像や共有した画面を見ながら、声で会話できます。組み立ての手順案内、看板の翻訳、画面操作の案内などに使えると公式は説明しています。ChatGPTのPlus・Pro・Business・Enterpriseの標準の音声モデルになり、iOS・Androidでライブ動画と画面共有が使えます。無料・Goプランの標準は「GPT-Live-1.2 Quip」です。声は英語(英国・インド・豪州・アイルランド)、エジプトアラビア語、中国語、スペイン語、トルコ語などで15個増え、ChatGPT全体で11言語41種類になりました。APIでも動画対応で使え、返事の速さを変える新パラメータ speech_eagerness があります。ベンチマークは「動画5つのうち4つで同等以上、音声5つのうち4つで最高」と公式が自社評価として書いています(個別の数字は未確認)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>ChatGPTで音声会話を始め、右上のビデオのアイコンを押すとライブ動画が始まる(公式の案内)</li><li>画面共有は、音声会話中に「+」メニューから「画面を共有」を選ぶ(公式の案内)</li><li>開発者はOpenAI APIでGPT-Live-1.2を使える。speech_eagernessで返事の速さを調整できる(公式の案内)</li></ol><p class="note">API料金・利用できる国は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/introducing-gpt-live-1-2/" rel="noopener" target="_blank">OpenAI公式(2026/12/18)</a></div>
+</article>
+<article class="card" data-co="Perplexity">
+<div class="meta"><span class="co">Perplexity</span><span class="kind">新機能</span><span>2026-12-18</span><span class="cf cf-公式">公式</span></div>
+<h2>Perplexityが、コードの確認や障害対応を任せられる「エンジニアリング用Teammates」12種類を提供</h2><p class="en">Engineering Teammates take on everyday work</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Perplexity公式(2026/12/18)より:「作り置きのTeammatesが、プルリクエストのレビュー、本番環境の監視、動作確認済みの修正案の作成を、チームがすでに使っている道具の中で行います。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Teammatesは、長く続く仕事を任せられて自分で追いかけてくれるエージェントです。今回、コードの確認・性能改善・セキュリティとテスト・本番運用の4分野で12種類が用意されました(例:Deep Code Reviewer、Shadow Engineer、Production &amp; On-Call Monitor)。GitHub・GitLab・Linear・Jira・Datadog・Sentry・Grafana などと連携し、結果と修正のドラフトを報告します。マージやデプロイなど影響の大きい変更は、エンジニアの承認を待つと公式は説明しています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>PerplexityのMaxまたはEnterpriseプランで、Web・iOS・Android・Macアプリから使える(公式の案内)</li><li>役割を選び、必要な道具をつなぎ、最初の仕事を一文で頼む(公式の案内)</li><li>Enterpriseでは管理者が使える人を決める(公式の案内)</li></ol><p class="note">FreeとProは設定のサブスクリプションから上位プランに変えれば使えると公式にあります。料金は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://www.perplexity.ai/hub/blog/engineering-teammates-take-on-everyday-work" rel="noopener" target="_blank">Perplexity公式(2026/12/18)</a></div>
+</article>
 <article class="card" data-co="Cohere">
 <div class="meta"><span class="co">Cohere</span><span class="kind">新機能</span><span>2026-12-17</span><span class="cf cf-公式">公式</span></div>
 <h2>Cohereが企業向けのAIコーディング基盤「North Code」を発表</h2><p class="en">Introducing North Code: The sovereign AI coding platform, built for enterprise control</p>
