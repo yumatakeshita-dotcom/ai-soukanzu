@@ -16,7 +16,15 @@ PEOPLE = [('Sam Altman', ['アルトマン']), ('Jensen Huang', ['ジェンセ�
  ('Geoffrey Hinton', ['ヒントン']), ('Arthur Mensch', ['メンシュ']), ('Aravind Srinivas', ['スリニヴァス']), ('Alexandr Wang', ['アレクサンダー・ワン']), ('Patrick Collison', ['コリソン']),
  ('Brian Chesky', ['チェスキー']), ('Reid Hoffman', ['ホフマン']), ('Peter Thiel', ['ティール']), ('Sergey Brin', ['ブリン']), ('Larry Page', ['ラリー・ペイジ']), ('Bill Gates', ['ゲイツ']),
  ('Pat Gelsinger', ['ゲルシンガー']), ('Morris Chang', ['張忠謀', 'モリス・チャン']), ('Jack Ma', ['ジャック・マー', '馬雲']), ('Daniela Amodei', ['ダニエラ']), ('Satoshi Tajiri', []),
- ('Yoshua Bengio', ['ベンジオ']), ('Clément Delangue', ['ドゥランゲ']), ('Safra Catz', ['キャッツ']), ('Arvind Krishna', ['クリシュナ']), ('Lip-Bu Tan', ['リップブー・タン', 'タンCEO'])]
+ ('Yoshua Bengio', ['ベンジオ']), ('Clément Delangue', ['ドゥランゲ']), ('Safra Catz', ['キャッツ']), ('Arvind Krishna', ['クリシュナ']), ('Lip-Bu Tan', ['リップブー・タン', 'タンCEO']),
+ # 2026/12/19 追加(足すだけ)
+ ('Dario Amodei', ['ダリオ・アモデイ', 'アモデイ']), ('Greg Brockman', ['ブロックマン']), ('Ray Kurzweil', ['カーツワイル']), ('Kai-Fu Lee', ['李開復', 'カイフー・リー']), ('Eric Schmidt', ['シュミット']),
+ ('Steve Jobs', ['ジョブズ']), ('Jack Dorsey', ['ドーシー']), ('Marc Andreessen', ['アンドリーセン']), ('Vinod Khosla', []), ('Sebastian Thrun', []),
+ ('Jeff Dean', ['ジェフ・ディーン']), ('Ian Goodfellow', ['グッドフェロー']), ('Alex Karp', []), ('Palmer Luckey', []), ('Dylan Field', []),
+ ('Daniel Ek', []), ('Reed Hastings', ['ヘイスティングス']), ('Linus Torvalds', ['トーバルズ']), ('Tim Berners-Lee', ['バーナーズ＝リー']), ('Vitalik Buterin', ['ブテリン']),
+ ('Travis Kalanick', ['カラニック']), ('Evan Spiegel', ['スピーゲル']), ('Ginni Rometty', ['ロメッティ']), ('Hiroshi Mikitani', ['三木谷']), ('Tadashi Yanai', ['柳井']),
+ ('Akio Toyoda', ['豊田章男']), ('Kevin Scott', ['ケビン・スコット']), ('Emmett Shear', []), ('Noam Shazeer', ['シャジーア']), ('Gary Marcus', []),
+ ('Mike Krieger', ['クリーガー']), ('Jan Leike', []), ('Chris Lattner', ['ラトナー']), ('Rodney Brooks', []), ('Jürgen Schmidhuber', ['シュミットフーバー'])]
 OKLIC = re.compile(r'^(CC0|CC BY(-SA)? \d\.\d|CC BY(-SA)? \d\.\d [A-Za-z]+|Public domain|PD|CC BY(-SA)? \d\.\d-migrated)', re.I)
 def get(url):
     for i in range(3):

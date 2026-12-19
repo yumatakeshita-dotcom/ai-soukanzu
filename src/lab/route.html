@@ -33,9 +33,9 @@
 </style>
 <div class="wrap">
   <header>
-    <div class="eyebrow">AI相関図ラボ ① / 6</div>
+    <div class="eyebrow">iM.....aラボ ① / 6</div>
     <h1>つながり最短ルート</h1>
-    <p class="lead">2人(または2社)を選ぶと、AI企業の相関図にある約8,200の人と会社、約12,800のつながりから、一番短い道をたどります。「熊本からサム・アルトマンまで何ステップ?」のような遊び方ができます。</p>
+    <p class="lead">2人(または2社)を選ぶと、iM.....aにある約8,200の人と会社、約12,800のつながりから、一番短い道をたどります。「熊本からサム・アルトマンまで何ステップ?」のような遊び方ができます。</p>
   </header>
 
   <section class="box" aria-label="出発と到着を選ぶ">
@@ -58,8 +58,8 @@
   <section class="box" id="out" aria-live="polite"><p class="muted">データを読み込んでいます…</p></section>
 
   <footer>
-    <div>データ: 本体の「AI企業の相関図」(2026年11月13日時点)。出資・在籍・取引・移籍などの線をすべて同じ重さとして、一番少ない段数の道を探します。株を持っているだけの信託銀行や大手運用会社は、ほとんどの会社とつながってしまうため、最初は外しています。</div>
-    <div class="back"><a href="https://claude.ai/artifact/FzzqJz3KhB1fptjKvFvWZu" target="_blank" rel="noopener">AI企業の相関図(本体)を開く ↗</a></div>
+    <div>データ: 本体の「iM.....a」(2026年11月13日時点)。出資・在籍・取引・移籍などの線をすべて同じ重さとして、一番少ない段数の道を探します。株を持っているだけの信託銀行や大手運用会社は、ほとんどの会社とつながってしまうため、最初は外しています。</div>
+    <div class="back"><a href="https://claude.ai/artifact/FzzqJz3KhB1fptjKvFvWZu" target="_blank" rel="noopener">iM.....a(本体)を開く ↗</a></div>
   </footer>
 </div>
 <script>
@@ -93,7 +93,7 @@ function run(){if(!G)return;const s=pickIdx($('a').value),t=pickIdx($('b').value
   const lis=p.map(([x,ei],k)=>{const n=G.n[x];const nxt=p[k+1];const rel=nxt?`<span class="rel">${esc(sentence(G.e[nxt[1]]))} <span class="kind">${KLAB[G.e[nxt[1]][2]]||''}</span></span>`:'';
     return `<li style="--c:${TCOL[n[1]]||'var(--org)'}"><span class="dot"></span><div class="stop"><b>${esc(n[0])}</b><span class="kind">${n[1]==='p'?'人':'会社・組織'}</span></div>${rel}</li>`}).join('');
   const chain=p.map(([x])=>G.n[x][0]).join(' → ');
-  const text=`${G.n[s][0]}から${G.n[t][0]}まで、${steps}ステップでした。\n${chain}\n#AI相関図`;
+  const text=`${G.n[s][0]}から${G.n[t][0]}まで、${steps}ステップでした。\n${chain}\n#iM.....a`;
   $('out').innerHTML=`<div class="big"><span class="n">${steps}</span><span>ステップでつながりました</span></div>
    <ol class="line">${lis}</ol>
    <div class="share"><h2 style="margin-top:8px">Xに投稿する文</h2><textarea id="tx" aria-label="投稿文">${esc(text)}</textarea><div class="row"><button type="button" id="cp">文をコピー</button><span id="cpm" class="muted" style="font-size:12px"></span></div></div>`;

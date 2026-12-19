@@ -8,7 +8,7 @@
 <meta name="description" content="テック業界の資産家とスポーツ球団のつながりを見る実験ページ。">
 <link rel="canonical" href="https://kigyo-relmap.yuma-takeshita.workers.dev/lab/sports.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AI企業の相関図">
+<meta property="og:site_name" content="iM.....a">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="テック長者とスポーツ球団">
 <meta property="og:description" content="テック業界の資産家とスポーツ球団のつながりを見る実験ページ。">
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
 <style>
-/* AI相関図ラボ 共通: 本体の相関図と同じ色と書体(本体の色の意味を引き継ぐ) */
+/* iM.....aラボ 共通: 本体の相関図と同じ色と書体(本体の色の意味を引き継ぐ) */
 :root{
   --bg:#f2f4f6; --surface:#ffffff; --fg:#161b22; --muted:#5d6875; --line:#d5dbe1; --soft:#e8ecf0;
   --active:#0d8a79; --left:#d9772b; --invest:#4a5dd0; --org:#6a7684; --conflict:#c93b3b; --deal:#8f6500;
@@ -90,9 +90,9 @@ svg{display:block;width:100%;min-width:620px;height:auto}
 </style>
 <div class="wrap">
   <header>
-    <div class="eyebrow">AI相関図ラボ ⑥ / 6</div>
+    <div class="eyebrow">iM.....aラボ ⑥ / 6</div>
     <h1>テック長者とスポーツ球団</h1>
-    <p class="lead">テック企業の創業者・投資家・会社が、どのチームを持ち、どのリーグの放映権を買っているか。AI企業の相関図とつながる所には印をつけました。</p>
+    <p class="lead">テック企業の創業者・投資家・会社が、どのチームを持ち、どのリーグの放映権を買っているか。iM.....aとつながる所には印をつけました。</p>
   </header>
   <section class="box hero">
     <span class="eyebrow">2026年の大きな動き</span>
@@ -101,14 +101,14 @@ svg{display:block;width:100%;min-width:620px;height:auto}
   </section>
   <section class="box" style="display:grid;gap:12px">
     <div class="tabs" id="tabs" role="group" aria-label="地域を選ぶ"></div>
-    <div class="key"><span><i style="border-color:var(--active)"></i>オーナー(支配株主)</span><span><i style="border-color:var(--invest);border-top-style:dashed"></i>少数の出資</span><span><i style="border-color:var(--deal)"></i>放映権</span><span><i style="border-color:var(--org);border-top-style:dotted"></i>過去のオーナー</span><span>金色の点 = AI企業の相関図とつながる</span></div>
+    <div class="key"><span><i style="border-color:var(--active)"></i>オーナー(支配株主)</span><span><i style="border-color:var(--invest);border-top-style:dashed"></i>少数の出資</span><span><i style="border-color:var(--deal)"></i>放映権</span><span><i style="border-color:var(--org);border-top-style:dotted"></i>過去のオーナー</span><span>金色の点 = iM.....aとつながる</span></div>
     <div class="board"><svg id="svg" role="img" aria-label="テック側とチームの関係図"></svg></div>
   </section>
   <section class="grid" id="cards"></section>
   <footer>
     <div>2026年11月13日時点の公開情報です。金額は出典に書かれた範囲で載せています。日本のチームの取得年の一部は出典の記事になく、広く知られている年を載せました。確認できないものは空けています。</div>
     <ul id="srcs"></ul>
-    <div class="back"><a href="https://claude.ai/artifact/FzzqJz3KhB1fptjKvFvWZu" target="_blank" rel="noopener">AI企業の相関図(本体)を開く ↗</a></div>
+    <div class="back"><a href="https://claude.ai/artifact/FzzqJz3KhB1fptjKvFvWZu" target="_blank" rel="noopener">iM.....a(本体)を開く ↗</a></div>
   </footer>
 </div>
 <script>
@@ -124,7 +124,7 @@ const S={
  sb:['ソフトバンク公式「バスケットボール」','https://www.softbank.jp/mobile/special/sports/basketball/']
 };
 const K={own:['オーナー','var(--active)',''],stake:['少数出資','var(--invest)','6 4'],rights:['放映権','var(--deal)',''],past:['過去のオーナー','var(--org)','2 4']};
-/* [地域, テック側, 説明, チーム, リーグ, 種類, 年, メモ, AI相関図での接点, 出典, Bリーグ] */
+/* [地域, テック側, 説明, チーム, リーグ, 種類, 年, メモ, iM.....aでの接点, 出典, Bリーグ] */
 const D=[
  ['us','ビノード・コースラ家','Khosla Ventures 創業者','Seattle Seahawks','NFL','own','2026','2026年7月に96.12億ドルで買収に合意(NFLの承認が条件)。持っていた49ersの持ち分は手放す。','Khosla VenturesはOpenAIの初期出資者','ap'],
  ['us','ポール・アレン(故人)','Microsoft 共同創業者','Seattle Seahawks','NFL','past','1997〜2026','1997年に1.94億ドルで買収。死後は妹のジョディ・アレンが遺産として保有し、2026年に売却。','Microsoftは OpenAI の最大の外部株主','ap'],
@@ -171,7 +171,7 @@ function draw(){const L=sel();
   $('svg').outerHTML=s.replace('<svg ','<svg id="svg" role="img" aria-label="テック側とチームの関係図" ')+'</svg>';
   $('cards').innerHTML=L.map(d=>`<article class="card" style="--k:${K[d[5]][1]}"><div class="h"><span class="pill">${K[d[5]][0]}</span>${d[10]?'<span class="bl">B.LEAGUE</span>':''}<span class="mono muted" style="font-size:12px">${esc(d[6])}</span></div>
     <div><b>${esc(d[1])}</b> <span class="muted" style="font-size:12.5px">${esc(d[2])}</span></div><div class="team">→ ${esc(d[3])} <span class="muted" style="font-weight:400;font-size:12.5px">${esc(d[4])}</span></div>
-    ${d[7]?`<div style="font-size:13.5px">${esc(d[7])}</div>`:''}${d[8]?`<div class="ai"><b>AI相関図とのつながり</b> ${esc(d[8])}</div>`:''}<div class="src"><a href="${S[d[9]][1]}" target="_blank" rel="noopener">${esc(S[d[9]][0])}</a></div></article>`).join('');
+    ${d[7]?`<div style="font-size:13.5px">${esc(d[7])}</div>`:''}${d[8]?`<div class="ai"><b>iM.....aとのつながり</b> ${esc(d[8])}</div>`:''}<div class="src"><a href="${S[d[9]][1]}" target="_blank" rel="noopener">${esc(S[d[9]][0])}</a></div></article>`).join('');
 }
 $('tabs').innerHTML=TABS.map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${k===tab}">${t}</button>`).join('');
 $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>{tab=b.dataset.k;$('tabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});

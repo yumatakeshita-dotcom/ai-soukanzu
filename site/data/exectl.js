@@ -246,7 +246,7 @@ function exTlText(D,list){
   list.forEach(e=>{const cf=(typeof CFL!=='undefined'&&CFL[e.cf])?CFL[e.cf].t:e.cf;
     L.push(`${exTlFmt(e.d)} [${EXTL_T[e.t][0]}・${cf}] ${e.p}${e.role?'('+e.role+')':''}${e.from?' ← '+e.from:''}${e.to?' → '+e.to:''}${e.note?' / '+e.note:''}`);
     e.src.forEach(s=>L.push(`    出典: ${s[0]} ${s[1]}`))});
-  L.push('','公式=会社の発表、本人=本人の投稿・寄稿、報道=報道だけで確かめたもの。AI企業の相関図より。');
+  L.push('','公式=会社の発表、本人=本人の投稿・寄稿、報道=報道だけで確かめたもの。iM.....aより。');
   return L.join('\n');
 }
 function showExecTl(key){
