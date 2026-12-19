@@ -88,7 +88,7 @@
       const cell=s=>'"'+String(s).replace(/"/g,'""')+'"';
       const R=[['項目',a.name,b.name]].concat(rowsOf(a,b));
       R.push(['2社のあいだ: 直接の関係の線',bt.direct.length+'本','']);R.push(['2社のあいだ: 共通の人物',n('person')+'人','']);R.push(['2社のあいだ: 共通の出資者・株主',n('investor')+'社','']);R.push(['2社のあいだ: 共通の取引先・使うAI',n('deal')+'社','']);R.push(['2社のあいだ: 移った人',mvN+'人','']);
-      R.push(['出典','AI企業の相関図(企業の相関図の線を集計。各線の出典はサイト上)','作成日 '+new Date().toISOString().slice(0,10)]);
+      R.push(['出典','iM.....a(企業の相関図の線を集計。各線の出典はサイト上)','作成日 '+new Date().toISOString().slice(0,10)]);
       const txt='﻿'+R.map(r=>r.map(cell).join(',')).join('\r\n');
       const f='比較_'+a.name+'_'+b.name+'.csv';
       if(typeof saveTextFile==='function')saveTextFile(f,txt,m=>{$('cpmsg').textContent=m});else $('cpmsg').textContent='保存できませんでした';

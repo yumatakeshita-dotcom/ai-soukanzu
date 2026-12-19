@@ -212,7 +212,7 @@ def to_note(feature, date):
         feature['title'], '',
         body, '',
         '---',
-        'この記事は、AI企業の人・出資・取引のつながりを集めた「AI企業の相関図」のデータから書いています。',
+        'この記事は、AI企業の人・出資・取引のつながりを集めた「iM.....a」のデータから書いています。',
         f'相関図: {MAP_URL}',
         f'週のまとめ(ニュースレター): {WEEKLY_URL}',
         '※ 各項目は報道ベースです。出典のリンクから元の記事をご確認ください。',
@@ -444,7 +444,7 @@ def render_page(issues):
 <header class="mast">
 <span class="eyebrow">WEEKLY · 毎週月曜</span>
 <h1>今週のAIのお金と人の動き</h1>
-<p>AI企業・半導体企業の出資、買収、引き抜きを1週間分まとめています。すべてに出典があります。もとのデータは<a href="{MAP_URL}" target="_blank" rel="noopener">AI企業の相関図</a>。</p>
+<p>AI企業・半導体企業の出資、買収、引き抜きを1週間分まとめています。すべてに出典があります。もとのデータは<a href="{MAP_URL}" target="_blank" rel="noopener">iM.....a</a>。</p>
 </header>
 {issue_html(latest)}
 {past_html}

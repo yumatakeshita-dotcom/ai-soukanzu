@@ -211,7 +211,7 @@ function cmRun(){
     :P.len===1?`<p class="meta">直接つながっています(上の「直接のつながり」)。</p>`
     :`<p class="meta" style="margin:0 0 6px">${P.len}ステップでつながります。途中の相手が違う道を${P.paths.length}本まで、人を通る道を先に出しています。</p>${P.paths.map((p,i)=>`<div style="border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--surface);margin-bottom:8px;min-width:0;overflow-wrap:anywhere"><div class="cm-k" style="margin:0 0 4px">道 ${i+1}</div>${routeHtml(p)}</div>`).join('')}`;
   /* 営業メモ(コピーして使う) */
-  const memo=[`【${A} と ${B} の接点】(AI企業の相関図より)`];
+  const memo=[`【${A} と ${B} の接点】(iM.....aより)`];
   if(direct.length)memo.push('■ 直接のつながり',...direct.map(e=>'・'+cmSentence(e)));
   GRP.forEach(([k,h])=>{const L=groups[k];if(!L.length)return;memo.push(`■ ${h}(${L.length})`);L.slice(0,5).forEach(r=>memo.push(`・${G.nodes[r.x].n}: ${r.ea.map(cmSentence).join('、')} / ${r.eb.map(cmSentence).join('、')}`))});
   if(P.len>1&&P.paths[0])memo.push(`■ 最短ルート(${P.len}ステップ)`,'・'+P.paths[0].map(x=>G.nodes[x].n).join(' → '));
@@ -305,7 +305,7 @@ function cmBriefData(s,t,usePas){
   return {A,B,code,direct,groups,P,intro,contacts,news,mv,lines:lines.slice(0,4),src:[...src].map(([u,tt])=>({u,t:tt}))};
 }
 function cmBriefText(D){const G=CG,L=[];const day=new Date().toISOString().slice(0,10);
-  L.push(`営業先の接点資料: ${D.B}`,`自分の側: ${D.A} / 作成日: ${day} / AI企業の相関図より`,'');
+  L.push(`営業先の接点資料: ${D.B}`,`自分の側: ${D.A} / 作成日: ${day} / iM.....aより`,'');
   L.push('■ 紹介を頼める人');D.intro.length?D.intro.forEach(x=>L.push(`・${G.nodes[x.i].n}: ${x.how}`)):L.push('・相関図の中では見つかりませんでした');
   L.push('■ 先方で会いたい人');D.contacts.length?D.contacts.forEach(p=>L.push(`・${p.n}${p.en?`(${p.en})`:''}: ${p.role}${p.bridge?'(共通の人物)':''}`)):L.push('・相関図に載っている人がいません');
   if(D.direct.length){L.push('■ 直接のつながり');D.direct.forEach(e=>L.push('・'+cmSentence(e)))}
@@ -324,7 +324,7 @@ function cmBriefHtml(D){const G=CG,day=new Date().toISOString().slice(0,10);
   const linkP=p=>{const L=[];if(p.x)L.push(`<a href="https://x.com/${cmEsc(p.x)}" target="_blank" rel="noopener">X</a>`);if(Array.isArray(p.li))p.li.slice(0,2).forEach(([lb,u])=>L.push(`<a href="${cmEsc(u)}" target="_blank" rel="noopener">${cmEsc(lb)}</a>`));return L.length?` <small>${L.join(' ・ ')}</small>`:''};
   const shared=[['investor','共通の出資者・株主'],['deal','共通の取引先・AI'],['invested','どちらも出資している会社']].filter(([k])=>D.groups[k].length);
   return `<article class="bf" id="cmbriefdoc">
-  <header class="bf-h"><div><div class="bf-eye">営業先の接点資料</div><h2>${cmEsc(D.B)}</h2><div class="bf-meta">自分の側: <b>${cmEsc(D.A)}</b> ・ 作成日 ${day} ・ AI企業の相関図より</div></div>
+  <header class="bf-h"><div><div class="bf-eye">営業先の接点資料</div><h2>${cmEsc(D.B)}</h2><div class="bf-meta">自分の側: <b>${cmEsc(D.A)}</b> ・ 作成日 ${day} ・ iM.....aより</div></div>
     <div class="bf-sum"><span><b>${D.groups.person.length}</b>共通の人物</span><span><b>${D.groups.investor.length}</b>共通の出資者</span><span><b>${D.groups.deal.length}</b>共通の取引先</span><span><b>${D.P.len<0?'—':D.P.len}</b>最短ステップ</span></div></header>
   <div class="bf-grid">
     <section class="bf-s bf-key"><h3>紹介を頼める人</h3>${li(D.intro,x=>`<b>${nm(x.i)}</b><br><small>${cmEsc(x.how)}</small>`,'相関図の中では見つかりませんでした。下の共通の出資者・取引先から紹介を頼むのが近道です。')}</section>

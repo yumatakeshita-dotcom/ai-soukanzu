@@ -8,7 +8,7 @@
 <meta name="description" content="AI業界の人物をカードにして、経歴やつながりを楽しく見る。">
 <link rel="canonical" href="https://kigyo-relmap.yuma-takeshita.workers.dev/lab/cards.html">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AI企業の相関図">
+<meta property="og:site_name" content="iM.....a">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="AI人物トレカ">
 <meta property="og:description" content="AI業界の人物をカードにして、経歴やつながりを楽しく見る。">
@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
 <style>
-/* AI相関図ラボ 共通: 本体の相関図と同じ色と書体(本体の色の意味を引き継ぐ) */
+/* iM.....aラボ 共通: 本体の相関図と同じ色と書体(本体の色の意味を引き継ぐ) */
 :root{
   --bg:#f2f4f6; --surface:#ffffff; --fg:#161b22; --muted:#5d6875; --line:#d5dbe1; --soft:#e8ecf0;
   --active:#0d8a79; --left:#d9772b; --invest:#4a5dd0; --org:#6a7684; --conflict:#c93b3b; --deal:#8f6500;
@@ -106,9 +106,9 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 </style>
 <div class="wrap">
   <header>
-    <div class="eyebrow">AI相関図ラボ ⑤ / 6</div>
+    <div class="eyebrow">iM.....aラボ ⑤ / 6</div>
     <h1>AI人物トレカ</h1>
-    <p class="lead">AI企業の相関図に載っている120人をカードにしました。ステータスは相関図でのつながりの数、関わった会社の数、創業者かどうかから計算しています。引いて、図鑑を埋めてください。</p>
+    <p class="lead">iM.....aに載っている120人をカードにしました。ステータスは相関図でのつながりの数、関わった会社の数、創業者かどうかから計算しています。引いて、図鑑を埋めてください。</p>
   </header>
   <section class="box machine">
     <div class="pull"><button type="button" id="one">1回引く</button><button type="button" id="ten">10連</button></div>
@@ -121,8 +121,8 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
     <div class="dex" id="dex"></div>
   </section>
   <footer>
-    <div>カードのデータは本体の「AI企業の相関図」(2026年11月13日時点)から作っています。顔写真は権利の確認ができていないため使わず、名前の頭文字で表しています。集めたカードは、このブラウザの中だけに保存されます。</div>
-    <div class="back"><a href="https://claude.ai/artifact/FzzqJz3KhB1fptjKvFvWZu" target="_blank" rel="noopener">AI企業の相関図(本体)を開く ↗</a></div>
+    <div>カードのデータは本体の「iM.....a」(2026年11月13日時点)から作っています。顔写真は権利の確認ができていないため使わず、名前の頭文字で表しています。集めたカードは、このブラウザの中だけに保存されます。</div>
+    <div class="back"><a href="https://claude.ai/artifact/FzzqJz3KhB1fptjKvFvWZu" target="_blank" rel="noopener">iM.....a(本体)を開く ↗</a></div>
   </footer>
 </div>
 <dialog id="dlg"><div id="dlgc"></div><form method="dialog" style="margin-top:12px;text-align:right"><button>閉じる</button></form></dialog>
@@ -141,7 +141,7 @@ function ini(c){if(c.en){const p=c.en.split(/\s+/).filter(Boolean);return(p[0][0
 function av(c){const h=hue(c.n);return `<div class="av" style="background:linear-gradient(135deg,hsl(${h} 55% 42%),hsl(${(h+50)%360} 60% 32%))">${esc(ini(c))}</div>`}
 function stats(c){const s=[['つながり',c.d/mx.d,c.d],['会社',c.c/mx.c,c.c],['創業',c.f,c.f?'◎':'—']];
   return s.map(([k,v,t])=>`<div><span>${k}</span><span class="bar"><i style="width:${Math.max(6,v*100)}%"></i></span><span>${t}</span></div>`).join('')}
-function cardHtml(c,i){return `<div class="card ${c.rar.toLowerCase()}" style="--rc:${RC[c.rar]}" data-i="${i}"><div class="in"><div class="cback">AI相関図</div><div class="face">
+function cardHtml(c,i){return `<div class="card ${c.rar.toLowerCase()}" style="--rc:${RC[c.rar]}" data-i="${i}"><div class="in"><div class="cback">iM.....a</div><div class="face">
   <div class="top"><span>${c.rar}</span><span>No.${String(C.indexOf(c)+1).padStart(3,'0')}</span></div>
   <div class="mid">${av(c)}<div class="nm">${esc(c.n)}</div>${c.en?`<div class="en">${esc(c.en)}</div>`:''}<div class="role">${esc(c.role)}</div></div>
   <div class="st">${stats(c)}</div></div></div></div>`}

@@ -161,7 +161,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <div id="list">
 __CARDS__
 </div>
-<p class="foot">訳と解説はAIが作ったものです。「公式」は公式の告知・ページで確かめたもの、「報道」は報道ベースです。やり方は元の出典に書かれている範囲だけを載せています。料金・提供地域は変わるので、必ず元の出典で確かめてください。<br><a href="../index.html" style="color:var(--accent)">← AI企業の相関図へ</a></p>
+<p class="foot">訳と解説はAIが作ったものです。「公式」は公式の告知・ページで確かめたもの、「報道」は報道ベースです。やり方は元の出典に書かれている範囲だけを載せています。料金・提供地域は変わるので、必ず元の出典で確かめてください。<br><a href="../index.html" style="color:var(--accent)">← iM.....aへ</a></p>
 </div>
 <script>
 document.getElementById('mk').onclick=function(){var v=document.getElementById('pin').value.trim(),o=document.getElementById('out');if(!v)return;

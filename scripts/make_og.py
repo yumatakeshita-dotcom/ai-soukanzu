@@ -25,7 +25,7 @@ for n, (x, y, r, c) in nodes.items():
     tw = d.textlength(n, font=f); d.text((x - tw/2, y + r + 8), n, font=f, fill=MUTED)
 # 左側の文字
 d.rectangle([0, 0, 12, H], fill=ACTIVE)
-d.text((70, 150), 'AI企業の相関図', font=font(84), fill=FG)
+d.text((70, 150), 'iM.....a', font=font(84), fill=FG)
 d.text((74, 270), '人・出資・取引・移籍のつながりを出典つきで', font=font(30), fill=MUTED)
 d.text((74, 325), 'OpenAI / Anthropic / NVIDIA / TSMC ほか', font=font(28), fill=MUTED)
 for i, (c, t) in enumerate([(INVEST, '出資'), (DEAL, '取引'), (LEFT, '移籍'), (ACTIVE, '提携')]):

@@ -46,7 +46,7 @@
     return out}
   function toCsv(tb){
     const R=rowsOf(tb);
-    R.push([]);R.push(['題名: '+title(),'保存日: '+today(),'AI企業の相関図']);
+    R.push([]);R.push(['題名: '+title(),'保存日: '+today(),'iM.....a']);
     return '﻿'+R.map(r=>r.map(cell).join(',')).join('\r\n')}
   function msg(bar,m){const s=bar.querySelector('.ux-xmsg');if(s){s.textContent=m;setTimeout(()=>{s.textContent=''},2500)}}
   function save(tb,bar){
@@ -56,7 +56,7 @@
     else{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'text/csv;charset=utf-8'}));a.download=f;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);msg(bar,'保存しました')}catch(e){msg(bar,'保存できませんでした')}}}
   function print(tb){
     let cap=tb.querySelector('caption.ux-cap');const made=!tb.querySelector('caption');
-    if(made){cap=document.createElement('caption');cap.className='ux-cap';cap.style.cssText='text-align:left;font-weight:700;font-size:16px;padding:0 0 8px';cap.textContent=title()+'(AI企業の相関図 '+today()+')';tb.insertBefore(cap,tb.firstChild)}
+    if(made){cap=document.createElement('caption');cap.className='ux-cap';cap.style.cssText='text-align:left;font-weight:700;font-size:16px;padding:0 0 8px';cap.textContent=title()+'(iM.....a '+today()+')';tb.insertBefore(cap,tb.firstChild)}
     tb.classList.add('ux-print-target');document.body.classList.add('ux-printing');
     const done=()=>{document.body.classList.remove('ux-printing');tb.classList.remove('ux-print-target');if(made&&cap)cap.remove();window.removeEventListener('afterprint',done)};
     window.addEventListener('afterprint',done);
