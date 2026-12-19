@@ -38094,7 +38094,7 @@ function build(key,drill){
     const ok=E.filter(e=>{const c=edgeCf(e);return c==='o'||c==='f'}).length,pc=E.length?Math.round(ok*100/E.length):0;
     const item=(v,l)=>v?`<li><b>${v}</b><span>${l}</span></li>`:'';
     cl.innerHTML=`<ul class="pl-n">${item(np,'人')}${item(ni,'出資者など')}${item(no,'会社・組織')}${item(E.length,'つながりの線')}<li><b>${pc}<small>%</small></b><span>公式・開示で確認</span></li></ul><div class="cl-s">この図は毎朝更新・最終確認 ${typeof LAST_CHECK!=='undefined'?LAST_CHECK:''}</div>`}
-  {const CJ=['点を押すと、その人の経歴と出典が出ます。','線の色は関係の種類。まずは金色(取引)に注目すると面白いです。','ドラッグで点を動かせます。好きな並べ方にどうぞ。','出資の線をたどると、意外な「ご近所さん」が見つかります。'];document.getElementById('note').dataset.joke='ひとこと: '+CJ[Math.floor(Math.random()*CJ.length)]}
+  {const CJ=['点を押すと、その人の経歴と出典が出ます。','線の色は関係の種類を表します。金色は取引です。','点はドラッグで動かせます。','出資の線は、出資する側と出資を受ける側をつなぎます。'];document.getElementById('note').dataset.joke='ひとこと: '+CJ[Math.floor(Math.random()*CJ.length)]}
   document.title=`${C.name} 相関図`;
   slider.min=C.min;year=2026;slider.value=year;sel=null;
   const root=ctrail[0]||key;
@@ -39960,7 +39960,7 @@ function qRender(){
     li.addEventListener('mousedown',ev=>{ev.preventDefault();qGo(it)});
     qRes.append(li);
   });
-  if(!qItems.length){const li=document.createElement('li');li.textContent='見つかりませんでした(🔍 英語の名前や、短い名前でもう一度どうぞ)';qRes.append(li)}
+  if(!qItems.length){const li=document.createElement('li');li.textContent='見つかりませんでした(英語の名前や、短い名前でもう一度お試しください)';qRes.append(li)}
   qRes.hidden=false;qEl.setAttribute('aria-expanded','true');
 }
 function qSearch(){
@@ -40188,7 +40188,7 @@ function showHome(){
      <p class="hm-kicker">企業と人の相関図 ― 出典つきの台帳</p>
      <p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで。</p>
      <p class="hm-sub">会社や人を選ぶと、だれが・どこに・いくら出資したか、どこからどこへ移ったかが、線でつながって見えます。</p>
-     <div class="hm-cta"><button type="button" class="hm-btn hm-btn1" id="hmsearch">会社・人を探す<span aria-hidden="true">→</span></button><button type="button" class="hm-btn hm-btn2" data-h="company">OpenAIの相関図を開く</button></div>
+     <div class="hm-cta"><button type="button" class="hm-btn hm-btn1" id="hmsearch">会社・人を探す<span aria-hidden="true">→</span></button></div>
      <p class="hm-joke" id="hmjoke" role="button" tabindex="0"><span id="hmjoketx"></span></p>
     </div>
     ${heroArt}
@@ -40203,7 +40203,7 @@ function showHome(){
    ${news.length?`<ul style="list-style:none;padding:0;margin:0">${news.map(h=>`<li style="padding:7px 0;border-bottom:1px solid var(--line)"><small style="color:var(--muted)">${esc(h.d)} ${esc(h.s)}</small><br><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></li>`).join('')}</ul><p style="margin:8px 0"><a href="#" id="homenews">ニュースをすべて見る ▸</a></p>`:'<p class="note">ニュースはまだありません。</p>'}
    <p class="note" style="margin-top:22px">${esc(upd)}</p></div>`;
   const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
-  const JOKES=['友だちの友だちを順にたどると、だいたい出資者に着きます。','社長の名前を知らなくても、線をたどれば会えます(たぶん)。','AIの話は、お金の流れを見ると急に腑に落ちます。','点を押すたびに、出典が出てきます。うわさ話は入れません。','移籍マップを見ると、人材の引っ越しシーズンがわかります。','1,923社の「だれと仲良し?」を一気に見られます。'];
+  const JOKES=['線は、出資・取引・移籍・つながりの種類ごとに色が分かれています。','点を押すたびに、出典が出ます。うわさ話は入れません。','移籍マップで、人が移った先と出身元を一覧できます。',`${Object.keys(DATA).length.toLocaleString()}社の相関図を見られます。`,'出資・取引・役員の兼任を、出典つきで見られます。'];
   const jt=document.getElementById('hmjoketx');if(jt){jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)];const jp=document.getElementById('hmjoke');jp.addEventListener('click',()=>{jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)]});jp.setAttribute('role','button');jp.tabIndex=0;jp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jp.click()}})}
   {const fl=document.getElementById('hotflt'),tr0=document.getElementById('hottrack');if(fl&&tr0){fl.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const f=b.dataset.f;let n=0;tr0.querySelectorAll('.hm-hot-card').forEach(c=>{const ok=!f||(c.dataset.cat||'').split(' ').includes(f);c.hidden=!ok;if(ok)n++});let em=tr0.querySelector('.hm-hot-empty');if(!n&&!em){em=document.createElement('p');em.className='hm-hot-empty';em.textContent='この絞り込みの記事は、いまありません。';tr0.append(em)}else if(n&&em)em.remove();tr0.scrollTo({left:0})}))}}
   {const tr=document.getElementById('hottrack');if(tr){const st=()=>Math.max(200,((tr.querySelector('.hm-hot-card:not([hidden])')||{}).offsetWidth||288)+12);const pv=document.getElementById('hotprev'),nx=document.getElementById('hotnext');if(pv)pv.addEventListener('click',()=>tr.scrollBy({left:-st(),behavior:'smooth'}));if(nx)nx.addEventListener('click',()=>tr.scrollBy({left:st(),behavior:'smooth'}))}}
@@ -40337,7 +40337,7 @@ function showAll(){
   document.getElementById('note').textContent='米国の上場企業(SEC)、東証の上場企業(JPX)、英語版Wikipediaに記事のある世界の会社(Wikidata)をまとめた一覧です。他の画面(ユニコーン、Y Combinator、VCの投資先、世界の企業など)の会社は、ここには含めず、それぞれの画面にあります。上場・非上場や業種などは、出どころに記載のあるものだけです。';
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   if(!allState.data){
-    FEEDEL.innerHTML=allState.err?`<p class="note">${esc(allState.err)}</p>`:'<p class="note">読み込み中…(☕ お茶でも飲んで待っていてね。約数MB)</p>';
+    FEEDEL.innerHTML=allState.err?`<p class="note">${esc(allState.err)}</p>`:'<p class="note">読み込み中…(数MBのデータを読み込んでいます)</p>';
     allLoad(showAll);window.scrollTo(0,0);return;
   }
   const D=allState.data,R=D.rows;const q=norm(allState.q);
