@@ -99,6 +99,17 @@ const PORTRAITS={
 "サツケバー"
 ]
 },
+"Andrej Karpathy": {
+"f": "andrej-karpathy.jpg",
+"lic": "CC BY 3.0",
+"licUrl": "https://creativecommons.org/licenses/by/3.0",
+"by": "Gladwin Analytics",
+"src": "https://commons.wikimedia.org/wiki/File:Andrej_Karpathy,_OpenAI.png",
+"q": "Q56037405",
+"ja": [
+"カルパシー"
+]
+},
 "Mira Murati": {
 "f": "mira-murati.jpg",
 "lic": "CC BY 4.0",
@@ -307,18 +318,6 @@ const PORTRAITS={
 "ja": [
 "張忠謀",
 "モリス・チャン"
-]
-},
-"Jack Ma": {
-"f": "jack-ma.jpg",
-"lic": "CC BY 2.0",
-"licUrl": "https://creativecommons.org/licenses/by/2.0",
-"by": "Foundations World Economic Forum",
-"src": "https://commons.wikimedia.org/wiki/File:Enabling_eCommerce-_Small_Enterprises,_Global_Players_(39008130265)_(cropped).jpg",
-"q": "Q1137062",
-"ja": [
-"ジャック・マー",
-"馬雲"
 ]
 },
 "Yoshua Bengio": {

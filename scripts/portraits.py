@@ -74,5 +74,14 @@ def main():
         time.sleep(0.4)
     js = '/* 自由ライセンスの人物画像の記録(scripts/portraits.py が作る。手で直さない)。f=ファイル(site/portraits/)、lic=ライセンス、by=撮影者、src=Commonsのページ、ja=ニュース見出しとの照合語 */\nconst PORTRAITS=' + json.dumps(res, ensure_ascii=False, indent=0) + ';\n'
     open(DATA, 'w', encoding='utf8').write(js)
+    # 顔写真の権利の一覧(docs/photo_rights/photo_licenses.json)にも足す(同じ「set」の行を作り直す。ほかの行は触らない)。
+    # このあと python3 scripts/make_photo_credits.py で site/credits.html と .csv が作り直される
+    pj = os.path.join(ROOT, 'docs', 'photo_rights', 'photo_licenses.json')
+    rows = json.load(open(pj, encoding='utf-8'))
+    rows = [r for r in rows if r.get('set') != 'portraits.js']
+    for name, r in res.items():
+        pd = bool(re.match(r'(CC0|Public domain|PD)', r['lic'], re.I))
+        rows.append({'set': 'portraits.js', 'key': r['f'][:-4], 'name': name, 'ja': '', 'q': r['q'], 'cat': 'ok' if pd else 'credit', 'lic': r['lic'], 'licurl': r['licUrl'], 'artist': r['by'], 'file': urllib.parse.unquote(r['src'].rsplit('File:', 1)[-1]).replace('_', ' '), 'src': r['src'], 'restr': '', 'nfiles': 1, 'why': '', 'origsrc': 'Wikidata の画像(P18)。2026/12/19 に scripts/portraits.py で取得'})
+    json.dump(rows, open(pj, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(res), '人分。使えなかった:', len(ng))
 main()
