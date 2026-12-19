@@ -20,6 +20,7 @@
       if(a[0]==='p'&&a[1]&&typeof showProfile==='function'){showProfile(a[1]);return true}
       if(a[0]==='org'&&a[1]&&typeof showOrg==='function'){showOrg(a[1],'',()=>showHome());return true}
       if(a[0]==='common'&&typeof showCommon==='function'){showCommon(a[1]||'',a[2]||'');if(a[1]&&a[2]&&typeof cmRun==='function')setTimeout(()=>cmRun(),0);return true}
+      if(a[0]==='news'&&typeof showFeed==='function'&&typeof feedState!=='undefined'){const go=()=>{feedState.f=['all','ai','money','semi','jp'].includes(a[1])?a[1]:'all';feedState.co=a[2]&&a[2]!=='-'?a[2]:'';feedState.per=[0,1,7,30].includes(+a[3])?+a[3]:0;feedState.sv=a[4]==='1';feedState.q=a[5]||'';feedState.lim=100;showFeed('all',false)};if(typeof RELNEWS==='undefined'&&typeof loadRelnews==='function')loadRelnews().then(go);else go();return true}
       if(a[0]==='cmp'&&typeof window.showCompare==='function'){window.showCompare(a[1]||'',a[2]||'');return true}
       if(a.length===1){
         if(a[0]==='home'&&typeof showHome==='function'){showHome();return true}
@@ -55,7 +56,7 @@
     if(typeof NAVGO!=='undefined')Object.keys(NAVGO).forEach(k=>{const o=NAVGO[k];if(k==='company'||o.__ux)return;const w=function(){const r=o.apply(this,arguments);try{setHash(k)}catch(e){}return r};w.__ux=1;NAVGO[k]=w});
     /* 最初に開いたURLが、複合の形(p/ org/ common/ cmp/)のときだけ、本体の起動のあとに開き直す。ふつうの #キー は本体がすでに処理する */
     const h0=location.hash.replace(/^#/,'');
-    if(/^(p|org|common|cmp)\//.test(h0))route(h0);
+    if(/^(p|org|common|cmp|news)\//.test(h0))route(h0);
     ready=true;
     window.addEventListener('popstate',()=>{route(location.hash)||(typeof showHome==='function'&&!location.hash&&(silent=true,showHome(),silent=false))});
   });
