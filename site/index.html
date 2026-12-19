@@ -52,7 +52,7 @@
 /* 台帳・紙の資料風(2026/11/26 作り直し)。人と金の流れを、印刷された台帳を読むように見せる。
    色は必ず変数で。ライト・ダークの両方で読めるように、意味の色(--active など)は JS が使うので残してある。 */
 :root{
-  --bg:#fff7e3; --surface:#fffdf6; --fg:#14181f; --muted:#5a616c; --line:#e6d9b8; --rule:#14181f;
+  --bg:#fff7e3; --surface:#fffdf6; --fg:#14181f; --muted:#5a616c; --line:#dccfa8; --rule:#14181f; --edge:#b4a57c;
   --active:#1d7a64; --left:#a8601f; --invest:#2c5b8a; --org:#7a818c; --core:#14181f;
   --conflict:#e0452b; --pink:#9e3d70; --deal:#86650f; --uses:#3a7a39;
   --ink-soft:#fbeec8; --accent:#e0452b;
@@ -64,15 +64,15 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f1317; --surface:#161b21; --fg:#e9e6dd; --muted:#959ca6; --line:#2b323b; --rule:#e9e6dd;
   --active:#38c4a5; --left:#f0a060; --invest:#8fa6e8; --org:#959ca6; --core:#e9e6dd; --conflict:#f2735a; --pink:#f08cbc; --deal:#e6bd55; --uses:#7fcb84;
-  --ink-soft:#1d232a; --accent:#f2735a; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}}
+  --ink-soft:#1d232a; --accent:#f2735a; --edge:#2b323b; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1317; --surface:#161b21; --fg:#e9e6dd; --muted:#959ca6; --line:#2b323b; --rule:#e9e6dd;
   --active:#38c4a5; --left:#f0a060; --invest:#8fa6e8; --org:#959ca6; --core:#e9e6dd; --conflict:#f2735a; --pink:#f08cbc; --deal:#e6bd55; --uses:#7fcb84;
-  --ink-soft:#1d232a; --accent:#f2735a; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}
+  --ink-soft:#1d232a; --accent:#f2735a; --edge:#2b323b; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14.5px;line-height:1.7;
   padding-block:28px 56px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1180px;margin:0 auto;display:grid;gap:18px}
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 
 /* 見出し: 明朝。本文・数字: ゴシック・等幅 */
 header h1{font-family:var(--font-head);font-size:clamp(26px,3.6vw,34px);font-weight:500;letter-spacing:.02em;line-height:1.3;margin:0;text-wrap:balance;color:var(--fg)}
@@ -214,6 +214,29 @@ body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(36px,6.4vw,68p
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-root .hm-stats dt{color:var(--pop)}:root:not([data-theme="light"]) .hm-root .hm-btn1{box-shadow:0 4px 0 color-mix(in srgb,var(--pop) 45%,#000)}}
 :root[data-theme="dark"] .hm-root .hm-stats dt{color:var(--pop)}
 @media (max-width:600px){.hm-root .hm-hero::before{inset:-24px -10px -10px}}
+/* 2026/12/19 UI改善⑥: 注目ニュースのスライド(人物は自由ライセンスの写真)、企業ページのひとこと */
+.hm-root{min-width:0;max-width:100%}
+.hm-root .hm-hot{margin:30px 0 8px;min-width:0;max-width:100%}
+.hm-root .hm-hot-track{max-width:100%}
+.hm-root .hm-hot-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.hm-root .hm-hot-head h3{margin:0;font-size:19px}
+.hm-root .hm-hot-head small{font-size:12px;color:var(--muted);font-weight:400}
+.hm-root .hm-hot-nav{display:flex;gap:8px}
+.hm-root .hm-hot-nav button{font:inherit;font-size:18px;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--fg);background:var(--surface);color:var(--fg);cursor:pointer;transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.hm-root .hm-hot-nav button:hover{transform:scale(1.12);background:var(--lemon);color:var(--pop-ink)}
+.hm-root .hm-hot-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.hm-root .hm-hot-card{flex:0 0 min(300px,82%);scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:20px;border:1.5px solid var(--line);background:var(--surface);border-top:5px solid var(--sky);min-width:0}
+.hm-root .hm-hot-card:nth-child(3n+2){border-top-color:var(--sun)}.hm-root .hm-hot-card:nth-child(3n){border-top-color:var(--berry)}
+.hm-root .hm-hot-who{display:flex;align-items:center;gap:10px}
+.hm-root .hm-hot-who img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--bg);box-shadow:0 0 0 2px var(--lemon);background:var(--ink-soft)}
+.hm-root .hm-hot-t{font-weight:700;font-size:14.5px;line-height:1.55;color:var(--fg);text-decoration:none;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.hm-root .hm-hot-t:hover{text-decoration:underline}
+.hm-root .hm-hot-m{color:var(--muted)}
+.hm-root .hm-hot-c{color:var(--muted);font-size:10.5px;line-height:1.5;margin-top:auto;overflow-wrap:anywhere}
+@media (max-width:600px){.hm-root .hm-hot-nav button{width:38px;height:38px}}
+@media (prefers-reduced-motion:reduce){.hm-root .hm-hot-track{scroll-behavior:auto}.hm-root .hm-hot-nav button{transition:none}}
+body:has(.main:not([hidden])) #note[data-joke]::before{content:attr(data-joke);display:block;width:fit-content;max-width:100%;margin:0 0 8px;padding:6px 14px;border-radius:999px 999px 999px 6px;background:var(--lemon);color:var(--pop-ink);font-weight:700;font-size:13px;box-shadow:0 3px 0 color-mix(in srgb,var(--pop-ink) 30%,transparent)}
+body:has(.main:not([hidden])) #title{background:linear-gradient(transparent 70%,color-mix(in srgb,var(--lemon) 55%,transparent) 70%);width:fit-content;max-width:100%}
 @media (prefers-reduced-motion:reduce){.hm-root .hm-joke-ic{animation:none}.hm-root .hm-tile,.hm-root .hm-tile .hmic,.hm-root .hggrid>button,.hm-root .hggrid>button .hmic{transition:none}.hm-root .hm-tile:hover,.hm-root .hm-tile:nth-child(even):hover{transform:none}.hm-root .hm-tile:hover .hmic,.hm-root .hggrid>button:hover .hmic{transform:none}}
 /* 2026/12/19 UI改善③: トップに大きな色つきタイル(主な入口6つ)。文字は濃い色で固定し、ライト・ダークで読める */
 .hm-root .hm-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 10px}
@@ -404,6 +427,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/ux_url.js"></script>
 <script src="data/ux_search.js"></script>
 <script src="data/ux_home.js"></script>
+<script src="data/portraits.js"></script>
 <script src="data/common.js"></script>
 <script src="data/flowrank.js"></script>
 <script src="data/compare.js"></script>
@@ -37787,7 +37811,7 @@ function pyramidLayout(groups,labels){
   });
   bands.forEach((b,i)=>{
     const l0=500-PYR_W(b.y0)/2,r0=500+PYR_W(b.y0)/2,l1=500-PYR_W(b.y1)/2,r1=500+PYR_W(b.y1)/2;
-    el('polygon',{points:`${l0},${b.y0} ${r0},${b.y0} ${r1},${b.y1} ${l1},${b.y1}`,fill:i%2?'var(--bg)':'none',stroke:'var(--line)','stroke-width':1},gBG);
+    el('polygon',{points:`${l0},${b.y0} ${r0},${b.y0} ${r1},${b.y1} ${l1},${b.y1}`,fill:i%2?'var(--bg)':'none',stroke:'var(--edge)','stroke-width':1},gBG);
     if(b.ti>0){const t=el('text',{x:l0+10,y:b.y0+16,class:'pyrlabel'},gBG);t.textContent=`${labels[b.ti]}(${b.count}人・社)`}
   });
   setViewBox(Math.max(720,y+24));
@@ -37873,7 +37897,7 @@ function build(key,drill){
   gE.replaceChildren();gN.replaceChildren();
   edgeEls=E.map(e=>{
     const g=el('g',{class:'edge'},gE);
-    const p=el('line',{class:'edge',stroke:'var(--line)'},g);
+    const p=el('line',{class:'edge',stroke:'var(--edge)'},g);
     const cf=edgeCf(e);
     let t=null;if(e.label){t=el('text',{},g);t.textContent=e.label+(cf==='r'?'・報道':cf==='s'?'・本人':cf==='e'?'・推定':'')}
     return{e,g,p,t,cf};
@@ -37899,6 +37923,7 @@ function build(key,drill){
   const C=COMPANIES[key];
   document.getElementById('title').textContent=C.min>=2026?`${C.name} 経営陣の図(2026年11月時点)`:`${C.name} 相関図 ${C.min} → 2026`;
   document.getElementById('note').textContent=C.note;
+  {const CJ=['点を押すと、その人の経歴と出典が出ます。','線の色は関係の種類。まずは金色(取引)に注目すると面白いです。','ドラッグで点を動かせます。好きな並べ方にどうぞ。','出資の線をたどると、意外な「ご近所さん」が見つかります。'];document.getElementById('note').dataset.joke='💡 '+CJ[Math.floor(Math.random()*CJ.length)]}
   document.title=`${C.name} 相関図`;
   slider.min=C.min;year=2026;slider.value=year;sel=null;
   const root=ctrail[0]||key;
@@ -37933,8 +37958,8 @@ function draw(){
     o.g.classList.toggle('cfweak',cfMode==='fade'&&weak);
     o.g.classList.toggle('hidden',!show);
     if(!show)return;
-    let col='var(--line)',dash='',w=1.4;
-    if(e.k==='member'){const left=sa==='left';col=left?'var(--line)':'var(--active)';dash=left?'3 4':'';}
+    let col='var(--edge)',dash='',w=1.4;
+    if(e.k==='member'){const left=sa==='left';col=left?'var(--edge)':'var(--active)';dash=left?'3 4':'';}
     if(e.k==='invest'||e.k==='invest2'){col='var(--invest)';w=1.8}
     if(e.k==='moved'||e.k==='from'){col='var(--left)';dash='6 4'}
     if(e.k==='govern'||e.k==='owns'){col='var(--org)';dash='2 3'}
@@ -38159,7 +38184,7 @@ function buildPerson(key){
     if(!PERSONAL[a.en])return;
     PERSONAL[a.en].forEach(([g,rel,en])=>{
       const b=map.get(en);
-      if(b&&en!==key&&g!=='org'&&(a.en<en))el('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,stroke:'var(--line)','stroke-width':1,'stroke-dasharray':'2 4'},gPE);
+      if(b&&en!==key&&g!=='org'&&(a.en<en))el('line',{x1:a.x,y1:a.y,x2:b.x,y2:b.y,stroke:'var(--edge)','stroke-width':1,'stroke-dasharray':'2 4'},gPE);
     });
   });
   pNodes.forEach(n=>{
@@ -39751,7 +39776,7 @@ function qRender(){
     li.addEventListener('mousedown',ev=>{ev.preventDefault();qGo(it)});
     qRes.append(li);
   });
-  if(!qItems.length){const li=document.createElement('li');li.textContent='見つかりませんでした';qRes.append(li)}
+  if(!qItems.length){const li=document.createElement('li');li.textContent='見つかりませんでした(🔍 英語の名前や、短い名前でもう一度どうぞ)';qRes.append(li)}
   qRes.hidden=false;qEl.setAttribute('aria-expanded','true');
 }
 function qSearch(){
@@ -39951,6 +39976,15 @@ function showHome(){
   if(!Array.isArray(closedArr))closedArr=innerWidth<=600?HOMEGROUPS.map(g=>g[0]).filter(n=>n!==HOMEGROUPS[0][0]):[];
   const HOMECLOSED=new Set(closedArr);
   const upd=BUILT?`このページのデータの時点: ${BUILT}`:'';
+  /* 2026/12/19 注目ニュースのスライド: 見出しに人物名が出る記事を、自由ライセンスの人物画像(data/portraits.js)つきで。ライセンスと撮影者を必ず画面に出す */
+  const hotNews=(()=>{try{if(typeof PORTRAITS==='undefined'||typeof RELNEWS==='undefined')return[];
+    const names=Object.entries(PORTRAITS),seen=new Set(),out=[];
+    const jaOk=(t,a)=>{const i=t.indexOf(a);if(i<0)return false;if(a.length>=5)return true;return /^(氏|CEO|社長|会長|代表|さん|博士|教授|最高|創業)/.test(t.slice(i+a.length))};
+    const items=RELNEWS.filter(h=>h.d>='2026-12-01'&&h.a!==0).sort((a,b)=>b.d.localeCompare(a.d));
+    for(const h of items){if(out.length>=12)break;const key=h.t.replace(/\s*[-－–]\s*[^-－–]+$/,'');if(seen.has(key))continue;
+      for(const [k,v] of names){const last=k.split(' ').pop();if(h.t.includes(k)||(last.length>=6&&h.t.includes(last))||(v.ja||[]).some(a=>jaOk(h.t,a))){seen.add(key);out.push({h,k,v});break}}}
+    return out}catch(e){return[]}})();
+  const hotHtml=hotNews.length>=4?`<section class="hm-hot" aria-label="注目ニュース"><div class="hm-hot-head"><h3>🔥 注目ニュース <small>人物の写真つき</small></h3><div class="hm-hot-nav"><button type="button" id="hotprev" aria-label="前へ">←</button><button type="button" id="hotnext" aria-label="次へ">→</button></div></div><div class="hm-hot-track" id="hottrack" tabindex="0">${hotNews.map(({h,k,v})=>`<article class="hm-hot-card"><div class="hm-hot-who"><img src="portraits/${esc(v.f)}" alt="${esc(k)}" width="56" height="56" loading="lazy"><b>${esc(k)}</b></div><a class="hm-hot-t" href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a><small class="hm-hot-m">${esc(h.d)} ${esc(h.s)}</small><small class="hm-hot-c">写真: ${esc(v.by)} / <a href="${esc(v.src)}" target="_blank" rel="noopener">${esc(v.lic)}</a>(Wikimedia Commons)</small></article>`).join('')}</div><p class="note" style="margin:6px 0 0">人物の写真は、Wikimedia Commonsの自由なライセンスのものだけ使っています(撮影者とライセンスを各カードに表示)。記事とは別の写真で、その記事の写真ではありません。</p></section>`:'';
   const HMICON={company:'🏢',common:'🤝',compare:'⚖️',invest:'💰',rank:'📈',uni:'🦄',rel:'📰',money:'🔄',move:'🚀',outfit:'👔',flow:'🌊',musk:'🛰️',extl:'🕰️',cf:'✅',interview:'🎙️',fun:'✨',xlearn:'🤖',agents:'🛠️',finds:'🔎',su:'🌱',jpsu:'🗾',all:'📚',world:'🌏',vc:'🏦',jp:'🏯',ipo:'🔔'};
   FEEDEL.innerHTML=`<div class="hm-root" style="max-width:880px;margin:0 auto;padding:8px 0 40px">
    <section class="hm-hero"><p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで。</p>
@@ -39960,6 +39994,7 @@ function showHome(){
     <dl class="hm-stats"><div><dt>${nCo.toLocaleString()}</dt><dd>社の相関図</dd></div><div><dt>10万超</dt><dd>名の人物</dd></div><div><dt>5種類</dt><dd>の確かさの印<br>(公式・開示・本人・報道・推定)</dd></div></dl></section>
    <div style="display:flex;gap:8px;margin:0 0 4px"><button type="button" id="hgall" data-o="1" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて開く</button><button type="button" id="hgnone" data-o="0" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて閉じる</button></div>
    <div class="hm-tiles" role="group" aria-label="主な入口">${[['company','企業の相関図','社長・経営陣・出資者のつながり','--pop'],['common','2社の共通のつながり','営業先との接点探しに','--sky'],['move','AI人材の移籍マップ','だれがどこへ移ったか','--sun'],['money','AIマネーの循環','お金の流れを図で','--berry'],['extl','幹部の年表','入社・退社を時系列で','--lemon'],['invest','出資の一覧','だれがどこに出資したか','--pop']].map(t=>`<button type="button" class="hm-tile" data-h="${t[0]}" style="--tc:var(${t[3]})"><span class="hmic" aria-hidden="true">${HMICON[t[0]]||''}</span><b>${t[1]}</b><small>${t[2]}</small><span class="hm-go" aria-hidden="true">→</span></button>`).join('')}</div>
+   ${hotHtml}
    ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><span class="hmic" aria-hidden="true">${HMICON[c[0]]||'•'}</span><b style="font-size:16px">${c[1]}</b><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
    <h3 style="margin:28px 0 8px;font-size:15px">調査のようす</h3>
    ${typeof backlogBox==='function'?backlogBox():''}
@@ -39969,6 +40004,7 @@ function showHome(){
   const go={company:()=>build('openai'),common:()=>showCommon(),compare:()=>window.showCompare(),invest:()=>showInvest(),outfit:()=>showOutfit(),money:()=>showMoney(),move:()=>showMove(),flow:()=>showFlowRank(),finds:()=>showFinds(),cf:()=>showCfList(),extl:()=>showExecTl(),musk:()=>showMuskCommon(),xlearn:()=>openXlearn(),fun:()=>showFun(),interview:()=>showInterviews(),agents:()=>openAgents(),rank:()=>showRank(1),uni:()=>showUnicorns(''),rel:()=>showRel(),vc:()=>showVC(),jpsu:()=>showJpSU(),world:()=>showWorld(),all:()=>showAll(),su:()=>showStartups(),jp:()=>showRankJp('l',1),ipo:()=>showFeed('news')};
   const JOKES=['ひとこと: 友だちの友だちを順にたどると、だいたい出資者に着きます。','ひとこと: 社長の名前を知らなくても、線をたどれば会えます(たぶん)。','ひとこと: AIの話は、お金の流れを見ると急に腑に落ちます。','ひとこと: 点を押すたびに、出典が出てきます。うわさ話は入れません。','ひとこと: 移籍マップを見ると、人材の引っ越しシーズンがわかります。','ひとこと: 1,923社の「だれと仲良し?」を一気に見られます。'];
   const jt=document.getElementById('hmjoketx');if(jt){jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)];const jp=document.getElementById('hmjoke');jp.addEventListener('click',()=>{jt.textContent=JOKES[Math.floor(Math.random()*JOKES.length)]});jp.setAttribute('role','button');jp.tabIndex=0;jp.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();jp.click()}})}
+  {const tr=document.getElementById('hottrack');if(tr){const st=()=>Math.max(200,tr.querySelector('.hm-hot-card').offsetWidth+12);const pv=document.getElementById('hotprev'),nx=document.getElementById('hotnext');if(pv)pv.addEventListener('click',()=>tr.scrollBy({left:-st(),behavior:'smooth'}));if(nx)nx.addEventListener('click',()=>tr.scrollBy({left:st(),behavior:'smooth'}))}}
   const hs=document.getElementById('hmsearch');if(hs)hs.addEventListener('click',()=>{const q=document.getElementById('q');if(q){q.scrollIntoView({block:'center',behavior:'smooth'});q.focus()}});
   FEEDEL.querySelectorAll('button[data-h]').forEach(b=>b.addEventListener('click',()=>{HOMEUSE[b.dataset.h]=(HOMEUSE[b.dataset.h]||0)+1;lsSet('homeUse',JSON.stringify(HOMEUSE));ctrail=[];go[b.dataset.h]()}));
   const setGrp=(b,open)=>{const gi=+b.dataset.g,name=HOMEGROUPS[gi][0],grid=FEEDEL.querySelector(`.hggrid[data-g="${gi}"]`);
@@ -40098,7 +40134,7 @@ function showAll(){
   document.getElementById('note').textContent='米国の上場企業(SEC)、東証の上場企業(JPX)、英語版Wikipediaに記事のある世界の会社(Wikidata)をまとめた一覧です。他の画面(ユニコーン、Y Combinator、VCの投資先、世界の企業など)の会社は、ここには含めず、それぞれの画面にあります。上場・非上場や業種などは、出どころに記載のあるものだけです。';
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   if(!allState.data){
-    FEEDEL.innerHTML=allState.err?`<p class="note">${esc(allState.err)}</p>`:'<p class="note">読み込み中…(約数MB)</p>';
+    FEEDEL.innerHTML=allState.err?`<p class="note">${esc(allState.err)}</p>`:'<p class="note">読み込み中…(☕ お茶でも飲んで待っていてね。約数MB)</p>';
     allLoad(showAll);window.scrollTo(0,0);return;
   }
   const D=allState.data,R=D.rows;const q=norm(allState.q);
