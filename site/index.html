@@ -56,6 +56,7 @@
   --active:#1d7a64; --left:#a8601f; --invest:#2c5b8a; --org:#7a818c; --core:#14181f;
   --conflict:#e0452b; --pink:#9e3d70; --deal:#86650f; --uses:#3a7a39;
   --ink-soft:#dfe3da; --accent:#e0452b;
+  --pop:#0fa88a; --pop-ink:#06352c; --lemon:#e9f25a; --sky:#5aa9e6; --sun:#f5a623; --berry:#d8508f;
   --font-head:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --font-body:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;
   --font-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
@@ -63,11 +64,11 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --bg:#0f1317; --surface:#161b21; --fg:#e9e6dd; --muted:#959ca6; --line:#2b323b; --rule:#e9e6dd;
   --active:#38c4a5; --left:#f0a060; --invest:#8fa6e8; --org:#959ca6; --core:#e9e6dd; --conflict:#f2735a; --pink:#f08cbc; --deal:#e6bd55; --uses:#7fcb84;
-  --ink-soft:#1d232a; --accent:#f2735a; color-scheme:dark}}
+  --ink-soft:#1d232a; --accent:#f2735a; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1317; --surface:#161b21; --fg:#e9e6dd; --muted:#959ca6; --line:#2b323b; --rule:#e9e6dd;
   --active:#38c4a5; --left:#f0a060; --invest:#8fa6e8; --org:#959ca6; --core:#e9e6dd; --conflict:#f2735a; --pink:#f08cbc; --deal:#e6bd55; --uses:#7fcb84;
-  --ink-soft:#1d232a; --accent:#f2735a; color-scheme:dark}
+  --ink-soft:#1d232a; --accent:#f2735a; --pop:#2fd1b0; --pop-ink:#04241d; --lemon:#d9e64a; --sky:#7cbcf0; --sun:#f7b84a; --berry:#f08cbc; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:14.5px;line-height:1.7;
   padding-block:28px 56px;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
@@ -156,6 +157,25 @@ body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(30px,5vw,46px)
 .hm-root .hgtoggle{font-size:17px!important}
 @media (prefers-reduced-motion:reduce){.hm-root .hggrid>button{transition:none}}
 @media (max-width:600px){.hm-root .hggrid{grid-template-columns:1fr 1fr!important;gap:10px!important}.hm-root .hggrid>button{min-height:96px;padding:12px!important}.hm-root .hggrid>button small{font-size:11.5px}}
+/* 2026/12/19 UI改善②: 配色と文字の刷新。差し色(--pop など)は変数。見出しは太いゴシック、確かさの印は丸い札 */
+:root{--font-head:"Noto Sans JP",system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
+header h1{font-weight:800;letter-spacing:0}
+h2,h3{font-weight:700;letter-spacing:0}
+.cf{border-radius:999px;padding:0 8px;background:color-mix(in srgb,currentColor 11%,var(--surface));font-size:11px}
+.hm-root .hm-lead b{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--lemon) 75%,transparent) 55%)}
+.hm-root .hgtoggle{padding-left:12px!important;border-left:6px solid var(--grp,var(--pop))!important;border-radius:2px;margin-left:0}
+.hm-root h3:has(.hgtoggle[data-g="0"]),.hm-root .hggrid[data-g="0"]{--grp:var(--pop)}
+.hm-root h3:has(.hgtoggle[data-g="1"]),.hm-root .hggrid[data-g="1"]{--grp:var(--sky)}
+.hm-root h3:has(.hgtoggle[data-g="2"]),.hm-root .hggrid[data-g="2"]{--grp:var(--sun)}
+.hm-root h3:has(.hgtoggle[data-g="3"]),.hm-root .hggrid[data-g="3"]{--grp:var(--berry)}
+.hm-root h3:has(.hgtoggle[data-g="4"]),.hm-root .hggrid[data-g="4"]{--grp:var(--pop)}
+.hm-root h3:has(.hgtoggle[data-g="5"]),.hm-root .hggrid[data-g="5"]{--grp:var(--sky)}
+.hm-root .hggrid>button{border-top:5px solid var(--grp,var(--pop))!important}
+.hm-root .hggrid>button .hmic{background:color-mix(in srgb,var(--grp,var(--pop)) 28%,var(--surface))}
+.hm-root .hggrid>button:hover,.hm-root .hggrid>button:focus-visible{border-color:var(--grp,var(--pop))!important}
+.hm-root #hgall,.hm-root #hgnone{border-radius:999px!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-root .hm-lead b{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--lemon) 32%,transparent) 55%)}}
+:root[data-theme="dark"] .hm-root .hm-lead b{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--lemon) 32%,transparent) 55%)}
 
 .cf-f{color:var(--invest);border-color:var(--invest)}
 .cf-s{color:var(--pink);border-color:var(--pink)}
