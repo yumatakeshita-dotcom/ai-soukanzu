@@ -63,7 +63,7 @@
     try{window.print()}catch(e){done()}
     setTimeout(()=>{if(document.body.classList.contains('ux-printing')&&!matchMedia('print').matches)done()},1500)}
   function scan(){
-    if((document.getElementById('title')||{}).textContent==='企業と人のつながりを見る')return;
+    if((document.getElementById('title')||{}).textContent==='企業と人のつながりを見る'||(document.getElementById('title')||{}).textContent==='iM.....a')return;
     /* 表のほか、項目が12個以上ある長い一覧(ul/ol)にも足す。ほかの一覧の中の入れ子は除く */
     const lists=[...document.querySelectorAll('#feedview ul,#feedview ol')].filter(l=>l.children.length>=12&&!l.parentElement.closest('ul,ol')&&!l.closest('.cm-sug,.inv-sug,#kkwrap'));
     [...document.querySelectorAll('#feedview table,#rankview table,#uniview table,#profview table'),...lists].forEach(tb=>{
