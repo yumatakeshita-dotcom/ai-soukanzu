@@ -76,7 +76,7 @@
     const box=root.firstElementChild;if(!box)return;
     busy=true;
     try{
-      const first=!LS.get('uxGuideSeen');
+      const first=!LS.get('uxGuideSeen')&&innerWidth>600; /* 2026/12/19 スマホ幅では最初から閉じて、入口カードを先に見せる */
       const p=box.querySelector('p');
       const wrap=document.createElement('div');wrap.innerHTML=guideHtml(first)+favHtml();
       if(p)p.insertAdjacentElement('afterend',wrap);else box.insertBefore(wrap,box.firstChild);

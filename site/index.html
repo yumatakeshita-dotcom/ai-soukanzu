@@ -146,6 +146,17 @@ svg{display:block;width:100%;height:auto}
 /* 確かさの印: 角のある小さな枠 */
 .cf{display:inline-block;font-size:10.5px;line-height:1.5;padding:0 5px;border-radius:1px;border:1px solid;font-weight:700;vertical-align:1px;white-space:nowrap;margin-right:3px;font-style:normal}
 .cf-o{color:var(--active);border-color:var(--active)}
+/* 2026/12/19 ホームの手直し(UI改善①): 見出しを大きく、入口カードを丸く大きく。色は変数のみ */
+body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(30px,5vw,46px);font-weight:700;line-height:1.2}
+.hm-root .hm-lead{font-size:clamp(15px,2vw,18px);color:var(--fg);margin:2px 0 14px;line-height:1.7;text-wrap:balance}
+.hm-root .hm-lead b{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--active) 28%,transparent) 62%)}
+.hm-root .hggrid>button{display:flex;flex-direction:column;gap:4px;min-height:104px;border-radius:18px!important;padding:16px 18px!important;border:1.5px solid var(--line)!important;transition:transform .12s,border-color .12s,box-shadow .12s}
+.hm-root .hggrid>button:hover,.hm-root .hggrid>button:focus-visible{transform:translateY(-2px);border-color:var(--active)!important;box-shadow:0 4px 14px color-mix(in srgb,var(--fg) 12%,transparent)}
+.hm-root .hmic{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:color-mix(in srgb,var(--active) 18%,var(--surface));font-size:20px;margin-bottom:4px}
+.hm-root .hgtoggle{font-size:17px!important}
+@media (prefers-reduced-motion:reduce){.hm-root .hggrid>button{transition:none}}
+@media (max-width:600px){.hm-root .hggrid{grid-template-columns:1fr 1fr!important;gap:10px!important}.hm-root .hggrid>button{min-height:96px;padding:12px!important}.hm-root .hggrid>button small{font-size:11.5px}}
+
 .cf-f{color:var(--invest);border-color:var(--invest)}
 .cf-s{color:var(--pink);border-color:var(--pink)}
 .cf-r{color:var(--left);border-color:var(--left)}
@@ -39869,10 +39880,11 @@ function showHome(){
   if(!Array.isArray(closedArr))closedArr=innerWidth<=600?HOMEGROUPS.map(g=>g[0]).filter(n=>n!==HOMEGROUPS[0][0]):[];
   const HOMECLOSED=new Set(closedArr);
   const upd=BUILT?`このページのデータの時点: ${BUILT}`:'';
-  FEEDEL.innerHTML=`<div style="max-width:880px;margin:0 auto;padding:8px 0 40px">
-   <p style="font-size:15px;color:var(--muted);margin:4px 0 18px">上の検索欄で人や会社を探すか、下の入口から始めてください。</p>
+  const HMICON={company:'🏢',common:'🤝',compare:'⚖️',invest:'💰',rank:'📈',uni:'🦄',rel:'📰',money:'🔄',move:'🚀',outfit:'👔',flow:'🌊',musk:'🛰️',extl:'🕰️',cf:'✅',interview:'🎙️',fun:'✨',xlearn:'🤖',agents:'🛠️',finds:'🔎',su:'🌱',jpsu:'🗾',all:'📚',world:'🌏',vc:'🏦',jp:'🏯',ipo:'🔔'};
+  FEEDEL.innerHTML=`<div class="hm-root" style="max-width:880px;margin:0 auto;padding:8px 0 40px">
+   <p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで見られるサイトです。上の検索欄で人や会社を探すか、下の入口から始めてください。</p>
    <div style="display:flex;gap:8px;margin:0 0 4px"><button type="button" id="hgall" data-o="1" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて開く</button><button type="button" id="hgnone" data-o="0" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて閉じる</button></div>
-   ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><b style="font-size:16px">${c[1]}</b><br><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
+   ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><span class="hmic" aria-hidden="true">${HMICON[c[0]]||'•'}</span><b style="font-size:16px">${c[1]}</b><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
    <h3 style="margin:28px 0 8px;font-size:15px">調査のようす</h3>
    ${typeof backlogBox==='function'?backlogBox():''}
    <h3 style="margin:28px 0 8px;font-size:15px">最近のニュース</h3>
