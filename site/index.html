@@ -399,6 +399,7 @@ body:has(#feedview:not([hidden]) .hm-root) #title{font-size:clamp(22px,3.2vw,30p
 .sheet-x{display:none}
 .pl-ini.pc0{background:var(--vm);color:var(--vm-ink)}.pl-ini.pc1{background:var(--ind);color:#fff}.pl-ini.pc2{background:var(--must);color:#1b2030}
 .pl-ini.pc3{background:color-mix(in srgb,var(--vm) 55%,var(--ind));color:#fff}.pl-ini.pc4{background:color-mix(in srgb,var(--ind) 60%,var(--must));color:#fff}.pl-ini.pc5{background:color-mix(in srgb,var(--must) 55%,var(--vm));color:#1b2030}
+.langbtn{position:absolute;right:0;top:12px;font:700 12px/1 'IBM Plex Mono',monospace;padding:7px 11px;border:2px solid var(--fg);background:var(--surface);color:var(--fg);cursor:pointer;z-index:3}
 @media (max-width:760px){
   .node circle.hit{pointer-events:all}
   body.sel-open #panel{position:fixed;left:0;right:0;bottom:0;max-height:46vh;overflow:auto;z-index:60;background:var(--surface);border-top:3px double var(--rule);box-shadow:0 -8px 24px rgba(0,0,0,.2);padding:12px 16px 20px;margin:0;width:auto}
@@ -604,6 +605,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/finds.js"></script>
 <script src="data/watchstatus.js"></script>
 <script src="data/ux_url.js"></script>
+<script src="data/i18n.js"></script>
 <script src="data/ux_search.js"></script>
 <script src="data/ux_home.js"></script>
 <script src="data/portraits.js"></script>
@@ -624,6 +626,8 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/interviews.js"></script>
 <script>
 /* 2026/12/19 UI改善⑫: ニュース見出し(約10MB)は、最初の表示のあとで読み込む。読み込めるまでは空として扱う */
+/* 調査の様子(調査エージェント一覧・見張りの表示)を出すか。戻すときは true にする(2026/12/19: 非表示) */
+var SHOW_RESEARCH=false;
 var __relP=null;
 function loadRelnews(){if(typeof RELNEWS!=='undefined')return Promise.resolve();if(!__relP)__relP=new Promise(function(res){var sc=document.createElement('script');sc.src='data/relnews.js';sc.onload=res;sc.onerror=res;document.head.appendChild(sc)});return __relP}
 function RN(){return typeof RELNEWS!=='undefined'?RELNEWS:[]}
@@ -35868,7 +35872,7 @@ function faceFill(){
 fetch('x_info.json').then(r=>r.ok?r.json():{}).then(d=>{Object.assign(XI,d);try{N.forEach(n=>{const k=EN[n.id];if(!X[n.id]&&k&&XI[k])X[n.id]=XI[k].h})}catch(e){}}).catch(()=>{});
 /* 権利表記に Getty Images / ホワイトハウスの制限がある写真は使わない(2026年11月13日に整理) */
 const PHBLOCK=['Greg Brockman','Dario Amodei','Mark Zuckerberg','Daniel Gross','Jessica Livingston','Sergey Brin','Andrew Ng','Cal Henderson','Tony Xu','Nikesh Arora'];
-fetch('faces.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{Object.assign(PHX,d);PHBLOCK.forEach(k=>delete PHX[k]);faceFill()}).catch(()=>{});
+setTimeout(()=>fetch('faces.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{Object.assign(PHX,d);PHBLOCK.forEach(k=>delete PHX[k]);faceFill()}).catch(()=>{}),2500);
 // 他社で見つかっている写真・リンクを、同じ人物の別の図にも使う
 // ===== 半導体の相関図(2026年11月13日に追加) =====
 (function(){
@@ -36289,7 +36293,7 @@ const UPDATES=[
 document.addEventListener('DOMContentLoaded',()=>{const e=document.getElementById('lastchk');if(e)e.textContent=`最終確認: ${LAST_CHECK}(毎日 朝に自動で更新)`});
 /* ===== 見張りの結果の色表示(2026/11/23追加): data/watchstatus.js の WATCH_STATUS を、ホームの見出しの下に 緑=順調・黄=注意・赤=問題 で出す。2日以上古い記録は灰色で「古い」と出す ===== */
 document.addEventListener('DOMContentLoaded',()=>{try{
-  const e=document.getElementById('watchchk');if(!e||typeof WATCH_STATUS==='undefined')return;
+  const e=document.getElementById('watchchk');if(!e||typeof WATCH_STATUS==='undefined'||!SHOW_RESEARCH)return;
   const S=WATCH_STATUS,t=new Date(S.t.replace(' ','T')+':00+09:00'),old=(Date.now()-t)>2*864e5;
   const col=old?'var(--conflict)':({g:'var(--active)',y:'var(--deal)',r:'var(--conflict)'}[S.level]||'var(--muted)');
   const lab=old?'更新が止まっています':({g:'毎朝の作業は順調',y:'注意あり',r:'問題あり'}[S.level]||'');
@@ -38075,7 +38079,7 @@ function build(key,drill){
   N=d.N;E=d.E;PH=d.PH;WIKI=d.WIKI;EN=d.EN;X=d.X;WEB=d.WEB;CAREER=d.CAREER;LINKS=d.LINKS;CENTER=d.center;
   byId=Object.fromEntries(N.map(n=>[n.id,n]));
   document.body.classList.remove('sel-open');
-  {const deg={};E.forEach(e=>{deg[e.a]=(deg[e.a]||0)+1;deg[e.b]=(deg[e.b]||0)+1});
+  {const deg={};E.forEach(e=>{let w=1;try{const c=edgeCf(e);if(c==='o'||c==='f')w=4}catch(_){}deg[e.a]=(deg[e.a]||0)+w;deg[e.b]=(deg[e.b]||0)+w});/* つながりの数に加えて、公式・開示で確かめた線を重く数える */
    LIM=null;const rest=N.filter(n=>n.id!==CENTER).sort((a,b)=>(deg[b.id]||0)-(deg[a.id]||0));
    window.__limRest=rest;
    if(rest.length>26){LIM=new Set([CENTER,...rest.slice(0,20).map(n=>n.id)])}
@@ -38462,7 +38466,8 @@ function ledgerHead(en,jp,counts){
   const nCr=((typeof IDX!=='undefined'&&IDX.career&&IDX.career[en])||[]).length,nLk=((typeof IDX!=='undefined'&&IDX.links&&IDX.links[en])||[]).length;
   const hasX=!!(typeof IDX!=='undefined'&&IDX.x&&IDX.x[en]),hasW=!!(typeof IDX!=='undefined'&&IDX.wiki&&IDX.wiki[en]);
   const evp=[nCr?`経歴${nCr}件`:'',hasX?'本人のX':'',hasW?'Wikipedia':'',nLk?`出典リンク${nLk}件`:''].filter(Boolean);
-  const ev=`<p class="pl-ev">線の濃さ: 濃い=双方の記録が一致 / 薄い=片方のみ(出典の確認ではありません)<br>確かめられる出典: ${evp.length?esc2(evp.join(' ・ ')):'まだ記録なし(わかっている範囲で足していきます)'}</p>`;
+  const nMut=(typeof pNodes!=='undefined'?pNodes.filter(x=>x.g!=='self'&&x.g!=='org'):[]),mutN=nMut.filter(x=>x.mutual).length,mutTxt=nMut.length?`双方の記録が一致 ${mutN}/${nMut.length}人(${Math.round(mutN*100/nMut.length)}%) ・ `:'';
+  const ev=`<p class="pl-ev">${mutTxt}線の濃さ: 濃い=双方の記録が一致 / 薄い=片方のみ(出典の確認ではありません)<br>確かめられる出典: ${evp.length?esc2(evp.join(' ・ ')):'まだ記録なし(わかっている範囲で足していきます)'}</p>`;
   return `<div class="pl"><div class="pl-ph">${img}</div><div class="pl-tx"><h2>${esc2(jp)}</h2><p class="pl-en">${esc2(en)}</p>${nums?`<ul class="pl-n" aria-label="この図のつながりの数">${nums}</ul>`:''}${ev}</div></div>${cr?`<p class="pl-cr">${cr}</p>`:''}`;
 }
 function renderPersonPanel(){
@@ -40140,7 +40145,7 @@ function qGo(it){
   if(n){let y=2026;while(y>slider.min&&stateOf(n,y)==='hidden')y--;if(y!==year){year=y;slider.value=y}sel=null;select(it.id)}
   window.scrollTo(0,0);
 }
-wpLoad();
+setTimeout(wpLoad,3000);{const qq=document.getElementById("q");if(qq)qq.addEventListener("focus",()=>wpLoad(),{once:true})}
 qEl.addEventListener('input',qSearch);
 qEl.addEventListener('focus',()=>{buildIndex();if(qEl.value)qSearch()});
 qEl.addEventListener('blur',()=>setTimeout(qClose,120));
@@ -40190,7 +40195,7 @@ function showHome(){
     ['ipo','資金調達ニュース','日本と世界の調達・ユニコーン候補']
   ];
   /* 2026/11/22: 上のメニューの選択欄(#topsel)と同じグループ分け・同じ並びで出す。jp・ipoは選択欄にないので近いグループに置く */
-  const HOMEGROUPS0=[['見る・調べる',['company','common','compare','invest','rank']],['企業の一覧',['su','uni','jpsu','world','all','vc','jp']],['お金と人の動き',['rel','money','move','extl','musk','flow','outfit','ipo']],['調査・解説',['finds','cf','xlearn','agents']],['その他',['interview','fun']]];
+  const HOMEGROUPS0=[['見る・調べる',['company','common','compare','invest','rank']],['企業の一覧',['su','uni','jpsu','world','all','vc','jp']],['お金と人の動き',['rel','money','move','extl','musk','flow','outfit','ipo']],['調査・解説',['finds','cf','xlearn'].concat(SHOW_RESEARCH?['agents']:[])],['その他',['interview','fun']]];
   const aiKW=/AI|人工知能|生成|OpenAI|Anthropic|Claude|ChatGPT|Gemini|NVIDIA|エヌビディア|半導体|GPU|チップ|データセンター|TSMC|ソフトバンク|xAI|スタートアップ|資金調達|買収|出資|LLM|ロボット|chip|startup|funding|acquir|raises/i;const aiNews=RN().filter(h=>h.a===undefined?aiKW.test(h.t):h.a===1);const news=(aiNews.length>=6?aiNews:RN()).slice(0,6); /* 2026/11/20: AI・半導体・資金調達に関係する見出しだけ。足りなければ全部 */
   /* 2026/11/22: グループ見出しを押すと、そのグループだけ開閉する。閉じたグループは覚えておく(ブラウザに保存。使えなければ今の画面の間だけ) */
   /* グループの開閉(2026/11/22): 閉じたグループと、よく開く入口の回数はブラウザに覚える。スマホ幅で初めて開いたときは「見る・調べる」だけ開く */
@@ -40240,8 +40245,8 @@ function showHome(){
    <ol class="hm-toc" aria-label="主な入口">${[['company','企業の相関図','社長・経営陣・出資者のつながりを、線でたどる'],['common','2社の共通のつながり','営業先との接点探しに'],['move','AI人材の移籍マップ','だれがどこへ移ったか'],['money','AIマネーの循環','お金の流れを図で'],['extl','幹部の入れ替わり年表','入社・退社を時系列で'],['invest','出資の一覧','だれがどこに出資したか']].map((t,n)=>`<li><button type="button" class="hm-toc-i" data-h="${t[0]}"><span class="hm-no" aria-hidden="true">${String(n+1).padStart(2,'0')}</span><span class="hm-tt"><b>${t[1]}</b><small>${t[2]}</small></span><span class="hm-ar" aria-hidden="true">→</span></button></li>`).join('')}</ol>
    ${hotHtml}
    ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><span class="hmic" aria-hidden="true">${HMICON[c[0]]||'•'}</span><b style="font-size:16px">${c[1]}</b><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
-   <h3 style="margin:28px 0 8px;font-size:15px">調査のようす</h3>
-   ${typeof backlogBox==='function'?backlogBox():''}
+   ${SHOW_RESEARCH?`<h3 style="margin:28px 0 8px;font-size:15px">調査のようす</h3>
+   ${typeof backlogBox==='function'?backlogBox():''}`:''}
    <h3 style="margin:28px 0 8px;font-size:15px">最近のニュース</h3>
    ${news.length?`<ul style="list-style:none;padding:0;margin:0">${news.map(h=>`<li style="padding:7px 0;border-bottom:1px solid var(--line)"><small style="color:var(--muted)">${esc(h.d)} ${esc(h.s)}</small><br><a href="${esc(h.u)}" target="_blank" rel="noopener">${esc(h.t)}</a></li>`).join('')}</ul><p style="margin:8px 0"><a href="#" id="homenews">ニュースをすべて見る ▸</a></p>`:'<p class="note">ニュースはまだありません。</p>'}
    <p class="note" style="margin-top:22px">${esc(upd)}</p></div>`;
@@ -40951,6 +40956,7 @@ const h0=location.hash.slice(1);
 navSync();
 if(!h0||h0==='home')showHome();else if(h0==='rank')showRank(1);else if(h0==='rel')showRel();else if(h0==='money')showMoney();else if(h0==='move')showMove();else if(h0==='finds')showFinds();else if(h0==='common')showCommon();else if(h0==='invest')showInvest();else if(h0==='outfit')showOutfit();else if(h0==='fun')showFun();else if(h0==='interview')showInterviews();else if(h0==='musk')showMuskCommon();else if(h0==='rankjp')showRankJp('l',1);else build(COMPANIES[h0]?h0:'openai');
 
+if(!SHOW_RESEARCH){document.querySelectorAll('#topsel option[value="agents"]').forEach(o=>o.remove());document.querySelectorAll('#topnav button[data-h="agents"]').forEach(b=>b.remove())}
 /* 2026/12/19: 最初の表示のあとでニュース見出しを読み込み、ホームが開いたままなら注目ニュースを出す */
 setTimeout(function(){loadRelnews().then(function(){try{var t=(document.getElementById('title')||{}).textContent,q=document.getElementById('q');if(t==='iM.....a'&&window.scrollY<150&&!(q&&q.value)&&typeof showHome==='function')showHome()}catch(e){}})},1200);
 </script>
