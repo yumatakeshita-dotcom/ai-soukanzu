@@ -605,10 +605,12 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/finds.js"></script>
 <script src="data/watchstatus.js"></script>
 <script src="data/ux_url.js"></script>
+<script src="data/i18n_more.js"></script>
 <script src="data/i18n.js"></script>
 <script src="data/ux_search.js"></script>
 <script src="data/ux_home.js"></script>
 <script src="data/portraits.js"></script>
+<script src="data/personsrc.js"></script>
 <script src="data/common.js"></script>
 <script src="data/flowrank.js"></script>
 <script src="data/compare.js"></script>
@@ -38364,7 +38366,7 @@ function buildPerson(key){
     if(r)add(k2,IDX.jp[k2]||k2,r[0],REVLABEL[r[0]],'');
   });
   const items=[...map.values()];
-  items.forEach(it=>{it.mutual=!!(PERSONAL[it.en]&&PERSONAL[it.en].some(r=>r[2]===key))});
+  items.forEach(it=>{it.mutual=!!(PERSONAL[it.en]&&PERSONAL[it.en].some(r=>r[2]===key));it.src=(typeof personSrcOf==='function')?personSrcOf(key,it.en):null});
   // 配置: グループごとの扇形に並べ、重なりをほぐす
   const cx0=W/2,cy0=H/2,rx=370,ry=265,total=items.length||1;
   let ang=-Math.PI/2;
@@ -38392,7 +38394,7 @@ function buildPerson(key){
   gPE.replaceChildren();gPN.replaceChildren();
   items.forEach(it=>{
     const l=el('line',{x1:cx0,y1:cy0,x2:it.x,y2:it.y,stroke:`var(${GROUPS[it.g].color})`,'stroke-width':1.6,'stroke-dasharray':it.g==='org'?'4 4':''},gPE);
-    l.setAttribute('class','edge');if(!it.mutual)l.setAttribute('opacity','.45');
+    l.setAttribute('class','edge');if(!it.mutual)l.setAttribute('opacity','.45');if(it.src)l.setAttribute('stroke-width','3');
     const t=el('text',{x:(cx0+it.x*2)/3,y:(cy0+it.y*2)/3-3,class:'elabel'},gPE);t.textContent=it.rels.join('・');
   });
   // 候補同士のつながり(家族・友人など、お互いの記載がある場合)
@@ -38466,7 +38468,7 @@ function ledgerHead(en,jp,counts){
   const nCr=((typeof IDX!=='undefined'&&IDX.career&&IDX.career[en])||[]).length,nLk=((typeof IDX!=='undefined'&&IDX.links&&IDX.links[en])||[]).length;
   const hasX=!!(typeof IDX!=='undefined'&&IDX.x&&IDX.x[en]),hasW=!!(typeof IDX!=='undefined'&&IDX.wiki&&IDX.wiki[en]);
   const evp=[nCr?`経歴${nCr}件`:'',hasX?'本人のX':'',hasW?'Wikipedia':'',nLk?`出典リンク${nLk}件`:''].filter(Boolean);
-  const nMut=(typeof pNodes!=='undefined'?pNodes.filter(x=>x.g!=='self'&&x.g!=='org'):[]),mutN=nMut.filter(x=>x.mutual).length,mutTxt=nMut.length?`双方の記録が一致 ${mutN}/${nMut.length}人(${Math.round(mutN*100/nMut.length)}%) ・ `:'';
+  const nMut=(typeof pNodes!=='undefined'?pNodes.filter(x=>x.g!=='self'&&x.g!=='org'):[]),mutN=nMut.filter(x=>x.mutual).length,mutTxt=nMut.length?`${nMut.filter(x=>x.src).length?`公式で確認 ${nMut.filter(x=>x.src).length}/${nMut.length}人(${Math.round(nMut.filter(x=>x.src).length*100/nMut.length)}%) ・ `:''}双方の記録が一致 ${mutN}/${nMut.length}人(${Math.round(mutN*100/nMut.length)}%) ・ `:'';
   const ev=`<p class="pl-ev">${mutTxt}線の濃さ: 濃い=双方の記録が一致 / 薄い=片方のみ(出典の確認ではありません)<br>確かめられる出典: ${evp.length?esc2(evp.join(' ・ ')):'まだ記録なし(わかっている範囲で足していきます)'}</p>`;
   return `<div class="pl"><div class="pl-ph">${img}</div><div class="pl-tx"><h2>${esc2(jp)}</h2><p class="pl-en">${esc2(en)}</p>${nums?`<ul class="pl-n" aria-label="この図のつながりの数">${nums}</ul>`:''}${ev}</div></div>${cr?`<p class="pl-cr">${cr}</p>`:''}`;
 }
@@ -38504,7 +38506,7 @@ function renderPersonPanel(){
   panel.innerHTML=`<div class="who">${n.g==='org'?'':faceHtml(en,n.jp,col)}<div><h2>${n.jp}</h2></div></div>
   ${n.rels.map(r=>`<span class="tag multi" style="background:${col}">${r}</span>`).join('')}
   <p class="meta">${GROUPS[n.g].label}</p>
-  ${n.g==='org'?'':`<p class="meta pl-cf">記録の一致: ${n.mutual?'双方の記録にあります(出典の確認ではありません)':'片方の記録のみです(出典は未確認)'}</p>`}
+  ${n.g==='org'?'':`<p class="meta pl-cf">${n.src?`公式で確認: ${n.src.n}。出典: <a href="${n.src.ds[1]}" target="_blank" rel="noopener">${n.src.ds[0]}</a>(${n.src.d}確認)`:`記録の一致: ${n.mutual?'双方の記録にあります(出典の確認ではありません)':'片方の記録のみです(出典は未確認)'}`}</p>`}
   ${n.descs.map(d=>`<p>${orgLinkify(d)}</p>`).join('')||'<p class="meta">この人の側からの記載です。詳しくはその人の相関図で確認できます。</p>'}
   <div class="links">${L.join('')}</div>
   ${nav?`<p class="hint">ダブルクリックで、${n.jp}の人物相関図へ移ります。</p><div class="links"><a href="#" id="gonav">${n.jp}の相関図を開く</a></div>`:''}`;
@@ -40039,9 +40041,9 @@ function wpLoad(){
     const have=new Set();try{buildIndex();Object.keys(PEOPLE).forEach(k=>have.add(norm(k)))}catch(e){}
     WPALL=d.rows.map(r=>({q:r[0],en:r[1],ja:r[2]||'',name:r[2]||r[1],roles:r[3],d:r[4]||'',x:r[5]||'',w:r[6]||'',t:r[7]||''}));
     WPEO=WPALL.filter(r=>!have.has(norm(r.en))).map(r=>Object.assign({t0:r.t,t:'w',sub:r.roles.slice(0,2).map(x=>x[0]+' '+(WPRL[x[1]]||x[1])).join(' / '),s:norm(r.en+' '+r.ja+' '+r.roles.map(x=>x[0]).join(' '))},r,{t:'w'}));
-    try{const n=(SIDX?SIDX.filter(x=>x.t==='p'||x.t==='q').length:0)+WPEO.length;qEl.placeholder='人・企業を検索(人物 '+n.toLocaleString()+'名)  例: 孫正義 / Altman / Apple  「/」キーで移動'}catch(e){}
+    try{const n=(SIDX?SIDX.filter(x=>x.t==='p'||x.t==='q').length:0)+WPEO.length;qEl.placeholder=(innerWidth<=600?'人・企業を検索(例: 孫正義 / Apple)':'人・企業を検索(人物 '+n.toLocaleString()+'名)  例: 孫正義 / Altman / Apple  「/」キーで移動')}catch(e){}
     if(qEl.value)qSearch();
-    fetch('pb/meta.json').then(r=>r.json()).then(m=>{const n=(SIDX?SIDX.filter(x=>x.t==='p'||x.t==='q').length:0)+WPEO.length+m.n;qEl.placeholder='人・企業を検索(人物 '+n.toLocaleString()+'名)  例: 孫正義 / Altman / Apple  「/」キーで移動'}).catch(()=>{});
+    fetch('pb/meta.json').then(r=>r.json()).then(m=>{const n=(SIDX?SIDX.filter(x=>x.t==='p'||x.t==='q').length:0)+WPEO.length+m.n;qEl.placeholder=(innerWidth<=600?'人・企業を検索(例: 孫正義 / Apple)':'人・企業を検索(人物 '+n.toLocaleString()+'名)  例: 孫正義 / Altman / Apple  「/」キーで移動')}).catch(()=>{});
   }).catch(()=>{});
 }
 function wpItems(){return WPEO}
