@@ -219,6 +219,30 @@ def to_note(feature, date):
         f'(発行日 {date})', ''])
 
 
+BIGCO = re.compile(r'OpenAI|Anthropic|NVIDIA|Nvidia|エヌビディア|Microsoft|マイクロソフト|Google|DeepMind|Meta|xAI|SpaceX|ソフトバンク|TSMC|Apple|Amazon|Tesla|Mistral|Perplexity')
+
+def top_news(start, end, n=10):
+    """期間内のAI関連ニュース(site/data/relnews.js の a==1)から、大きな会社の名前が入るものを優先して n 件。元記事のURLつき(2026/12/19追加)"""
+    try:
+        raw = open(os.path.join(ROOT, 'site', 'data', 'relnews.js'), encoding='utf-8').read()
+        data = json.loads(raw[raw.index('=') + 1: raw.rindex(';')])
+    except Exception:
+        return []
+    seen, rows = set(), []
+    for h in data:
+        d = str(h.get('d') or '')[:10]
+        if h.get('a') != 1 or not (start <= d <= end) or not h.get('u', '').startswith('http'):
+            continue
+        key = re.sub(r'\s*[-－–]\s*[^-－–]+$', '', h.get('t', ''))
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append({'d': d, 't': h.get('t', ''), 's': h.get('s', ''), 'u': h['u'], 'sc': len(BIGCO.findall(h.get('t', '')))})
+    rows.sort(key=lambda r: (-min(r['sc'], 2), r['d']), reverse=False)
+    rows.sort(key=lambda r: (-min(r['sc'], 2), -int(r['d'].replace('-', ''))))
+    return [{k: v for k, v in r.items() if k != 'sc'} for r in rows[:n]]
+
+
 def build_issue(date, start, end):
     sec, found, edges = collect(start, end)
     lead_path = os.path.join(LEAD, date + '.md')
@@ -229,7 +253,7 @@ def build_issue(date, start, end):
     from collections import Counter
     return {
         'no': no, 'date': date, 'start': start, 'end': end, 'lead': lead, 'feature': feature,
-        'sections': sec, 'found': found,
+        'sections': sec, 'found': found, 'news': top_news(start, end),
         'counts': {k: len(v) for k, v in sec.items()} | {'found': len(found), 'edges': len(edges)},
         'edge_kinds': dict(Counter(r['k'] for r in edges)),
         'made': datetime.datetime.now(JST).strftime('%Y-%m-%d %H:%M'),
@@ -337,6 +361,10 @@ def issue_html(iss, open_=True):
         if rows:
             body.append(f'<section class="sec {k}"><h3>{e(name)}<small>{len(rows)}件</small></h3>'
                         f'<p class="desc">{e(desc)}</p><ul class="items">{"".join(html_item(r) for r in rows)}</ul></section>')
+    if iss.get('news'):
+        items = ''.join(f'<li><a href="{e(r["u"])}" target="_blank" rel="noopener">{e(r["t"])}</a> <small>{e(r["d"])} {e(r["s"])}</small></li>' for r in iss['news'])
+        body.append(f'<section class="sec news"><h3>今週の注目ニュース<small>{len(iss["news"])}件</small></h3>'
+                    f'<p class="desc">今週のAI関連ニュースから、大きな会社の名前が出るものを優先して(元記事へ)</p><ul class="items">{items}</ul></section>')
     if iss['found']:
         rows = iss['found'][:12]
         more = f'<p class="desc">ほか {len(iss["found"]) - 12}件は相関図の「調査の新着」にあります。</p>' if len(iss['found']) > 12 else ''
