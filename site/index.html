@@ -174,6 +174,16 @@ h2,h3{font-weight:700;letter-spacing:0}
 .hm-root .hggrid>button .hmic{background:color-mix(in srgb,var(--grp,var(--pop)) 28%,var(--surface))}
 .hm-root .hggrid>button:hover,.hm-root .hggrid>button:focus-visible{border-color:var(--grp,var(--pop))!important}
 .hm-root #hgall,.hm-root #hgnone{border-radius:999px!important}
+/* 2026/12/19 UI改善③: トップに大きな色つきタイル(主な入口6つ)。文字は濃い色で固定し、ライト・ダークで読める */
+.hm-root .hm-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:6px 0 10px}
+.hm-root .hm-tile{position:relative;text-align:left;font:inherit;display:flex;flex-direction:column;gap:4px;min-height:140px;padding:18px 18px 16px;border:0;border-radius:24px;background:var(--tc);color:var(--pop-ink);cursor:pointer;transition:transform .12s,box-shadow .12s;overflow:hidden}
+.hm-root .hm-tile b{font-size:clamp(17px,2.2vw,21px);line-height:1.25}
+.hm-root .hm-tile small{font-size:12.5px;line-height:1.5;color:var(--pop-ink);opacity:.85}
+.hm-root .hm-tile .hmic{background:color-mix(in srgb,#fff 55%,transparent);width:44px;height:44px;font-size:24px;margin-bottom:6px}
+.hm-root .hm-tile .hm-go{position:absolute;right:16px;top:14px;font-size:22px;font-weight:700}
+.hm-root .hm-tile:hover,.hm-root .hm-tile:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px color-mix(in srgb,var(--fg) 18%,transparent)}
+@media (prefers-reduced-motion:reduce){.hm-root .hm-tile{transition:none}}
+@media (max-width:600px){.hm-root .hm-tiles{grid-template-columns:1fr 1fr;gap:10px}.hm-root .hm-tile{min-height:128px;padding:14px;border-radius:20px}.hm-root .hm-tile .hm-go{right:12px;top:10px}}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hm-root .hm-lead b{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--lemon) 32%,transparent) 55%)}}
 :root[data-theme="dark"] .hm-root .hm-lead b{background:linear-gradient(transparent 55%,color-mix(in srgb,var(--lemon) 32%,transparent) 55%)}
 
@@ -39904,6 +39914,7 @@ function showHome(){
   FEEDEL.innerHTML=`<div class="hm-root" style="max-width:880px;margin:0 auto;padding:8px 0 40px">
    <p class="hm-lead">AI企業・半導体企業の<b>人・出資・取引・移籍</b>のつながりを、出典つきで見られるサイトです。上の検索欄で人や会社を探すか、下の入口から始めてください。</p>
    <div style="display:flex;gap:8px;margin:0 0 4px"><button type="button" id="hgall" data-o="1" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて開く</button><button type="button" id="hgnone" data-o="0" style="font:inherit;font-size:13px;padding:4px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer">すべて閉じる</button></div>
+   <div class="hm-tiles" role="group" aria-label="主な入口">${[['company','企業の相関図','社長・経営陣・出資者のつながり','--pop'],['common','2社の共通のつながり','営業先との接点探しに','--sky'],['move','AI人材の移籍マップ','だれがどこへ移ったか','--sun'],['money','AIマネーの循環','お金の流れを図で','--berry'],['extl','幹部の年表','入社・退社を時系列で','--lemon'],['invest','出資の一覧','だれがどこに出資したか','--pop']].map(t=>`<button type="button" class="hm-tile" data-h="${t[0]}" style="--tc:var(${t[3]})"><span class="hmic" aria-hidden="true">${HMICON[t[0]]||''}</span><b>${t[1]}</b><small>${t[2]}</small><span class="hm-go" aria-hidden="true">→</span></button>`).join('')}</div>
    ${HOMEGROUPS.map((g,gi)=>`<h3 style="margin:22px 0 8px;font-size:15px"><button type="button" class="hgtoggle" data-g="${gi}" aria-expanded="${!HOMECLOSED.has(g[0])}" style="font:inherit;font-weight:700;background:none;border:0;padding:4px 0;color:var(--fg);cursor:pointer;display:flex;align-items:center;gap:6px"><span class="hgarrow" aria-hidden="true" style="display:inline-block;width:1em;transition:transform .15s;transform:rotate(${HOMECLOSED.has(g[0])?0:90}deg)">▸</span>${g[0]}<small style="color:var(--muted);font-weight:400">(${g[1].length})</small></button></h3><div class="hggrid" data-g="${gi}"${HOMECLOSED.has(g[0])?' hidden':''} style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px">${g[1].map(k=>cards.find(c=>c[0]===k)).filter(Boolean).map(c=>`<button type="button" data-h="${c[0]}" style="text-align:left;font:inherit;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);cursor:pointer"><span class="hmic" aria-hidden="true">${HMICON[c[0]]||'•'}</span><b style="font-size:16px">${c[1]}</b><small style="color:var(--muted)">${c[2]}</small></button>`).join('')}</div>`).join('')}
    <h3 style="margin:28px 0 8px;font-size:15px">調査のようす</h3>
    ${typeof backlogBox==='function'?backlogBox():''}
