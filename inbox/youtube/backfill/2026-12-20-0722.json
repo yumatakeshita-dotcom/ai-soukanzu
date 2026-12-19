@@ -1,0 +1,536 @@
+{
+ "date": "2026-12-20",
+ "summary": "過去動画の取得: 29/30チャンネル、新しく54本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": false,
+   "error": "読めない:'NoneType' object has no attribute 'group'"
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 5
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 8
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 6
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 13
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 5
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 3
+  }
+ ],
+ "videos": [
+  {
+   "id": "_-22Vx8VCGo",
+   "title": "Why no one will win the AI race",
+   "age": "3h ago",
+   "channel": "Cheeky Pint",
+   "url": "https://www.youtube.com/watch?v=_-22Vx8VCGo"
+  },
+  {
+   "id": "KxEmhglFu7A",
+   "title": "10 Lessons From 1,000 Investments",
+   "age": "7h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=KxEmhglFu7A"
+  },
+  {
+   "id": "JEXN5KyWSNk",
+   "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando",
+   "age": "7h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=JEXN5KyWSNk"
+  },
+  {
+   "id": "1Vw3E0K8JvU",
+   "title": "TBPN Year in Review, Hallmark's Christmas Cruise, Timeline Reactions | Diet TBPN",
+   "age": "23h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=1Vw3E0K8JvU"
+  },
+  {
+   "id": "QPk9k1xeJcs",
+   "title": "“It’s Too Late”: Chamath Explains Why Nobody Can Stop AI",
+   "age": "1h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=QPk9k1xeJcs"
+  },
+  {
+   "id": "9IgoKn2Joto",
+   "title": "David Friedberg: Congress Is Using Fear of China to Seize Control of AI",
+   "age": "5h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=9IgoKn2Joto"
+  },
+  {
+   "id": "5MY_uE3aTmk",
+   "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will",
+   "age": "21h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=5MY_uE3aTmk"
+  },
+  {
+   "id": "9eHF1QqbN1A",
+   "title": "Why You Can't Stop Shipping AI Slop",
+   "age": "7h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=9eHF1QqbN1A"
+  },
+  {
+   "id": "rULRmRt6UT0",
+   "title": "GPT-6.3 Astra for Developers",
+   "age": "5h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
+  },
+  {
+   "id": "EwzbLgHGjj8",
+   "title": "What would you build inside ChatGPT in one day?",
+   "age": "7h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8"
+  },
+  {
+   "id": "2Lx_Bgd7ILo",
+   "title": "What’s new with GPT-6.3 Astra?",
+   "age": "22h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo"
+  },
+  {
+   "id": "tg_7bOGK__0",
+   "title": "David Fajgenbaum on the goal of Every Cure",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=tg_7bOGK__0"
+  },
+  {
+   "id": "P-SBwJLBRLE",
+   "title": "WNBA's A'ja Wilson on what's 'truly special' about the league",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=P-SBwJLBRLE"
+  },
+  {
+   "id": "jxIt6NzrE_g",
+   "title": "DOJ reacts to Luigi Mangione being sentenced to more than 35 years in prison",
+   "age": "20h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=jxIt6NzrE_g"
+  },
+  {
+   "id": "oycNAZWE7H0",
+   "title": "Luigi Mangione sentenced to more than 35 years for killing health insurance CEO",
+   "age": "20h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=oycNAZWE7H0"
+  },
+  {
+   "id": "50eaefCxbWY",
+   "title": "Mad Money 12/18/26 | Audio Only",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=50eaefCxbWY"
+  },
+  {
+   "id": "kfy-59hxBP0",
+   "title": "[Under 1 Year to Prototype] The Reason Behind BYD's Fast Kei EV Development #BYD #KeiCar #EV #Jap...",
+   "age": "22 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=kfy-59hxBP0"
+  },
+  {
+   "id": "hCQMZBGPmXY",
+   "title": "[The Future of Human Domestication] AI Has Finally Started Deceiving Humanity / The Truth About T...",
+   "age": "9h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=hCQMZBGPmXY"
+  },
+  {
+   "id": "0LI54ZO5_vU",
+   "title": "[Shinji Ishimaru × Daisuke Yamanaka] How to Start a Business in Rural Areas: Money, People, and C...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=0LI54ZO5_vU"
+  },
+  {
+   "id": "hSUyC4ea23g",
+   "title": "Are \"Meaningless Reviews\" Slowing Down Your Company? The Secret to High-Performing Organizations ...",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=hSUyC4ea23g"
+  },
+  {
+   "id": "ykZH5DASNLI",
+   "title": "The \"MADE IN JAPAN\" Counterattack: \"13,824 strands as thin as a strand of hair\"—The true identity...",
+   "age": "12h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=ykZH5DASNLI"
+  },
+  {
+   "id": "ROKdvUHtNyU",
+   "title": "[Tokyo Rent Is Too High] What Is \"Affordable Housing\" That You Can Actually Afford? #AffordableHo...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=ROKdvUHtNyU"
+  },
+  {
+   "id": "quD3-UwAc8E",
+   "title": "[Heaven and Hell] The \"Job Ice Age\" of the AI Era Is Here (Anthropic/Consulting/New Graduates/Job...",
+   "age": "19h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=quD3-UwAc8E"
+  },
+  {
+   "id": "L_ZNxggrqLw",
+   "title": "[Yoichi Ochiai x 69th Yokozuna Hakuho Sho] It all started with the boy who \"wasn't chosen\" #Hakuh...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=L_ZNxggrqLw"
+  },
+  {
+   "id": "OtnZqQyQaWQ",
+   "title": "[Yuichi Goza vs. Hiroki Takahashi] Is Sakamoto Ryoma Overrated? The Collapse of a Heroic Image......",
+   "age": "",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=OtnZqQyQaWQ"
+  },
+  {
+   "id": "ii9KZBBBlTE",
+   "title": "【高橋弘樹vsひろゆき】日銀が利上げ！住宅ローンどうなる？【ReHacQ生配信】",
+   "age": "Streamed 5h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=ii9KZBBBlTE"
+  },
+  {
+   "id": "kFX21fVa2vQ",
+   "title": "[Hiroki Takahashi vs. Economist] Is China Setting the Rules? The Japanese Government is Investing...",
+   "age": "11h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=kFX21fVa2vQ"
+  },
+  {
+   "id": "WxVpWc8EjxQ",
+   "title": "【テーブス海×山本麻衣×辻直人×東藤なな子】オンザコートフリーの実態／控え選手の葛藤と成長のジレンマ／Bプレミア開幕の舞台裏／現役トップ4人が語る勝利の法則【PIVOT BASKETBALL】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=WxVpWc8EjxQ"
+  },
+  {
+   "id": "ifNKJkAEQTA",
+   "title": "【戦争はなぜ起きるのか？】「すぐ勝てる」という誤算／戦争が起きる構造／プーチンが開戦に踏み切った合理性／今やらないと勝てない／戦争で得る利益と失う損失の天秤／国際システムが選択肢を奪う現実",
+   "age": "13h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=ifNKJkAEQTA"
+  },
+  {
+   "id": "oh7f3e-l-F8",
+   "title": "9年連続転入超過の理由は？",
+   "age": "14h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=oh7f3e-l-F8"
+  },
+  {
+   "id": "bCD6-0m3Yyk",
+   "title": "【9年連続で転入超過】偶然か戦略か？岡山市の隣･瀬戸内市が選ばれる理由／「7つのゼロ円」で子育て世代を支援／アクセス･コスパ･生活利便性を黒石健太郎市長に聞く",
+   "age": "15h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=bCD6-0m3Yyk"
+  },
+  {
+   "id": "XPAVW2IjRhk",
+   "title": "【日米関税交渉の裏側】80兆円対米投資と利益配分9対1の真相／「令和の不平等条約」ではない／フィジカルAIが日本の勝ち筋／日本型ディール／2027年展望【Economics101】",
+   "age": "19h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=XPAVW2IjRhk"
+  },
+  {
+   "id": "FLawrRU_zSw",
+   "title": "【マツダ毛籠CEOに問う。マツダは世界競争を生き抜けるか？】４つの課題／マツダ地獄は克服できたか／CX-5の手応え／自前主義に拘らない／国内生産70万台は死守／工場はどこまで自動化できる？",
+   "age": "【マツダ毛籠CEOに問う。マツダは世界競争を生き抜けるか？】４つの課題／マツダ地獄は克服できたか／CX-5の手応え／自前主義に拘らない／国内生産70万台は死守／工場はどこまで自動化できる？",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=FLawrRU_zSw"
+  },
+  {
+   "id": "sen_Ak6LxdQ",
+   "title": "Bringing Traditional Cuisine and Rice Balls to Sado Island! A Look Inside \"Geeber FOOD,\" Staffed ...",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=sen_Ak6LxdQ"
+  },
+  {
+   "id": "GbAMstlgGgc",
+   "title": "Staff Announcer or Freelance? What's Next for My Career? #CareerAfter47 #FemaleAnnouncer #TVTokyo...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GbAMstlgGgc"
+  },
+  {
+   "id": "G_6k3ECrwa4",
+   "title": "From a 3 Million Yen Annual Salary to Financial Independence! The Investment Strategy of Dividend...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=G_6k3ECrwa4"
+  },
+  {
+   "id": "MKI4iZCZKNc",
+   "title": "Experience Forests and Forestry at Showa Kinen Park",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=MKI4iZCZKNc"
+  },
+  {
+   "id": "JUCAcArc6_c",
+   "title": "Japan and 5 Central Asian Countries Hold Justice Ministers' Meeting, Adopt Joint Declaration",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=JUCAcArc6_c"
+  },
+  {
+   "id": "KFzV7XYJbyo",
+   "title": "Six Prefectures Hold Promotional Event for Local Specialties and Tourism in Shanghai, Drawing Cro...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=KFzV7XYJbyo"
+  },
+  {
+   "id": "wBwAL9eMMr4",
+   "title": "UN Secretary-General Successor Selection Unlikely This Year; Consideration of Interim Appointment...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=wBwAL9eMMr4"
+  },
+  {
+   "id": "5c9sdC4C0E4",
+   "title": "JMA Issues \"Follow-up Earthquake Advisory\" for Areas from Hokkaido to Chiba",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=5c9sdC4C0E4"
+  },
+  {
+   "id": "wYxFe50aPBw",
+   "title": "Trump expects meeting with Kim Jong-un \"to be scheduled next year\"; expresses dissatisfaction to ...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=wYxFe50aPBw"
+  },
+  {
+   "id": "OyRanA3vHa8",
+   "title": "Asking a Former Trump Aide: Is a U.S. Interest Rate Hike Necessary?",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=OyRanA3vHa8"
+  },
+  {
+   "id": "wdTyV-32uVc",
+   "title": "The \"APA-saka Mitsuke\" phenomenon: Why hotel chains are flocking to Akasaka / What are the \"4 cit...",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=wdTyV-32uVc"
+  },
+  {
+   "id": "bYfCcUGzfU8",
+   "title": "entaku#126 Promotional clip for TVer and TV Tokyo BIZ",
+   "age": "19h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=bYfCcUGzfU8"
+  },
+  {
+   "id": "urFRnwEUfPs",
+   "title": "\"The next Kioxia!\"? The ultimate contrarian investment aiming for massive gains [Morning Satellit...",
+   "age": "21h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=urFRnwEUfPs"
+  },
+  {
+   "id": "NvvCDAltIkk",
+   "title": "【明治ミルクチョコレート100周年で工芸品コラボ】7万7000円のチョコレート入れ用漆箱などを中川政七商店が展開します。 #Shorts",
+   "age": "10h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=NvvCDAltIkk"
+  },
+  {
+   "id": "uKoailF2JUs",
+   "title": "【米テック囲うアイルランド、税収10年で2倍】　#shorts",
+   "age": "12h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=uKoailF2JUs"
+  },
+  {
+   "id": "PJi94E3Fjl4",
+   "title": "【アメリカの移民、72年ぶり流出超】 #Shorts",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=PJi94E3Fjl4"
+  },
+  {
+   "id": "Spn5H2Zwm2k",
+   "title": "【鉄道車両がサウナに】山梨・下吉田駅に「サ電」 #Shorts",
+   "age": "17h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Spn5H2Zwm2k"
+  },
+  {
+   "id": "YGwSC9fXdcI",
+   "title": "【都心中古マンション、プロも悩む価格査定　「1年以内は参考にできない」】 #Shorts",
+   "age": "22h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=YGwSC9fXdcI"
+  },
+  {
+   "id": "D5RDBzxsuM4",
+   "title": "How LinkedIn changed Microsoft (and not the other way around)",
+   "age": "4h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=D5RDBzxsuM4"
+  },
+  {
+   "id": "nLa7ejMEp9o",
+   "title": "Are AI agents being automated for cyberattacks?",
+   "age": "4h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=nLa7ejMEp9o"
+  },
+  {
+   "id": "zwR3MLO1T50",
+   "title": "Reid gave LinkedIn a 20–25% chance of working",
+   "age": "4h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=zwR3MLO1T50"
+  }
+ ]
+}
