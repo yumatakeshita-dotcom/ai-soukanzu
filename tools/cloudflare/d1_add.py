@@ -144,12 +144,30 @@ def add(acc, db, table, path, dry):
         return
     if not has_key(acc, db, table):
         # 主キーがないと INSERT OR IGNORE でも重複するので、1行ずつ同じ行があるか確かめる
+        # 2026-12-20 読み取り削減: 1行ごとの全件さがしをやめ、先頭の列の値ごとにまとめて1回で調べる
         keep = []
+        lead = cols[0]
+        seen = {}
+        def norm(row):
+            return tuple(None if row.get(c) in ("", None) else str(row.get(c)) for c in cols)
+        leads = sorted({str(r.get(lead)) for r in data if r.get(lead) not in ("", None)})
+        for i in range(0, len(leads), 80):
+            part = leads[i:i + 80]
+            q = f'SELECT {",".join(chr(34)+c+chr(34) for c in cols)} FROM "{table}" WHERE "{lead}" IN ({",".join("?" * len(part))})'
+            for er in rows(query(acc, db, q, part)):
+                seen[norm(er)] = 1
         for r in data:
-            vals = [None if r.get(c) == "" else r.get(c) for c in cols]
-            where = " AND ".join(f'"{c}" IS ?' for c in cols)
-            if not rows(query(acc, db, f'SELECT 1 FROM "{table}" WHERE {where} LIMIT 1', vals)):
-                keep.append(r)
+            k = norm(r)
+            if r.get(lead) in ("", None):
+                # 先頭の列が空の行だけは従来どおり1行ずつ確かめる
+                vals = [None if r.get(c) == "" else r.get(c) for c in cols]
+                where = " AND ".join(f'"{c}" IS ?' for c in cols)
+                if rows(query(acc, db, f'SELECT 1 FROM "{table}" WHERE {where} LIMIT 1', vals)):
+                    continue
+            elif k in seen:
+                continue
+            seen[k] = 1
+            keep.append(r)
         print(f"主キーのない表なので、すでにある {len(data) - len(keep):,} 行は足しません")
         data = keep
         if not data:
@@ -170,10 +188,8 @@ def add(acc, db, table, path, dry):
         query(acc, db, sql, params)
         sent += len(chunk)
         if (i // per) % 50 == 0:
-            now = count(acc, db, table)
-            if now < before:
-                die(f"行数が減りました({before:,} → {now:,})。すぐ持ち主に知らせてください")
-            print(f"  {sent:,} / {len(data):,} 送信、今 {now:,} 行")
+            # 2026-12-20 読み取り削減: 途中の行数数えをやめた(数えるたびに全件読むため)。最後に1回だけ確かめる
+            print(f"  {sent:,} / {len(data):,} 送信")
     after = count(acc, db, table)
     if after < before:
         die(f"行数が減りました({before:,} → {after:,})。すぐ持ち主に知らせてください")
