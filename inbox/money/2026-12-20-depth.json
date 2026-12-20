@@ -1,0 +1,157 @@
+{
+ "date": "2026-12-20",
+ "kind": "money",
+ "items": [
+  {
+   "from": "SoftBank・Nvidia・Macquarie・1789 Capital・Bezos Expeditions",
+   "to": "Skild AI",
+   "kind": "出資(Series C、SoftBankが主導)",
+   "amount": "約14億ドル(評価額140億ドル超)",
+   "date": "2026-01-14",
+   "note": "Bloombergの記事で確認。参加者はCEOの話として報道。Skild公式ブログにも同日の発表あり(一覧のみ確認)。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Bloomberg(2026-01-14)",
+     "https://www.bloomberg.com/news/articles/2026-01-14/robotics-startup-skild-valued-above-14-billion-after-softbank-led-funding-round"
+    ],
+    [
+     "Skild AI公式ブログ一覧",
+     "http://skild.ai/blogs"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Lightspeed・Coatue・SoftBank・Jeff Bezos",
+   "to": "Skild AI",
+   "kind": "出資(Series A)",
+   "amount": "3億ドル",
+   "date": "2024-07-09",
+   "note": "Skild公式ブログの一覧に「$300M Series A、Lightspeed・Coatue・SoftBank・Jeff Bezosが主導」とある。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Skild AI公式ブログ一覧(2024-07-09の投稿)",
+     "http://skild.ai/blogs"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Skild AI",
+   "to": "Zebra Technologies(ロボット事業・旧Fetch Robotics)",
+   "kind": "買収",
+   "amount": "金額は公表なし",
+   "date": "2026-04-15",
+   "note": "公式発表(Business Wire)を開いて確認。Symmetry Fulfillment(倉庫の運用ソフト)を含む。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Business Wire(2026-04-15)",
+     "https://www.businesswire.com/news/home/20260415518240/en/Skild-AI-Acquires-Zebra-Technologies-Robotics-Automation-Business"
+    ],
+    [
+     "Skild AI公式ブログ(2026-04-15)",
+     "https://www.skild.ai/blogs/skild-zebra"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Skild AI",
+   "to": "ABB Robotics・Universal Robots(Teradyne)・NVIDIA・Foxconn",
+   "kind": "提携(Skild Brainを各社のロボットに載せる・NVIDIA Blackwellの組立ラインで使う)",
+   "amount": "",
+   "date": "2026-03-16",
+   "note": "Skild公式ブログとGlobeNewswireのプレスリリースを開いて確認。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "GlobeNewswire(2026-03-16)",
+     "https://www.globenewswire.com/news-release/2026/03/17/3256839/0/en/Skild-AI-Expands-Generalized-Robot-Intelligence-Across-Industries-With-ABB-Robotics-Universal-Robots-and-NVIDIA.html"
+    ],
+    [
+     "Skild AI公式ブログ(2026-03-19)",
+     "https://www.skild.ai/blogs/reindustrial-revolution"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Skild AI",
+   "to": "VinDynamics(Vingroup)",
+   "kind": "提携(覚書MOU、ヒューマノイドの共同開発)",
+   "amount": "",
+   "date": "2026-06-08",
+   "note": "Vingroupの公式発表を開いて確認。拘束力のある契約ではなく覚書。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Vingroup公式(2026-06-08)",
+     "https://vingroup.net/en/news/detail/6955/vindynamics-va-skild-ai-hop-tac-chien-luoc-t"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "Meta",
+   "to": "Midjourney",
+   "kind": "提携(Midjourneyの画像・動画の技術をライセンス。出資ではない)",
+   "amount": "条件は非公開",
+   "date": "2025-08-22",
+   "note": "Metaのアレクサンドル・ワン氏のX投稿で発表。Midjourney創業者のホルツ氏はXで「投資家はいない独立の研究所」と述べた。TechCrunchによるとMetaは過去に買収も話し合った(Upstarts Media報道)。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Alexandr Wang本人のX(2025-08-22)",
+     "https://x.com/alexandr_wang/status/1958983843169673367"
+    ],
+    [
+     "David Holz本人のX(2025-08-22)",
+     "https://x.com/DavidSHolz/status/1958984943566299632"
+    ],
+    [
+     "TechCrunch(2025-08-22)",
+     "https://techcrunch.com/2025/08/22/meta-partners-with-midjourney-on-ai-image-and-video-models/"
+    ]
+   ],
+   "confidence": "本人の発言",
+   "via": "depth"
+  },
+  {
+   "from": "Cathay Innovation・Greycroft・Hiro Capital・HV Capital・Bezos Expeditions(共同主導)",
+   "to": "AMI Labs(Yann LeCun)",
+   "kind": "出資(シード)",
+   "amount": "10.3億ドル(出資前評価額35億ドル)",
+   "date": "2026-03-10",
+   "note": "AMI Labs公式の更新ページとCathay Innovationの発表を開いて確認。Toyota Ventures・Temasek・NVIDIA・Samsung・Sea・Mark Cuban・Eric Schmidt・Xavier Niel・Jim Breyerなども参加。(深掘り・WebSearchで確認)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "AMI Labs公式(2026-03-10)",
+     "http://amilabs.xyz/updates"
+    ],
+    [
+     "Cathay Innovation(2026-03-10)",
+     "https://cathayinnovation.com/advanced-machine-intelligence-ami-is-enabling-the-next-ai-revolution-built-on-foundational-world-models"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  }
+ ],
+ "notes": "薄さ係の週次深掘り。対象: Skild AI・Midjourney・AMI Labs(MiniMaxは11/26に実施済みのため飛ばした)。Gemini枠は今日分を使い切っていたためWebSearchで調べた。"
+}
