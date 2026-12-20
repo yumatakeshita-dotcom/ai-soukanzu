@@ -37391,6 +37391,9 @@ function applyInvSrc(c,d){
 }
 /* 線に「その後の動き」を足す(2026/11/23)。元の説明は消さず、あとに足すだけ。[片方の名前, もう片方の名前, 線の説明にある言葉, 足す文, 出典キー] */
 const EDGE_NOTES=[
+ ['Salesforce','Demandware','買収','(2026/12/20、Salesforceの公式プレスリリース(2016/6/1)で「約28億ドル(取得した現金を除く)」を確認)','v_crmdw'],
+ ['Verizon','Yahoo','買収','(2026/12/20、VerizonとYahooの共同ニュースリリース(SEC提出、2016/7/25)で「約48.3億ドルの現金」を確認)','v_vzyh'],
+ ['Samsung','Harman','買収','(2026/12/20、Samsungの公式発表(2016/11/14)で「1株112ドル・株式価値約80億ドル」を確認)','v_samhar'],
  ['Meta','Manus','買収','【その後】2026年8月、中国当局の命令を受けてMetaはManusの買収を解消した(2026/11/23、Meta 四半期報告書で確認)。','v_metamanus'],
 ];
 function applyEdgeNotes(c,d){
@@ -37399,7 +37402,7 @@ function applyEdgeNotes(c,d){
     EDGE_NOTES.forEach(([x,y,w,note,key])=>{
       const ok=(A.name||'').includes(x)&&(B.name||'').includes(y)||(A.name||'').includes(y)&&(B.name||'').includes(x);
       if(!ok||!((e.label||'')+(e.d||'')).includes(w)||(e.d||'').includes(note))return;
-      e.d=(e.d||'')+note;if(DS[key]&&!(e.src||[]).includes(key))e.src=(e.src||[]).concat([key])})});
+      e.d=(e.d||'')+note;if(DS[key]&&!(e.src||[]).includes(key)){e.src=(e.src||[]).concat([key]);if(e.cf&&(dsCf(key)==='o'||dsCf(key)==='f'))e.cf=''}})});
 }
 function applyVerifyPpl(c,d){
   const by=Object.fromEntries(d.N.map(n=>[n.id,n]));

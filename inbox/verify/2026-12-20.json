@@ -1,0 +1,8 @@
+{"date":"2026-12-20","checked":[
+{"what":"Salesforce→Demandware(買収)","label":"買収 $2.8 billion","result":"確認","src":["Salesforce公式プレスリリース(2016/6/1)","https://www.salesforce.com/news/press-releases/2016/06/01/salesforce-signs-definitive-agreement-to-acquire-demandware"]},
+{"what":"Verizon→Yahoo中核事業(買収)","label":"買収 $4.83 billion","result":"確認","src":["Verizon・Yahoo共同ニュースリリース(SEC EX-99.1、2016/7/25)","https://www.sec.gov/Archives/edgar/data/732712/000089882216000404/press_release.htm"]},
+{"what":"Samsung→Harman(買収)","label":"買収 $8 billion","result":"確認(1株112ドル、株式価値約80億ドル)","src":["Samsung公式発表(2016/11/14)","https://news.samsung.com/global/samsung-electronics-to-acquire-harman-accelerating-growth-in-automotive-and-connected-technologies"]},
+{"what":"NTT→NEC(出資)","label":"約645億円・約4.8%","result":"確認(13,023,600株=4.8%、払込644億6,682万円)","src":["NTT・NEC共同ニュースリリース(2020/6/25)","https://group.ntt/jp/newsrelease/2020/06/25/200625b.html"]},
+{"what":"Dragoneerほか→ClickHouse","label":"シリーズD 4億ドル","result":"確認(Dragoneer・Bessemer・GIC・Index・Khosla・Lightspeedの6社に出典を足した)","src":["ClickHouse公式ブログ(2026/1/16)","https://clickhouse.com/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres"]},
+{"what":"Stripe→Bridge(買収)","label":"約$11億","result":"見つからない(Stripe公式は買収完了の告知のみで金額の記載なし。Bloomberg報道のみ)","src":["Stripe公式","https://stripe.com/newsroom/news/stripe-completes-bridge-acquisition"]}
+],"notes":"6件調べ5件確認。買収の線(owns)にはINVSRCが効かないため、EDGE_NOTESに足す形にし、EDGE_NOTESも公式・開示の出典が付いたら元の『報道』の印を外すようにした(applyInvSrcと同じ)。出資の線は site/data/investsrc.js に出典を足した。"}

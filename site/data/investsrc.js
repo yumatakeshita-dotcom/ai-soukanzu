@@ -48,6 +48,11 @@ const INVSRC_DS={
  v_el4:['ElevenLabs公式ブログ(2026/2/4、シリーズD 5億ドル・評価額110億ドル。Sequoia主導、a16z・ICONIQが参加)','http://elevenlabs.io/blog/series-d','o'],
  v_etc300:['Etched公式発表(2026/7/23、3億ドル・評価額103億ドル。Sequoia主導、a16z・Jane Street・Diffusion・Argo・SK hynixが参加)','https://www.etched.com/progress/accelerating-inference','o'],
  v_bseg:['Baseten公式発表(2026/12/3、シリーズG 30億ドル。2回に分け評価額260億ドルと300億ドル。NVIDIAなどが参加)','https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html','o'],
+ v_nttnec:['NTT・NEC 共同ニュースリリース(2020/6/25、資本業務提携。NTTがNECの新株13,023,600株(提携後の発行済株式の4.8%)を引き受け。NECの開示では払込総額644億6,682万円)','https://group.ntt/jp/newsrelease/2020/06/25/200625b.html','o'],
+ v_ch400:['ClickHouse公式ブログ(2026/1/16、シリーズD 4億ドル。Dragoneerが主導、Bessemer・GIC・Index Ventures・Khosla Ventures・Lightspeedなどが参加)','https://clickhouse.com/blog/clickhouse-raises-400-million-series-d-acquires-langfuse-launches-postgres','o'],
+ v_crmdw:['Salesforce公式プレスリリース(2016/6/1、Demandwareを約28億ドル(取得した現金を除く)で買収。1株75ドルの現金公開買付け)','https://www.salesforce.com/news/press-releases/2016/06/01/salesforce-signs-definitive-agreement-to-acquire-demandware','o'],
+ v_vzyh:['Verizon・Yahoo 共同ニュースリリース(2016/7/25、Yahooの事業会社を約48.3億ドルの現金で買収。SEC提出のEX-99.1)','https://www.sec.gov/Archives/edgar/data/732712/000089882216000404/press_release.htm','f'],
+ v_samhar:['Samsung公式発表(2016/11/14、HARMANを1株112ドルの現金で買収、株式価値は約80億ドル)','https://news.samsung.com/global/samsung-electronics-to-acquire-harman-accelerating-growth-in-automotive-and-connected-technologies','o'],
 };
 const INVSRC=[
  /* 2026/12/07 中国勢: Zhipuの上場目論見書で確かめた出資者(AlibabaとXiaomiは目論見書に見当たらず、出典は足していない) */
@@ -237,4 +242,12 @@ const INVSRC=[
  ['Argo','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
  ['SK hynix','Etched',['v_etc300'],'3億ドルに参加(Etched公式発表)','2026/12/13'],
  ['Nvidia','Baseten',['v_bseg'],'シリーズG 30億ドルに参加(Baseten公式発表。評価額は260億ドルと300億ドルの2回)','2026/12/13'],
+ /* 2026/12/20 確かめ直し(毎週): 公式発表で確かめた出資 */
+ ['ＮＴＴ','日本電気',['v_nttnec'],'NTTがNECの新株13,023,600株(4.8%)を引き受け、払込は約645億円(NTT・NEC共同ニュースリリース、NECの開示)','2026/12/20'],
+ ['Dragoneer','ClickHouse',['v_ch400'],'シリーズD 4億ドルを主導(ClickHouse公式ブログ)','2026/12/20'],
+ ['Bessemer','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
+ ['GIC','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
+ ['Index Ventures','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
+ ['Khosla Ventures','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
+ ['Lightspeed','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
 ];
