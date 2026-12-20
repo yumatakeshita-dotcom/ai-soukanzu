@@ -40213,7 +40213,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-20 10:12';
+const BUILT='2026-12-20 23:10';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;
@@ -40788,15 +40788,17 @@ function showFinds(){
   const F=(typeof FINDS!=='undefined'&&Array.isArray(FINDS))?FINDS:[];
   const KN={moves:'人材の移籍',money:'お金の流れ',vc:'LP・VCのファンド',world:'世界の企業データ',deep:'会社の深堀り'};
   const COL={moves:'var(--left)',money:'var(--invest)',vc:'var(--deal)',world:'var(--org)',deep:'var(--active)'};
-  const cnt=k=>F.filter(r=>k==='all'||r.k===k).length;
-  const segs=['all',...Object.keys(KN)].map(k=>`<button type="button" data-fk="${k}" aria-pressed="${findsKind===k}">${k==='all'?'すべて':KN[k]} <small>${cnt(k)}</small></button>`).join('');
+  const CELEB=/俳優|NBA|NFL|MLB|選手|サッカー|F1王者|クリケット|UFC|歌手|女優|アスリート|元プロ/;
+  const isCel=r=>r.k==='money'&&CELEB.test(r.t||'');
+  const cnt=k=>F.filter(r=>k==='all'||(k==='celeb'?isCel(r):r.k===k)).length;
+  const segs=['all',...Object.keys(KN),'celeb'].map(k=>`<button type="button" data-fk="${k}" aria-pressed="${findsKind===k}">${k==='all'?'すべて':k==='celeb'?'俳優・選手の出資':KN[k]} <small>${cnt(k)}</small></button>`).join('');
   FEEDEL.innerHTML=`<p class="meta" style="margin:0 0 10px;max-width:70ch">毎朝の調査タスクが、ニュース・公式発表・X・YouTubeの番組などから見つけた候補です。すべてに出典があります。「本人の発言」は番組やXでの本人の発言で、ほかで確かめていないものです。数字は報道ベースや上限のことがあります。</p>
   <div class="tabs row" id="findseg" role="group" aria-label="種類を選ぶ" style="flex-wrap:wrap">${segs}</div>
   <input id="findq" type="search" placeholder="名前・会社で絞り込む" value="${esc(findsQ)}" style="margin:10px 0;width:100%;max-width:420px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)">
   <div id="findlist"></div>`;
   const draw=()=>{
     const q=findsQ.trim().toLowerCase();
-    const L=F.filter(r=>(findsKind==='all'||r.k===findsKind)&&(!q||(r.t+' '+r.x).toLowerCase().includes(q))).slice(0,400);
+    const L=F.filter(r=>(findsKind==='all'||(findsKind==='celeb'?isCel(r):r.k===findsKind))&&(!q||(r.t+' '+r.x).toLowerCase().includes(q))).slice(0,400);
     document.getElementById('findlist').innerHTML=L.length?`<ul style="list-style:none;margin:0;padding:0;display:grid;gap:8px">${L.map(r=>`<li style="border:1px solid var(--line);border-left:4px solid ${COL[r.k]||'var(--line)'};border-radius:8px;padding:8px 12px;background:var(--surface);min-width:0;overflow-wrap:anywhere">
       <div style="font-size:12px;color:var(--muted);font-family:var(--font-mono)">${esc(r.d)} · ${esc(KN[r.k]||r.k)}${r.b?' · 過去の分':''}${r.c?' · '+(CFJA[r.c]?cfBadge(CFJA[r.c]):esc(r.c)):''}</div>
       <div style="font-weight:700">${esc(r.t)}</div>${r.x?`<div style="font-size:13.5px">${esc(r.x)}</div>`:''}${r.q?`<div style="font-size:12.5px;color:var(--muted)">“${esc(r.q)}”</div>`:''}
