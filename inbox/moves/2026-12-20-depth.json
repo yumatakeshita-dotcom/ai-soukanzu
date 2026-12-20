@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-20",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Alexandre LeBrun",
+   "name_ja": "",
+   "from": "Nabla",
+   "to": "AMI Labs",
+   "role": "CEO(Nabla創業者・元CEO)",
+   "date": "2026-03-10",
+   "note": "HV Capitalのページに「Nablaを率いていたところ、LeCun氏に呼ばれてAMI LabsのCEOに」とある。Cathay Innovationの発表でCEOと明記。(深掘り・WebSearchで確認)",
+   "src": [
+    [
+     "Cathay Innovation(2026-03-10)",
+     "https://cathayinnovation.com/advanced-machine-intelligence-ami-is-enabling-the-next-ai-revolution-built-on-foundational-world-models"
+    ],
+    [
+     "HV Capital",
+     "https://hvcapital.com/portfolio/ami-labs"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "name_en": "Laurent Solly",
+   "name_ja": "",
+   "from": "Meta",
+   "to": "AMI Labs",
+   "role": "COO(元Meta欧州担当VP)",
+   "date": "2026-03-10",
+   "note": "Cathay Innovationの発表でCOOと明記。元Meta欧州VPの経歴はYaday Capitalの投稿による報道ベース。(深掘り・WebSearchで確認)",
+   "src": [
+    [
+     "Cathay Innovation(2026-03-10)",
+     "https://cathayinnovation.com/advanced-machine-intelligence-ami-is-enabling-the-next-ai-revolution-built-on-foundational-world-models"
+    ],
+    [
+     "Yaday Capital(2026-03-10)",
+     "https://yaday.vc/project/ami-labs"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  }
+ ],
+ "notes": "薄さ係の週次深掘り。対象: Skild AI・Midjourney・AMI Labs(MiniMaxは11/26に実施済みのため飛ばした)。Gemini枠は今日分を使い切っていたためWebSearchで調べた。"
+}
