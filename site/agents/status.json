@@ -1,17 +1,17 @@
 {
- "date": "2026-12-19",
- "at": "2026-12-19 10:31",
+ "date": "2026-12-20",
+ "at": "2026-12-20 10:32",
  "tz": "日本時間",
  "agents": {
   "daily": {
    "state": "ok",
    "label": "動いた",
-   "detail": "LAST_CHECK = 2026-12-19"
+   "detail": "LAST_CHECK = 2026-12-20"
   },
   "merge": {
    "state": "ok",
    "label": "動いた",
-   "detail": "BUILT = 2026-12-19"
+   "detail": "BUILT = 2026-12-20"
   },
   "gemini": {
    "state": "ok",
@@ -34,9 +34,9 @@
    "detail": "曜日の予定に入っていない"
   },
   "disclosure": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "決算資料・適時開示(IR)"
+   "state": "ng",
+   "label": "記録なし",
+   "detail": "決算資料・適時開示(IR)(inbox/ir/2026-12-20.json が無い)(動かなかったか、まだ push されていない)"
   },
   "media": {
    "state": "ok",
@@ -44,9 +44,9 @@
    "detail": "YouTube確認"
   },
   "world": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "薄いところ調査"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "deep": {
    "state": "off",
@@ -59,9 +59,9 @@
    "detail": "おもしろ情報"
   },
   "verify": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "確かめ直し(10:23の予定)"
   },
   "weekly": {
    "state": "off",
@@ -79,9 +79,9 @@
    "detail": "品質チェック(9:05の予定)"
   },
   "hiring": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ng",
+   "label": "記録なし",
+   "detail": "採用・求人(inbox/moves/2026-12-20-hiring.json が無い)(動かなかったか、まだ push されていない)"
   },
   "jp_alliance": {
    "state": "off",
@@ -99,14 +99,14 @@
    "detail": "曜日の予定に入っていない"
   },
   "datacenter": {
-   "state": "ok",
-   "label": "動いた",
-   "detail": "データセンター・電力"
+   "state": "ng",
+   "label": "記録なし",
+   "detail": "データセンター・電力(inbox/money/2026-12-20-dc.json が無い)(動かなかったか、まだ push されていない)"
   },
   "column": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "解説まとめ(20:00の予定)"
   },
   "x": {
    "state": "ok",
