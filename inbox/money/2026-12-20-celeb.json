@@ -1,0 +1,171 @@
+{
+ "date": "2026-12-20",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Ashton Kutcher(俳優。Sound Ventures共同創業者)・Guy Oseary(Sound Ventures)",
+   "to": "Anthropic",
+   "kind": "出資",
+   "amount": "2023年のシリーズCで3,500万ドル、その後も追加し合計約4.35億ドル(Bloomberg報道ベース)",
+   "date": "2023-05-09",
+   "region": "米国",
+   "note": "俳優のアシュトン・カッチャーが共同で率いたSound Venturesが、Anthropicに2023年から出資。カッチャーは2026年にSound Venturesを離れ新ファンドを立ち上げたと報じられた(TechCrunch)。2023年に立ち上げた2.4億ドルのAIファンドはOpenAI・Anthropic・Stability AIに入れたと本人側が説明。",
+   "src": [
+    [
+     "TechCrunch(2026-10-23)",
+     "https://techcrunch.com/2026/10/23/what-some-of-anthropics-backers-are-reportedly-worth-before-its-ipo/"
+    ],
+    [
+     "TechCrunch(2023-05-09、Sound Venturesの2.4億ドルAIファンド)",
+     "https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Ashton Kutcher(俳優。Sound Ventures共同創業者)・Guy Oseary(Sound Ventures)",
+   "to": "OpenAI",
+   "kind": "出資",
+   "amount": "金額は非公表",
+   "date": "2023-05-09",
+   "region": "米国",
+   "note": "Sound Venturesの2023年のAIファンドの最初の3社のひとつがOpenAI。カッチャーとサム・アルトマンは10年以上の知り合いと、同社のEffie Epsteinが語った。",
+   "src": [
+    [
+     "TechCrunch(2023-05-09)",
+     "https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Kevin Durant(NBA選手)・Rich Kleiman(Thirty Five Ventures)",
+   "to": "Hugging Face",
+   "kind": "出資",
+   "amount": "シリーズC 1億ドルの既存投資家として参加(個人の金額は報道ベースで約25万ドル)",
+   "date": "2022-05-09",
+   "region": "米国",
+   "note": "Hugging Face自身の発表に、Kevin DurantとThirty Five Venturesが既存投資家として名前が出る。2026年にNVIDIAが買収で合意と報じられ、デュラントの持ち分が約6,000万ドルになるとの報道あり(完了前・報道ベース)。",
+   "src": [
+    [
+     "Hugging Face公式ブログ(2022-05-09)",
+     "https://huggingface.co/blog/series-c"
+    ],
+    [
+     "The Next Web(2026-08-28、約25万ドル・約6,000万ドルは報道)",
+     "https://thenextweb.com/news/kevin-durant-hugging-face-250k-european-startup-employee-equity"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Saquon Barkley(NFL選手)",
+   "to": "Anthropic",
+   "kind": "出資",
+   "amount": "1件25万〜50万ドル規模が多いと報じられた(Anthropicへの金額は非公表)",
+   "date": "2025-09-03",
+   "region": "米国",
+   "note": "フィラデルフィア・イーグルスのランニングバック。The Profileが2025年9月に投資先を報じ、Sportico(2026-10-26)も同じ報道を引いてAnthropic出資者に挙げた。本人の公式発表ではない。",
+   "src": [
+    [
+     "The Profile(2025-09-03)",
+     "https://readtheprofile.com/p/saquon-barkley-investment-portfolio"
+    ],
+    [
+     "Sportico(2026-10-26)",
+     "https://www.sportico.com/business/tech/2026/anthropic-ipo-investors-profit-barkley-tepper-nfl-sports-1234956526/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Tristan Thompson(元NBA選手)",
+   "to": "Anthropic",
+   "kind": "出資",
+   "amount": "金額は非公表",
+   "date": "2026-05-01",
+   "region": "米国",
+   "note": "元NBA選手が2026年5月に、IPOの前にAnthropicへ投資したと自分で語ったとSportico(2026-10-26)が報道。Xの投稿そのものは未確認。月だけ分かるため日付は月初で記録。",
+   "src": [
+    [
+     "Sportico(2026-10-26)",
+     "https://www.sportico.com/business/tech/2026/anthropic-ipo-investors-profit-barkley-tepper-nfl-sports-1234956526/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Tom Brady(元NFL選手)",
+   "to": "Catena Labs",
+   "kind": "出資",
+   "amount": "シード1,800万ドル(a16z crypto主導)に個人投資家として参加",
+   "date": "2025-05-20",
+   "region": "米国",
+   "note": "AIで動く銀行を作るとするCatena Labsの発表に、エンジェル投資家としてトム・ブレイディの名前が出る。",
+   "src": [
+    [
+     "Catena Labs発表(Business Wire、2025-05-20)",
+     "https://www.businesswire.com/news/home/20250520361792/en"
+    ],
+    [
+     "Fortune(2025-05-20)",
+     "https://fortune.com/crypto/2025/05/20/sean-neville-catena-labs-18-million-a16z-breyer-circle-coinbase-tom-brady"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Shaquille O'Neal(元NBA選手)",
+   "to": "Edsoma",
+   "kind": "出資",
+   "amount": "シード250万ドルを主導(本人の金額は非公表)",
+   "date": "2023-09-19",
+   "region": "米国",
+   "note": "子ども向けのAI読み聞かせ・学習アプリ。TechCrunchによるとオニールが主導。",
+   "src": [
+    [
+     "TechCrunch(2023-09-19)",
+     "https://techcrunch.com/2023/09/19/why-shaquille-oneal-led-edtech-startup-edsomas-2-5m-seed-round/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Kevin Love(NBA選手)",
+   "to": "Aescape",
+   "kind": "出資",
+   "amount": "8,300万ドルの戦略ラウンド(Valor主導)に既存投資家として参加",
+   "date": "2025-03-04",
+   "region": "米国",
+   "note": "AIで施術するマッサージロボットの会社。会社の発表に、既存投資家としてNBAのケビン・ラブが名前入り。",
+   "src": [
+    [
+     "Aescape発表(Business Wire、2025-03-04)",
+     "https://www.businesswire.com/news/home/20250304931224/en/Aescape-Secures-83MM-in-Strategic-Funding-Announces-U.S.-Expansion-with-Equinox"
+    ],
+    [
+     "Bloomberg(2025-03-04)",
+     "https://www.bloomberg.com/news/articles/2025-03-04/ai-massage-startup-raises-83-million-brings-robots-to-equinox"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Mario Götze(サッカー元ドイツ代表。2014年W杯優勝)",
+   "to": "Zeit AI(ミュンヘン)",
+   "kind": "出資",
+   "amount": "シード500万ユーロにエンジェル投資家として参加",
+   "date": "2026-09-03",
+   "region": "欧州",
+   "note": "元パランティア社員が作るAIデータ分析の会社。エンジェルにクリスチャン・リントナー元独財務相とともに名前が出る。",
+   "src": [
+    [
+     "Tech Funding News(2026-09-03)",
+     "https://techfundingnews.com/zeit-ai-raises-5m-mario-gotze-christian-lindner-ex-palantir/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "俳優・スポーツ選手の個人投資家。Geminiは本日の上限に達していたため使わず、本文を開いた出典のみ。Replit(Jared Leto・Shaquille O'Neal)はCB Insightsのみで公式の一覧を確認できず入れない。Lady GagaはOuter Bioの共同創業者・取締役で投資家ではないため除外。"
+}
