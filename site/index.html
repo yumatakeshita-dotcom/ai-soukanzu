@@ -36262,8 +36262,10 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-20';
+const LAST_CHECK='2026-12-21';
 const UPDATES=[
+ {d:'2026-12-19',co:['openai','anthropic','gdm'],cf:'報道',t:'OpenAI・Anthropic・Googleで6月以降に約24人の安全担当幹部・研究者が退社とAxiosが集計(DeepMindのナンダ氏含む)',src:['Axios(2026-12-19)','https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain']},
+ {d:'2026-12-16',co:['skhynix'],cf:'報道',t:'SK hynixが宮城県でのメモリ後工程工場を検討し、TSMC並みの日本の補助を求めていると報道',src:['DIGITIMES(2026-12-16)','https://digitimes.com/news/a20261216VL218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html']},
  {d:'2026-12-17',co:['tsmc'],cf:'開示',t:'TSMCが米テキサス州ブラゾス郡の土地を1.815億ドルで取得。2nmの新工場(総投資226億ドル)の準備を開始',src:['Taipei Times(2026-12-18)','https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869651']},
  {d:'2026-12-18',co:['openai'],cf:'報道',t:'OpenAIが安全チームをマーク・チェン氏の下に戻し、Saachi Jain氏が直接報告と報道。7月の再編を元に戻す形',src:['Crypto Briefing(WSJ報道を引用)(2026-12-18)','https://cryptobriefing.com/openai-mark-chen-retakes-safety-oversight/']},
  {d:'2026-12-18',co:['gdm'],cf:'報道',t:'Google DeepMindの解釈可能性リードのニール・ナンダ氏が退社し、METRへ移ると報道',src:['AI daily jtxyh(2026-12-18)','https://www.jtxyh.com/en/daily/2026-12-18/']},
