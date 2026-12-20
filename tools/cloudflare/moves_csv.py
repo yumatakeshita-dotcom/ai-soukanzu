@@ -43,17 +43,28 @@ def main(inp, outdir):
     mx = sel(f"SELECT MAX(CAST(q AS INTEGER)) m FROM person WHERE CAST(q AS INTEGER) >= {BASE}")[0]['m'] or BASE
     nxt = int(mx) + 1
     P, R, F, S = [], [], [], []
+    # 2026-12-20 読み取り削減: 仮の番号の人の名前さがしを、人ごとに表を全件読む形から、全員分1回にまとめた
+    allnames = sorted({n for it in items if not str(it.get('q') or '').strip() for n in (it.get('en'), it.get('ja')) if n})
+    known = {}
+    for i in range(0, len(allnames), 40):
+        part = allnames[i:i + 40]
+        lst = ','.join(map(lit, part))
+        for r in sel("SELECT q,en,ja FROM person WHERE CAST(q AS INTEGER) >= %d AND (en IN (%s) OR ja IN (%s))" % (BASE, lst, lst)):
+            for k in (r.get('en'), r.get('ja')):
+                if k:
+                    known.setdefault(k, r['q'])
     for it in items:
         q = str(it.get('q') or '').strip().lstrip('Q')
         prov = not q
         if prov:
             names = [n for n in (it.get('en'), it.get('ja')) if n]
-            hit = sel("SELECT q FROM person WHERE CAST(q AS INTEGER) >= %d AND (en IN (%s) OR ja IN (%s))"
-                      % (BASE, ','.join(map(lit, names)), ','.join(map(lit, names))))
+            hit = [known[n] for n in names if n in known]
             if hit:
-                q = hit[0]['q']
+                q = hit[0]
             else:
                 q = str(nxt); nxt += 1
+                for n in names:
+                    known[n] = q
         it['q'] = q
         P.append(dict(q=q, en=it.get('en', ''), ja=it.get('ja', ''), d=it.get('d', ''),
                       intro='' if prov else it.get('intro', ''), w='' if prov else it.get('w', ''),
