@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-20",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Giannis Antetokounmpo(NBA選手。BYL Ventures)・Alex Morgan(サッカー選手。Trybe Ventures)・Nico Rosberg(元F1王者)・Pat Cummins(クリケット選手)・Edouard Mendy・Aïssa Mandi(サッカー選手)・Ciryl Gane(UFC。LORi6 Ventures経由)",
+   "to": "ScorePlay",
+   "kind": "出資",
+   "amount": "シリーズA 1,300万ドル(20VC主導)に参加",
+   "date": "2025-02-11",
+   "region": "米国",
+   "note": "スポーツ団体向けにAIで映像・写真を整理・配信するScorePlayの会社発表に、選手個人や選手のファンドの名前が並ぶ。",
+   "src": [
+    [
+     "ScorePlay発表(2025-02-11)",
+     "https://www.scoreplay.io/blog/scoreplay-raises-13-million-series-a-funding"
+    ],
+    [
+     "CNBC(2025-02-11)",
+     "https://www.cnbc.com/2025/02/11/ai-scoreplay-funding-rounding.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "本田圭佑(サッカー選手。KSK Angel Fund)",
+   "to": "Jizai(東京)",
+   "kind": "出資",
+   "amount": "創業ラウンドに個人投資家として参加(金額非公表)",
+   "date": "2025-12-08",
+   "region": "日本",
+   "note": "生成AI・AIロボットを社会に広げる会社。Jizai自身の発表に、福島良典氏・松尾豊氏らとともに名前が出る。",
+   "src": [
+    [
+     "Jizai発表(2025-12-08)",
+     "https://jizai.ai/news/i9Lxlk59"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Kevin Durant(NBA選手)・Rich Kleiman(35V)",
+   "to": "Arcee AI",
+   "kind": "出資",
+   "amount": "シード550万ドルに参加(35Vの金額は非公表)",
+   "date": "2024-01-24",
+   "region": "米国",
+   "note": "企業向けの小さな言語モデルを作るArcee AIのシード。TechCrunchの投資家一覧に35Vが入る。Hugging FaceのCEOも出資。",
+   "src": [
+    [
+     "TechCrunch(2024-01-24)",
+     "https://techcrunch.com/2024/01/24/arcee-is-a-secure-enterprise-focused-platform-for-building-genai/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "第2弾。選手ファンド経由と日本。Serena VenturesのAI投資は集計サイトのみで公式未確認のため見送り。X&KSK(153億円ファンド)は会社への出資ではないので入れない。"
+}
