@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-14",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Nvidia",
+   "to": "Hugging Face",
+   "kind": "買収(合意)",
+   "amount": "約129億ドル(株主への支払い約119億ドル+従業員の引き留め株式最大約10億ドル)",
+   "date": "2026-09-02",
+   "note": "SECの臨時報告書(8-K)を開いて確認。完了は2027年前半の見込みで、規制当局の承認などが条件。未完了。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "NVIDIA 8-K (2026-09-02)",
+     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000078/nvda-20260902.htm"
+    ],
+    [
+     "CNBC(2026-09-03)",
+     "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html"
+    ]
+   ],
+   "confidence": "開示",
+   "via": "depth"
+  },
+  {
+   "from": "Georgian(主導)・G Squared・Prysm Capital ほか",
+   "to": "Replit",
+   "kind": "出資(Series D)",
+   "amount": "4億ドル(評価額90億ドル)",
+   "date": "2026-03-11",
+   "note": "報道ベース。a16z・Coatue・Craft Ventures・YCなども参加と報じられた。公式発表は未確認。直前のSeries C(2025/9、2.5億ドル、評価額30億ドル)の約3倍。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Finsmes",
+     "https://www.finsmes.com/2026/03/replit-raises-400m-in-series-d-funding-at-9-billion-valuation.html"
+    ],
+    [
+     "Built In SF",
+     "https://www.builtinsf.com/articles/replit-rasies-400m-series-d-9b-valuation-20260313"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Boyu Capital・IDG Capital(主導)",
+   "to": "Manus AI(運営会社Butterfly Effect)",
+   "kind": "出資",
+   "amount": "5億ドル超(評価額は非公表)",
+   "date": "2026-10-08",
+   "note": "報道ベース(TechCrunchの見出しと検索結果で確認、本文はクラウドから開けず)。Metaの買収(2025/12合意、約20億ドル)は中国当局に2026/4/27に止められ、Metaは手を引いたと報じられた。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026-10-08)",
+     "https://techcrunch.com/2026/10/08/chinas-manus-raises-over-500m-in-first-funding-round-since-split-with-meta/"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/technology/ai/articles/manus-raises-500m-china-blocked-124425944.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Smirks and Pangs Acquisition LLC(プラットフォーム)・Disney(ライセンス等)",
+   "to": "Character.AI",
+   "kind": "売却(破産手続きの競売結果)",
+   "amount": "プラットフォーム側は3200万ドル超の現金等と会社が発表(別の報道は2470万ドル)、Disneyのライセンスは2000万ドル",
+   "date": "2026-12-02",
+   "note": "会社の発表(Business Wireの転載)と報道で確認。裁判所の承認は12/14〜15の審理予定で、承認と完了は未確認。金額は報道で食い違う。18歳未満のアカウントとデータは移さないとされた。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Business Wire(2026-12-02)",
+     "https://www.businesswire.com/news/home/20261202035012/en/Character.ai-Announces-Successful-Completion-of-Section-363-Sales-Auction"
+    ],
+    [
+     "Engadget",
+     "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Cathay Innovation・Greycroft・Hiro Capital・HV Capital・Bezos Expeditions(共同主導)ほか",
+   "to": "AMI Labs",
+   "kind": "出資(シード)",
+   "amount": "10.3億ドル(約8.9億ユーロ)",
+   "date": "2026-03-10",
+   "note": "ヤン・ルカン本人のXの投稿(2026/3/10)を開いて確認。金額は本人の投稿、出資者は報道。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "ヤン・ルカン本人のX(2026-03-10)",
+     "https://x.com/ylecun/status/2031268686984527936"
+    ]
+   ],
+   "confidence": "本人の発言",
+   "via": "depth"
+  }
+ ]
+}
