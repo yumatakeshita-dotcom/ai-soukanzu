@@ -59,7 +59,10 @@
 
 - 2026-12-03: Brookfield Asset Managementの図(us_BAM)に提携先7社(Nvidia・KIA・Bloom・NAVER・Qai・Figure AI・Google)とラシッド氏を、公式発表の出典つきで追加(site/index.html。DSキー bk_*)。KIAの公式発表は未発見(Brookfield側の記述と注記)。npm run check OK
 
+- 2026-12-04: 取締役の兼任線の表示チェック。線を専用の見た目(破線)にして凡例を追加、クリック時に出典を表示(site/index.html)。MicrosoftとStripeの線はコリソン氏がまだ候補(12/8就任予定)だったので記述を直した(scripts/board_links.js)。
 - 2026-12-07: 足りないもの洗い出しの1〜7番を、小さなPRに分けて実装(すべて新しい data/ux_*.js などを足すだけ。index.html は script 1行ずつ)。#173 画面ごとのURL・リンクのコピー・検索改善(ux_url.js, ux_search.js)、#174 見張り表示の更新(watchstatus.js。毎朝の見張りの作業が watchstatus.js を add していないのが原因)、#175 ホームの使い方ガイドとお気に入り(ux_home.js。#173 の上に積んである)、#176 2社の比較(compare.js)、表・一覧のCSV保存と印刷(export.js)。共有リンクのアーティファクトに出すときは data/ux_url.js ux_search.js ux_home.js compare.js export.js も files に足す。8番(データの穴)は別スレッド。未マージ
+
+- 2026-12-09: 兼任線に出し入れのチェック(site/index.html)と、確かめ直しの道具 scripts/board_recheck.py を追加(CLAUDE.md に説明)。コリソン氏は12/8総会の結果の8-K(項目5.07)がまだ出ておらず、「候補」はそのまま。出たら scripts/board_links.js の MANUAL の役職と label を直して `node scripts/board_links.js --apply`。サントリーBF・神田秀樹氏は2027年3月の総会で退任予定(今は取締役)。
 
 ## 最終更新
 - 日時：2026-11-26
