@@ -2,36 +2,36 @@
  {
   "key": "openai",
   "name": "OpenAI",
-  "nodes": 95,
-  "edges": 118,
-  "people": 50,
-  "exec": 50,
+  "nodes": 102,
+  "edges": 130,
+  "people": 55,
+  "exec": 55,
   "kinds": {
-   "member": 50,
+   "member": 55,
    "invest": 14,
-   "moved": 13,
+   "moved": 14,
    "conflict": 2,
    "invest2": 1,
-   "from": 16,
+   "from": 21,
    "link": 4,
    "deal": 12,
    "uses": 4,
-   "owns": 1,
+   "owns": 2,
    "fun": 1
   }
  },
  {
   "key": "anthropic",
   "name": "Anthropic",
-  "nodes": 71,
-  "edges": 91,
-  "people": 28,
-  "exec": 28,
+  "nodes": 75,
+  "edges": 97,
+  "people": 31,
+  "exec": 31,
   "kinds": {
-   "member": 28,
+   "member": 31,
    "invest": 27,
-   "from": 13,
-   "moved": 2,
+   "from": 15,
+   "moved": 3,
    "govern": 2,
    "invest2": 3,
    "link": 2,
@@ -42,18 +42,18 @@
  {
   "key": "xai",
   "name": "xAI",
-  "nodes": 54,
-  "edges": 67,
-  "people": 22,
-  "exec": 22,
+  "nodes": 56,
+  "edges": 74,
+  "people": 23,
+  "exec": 23,
   "kinds": {
-   "member": 22,
+   "member": 23,
    "invest": 13,
    "owns": 4,
    "link": 6,
    "conflict": 3,
-   "moved": 3,
-   "from": 4,
+   "moved": 8,
+   "from": 5,
    "deal": 5,
    "uses": 3,
    "fun": 4
@@ -62,18 +62,18 @@
  {
   "key": "meta",
   "name": "Meta",
-  "nodes": 68,
-  "edges": 96,
-  "people": 36,
-  "exec": 36,
+  "nodes": 85,
+  "edges": 116,
+  "people": 52,
+  "exec": 52,
   "kinds": {
-   "member": 36,
+   "member": 52,
    "invest": 3,
    "owns": 5,
-   "from": 19,
+   "from": 20,
    "link": 5,
    "conflict": 6,
-   "moved": 10,
+   "moved": 13,
    "invest2": 1,
    "deal": 10,
    "fun": 1
@@ -111,35 +111,35 @@
  {
   "key": "gdm",
   "name": "Google DeepMind",
-  "nodes": 35,
-  "edges": 40,
-  "people": 16,
-  "exec": 16,
+  "nodes": 36,
+  "edges": 43,
+  "people": 17,
+  "exec": 17,
   "kinds": {
-   "member": 16,
+   "member": 17,
    "invest": 3,
    "owns": 1,
    "link": 3,
-   "moved": 8,
+   "moved": 9,
    "deal": 4,
    "uses": 2,
-   "from": 3
+   "from": 4
   }
  },
  {
   "key": "msft",
   "name": "Microsoft",
-  "nodes": 37,
-  "edges": 42,
-  "people": 25,
-  "exec": 25,
+  "nodes": 40,
+  "edges": 45,
+  "people": 26,
+  "exec": 26,
   "kinds": {
-   "member": 25,
+   "member": 26,
    "invest2": 4,
    "from": 5,
    "deal": 6,
    "invest": 1,
-   "link": 1
+   "link": 3
   }
  },
  {
@@ -192,17 +192,18 @@
  {
   "key": "nvidia",
   "name": "Nvidia",
-  "nodes": 45,
-  "edges": 52,
-  "people": 13,
-  "exec": 13,
+  "nodes": 55,
+  "edges": 63,
+  "people": 19,
+  "exec": 19,
   "kinds": {
-   "member": 13,
+   "member": 19,
    "invest2": 7,
    "link": 2,
    "deal": 13,
    "from": 1,
-   "invest": 13,
+   "moved": 1,
+   "invest": 17,
    "owns": 1,
    "conflict": 2
   }
@@ -390,31 +391,31 @@
  {
   "key": "figma",
   "name": "Figma",
-  "nodes": 25,
-  "edges": 26,
+  "nodes": 26,
+  "edges": 27,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
    "invest": 4,
    "conflict": 1,
-   "link": 4,
+   "link": 5,
    "from": 3
   }
  },
  {
   "key": "stripe",
   "name": "Stripe",
-  "nodes": 25,
-  "edges": 28,
+  "nodes": 27,
+  "edges": 30,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
    "invest": 8,
    "moved": 4,
-   "link": 3,
-   "owns": 1
+   "link": 4,
+   "owns": 2
   }
  },
  {
@@ -435,17 +436,17 @@
  {
   "key": "cursor",
   "name": "Cursor (Anysphere)",
-  "nodes": 23,
-  "edges": 29,
-  "people": 9,
-  "exec": 9,
+  "nodes": 25,
+  "edges": 31,
+  "people": 10,
+  "exec": 10,
   "kinds": {
-   "member": 9,
+   "member": 10,
    "invest": 7,
    "from": 5,
    "moved": 5,
    "invest2": 2,
-   "owns": 1
+   "owns": 2
   }
  },
  {
@@ -1407,13 +1408,13 @@
  {
   "key": "st_vanta",
   "name": "Vanta",
-  "nodes": 9,
-  "edges": 9,
+  "nodes": 15,
+  "edges": 15,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
-   "invest": 4,
+   "invest": 10,
    "link": 1,
    "owns": 2
   }
@@ -1897,16 +1898,16 @@
  {
   "key": "us_AAPL",
   "name": "Apple",
-  "nodes": 68,
-  "edges": 81,
-  "people": 44,
-  "exec": 44,
+  "nodes": 75,
+  "edges": 89,
+  "people": 48,
+  "exec": 48,
   "kinds": {
-   "member": 44,
+   "member": 48,
    "invest": 6,
    "link": 13,
    "conflict": 1,
-   "moved": 1,
+   "moved": 5,
    "owns": 13,
    "deal": 3
   }
@@ -1914,47 +1915,47 @@
  {
   "key": "us_AMZN",
   "name": "Amazon",
-  "nodes": 40,
-  "edges": 42,
+  "nodes": 42,
+  "edges": 45,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
    "invest": 3,
-   "link": 3,
-   "owns": 11,
+   "link": 4,
+   "owns": 12,
    "invest2": 1,
    "conflict": 1,
-   "deal": 1
+   "deal": 2
   }
  },
  {
   "key": "us_GOOGL",
   "name": "Alphabet",
-  "nodes": 48,
-  "edges": 54,
-  "people": 21,
-  "exec": 21,
+  "nodes": 54,
+  "edges": 64,
+  "people": 25,
+  "exec": 25,
   "kinds": {
-   "member": 21,
-   "invest": 9,
+   "member": 25,
+   "invest": 10,
    "link": 4,
    "owns": 13,
    "invest2": 1,
-   "from": 1,
-   "moved": 2,
+   "from": 2,
+   "moved": 6,
    "deal": 3
   }
  },
  {
   "key": "us_TSLA",
   "name": "Tesla",
-  "nodes": 18,
-  "edges": 23,
-  "people": 11,
-  "exec": 11,
+  "nodes": 22,
+  "edges": 27,
+  "people": 15,
+  "exec": 15,
   "kinds": {
-   "member": 11,
+   "member": 15,
    "invest": 3,
    "link": 6,
    "conflict": 1,
@@ -1964,12 +1965,12 @@
  {
   "key": "us_AVGO",
   "name": "Broadcom",
-  "nodes": 19,
-  "edges": 20,
-  "people": 5,
-  "exec": 5,
+  "nodes": 25,
+  "edges": 26,
+  "people": 11,
+  "exec": 11,
   "kinds": {
-   "member": 5,
+   "member": 11,
    "invest": 6,
    "link": 3,
    "owns": 6
@@ -1978,28 +1979,28 @@
  {
   "key": "us_LLY",
   "name": "Eli Lilly",
-  "nodes": 16,
-  "edges": 19,
-  "people": 7,
-  "exec": 7,
+  "nodes": 39,
+  "edges": 50,
+  "people": 29,
+  "exec": 29,
   "kinds": {
-   "member": 7,
+   "member": 29,
    "invest": 4,
-   "link": 4,
-   "owns": 4
+   "link": 12,
+   "owns": 5
   }
  },
  {
   "key": "us_SPCX",
   "name": "SpaceX",
-  "nodes": 17,
-  "edges": 19,
-  "people": 6,
-  "exec": 6,
+  "nodes": 27,
+  "edges": 45,
+  "people": 13,
+  "exec": 13,
   "kinds": {
-   "member": 6,
+   "member": 13,
    "invest": 6,
-   "link": 2,
+   "link": 21,
    "owns": 3,
    "moved": 2
   }
@@ -2007,14 +2008,14 @@
  {
   "key": "us_WMT",
   "name": "Walmart",
-  "nodes": 19,
-  "edges": 24,
-  "people": 9,
-  "exec": 9,
+  "nodes": 28,
+  "edges": 35,
+  "people": 18,
+  "exec": 18,
   "kinds": {
-   "member": 9,
+   "member": 18,
    "invest": 4,
-   "link": 6,
+   "link": 8,
    "owns": 4,
    "moved": 1
   }
@@ -2022,12 +2023,12 @@
  {
   "key": "us_JPM",
   "name": "JPMorgan Chase",
-  "nodes": 17,
-  "edges": 19,
-  "people": 9,
-  "exec": 9,
+  "nodes": 28,
+  "edges": 30,
+  "people": 20,
+  "exec": 20,
   "kinds": {
-   "member": 9,
+   "member": 20,
    "invest": 3,
    "link": 2,
    "moved": 1,
@@ -2037,12 +2038,12 @@
  {
   "key": "us_BRK",
   "name": "Berkshire Hathaway",
-  "nodes": 28,
-  "edges": 34,
-  "people": 7,
-  "exec": 7,
+  "nodes": 37,
+  "edges": 43,
+  "people": 16,
+  "exec": 16,
   "kinds": {
-   "member": 7,
+   "member": 16,
    "invest": 8,
    "link": 7,
    "owns": 5,
@@ -2052,12 +2053,12 @@
  {
   "key": "us_MU",
   "name": "Micron Technology",
-  "nodes": 18,
-  "edges": 21,
-  "people": 8,
-  "exec": 8,
+  "nodes": 26,
+  "edges": 29,
+  "people": 16,
+  "exec": 16,
   "kinds": {
-   "member": 8,
+   "member": 16,
    "invest": 4,
    "link": 4,
    "owns": 4,
@@ -2067,15 +2068,16 @@
  {
   "key": "us_AMD",
   "name": "AMD",
-  "nodes": 22,
-  "edges": 27,
-  "people": 9,
-  "exec": 9,
+  "nodes": 31,
+  "edges": 36,
+  "people": 17,
+  "exec": 17,
   "kinds": {
-   "member": 9,
+   "member": 17,
    "invest": 4,
    "link": 5,
    "owns": 6,
+   "from": 1,
    "moved": 1,
    "deal": 2
   }
@@ -2083,12 +2085,12 @@
  {
   "key": "us_V",
   "name": "Visa",
-  "nodes": 17,
-  "edges": 19,
-  "people": 8,
-  "exec": 8,
+  "nodes": 26,
+  "edges": 28,
+  "people": 17,
+  "exec": 17,
   "kinds": {
-   "member": 8,
+   "member": 17,
    "invest": 3,
    "moved": 1,
    "link": 4,
@@ -2098,39 +2100,39 @@
  {
   "key": "us_XOM",
   "name": "ExxonMobil",
-  "nodes": 10,
-  "edges": 11,
-  "people": 5,
-  "exec": 5,
+  "nodes": 21,
+  "edges": 23,
+  "people": 16,
+  "exec": 16,
   "kinds": {
-   "member": 5,
-   "link": 2,
+   "member": 16,
+   "link": 3,
    "owns": 4
   }
  },
  {
   "key": "us_JNJ",
   "name": "Johnson & Johnson",
-  "nodes": 17,
-  "edges": 21,
-  "people": 8,
-  "exec": 8,
+  "nodes": 28,
+  "edges": 33,
+  "people": 19,
+  "exec": 19,
   "kinds": {
-   "member": 8,
+   "member": 19,
    "invest": 3,
-   "link": 5,
+   "link": 6,
    "owns": 5
   }
  },
  {
   "key": "us_MA",
   "name": "Mastercard",
-  "nodes": 15,
-  "edges": 17,
-  "people": 5,
-  "exec": 5,
+  "nodes": 24,
+  "edges": 26,
+  "people": 14,
+  "exec": 14,
   "kinds": {
-   "member": 5,
+   "member": 14,
    "invest": 4,
    "link": 3,
    "owns": 5
@@ -2368,13 +2370,13 @@
  {
   "key": "us_MS",
   "name": "Morgan Stanley",
-  "nodes": 19,
-  "edges": 22,
+  "nodes": 20,
+  "edges": 23,
   "people": 9,
   "exec": 9,
   "kinds": {
    "member": 9,
-   "invest": 5,
+   "invest": 6,
    "link": 4,
    "owns": 4
   }
@@ -2495,14 +2497,14 @@
  {
   "key": "us_WFC",
   "name": "Wells Fargo",
-  "nodes": 16,
-  "edges": 19,
+  "nodes": 17,
+  "edges": 20,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
    "invest": 3,
-   "link": 4,
+   "link": 5,
    "owns": 3,
    "moved": 1
   }
@@ -2524,13 +2526,13 @@
  {
   "key": "us_GS",
   "name": "Goldman Sachs",
-  "nodes": 15,
-  "edges": 18,
+  "nodes": 16,
+  "edges": 19,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
-   "invest": 4,
+   "invest": 5,
    "link": 4,
    "owns": 2
   }
@@ -2581,13 +2583,13 @@
  {
   "key": "us_CRWD",
   "name": "CrowdStrike",
-  "nodes": 14,
-  "edges": 15,
+  "nodes": 15,
+  "edges": 16,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
-   "invest": 6,
+   "invest": 7,
    "link": 2,
    "owns": 2
   }
@@ -2780,13 +2782,13 @@
  {
   "key": "us_BLK",
   "name": "BlackRock",
-  "nodes": 22,
-  "edges": 26,
+  "nodes": 23,
+  "edges": 27,
   "people": 10,
   "exec": 10,
   "kinds": {
    "member": 10,
-   "invest": 7,
+   "invest": 8,
    "link": 4,
    "moved": 1,
    "owns": 4
@@ -2837,15 +2839,16 @@
  {
   "key": "us_SHOP",
   "name": "Shopify",
-  "nodes": 14,
-  "edges": 16,
-  "people": 5,
-  "exec": 5,
+  "nodes": 16,
+  "edges": 18,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "member": 5,
+   "member": 6,
    "invest": 5,
    "link": 3,
-   "owns": 3
+   "owns": 3,
+   "moved": 1
   }
  },
  {
@@ -3509,14 +3512,14 @@
  {
   "key": "us_NOW",
   "name": "ServiceNow",
-  "nodes": 13,
-  "edges": 15,
+  "nodes": 14,
+  "edges": 16,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 3,
+   "link": 4,
    "moved": 1,
    "owns": 3
   }
@@ -3879,14 +3882,14 @@
  {
   "key": "us_GLW",
   "name": "Corning",
-  "nodes": 12,
-  "edges": 14,
+  "nodes": 13,
+  "edges": 15,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 4,
-   "link": 4,
+   "link": 5,
    "invest2": 1
   }
  },
@@ -3907,13 +3910,13 @@
  {
   "key": "us_BX",
   "name": "Blackstone",
-  "nodes": 12,
-  "edges": 13,
+  "nodes": 13,
+  "edges": 14,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
-   "invest": 4,
+   "invest": 5,
    "link": 2,
    "moved": 1,
    "owns": 2
@@ -4179,15 +4182,16 @@
  {
   "key": "us_BAM",
   "name": "Brookfield Asset Management",
-  "nodes": 8,
-  "edges": 9,
-  "people": 2,
-  "exec": 2,
+  "nodes": 16,
+  "edges": 18,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 2,
-   "invest": 4,
-   "link": 2,
-   "owns": 1
+   "member": 3,
+   "invest": 6,
+   "link": 5,
+   "owns": 1,
+   "deal": 3
   }
  },
  {
@@ -4642,13 +4646,13 @@
  {
   "key": "st_cognition",
   "name": "Cognition",
-  "nodes": 8,
-  "edges": 9,
+  "nodes": 15,
+  "edges": 16,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 2,
+   "invest": 9,
    "link": 2,
    "owns": 2
   }
@@ -4656,26 +4660,26 @@
  {
   "key": "st_lovable",
   "name": "Lovable",
-  "nodes": 9,
-  "edges": 9,
+  "nodes": 14,
+  "edges": 14,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
-   "invest": 5,
+   "invest": 10,
    "link": 2
   }
  },
  {
   "key": "st_harvey",
   "name": "Harvey",
-  "nodes": 17,
-  "edges": 17,
+  "nodes": 20,
+  "edges": 20,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 11,
+   "invest": 14,
    "link": 3
   }
  },
@@ -4724,13 +4728,13 @@
  {
   "key": "st_cerebras",
   "name": "Cerebras",
-  "nodes": 14,
-  "edges": 17,
+  "nodes": 21,
+  "edges": 24,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
-   "invest": 3,
+   "invest": 10,
    "link": 6,
    "owns": 1
   }
@@ -4752,14 +4756,15 @@
  {
   "key": "st_replit",
   "name": "Replit",
-  "nodes": 7,
-  "edges": 8,
-  "people": 3,
-  "exec": 3,
+  "nodes": 9,
+  "edges": 10,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 3,
+   "member": 4,
    "link": 4,
-   "owns": 1
+   "owns": 1,
+   "moved": 1
   }
  },
  {
@@ -4779,13 +4784,14 @@
  {
   "key": "st_midjourney",
   "name": "Midjourney",
-  "nodes": 5,
-  "edges": 3,
+  "nodes": 6,
+  "edges": 4,
   "people": 1,
   "exec": 1,
   "kinds": {
    "member": 1,
-   "link": 2
+   "link": 2,
+   "owns": 1
   }
  },
  {
@@ -5086,14 +5092,15 @@
   "key": "st_worldlabs",
   "name": "World Labs",
   "nodes": 11,
-  "edges": 13,
+  "edges": 14,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 4,
    "link": 3,
-   "owns": 2
+   "owns": 2,
+   "moved": 1
   }
  },
  {
@@ -5237,13 +5244,13 @@
  {
   "key": "st_kalshi",
   "name": "Kalshi",
-  "nodes": 19,
-  "edges": 20,
+  "nodes": 22,
+  "edges": 23,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 10,
+   "invest": 13,
    "link": 5,
    "conflict": 2
   }
@@ -5365,27 +5372,28 @@
  {
   "key": "jp_7203",
   "name": "トヨタ自動車",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 25,
+  "edges": 25,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
    "invest": 10,
-   "link": 1,
+   "link": 3,
    "deal": 1
   }
  },
  {
   "key": "jp_8306",
   "name": "三菱ＵＦＪフィナンシャル・グループ",
-  "nodes": 36,
-  "edges": 35,
+  "nodes": 37,
+  "edges": 36,
   "people": 24,
   "exec": 24,
   "kinds": {
    "member": 24,
-   "invest": 11
+   "invest": 11,
+   "link": 1
   }
  },
  {
@@ -5403,26 +5411,27 @@
  {
   "key": "jp_9983",
   "name": "ファーストリテイリング",
-  "nodes": 27,
-  "edges": 26,
+  "nodes": 28,
+  "edges": 27,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_6758",
   "name": "ソニーグループ",
-  "nodes": 32,
-  "edges": 31,
+  "nodes": 35,
+  "edges": 34,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
    "invest": 12,
-   "link": 2
+   "link": 5
   }
  },
  {
@@ -5464,13 +5473,14 @@
  {
   "key": "jp_8035",
   "name": "東京エレクトロン",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 25,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -5488,13 +5498,14 @@
  {
   "key": "jp_8001",
   "name": "伊藤忠商事",
-  "nodes": 27,
-  "edges": 26,
+  "nodes": 28,
+  "edges": 27,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 12
+   "invest": 12,
+   "link": 1
   }
  },
  {
@@ -5524,13 +5535,14 @@
  {
   "key": "jp_8766",
   "name": "東京海上ホールディングス",
-  "nodes": 31,
-  "edges": 30,
+  "nodes": 36,
+  "edges": 35,
   "people": 20,
   "exec": 20,
   "kinds": {
    "member": 20,
-   "invest": 10
+   "invest": 10,
+   "link": 5
   }
  },
  {
@@ -5549,25 +5561,27 @@
  {
   "key": "jp_2914",
   "name": "日本たばこ産業",
-  "nodes": 27,
-  "edges": 26,
-  "people": 16,
-  "exec": 16,
+  "nodes": 29,
+  "edges": 28,
+  "people": 17,
+  "exec": 17,
   "kinds": {
-   "member": 16,
-   "invest": 10
+   "member": 17,
+   "invest": 10,
+   "from": 1
   }
  },
  {
   "key": "jp_9432",
   "name": "ＮＴＴ",
-  "nodes": 30,
-  "edges": 29,
+  "nodes": 31,
+  "edges": 30,
   "people": 18,
   "exec": 18,
   "kinds": {
    "member": 18,
-   "invest": 11
+   "invest": 11,
+   "link": 1
   }
  },
  {
@@ -5598,12 +5612,13 @@
   "key": "jp_9433",
   "name": "ＫＤＤＩ",
   "nodes": 28,
-  "edges": 27,
+  "edges": 28,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -5633,25 +5648,27 @@
  {
   "key": "jp_7182",
   "name": "ゆうちょ銀行",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 26,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_4502",
   "name": "武田薬品工業",
-  "nodes": 20,
-  "edges": 19,
+  "nodes": 21,
+  "edges": 20,
   "people": 9,
   "exec": 9,
   "kinds": {
    "member": 9,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -5669,13 +5686,14 @@
  {
   "key": "jp_6981",
   "name": "村田製作所",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 26,
+  "edges": 25,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -5693,14 +5711,14 @@
  {
   "key": "jp_7267",
   "name": "本田技研工業",
-  "nodes": 37,
-  "edges": 36,
+  "nodes": 38,
+  "edges": 37,
   "people": 25,
   "exec": 25,
   "kinds": {
    "member": 25,
    "invest": 10,
-   "link": 1
+   "link": 2
   }
  },
  {
@@ -5730,13 +5748,14 @@
  {
   "key": "jp_8725",
   "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
-  "nodes": 23,
-  "edges": 22,
+  "nodes": 24,
+  "edges": 23,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -5754,37 +5773,40 @@
  {
   "key": "jp_6178",
   "name": "日本郵政",
-  "nodes": 34,
-  "edges": 33,
+  "nodes": 38,
+  "edges": 37,
   "people": 23,
   "exec": 23,
   "kinds": {
    "member": 23,
-   "invest": 10
+   "invest": 10,
+   "link": 4
   }
  },
  {
   "key": "jp_4578",
   "name": "大塚ホールディングス",
-  "nodes": 28,
-  "edges": 27,
+  "nodes": 29,
+  "edges": 28,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_8591",
   "name": "オリックス",
-  "nodes": 34,
-  "edges": 33,
+  "nodes": 37,
+  "edges": 36,
   "people": 23,
   "exec": 23,
   "kinds": {
    "member": 23,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -5802,37 +5824,40 @@
  {
   "key": "jp_6701",
   "name": "日本電気",
-  "nodes": 15,
-  "edges": 14,
-  "people": 3,
-  "exec": 3,
+  "nodes": 17,
+  "edges": 16,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 3,
-   "invest": 11
+   "member": 4,
+   "invest": 11,
+   "moved": 1
   }
  },
  {
   "key": "jp_7751",
   "name": "キヤノン",
-  "nodes": 34,
-  "edges": 33,
+  "nodes": 36,
+  "edges": 35,
   "people": 23,
   "exec": 23,
   "kinds": {
    "member": 23,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_8015",
   "name": "豊田通商",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 30,
+  "edges": 29,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 5
   }
  },
  {
@@ -5862,37 +5887,40 @@
  {
   "key": "jp_5803",
   "name": "フジクラ",
-  "nodes": 21,
-  "edges": 20,
+  "nodes": 22,
+  "edges": 21,
   "people": 10,
   "exec": 10,
   "kinds": {
    "member": 10,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_6301",
   "name": "小松製作所",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 30,
+  "edges": 29,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 4
   }
  },
  {
   "key": "jp_4568",
   "name": "第一三共",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 25,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -5910,13 +5938,14 @@
  {
   "key": "jp_6902",
   "name": "デンソー",
-  "nodes": 23,
-  "edges": 22,
+  "nodes": 25,
+  "edges": 25,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -5934,13 +5963,14 @@
  {
   "key": "jp_8308",
   "name": "りそなホールディングス",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 36,
+  "edges": 35,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -5958,37 +5988,40 @@
  {
   "key": "jp_8604",
   "name": "野村ホールディングス",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 28,
+  "edges": 27,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
   "key": "jp_2802",
   "name": "味の素",
-  "nodes": 34,
-  "edges": 33,
+  "nodes": 36,
+  "edges": 35,
   "people": 23,
   "exec": 23,
   "kinds": {
    "member": 23,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_8309",
   "name": "三井住友トラストグループ",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 34,
+  "edges": 33,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6030,13 +6063,14 @@
  {
   "key": "jp_9020",
   "name": "東日本旅客鉄道",
-  "nodes": 29,
-  "edges": 28,
+  "nodes": 33,
+  "edges": 32,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 11
+   "invest": 11,
+   "link": 4
   }
  },
  {
@@ -6054,49 +6088,53 @@
  {
   "key": "jp_7832",
   "name": "バンダイナムコホールディングス",
-  "nodes": 27,
-  "edges": 26,
+  "nodes": 29,
+  "edges": 28,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_9022",
   "name": "東海旅客鉄道",
-  "nodes": 28,
-  "edges": 27,
+  "nodes": 32,
+  "edges": 31,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
-   "invest": 11
+   "invest": 11,
+   "link": 4
   }
  },
  {
   "key": "jp_4901",
   "name": "富士フイルムホールディングス",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 29,
+  "edges": 28,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
   "key": "jp_6971",
   "name": "京セラ",
-  "nodes": 27,
-  "edges": 26,
+  "nodes": 29,
+  "edges": 28,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6114,13 +6152,14 @@
  {
   "key": "jp_4062",
   "name": "イビデン",
-  "nodes": 23,
-  "edges": 22,
+  "nodes": 24,
+  "edges": 23,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6138,49 +6177,53 @@
  {
   "key": "jp_6273",
   "name": "ＳＭＣ",
-  "nodes": 27,
-  "edges": 26,
+  "nodes": 28,
+  "edges": 27,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_7936",
   "name": "アシックス",
-  "nodes": 20,
-  "edges": 19,
+  "nodes": 22,
+  "edges": 21,
   "people": 9,
   "exec": 9,
   "kinds": {
    "member": 9,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_5401",
   "name": "日本製鉄",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_4452",
   "name": "花王",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 25,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6222,25 +6265,27 @@
  {
   "key": "jp_6920",
   "name": "レーザーテック",
-  "nodes": 22,
-  "edges": 21,
+  "nodes": 24,
+  "edges": 23,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_1925",
   "name": "大和ハウス工業",
-  "nodes": 31,
-  "edges": 30,
+  "nodes": 32,
+  "edges": 31,
   "people": 20,
   "exec": 20,
   "kinds": {
    "member": 20,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6258,13 +6303,14 @@
  {
   "key": "jp_6326",
   "name": "クボタ",
-  "nodes": 29,
-  "edges": 28,
+  "nodes": 31,
+  "edges": 30,
   "people": 18,
   "exec": 18,
   "kinds": {
    "member": 18,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6282,13 +6328,14 @@
  {
   "key": "jp_9101",
   "name": "日本郵船",
-  "nodes": 23,
-  "edges": 22,
+  "nodes": 25,
+  "edges": 24,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6306,62 +6353,68 @@
  {
   "key": "jp_4507",
   "name": "塩野義製薬",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 28,
+  "edges": 27,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
    "invest": 10,
-   "owns": 1
+   "owns": 2,
+   "link": 3
   }
  },
  {
   "key": "jp_8601",
   "name": "大和証券グループ本社",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 36,
+  "edges": 35,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
   "key": "jp_2502",
   "name": "アサヒグループホールディングス",
-  "nodes": 29,
-  "edges": 28,
+  "nodes": 30,
+  "edges": 29,
   "people": 18,
   "exec": 18,
   "kinds": {
    "member": 18,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_7013",
   "name": "ＩＨＩ",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 35,
+  "edges": 34,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_2503",
   "name": "キリンホールディングス",
-  "nodes": 35,
-  "edges": 34,
+  "nodes": 45,
+  "edges": 44,
   "people": 23,
   "exec": 23,
   "kinds": {
    "member": 23,
-   "invest": 11
+   "invest": 11,
+   "owns": 1,
+   "link": 9
   }
  },
  {
@@ -6439,25 +6492,27 @@
  {
   "key": "jp_1928",
   "name": "積水ハウス",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_6988",
   "name": "日東電工",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 28,
+  "edges": 27,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6487,37 +6542,40 @@
  {
   "key": "jp_1812",
   "name": "鹿島建設",
-  "nodes": 28,
-  "edges": 27,
+  "nodes": 32,
+  "edges": 31,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 10
+   "invest": 10,
+   "link": 4
   }
  },
  {
   "key": "jp_8697",
   "name": "日本取引所グループ",
-  "nodes": 28,
-  "edges": 27,
+  "nodes": 31,
+  "edges": 30,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
   "key": "jp_9531",
   "name": "東京瓦斯",
-  "nodes": 30,
-  "edges": 29,
+  "nodes": 32,
+  "edges": 31,
   "people": 19,
   "exec": 19,
   "kinds": {
    "member": 19,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6535,37 +6593,40 @@
  {
   "key": "jp_1802",
   "name": "大林組",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 27,
+  "edges": 26,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_3407",
   "name": "旭化成",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 29,
+  "edges": 28,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
-   "invest": 10
+   "invest": 10,
+   "link": 5
   }
  },
  {
   "key": "jp_7550",
   "name": "ゼンショーホールディングス",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 25,
+  "edges": 24,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6583,13 +6644,14 @@
  {
   "key": "jp_7733",
   "name": "オリンパス",
-  "nodes": 19,
-  "edges": 18,
+  "nodes": 20,
+  "edges": 19,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6619,13 +6681,14 @@
  {
   "key": "jp_7181",
   "name": "かんぽ生命保険",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 35,
+  "edges": 35,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -6643,13 +6706,14 @@
  {
   "key": "jp_9502",
   "name": "中部電力",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6679,13 +6743,14 @@
  {
   "key": "jp_2801",
   "name": "キッコーマン",
-  "nodes": 28,
-  "edges": 27,
+  "nodes": 30,
+  "edges": 29,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6727,13 +6792,14 @@
  {
   "key": "jp_7012",
   "name": "川崎重工業",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 27,
+  "edges": 26,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -6751,13 +6817,14 @@
  {
   "key": "jp_5831",
   "name": "しずおかフィナンシャルグループ",
-  "nodes": 22,
-  "edges": 21,
+  "nodes": 23,
+  "edges": 22,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6799,61 +6866,66 @@
  {
   "key": "jp_7259",
   "name": "アイシン",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 25,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
-   "invest": 11
+   "invest": 11,
+   "link": 1
   }
  },
  {
   "key": "jp_4911",
   "name": "資生堂",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 27,
+  "edges": 26,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
   "key": "jp_9202",
   "name": "ＡＮＡホールディングス",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 29,
+  "edges": 28,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
   "key": "jp_6361",
   "name": "荏原製作所",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 37,
+  "edges": 36,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 4
   }
  },
  {
   "key": "jp_2587",
   "name": "サントリービバレッジ＆フード",
-  "nodes": 20,
-  "edges": 19,
+  "nodes": 21,
+  "edges": 20,
   "people": 9,
   "exec": 9,
   "kinds": {
    "member": 9,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -6883,13 +6955,14 @@
  {
   "key": "jp_9602",
   "name": "東宝",
-  "nodes": 21,
-  "edges": 20,
+  "nodes": 22,
+  "edges": 22,
   "people": 10,
   "exec": 10,
   "kinds": {
    "member": 10,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -6907,13 +6980,14 @@
  {
   "key": "jp_4523",
   "name": "エーザイ",
-  "nodes": 33,
-  "edges": 32,
+  "nodes": 36,
+  "edges": 35,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -6943,25 +7017,27 @@
  {
   "key": "jp_1803",
   "name": "清水建設",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_9201",
   "name": "日本航空",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 28,
+  "edges": 27,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -7039,13 +7115,14 @@
  {
   "key": "jp_5333",
   "name": "ＮＧＫ",
-  "nodes": 19,
-  "edges": 18,
+  "nodes": 21,
+  "edges": 20,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
-   "invest": 10
+   "invest": 10,
+   "link": 2
   }
  },
  {
@@ -7075,13 +7152,14 @@
  {
   "key": "jp_3099",
   "name": "三越伊勢丹ホールディングス",
-  "nodes": 22,
-  "edges": 21,
+  "nodes": 28,
+  "edges": 27,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
-   "invest": 10
+   "invest": 10,
+   "link": 6
   }
  },
  {
@@ -7111,37 +7189,40 @@
  {
   "key": "jp_7701",
   "name": "島津製作所",
-  "nodes": 23,
-  "edges": 22,
+  "nodes": 24,
+  "edges": 23,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_8439",
   "name": "東京センチュリー",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_6479",
   "name": "ミネベアミツミ",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -7207,13 +7288,14 @@
  {
   "key": "jp_9042",
   "name": "阪急阪神ホールディングス",
-  "nodes": 22,
-  "edges": 21,
+  "nodes": 23,
+  "edges": 22,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -7255,13 +7337,14 @@
  {
   "key": "jp_5201",
   "name": "ＡＧＣ",
-  "nodes": 23,
-  "edges": 22,
+  "nodes": 31,
+  "edges": 30,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10
+   "invest": 10,
+   "link": 8
   }
  },
  {
@@ -7315,25 +7398,27 @@
  {
   "key": "jp_9684",
   "name": "スクウェア・エニックス・ホールディングス",
-  "nodes": 21,
-  "edges": 20,
+  "nodes": 22,
+  "edges": 21,
   "people": 10,
   "exec": 10,
   "kinds": {
    "member": 10,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
   "key": "jp_5411",
   "name": "ＪＦＥホールディングス",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 27,
+  "edges": 26,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
-   "invest": 10
+   "invest": 10,
+   "link": 3
   }
  },
  {
@@ -7387,13 +7472,14 @@
  {
   "key": "jp_2768",
   "name": "双日",
-  "nodes": 22,
-  "edges": 21,
+  "nodes": 23,
+  "edges": 22,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
-   "invest": 10
+   "invest": 10,
+   "link": 1
   }
  },
  {
@@ -7447,12 +7533,13 @@
  {
   "key": "un_prometheus",
   "name": "Prometheus",
-  "nodes": 3,
-  "edges": 2,
+  "nodes": 9,
+  "edges": 8,
   "people": 2,
   "exec": 2,
   "kinds": {
-   "member": 2
+   "member": 2,
+   "invest": 6
   }
  },
  {
@@ -7953,13 +8040,14 @@
  {
   "key": "un_riverai",
   "name": "River AI",
-  "nodes": 3,
-  "edges": 2,
+  "nodes": 9,
+  "edges": 8,
   "people": 1,
   "exec": 1,
   "kinds": {
    "member": 1,
-   "invest": 1
+   "invest": 6,
+   "deal": 1
   }
  },
  {
@@ -8847,12 +8935,12 @@
  {
   "key": "un_clickhouse",
   "name": "ClickHouse",
-  "nodes": 3,
-  "edges": 2,
+  "nodes": 11,
+  "edges": 10,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 2
+   "invest": 10
   }
  },
  {
@@ -10384,12 +10472,12 @@
  {
   "key": "vc_foundersfund",
   "name": "Founders Fund",
-  "nodes": 14,
-  "edges": 13,
+  "nodes": 16,
+  "edges": 15,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 13
+   "invest": 15
   }
  },
  {
@@ -10428,12 +10516,12 @@
  {
   "key": "vc_coinbase",
   "name": "Coinbase",
-  "nodes": 9,
-  "edges": 8,
+  "nodes": 10,
+  "edges": 9,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 8
+   "invest": 9
   }
  },
  {
@@ -10616,12 +10704,12 @@
  {
   "key": "vc_khoslaventures",
   "name": "Khosla Ventures",
-  "nodes": 10,
-  "edges": 9,
+  "nodes": 14,
+  "edges": 13,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 9
+   "invest": 13
   }
  },
  {
@@ -10671,12 +10759,12 @@
  {
   "key": "vc_benchmark",
   "name": "Benchmark",
-  "nodes": 9,
-  "edges": 8,
+  "nodes": 11,
+  "edges": 10,
   "people": 1,
   "exec": 1,
   "kinds": {
-   "invest": 7,
+   "invest": 9,
    "member": 1
   }
  },
@@ -10694,12 +10782,12 @@
  {
   "key": "vc_capitalg",
   "name": "CapitalG",
-  "nodes": 10,
-  "edges": 9,
+  "nodes": 11,
+  "edges": 10,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 9
+   "invest": 10
   }
  },
  {
@@ -10837,12 +10925,12 @@
  {
   "key": "vc_sequoiacapital",
   "name": "Sequoia Capital",
-  "nodes": 13,
-  "edges": 12,
+  "nodes": 15,
+  "edges": 14,
   "people": 2,
   "exec": 2,
   "kinds": {
-   "invest": 10,
+   "invest": 12,
    "member": 2
   }
  },
@@ -10893,12 +10981,14 @@
  {
   "key": "vc_opendoor",
   "name": "Opendoor",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1,
+   "from": 1
   }
  },
  {
@@ -10937,12 +11027,12 @@
  {
   "key": "vc_intelcapital",
   "name": "Intel Capital",
-  "nodes": 6,
-  "edges": 5,
+  "nodes": 7,
+  "edges": 6,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 5
+   "invest": 6
   }
  },
  {
@@ -10959,12 +11049,12 @@
  {
   "key": "vc_accel",
   "name": "Accel",
-  "nodes": 13,
-  "edges": 12,
+  "nodes": 16,
+  "edges": 15,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 12
+   "invest": 15
   }
  },
  {
@@ -10992,12 +11082,12 @@
  {
   "key": "vc_luxcapital",
   "name": "Lux Capital",
-  "nodes": 6,
-  "edges": 5,
+  "nodes": 7,
+  "edges": 6,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 5
+   "invest": 6
   }
  },
  {
@@ -11742,12 +11832,12 @@
  {
   "key": "vc_indexventures",
   "name": "Index Ventures",
-  "nodes": 6,
-  "edges": 5,
+  "nodes": 7,
+  "edges": 6,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 5
+   "invest": 6
   }
  },
  {
@@ -12692,12 +12782,12 @@
  {
   "key": "vc_baseten",
   "name": "Baseten",
-  "nodes": 4,
-  "edges": 3,
+  "nodes": 6,
+  "edges": 5,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 3
+   "invest": 5
   }
  },
  {
@@ -14574,12 +14664,12 @@
  {
   "key": "vc_factory",
   "name": "Factory",
-  "nodes": 5,
-  "edges": 4,
+  "nodes": 9,
+  "edges": 8,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 4
+   "invest": 8
   }
  },
  {
@@ -16635,12 +16725,12 @@
  {
   "key": "vc_vistra",
   "name": "Vistra",
-  "nodes": 3,
-  "edges": 2,
+  "nodes": 5,
+  "edges": 4,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 2
+   "invest": 4
   }
  },
  {
@@ -20913,13 +21003,13 @@
  {
   "key": "aq_vine",
   "name": "Vine",
-  "nodes": 4,
-  "edges": 3,
+  "nodes": 5,
+  "edges": 4,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
-   "invest": 1
+   "invest": 2
   }
  },
  {
