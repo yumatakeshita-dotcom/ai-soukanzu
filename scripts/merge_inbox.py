@@ -175,7 +175,7 @@ def main():
                 row = {
                     'key': k, 'k': kind,
                     'd': str(it.get('date') or d.get('date') or '')[:10],
-                    't': title_of(kind, it)[:160],
+                    't': ('【予定】' if quality_hold.is_planned(it, today_d) else '') + title_of(kind, it)[:160],
                     'x': detail_of(kind, it)[:400],
                     'c': it.get('confidence') or '',
                     'src': srcs[:3],

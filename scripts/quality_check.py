@@ -83,7 +83,9 @@ def check(today, url_limit):
         elif d is None:
             rows.append(('問題', f, title, f'日付の書式が YYYY-MM-DD でない: {it.get("date")}'))
         else:
-            if d > today + datetime.timedelta(days=1):
+            if d > today + datetime.timedelta(days=1) and qh.is_planned(it, today):
+                rows.append(('注意', f, title, f'予定の日付(公式・開示つき): {d}。予定として取り込む'))
+            elif d > today + datetime.timedelta(days=1):
                 rows.append(('問題', f, title, f'日付が先(未来): {d}'))
             elif (today - d).days > 365 * 5 and not it.get('backfill'):
                 rows.append(('注意', f, title, f'日付が5年より前: {d}(さかのぼりなら backfill:true を付ける)'))
