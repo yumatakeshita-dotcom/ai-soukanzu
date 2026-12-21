@@ -18,7 +18,7 @@
 仮の番号の決まり(2026-11-18、企業検索のサイトの作りに合わせた):
   - 900000001 から始まる 9 桁の番号。サイトは 900000000 以上を「Wikidataに項目がない人」として扱い、
     Wikidata へのリンクを出さずに、person_src の出典を並べる
-  - 今ある一番大きい仮の番号の次から順に付ける。同じ英語名か日本語名の人がすでにいれば、その番号を使い回す
+  - 今ある一番大きい仮の番号の次から順に付ける(番号と名前は prov_numbers.json に記録。D1 は最初の1回しか読まない)。同じ英語名か日本語名の人がすでにいれば、その番号を使い回す
   - intro は書かない(サイトが「Wikipediaの冒頭」と表示してしまうため)。代わりに d に説明、person_src に出典を入れる
   - あとで Wikidata に項目ができても、番号は書き換えない(足すだけ)
 """
@@ -38,21 +38,38 @@ def lit(s):
     return "'" + str(s).replace("'", "''") + "'"
 
 
+MEMO = os.path.join(HERE, 'prov_numbers.json')
+
+
+def load_memo():
+    """(次の仮番号, {名前: 仮番号}) を返す。メモが無いときだけ D1 を1回読んで作る"""
+    if os.path.exists(MEMO):
+        m = json.load(open(MEMO, encoding='utf-8'))
+        return int(m['max']) + 1, dict(m['names'])
+    known, mx = {}, BASE
+    for r in sel("SELECT q,en,ja FROM person WHERE CAST(q AS INTEGER) >= %d" % BASE):
+        mx = max(mx, int(r['q']))
+        for k in (r.get('en'), r.get('ja')):
+            if k:
+                known.setdefault(k, r['q'])
+    save_memo(mx + 1, known)
+    return mx + 1, known
+
+
+def save_memo(nxt, known):
+    """足すだけ(番号は小さくしない・名前は消さない)"""
+    old = json.load(open(MEMO, encoding='utf-8')) if os.path.exists(MEMO) else {'max': BASE, 'names': {}}
+    names = dict(old['names']); names.update(known)
+    with open(MEMO, 'w', encoding='utf-8') as f:
+        json.dump({'max': max(int(old['max']), nxt - 1), 'names': names}, f, ensure_ascii=False, indent=0, sort_keys=True)
+
+
 def main(inp, outdir):
     items = json.load(open(inp, encoding='utf-8'))
-    mx = sel(f"SELECT MAX(CAST(q AS INTEGER)) m FROM person WHERE CAST(q AS INTEGER) >= {BASE}")[0]['m'] or BASE
-    nxt = int(mx) + 1
+    # 2026-12-21 読み取り削減: 一番大きい仮の番号と仮の人の名前は、小さなメモ(prov_numbers.json)で持つ。
+    # D1 の person を全件読むのは、メモがまだ無い最初の1回だけ(以後は D1 を読まない)
+    nxt, known = load_memo()
     P, R, F, S = [], [], [], []
-    # 2026-12-20 読み取り削減: 仮の番号の人の名前さがしを、人ごとに表を全件読む形から、全員分1回にまとめた
-    allnames = sorted({n for it in items if not str(it.get('q') or '').strip() for n in (it.get('en'), it.get('ja')) if n})
-    known = {}
-    for i in range(0, len(allnames), 40):
-        part = allnames[i:i + 40]
-        lst = ','.join(map(lit, part))
-        for r in sel("SELECT q,en,ja FROM person WHERE CAST(q AS INTEGER) >= %d AND (en IN (%s) OR ja IN (%s))" % (BASE, lst, lst)):
-            for k in (r.get('en'), r.get('ja')):
-                if k:
-                    known.setdefault(k, r['q'])
     for it in items:
         q = str(it.get('q') or '').strip().lstrip('Q')
         prov = not q
@@ -78,6 +95,7 @@ def main(inp, outdir):
             for lab, url in src:
                 S.append(dict(q=q, label=lab, url=url))
         print(q, '(仮)' if prov else '', it.get('ja') or it.get('en'))
+    save_memo(nxt, known)
     os.makedirs(outdir, exist_ok=True)
     for name, rows, cols in [('person', P, 'q en ja d intro w t'), ('person_role', R, 'q company role'),
                              ('person_feed', F, 'q ts src title url kind'), ('person_src', S, 'q label url')]:
