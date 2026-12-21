@@ -1,17 +1,17 @@
 {
- "date": "2026-12-20",
- "at": "2026-12-20 10:32",
+ "date": "2026-12-21",
+ "at": "2026-12-21 10:33",
  "tz": "日本時間",
  "agents": {
   "daily": {
    "state": "ok",
    "label": "動いた",
-   "detail": "LAST_CHECK = 2026-12-20"
+   "detail": "LAST_CHECK = 2026-12-21"
   },
   "merge": {
    "state": "ok",
    "label": "動いた",
-   "detail": "BUILT = 2026-12-20"
+   "detail": "BUILT = 2026-12-21"
   },
   "gemini": {
    "state": "ok",
@@ -24,9 +24,9 @@
    "detail": "引き抜き調査"
   },
   "money": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "お金の流れ調査"
   },
   "fund": {
    "state": "off",
@@ -34,9 +34,9 @@
    "detail": "曜日の予定に入っていない"
   },
   "disclosure": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "決算資料・適時開示(IR)(inbox/ir/2026-12-20.json が無い)(動かなかったか、まだ push されていない)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "決算資料・適時開示(IR)"
   },
   "media": {
    "state": "ok",
@@ -59,14 +59,14 @@
    "detail": "おもしろ情報"
   },
   "verify": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "確かめ直し(10:23の予定)"
-  },
-  "weekly": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
+  },
+  "weekly": {
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "週のまとめ(9:37の予定)"
   },
   "watch": {
    "state": "wait",
@@ -79,14 +79,14 @@
    "detail": "品質チェック(9:05の予定)"
   },
   "hiring": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "採用・求人(inbox/moves/2026-12-20-hiring.json が無い)(動かなかったか、まだ push されていない)"
-  },
-  "jp_alliance": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
+  },
+  "jp_alliance": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の提携"
   },
   "jp_hr": {
    "state": "off",
@@ -94,19 +94,19 @@
    "detail": "曜日の予定に入っていない"
   },
   "jp_funding": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の資金調達"
+  },
+  "datacenter": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
   },
-  "datacenter": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "データセンター・電力(inbox/money/2026-12-20-dc.json が無い)(動かなかったか、まだ push されていない)"
-  },
   "column": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "解説まとめ(20:00の予定)"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "x": {
    "state": "ok",
