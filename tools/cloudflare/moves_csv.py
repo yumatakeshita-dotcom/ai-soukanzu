@@ -47,7 +47,7 @@ def load_memo():
         m = json.load(open(MEMO, encoding='utf-8'))
         return int(m['max']) + 1, dict(m['names'])
     known, mx = {}, BASE
-    for r in sel("SELECT q,en,ja FROM person WHERE CAST(q AS INTEGER) >= %d" % BASE):
+    for r in sel("SELECT q,en,ja FROM person WHERE q >= '900000000' AND q <= '999999999' AND length(q) = 9"):
         mx = max(mx, int(r['q']))
         for k in (r.get('en'), r.get('ja')):
             if k:
