@@ -1,0 +1,1158 @@
+{
+ "no": 6,
+ "date": "2026-12-21",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
+ "lead": "- 今週いちばん大きな動きは、AIの安全を担当する人の退社です。Axiosの集計では、OpenAI・Anthropic・Googleで6月以降に約24人の安全担当の幹部・研究者が退社しました。DeepMindのニール・ナンダ氏は独立の評価機関METRへ移ると報じられ、OpenAIは安全チームをマーク・チェン氏の下に戻したと報じられています。\n- お金の流れでは、計算資源の資金づくりが目立ちました。Anthropicは、Nvidia製チップの購入のため約170億ドルの借入をGoldman・Apollo・Blackstoneと協議と報じられています(初期段階で金額は変わりうる)。Perplexityは評価額350億ドルの調達完了を、CEOがLinkedInで発表しました。\n- 日本に関係する動きでは、AnthropicのClaudeをNEC・野村総合研究所・クラスメソッドなど日本5社が円で販売し始めました。SK hynixは宮城県でのメモリ後工程工場を検討し、TSMC並みの補助を求めていると報じられています。カカクコムの公開買付けも開示が続きました。",
+ "feature": null,
+ "sections": {
+  "updates": [
+   {
+    "d": "2026-12-19",
+    "t": "OpenAI・Anthropic・Googleで6月以降に約24人の安全担当幹部・研究者が退社とAxiosが集計(DeepMindのナンダ氏含む)",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "Axios(2026-12-19)",
+      "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
+     ]
+    ],
+    "co": [
+     "openai",
+     "anthropic",
+     "gdm"
+    ]
+   },
+   {
+    "d": "2026-12-18",
+    "t": "OpenAIが安全チームをマーク・チェン氏の下に戻し、Saachi Jain氏が直接報告と報道。7月の再編を元に戻す形",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "Crypto Briefing(WSJ報道を引用)(2026-12-18)",
+      "https://cryptobriefing.com/openai-mark-chen-retakes-safety-oversight/"
+     ]
+    ],
+    "co": [
+     "openai"
+    ]
+   },
+   {
+    "d": "2026-12-18",
+    "t": "Google DeepMindの解釈可能性リードのニール・ナンダ氏が退社し、METRへ移ると報道",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "AI daily jtxyh(2026-12-18)",
+      "https://www.jtxyh.com/en/daily/2026-12-18/"
+     ]
+    ],
+    "co": [
+     "gdm"
+    ]
+   },
+   {
+    "d": "2026-12-17",
+    "t": "TSMCが米テキサス州ブラゾス郡の土地を1.815億ドルで取得。2nmの新工場(総投資226億ドル)の準備を開始",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "Taipei Times(2026-12-18)",
+      "https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869651"
+     ]
+    ],
+    "co": [
+     "tsmc"
+    ]
+   },
+   {
+    "d": "2026-12-16",
+    "t": "SK hynixが宮城県でのメモリ後工程工場を検討し、TSMC並みの日本の補助を求めていると報道",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "DIGITIMES(2026-12-16)",
+      "https://digitimes.com/news/a20261216VL218/sk-hynix-japan-memory-packaging-plant-subsidies-tsmc.html"
+     ]
+    ],
+    "co": [
+     "skhynix"
+    ]
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Anthropicが、Nvidia製チップ購入のため約170億ドルの借入をGoldman・Apollo・Blackstoneと協議と報道。初期段階で金額・条件は変わりうる",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "Bloomberg(2026-12-16)",
+      "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
+     ]
+    ],
+    "co": [
+     "anthropic",
+     "nvidia"
+    ]
+   },
+   {
+    "d": "2026-12-16",
+    "t": "TeraWulf子会社が、Anthropic向けケンタッキー州データセンター用に52.5億ドルの社債を発行条件決定。利払いの一部(1.6875pt)はAnthropicが負担と報道",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "FlopSource(2026-12-17)",
+      "https://flopsource.com/guides/news-2026-12-17"
+     ]
+    ],
+    "co": [
+     "anthropic"
+    ]
+   },
+   {
+    "d": "2026-12-16",
+    "t": "ルイジアナ州の規制当局が、Metaのリッチランド郡データセンター向けに約5,300MWの新規発電設備を承認(Entergy発表)",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "FlopSource(2026-12-17)",
+      "https://flopsource.com/guides/news-2026-12-17"
+     ]
+    ],
+    "co": [
+     "meta"
+    ]
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Samsungが、米テキサス州の半導体投資が最大1,330億ドルになりうると発表。テイラーに工場3棟を追加する計画と報道",
+    "x": "",
+    "c": "",
+    "src": [
+     [
+      "BunCosmos(2026-12-17)",
+      "https://buncosmos.ai/news/global-ai-intelligence-briefing-17-december-2026"
+     ]
+    ],
+    "co": [
+     "samsung"
+    ]
+   }
+  ],
+  "money": [
+   {
+    "d": "2026-12-18",
+    "t": "ルネサスエレクトロニクス → Aras(買収)",
+    "x": "ルネサスエレクトロニクスの適時開示「Aras社の株式取得（子会社化）に関するお知らせ」で確認(TDnet(日本)、2026-12-18。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet(日本) ルネサスエレクトロニクスの開示(2026-12-18)",
+      "https://www.release.tdnet.info/inbs/140120261217598853.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "ククレブ・アドバイザーズ → Relic(提携)",
+    "x": "Ｇ－ククレブの適時開示「株式会社Relicとの業務提携に関するお知らせ」で確認(TDnet、2026-12-18。PDFを開いて会社・相手(表題と本文で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet Ｇ－ククレブの開示(2026-12-18)",
+      "https://www.release.tdnet.info/inbs/140120261216597788.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "提携"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "フォーシーズHD → CHECKMATE JAPAN(提携)",
+    "x": "フォーシーズＨＤの適時開示「CHECKMATE JAPAN株式会社との業務提携に関するお知らせ」で確認(TDnet、2026-12-18。PDFを開いて会社・相手(表題と本文で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet フォーシーズＨＤの開示(2026-12-18)",
+      "https://www.release.tdnet.info/inbs/140120261218599163.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "提携"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "アクリート → DAATRA(出資)",
+    "x": "Ｇ－アクリートの適時開示「DAATRA Pte Ltd.との資本業務提携に向けた基本合意に関するお知らせ」で確認(TDnet、2026-12-17。PDFを開いて会社・相手(表題で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet Ｇ－アクリートの開示(2026-12-17)",
+      "https://www.release.tdnet.info/inbs/140120261217598848.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "Apollo・Blackstone・Goldman Sachs(融資の取りまとめ候補) → Anthropic(出資 約170億ドルの借入(報道ベース。交渉の初期段階で金額・仕組みは変わりうる))",
+    "x": "AnthropicがNvidiaのチップ購入のため約170億ドルを借りる交渉。Nvidiaの5000億ドル枠の第1号(報道ベース・本文未確認)",
+    "c": "報道",
+    "src": [
+     [
+      "Bloomberg報道をReuters・Yahoo Financeが引用(2026-12-17)",
+      "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html"
+     ],
+     [
+      "The A.I. Daily(2026-12-17)",
+      "https://aidaily.fyi/en/2026-12-17"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "ジェネシア・ベンチャーズ(リード)、みずほ銀行・日本政策金融公庫(融資) → nook株式会社(出資 約1億円(ラウンド総額・発表ベース。融資を含む))",
+    "x": "リユース事業者向けAI「フクダスAI」。シードで第三者割当増資と融資。",
+    "c": "公式",
+    "src": [
+     [
+      "PR TIMES nook株式会社(2026-12-15)",
+      "https://prtimes.com/main/html/rd/p/000000004.000140930.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "Anthropic → Macquarie Technology Group(Macquarie Data Centres)(支援 55MW・15年リース(更新選択権あり)。総額は未公表、報道では約19億米ドル規模(報道ベース))",
+    "x": "シドニーのIC3 SuperWestを15年借りる。Anthropicが単独の利用者",
+    "c": "報道",
+    "src": [
+     [
+      "Unite.AI(2026-12-15)",
+      "https://www.unite.ai/macquarie-technology-signs-15-year-anthropic-ai-data-center-lease/"
+     ],
+     [
+      "Construction Review Online(2026-12-15)",
+      "https://constructionreviewonline.com/ic3-superwest-data-centre-anthropic-signs-1-9bn-sydney-lease-with-macquarie-technology"
+     ]
+    ],
+    "k": "money",
+    "kind": "支援"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "Kamgras 1 → 当(買収)",
+    "x": "カカクコムの適時開示「（変更）「Kamgras １株式会社による当社株券等に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」の一」で確認(TDnet(日本)、2026-12-15。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet(日本) カカクコムの開示(2026-12-15)",
+      "https://www.release.tdnet.info/inbs/140120261215596689.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "Anthropic → NEC・野村総合研究所・クラスメソッド・KDDIアイレット・サーバーワークス(支援)",
+    "x": "Claude Partner Networkのリセラー開始。日本5社が日本円でClaudeを販売",
+    "c": "報道",
+    "src": [
+     [
+      "Impress Watch(2026-12-15)",
+      "https://www.watch.impress.co.jp/docs/news/2164692.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "支援"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "TISI → 当(買収 1,859円(開示書類の「取得価格」))",
+    "x": "ＩＷＩの適時開示「TISI株式会社による当社株式に対する公開買付けに関する賛同の意見表明及び応募推奨のお知らせ」で確認(TDnet、2026-12-15。PDFを開いて会社・相手(表題で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet ＩＷＩの開示(2026-12-15)",
+      "https://www.release.tdnet.info/inbs/140120261215597367.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "クロスマーケティング → renue(買収)",
+    "x": "クロスマーケティングの適時開示「株式会社renueの株式の取得（子会社化）に関するお知らせ」で確認(TDnet、2026-12-15。PDFを開いて会社・相手(表題で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet クロスマーケティングの開示(2026-12-15)",
+      "https://www.release.tdnet.info/inbs/140120261215596566.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "イトクロ → リネア(買収)",
+    "x": "Ｇ－イトクロの適時開示「株式会社リネアの株式の取得に関するお知らせ」で確認(TDnet、2026-12-15。PDFを開いて会社・相手(表題で確認)・日付・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet Ｇ－イトクロの開示(2026-12-15)",
+      "https://www.release.tdnet.info/inbs/140120261215596821.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-15",
+    "t": "Serena(主導)・Impala(Jacques Veyratの持株会社)ほか → Calcore(パリ)(出資 3,100万ユーロ(シード。約50億円。報道・会社の発表))",
+    "x": "電力のある場所に計算(データセンター)を持っていく、電力優先のAIデータセンター会社。2025年創業、創業者Louis Lacaille(CEO)・Jacques Song・Bertrand de Williencourt。最初の案件はノルマンディーの22MW(2027年12月引き渡し予定)。800MW超の計画。記事はNscaleが電力で苦労している例にも触れる。",
+    "c": "報道",
+    "src": [
+     [
+      "EU-Startups(2026-12-15)",
+      "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "ペガサス・テック・ベンチャーズ、しんきんの翼第2号、みずほ成長支援第5号、PAファンド5号、名古屋中小企業投資育成、LifeShift Innovation1号(ファイナルクローズの新規6者) → 株式会社FLIGHTS(出資 シリーズA累計 約12億円(発表ベース。融資を含む))",
+    "x": "3次元データ×AIの建設DX。シリーズAファイナルクローズ。AI関連は一部(使途にAI開発)。",
+    "c": "公式",
+    "src": [
+     [
+      "PR TIMES FLIGHTS(2026-12-14)",
+      "https://prtimes.jp/main/html/rd/p/000000206.000018381.html"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "Nvidia(ほか出資者) → Perplexity(出資 評価額350億ドル(約5兆円)。調達額は非公表。CEOのLinkedIn投稿ベース)",
+    "x": "Perplexityが評価額350億ドルの資金調達を完了。Nvidiaが「大きな出資」をした、とCEOが発表。",
+    "c": "報道",
+    "src": [
+     [
+      "TechCrunch(2026-12-14)",
+      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+     ]
+    ],
+    "k": "money",
+    "q": "closed a funding round at a $35 billion valuation, with substantial backing from Nvidia",
+    "kind": "出資"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "Kamgras 1 → カカクコム(買収)",
+    "x": "カカクコムの適時開示「Kamgras １株式会社による株式会社カカクコム（証券コード：2371）の株券等に対する公開買付けの買付条件等の変更に」で確認(TDnet(日本)、2026-12-14。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet(日本) カカクコムの開示(2026-12-14)",
+      "https://www.release.tdnet.info/inbs/140120261214596295.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "経過開示)BCPE Blitz Cayman, L.P. → カカクコム(買収 3,702円(開示書類の「買付け等の価格」))",
+    "x": "LINEヤフーの適時開示「（経過開示）BCPE Blitz Cayman, L.P.による株式会社カカクコム（証券コード：2371）に対する公開買」で確認(TDnet(日本)、2026-12-14。PDFを開いて会社・日付・内容を照合)。金額は開示書類にある場合のみ記載",
+    "c": "開示",
+    "src": [
+     [
+      "TDnet(日本) LINEヤフーの開示(2026-12-14)",
+      "https://www.release.tdnet.info/inbs/140120261207592830.pdf"
+     ]
+    ],
+    "k": "money",
+    "kind": "買収"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "Kunpeng Capital・Hunan Energy Group・Guoxin Capital・Tianqi Capital・既存株主Guozhong Capitalほか → Daimon Robotics(深圳・Daimeng Robotics)(出資 数億元(戦略的ラウンド。正確な金額は未公表))",
+    "x": "触覚AIモデルとフィジカルAI用のデータ基盤を作る会社。投資家の名前は記事によって違う(検索要約はAnt・China Mobile等を挙げたが、本文で確認できたのは左の名前のみ)。金額は会社が公表していない。",
+    "c": "報道",
+    "src": [
+     [
+      "The AI Insider(2026-12-14)",
+      "https://theaiinsider.tech/2026/12/14/chinas-daimon-robotics-raises-hundreds-of-millions-of-yuan-in-funding-for-physical-ai-development/"
+     ]
+    ],
+    "k": "money",
+    "kind": "出資"
+   }
+  ],
+  "moves": [
+   {
+    "d": "2026-12-18",
+    "t": "ニール・ナンダ(Neel Nanda): Google DeepMind → METR(解釈可能性チームの責任者を退き、独立の評価機関METRへ)",
+    "x": "AIの安全性の警告とともに退社を発表。報道ベース(本文確認済み、本人の投稿は未確認)",
+    "c": "報道",
+    "src": [
+     [
+      "ENM News(2026-12-18)",
+      "https://enmnews.com/2026/12/18/deepmind-researcher-quits-warns-ai-outrunning-safety"
+     ],
+     [
+      "FourWeekMBA(2026-12)",
+      "https://fourweekmba.com/ai-neel-nanda-quits-google-gives-chain-of-thought-6-12-months/"
+     ]
+    ],
+    "k": "moves"
+   },
+   {
+    "d": "2026-12-14",
+    "t": "片山 栄一(Eiichi Katayama): パナソニック ホールディングス(取締役) → パナソニック ホールディングス(代表取締役(2027年4月1日付で追加選定))",
+    "x": "適時開示で確認。社内の昇格。野村総研・野村證券・BofA証券を経て就任した取締役",
+    "c": "開示",
+    "src": [
+     [
+      "適時開示(パナソニックHD 2026-12-14)",
+      "https://www.release.tdnet.info/inbs/140120261214595756.pdf"
+     ]
+    ],
+    "k": "moves"
+   }
+  ],
+  "vc": [
+   {
+    "d": "2026-12-17",
+    "t": "Artha India Ventures(インド) / Artha India Ventures 第2号ファンド(AVF II)(₹619 Cr(約6.2億ルピーではなく619クロール=61.9億ルピー。目標₹500 Cr+上積み枠₹100 Cr。報道ベース)) LP: SIDBI・DSPファミリーオフィス・Shahiグループ",
+    "x": "ディープテック・宇宙・半導体・AI応用に資金の6割を向ける2号ファンドが目標超えで締め切り",
+    "c": "報道",
+    "src": [
+     [
+      "Inc42(2026-12-17、本文を開いて確認)",
+      "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%E2%82%B9619-cr/"
+     ]
+    ],
+    "k": "vc"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Planet A(ドイツ・ベルリン) / Planet A 第2号ファンド(2億ユーロ(クローズ。報道ベース)) LP: KfW Capital・EIFO(デンマーク)・REWEグループ(継続)、欧州投資基金・Provinzial・BarmeniaGothaer・年金基金Abendrot(新規)",
+    "x": "気候専用をやめ欧州のディープテックとAIへ広げた2号ファンドが2億ユーロで締め切り",
+    "c": "報道",
+    "src": [
+     [
+      "vegconomist(2026-12-16、本文を開いて確認)",
+      "https://vegconomist.com/investments-finance/rewe-backed-planet-a-closes-200m-second-fund-drops-climate-only-mandate/"
+     ]
+    ],
+    "k": "vc"
+   }
+  ],
+  "deep": [
+   {
+    "d": "2026-12-19",
+    "t": "デボーション・エーアイ・ラボ(Devotion AI Labs): 大企業の仕事のやり方・暗黙知を学び、既存の大型AIへの指示を精度よく補う「条件づけモデル」を作る研究所。企業の内部に置ける形",
+    "x": "創業チーム公表の記事で確認。資金調達額は未公表。 / 設立 2026ごろ(ステルス解除は2026-12-08。設立年は未確認) / 本社 英国ロンドン",
+    "c": "報道",
+    "src": [
+     [
+      "IT Brief UK(2026-12-08)",
+      "https://itbrief.co.uk/story/devotion-ai-labs-unveils-founding-team-as-it-emerges"
+     ],
+     [
+      "Devotion Labs 公式サイト(2026-12-19確認)",
+      "https://devotionlabs.ai/"
+     ]
+    ],
+    "k": "deep"
+   },
+   {
+    "d": "2026-12-19",
+    "t": "カルコア(Calcore): 発電所の近くに、電力優先でAIデータセンターを建てて運営する会社。既存の送電設備のある工業用地を使い、着工から約24か月で稼働を目指す",
+    "x": "2026-12-15にシード3,100万ユーロ。800MW超の計画。 / 設立 2025 / 本社 フランス・パリ",
+    "c": "報道",
+    "src": [
+     [
+      "EU-Startups(2026-12-15)",
+      "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
+     ]
+    ],
+    "k": "deep"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "ロゴ(Rogo): 金融機関向けのAIエージェント(調査・分析・資料づくり)",
+    "x": "年間売上(ARR)1億ドル超は自社発表。1月から約6倍。創業年・創業者の経歴は未確認。 / 設立 未確認 / 本社 ニューヨーク / 人: Gabe Stengel(共同創業者・CEO) / 出資: Bessemer Venture Partners・General Catalyst 4億ドル、評価額37.5億ドル(会社発表)、Sapphire Ventures・Pershing Square・Hedosophia・Geodesic Capital 非公表、Sequoia・Khosla・Thrive・Kleiner Perkins・J.P. Morgan Growth Equity ほか 非公",
+    "c": "公式",
+    "src": [
+     [
+      "PR Newswire(2026-12-10)",
+      "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+     ],
+     [
+      "TechCrunch(2026-12-10)",
+      "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+     ]
+    ],
+    "k": "deep"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "ゼニティ(Zenity): AIエージェントの管理・防御(F5が買収を発表)",
+    "x": "2026年8月に1.25億ドル調達の4か月後、F5が約7億ドルで買収を発表。投資家名は検索結果の要約で確認、Business Wire本文は未確認。 / 設立 未確認(2021-11にステルス脱出) / 本社 イスラエル・米国 / 人: Ben Kliger(共同創業者・CEO)、Michael Bargury(共同創業者・CTO) / 出資: Norwest 1.25億ドル(2026-08、累計約1.85億ドルと報道)、Qumra Capital・SoftBank Vision Fund 2・Hitachi Ventures・LG Technology Ventures 非公表、DTCP・V",
+    "c": "公式",
+    "src": [
+     [
+      "F5公式ブログ(2026-12-03)",
+      "https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent"
+     ],
+     [
+      "Business Wire(2026-08-03)",
+      "https://www.businesswire.com/news/home/20260803963850/en/Zenity-Raises-$125-Million-to-Secure-the-Era-of-1-Billion-AI-Agents"
+     ]
+    ],
+    "k": "deep"
+   },
+   {
+    "d": "2026-12-18",
+    "t": "ランレイヤー(Runlayer): AIエージェントが使うツール(MCP)の安全管理",
+    "x": "元Zapier3人が創業。1年で3回調達、累計1.32億ドル(会社発表)。創業年は公式に明記なし。 / 設立 2025年(ステルス脱出は2025-11) / 本社 ニューヨーク / 人: Andrew (Andy) Berman(CEO・共同創業者)、Tal Peretz(共同創業者)、Vitor Balocco(共同創業者) / 出資: Iconiq 9,000万ドル、評価額8.5億ドル(会社がTechCrunchに語った数字)、Satya Nadella・Mustafa Suleyman・Jeff Weiner 非公表、Khosla Ventures 累計1.32億ドル(会社発表ベース、全",
+    "c": "報道",
+    "src": [
+     [
+      "TechCrunch(2026-12-10)",
+      "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+     ]
+    ],
+    "k": "deep"
+   }
+  ]
+ },
+ "found": [
+  {
+   "d": "2026-12-12",
+   "t": "アダム・フライ(Adam Fry): OpenAI → Anthropic(ChatGPT消費者向け製品の責任者(OpenAI時代))",
+   "x": "報道ベース・本人/両社の確認なし。12/11に退社、12/12にAnthropic入りとXで報じられた。本文未確認",
+   "c": "報道",
+   "src": [
+    [
+     "TechFlow(2026-12)",
+     "https://www.techflowpost.com/en-US/article/36171/chatgpt-head-adam-fry-leaves-openai-joins-anthropic"
+    ],
+    [
+     "FourWeekMBA(2026-12)",
+     "https://fourweekmba.com/ai-chatgpt-consumer-lead-adam-fry-reportedly-joins-anthropic/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "Vistra → Amazon(AWS)(支援 最大約1.2GW(報道ベース・上限))",
+   "x": "テキサス州規制当局がComanche Peak原発からの直結給電を承認。本文未確認",
+   "c": "報道",
+   "src": [
+    [
+     "Dallas News(2026-12-11)",
+     "https://www.dallasnews.com/business/energy/article/amazon-vistra-nuclear-power-deal-22581829.php"
+    ],
+    [
+     "The Inference(2026-12)",
+     "https://theinference.org/article/texas-approves-aws-s-1-2-gw-nuclear-deal-at-comanche-peak"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Bessemer Venture Partners・General Catalyst(共同主導)ほか → Rogo(出資 4億ドル(シリーズE、評価額37.5億ドル。会社発表ベース))",
+   "x": "金融向けAIのRogoが評価額37.5億ドルで調達。ARR1億ドル超(自社発表)",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    ],
+    [
+     "PR Newswire(2026-12-10)",
+     "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Iconiq(主導)、Satya Nadella、Mustafa Suleyman、Jeff Weiner ほか → Runlayer(出資 9,000万ドル(シリーズB、評価額8.5億ドル。会社がTechCrunchに語った数字))",
+   "x": "AIエージェントの安全管理の会社。Microsoft関係者が個人出資者として参加。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Headline Asia(リード)、農林中金キャピタル、キャナルベンチャーズ ほか → トレーダム(出資 5億円(ラウンド総額・発表ベース))",
+   "x": "AIで為替リスク管理とステーブルコイン決済。シリーズA+最終クローズ、累計13億円。",
+   "c": "報道",
+   "src": [
+    [
+     "BRIDGE(2026-12-11)",
+     "https://thebridge.jp/2026/12/tradom-series-a-plus"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "四竈 真人(Masato Shikama): ホンダ(取締役執行役・企業変革責任者) → ホンダ(取締役代表執行役社長(2027/4/1付))",
+   "x": "ホンダが2026/12/10に発表。三部敏宏氏は取締役会長へ。四竈氏は49歳、2002年入社、自動運転・SDV開発を担当。過去の動画・番組(PIVOT)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "c": "報道",
+   "src": [
+    [
+     "NHK(2026/12/10)",
+     "https://news.web.nhk/newsweb/na/nd-20261210de89367"
+    ],
+    [
+     "Car Watch(2026/12/10)",
+     "https://car.watch.impress.co.jp/docs/news/2163442.html"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Atinum Investment(韓国) / Atinum Growth Investment Fund 2026(1兆ウォン(約7.6億ドル、報道ベース)。韓国のVC単独ファンドで過去最大) LP: 韓国産業銀行(KDB)・国民年金公団(NPS)・IBK企業銀行(主なLP)",
+   "x": "韓国最大のVCファンド。KDB・年金公団・IBKが主なLP。AI・ディープテックなどに投資",
+   "c": "報道",
+   "src": [
+    [
+     "Seoul Economic Daily(2026-12-10)",
+     "https://en.sedaily.com/business/2026/12/10/atinum-investment-closes-record-1-trillion-won-venture-fund"
+    ],
+    [
+     "HedgeCo(2026-12-10)",
+     "https://hedgeco.net/news/12/2026/atinum-investment-closes-a-krw-1-trillion-growth-fund-the-largest-single-venture-fund-ever-raised-by-a-south-korean-vc.html"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Menlo Ventures(主導)・TCV・Tiger Global・Sapphire Ventures ほか → Exa(出資 5億ドル(シリーズD、評価額70億ドル。会社発表ベース))",
+   "x": "AIエージェント向け検索のExaが評価額70億ドルで調達。年間売上1億ドル超は自社・出資者の主張",
+   "c": "公式",
+   "src": [
+    [
+     "Exa公式ブログ(2026-12)",
+     "https://exa.ai/blog/announcing-series-d"
+    ],
+    [
+     "Dealroom(2026-12)",
+     "https://dealroom.co/news/180330-exa-raises-500m-series-d-at-7b-for-its-ai-agent-search-engine/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "Menlo Ventures(主導。TCV・Tiger Global・Sapphire Venturesなども) → Exa(出資 5億ドル(シリーズD、評価額70億ドル。報道ベース))",
+   "x": "AIエージェント向け検索のExaが5億ドルを調達。5月のシリーズC(2.5億ドル・22億ドル評価)から約3倍",
+   "c": "報道",
+   "src": [
+    [
+     "Dataconomy(2026-12-09)",
+     "https://dataconomy.com/2026/12/09/exa-raises-500-million-at-7-billion-valuation-for-ai-agent/"
+    ],
+    [
+     "VC Post(2026-12-11)",
+     "https://www.vcpost.com/articles/131273/20261211/exa-raises-500-million-series-d-7-billion-valuation-search-engine-built-ai-agents.htm"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "スパークル1号投資事業有限責任組合(ほか東北の経営者2名) → Varies(ベアリーズ)(出資 非公開)",
+   "x": "映像をAIで業務の情報に変える宮城の会社。J-KISS型新株予約権のシード。金額は非公開(報道ベース)",
+   "c": "報道",
+   "src": [
+    [
+     "THE BRIDGE(2026-12-09)",
+     "https://thebridge.jp/2026/12/varies-seed-sparkle"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "Khazna Data Centers(G42) → UAE-US AIキャンパス(アブダビ)(支援 最初の200MWの建物が完成(総計画5GW)。稼働日・借り手は未公表)",
+   "x": "最初の2棟が完成し試運転へ。次の段階の着工準備。本文未確認",
+   "c": "報道",
+   "src": [
+    [
+     "Khazna発表(mediarelease, 2026-12-08)",
+     "https://mediarelease.co/data-center/mr03613-khazna-meets-construction-timelines-first-200mw-uae-us-ai-campus-08122026.html"
+    ],
+    [
+     "TechPlugged(2026-12)",
+     "https://techplugged.com/khazna-completes-200mw-uae-us-ai-campus/"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "DeepSeek → 上海文于瓦力科技(Shanghai Wenyu Wali Technology。ロボット関連)(出資 金額は記事に無し(未確認))",
+   "x": "DeepSeekがロボット企業に出資した、3か月で3件目のロボット関連の動きと報じられた。相手は2026年8月設立。出資日・金額は記事になく、記事日付を日付とした。以前のUnitreeへの出資とは別。",
+   "c": "報道",
+   "src": [
+    [
+     "AIbase(2026-12-08)",
+     "https://news.aibase.com/flash/27101459343532792"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-12-08",
+   "t": "ケビン・リー / タマーシュ・マダラース(Kevin Li / Tamás Madarász): Google DeepMind(リー氏、元シニア研究員)/ Meta(マダラース氏、信頼・安全のマルチモーダル言語モデル) → Devotion AI Labs(ロンドン、共同創業メンバー)(大企業の仕事のやり方を学んで、既存の大型AIの精度を上げる「条件づけモデル」を作る新しい研究所の共同創業メンバーに)",
+   "x": "共同創業者は元アラン・チューリング研究所の主任科学者マーク・ジロラミ氏とフランク・ファリシー氏(元XGEN AI)ほか。ステルス(非公開)を解いて創業チームを公表した日の記事。DeepMind在籍は4年か約5年か媒体で食い違う(本人プロフィール・会社サイトは4年)。会社の資金調達額は未公表。",
+   "c": "報道",
+   "src": [
+    [
+     "IT Brief UK(2026-12-08)",
+     "https://itbrief.co.uk/story/devotion-ai-labs-unveils-founding-team-as-it-emerges"
+    ],
+    [
+     "Devotion Labs 公式サイト(2026-12-19確認)",
+     "https://devotionlabs.ai/"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "NEC → Anthropic(支援)",
+   "x": "Claude Codeで基幹システム刷新支援を12月開始。日本総研で工数約7割減(本文未確認)",
+   "c": "報道",
+   "src": [
+    [
+     "ビジネス+IT(2026-12)",
+     "https://www.sbbit.jp/article/cont1/189034"
+    ],
+    [
+     "mediadogs(2026-12-05)",
+     "https://mediadogs.jp/2026/12/05/nec-claude-code-modernization/"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-12-04",
+   "t": "AirTrunk → 日本(大阪・首都圏・GX地域)(支援 約200億ドル(計画)・約900MW(計画))",
+   "x": "大阪130MW超・首都圏360MW超・地方400MW。2029年から順次、場所は未公表",
+   "c": "公式",
+   "src": [
+    [
+     "AirTrunk公式発表(2026-12-04)",
+     "https://airtrunk.com/airtrunk-plans-us20b-for-new-developments-in-japan-under-its-us30b-roadmap/"
+    ],
+    [
+     "DCD(2026-12-04)",
+     "https://www.datacenterdynamics.com/en/news/airtrunk-to-invest-20bn-adding-900mw-of-data-center-capacity-in-japan/"
+    ]
+   ],
+   "k": "money",
+   "kind": "支援"
+  },
+  {
+   "d": "2026-09-03",
+   "t": "Mario Götze(サッカー元ドイツ代表。2014年W杯優勝) → Zeit AI(ミュンヘン)(出資 シード500万ユーロにエンジェル投資家として参加)",
+   "x": "元パランティア社員が作るAIデータ分析の会社。エンジェルにクリスチャン・リントナー元独財務相とともに名前が出る。",
+   "c": "報道",
+   "src": [
+    [
+     "Tech Funding News(2026-09-03)",
+     "https://techfundingnews.com/zeit-ai-raises-5m-mario-gotze-christian-lindner-ex-palantir/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-07-15",
+   "t": "Anthropic・Blackstone・Hellman & Friedman → Ode with Anthropic(AI導入支援会社)(出資 $1.5B(報道ベース。各社の内訳は1媒体のみで未確認))",
+   "x": "Anthropic・Blackstone・Hellman & Friedmanが出資するAI導入支援会社Odeの正式発足。5月に買収した応用AI会社が中核。内訳(各約$300M、Goldman約$150M)は1媒体のみの報道で、報道ベース。 Latent Spaceの動画の手がかりから確認。",
+   "c": "公式",
+   "src": [
+    [
+     "Hellman & Friedman 発表(2026/07/15)",
+     "https://hf.com/?p=13999"
+    ],
+    [
+     "The Next Web(2026)",
+     "https://thenextweb.com/news/ode-anthropic-blackstone-ai-implementation"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-06-04",
+   "t": "Merantix Capital(ドイツ・ベルリン) / Merantix Capital AI Fund(1.03億ユーロ(報道ベース))",
+   "x": "初期のAI新興約40社に出資するAI特化ファンドを組成(本文未確認)",
+   "c": "報道",
+   "src": [
+    [
+     "BeBeez(2026-06-04、検索結果の見出しのみ・本文未確認)",
+     "https://bebeez.eu/2026/06/04/german-vc-merantix-capital-closes-e103-million-fund-for-early-stage-ai-startups/"
+    ],
+    [
+     "AltAssets(2026-06、本文未確認)",
+     "https://www.altassets.net/private-equity-news/by-region/europe-by-region/western-europe-europe-by-region/germany-western-europe-europe-by-region/merantix-capital-closes-e103m-ai-fund-to-back-early-stage-european-startups.html"
+    ]
+   ],
+   "k": "vc"
+  },
+  {
+   "d": "2026-06-03",
+   "t": "Liang Wenfeng(創業者、約200億元を自己負担)・Tencent(約100億元を検討)・CATL(約50億元を検討)・IDG Capital・Monolith Capital(候補) → DeepSeek(出資 約500億元(約74億ドル)、評価額520億〜590億ドル。初の外部資金。関係者の話に基づく報道で、協議・検討段階)",
+   "x": "2026-06の分。『数週間以内に完了の見込み』との報道。会社の公式発表は確認できず。後の報道に別の数字や完了日があり、数字に幅がある(既存の10月の第2ラウンドの記録とは別の話)。",
+   "c": "報道",
+   "src": [
+    [
+     "The Next Web(2026-06-03)",
+     "https://thenextweb.com/news/deepseek-7-billion-maiden-fundraising"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2026-05-01",
+   "t": "Tristan Thompson(元NBA選手) → Anthropic(出資 金額は非公表)",
+   "x": "元NBA選手が2026年5月に、IPOの前にAnthropicへ投資したと自分で語ったとSportico(2026-10-26)が報道。Xの投稿そのものは未確認。月だけ分かるため日付は月初で記録。",
+   "c": "報道",
+   "src": [
+    [
+     "Sportico(2026-10-26)",
+     "https://www.sportico.com/business/tech/2026/anthropic-ipo-investors-profit-barkley-tepper-nfl-sports-1234956526/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-12-08",
+   "t": "本田圭佑(サッカー選手。KSK Angel Fund) → Jizai(東京)(出資 創業ラウンドに個人投資家として参加(金額非公表))",
+   "x": "生成AI・AIロボットを社会に広げる会社。Jizai自身の発表に、福島良典氏・松尾豊氏らとともに名前が出る。",
+   "c": "公式",
+   "src": [
+    [
+     "Jizai発表(2025-12-08)",
+     "https://jizai.ai/news/i9Lxlk59"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-09-03",
+   "t": "Saquon Barkley(NFL選手) → Anthropic(出資 1件25万〜50万ドル規模が多いと報じられた(Anthropicへの金額は非公表))",
+   "x": "フィラデルフィア・イーグルスのランニングバック。The Profileが2025年9月に投資先を報じ、Sportico(2026-10-26)も同じ報道を引いてAnthropic出資者に挙げた。本人の公式発表ではない。",
+   "c": "報道",
+   "src": [
+    [
+     "The Profile(2025-09-03)",
+     "https://readtheprofile.com/p/saquon-barkley-investment-portfolio"
+    ],
+    [
+     "Sportico(2026-10-26)",
+     "https://www.sportico.com/business/tech/2026/anthropic-ipo-investors-profit-barkley-tepper-nfl-sports-1234956526/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-05-20",
+   "t": "Tom Brady(元NFL選手) → Catena Labs(出資 シード1,800万ドル(a16z crypto主導)に個人投資家として参加)",
+   "x": "AIで動く銀行を作るとするCatena Labsの発表に、エンジェル投資家としてトム・ブレイディの名前が出る。",
+   "c": "公式",
+   "src": [
+    [
+     "Catena Labs発表(Business Wire、2025-05-20)",
+     "https://www.businesswire.com/news/home/20250520361792/en"
+    ],
+    [
+     "Fortune(2025-05-20)",
+     "https://fortune.com/crypto/2025/05/20/sean-neville-catena-labs-18-million-a16z-breyer-circle-coinbase-tom-brady"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-03-04",
+   "t": "Kevin Love(NBA選手) → Aescape(出資 8,300万ドルの戦略ラウンド(Valor主導)に既存投資家として参加)",
+   "x": "AIで施術するマッサージロボットの会社。会社の発表に、既存投資家としてNBAのケビン・ラブが名前入り。",
+   "c": "公式",
+   "src": [
+    [
+     "Aescape発表(Business Wire、2025-03-04)",
+     "https://www.businesswire.com/news/home/20250304931224/en/Aescape-Secures-83MM-in-Strategic-Funding-Announces-U.S.-Expansion-with-Equinox"
+    ],
+    [
+     "Bloomberg(2025-03-04)",
+     "https://www.bloomberg.com/news/articles/2025-03-04/ai-massage-startup-raises-83-million-brings-robots-to-equinox"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2025-02-11",
+   "t": "Giannis Antetokounmpo(NBA選手。BYL Ventures)・Alex Morgan(サッカー選手。Trybe Ventures)・Nico Rosberg(元F1王者)・Pat Cummins(クリケット選手)・Edouard Mendy・Aïssa Mandi(サッカー選手)・Ciryl Gane(UFC。LORi6 Ventures経由) → ScorePlay(出資 シリーズA 1,300万ドル(20VC主導)に参加)",
+   "x": "スポーツ団体向けにAIで映像・写真を整理・配信するScorePlayの会社発表に、選手個人や選手のファンドの名前が並ぶ。",
+   "c": "公式",
+   "src": [
+    [
+     "ScorePlay発表(2025-02-11)",
+     "https://www.scoreplay.io/blog/scoreplay-raises-13-million-series-a-funding"
+    ],
+    [
+     "CNBC(2025-02-11)",
+     "https://www.cnbc.com/2025/02/11/ai-scoreplay-funding-rounding.html"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2024-08-06",
+   "t": "ピーター・デン(Peter Deng): OpenAI → (移籍先は報道なし)(OpenAIのコンシューマー製品担当VP(退社))",
+   "x": "2023年入社のChatGPT担当VPが退社。The Information報道。移籍先は未確認",
+   "c": "報道",
+   "src": [
+    [
+     "SiliconANGLE(2024-08-06)",
+     "https://siliconangle.com/?p=666213"
+    ],
+    [
+     "Engadget(2024-08)",
+     "https://www.engadget.com/ai/two-more-openai-leaders-are-leaving-the-company-110012003.html"
+    ]
+   ],
+   "k": "moves"
+  },
+  {
+   "d": "2024-02-13",
+   "t": "アンドレイ・カルパシー(Andrej Karpathy): OpenAI → (退社・個人の活動へ)(OpenAIの研究者(2度目の退社))",
+   "x": "2度目のOpenAI退社。本人は「事件や問題が理由ではない」とXで説明。個人の活動に取り組むと発表(のちEureka Labsを創業)。",
+   "c": "本人の発言",
+   "src": [
+    [
+     "本人のX(2024-02-14)",
+     "https://x.com/karpathy/status/1757600075281547344"
+    ],
+    [
+     "TechCrunch(2024-02-13)",
+     "https://techcrunch.com/2024/02/13/andrej-karpathy-is-leaving-openai-again-but-he-says-there-was-no-drama"
+    ]
+   ],
+   "k": "moves",
+   "q": "I left OpenAI yesterday. ... nothing \"happened\""
+  },
+  {
+   "d": "2024-01-24",
+   "t": "Kevin Durant(NBA選手)・Rich Kleiman(35V) → Arcee AI(出資 シード550万ドルに参加(35Vの金額は非公表))",
+   "x": "企業向けの小さな言語モデルを作るArcee AIのシード。TechCrunchの投資家一覧に35Vが入る。Hugging FaceのCEOも出資。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2024-01-24)",
+     "https://techcrunch.com/2024/01/24/arcee-is-a-secure-enterprise-focused-platform-for-building-genai/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2023-09-19",
+   "t": "Shaquille O'Neal(元NBA選手) → Edsoma(出資 シード250万ドルを主導(本人の金額は非公表))",
+   "x": "子ども向けのAI読み聞かせ・学習アプリ。TechCrunchによるとオニールが主導。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2023-09-19)",
+     "https://techcrunch.com/2023/09/19/why-shaquille-oneal-led-edtech-startup-edsomas-2-5m-seed-round/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2023-05-09",
+   "t": "Ashton Kutcher(俳優。Sound Ventures共同創業者)・Guy Oseary(Sound Ventures) → Anthropic(出資 2023年のシリーズCで3,500万ドル、その後も追加し合計約4.35億ドル(Bloomberg報道ベース))",
+   "x": "俳優のアシュトン・カッチャーが共同で率いたSound Venturesが、Anthropicに2023年から出資。カッチャーは2026年にSound Venturesを離れ新ファンドを立ち上げたと報じられた(TechCrunch)。2023年に立ち上げた2.4億ドルのAIファンドはOpenAI・Anthropic・Stability AIに入れたと本人側が説明。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2026-10-23)",
+     "https://techcrunch.com/2026/10/23/what-some-of-anthropics-backers-are-reportedly-worth-before-its-ipo/"
+    ],
+    [
+     "TechCrunch(2023-05-09、Sound Venturesの2.4億ドルAIファンド)",
+     "https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2023-05-09",
+   "t": "Ashton Kutcher(俳優。Sound Ventures共同創業者)・Guy Oseary(Sound Ventures) → OpenAI(出資 金額は非公表)",
+   "x": "Sound Venturesの2023年のAIファンドの最初の3社のひとつがOpenAI。カッチャーとサム・アルトマンは10年以上の知り合いと、同社のEffie Epsteinが語った。",
+   "c": "報道",
+   "src": [
+    [
+     "TechCrunch(2023-05-09)",
+     "https://techcrunch.com/2023/05/09/sound-ventures-has-already-plugged-half-its-new-240-million-ai-fund-into-three-companies/"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  },
+  {
+   "d": "2022-05-09",
+   "t": "Kevin Durant(NBA選手)・Rich Kleiman(Thirty Five Ventures) → Hugging Face(出資 シリーズC 1億ドルの既存投資家として参加(個人の金額は報道ベースで約25万ドル))",
+   "x": "Hugging Face自身の発表に、Kevin DurantとThirty Five Venturesが既存投資家として名前が出る。2026年にNVIDIAが買収で合意と報じられ、デュラントの持ち分が約6,000万ドルになるとの報道あり(完了前・報道ベース)。",
+   "c": "公式",
+   "src": [
+    [
+     "Hugging Face公式ブログ(2022-05-09)",
+     "https://huggingface.co/blog/series-c"
+    ],
+    [
+     "The Next Web(2026-08-28、約25万ドル・約6,000万ドルは報道)",
+     "https://thenextweb.com/news/kevin-durant-hugging-face-250k-european-startup-employee-equity"
+    ]
+   ],
+   "k": "money",
+   "kind": "出資"
+  }
+ ],
+ "news": [
+  {
+   "d": "2026-12-20",
+   "t": "Anthropic IPOで誕生する「1兆ドル企業」──アマゾン、アルファベット、エヌビディアなどが出資企業に与える恩恵とは - BigGo ファイナンス",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBdlNwR2E1RV9IUUJQY2ZjVE5ObzZxaEczYnFtRG9XWktrNW5RZWF4OG1FM2R3c3R1dURVX1VWN3RFSnhPczdkbklkSVRoYkE2TS1wcVZzc2ZFbVRKUGZvLUctZTNLOG50LTZ6YnBEME5pVnps?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "リリース8日前に安全基準を縮小——OpenAI・Anthropic元研究者が宣誓供述書で告発 - ai.freelance-job.com",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85WXFaNDBXeGZoSlhWNWxzVUpqU3hjemo2S2xqNkVsemJWdDFvSXFNejBReXd5MkxQYjBzeGZyMGM4Q1p5SExSYmRxTl9LWXRaUkhfUkgzaUdBQkowM2t2c1RaTWJrZ0RRVTZ2R2xR?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "OpenAIの驚異的な新音声AI、Metaの2027年への野望、MicrosoftのCopilotの苦境｜Big Technology Podcast - BigGo ファイナンス",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xMjFQQm5SSzhGVmhFTTBwU3VEb2J5VHNQbW5jRi1ZMlJNcWo5V2poc0FEVV8xZkJQU2I3Tl9ucl9mandyYmJGel9Yc0JXSEIzMV9QbE9GZmVZYVhUa3c?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "OpenAI、ChatGPTのApple Watchアプリを公開 AIエージェント「dot」と手首から通話できる【海外ニュース】 - スマートウォッチライフ",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SdFREMjkzc0lZdlE5cjFVc3BGbTFLQnltQ1VET2hSaVhlNHlKUERITWU2ZjZLY1B2b0MxUjZiMS10eW15OUV1Q2FfLVF5Zw?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "\"Biggest Change Since The Mouse\": Dell CEO On OpenAI, Anthropic's New AI Tools - NDTV",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjB2RllTbk9YLU82djlOX3RBRnBaNXUwZTVUeVJOTlBHeUpXQVNuWkQ5YVA0cVZRcWlYUVYzWkFSc29qdzBaVFNJeEtvVzBXSlk2NGw5d0p6QlhjSmh6NC1OdWMtVUZ3Yk5OZThzNWVjNnN3VXV4S2ZTclNCWElFUkcxM25RQW1HSWROeHVEc3RPaWV2TkVWSVlhZ1hXZjhVSXJ2YmZJU3N6Y3lDU3ZjYdIBuAFBVV95cUxOV2lYdFNFeXN6T0xBT0V3bGNoRVpOUEg5SEpESlhaREdtd2dtVnpoaGF4emgwNGh4SVh5UmtETDJXVnVMMXNnaU9fdkxwaGZiVkhiWnN3d2lMMmRFRVpUZTRNQ0REc2xGOEJuSzByemVRdEhZLU80VG1XeVBGN1hIY1BsdzVzZi1nWkd4T3FvOEhsWlU2WXBXamRqYVd4QzA2OG1oNTBaSHJRMFZ4Q3VKQnoxeVQzQl9X?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Neel Nanda Leaves Google DeepMind and Calls for Slowing Down AI - Brief IA",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYzhYQlNKM295RERMQmlsdHB5LTd4X2k4SFVQYTVTanBZYlhfWDRtMWhsYTQ3aV95TlpBUUdRX1pFbG5pTlJjQThTUWUzZUlnNEdvSFlVdlhnQkl6aUtmOGdoYXVQWl9KdVRnc1JzR2g2NkZyTjNkbzFRaXVRbk5GMXZlYnpHNmNWbW1XS0p6c0RESHdYaUgwTWYxWm9iV2Nl?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "MicronとAppleが米国製メモリの供給でパートナーシップを拡大／パーソナルAIエージェント「Muse」のWindowsアプリがMicrosoft Storeで提供開始：週末の「気になるニュース」一気読み！（3/4 ページ） - ITmedia PC USER - ITmedia",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NRG5vZjAzeFNYRDVfYXBSNllES3dMTUNHLWtidS04ZGxUSmZsd291UWo4Nk5mQTRVMThOSlNqT2dwX01kQkkyYnQxRXNMQThXblJVWFJOd3RwWjNNNUxScjlQWXliU0Y4T1Bz0gFrQVVfeXFMT01Ebm9mMDN4U1hENV9hcFI2WURLd0xNQ0cta2J1LThkbFRKZmx3b3VRajg2TmZBNFUxOE5KU2pPZ3BfTWRCSTJidDFFc0xBOFduUlVYUk53dHBaM001TFJyOVBZeWJTRjhPUHM?oc=5"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - TIKR.com",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeHF0MUhGbUV6Vml1Rjc1YXo2R0pYaERGOTZVOWNjcXZjTDkxc2RTcExfOEo1aDA1TEl0dEpxdmhPbG9mU0ZlRHlXTkhNZTM4czRjdlc2OXloNS1xTWhsT2ZqaDdELThoOUxpZ09YNlpXcnJJaFludTJUS2Vyc0pnSm9ydmlYNTRldS03RGhITTlqOXhtZmluSUREQnNRajJYREhjd0xXUmdTS1pOZmpRVGdHVlkzY0ZVaXhn?oc=5"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "Experts from Google, Nvidia, Qualcomm join Vietnam's global AI network - VnExpress International",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYjhqRGhqNXk0NE5CMUU2ZGYyMmpUUnJkRTBmbUFXWmFhVVFVeGNGMGEwT0lud3d6blNpaVRuLXpOb1NVMnRZcUYtcU0waGpkZXZuWGQteElrcHdZdTBhbG0zMlczUC1oM3BoR21wRmJzVnZVeTNEXzZuM1ZwcDNTTEk5UDlvQ3dCZkNuaTAteV9vZ2pOQ21tY0llNXRmWjRIdjJaNWZNU25KdGpkal9GMl9Vb25wRkpwNnB6LVF0NHdnVzVXUjQ1ajlYOFZhWm8?oc=5"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "How Anthropic Is Outearning OpenAI With 75% Fewer Users - ProPakistani",
+   "s": "Google News",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObnlsX05NLTZWUEpMMHprWDJyTnNYdFZlcGdiLXBJX0RlTU5KcXBvS3ltajl2LW5TcWlIZWhLV1JyLXBrdWN3ci1yZlk5Mkh5MVhFbXNCd1JlOHVzWW11b2RTZEdodk5rdUlKS1JQNFVlUlNxcWhKYnB1NTlsTFZpSlZEbl94YW5VMXMtV2dXZFJaZlNx0gGaAUFVX3lxTE9CbHFMUEM0V2dvdXhwSy0zY3c0Wm00Zko0OHJsbzR0c0NTdjhadWJqTXdoVWY4T28wX1V3eUl0aTQ2NExjNWZsNWJBSFl0d2VvTlhPa0ZMRjlaNFNQc19FYklldDNITGVCNGVHTnVWalo2UDFGZTFWalhjWlplQWVZWmpfY19DbV9taFpTX3VEMVVIbFRhVUxBbkE?oc=5"
+  }
+ ],
+ "counts": {
+  "updates": 9,
+  "money": 18,
+  "moves": 2,
+  "vc": 2,
+  "deep": 5,
+  "found": 32,
+  "edges": 69
+ },
+ "edge_kinds": {
+  "move": 13,
+  "inv": 49,
+  "acq": 5,
+  "deal": 2
+ },
+ "made": "2026-12-21 09:37"
+}
