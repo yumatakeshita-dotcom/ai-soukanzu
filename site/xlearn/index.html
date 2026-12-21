@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/19 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/21 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -90,6 +90,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>Cohereの文書解析(PDFなどの文書を読み取って構造化する)モデルの新版です。公式の要約文では、80言語に対応し、処理量(スループット)がほぼ4倍になったとあります。記事の本文(ベンチマークの数字・価格・提供方法)はクラウドから読み込めず、確認できていません(未確認)。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>使い方は記事本文を確認できていません(未確認)。公式ブログ(出典)を見てください</li></ol><p class="note">試し方は記事本文を確認できていないため記載しません(未確認)。公式ブログ(出典)を見てください。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://cohere.com/blog/parse-5-1" rel="noopener" target="_blank">Cohere公式ブログ(2026/12/16)</a></div>
+</article>
+<article class="card" data-co="Polygl0t(研究グループ)">
+<div class="meta"><span class="co">Polygl0t(研究グループ)</span><span class="kind">新モデル</span><span>2026-12-16</span><span class="cf cf-公式">公式</span></div>
+<h2>ポルトガル語向けのオープンなAIモデル「Tucano 3」12種類が公開</h2><p class="en">Tucano Trem3ndous: Even Better Open Source LLMs for Portuguese</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Hugging Face上の公式ブログ(2026/12/16)より:「Tucano 3として、4つの大きさのポルトガル語モデル12種類を、学習に使ったデータ・コード・学習記録・評価ファイルとともに公開します。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>ブラジルのポルトガル語に強いオープンなAIモデルです。0.5B・1.5B・4B・35B-A3B(混合専門家型)の4サイズで、それぞれ基本版・指示版・考える版(ポルトガル語で考えてから答える)があります。元のモデルはQwen3系です。すべてApache 2.0で、FP8版とGGUF版もあります。文脈の長さは前世代の4Kから32K(最大サイズは131K)に伸びました。開発側の評価(自社測定)では、9つの試験で最大モデルが指示版77.6・考える版79.7で、ポルトガル語向けの他モデルを上回りましたが、元のQwen3.6-35B-A3B(81.3/88.7)には届かないと本人たちも書いています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Faceの公式コレクション(Base・Instruct・Think)からモデルを取得して使う(公式の案内)</li><li>35B-A3Bはデモページで試せる(公式の案内)</li><li>手元で動かすならGGUF版をllama.cppで使う(公式の案内)</li></ol><p class="note">必要なPCの性能は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/blog/Polygl0t/tucano3" rel="noopener" target="_blank">Hugging Face Polygl0tブログ(2026/12/16)</a></div>
 </article>
 <article class="card" data-co="OpenRouter">
 <div class="meta"><span class="co">OpenRouter</span><span class="kind">新機能</span><span>2026-12-15</span><span class="cf cf-公式">公式</span></div>

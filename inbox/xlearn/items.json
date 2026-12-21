@@ -1217,6 +1217,30 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-19"
+  },
+  {
+   "id": "2026-12-16-polygl0t-tucano3",
+   "kind": "新モデル",
+   "company": "Polygl0t(研究グループ)",
+   "date": "2026-12-16",
+   "title_en": "Tucano Trem3ndous: Even Better Open Source LLMs for Portuguese",
+   "title_ja": "ポルトガル語向けのオープンなAIモデル「Tucano 3」12種類が公開",
+   "translation_ja": "Hugging Face上の公式ブログ(2026/12/16)より:「Tucano 3として、4つの大きさのポルトガル語モデル12種類を、学習に使ったデータ・コード・学習記録・評価ファイルとともに公開します。」",
+   "what_ja": "ブラジルのポルトガル語に強いオープンなAIモデルです。0.5B・1.5B・4B・35B-A3B(混合専門家型)の4サイズで、それぞれ基本版・指示版・考える版(ポルトガル語で考えてから答える)があります。元のモデルはQwen3系です。すべてApache 2.0で、FP8版とGGUF版もあります。文脈の長さは前世代の4Kから32K(最大サイズは131K)に伸びました。開発側の評価(自社測定)では、9つの試験で最大モデルが指示版77.6・考える版79.7で、ポルトガル語向けの他モデルを上回りましたが、元のQwen3.6-35B-A3B(81.3/88.7)には届かないと本人たちも書いています。",
+   "howto": [
+    "Hugging Faceの公式コレクション(Base・Instruct・Think)からモデルを取得して使う(公式の案内)",
+    "35B-A3Bはデモページで試せる(公式の案内)",
+    "手元で動かすならGGUF版をllama.cppで使う(公式の案内)"
+   ],
+   "howto_note": "必要なPCの性能は未確認です。",
+   "sources": [
+    [
+     "Hugging Face Polygl0tブログ(2026/12/16)",
+     "https://huggingface.co/blog/Polygl0t/tucano3"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-21"
   }
  ]
 }
