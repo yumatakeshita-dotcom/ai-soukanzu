@@ -39,6 +39,18 @@ def has_src(it):
     return False
 
 
+PLAN_DAYS = 60  # 公式・開示で確かめた予定は、この日数先まで「予定」として取り込む(2026/12/21追加)
+
+
+def is_planned(it, today=None):
+    """未来の日付でも、公式・開示の出典つきで60日以内なら「予定」(例: 12/31付の退任)。True/False"""
+    today = today or today_jst()
+    d = parse_date(it.get('date')) if it.get('date') not in (None, '') else None
+    if d is None or d <= today + datetime.timedelta(days=1):
+        return False
+    return it.get('confidence') in ('公式', '開示') and has_src(it) and (d - today).days <= PLAN_DAYS
+
+
 def hold_reason(it, today=None):
     """保留にする理由(日本語の短い文)。問題がなければ None"""
     today = today or today_jst()
@@ -49,6 +61,6 @@ def hold_reason(it, today=None):
         d = parse_date(raw)
         if d is None:
             return f'日付の書式が読めない(YYYY-MM-DD・YYYY-MM・YYYY のどれか): {raw}'
-        if d > today + datetime.timedelta(days=1):
+        if d > today + datetime.timedelta(days=1) and not is_planned(it, today):
             return f'日付が先(未来): {d}'
     return None
