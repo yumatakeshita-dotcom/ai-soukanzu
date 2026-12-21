@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-22",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "アジム・プレムジ氏の基金(外部LPなし)",
+   "fund": "Premji Invest 第5号ファンド",
+   "gp": "Premji Invest(米国事業)",
+   "size": "15億ドル(報道ベース。年最大6億ドル・約25社に投資)",
+   "startup": "",
+   "date": "2026-12-02",
+   "note": "プレムジ氏の基金資金で、AI・半導体・ロボットに投資。過去にAnthropicへ出資",
+   "src": [
+    [
+     "American Bazaar(2026-12-02)",
+     "https://americanbazaaronline.com/2026/12/02/premji-invest-1-5-billion-fund-ai-investments-493657/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "lp": "LP(米国防総省・SBAの制度で認可。個別名は未公表)",
+   "fund": "AE Ventures Fund III",
+   "gp": "AE Industrial Partners(AE Ventures)",
+   "size": "3.3億ドル超(SBAの融資見込みを含む・最終クローズ)",
+   "startup": "",
+   "date": "2026-12-15",
+   "note": "国防・産業分野のVC。SBICCT制度で認可された最初の資金の一つ",
+   "src": [
+    [
+     "Business Wire(2026-12-15)",
+     "https://www.financialcontent.com/article/bizwire-2026-12-15-ae-industrial-partners-closes-330-million-venture-fund-iii-to-back-founders-rebuilding-americas-industrial-base"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "lp": "リード・ホフマン氏、スチュワート・バターフィールド氏、エヴァン・シャープ氏ほか",
+   "fund": "Wisdom Ventures 第2号ファンド",
+   "gp": "Wisdom Ventures(ブラッドリー・ホロウィッツ氏ら)",
+   "size": "7,770万ドル(目標5,000万ドル。報道・本人の投稿)",
+   "startup": "",
+   "date": "2026-05-08",
+   "note": "AI×健康・ウェルビーイング。LP名は報道ベース(本文は未確認・決まった日付は媒体で数日ずれ)",
+   "src": [
+    [
+     "X @elatable ブラッドリー・ホロウィッツ(2026-05-08)",
+     "https://x.com/elatable/status/2052543162250596833"
+    ],
+    [
+     "SGI Europe(2026-05)",
+     "https://www.sgieurope.com/financing/wisdom-ventures-a-777-million-bet-on-ai-wellbeing/121245.article"
+    ]
+   ],
+   "confidence": "本人の発言",
+   "quote": "we've closed Wisdom Ventures Fund II and raised $77.7m (against our target of $50m.)",
+   "backfill": true
+  }
+ ],
+ "notes": "Xの対象アカウント(vc)は約150件。記事からたどって確かめた投稿は1件(Horowitz本人の投稿、対象一覧のアカウントではない)。Premji・AEは本文を開いて確認。Wisdomの記事本文は403で未確認(X本人投稿で確認)。SBJ Capital・Carousel・TJC・AIPはPE/中小企業向けでAI・VCと関係薄いため除外。Atinum・Artha・Planet Aは既出。日本のVC・LPの新着は見つからず。バックフィル2026-05分1件。"
+}
