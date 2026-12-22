@@ -146,6 +146,13 @@ def main():
         if x.get('numbers'):
             line += ' ' + json.dumps(x['numbers'], ensure_ascii=False)
         print(line)
+    # 契約残・設備投資の数字の差分(2026/12/22追加)。失敗しても開示ウォッチは止めない
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import metrics_watch
+        metrics_watch.run(U)
+    except Exception as e:
+        print('数字の差分は今回は見られませんでした:', e)
 
 
 if __name__ == '__main__':
