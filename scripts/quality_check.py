@@ -6,6 +6,7 @@
   - 出典切れ: 出典(src)が無い・URLが http で始まらない(この項目は取り込まれない)。--urls を付けると、URLを実際に開いて確かめる(上限あり)
   - 日付のずれ: 日付が書式どおりでない・今日より先・5年より前(さかのぼりの項目を除く)・項目の日付がファイルの日付より先
   - 確かさ(confidence)が決まった言葉でない・無い
+  - 出典URLが401/403/429で断られたものは「確認待ち」(リンク切れの「注意」と分ける。sec.gov は環境変数 SEC_UA を使う。2026/12/23)
   - 重複: 別のファイルに同じ内容(種類+名前+最初の出典URL)がある。同じ名前の組で、すでに finds.js にあるもの(別の出典)は「情報」として出す
 結果は inbox/quality/日付.md と .json に足す(同じ日は -2)。取り込み(9:13)は止めない・壊さない: これは知らせるだけ。
 使い方:
@@ -73,10 +74,17 @@ def check(today, url_limit):
             urls_done += 1
             u = srcs[0][1]
             try:
-                req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (quality-check)'})
+                ua = 'Mozilla/5.0 (quality-check)'
+                if 'sec.gov' in u:  # SECは名前とメールの入った User-Agent を求める(値は環境変数。記録には書かない)
+                    ua = os.environ.get('SEC_UA', '').strip() or ua
+                req = urllib.request.Request(u, headers={'User-Agent': ua})
                 urllib.request.urlopen(req, timeout=12).close()
             except Exception as e:
-                rows.append(('注意', f, title, f'出典URLが開けなかった({str(e)[:50]})。クラウドの許可外のこともある: {u[:80]}'))
+                code = getattr(e, 'code', None)
+                if code in (401, 403, 429):  # 相手が自動の取得を断っているだけ。リンク切れとは分ける(2026/12/23)
+                    rows.append(('確認待ち', f, title, f'出典URLは自動では開けなかった(HTTP {code})。公式のページのこともある。人が開いて確かめる: {u[:80]}'))
+                else:
+                    rows.append(('注意', f, title, f'出典URLが開けなかった({str(e)[:50]})。クラウドの許可外のこともある: {u[:80]}'))
         d = parse_date(it.get('date'))
         if it.get('date') in (None, ''):
             rows.append(('注意', f, title, '日付が無い'))
@@ -112,11 +120,11 @@ def to_md(now, n, rows):
     prob = [r for r in rows if r[0] == '問題']
     warn = [r for r in rows if r[0] == '注意']
     L = [f'# 品質チェックの記録 {now:%Y-%m-%d %H:%M}(日本時間)', '',
-         f'**結果: ' + ('問題あり' if prob else ('注意あり' if warn else 'すべて順調')) + f'**(まだサイトに入っていない候補 {n} 件 / 問題 {len(prob)} / 注意 {len(warn)} / 情報 {sum(r[0]=="情報" for r in rows)})', '',
+         f'**結果: ' + ('問題あり' if prob else ('注意あり' if warn else 'すべて順調')) + f'**(まだサイトに入っていない候補 {n} 件 / 問題 {len(prob)} / 注意 {len(warn)} / 情報 {sum(r[0]=="情報" for r in rows)} / 確認待ち {sum(r[0]=="確認待ち" for r in rows)})', '',
          '取り込み(9:13)は止めません。この記録は知らせるだけで、inbox/ のファイルは書き換えていません。', '']
     if rows:
         L += ['| 判定 | ファイル | 項目 | ひとこと |', '|---|---|---|---|']
-        for r in sorted(rows, key=lambda r: ['問題', '注意', '情報'].index(r[0])):
+        for r in sorted(rows, key=lambda r: ['問題', '注意', '確認待ち', '情報'].index(r[0])):
             L.append('| ' + ' | '.join(str(x).replace('|', '/') for x in r) + ' |')
     return '\n'.join(L) + '\n'
 
