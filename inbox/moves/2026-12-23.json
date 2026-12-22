@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-23",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Emmett Shear",
+   "name_ja": "エメット・シア",
+   "from": "Twitch",
+   "to": "OpenAI",
+   "role": "暫定CEO",
+   "date": "2023-11-20",
+   "note": "オルトマン解任後にOpenAIの暫定CEOに就任。数日で解任が覆り、短期間で終わった(本文は検索結果の要約で確認)。",
+   "backfill": true,
+   "src": [
+    [
+     "Variety(2023-11-20)",
+     "https://variety.com/2023/digital/news/microsoft-openai-sam-altman-emmett-shear-1235801612/"
+    ],
+    [
+     "CNBC(2023-11-20)",
+     "https://www.cnbc.com/2023/11/20/ousted-openai-head-sam-altman-to-lead-microsofts-new-ai-team-ceo-nadella-says.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Sam Altman / Greg Brockman",
+   "name_ja": "サム・アルトマン/グレッグ・ブロックマン",
+   "from": "OpenAI",
+   "to": "Microsoft",
+   "role": "新しいAI研究チームの責任者(発表)",
+   "date": "2023-11-20",
+   "note": "ナデラCEOが就任を発表。11/22にアルトマンがOpenAIに復帰し、実現せず(本文は検索結果の要約で確認)。",
+   "backfill": true,
+   "src": [
+    [
+     "Variety(2023-11-20)",
+     "https://variety.com/2023/digital/news/microsoft-openai-sam-altman-emmett-shear-1235801612/"
+    ],
+    [
+     "CNBC(2023-11-20)",
+     "https://www.cnbc.com/2023/11/20/ousted-openai-head-sam-altman-to-lead-microsofts-new-ai-team-ceo-nadella-says.html"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "過去48時間の新しい動きなし(Adam Fry・Hunter Lightman・Dor Levi・Tulloch・Neel Nanda は既に記録済み)。さかのぼり: 2023-11を調査、2件。IR: 本日の役員人事の記録のみ0件。Xは対象164アカウント、記事からたどった投稿の確認は今回なし。YouTubeは見ていない。fetchできない媒体(techflowpost)あり。"
+}
