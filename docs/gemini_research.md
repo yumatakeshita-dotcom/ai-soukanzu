@@ -127,3 +127,6 @@ Gemini API で調べても、Geminiアプリ・NotebookLM の履歴には残ら�
 - 毎週月曜の見張り役の記録(`inbox/watchdog/日付.md`)の最後に、先週のGemini使用回数・やり直し・宿題リストの消化が付く(`scripts/gemini_usage_summary.py`。単独でも動く)
 - 有料にした場合の金額は `limits.json` の `assumed_price`(**仮定**。公式の料金表で確かめた値ではない)から出す目安。回数を主に見る
 - 注意: 回数は `inbox/gemini/usage.jsonl` で数えるので、定期タスクが inbox/gemini/ を commit・push しないと、別の日・別の環境の分は引き継がれない(同じ実行の中では効く)
+
+## 枠切れの日はWebSearchで調べる(2026/12/23追加)
+Geminiが全モデルで断られた日は、その日のテーマと宿題を WebSearch(mode は extended、会社名・日付など具体的な言葉)で調べる。出典を `curl` で実際に開き、会社名・相手・日付が書いてあるものだけ inbox/money・inbox/moves に足す(足すだけ)。日付の年に注意(例: LSEG×Microsoft は「12月12日(月)」で2022年の発表。2026年のものではない)。溜まった分は「Geminiの枠切れ分をやり直す 毎朝」が inbox/gemini/queue_rewritten_2026-12-23.md で1日5件ずつ進める。
