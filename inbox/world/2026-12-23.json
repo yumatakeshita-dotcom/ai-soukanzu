@@ -1,3 +1,37 @@
-{"date":"2026-12-23","kind":"world","items":[
-{"type":"新しい国","country":"インドネシア","title":"data.go.idに有限会社の一覧CSVがあるとの情報","detail":"名称・住所・業種のみ。古い評価(2015年)で、今も無料かは未確認。","url":"https://2015.index.okfn.org/place/indonesia/companies/","license":"不明(要確認)","src":[["Open Knowledge Index(2015)","https://2015.index.okfn.org/place/indonesia/companies/"]],"confidence":"報道"}
-],"notes":"オーストラリアのdata.gov.auは今回403で読めず更新日は確認できず(前回12/16)。台湾の更新日も確認できず。フィリピン・ベトナムは無料の一括公開の確証なし(ベトナムは有料業者のみ)。台湾・豪の12月の大型資金調達で出典が確かなものは見つからず。"}
+{
+ "date": "2026-12-23",
+ "kind": "world",
+ "items": [
+  {
+   "type": "新しい国",
+   "country": "インドネシア",
+   "title": "インドネシアのdata.go.idは全国の会社一覧ではなく市・県ごとの集計",
+   "detail": "2026/12/23確認。PTの件数表などで、市・県単位の小さなCSV。全国一覧なし。",
+   "url": "https://data.go.id/dataset?q=perseroan+terbatas",
+   "license": "不明(各ページに明記なし)",
+   "src": [
+    [
+     "data.go.id 検索結果(2026-12-23)",
+     "https://data.go.id/dataset?q=perseroan+terbatas"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "type": "更新",
+   "country": "台湾",
+   "title": "台湾の会社登記データは不定期更新、頁面の更新時刻は2026/7/29",
+   "detail": "data.gov.twの公司登記基本資料は統一編号で引くAPI型。一括の最新日は表示なし。",
+   "url": "https://data.gov.tw/dataset/13861",
+   "license": "不明",
+   "src": [
+    [
+     "data.gov.tw 公司登記基本資料-應用二(2026-12-23確認)",
+     "https://data.gov.tw/dataset/13861"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "オーストラリアのdata.gov.auは今回403で読めず更新日は確認できず(前回12/16)。台湾の更新日も確認できず。フィリピン・ベトナムは無料の一括公開の確証なし(ベトナムは有料業者のみ)。台湾・豪の12月の大型資金調達で出典が確かなものは見つからず。 許可リストに足す候補: data.go.id は読めたため不要。www.taiwan.gov.tw と data.gov.au は403(WebFetch)で、要確認。"
+}
