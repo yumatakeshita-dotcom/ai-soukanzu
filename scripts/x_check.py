@@ -10,6 +10,12 @@
   python3 scripts/x_check.py https://x.com/jack/status/20  # 投稿を見る
 
 できないこと: ログインが要る検索やタイムラインの一覧は見られない。
+2026/12/23の調査: x.com のプロフィールのページは、ログインなしだと中身のない殻(題名が「X」だけ)を返すようになった
+(X側の仕様変更。投稿の埋め込み publish.x.com/oembed は今も使える)。回避はしない。
+そのため profile() は found を null(確認不可)で返す。アカウントの確認は次の手順で行う:
+  1) WebSearch で「site:x.com 名前 公式」を検索し、プロフィールの表示名・自己紹介・最近の投稿が本人・本社のものか見る
+  2) 投稿のURLがわかれば、このスクリプトに投稿URLを渡して本文・日付を確かめる(こちらは動く)
+  3) 退職・別人・なりすましは入れない。報告に「WebSearchで確認」と書く
 投稿のURLがわからないときは、報道記事などでURLを探してから使う。
 """
 import html
@@ -37,7 +43,9 @@ def profile(handle):
     title = re.search(r"<title>([^<]*)</title>", t)
     desc = re.search(r'og:description" content="([^"]*)', t)
     title = html.unescape(title.group(1)) if title else ""
-    found = "Not Found" not in title
+    # 2026/12/23: ログインなしだと題名が「X」だけの殻が返る。その場合は確認不可(null)
+    shell = title.strip() in ("X", "")
+    found = None if shell else ("Not Found" not in title)
     return {
         "handle": handle,
         "url": f"https://x.com/{handle}",
