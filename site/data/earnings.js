@@ -164,6 +164,830 @@ const EARN={
   ['営業利益','83.3兆ウォン','11.4兆ウォン','+632%','売上の増加と同じ理由(AIメモリの需要と価格上昇、高付加価値品)。営業利益率は80%(前年47%)。会社は利益率の変化の個別の理由までは書いていない。'],
   ['純利益','39.8兆ウォン','12.6兆ウォン','+216%','説明なし。前の四半期(93.9兆ウォン)からは−58%。会社は、キオクシアへの出資で得た利益の大半を株主に還元する方針を述べている。']
  ],src:[['SK hynix 第3四半期の発表(2026/10/28)','https://news.skhynix.com/en/q3-2026-business-results/','o']]},
+ jp_8058:{p:'2026年4〜9月(2026年度の第2四半期までの累計。前年の4〜9月と比べる)',rows:[
+  ['連結純利益','6,197億円','3,558億円','+74%(計算)','会社の説明: 市況の追い風を捉え、資産の入れ替えを進めたため。内訳は、通常の利益(巡航利益)が5,391億円(前年3,148億円、+2,243億円)、資産・事業のリサイクルによる損益が1,092億円(同208億円、+884億円)、特殊要因が−286億円(同+202億円)。増えた主な理由として、エム・シー・ヘルスケアホールディングスの株式の売却益を上期に計上したことなどを挙げている。'],
+  ['営業収益キャッシュフロー','7,281億円','4,463億円','+63%(計算)','会社の説明: 同じく、市況の追い風と資産入替が堅調に進んだため。通期の見通しは1.38兆円に上方修正。']
+ ],src:[['三菱商事 2026年度第2四半期 決算説明会資料(2026/11/4)','https://www.mitsubishicorp.com/jp/ja/ir/library/meetings/pdf/261104/20261104j.pdf','o']]},
+ us_ABBV:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$174.0億','$157.8億','+10%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net revenues for Skyrizi increased 23% for the three months and 25% for the nine months ended September 30, 2026 primarily driven by continued strong market share uptake as well as market growth across all indications.'],
+  ['営業利益','$62.7億','$19.0億','+229%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$42.2億','$1.9億','+2168%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AbbVie Inc. 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm','f']]},
+ us_ABNB:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$48.7億','$41.0億','+19%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$20.2億','$16.2億','+24%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$18.9億','$13.7億','+38%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in FCF was driven by higher net income, partially offset by working capital outflows, including the impact from the continued expansion of RNPL and purchase of property in New York in July 2026.']
+ ],src:[['Airbnb, Inc. 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm','f']]},
+ us_ABT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$130.1億','$113.7億','+14%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Sales of Diagnostic Products primarily increased as a result of the acquisition of Exact Sciences, while growth in Medical Devices and Established Pharmaceutical Products reflected higher sales of new and existing products.'],
+  ['営業利益','$13.6億','$20.6億','−34%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$9.2億','$16.4億','−44%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ABBOTT LABORATORIES 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/1800/000162828026070154/abt-20260930.htm','f']]},
+ us_ACN:{p:'3か月間(期末 2026-11-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$194.4億','$187.4億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$33.4億','$28.7億','+16%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$24.4億','$22.1億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Accenture plc 10-Q(2026-12-17)','https://www.sec.gov/Archives/edgar/data/1467373/000146737326000057/acn-20261130.htm','f']]},
+ us_ADBE:{p:'3か月間(期末 2026-08-28。前年の同じ時期と比べる)',rows:[
+  ['売上','$67.6億','$59.9億','+13%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Sales and marketing expenses increased during the three and nine months ended August 28, 2026 as compared to the three and nine months ended August 29, 2025 primarily due to increases in advertising expenses and compensation costs.'],
+  ['営業利益','$23.5億','$21.7億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$18.3億','$17.7億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ADOBE INC. 10-Q(2026-09-22)','https://www.sec.gov/Archives/edgar/data/796343/000079634326000156/adbe-20260828.htm','f']]},
+ us_ADI:{p:'3か月間(期末 2026-08-01。前年の同じ時期と比べる)',rows:[
+  ['売上','$40.2億','$28.8億','+40%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$16.1億','$8.2億','+97%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$13.4億','$5.2億','+158%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ANALOG DEVICES INC 10-K(2026-11-24)','https://www.sec.gov/Archives/edgar/data/6281/000000628126000089/adi-20261031.htm','f']]},
+ us_ADP:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$54.9億','$51.8億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$11.3億','$10.1億','+11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AUTOMATIC DATA PROCESSING INC 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/8670/000000867026000044/adp-20260930.htm','f']]},
+ us_AJG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$39.8億','$33.6億','+18%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$4.0億','$2.7億','+48%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Arthur J. Gallagher & Co. 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/354190/000162828026070650/ajg-20260930.htm','f']]},
+ us_AMAT:{p:'3か月間(期末 2026-07-26。前年の同じ時期と比べる)',rows:[
+  ['売上','$91.2億','$73.0億','+25%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$30.8億','$22.3億','+38%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): AGS’ operating income for fiscal 2026 increased compared to the prior year primarily due to higher revenue from services and spares and favorable changes in product mix, partially offset by higher expense related to an increase in headcount to support business growth.'],
+  ['純利益','$25.4億','$17.8億','+43%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Cash provided by operating activities in fiscal 2026 was higher compared to the prior year primarily due to higher net income and lower payments for income taxes, partially offset by a higher accounts receivable balance and higher vendor payments.']
+ ],src:[['APPLIED MATERIALS INC /DE 10-K(2026-12-11)','https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm','f']]},
+ us_AMGN:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$103.7億','$95.6億','+8%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Total product sales increased 8% for the three months ended September 30, 2026, driven by volume growth.'],
+  ['営業利益','$37.1億','$25.3億','+47%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$38.6億','$32.2億','+20%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AMGEN INC 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/318154/000031815426000155/amgn-20260930.htm','f']]},
+ us_AMT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$27.9億','$27.2億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.7億','$12.3億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.8億','$9.1億','−14%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AMERICAN TOWER CORP /MA/ 10-Q(2026-10-27)','https://www.sec.gov/Archives/edgar/data/1053507/000105350726000157/amt-20260930.htm','f']]},
+ us_ANET:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$36.6億','$23.1億','+58%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$16.4億','$9.8億','+68%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$15.6億','$8.5億','+83%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Arista Networks, Inc. 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm','f']]},
+ us_APH:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$102.3億','$61.9億','+65%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$30.2億','$17.0億','+77%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease in Operating expenses as a percentage of net sales and increase in Operating income as a percentage of net sales for the third quarter of 2026 was primarily driven by strong operating performance and disciplined cost control, which generated strong operating leverage on the significant growth experienced during the period, and to a lesser extent, due to a net benefit of $15.'],
+  ['純利益','$20.3億','$12.5億','+63%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AMPHENOL CORP /DE/ 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/820313/000110465926120646/aph-20260930x10q.htm','f']]},
+ us_APP:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$21.8億','$14.1億','+55%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$17.1億','$10.8億','+58%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$14.4億','$8.4億','+72%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AppLovin Corp 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/1751008/000175100826000069/app-20260930.htm','f']]},
+ us_AXP:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$112.3億','$104.2億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$16.4億','$9.2億','+79%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$37.1億','$29.0億','+28%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): In both 2026 and 2025, the net cash provided by operating activities was driven by cash generated from net income for the period and higher net operating liabilities, primarily driven by higher book overdrafts due to timing differences arising in the ordinary course of business.']
+ ],src:[['AMERICAN EXPRESS CO 10-Q(2026-10-23)','https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm','f']]},
+ us_BA:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$241.9億','$232.7億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$3.5億','−$47.8億','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','−$1.2億','−$53.4億','赤字が縮小','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['BOEING CO 10-Q(2026-10-27)','https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm','f']]},
+ us_BAC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$299.6億','$290.4億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$69.3億','$83.3億','−17%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease in net income for the three-month period was primarily due to higher noninterest expense and lower noninterest income, partially offset by higher net interest income.']
+ ],src:[['BANK OF AMERICA CORP /DE/ 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/70858/000007085826000548/bac-20260930.htm','f']]},
+ us_BAM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$21.5億','$12.5億','+72%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Management fee revenue increased by $33 million due to net inflows from BWS, $28 million attributable to inflows and NAV increases from our infrastructure and energy perpetual strategies and $14 million from higher trading prices of BIP, BEP, and BBUC.'],
+  ['純利益','$30.0億','$6.9億','+333%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Brookfield Asset Management Ltd. 10-Q(2026-11-09)','https://www.sec.gov/Archives/edgar/data/1937926/000162828026071827/bam-20260930.htm','f']]},
+ us_BKNG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$88.9億','$90.1億','−1%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Advertising and other revenues increased year-over-year for these periods due to growth at OpenTable and growth in advertising revenues at Booking.'],
+  ['営業利益','$34.2億','$34.8億','−2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.0億','$4.5億','+12%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Booking Holdings Inc. 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm','f']]},
+ us_BLK:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$77.5億','$65.1億','+19%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$23.3億','$19.6億','+19%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Nonoperating income (expense), less net income (loss) attributable to NCI - CIPs increased $227 million from the three months ended September 30, 2025, driven primarily by noncash pre-tax gains in connection with the Company\'s minority investments in Securitize Corp.'],
+  ['純利益','$16.6億','$13.2億','+25%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Nonoperating income (expense), less net income (loss) attributable to NCI - CIPs increased $227 million from the three months ended September 30, 2025, driven primarily by noncash pre-tax gains in connection with the Company\'s minority investments in Securitize Corp.']
+ ],src:[['BlackRock, Inc. 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm','f']]},
+ us_BMY:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$130.7億','$122.2億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$14.0億','$12.9億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$21.6億','$22.0億','−2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['BRISTOL MYERS SQUIBB CO 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/14272/000001427226000024/bmy-20260930.htm','f']]},
+ us_BNY:{p:'3か月間(期末 2018-06-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$28.9億','','前年の数字を取れず','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$16.9億','$14.4億','+17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Bank of New York Mellon Corp 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/1390777/000139077726000120/bk-20260930.htm','f']]},
+ us_BX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$30.6億','$30.9億','−1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$6.6億','$6.2億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Blackstone Inc. 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/1393818/000119312526451802/d179995d10q.htm','f']]},
+ us_C:{p:'3か月間(期末 2025-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$220.9億','$202.1億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$37.5億','$32.4億','+16%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income increased 40% versus the prior-year period on a reported basis, driven by higher revenues, lower expenses and a lower effective tax rate, partially offset by a higher provision for credit losses.']
+ ],src:[['CITIGROUP INC 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm','f']]},
+ us_CAT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$206.8億','$176.4億','+17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$42.1億','$30.5億','+38%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$32.9億','$23.0億','+43%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CATERPILLAR INC 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm','f']]},
+ us_CB:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$161.9億','$161.5億','+0%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$28.4億','$28.0億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Chubb Ltd 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/896159/000089615926000021/cb-20260930.htm','f']]},
+ us_CDNS:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$16.3億','$13.4億','+22%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Revenue growth in China was primarily driven by increased demand for, and our ability to deliver, our IP and hardware offerings in that region, while growth in Japan and Other Asia was primarily driven by increased demand for software product offerings, and our ability to deliver IP offerings.'],
+  ['営業利益','$4.3億','$4.3億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$2.9億','$2.9億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CADENCE DESIGN SYSTEMS INC 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm','f']]},
+ us_CEG:{p:'3か月間(期末 2026-06-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$75.0億','$61.0億','+23%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$5.8億','$9.5億','−39%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.1億','$8.4億','−39%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Constellation Energy Corp 10-Q(2026-11-09)','https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm','f']]},
+ us_CI:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$736.8億','$697.5億','+6%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Pharmacy revenues increased 5% and 7% for the three and nine months ended, respectively, primarily reflecting changes in claims composition (defined in the "Segment Reporting" section) within our Pharmacy Benefit Services operating segment.'],
+  ['営業利益','$24.0億','$25.8億','−7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Shareholders\' net income increased 1% for the nine months ended, reflecting higher consolidated income from operations (+7%) (see discussion of segment 35 results in the "Segment Reporting" section) and higher net investment performance (+1%), primarily offset by the absence of an after-tax gain on sale of businesses recognized in 2025 (-7%).'],
+  ['純利益','$14.4億','$18.7億','−23%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Shareholders\' net income decreased 23% for the three months ended, primarily reflecting the absence of an after-tax gain on sale of businesses recognized in the third quarter of 2025 (-13%) and lower net investment performance (-6%).']
+ ],src:[['Cigna Group 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1739940/000173994026000071/ci-20260930.htm','f']]},
+ us_CL:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$53.7億','$51.3億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$10.9億','$10.6億','+3%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Excluding these charges, Operating profit increased 5% to $1,117 in the third quarter of 2026 from $1,059 in the third quarter of 2025 due to an increase in Gross profit, partially offset by an increase in Selling, general and administrative expenses.'],
+  ['純利益','$7.5億','$7.3億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['COLGATE PALMOLIVE CO 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/21665/000002166526000048/cl-20260930.htm','f']]},
+ us_CMCSA:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$293.0億','$312.0億','−6%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Consolidated revenue decreased for the three months ended September 30, 2026 compared to the same period in 2025 primarily driven by a decrease due to the Versant Separation, a decrease due to the sale of our Sky operations in Germany and a decrease in the Connectivity & Platforms business, partially offset by an increase in the Content & Experiences business.'],
+  ['営業利益','$53.2億','$55.3億','−4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$34.5億','$33.3億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['COMCAST CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/1166691/000162828026066863/cmcsa-20260930.htm','f']]},
+ us_CME:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$17.4億','$15.4億','+13%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): During the third quarter and first nine months of 2026, overall market data and information services revenues increased when compared with the same periods in 2025, largely due to higher usage of certain products, increased demand by new customer segments, and price increases for certain products.'],
+  ['営業利益','$11.4億','$9.7億','+17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$10.4億','$9.1億','+14%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): This was partially offset by lower equity in net earnings (losses) of unconsolidated subsidiaries as a result of the sale of our OSTTRA joint venture which occurred in the fourth quarter of 2025.']
+ ],src:[['CME GROUP INC. 10-Q(2026-10-23)','https://www.sec.gov/Archives/edgar/data/1156375/000115637526000068/cme-20260930.htm','f']]},
+ us_COF:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$163.4億','$153.6億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$35.4億','$31.9億','+11%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income for our Domestic Card business decreased in the third quarter of 2026 compared to the third quarter of 2025 primarily driven by: 23 Capital One Financial Corporation (COF) Table of Contents • Higher non-interest expense primarily driven by growth in our portfolio, including the addition of Brex, as well as continued investment in technology and higher marketing spend.']
+ ],src:[['CAPITAL ONE FINANCIAL CORP 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/927628/000092762826000152/cof-20260930.htm','f']]},
+ us_COP:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$194.3億','$150.3億','+29%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$40.0億','$17.3億','+132%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CONOCOPHILLIPS 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1163165/000116316526000045/cop-20260930.htm','f']]},
+ us_COST:{p:'3か月間(期末 2026-11-22。前年の同じ時期と比べる)',rows:[
+  ['売上','$757.7億','$673.1億','+13%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$29.2億','$24.6億','+19%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$25.1億','$20.0億','+26%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase was primarily due to higher net income and favorable changes in other operating assets and liabilities, largely driven by changes in receivables and timing of certain payments.']
+ ],src:[['COSTCO WHOLESALE CORP /NEW 10-Q(2026-12-16)','https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm','f']]},
+ us_CRWD:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$15.8億','$12.3億','+28%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in subscription cost of revenue was primarily due to an increase in cloud hosting and related services costs of $11.'],
+  ['営業利益','−$76万','−$6,222万','赤字が縮小','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$2,486万','−$2,678万','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CrowdStrike Holdings, Inc. 10-Q(2026-11-23)','https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/crwd-20261031.htm','f']]},
+ us_CSCO:{p:'3か月間(期末 2026-10-24。前年の同じ時期と比べる)',rows:[
+  ['売上','$185.2億','$148.8億','+24%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$56.0億','$33.6億','+66%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$45.5億','$28.6億','+59%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CISCO SYSTEMS, INC. 10-Q(2026-11-17)','https://www.sec.gov/Archives/edgar/data/858877/000085887726000185/csco-20261024.htm','f']]},
+ us_CSX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$40.2億','$35.9億','+12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Trucking Revenue Trucking revenue increased $20 million versus the prior year primarily due to higher fuel surcharge.'],
+  ['営業利益','$15.7億','$10.9億','+44%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$10.5億','$6.9億','+52%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CSX CORP 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/277948/000027794826000040/csx-20260930.htm','f']]},
+ us_CTAS:{p:'3か月間(期末 2026-08-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$30.1億','$27.2億','+11%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The resulting increase in operating income as a percent of revenue was primarily due to more efficient usage of in-service inventory, strategic sourcing initiatives, efficiency gains and improved leverage of fixed costs.'],
+  ['営業利益','$7.1億','$6.2億','+15%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The resulting increase in operating income as a percent of revenue was primarily due to more efficient usage of in-service inventory, strategic sourcing initiatives, efficiency gains and improved leverage of fixed costs.'],
+  ['純利益','$5.5億','$4.9億','+12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Diluted earnings per share increased primarily due to the increase in net income.']
+ ],src:[['CINTAS CORP 10-Q(2026-10-07)','https://www.sec.gov/Archives/edgar/data/723254/000072325426000047/ctas-20260831.htm','f']]},
+ us_CVS:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$1,084.0億','$1,028.7億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$35.7億','−$32.1億','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$21.7億','−$39.8億','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CVS HEALTH Corp 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/64803/000006480326000108/cvs-20260930.htm','f']]},
+ us_CVX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$678.0億','$497.3億','+36%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$99.2億','$35.4億','+180%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['CHEVRON CORP 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm','f']]},
+ us_DDOG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$12.0億','$8.9億','+35%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Approximately 70% of the increase in revenue was attributable to growth from existing customers, and the remaining 30% was attributable to growth from new customers.'],
+  ['営業利益','$7,471万','−$581万','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$1.2億','$3,388万','+249%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Datadog, Inc. 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm','f']]},
+ us_DE:{p:'3か月間(期末 2026-08-02。前年の同じ時期と比べる)',rows:[
+  ['売上','$126.1億','$120.2億','+5%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net Sales and Revenues Net Sales (Equipment Operations) Net Income (Attributable to Deere & Company) Diluted Earnings Per Share (EPS) ($ per share) Net sales and revenues increased 4% in 2026 primarily due to higher sales volumes, favorable price realization of 2%, and the positive effects of foreign currency translation of 2%.'],
+  ['営業利益','$35.2億','$26.5億','+33%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating profit decreased primarily due to lower sales volumes/ sales mix and higher production costs, partially offset by favorable price realization.'],
+  ['純利益','$13.8億','$12.9億','+7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net Sales and Revenues Net Sales (Equipment Operations) Net Income (Attributable to Deere & Company) Diluted Earnings Per Share (EPS) ($ per share) Net sales and revenues increased 4% in 2026 primarily due to higher sales volumes, favorable price realization of 2%, and the positive effects of foreign currency translation of 2%.']
+ ],src:[['DEERE & CO 10-K(2026-12-17)','https://www.sec.gov/Archives/edgar/data/315189/000110465926138268/de-20261101x10k.htm','f']]},
+ us_DHR:{p:'3か月間(期末 2026-09-25。前年の同じ時期と比べる)',rows:[
+  ['売上','$65.5億','$60.5億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.4億','$11.5億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$12.3億','$9.1億','+36%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['DANAHER CORP /DE/ 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/313616/000031361626000199/dhr-20260925.htm','f']]},
+ us_DIS:{p:'3か月間(期末 2026-06-27。前年の同じ時期と比べる)',rows:[
+  ['売上','$252.5億','$236.5億','+7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Aside from these impacts, service revenues increased due to growth in resorts and vacations and theme park admissions revenue, higher subscription and affiliate fees and, to a lesser extent, an increase in content sales.'],
+  ['営業利益','$55.5億','$45.8億','+21%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating Income from Entertainment Segment operating income increased $769 million, to $5,443 million from $4,674 million, due to an increase in subscription and affiliate fees and higher content sales revenue, partially offset by higher operating costs.'],
+  ['純利益','$26.4億','$52.6億','−50%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The net income and EPS decreases were due to the comparison to tax benefits recognized in the prior year related to a change in Hulu’s U.']
+ ],src:[['Walt Disney Co 10-K(2026-11-17)','https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/dis-20261003.htm','f']]},
+ us_DUK:{p:'3か月間(期末 2026-03-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$90.0億','$82.2億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$27.2億','$23.4億','+16%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$15.5億','$13.8億','+12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Partially offset by: • a $436 million increase in net income, after adjustment for non-cash items, primarily due to the recovery of infrastructure investments to reliably serve customers in our growing jurisdictions and improved weather, partially offset by interest expense and operation and maintenance expense, including storm costs.']
+ ],src:[['Duke Energy CORP 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1326160/000132616026000051/duk-20260930.htm','f']]},
+ us_ECL:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$46.9億','$41.6億','+13%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Food & Beverage organic sales increased 8% and 6% in the third quarter and first nine months of 2026, respectively, driven by new business wins and pricing.'],
+  ['営業利益','$8.1億','$7.6億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.5億','$5.8億','−6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ECOLAB INC. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/31462/000162828026068208/ecl-20260930.htm','f']]},
+ us_ELV:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$514.3億','$507.1億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.7億','$12.9億','−2%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating loss decreased primarily due to a decrease in unallocated corporate expenses.'],
+  ['純利益','$13.7億','$11.9億','+15%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in shareholders’ net income for the three months ended September 30, 2026 was primarily due to increased investment income and lower amortization of other intangible assets.']
+ ],src:[['Elevance Health, Inc. 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/1156039/000115603926000071/elv-20260930.htm','f']]},
+ us_EMR:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$52.0億','$48.5億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.4億','$6.1億','+22%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['EMERSON ELECTRIC CO 10-K(2026-11-09)','https://www.sec.gov/Archives/edgar/data/32604/000003260426000054/emr-20260930.htm','f']]},
+ us_EOG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$85.5億','$58.5億','+46%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$35.9億','$18.4億','+95%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$27.8億','$14.7億','+89%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['EOG RESOURCES INC 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/821189/000082118926000227/eog-20260930.htm','f']]},
+ us_EPD:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$179.5億','$120.2億','+49%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$19.9億','$16.9億','+18%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating income Operating income for the three and nine months ended September 30, 2026 increased $304 million and $892 million, respectively, when compared to the same periods in 2025 due to the previously described quarter-to-quarter and period-to-period changes.'],
+  ['純利益','$16.2億','$13.4億','+21%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ENTERPRISE PRODUCTS PARTNERS L.P. 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/1061219/000106121926000031/epd-20260930.htm','f']]},
+ us_EQIX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$25.7億','$23.2億','+11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$6.0億','$4.7億','+27%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$4.9億','$3.7億','+31%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['EQUINIX INC 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1101239/000110123926000180/eqix-20260930.htm','f']]},
+ us_ETN:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$89.5億','$69.9億','+28%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$8.5億','$5.7億','+49%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$10.8億','$10.1億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Eaton Corp plc 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm','f']]},
+ us_FCX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$75.5億','$69.7億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$23.5億','$19.7億','+19%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): These improvements, driven primarily by higher average realized copper and molybdenum prices, helped offset lower operating income from Indonesia during the continued ramp-up of the Grasberg Block Cave underground mine and higher costs for energy (primarily diesel) and other inputs.'],
+  ['純利益','$11.7億','$6.7億','+74%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['FREEPORT-MCMORAN INC 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/831259/000083125926000051/fcx-20260930.htm','f']]},
+ us_FDX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$228.6億','$204.3億','+12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Domestic segment revenue increased 10% and 12%, respectively, in the three- and four-month periods ended September 30, 2026 primarily due to improved package base yields, higher fuel surcharges, and increased package volumes.'],
+  ['営業利益','$10.7億','$9.7億','+10%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Domestic segment operating income increased 7% and 29%, respectively, in the three- and four-month periods ended September 30, 2026 due to higher package yields and volume.'],
+  ['純利益','$2.9億','$9.2億','−68%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['FEDEX CORP 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1048911/000104891126000131/fdx-20260930.htm','f']]},
+ us_FTNT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$20.8億','$17.2億','+20%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Product revenue increased 37% and 43% during the three and nine months ended September 30, 2026, respectively, compared to the same periods last year, primarily driven by hardware revenue growth resulting from higher average selling prices resulting from customer demand for higher performance products and recent pricing actions, as well as higher unit shipments year over year.'],
+  ['営業利益','$7.0億','$5.5億','+29%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$6.4億','$4.7億','+34%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Fortinet, Inc. 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/1262039/000126203926000027/ftnt-20260930.htm','f']]},
+ us_GD:{p:'3か月間(期末 2026-10-04。前年の同じ時期と比べる)',rows:[
+  ['売上','$145.7億','$129.1億','+13%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$15.3億','$13.3億','+15%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$12.3億','$10.6億','+16%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['GENERAL DYNAMICS CORP 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/40533/000004053326000038/gd-20261004.htm','f']]},
+ us_GE:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$141.2億','$121.8億','+16%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Equipment revenue increased, driven by increased engine deliveries and improved pricing.'],
+  ['営業利益','$58.7億','$57.6億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$22.9億','$21.6億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['GENERAL ELECTRIC CO 10-Q(2026-10-20)','https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm','f']]},
+ us_GEV:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$126.4億','$99.7億','+27%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$13.9億','$3.7億','+281%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$12.9億','$4.5億','+186%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['GE Vernova Inc. 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm','f']]},
+ us_GILD:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$83.0億','$77.7億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$34.6億','$33.3億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$24.3億','$30.5億','−20%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease was primarily due to: • Net losses from equity securities in 2026 compared to net gains in 2025; • Higher operating expenses; and • Higher income tax expense; partially offset by • Higher revenues; and • Lower acquired in-process research and development (“IPR&D”) expenses.']
+ ],src:[['GILEAD SCIENCES, INC. 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/882095/000088209526000039/gild-20260930.htm','f']]},
+ us_GLW:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$48.5億','$41.0億','+18%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): For the three months ended September 30, 2026, cost of sales increased $465 million, or 18%, when compared to the same period in 2025, primarily driven by the increase in net sales as discussed above.'],
+  ['営業利益','$9.1億','$5.9億','+55%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$6.8億','$4.3億','+58%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Optical Communications The increase in segment net income for both the three and nine month periods was primarily driven by strong incremental profit on higher revenue, as described above.']
+ ],src:[['CORNING INC /NY 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm','f']]},
+ us_GM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$500.1億','$485.9億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$36.0億','$10.8億','+234%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): In the nine months ended September 30, 2026, Interest income and other non-operating income, net decreased primarily due to: (1) $0.'],
+  ['純利益','$33.4億','$13.3億','+151%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['General Motors Co 10-Q(2026-10-20)','https://www.sec.gov/Archives/edgar/data/1467858/000146785826000059/gm-20260930.htm','f']]},
+ us_GS:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$186.8億','$151.8億','+23%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net revenues in Platform Solutions were significantly lower, primarily reflecting net markdowns related to the Apple Card loan portfolio, which was transferred to held for sale in the fourth quarter of 2025.'],
+  ['純利益','$52.9億','$41.0億','+29%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['GOLDMAN SACHS GROUP INC 10-Q(2026-11-02)','https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm','f']]},
+ us_HCA:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$198.5億','$191.6億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$15.8億','$16.4億','−4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['HCA Healthcare, Inc. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/860730/000119312526437871/hca-20260930.htm','f']]},
+ us_HD:{p:'3か月間(期末 2026-11-01。前年の同じ時期と比べる)',rows:[
+  ['売上','$434.0億','$413.5億','+5%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net sales also increased due to sales from new stores and branches.'],
+  ['営業利益','$54.8億','$53.5億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$37.1億','$36.0億','+3%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in diluted earnings per share was primarily driven by higher net earnings during the third quarter of fiscal 2026.']
+ ],src:[['HOME DEPOT, INC. 10-Q(2026-11-20)','https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm','f']]},
+ us_HLT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$33.2億','$31.2億','+7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Revenues from our comparable hotels in our ownership segment increased $7 million for the nine months ended September 30, 2026, on a currency neutral basis, primarily due to an increase in food and beverage revenue.'],
+  ['営業利益','$9.1億','$7.8億','+17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.4億','$4.2億','+28%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Hilton Worldwide Holdings Inc. 10-Q(2026-10-27)','https://www.sec.gov/Archives/edgar/data/1585689/000158568926000054/hlt-20260930.htm','f']]},
+ us_HPE:{p:'3か月間(期末 2026-07-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$122.1億','$91.4億','+34%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in product and service revenue was primarily led by revenue attributable to Juniper Networks.'],
+  ['営業利益','$13.9億','$2.5億','+464%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$15.4億','$3.0億','+405%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Hewlett Packard Enterprise Co 10-K(2026-12-14)','https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm','f']]},
+ us_HWM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$27.0億','$20.9億','+29%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$7.8億','$5.4億','+43%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.7億','$3.9億','+47%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Howmet Aerospace Inc. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/4281/000000428126000036/hwm-20260930.htm','f']]},
+ us_IBM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$171.0億','$163.3億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$21.9億','$17.4億','+26%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Equity Total equity increased $3,466 million from December 31, 2025, primarily driven by net income of $5,571 million and an increase in common stock issuances of $1,821 million, partially offset by dividends paid of $4,762 million.']
+ ],src:[['INTERNATIONAL BUSINESS MACHINES CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/51143/000005114326000095/ibm-20260930.htm','f']]},
+ us_ICE:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$36.3億','$30.1億','+21%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): For the three-month period, the increase in revenues was primarily due to the FTSE® indices fee increases.'],
+  ['営業利益','$14.1億','$11.7億','+20%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): We have financed our operations, growth and cash needs primarily through income from operations and borrowings under our various debt facilities.'],
+  ['純利益','$9.4億','$8.2億','+15%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease for the nine months ended September 30, 2026 was primarily related to our share of net losses of Bakkt recorded when the investment was classified as an equity method investment, partially offset by an increase in net income of OCC.']
+ ],src:[['Intercontinental Exchange, Inc. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1571949/000157194926000015/ice-20260930.htm','f']]},
+ us_INTU:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$43.5億','$38.9億','+12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Our Global Business Solutions segment revenue increased 15% during the quarter due to growth in our Online Ecosystem revenue from growth in QuickBooks Online Accounting, money, and payroll.'],
+  ['営業利益','$8.7億','$5.3億','+63%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in operating income was due to the increase in revenue described above, partially offset by an increase in expenses.'],
+  ['純利益','$7.0億','$4.5億','+56%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in net income was due to the increase in operating income described above and the increase in interest and other income, partially offset by an increase in income tax expense and interest expense.']
+ ],src:[['INTUIT INC. 10-Q(2026-11-19)','https://www.sec.gov/Archives/edgar/data/896878/000089687826000045/intu-20261031.htm','f']]},
+ us_ISRG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$30.5億','$25.1億','+22%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in instruments and accessories revenue was primarily driven by approximately 14% higher da Vinci procedure volume, higher da Vinci instruments and accessories revenue per procedure, driven by the da Vinci 5 and da Vinci SP instruments and accessories mix, and approximately 31% higher Ion procedure volume.'],
+  ['営業利益','$5.9億','$7.6億','−22%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.2億','$7.0億','−26%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['INTUITIVE SURGICAL INC 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/1035267/000103526726000071/isrg-20260930.htm','f']]},
+ us_ITW:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$42.4億','$40.6億','+4%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): In the third quarter, Selling, administrative, and research and development expenses as a percent of operating revenue was higher in 2026 primarily due to higher employee-related expenses and selling and advertising expenses, partially offset by benefits from the Company\'s enterprise initiatives.'],
+  ['営業利益','$11.8億','$11.1億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$8.6億','$8.2億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ILLINOIS TOOL WORKS INC 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/49826/000004982626000060/itw-20260930.htm','f']]},
+ us_JCI:{p:'3か月間(期末 2026-06-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$66.1億','$60.5億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$2.4億','$2.5億','−7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.5億','$7.0億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Johnson Controls International plc 10-K(2026-11-12)','https://www.sec.gov/Archives/edgar/data/833444/000083344426000108/jci-20260930.htm','f']]},
+ us_JNJ:{p:'3か月間(期末 2026-09-27。前年の同じ時期と比べる)',rows:[
+  ['売上','$254.0億','$239.9億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$58.3億','$56.5億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$2.1億','$51.5億','−96%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['JOHNSON & JOHNSON 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm','f']]},
+ us_JPM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$501.7億','$464.3億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$153.1億','$143.9億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['JPMORGAN CHASE & CO 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/19617/000162828026069523/jpm-20260930.htm','f']]},
+ us_KKR:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$45.6億','$55.3億','−17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$11.6億','$9.0億','+29%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income (loss) attributable to redeemable noncontrolling interests decreased for the three months ended September 30, 2026 , as compared to the three months ended September 30, 2025 , primarily due to a lower level of investment income from investment activities at these consolidated investment funds and other investment vehicles in the current period.']
+ ],src:[['KKR & Co. Inc. 10-Q(2026-11-09)','https://www.sec.gov/Archives/edgar/data/1404912/000140491226000034/kkr-20260930.htm','f']]},
+ us_KLAC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$41.4億','$32.1億','+29%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$1.9億','$2.6億','−25%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$15.5億','$11.2億','+38%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Despite these dynamics, we delivered higher revenue and net income in the three months ended September 30, 2026 compared to the three months ended June 30, 2026 and September 30, 2025, driven by increased sales volume and disciplined cost management.']
+ ],src:[['KLA CORP 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm','f']]},
+ us_KMI:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$45.3億','$41.5億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$11.6億','$10.6億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.6億','$6.3億','+22%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['KINDER MORGAN, INC. 10-Q(2026-10-23)','https://www.sec.gov/Archives/edgar/data/1506307/000150630726000132/kmi-20260930.htm','f']]},
+ us_KO:{p:'3か月間(期末 2026-10-02。前年の同じ時期と比べる)',rows:[
+  ['売上','$133.8億','$124.5億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$44.6億','$39.8億','+12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in operating income was primarily driven by an increase in concentrate sales volume of 6%, favorable price/mix and lower commodity costs, partially offset by increased marketing spending and higher operating expenses.'],
+  ['純利益','$40.1億','$37.0億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['COCA COLA CO 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/21344/000162828026067844/ko-20261002.htm','f']]},
+ us_LIN:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$94.0億','$86.2億','+9%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Sales grew 3% from higher price attainment and 2% from higher volumes primarily driven by the electronics, chemicals and energy, and manufacturing end markets.'],
+  ['営業利益','$21.5億','$23.7億','−9%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Adjusted operating profit growth was driven by higher pricing and productivity initiatives, partially offset by cost inflation.'],
+  ['純利益','$16.9億','$19.3億','−12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease was due to lower net income - Linde plc partially offset by lower diluted shares outstanding.']
+ ],src:[['LINDE PLC 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1707925/000162828026068079/lin-20260930.htm','f']]},
+ us_LITE:{p:'3か月間(期末 2026-09-26。前年の同じ時期と比べる)',rows:[
+  ['売上','$12.6億','$5.3億','+137%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$3.6億','$670万','+5270%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$3.6億','$420万','+8479%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Lumentum Holdings Inc. 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm','f']]},
+ us_LLY:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$244.0億','$176.0億','+39%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$64.5億','$55.8億','+16%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income and earnings per share for the three and nine months ended September 30, 2026 increased primarily due to higher gross margin, partially offset by higher acquired IPR&D charges, research and development expenses, and marketing, selling, and administrative expenses.']
+ ],src:[['ELI LILLY & Co 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/59478/000005947826000108/lly-20260930.htm','f']]},
+ us_LMT:{p:'3か月間(期末 2026-09-27。前年の同じ時期と比べる)',rows:[
+  ['売上','$207.1億','$186.1億','+11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$24.4億','$22.8億','+7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): RMS’ operating profit during the quarter ended September 27, 2026 increased $18 million, or 4%, compared to the same period in 2025, primarily due to a $40 million favorable profit adjustment upon the resolution of a contracting matter, offset by unfavorable profit adjustments of $45 million on Heavy Lift and Seahawk programs in the third quarter of 2026.'],
+  ['純利益','$18.4億','$16.2億','+14%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['LOCKHEED MARTIN CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm','f']]},
+ us_LOW:{p:'3か月間(期末 2026-10-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$227.6億','$208.1億','+9%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Gross margin as a percentage of sales decreased 90 basis points in the first nine months of 2026 compared to 2025, primarily due to the same factors that impacted gross margin for the third quarter.'],
+  ['営業利益','$25.8億','$24.8億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$16.7億','$16.2億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['LOWES COMPANIES INC 10-Q(2026-11-25)','https://www.sec.gov/Archives/edgar/data/60667/000006066726000130/low-20261030.htm','f']]},
+ us_LRCX:{p:'3か月間(期末 2026-09-27。前年の同じ時期と比べる)',rows:[
+  ['売上','$82.2億','$53.2億','+54%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$32.8億','$18.3億','+80%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$27.5億','$15.7億','+76%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['LAM RESEARCH CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm','f']]},
+ us_MA:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$98.1億','$86.0億','+14%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$58.6億','$50.6億','+16%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$46.3億','$39.3億','+18%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Mastercard Inc 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1141391/000114139126000124/ma-20260930.htm','f']]},
+ us_MAR:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$70.0億','$64.9億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.7億','$11.8億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.9億','$7.3億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MARRIOTT INTERNATIONAL INC /MD/ 10-Q(2026-11-02)','https://www.sec.gov/Archives/edgar/data/1048286/000104828626000043/mar-20260930.htm','f']]},
+ us_MCD:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$71.6億','$70.8億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$36.0億','$33.6億','+7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in non-GAAP operating margin was primarily due to higher Other operating income.'],
+  ['純利益','$24.9億','$22.8億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MCDONALDS CORP 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm','f']]},
+ us_MCK:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$1,109.6億','$1,031.5億','+8%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Revenues for the three and six months ended September 30, 2026 was also favorably impacted by growth in our Oncology & Multispecialty segment primarily due to higher specialty pharmaceutical sales.'],
+  ['営業利益','$16.0億','$14.1億','+14%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$12.2億','$11.1億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MCKESSON CORP 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/927653/000092765326000281/mck-20260930.htm','f']]},
+ us_MCO:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$20.2億','$20.1億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$9.1億','$9.2億','−1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.3億','$6.5億','+14%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MOODYS CORP /DE/ 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/1059556/000162828026066731/mco-20260930.htm','f']]},
+ us_MDLZ:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$99.7億','$97.4億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$17.6億','$7.4億','+136%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Currency-related items increased operating income by $14 million due to favorable currency translation rate changes, as the impact of extreme pricing in Argentina was not material.'],
+  ['純利益','$13.1億','$7.4億','+76%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Mondelez International, Inc. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1103982/000162828026068256/mdlz-20260930.htm','f']]},
+ us_MDT:{p:'3か月間(期末 2026-10-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$93.6億','$89.6億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$33.3億','$16.9億','+98%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$28.0億','$13.7億','+104%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Medtronic plc 10-Q(2026-12-02)','https://www.sec.gov/Archives/edgar/data/1613103/000162828026076741/mdt-20261030.htm','f']]},
+ us_MELI:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$107.5億','$74.1億','+45%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): This increase in Commerce revenues was primarily attributable to: ■ an increase of $3,683 million and $1,355 million in our Commerce services revenues for the nine and three-month periods ended September 30, 2026, respectively, mainly related to a 41% and 38% increase in gross merchandise volume.'],
+  ['営業利益','$6.8億','$7.2億','−7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$4.5億','$4.2億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MERCADOLIBRE INC 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm','f']]},
+ us_MMM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$65.8億','$65.2億','+1%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Organic sales increased in electrical markets, industrial adhesives and tapes, abrasives, personal safety, industrial specialties, and automotive aftermarket driven by progress on commercial excellence and innovation; market weakness in roofing granules and fire safety resulted in decreased sales.'],
+  ['営業利益','$15.6億','$14.5億','+8%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Business segment operating income margins increased YoY, driven by benefits from growth and net productivity.'],
+  ['純利益','$13.7億','$8.3億','+65%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['3M CO 10-Q(2026-10-20)','https://www.sec.gov/Archives/edgar/data/66740/000006674026000311/mmm-20260930.htm','f']]},
+ us_MNST:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$25.6億','$22.0億','+17%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net sales increased primarily due to increased worldwide sales of our Monster Energy® brand energy drinks as a result of increased consumer demand.'],
+  ['営業利益','$7.2億','$6.8億','+6%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in operating income for the Monster Energy® Drinks segment was primarily the result of an increase in net sales.'],
+  ['純利益','$5.7億','$5.2億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Monster Beverage Corp 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/865752/000110465926123503/mnst-20260930x10q.htm','f']]},
+ us_MO:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$61.3億','$60.7億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$33.1億','$32.3億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$25.2億','$23.8億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ALTRIA GROUP, INC. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/764180/000076418026000114/mo-20260930.htm','f']]},
+ us_MPC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$560.3億','$348.1億','+61%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$104.5億','$27.1億','+285%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$74.5億','$13.7億','+444%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income attributable to noncontrolling interests decreased $142 million mainly due to a decrease in MPLX’s net income for the three months ended September 30, 2026, driven by gains on sales of assets in the prior year.']
+ ],src:[['Marathon Petroleum Corp 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1510295/000151029526000071/mpc-20260930.htm','f']]},
+ us_MRK:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$180.8億','$172.8億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$50.6億','$57.9億','−12%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Merck & Co., Inc. 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm','f']]},
+ us_MRNA:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$13.1億','$10.2億','+29%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): For the three months ended September 30, 2026, total revenue increased by $297 million, or 29%, compared to the same period in 2025, primarily driven by a $300 million, or 31%, increase in net product sales.'],
+  ['営業利益','$1.3億','−$2.6億','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$1.6億','−$2.0億','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Moderna, Inc. 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/1682852/000168285226000197/mrna-20260930.htm','f']]},
+ us_MRSH:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$68.6億','$63.5億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.2億','$11.7億','+4%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$8.1億','$7.5億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MARSH & MCLENNAN COMPANIES, INC. 10-Q(2026-10-15)','https://www.sec.gov/Archives/edgar/data/62709/000006270926000258/mrsh-20260930.htm','f']]},
+ us_MRVL:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$31.6億','$20.7億','+52%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Sales from the communications and other end market decreased by 9%, primarily due to temporary softness and product transitions.'],
+  ['営業利益','$6.4億','$3.6億','+80%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$6.9億','$19.0億','−64%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Marvell Technology, Inc. 10-Q(2026-12-01)','https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm','f']]},
+ us_MS:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$203.4億','$182.2億','+12%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$49.1億','$46.1億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['MORGAN STANLEY 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/895421/000089542126000293/ms-20260930.htm','f']]},
+ us_MSI:{p:'3か月間(期末 2026-10-03。前年の同じ時期と比べる)',rows:[
+  ['売上','$33.8億','$30.1億','+12%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$7.8億','$7.7億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.1億','$5.6億','−9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Motorola Solutions, Inc. 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/68505/000006850526000044/msi-20261003.htm','f']]},
+ us_NEE:{p:'3か月間(期末 2026-03-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$61.0億','$60.0億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$22.1億','$22.6億','−2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$21.8億','$8.3億','+162%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): FPL\'s increase in net income for the three and nine months ended September 30, 2026 was primarily driven by continued investments in plant in service and other property.']
+ ],src:[['NEXTERA ENERGY INC 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/753308/000075330826000081/nee-20260930.htm','f']]},
+ us_NEM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$63.6億','$55.2億','+15%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$24.8億','$18.3億','+35%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Excluding the impacts of the events noted above, Net income (loss) attributable to Newmont stockholders increased for the three months ended September 30, 2026, compared to the same period in 2025, primarily due to a net increase in Sales, largely reflecting higher average realized gold and silver prices partially offset by lower sales volumes for gold.']
+ ],src:[['NEWMONT Corp /DE/ 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/1164727/000116472726000043/nem-20260930.htm','f']]},
+ us_NET:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$7.8億','$5.6億','+39%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','−$6,793万','−$3,746万','赤字が拡大','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','−$3,406万','−$129万','赤字が拡大','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Cloudflare, Inc. 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm','f']]},
+ us_NFLX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$128.7億','$115.1億','+12%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$44.6億','$32.5億','+37%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$36.6億','$25.5億','+44%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income fo r the three months ended September 30, 2026 increased by $1,117 million as compared to the prior comparative period, primarily due to a $1,210 million increase in operating income, driven by a $1,364 million increase in revenues and an $85 million decrease in cost of revenues.']
+ ],src:[['NETFLIX INC 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/1065280/000106528026000291/nflx-20260930.htm','f']]},
+ us_NOC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$111.2億','$104.2億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.7億','$12.4億','+2%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Year to Date Year to date 2026 operating income increased $114 million, or 4 percent, primarily due to $511 million of higher segment operating income largely driven by the prior year B-21 loss provision at Aeronautics Systems, partially offset by the prior year $231 million gain on the training services divestiture and a $164 million decrease in the FAS/CAS operating adjustment.'],
+  ['純利益','$11.2億','$11.0億','+2%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net Earnings Current Quarter Third quarter 2026 net earnings increased $24 million, or 2 percent, primarily due to a $49 million decrease in income tax expense, a $31 million increase in the non-operating FAS pension benefit and a $27 million increase in operating income, partially offset by an $86 million decrease in Other, net largely driven by favorable returns on marketable securities in the prior year.']
+ ],src:[['NORTHROP GRUMMAN CORP /DE/ 10-Q(2026-10-20)','https://www.sec.gov/Archives/edgar/data/1133421/000113342126000038/noc-20260930.htm','f']]},
+ us_NOW:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$41.1億','$34.1億','+21%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$3.9億','$5.7億','−33%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$2.8億','$5.0億','−45%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ServiceNow, Inc. 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm','f']]},
+ us_NSC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$35.3億','$31.0億','+14%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Railway operating revenues were higher in both periods, driven by increased average revenue per unit, reflecting higher fuel surcharge revenue, and increased volume.'],
+  ['営業利益','$11.5億','$11.0億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.6億','$7.1億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['NORFOLK SOUTHERN CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/702165/000162828026066836/nsc-20260930.htm','f']]},
+ us_ORLY:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$51.2億','$47.1億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$11.0億','$9.8億','+13%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.9億','$7.3億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['O REILLY AUTOMOTIVE INC 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/898173/000089817326000053/orly-20260930x10q.htm','f']]},
+ us_PANW:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$34.5億','$24.7億','+39%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$9,600万','$3.1億','−69%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$4.8億','$3.3億','+44%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Palo Alto Networks Inc 10-Q(2026-11-19)','https://www.sec.gov/Archives/edgar/data/1327567/000132756726000033/panw-20261031.htm','f']]},
+ us_PEP:{p:'3か月間(期末 2026-09-05。前年の同じ時期と比べる)',rows:[
+  ['売上','$252.7億','$239.4億','+6%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): PFNA 12 Weeks Net revenue decreased slightly, primarily driven by unfavorable net pricing, partially offset by an increase in organic volume.'],
+  ['営業利益','$42.6億','$35.7億','+19%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$30.5億','$26.0億','+17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['PEPSICO INC 10-Q(2026-10-08)','https://www.sec.gov/Archives/edgar/data/77476/000007747626000048/pep-20260905.htm','f']]},
+ us_PFE:{p:'3か月間(期末 2026-09-27。前年の同じ時期と比べる)',rows:[
+  ['売上','$165.8億','$166.5億','−0%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$32.4億','$35.4億','−8%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income reflected higher non-cash intangible asset impairments and lower upfront in-licensing payments (primarily $650 million to Innovent in 2026 compared with $1.']
+ ],src:[['PFIZER INC 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/78003/000007800326000127/pfe-20260927.htm','f']]},
+ us_PG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$232.8億','$223.9億','+4%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in net sales was due to a unit volume increase of 2.'],
+  ['営業利益','$59.4億','$58.6億','+1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$47.3億','$47.5億','−0%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net earnings decreased 1% to $868 million due to a 150 basis-point decline in net earnings margin, partially offset by an increase in net sales.']
+ ],src:[['PROCTER & GAMBLE Co 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/pg-20260930.htm','f']]},
+ us_PGR:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$231.9億','$225.1億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$25.4億','$26.1億','−3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['PROGRESSIVE CORP/OH/ 10-Q(2026-11-02)','https://www.sec.gov/Archives/edgar/data/80661/000008066126000379/pgr-20260930.htm','f']]},
+ us_PH:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$59.9億','$50.8億','+18%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$14.1億','$11.8億','+19%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$8.8億','$8.1億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Parker-Hannifin Corp 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/76334/000007633426000172/ph-20260930.htm','f']]},
+ us_PLD:{p:'3か月間(期末 2026-03-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$23.0億','$21.4億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.1億','$8.8億','+38%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$9.8億','$5.9億','+66%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Prologis, Inc. 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1045609/000119312526436160/pld-20260930.htm','f']]},
+ us_PLTR:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$23.1億','$11.8億','+96%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$10.8億','$3.9億','+176%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$11.3億','$4.8億','+137%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Palantir Technologies Inc. 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm','f']]},
+ us_PM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$114.4億','$108.5億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$48.7億','$42.6億','+14%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$33.1億','$34.8億','−5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Philip Morris International Inc. 10-Q(2026-10-23)','https://www.sec.gov/Archives/edgar/data/1413329/000162828026066976/pm-20260930.htm','f']]},
+ us_PNC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$65.6億','$59.1億','+11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$20.8億','$18.1億','+15%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['PNC FINANCIAL SERVICES GROUP, INC. 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/713676/000162828026069377/pnc-20260930.htm','f']]},
+ us_PSX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$505.4億','$345.1億','+46%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$56.2億','$1.3億','+4123%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in net income attributable to Phillips 66 in the third quarter of 2026 was primarily due to improved realized margins for our Refining segment and a before-tax impairment of $948 million recorded in the third quarter of 2025 related to our equity investment in WRB Refining LP (WRB).']
+ ],src:[['Phillips 66 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm','f']]},
+ us_PWR:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$120.1億','$76.3億','+57%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$10.3億','$5.2億','+98%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in operating income and operating margin for the three months ended September 30, 2026 was primarily due to the increased revenues and improved execution across our electric and power generation services.'],
+  ['純利益','$6.9億','$3.4億','+105%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['QUANTA SERVICES, INC. 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1050915/000105091526000041/pwr-20260930.htm','f']]},
+ us_QCOM:{p:'3か月間(期末 2026-06-28。前年の同じ時期と比べる)',rows:[
+  ['売上','$99.5億','$103.7億','−4%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Key items from fiscal 2026 included: • QCT revenues decreased by 3% in fiscal 2026 compared to the prior year, due to lower handsets revenues, partially offset by higher automotive and IoT revenues.'],
+  ['営業利益','$16.3億','$27.6億','−41%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$20.0億','$26.7億','−25%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['QUALCOMM INC/DE 10-K(2026-11-04)','https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm','f']]},
+ us_RCL:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$55.9億','$51.4億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$18.7億','$17.0億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$17.3億','$15.8億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ROYAL CARIBBEAN CRUISES LTD 10-Q(2026-10-27)','https://www.sec.gov/Archives/edgar/data/884887/000088488726000044/rcl-20260930.htm','f']]},
+ us_REGN:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$51.2億','$37.5億','+36%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$20.5億','$10.3億','+99%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$19.5億','$14.6億','+33%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['REGENERON PHARMACEUTICALS, INC. 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/872589/000087258926000034/regn-20260930.htm','f']]},
+ us_ROST:{p:'3か月間(期末 2026-08-01。前年の同じ時期と比べる)',rows:[
+  ['売上','$62.6億','$55.3億','+13%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The 8% increase in comp store sales was primarily driven by an approximately 6% increase in traffic and 2% increase in basket.'],
+  ['営業利益','$11.0億','$6.4億','+73%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating income as a percentage of sales increased by approximately 70 basis points for the three month period ended October 31, 2026 compared to the three month period ended November 1, 2025, primarily driven by the decrease in cost of goods sold as a percentage of sales period-over-period.'],
+  ['純利益','$8.5億','$5.1億','+68%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ROSS STORES, INC. 10-Q(2026-12-07)','https://www.sec.gov/Archives/edgar/data/745732/000074573226000050/rost-20261031.htm','f']]},
+ us_RSG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$52.0億','$48.3億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$9.2億','$8.4億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.9億','$5.5億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['REPUBLIC SERVICES, INC. 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/1060391/000106039126000327/rsg-20260930.htm','f']]},
+ us_RTX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$249.7億','$224.8億','+11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$33.4億','$25.2億','+32%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in commercial aerospace operating profit was driven by the higher sales volume discussed above and favorable mix.'],
+  ['純利益','$25.8億','$19.2億','+35%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['RTX Corp 10-Q(2026-10-20)','https://www.sec.gov/Archives/edgar/data/101829/000010182926000031/rtx-20260930.htm','f']]},
+ us_SBUX:{p:'3か月間(期末 2026-06-28。前年の同じ時期と比べる)',rows:[
+  ['売上','$93.2億','$94.6億','−1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$9.8億','$9.4億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$10.5億','$5.6億','+87%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The change was primarily driven by higher net earnings and favorable changes in working capital, primarily related to income taxes payable and inventories, partially offset by the impact of non-cash adjustments to net earnings, primarily driven by the gain associated with the divestiture of our China retail operations, lower non-cash lease costs and lower disposal and impairment losses.']
+ ],src:[['STARBUCKS CORP 10-K(2026-11-12)','https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/sbux-20260927.htm','f']]},
+ us_SCCO:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$47.0億','$33.8億','+39%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$28.2億','$17.7億','+59%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$18.1億','$11.1億','+63%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SOUTHERN COPPER CORP/ 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/1001838/000110465926120639/scco-20260930x10q.htm','f']]},
+ us_SCHW:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$71.7億','$61.4億','+17%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$29.1億','$23.6億','+23%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): These increases were due primarily to growth in net income, which more than offset higher average common stockholders’ equity.']
+ ],src:[['SCHWAB CHARLES CORP 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/316709/000031670926000038/schw-20260930.htm','f']]},
+ us_SHOP:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$37.4億','$28.4億','+32%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$5.7億','$3.4億','+66%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$4.6億','$2.6億','+75%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SHOPIFY INC. 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/shop-20260930.htm','f']]},
+ us_SHW:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$68.6億','$63.6億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$13.2億','$13.0億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$8.2億','$8.3億','−1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SHERWIN WILLIAMS CO 10-Q(2026-10-27)','https://www.sec.gov/Archives/edgar/data/89800/000008980026000056/shw-20260930.htm','f']]},
+ us_SLB:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$94.5億','$89.3億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$16.5億','$13.9億','+19%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): All Other pretax operating income of $391 million decreased $23 million due to lower profitability in APS projects following the Palliser divestiture partially offset by higher profitability in Data Center Solutions as a result of the higher revenue.'],
+  ['純利益','$7.3億','$7.4億','−1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SLB LIMITED/NV 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/87347/000119312526435577/slb-20260930.htm','f']]},
+ us_SNDK:{p:'3か月間(期末 2026-10-02。前年の同じ時期と比べる)',rows:[
+  ['売上','$110.3億','$23.1億','+378%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Consumer revenue decreased 39%, or $255 million in the three months ended October 2, 2026 compared to the three months ended October 3, 2025 , primarily due to lower sales.'],
+  ['営業利益','$87.8億','$1.8億','+4889%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$81.0億','$1.1億','+7133%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Sandisk Corp 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm','f']]},
+ us_SNOW:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$17.4億','$12.1億','+43%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','−$2.2億','−$3.3億','赤字が縮小','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','−$2.3億','−$2.9億','赤字が縮小','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Snowflake Inc. 10-Q(2026-12-04)','https://www.sec.gov/Archives/edgar/data/1640147/000164014726000051/snow-20261031.htm','f']]},
+ us_SNPS:{p:'3か月間(期末 2026-07-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$24.8億','$17.4億','+42%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$3.6億','$1.7億','+116%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.5億','$2.4億','+125%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SYNOPSYS INC 10-K(2026-12-17)','https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm','f']]},
+ us_SO:{p:'3か月間(期末 2026-03-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$84.0億','$77.8億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$20.2億','$20.1億','+0%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$13.6億','$13.3億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SOUTHERN CO 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm','f']]},
+ us_SPCX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$145.8億','$55.8億','+161%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$27.9億','−$2.7億','黒字に転換','会社の説明(10-Q/10-Kより抜粋。原文・英語): Income (Loss) from Operations Income from operations for the three months ended September 30, 2026 increased by $3,064 million compared to the three months ended September 30, 2025, and income from operations for the nine months ended September 30, 2026 increased by $1,921 million compared to the nine months ended September 30, 2025 driven by the factors described above.'],
+  ['純利益','$44.0億','−$10.5億','黒字に転換','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SPACE EXPLORATION TECHNOLOGIES CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm','f']]},
+ us_SPG:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$18.1億','$16.0億','+13%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$8.0億','$8.1億','−1%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$5.7億','$7.0億','−20%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['SIMON PROPERTY GROUP INC. 10-Q(2026-11-06)','https://www.sec.gov/Archives/edgar/data/1063761/000110465926123591/spg-20260930x10q.htm','f']]},
+ us_SPGI:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$36.8億','$34.4億','+7%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Three Months Revenue increased 7% driven by increases at all of our reportable segments.'],
+  ['営業利益','$19.6億','$15.6億','+26%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$12.4億','$11.8億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['S&P Global Inc. 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/64040/000006404026000058/spgi-20260930.htm','f']]},
+ us_STX:{p:'3か月間(期末 2026-10-02。前年の同じ時期と比べる)',rows:[
+  ['売上','$42.3億','$26.3億','+61%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Revenue in the September 2026 quarter increased by $604 million compared to the June 2026 quarter, primarily due to favorable pricing actions undertaken by the Company.'],
+  ['営業利益','$20.6億','$6.9億','+197%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$17.6億','$5.5億','+221%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Seagate Technology Holdings plc 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm','f']]},
+ us_SYK:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$65.2億','$60.6億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$10.3億','$11.3億','−9%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease in Orthopaedics operating income as a percentage of net sales for the three months was primarily driven by higher selling, general and administrative expenses and higher manufacturing and supply chain costs, partially offset by higher unit volumes.'],
+  ['純利益','$7.5億','$8.6億','−12%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase was primarily due to higher net earnings partially offset by changes in working capital.']
+ ],src:[['STRYKER CORP 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/310764/000031076426000061/syk-20260930.htm','f']]},
+ us_T:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$323.2億','$307.1億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$41.0億','$61.2億','−33%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$8.9億','$93.1億','−90%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['AT&T INC. 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/732717/000073271726000372/t-20260930.htm','f']]},
+ us_TGT:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$270.7億','$252.7億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$16.7億','$9.5億','+76%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$12.1億','$6.9億','+76%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase was primarily due to higher net earnings, as well as higher accounts payable leverage that more than offset increased inventory purchases to support sales growth.']
+ ],src:[['TARGET CORP 10-Q(2026-11-25)','https://www.sec.gov/Archives/edgar/data/27419/000002741926000053/tgt-20261031.htm','f']]},
+ us_TJX:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$159.5億','$151.2億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.1億','$11.2億','+8%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$15.4億','$14.4億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['TJX COMPANIES INC /DE/ 10-Q(2026-12-01)','https://www.sec.gov/Archives/edgar/data/109198/000010919826000062/tjx-20261031.htm','f']]},
+ us_TMO:{p:'3か月間(期末 2026-09-26。前年の同じ時期と比べる)',rows:[
+  ['売上','$121.4億','$111.2億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$22.6億','$19.4億','+17%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): GAAP operating income margin and adjusted operating income margin increased in the third quarter of 2026 due primarily to very strong productivity improvements, including tariff refunds realized, offset in part by strategic investments.'],
+  ['純利益','$17.2億','$16.2億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['THERMO FISHER SCIENTIFIC INC. 10-Q(2026-10-30)','https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm','f']]},
+ us_TMUS:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$235.8億','$219.6億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$56.6億','$45.3億','+25%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$34.5億','$27.1億','+27%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase for the nine months ended September 30, 2026, was primarily from our proportionate share of net losses from the Lumos and Metronet joint ventures recognized during the current period.']
+ ],src:[['T-Mobile US, Inc. 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1283699/000128369926000129/tmus-20260930.htm','f']]},
+ us_TRV:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$124.1億','$124.7億','−0%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$9.2億','$8.9億','+3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$19.2億','$18.9億','+2%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['TRAVELERS COMPANIES, INC. 10-Q(2026-10-16)','https://www.sec.gov/Archives/edgar/data/86312/000008631226000181/trv-20260930.htm','f']]},
+ us_TT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$67.6億','$57.4億','+18%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$13.4億','$11.7億','+15%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$10.5億','$8.5億','+24%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Trane Technologies plc 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/1466258/000162828026068122/tt-20260930.htm','f']]},
+ us_TXN:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$60.5億','$47.4億','+28%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$28.7億','$16.6億','+73%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating profit increased primarily due to higher revenue and associated gross profit.'],
+  ['純利益','$24.2億','$13.6億','+78%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['TEXAS INSTRUMENTS INC 10-Q(2026-10-23)','https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm','f']]},
+ us_UNH:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$1,126.9億','$1,131.6億','−0%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$65.6億','$43.1億','+52%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$41.1億','$23.5億','+75%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['UNITEDHEALTH GROUP INC 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/731766/000073176626000266/unh-20260930.htm','f']]},
+ us_UNP:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$72.0億','$62.4億','+15%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Freight revenues increased 15% in the third quarter of 2026 compared to the same period in 2025 driven by higher fuel surcharge revenues, 6% carload growth, and core pricing gains, which more than offset an unfavorable business mix (from an increase in shipments with lower ARC, such as intermodal).'],
+  ['営業利益','$29.4億','$25.5億','+15%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$20.8億','$17.9億','+16%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['UNION PACIFIC CORP 10-Q(2026-10-22)','https://www.sec.gov/Archives/edgar/data/100885/000010088526000321/unp-20260930.htm','f']]},
+ us_UPS:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$228.5億','$214.2億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$17.4億','$18.0億','−3%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$11.6億','$13.1億','−11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['UNITED PARCEL SERVICE INC 10-Q(2026-11-04)','https://www.sec.gov/Archives/edgar/data/1090727/000162828026070246/ups-20260930.htm','f']]},
+ us_URI:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$48.9億','$42.3億','+16%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$14.1億','$11.1億','+26%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$9.2億','$7.0億','+31%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['UNITED RENTALS, INC. 10-Q(2026-10-21)','https://www.sec.gov/Archives/edgar/data/1067701/000106770126000034/uri-20260930.htm','f']]},
+ us_USB:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$79.7億','$73.3億','+9%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$22.0億','$20.0億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['US BANCORP \\DE\\ 10-Q(2026-11-05)','https://www.sec.gov/Archives/edgar/data/36104/000003610426000058/usb-20260930.htm','f']]},
+ us_V:{p:'3か月間(期末 2026-06-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$116.3億','$101.7億','+14%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net revenue increased 15% over the prior year, primarily due to the growth in nominal cross-border volume, processed transactions and nominal payments volume, partially offset by higher client incentives.'],
+  ['営業利益','$68.8億','$61.8億','+11%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$56.3億','$52.7億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['VISA INC. 10-K(2026-11-05)','https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm','f']]},
+ us_VLO:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$461.0億','$321.7億','+43%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$90.7億','$15.1億','+501%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Renewable Diesel segment operating income increased by $381 million primarily due to higher product prices (primarily renewable diesel), partially offset by higher feedstock costs.'],
+  ['純利益','$68.3億','$10.9億','+524%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['VALERO ENERGY CORP/TX 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1035002/000162828026067679/vlo-20260930.htm','f']]},
+ us_VRT:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$43.1億','$26.8億','+61%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in sales was primarily driven by higher sales volumes, acquisition related sales of $156.'],
+  ['営業利益','$9.8億','$5.2億','+90%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$7.6億','$4.0億','+92%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['Vertiv Holdings Co 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm','f']]},
+ us_VRTX:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$34.4億','$30.8億','+12%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$7.1億','$11.9億','−40%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$6.5億','$10.8億','−40%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['VERTEX PHARMACEUTICALS INC / MA 10-Q(2026-11-03)','https://www.sec.gov/Archives/edgar/data/875320/000087532026000291/vrtx-20260930.htm','f']]},
+ us_VZ:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$343.1億','$338.2億','+1%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Consumer\'s total operating revenues increased during both the three and nine months ended September 30, 2026 compared to the similar periods in 2025 as a result of increases in Mobility and broadband service revenue and Other revenue, partially offset by a decrease in Wireless equipment revenue.'],
+  ['営業利益','$86.5億','$81.0億','+7%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$52.0億','$49.5億','+5%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['VERIZON COMMUNICATIONS INC 10-Q(2026-10-29)','https://www.sec.gov/Archives/edgar/data/732712/000073271226000052/vz-20260930.htm','f']]},
+ us_WDC:{p:'3か月間(期末 2026-10-02。前年の同じ時期と比べる)',rows:[
+  ['売上','$43.8億','$28.2億','+55%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net Revenue Comparison of Three Months Ended October 2, 2026 to Three Months Ended October 3, 2025 Net revenue increased by 55% for the three months ended October 2, 2026 from the comparable period in the prior year, driven by strong demand in our Cloud, Client and Consumer markets as further discussed below.'],
+  ['営業利益','$20.5億','$7.9億','+158%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$17.8億','$11.8億','+51%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['WESTERN DIGITAL CORP 10-Q(2026-10-23)','https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm','f']]},
+ us_WELL:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$37.2億','$26.9億','+38%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$4.1億','$2.8億','+47%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The increase in net income (loss) from noncontrolling interests is primarily related to our partners’ share of the gains on real property dispositions recognized as part of the sale of Outpatient Medical properties during the nine months ended September 30, 2026.']
+ ],src:[['WELLTOWER INC. 10-Q(2026-10-27)','https://www.sec.gov/Archives/edgar/data/766704/000076670426000046/well-20260930.htm','f']]},
+ us_WFC:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$218.7億','$214.4億','+2%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Financial performance for third quarter 2026, compared with third quarter 2025, included the following: • total revenue increased due to higher net interest income, partially offset by lower noninterest income; • noninterest expense decreased due to lower personnel expense, partially offset by higher technology, telecommunications and equipment expense; • average loans increased due to growth in our commercial and industrial and auto portfolios; and • average deposits increased driven by growth in interest-bearing deposits.'],
+  ['純利益','$59.5億','$55.9億','+6%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Net income increased in third quarter 2026, compared with the same period a year ago, predominantly due to a $567 million increase in net interest income, partially offset by a $348 million increase in provision for credit losses.']
+ ],src:[['WELLS FARGO & COMPANY/MN 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/72971/000007297126000327/wfc-20260930.htm','f']]},
+ us_WM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$68.5億','$64.4億','+6%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$12.8億','$9.9億','+29%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The $217 million increase is primarily due to the increase in income from operations, discussed above, partially offset by higher income tax expense; • Net cash provided by operating activities of $1,640 million compared to $1,592 million in the prior year period.'],
+  ['純利益','$8.2億','$6.0億','+36%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['WASTE MANAGEMENT INC 10-Q(2026-10-28)','https://www.sec.gov/Archives/edgar/data/823768/000162828026067830/wm-20260930.htm','f']]},
+ us_WMB:{p:'3か月間(期末 2026-06-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$30.5億','$27.8億','+10%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['営業利益','$11.8億','$9.4億','+25%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$8.3億','$5.5億','+51%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['WILLIAMS COMPANIES, INC. 10-Q(2026-11-02)','https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm','f']]},
+ us_WMT:{p:'3か月間(期末 2026-10-31。前年の同じ時期と比べる)',rows:[
+  ['売上','$1,888.3億','$1,795.0億','+5%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating income as a percentage of net sales increased 39 and 41 basis points for the three and nine months ended October 31, 2026, respectively, primarily due to the factors described above.'],
+  ['営業利益','$77.7億','$67.0億','+16%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): Operating income as a percentage of net sales increased 39 and 41 basis points for the three and nine months ended October 31, 2026, respectively, primarily due to the factors described above.'],
+  ['純利益','$49.5億','$61.4億','−20%(計算)','会社の説明(10-Q/10-Kより抜粋。原文・英語): The decrease in ROA was primarily due to a decrease in net income as a result of net decreases in the fair value of our equity and other investments and an increase in average total assets resulting from higher purchases of property and equipment, partially offset by an increase in operating income.']
+ ],src:[['Walmart Inc. 10-Q(2026-11-30)','https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm','f']]},
+ us_XOM:{p:'3か月間(期末 2026-09-30。前年の同じ時期と比べる)',rows:[
+  ['売上','$1,131.6億','$852.9億','+33%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。'],
+  ['純利益','$154.1億','$75.5億','+104%(計算)','説明なし(10-Q/10-Kの経営者による説明から、この項目の理由の文を確実には特定できなかった)。数字は会社のXBRL開示から。']
+ ],src:[['ExxonMobil Holdings Corp 10-Q(2026-11-02)','https://www.sec.gov/Archives/edgar/data/2115436/000211543626000020/xom-20260930.htm','f']]},
 };
 const EARN_CF={f:'開示',o:'公式',r:'報道'};
 function earnHtml(){
