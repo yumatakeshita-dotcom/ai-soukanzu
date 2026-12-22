@@ -1,4 +1,45 @@
-{"date":"2026-12-23","kind":"money","items":[
-{"from":"AMD","to":"Core Scientific(テキサス州Hunt County)","kind":"支援","amount":"AMDが110MWを賃借(契約済み)・ERCOTが計画負荷431MWを承認(計画)","date":"2026-12-18","note":"AI用キャンパスの建設開始。最初の引き渡しは2028年前半の予定。本文未確認","src":[["Data Center Frontier(2026-12)","https://www.datacenterfrontier.com/machine-learning/article/55421340/core-scientific-starts-work-on-texas-ai-data-center-campus-for-amd"],["The Frontier(2026-12-18)","https://wearethefrontier.org/world/us/tx/2026/12/18/core-scientific-hunt-county-texas-data-center"]],"confidence":"報道"},
-{"from":"JAICデジタルダイナミック","to":"福島県双葉町 分散型AIデータセンター","kind":"支援","amount":"受電2MW(1拠点あたり)・全国300カ所は計画","date":"2026-12-16","note":"300カ所計画の第1号が竣工。12月末からGPUサーバーを順次設置。本文未確認","src":[["PR TIMES(2026-12)","https://prtimes.jp/main/html/rd/p/000000341.000030850.html"],["クラウド Watch","https://cloud.watch.impress.co.jp/docs/news/2165632.html"]],"confidence":"報道"}
-],"notes":"extended検索で再調査。Applied Digital 25MWは11/24の既出と混同の恐れで外した。秋田大曲(2MW・1媒体)・SpaceXアリゾナ(12/3)・ERCOT Batch Zero(個別会社なし)は外した。"}
+{
+ "date": "2026-12-23",
+ "kind": "money",
+ "items": [
+  {
+   "from": "AMD",
+   "to": "Core Scientific(テキサス州Hunt County)",
+   "kind": "支援",
+   "amount": "AMDが110MWを賃借(契約済み)・ERCOTが計画負荷431MWを承認(計画)",
+   "date": "2026-12-18",
+   "note": "AI用キャンパスの建設開始。最初の引き渡しは2028年前半の予定。DCFの本文で確認(ERCOT承認の開示は12/16と記載)",
+   "src": [
+    [
+     "Data Center Frontier(2026-12)",
+     "https://www.datacenterfrontier.com/machine-learning/article/55421340/core-scientific-starts-work-on-texas-ai-data-center-campus-for-amd"
+    ],
+    [
+     "The Frontier(2026-12-18)",
+     "https://wearethefrontier.org/world/us/tx/2026/12/18/core-scientific-hunt-county-texas-data-center"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "JAICデジタルダイナミック",
+   "to": "福島県双葉町 分散型AIデータセンター",
+   "kind": "支援",
+   "amount": "受電2MW(1拠点あたり)・全国300カ所は計画",
+   "date": "2026-12-16",
+   "note": "300カ所計画の第1号が竣工(12/16)。12月末からGPUサーバーを順次設置。PR TIMES本文で確認",
+   "src": [
+    [
+     "イオレ発表(PR TIMES, 2026-12)",
+     "https://prtimes.com/main/html/rd/p/000000341.000030850.html"
+    ],
+    [
+     "クラウド Watch",
+     "https://cloud.watch.impress.co.jp/docs/news/2165632.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "extended検索で再調査。Applied Digital 25MWは11/24の既出と混同の恐れで外した。秋田大曲(2MW・1媒体)・SpaceXアリゾナ(12/3)・ERCOT Batch Zero(個別会社なし)は外した。"
+}
