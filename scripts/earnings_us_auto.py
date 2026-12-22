@@ -20,29 +20,30 @@ def tickers():
     d = json.loads(sw.get('https://www.sec.gov/files/company_tickers.json', U))
     return {v['ticker'].upper(): (v['cik_str'], v['title']) for v in d.values()}
 def dd(s): return datetime.date.fromisoformat(s)
-def pick(facts, names):
-    best = None
+def pick(facts, names, rep, annual):
+    # 提出書類の報告期間(rep)と同じ終わりの数字だけ使う(古い期・別の期を混ぜない)。10-Kは1年、10-Qは3か月
+    lo, hi = (350, 380) if annual else (80, 100)
     for n in names:
-        for u in facts.get('us-gaap', {}).get(n, {}).get('units', {}).get('USD', []):
+        us = facts.get('us-gaap', {}).get(n, {}).get('units', {}).get('USD', [])
+        cur = None
+        for u in us:
+            if 'start' not in u or u['end'] != rep: continue
+            days = (dd(u['end']) - dd(u['start'])).days
+            if lo <= days <= hi: cur = u
+        if not cur: continue
+        pe = dd(rep).replace(year=dd(rep).year - 1)
+        prev = None
+        for u in us:
             if 'start' not in u: continue
             days = (dd(u['end']) - dd(u['start'])).days
-            if days < 80 or days > 100: continue
-            if best is None or u['end'] > best[0]['end']: best = (u, n)
-    if not best: return None
-    cur, n = best
-    pe = dd(cur['end']).replace(year=dd(cur['end']).year - 1)
-    prev = None
-    for u in facts['us-gaap'][n]['units']['USD']:
-        if 'start' not in u: continue
-        days = (dd(u['end']) - dd(u['start'])).days
-        if 80 <= days <= 100 and abs((dd(u['end']) - pe).days) <= 7:
-            prev = u
-    return cur, prev
+            if lo <= days <= hi and abs((dd(u['end']) - pe).days) <= 7: prev = u
+        return cur, prev
+    return None
 def latest(cik):
     d = json.loads(sw.get(f'https://data.sec.gov/submissions/CIK{int(cik):010d}.json', U)); r = d['filings']['recent']
     for i, f in enumerate(r['form']):
         if f in ('10-Q', '10-K'):
-            return r['filingDate'][i], f, f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{r['accessionNumber'][i].replace('-','')}/{r['primaryDocument'][i]}"
+            return r['filingDate'][i], f, f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{r['accessionNumber'][i].replace('-','')}/{r['primaryDocument'][i]}", r['reportDate'][i]
 KEY = {'rev': r'revenue|sales', 'op': r'operating income|income from operations|operating profit|operating loss', 'ni': r'net income|net loss|net earnings|profit'}
 def reasons(t):
     out = {'rev': [], 'op': [], 'ni': []}
@@ -56,11 +57,11 @@ def run(tk, tmap):
     cik, name = tmap[tk]
     facts = json.loads(sw.get(f'https://data.sec.gov/api/xbrl/companyfacts/CIK{int(cik):010d}.json', U))['facts']
     res = {'ticker': tk, 'name': name, 'rows': []}
-    dt, form, url = latest(cik)
+    dt, form, url, rep = latest(cik)
     t = sw.text_of(sw.get(url, U)); rs = reasons(t)
-    res['src'] = [f'{name} {form}({dt})', url]
+    res['src'] = [f'{name} {form}({dt})', url]; res['annual'] = form == '10-K'
     for k, lab in (('rev', '売上'), ('op', '営業利益'), ('ni', '純利益')):
-        p = pick(facts, CONC[k])
+        p = pick(facts, CONC[k], rep, form == '10-K')
         if not p: continue
         cur, prev = p
         pv = prev['val'] if prev else None
