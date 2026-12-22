@@ -20,13 +20,37 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/21 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/22 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="Anthropic">
+<div class="meta"><span class="co">Anthropic</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>
+<h2>Claude Opus 5.6とSonnet 5.6が登場(価格は前のモデルと同じ)</h2><p class="en">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Anthropic公式発表(2026/12/21)より:「Opus 5.6とSonnet 5.6を公開します。コーディング、分析、デザインでずっと賢くなった2つのモデルで、リスクの高い分野には強い安全策を入れています。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Opus 5.6は前のOpus 5.5より大きく良くなり、同じ価格です。資料を深く読み、答えを自分で確かめる動きが増え、特に画像や空間の理解が伸びたため、シミュレーションや図の作成、フロントエンドの制作、細かいグラフや書類の読み取り、3Dモデルや画像・動画の自作が得意になったと書かれています。Sonnet 5.6はSonnet 5.5より賢く、価格は同じで、高頻度の仕事で安定したとあります。claude.aiの無料プランの標準モデルになりました。価格は100万トークンあたり、Opus 5.6が入力4ドル・出力20ドル、Sonnet 5.6が入力2ドル・出力10ドルです。Anthropic自身の測定では、Terminal-Bench 4.1でOpus 5.6が73.0%(Opus 5.5は69.2%)、Sonnet 5.6が67.9%です。生物・サイバー・暗号などでは安全策が働き、依頼が前のモデルに回されることがあり、今は厳しめだと本人たちも書いています。常に考える設定で、考えない設定にするとエラーになります。年末年始(12/21〜1/3)は対象の有料プランで利用上限が最大2倍です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Claudeのアプリでは、有料プランのすべてで両モデルが使える。無料プランはSonnet 5.6が標準(公式の案内)</li><li>開発者はClaude Platformでモデル名 claude-opus-5-6 / claude-sonnet-5-6 を指定する。AWS・Google Cloud・Microsoft Foundryでも使える(公式の案内)</li><li>Sonnet 5.5を「考えない」設定で使っていた場合は、effortをLowにしてmax_tokensを増やす(公式の案内)</li></ol><p class="note">画面のどこでモデルを選ぶかは公式ページに書かれておらず、未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" rel="noopener" target="_blank">Anthropic公式発表(2026/12/21)</a></div>
+</article>
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>
+<h2>OpenAIが新プログラム「Voyager」を開始。最初のモデルは「GPT-Ada」(一般公開ではない)</h2><p class="en">Introducing OpenAI Voyager (first model: GPT-Ada)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAI公式発表(2026/12/21)より:「Voyagerは、企業や研究機関をAIの最前線に近づける新しいプログラムです。Voyager経由で最初に提供するモデルはGPT-Adaです。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>まだ公開されていない新しい能力のモデルを、パートナー企業・研究機関に先に使ってもらうプログラムです。最初のモデルGPT-Adaは、すでに十分に最適化されたソフトを改善できたとOpenAIは書いています。チップ設計の例では、文書の仕様だけから64ビットのRISC-V CPUをゼロから設計させ、最大の推論設定で設計の90%が条件を満たし、基準のコアを上回りました。通過した設計の推定処理速度は基準の平均5.0倍(GPT-6.3 Astraは2.1倍)で、数字はOpenAI自身の測定です。SemiAnalysisのGDPxのチップ設計部分では37.1点で、Claude Fable 5.2の15.6点の2倍超とされています。AMD・Shopify・Epic Gamesなどの利用者コメントも載っています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>一般には使えない。参加を希望する組織が、公式ページの「get in touch」から問い合わせる(公式の案内)</li></ol><p class="note">料金・参加条件・一般公開の時期は書かれておらず未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/voyager/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/21)</a></div>
+</article>
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>
+<h2>OpenAIがセキュリティ特化の「GPT-6.2 Cyber」を発表(審査を通った顧客だけ)</h2><p class="en">Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAI公式発表(2026/12/21)より:「GPT-6.2 Cyberは、攻撃の方法を見つけ、関連するバグを直し、自分の修正の強さを攻撃側の目線で試す、当社でいちばん強いモデルです。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>セキュリティ研究向けのモデルで、ソースコードがなくても脆弱性を見つけて直せるとされています。ChromeのレンダラーでのExploitBench Plusでは、任意のコード実行に成功した割合が82.7%で、比較としてGemini Titaniumが63.5%、Mythos 5.2が36.5%と書かれています(OpenAIの公表値)。審査つきのプログラム「Daybreak」のRed顧客の一部に提供され、Amazon Bedrock経由もあります。Red顧客全員には、拒否を減らしたGPT-6.3 Astraも提供されます。Blue顧客の一部には、拒否を減らしたGPT-6 AstraとGPT-6.1 Solの試験提供が広がります。悪用を防ぐため、アカウント保護と監視を強めたと書かれています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Daybreakに申し込み、審査を受ける(公式の案内)</li></ol><p class="note">一般のChatGPTやAPIでは使えません。料金は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/21)</a></div>
+</article>
 <article class="card" data-co="OpenAI">
 <div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-18</span><span class="cf cf-公式">公式</span></div>
 <h2>OpenAIが、聞く・話す・見るを同時にできる音声モデル「GPT-Live-1.2」を発表</h2><p class="en">Introducing GPT-Live-1.2 with full-duplex video</p>

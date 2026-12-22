@@ -1,0 +1,126 @@
+{
+ "new": [
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive art"
+  },
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/research/aligning-claude",
+   "text": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes"
+  },
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "text": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
+  },
+  {
+   "company": "Anthropic",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "text": "Piloting a speed limit on AI self-improvement"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/voyager/",
+   "text": "Introducing OpenAI Voyager Release Dec 21, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/gpt-ada-physics/",
+   "text": "GPT-Ada helps physicists make progress on decades-old problems Science Dec 21, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "text": "Introducing GPT-6.2 Cyber Product Dec 21, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
+   "text": "MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization tastelikefeet • about 16 hours ago • 18"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/rusrakhimov/top-5-of-142-physical-ai-competition",
+   "text": "How Team T Finished 5th of 142 at the Physical AI Competition rusrakhimov • 1 day ago • 11"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/adaptionlabs/autoscientist-automating-model-training",
+   "text": "AutoScientist: Automating the Science of Model Training adaptionlabs • about 9 hours ago • 8"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/litert-community/muse-glimmer-1p5-in-litertlm",
+   "text": "Muse Glimmer 1.5 30B on LiteRT-LM: 720K context on a 24 GB RTX 4090, single model file across platforms litert-community • about 3 hours ago • 7"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "text": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters 17 December 21, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "text": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 6 December 21, 2026"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "text": "These are the Copilot skills GitHub employees use every day"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/insights-powered-diagnostics",
+   "text": "Industries December 21, 2026 Insights Powered by Diagnostics 7 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+   "text": "Industries December 21, 2026 AI for insurance underwriting, built on your own data 7 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+   "text": "Platform December 21, 2026 Multi-AI on Databricks: the 2026 models and how to choose 8 min read"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+   "text": "Platform December 21, 2026 Production ML for the agentic era: 2026 in review 6 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/",
+   "text": "Securing the inference supply chain: how OpenRouter tests and audits providers Introducing stronger safeguards for your data on OpenRouter. We now test every endpoint for signs of prompt retention and"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/provider-canary-testing/",
+   "text": "Provider canary testing Zero data retention and data policies are set out in our provider agreements. We also test whether providers adhere to them, with canary probes and fingerprinting on every endp"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/provider-security-transparency/",
+   "text": "Provider security transparency on OpenRouter See the security posture of every provider before you route to it. The providers page now shows subprocessor regions, data center regions, last pen test da"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+   "text": "Encrypted inference on OpenRouter: add :tee and your provider can't read your prompts Add :tee to a model slug, and OpenRouter routes your request only to providers running the model inside a Trusted "
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "text": "Introducing Verified ZDR Verified ZDR is a new tier of Zero Data Retention for providers that meet a higher bar than our standard ZDR requirements. Turn it on, and your requests only go to those provi"
+  }
+ ],
+ "failed": [
+  [
+   "Perplexity",
+   "https://www.perplexity.ai/hub/blog",
+   "HTTP Error 403: Forbidden / curl 403"
+  ]
+ ]
+}
