@@ -10,7 +10,7 @@ python3 -I "$REPO/tools/kigyo-no/no_prepare.py" enheter.csv.gz no_companies.csv
 N=$(($(wc -l < no_companies.csv) - 1)); SHA=$(sha256sum no_companies.csv | cut -c1-64)
 q(){ python3 -I -c 'import json,sys,urllib.request
 DB="https://api.cloudflare.com/client/v4/accounts/b7b515e722cbecf8000c746711d00a41/d1/database/'$DBID'/query"
-r=json.loads(urllib.request.urlopen(urllib.request.Request(DB,json.dumps({"sql":sys.argv[1],"params":sys.argv[2:]}).encode(),{"Content-Type":"application/json"})).read())
+r=json.loads(urllib.request.urlopen(urllib.request.Request(DB,json.dumps({"sql":sys.argv[1],"params":sys.argv[2:]}).encode(),{"Content-Type":"application/json","Authorization":"Bearer x"})).read())
 print(json.dumps(r["result"][0]["results"]))' "$@"; }
 q "CREATE TABLE IF NOT EXISTS src (sha TEXT PRIMARY KEY, v TEXT, at TEXT)" >/dev/null
 if [ "$(q "SELECT v FROM src WHERE sha = ?" "$SHA")" != "[]" ]; then echo "変わりなし"; exit 0; fi
