@@ -1,5 +1,71 @@
-{"date":"2026-12-23","kind":"money","items":[
-{"from":"Georgian(主導)、G Squared、Prysm Capital、Coatue、Andreessen Horowitz、Craft Ventures、Y Combinator、Accenture Ventures、Okta Ventures、Databricks Ventures","to":"Replit","kind":"出資","amount":"4億ドル(Series D、評価額90億ドル)","date":"2026-03-11","note":"AIコーディングのReplitが評価額30億→90億ドルで調達。報道ベース(TechCrunchの記事本文で確認。会社の発表ページは未確認)","quote":"a $400 million Series D at a $9 billion valuation","src":[["TechCrunch(2026-03-11)","https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b"]],"confidence":"報道"},
-{"from":"Nvidia","to":"Poolside","kind":"出資","amount":"5億〜10億ドル(20億ドルのラウンド、評価額120億ドル案。Bloomberg報道・未確認)","date":"2025-10-30","note":"報道ベース。会社の確認は取れていない。ラウンドが成立したかは確かめられず(2026年4月に崩れたとの記事はあるが出典が弱いため入れない)","quote":"Nvidia is looking to invest at least $500 million, and up to $1 billion","src":[["TechCrunch(2025-10-30、Bloomberg報道の紹介)","https://techcrunch.com/2025/10/30/nvidia-is-reportedly-investing-up-to-1-billion-in-poolside"]],"confidence":"報道"},
-{"from":"CoreWeave","to":"Poolside","kind":"提携解消","amount":"","date":"2026-04-04","note":"Poolside初の計算クラスターの納期が遅れ、CoreWeaveとの提携が崩れたとFinancial Timesが報道(Baxtelの記事が紹介)。CoreWeave広報は『別の道を選んだ』と説明。報道ベース","quote":"ultimately chose to pursue different paths","src":[["Baxtel(2026-04-04、FT報道の紹介)","https://baxtel.com/news/poolside-pursues-new-partners-for-texas-data-center-following-coreweave-deal-breakdown"]],"confidence":"報道"}
-],"notes":"Geminiの枠切れ分(先頭のPoolside・Replit)をWeb検索で調べて、出典を開いて確かめたものだけ。残りの12/2〜12/4の「直近3日」のテーマ4件は期間が古く、検索の範囲を決め直す必要があるため今回は未実施。"}
+{
+ "date": "2026-12-23",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Georgian(主導)、G Squared、Prysm Capital、Coatue、Andreessen Horowitz、Craft Ventures、Y Combinator、Accenture Ventures、Okta Ventures、Databricks Ventures",
+   "to": "Replit",
+   "kind": "出資",
+   "amount": "4億ドル(Series D、評価額90億ドル)",
+   "date": "2026-03-11",
+   "note": "AIコーディングのReplitが評価額30億→90億ドルで調達。報道ベース(TechCrunchの記事本文で確認。会社の発表ページは未確認)",
+   "quote": "a $400 million Series D at a $9 billion valuation",
+   "src": [
+    [
+     "TechCrunch(2026-03-11)",
+     "https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Nvidia",
+   "to": "Poolside",
+   "kind": "出資",
+   "amount": "5億〜10億ドル(20億ドルのラウンド、評価額120億ドル案。Bloomberg報道・未確認)",
+   "date": "2025-10-30",
+   "note": "報道ベース。会社の確認は取れていない。ラウンドが成立したかは確かめられず(2026年4月に崩れたとの記事はあるが出典が弱いため入れない)",
+   "quote": "Nvidia is looking to invest at least $500 million, and up to $1 billion",
+   "src": [
+    [
+     "TechCrunch(2025-10-30、Bloomberg報道の紹介)",
+     "https://techcrunch.com/2025/10/30/nvidia-is-reportedly-investing-up-to-1-billion-in-poolside"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "CoreWeave",
+   "to": "Poolside",
+   "kind": "提携解消",
+   "amount": "",
+   "date": "2026-04-04",
+   "note": "Poolside初の計算クラスターの納期が遅れ、CoreWeaveとの提携が崩れたとFinancial Timesが報道(Baxtelの記事が紹介)。CoreWeave広報は『別の道を選んだ』と説明。報道ベース",
+   "quote": "ultimately chose to pursue different paths",
+   "src": [
+    [
+     "Baxtel(2026-04-04、FT報道の紹介)",
+     "https://baxtel.com/news/poolside-pursues-new-partners-for-texas-data-center-following-coreweave-deal-breakdown"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "micro1",
+   "to": "OpenHands",
+   "kind": "買収",
+   "amount": "1億ドル超(報道ベース。ほぼ株式で、micro1の評価額は80億ドルと報道)",
+   "date": "2026-12-21",
+   "note": "AIの学習データ会社micro1が、オープンソースのAIコーディングエージェントOpenHandsを買収する合意。共同創業者のBrennan氏は統合を率い、Neubig氏はmicro1の研究担当VPに。成立(クローズ)は未確認",
+   "quote": "Over $100 million for OpenHands Inc.",
+   "src": [
+    [
+     "SiliconANGLE(2026-12-21)",
+     "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "Geminiの枠切れ分(先頭のPoolside・Replit)をWeb検索で調べて、出典を開いて確かめたものだけ。残りの12/2〜12/4の「直近3日」のテーマ4件は期間が古く、検索の範囲を決め直す必要があるため今回は未実施。 2026-12-23追加: 検索は mode extended で12月の記事が出た。micro1/OpenHandsのみ本文を開いて確認。Wolters Kluwer/Zenoは記事が403で開けず公式発表も見つからず未確認、Sarvam AIの2.34億ドルは公式(HCLTech)で2026-06-15の発表と分かり12月ではないため入れず、日本の12月調達はX投稿のまとめだけで未確認。"
+}
