@@ -140,3 +140,5 @@ docs/                 移行メモなど
 - Claude Code が Obsidian 向けにメモを書くときは `notes/` に、1テーマ1ファイル・短く。関連するファイルは `[[ファイル名]]` でつなぐ(Obsidian でリンクになる)
 - `notes/` 以外(site/ inbox/ など自動で作るもの)は Obsidian からは読むだけにする。手で直すと毎朝の更新とぶつかる
 - `.obsidian/`(Obsidian の設定)は git に入れない
+
+- 毎日更新の追加確認(2026/12/23追加): 共有リンクとの照合は `scripts/artifact_sha_check.py`(検証値で比べる)、署名待ちの続報の一覧は `docs/daily_update_followups.md`。毎朝の更新で、この2つを確認する
