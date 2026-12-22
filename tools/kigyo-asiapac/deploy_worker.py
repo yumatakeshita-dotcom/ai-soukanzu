@@ -26,7 +26,8 @@ meta = {"main_module": "worker.js", "compatibility_date": "2026-11-01", "keep_as
         "bindings": [{"type": "assets", "name": "ASSETS"}, {"type": "d1", "name": "SGDB", "id": SGDB},
                      {"type": "d1", "name": "DB_UK", "id": "1c465b29-8dca-4a63-a315-eb3a31f2fe9f"},
                      {"type": "d1", "name": "DB_UK2", "id": "302453f4-72ad-42a5-ad46-b219b2631cc9"},
-                     {"type": "d1", "name": "NODB", "id": "4363fcfd-2abd-4d65-8fa1-14278afb32b7"}]}
+                     {"type": "d1", "name": "NODB", "id": "4363fcfd-2abd-4d65-8fa1-14278afb32b7"},
+                     {"type": "d1", "name": "EEDB", "id": "447e5998-a593-4f52-8cf1-3ea66eab00a3"}]}
 b = uuid.uuid4().hex
 body = (f'--{b}\r\nContent-Disposition: form-data; name="metadata"\r\nContent-Type: application/json\r\n\r\n{json.dumps(meta)}\r\n'
         f'--{b}\r\nContent-Disposition: form-data; name="worker.js"; filename="worker.js"\r\nContent-Type: application/javascript+module\r\n\r\n').encode() + js + f'\r\n--{b}--\r\n'.encode()

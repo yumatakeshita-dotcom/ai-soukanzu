@@ -2377,6 +2377,7 @@ var CC = {
   SG: { name: "シンガポール", reg: "シンガポール ACRA(Accounting and Corporate Regulatory Authority)、data.gov.sg", lic: "Singapore Open Data Licence v1.0", licUrl: "https://data.gov.sg/open-data-licence", url: /* @__PURE__ */ __name((id) => `https://www.bizfile.gov.sg/`, "url") },
   // 2026-12-22 追加: 英国・ノルウェー
   GB: { name: "英国", reg: "英国 Companies House(BasicCompanyData、稼働中の会社のみ)", lic: "Open Government Licence v3.0", licUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", url: /* @__PURE__ */ __name((id) => `https://find-and-update.company-information.service.gov.uk/company/${encodeURIComponent(id)}`, "url") },
+  EE: { name: "エストニア", reg: "エストニア 商業登記(Äriregister、RIK、登録中のみ)", lic: "CC BY 4.0", licUrl: "https://creativecommons.org/licenses/by/4.0/", url: /* @__PURE__ */ __name((id) => `https://ariregister.rik.ee/est/company/${encodeURIComponent(id)}`, "url") },
   NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
@@ -2413,7 +2414,7 @@ function createApp(opts = {}) {
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
   const getNoAsset = opts.getNoAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }];
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2531,7 +2532,8 @@ var worker_default = {
     };
     const getGbAsset = mk((path) => [path.startsWith("/n/") ? env.DB_UK2 : env.DB_UK, path]);
     const getNoAsset = mk((path) => [env.NODB, path]);
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset }).fetch(request, env, ctx);
+    const getEeAsset = mk((path) => [env.EEDB, path]);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset }).fetch(request, env, ctx);
   }
 };
 export {
