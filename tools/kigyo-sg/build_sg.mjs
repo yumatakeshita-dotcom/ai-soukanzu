@@ -30,11 +30,12 @@ for (const r of rows){ keys.push({core:r.core, row:[CC,r.id,r.name,r.addr]});
 // よく出る先頭の文字(長さ2〜5)を「hot」にして、さらに1文字ずつ細かく分ける
 const T = 1500, hot = {};
 let cur = keys;
-for (let L=2; L<6; L++){ const cnt=new Map(); for(const r of cur){ if(r.core.length>L){ const p=r.core.slice(0,L).join(''); cnt.set(p,(cnt.get(p)||0)+1);} }
+const MAXL = Number(process.env.MAXL||6);
+for (let L=2; L<MAXL; L++){ const cnt=new Map(); for(const r of cur){ if(r.core.length>L){ const p=r.core.slice(0,L).join(''); cnt.set(p,(cnt.get(p)||0)+1);} }
   hot[L] = new Set([...cnt].filter(([,n])=>n>T).map(([p])=>p)); cur = cur.filter(r=>r.core.length>L && hot[L].has(r.core.slice(0,L).join(''))); }
 const NB = Number(process.env.NB||700), ND = Number(process.env.ND||700);
 const nb = Array.from({length:NB},()=>[]), nd = Array.from({length:ND},()=>[]);
-for (const k of keys){ let L=2; while(L<6 && hot[L]?.has(k.core.slice(0,L).join('')) && k.core.length>L) L++;
+for (const k of keys){ let L=2; while(L<MAXL && hot[L]?.has(k.core.slice(0,L).join('')) && k.core.length>L) L++;
   nb[fnv(k.core.slice(0,L).join(''))%NB].push(k.row); }
 for (const r of rows) nd[fnv(CC+':'+r.id)%ND].push([CC,r.id,r.name,r.kind,r.addr,r.post,r.since,r.sic,r.old.join(' / ')]);
 fs.mkdirSync(out+'/c',{recursive:true}); fs.mkdirSync(out+'/n',{recursive:true});

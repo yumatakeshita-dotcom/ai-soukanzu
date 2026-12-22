@@ -25,3 +25,8 @@
 - 英国 GB 5,197,245社: D1 `kigyo-uk`(詳細 /c/)と `kigyo-uk2`(検索用 /n/)。ノルウェー NO 1,170,658社: D1 `kigyo-no`。
 - 変更は `add_uk_no_patch.py`(worker.js)と `deploy_worker.py` のバインディング(DB_UK / DB_UK2 / NODB)。ひとつ前の版(SGのみ)は `fe14864e-2cb2-4189-93ce-f978a8d3a87e` に戻せる。
 - 更新: ノルウェーは週1回 `tools/kigyo-no/weekly.sh`。英国は kigyo-uk が約400MBで、新しい版を足す余裕がない(古い版を消すか有料プランが要る)ので、自動更新はまだしない。
+
+## 2026-12-22 エストニア・フィンランドを追加
+- エストニア EE 373,237社(D1 `kigyo-ee`、`add_ee_patch.py`)。フィンランド FI 462,450社(D1 `kigyo-fi`、`add_fi_patch.py`)。掲載は合計 13,408,055社。
+- フィンランドは API を8並列で約30分かけて集める(`tools/kigyo-fi/fi_fetch.py`)。検索の先頭文字の細かい分けを長くするため、`build_sg.mjs` に環境変数 MAXL(既定6、フィンランドは10)を足した。
+- ひとつ前の版(英国・ノルウェーまで)に戻すには `deploy_worker.py --rollback e7e813bf-...` ではなく、`/workers/scripts/kigyo-asiapac/deployments` で版の番号を確かめてから戻す。
