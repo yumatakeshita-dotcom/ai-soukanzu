@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-22",
+ "summary": "過去動画の取得: 29/30チャンネル、新しく27本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 4
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 13
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": false,
+   "error": "読めない:'NoneType' object has no attribute 'group'"
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "FW7VI99eFcs",
+   "title": "Why Raising a $50M VC Fund Makes No Sense",
+   "age": "2h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=FW7VI99eFcs"
+  },
+  {
+   "id": "l7gg6xDbOGE",
+   "title": "AI Could Give Every NBA Fan Their Own Broadcast",
+   "age": "8h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=l7gg6xDbOGE"
+  },
+  {
+   "id": "3nAJje4NWtI",
+   "title": "A 2018 Warning About AI That Came True",
+   "age": "7h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=3nAJje4NWtI"
+  },
+  {
+   "id": "EAQahmaAWrQ",
+   "title": "Consumer Caution",
+   "age": "52 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=EAQahmaAWrQ"
+  },
+  {
+   "id": "A3FKOgKoMqA",
+   "title": "Most market participants weren't fooled by the negative Oracle rhetoric, says Jim Cramer",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=A3FKOgKoMqA"
+  },
+  {
+   "id": "qMDv5GD3jNw",
+   "title": "Cramer on ANET & CSCO, Solar Energy, and Off the Charts with Jessica Inskip 12/21/26 - Audio Only",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=qMDv5GD3jNw"
+  },
+  {
+   "id": "ZBPKRuKahkw",
+   "title": "Nike terminates partnership with Kevin Durant, effective immediately",
+   "age": "10h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ZBPKRuKahkw"
+  },
+  {
+   "id": "adXrpCTsx1E",
+   "title": "[Shinji Ishimaru x Daisuke Yamanaka] From a 100,000 Yen Startup to Securing Investment #ShinjiIsh...",
+   "age": "6h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=adXrpCTsx1E"
+  },
+  {
+   "id": "kGFIR9_itfU",
+   "title": "11/17/2026 Eri Arfiya Part 2",
+   "age": "6h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=kGFIR9_itfU"
+  },
+  {
+   "id": "ouo8UhWTiQw",
+   "title": "[Nikunokoji Nikuyo vs. Bullying] Inside the mind of a bully… Why won't they stop the attacks? Dec...",
+   "age": "",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=ouo8UhWTiQw"
+  },
+  {
+   "id": "ZzRQ_JgkV3I",
+   "title": "子育て世帯に嬉しい\"7つの0円\"とは？",
+   "age": "53 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=ZzRQ_JgkV3I"
+  },
+  {
+   "id": "-e2FUwKno3g",
+   "title": "【再開発･駅近だけじゃない】資産価値が落ちにくいマンションの条件／立地の次に見るべきは管理とブランド／後悔しないマンション選びの教科書",
+   "age": "1h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=-e2FUwKno3g"
+  },
+  {
+   "id": "e3kG7TqCrGc",
+   "title": "【燃えたパトカーから出てきても起動した】世界シェア1位の堅牢PC「タフブック」の実力を落下･防水･防塵で実験／止まらない現場をつくる堅牢デバイス戦略",
+   "age": "3h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=e3kG7TqCrGc"
+  },
+  {
+   "id": "D3iXGb7YHt4",
+   "title": "【孫正義の米国出張で「話せない」とバレた元SB社長室長】完璧を目指さず80点でも50点でも伝わればいい／英語が話せない原因は「話した時間」にある",
+   "age": "7h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=D3iXGb7YHt4"
+  },
+  {
+   "id": "_S6NIiVYDUQ",
+   "title": "Rampant AI Misuse: Can Regulations Stop China?【NIKKEI NEWS NEXT】",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=_S6NIiVYDUQ"
+  },
+  {
+   "id": "Xu7QBzyCpvU",
+   "title": "20261222 hi ns06",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Xu7QBzyCpvU"
+  },
+  {
+   "id": "9CyhHdcU-5k",
+   "title": "12/22/2026 hi ns05",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=9CyhHdcU-5k"
+  },
+  {
+   "id": "pZnVV9yIoB0",
+   "title": "20261222 hi ns04",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=pZnVV9yIoB0"
+  },
+  {
+   "id": "XMo2KAQLjgs",
+   "title": "20261222 hi ns03",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=XMo2KAQLjgs"
+  },
+  {
+   "id": "lDYjpeEQMy0",
+   "title": "20261222 hi ns02",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=lDYjpeEQMy0"
+  },
+  {
+   "id": "J49hA2QMRhI",
+   "title": "20261222 hi ns01",
+   "age": "5h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=J49hA2QMRhI"
+  },
+  {
+   "id": "b4r3WaI08yA",
+   "title": "10 Bold Predictions for the 2027 Stock Market [Nikkei Morning Plus FT]",
+   "age": "8h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=b4r3WaI08yA"
+  },
+  {
+   "id": "DWijxLHtwFU",
+   "title": "Eurozone Consumer Sentiment Improves but Remains Below Long-Term Average [Morning Satellite]",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=DWijxLHtwFU"
+  },
+  {
+   "id": "kn16sy8W65c",
+   "title": "Strike at VW in Germany to Begin in January, Dealing a Blow to Restructuring Efforts 【Morning Sat...",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=kn16sy8W65c"
+  },
+  {
+   "id": "wORQ1lvfDGg",
+   "title": "Amazon Shifts Strategy: First Partnership with External AI for Shopping Assistance [Morning Satel...",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=wORQ1lvfDGg"
+  },
+  {
+   "id": "GE2IXOsSsiA",
+   "title": "OpenAI to Provide Internal AI Models to Select Clients [Morning Satellite]",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GE2IXOsSsiA"
+  },
+  {
+   "id": "Av3gIUlXsPU",
+   "title": "U.S. House Passes Bill to Tighten AI Chip Export Restrictions [Morning Satellite]",
+   "age": "9h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Av3gIUlXsPU"
+  }
+ ]
+}

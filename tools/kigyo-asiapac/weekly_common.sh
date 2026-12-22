@@ -1,0 +1,22 @@
+#!/bin/bash
+# 引数: DB uuid / CSV / 出力名 / NB / 出典 / 国コード / loader / 版 / 並列数
+# 同じCSVなら何もしない。件数が1割以上減る、またはDBが340MBを超えるなら止める。足すだけ。
+set -euo pipefail
+DBID=$1; CSV=$2; OUT=$3; NB=$4; SRC=$5; CC=$6; LOADER=$7; V=$8
+REPO=$(cd "$(dirname "$0")/../.." && pwd)
+N=$(python3 -I -c 'import csv,sys;csv.field_size_limit(1<<24);print(sum(1 for _ in csv.reader(open(sys.argv[1],encoding="utf-8")))-1)' "$CSV"); SHA=$(sha256sum "$CSV" | cut -c1-64)
+q(){ python3 -I -c 'import json,sys,urllib.request
+DB="https://api.cloudflare.com/client/v4/accounts/b7b515e722cbecf8000c746711d00a41/d1/database/'$DBID'/query"
+r=json.loads(urllib.request.urlopen(urllib.request.Request(DB,json.dumps({"sql":sys.argv[1],"params":sys.argv[2:]}).encode(),{"Content-Type":"application/json","Authorization":"Bearer x"})).read())
+print(json.dumps(r["result"][0]["results"]))' "$@"; }
+q "CREATE TABLE IF NOT EXISTS src (sha TEXT PRIMARY KEY, v TEXT, at TEXT)" >/dev/null
+if [ "$(q "SELECT v FROM src WHERE sha = ?" "$SHA")" != "[]" ]; then echo "変わりなし"; exit 0; fi
+PT=$(q "SELECT total FROM ver ORDER BY v DESC LIMIT 1" | python3 -I -c 'import json,sys;print(json.load(sys.stdin)[0]["total"])')
+SIZE=$(python3 -I -c 'import json,urllib.request;print(json.load(urllib.request.urlopen(urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/b7b515e722cbecf8000c746711d00a41/d1/database/'$DBID'",headers={"Authorization":"Bearer x"})))["result"]["file_size"])')
+echo "今回 $N 社 / 前の版 $PT 社 / DB $SIZE バイト"
+[ "$N" -lt $((PT * 9 / 10)) ] && { echo "件数が大きく減ったので止めます"; exit 2; }
+[ "$SIZE" -gt 340000000 ] && { echo "データベースが340MBを超えたので止めます(古い版を消すかは持ち主が決める)"; exit 3; }
+rm -rf "$OUT" && CC=$CC SOURCE="$SRC" NB=$NB ND=$NB node --max-old-space-size=6000 "$REPO/tools/kigyo-sg/build_sg.mjs" "$CSV" "$OUT"
+D1_DB=$DBID python3 -u "$LOADER" "$OUT" --ver "$V"
+q "INSERT OR IGNORE INTO src (sha, v, at) VALUES (?, ?, datetime('now'))" "$SHA" "$V" >/dev/null
+echo "完了: 版 $V($N 社)"

@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-22",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)の未確認53件を再確認して通ったもの。",
+ "items": [
+  {
+   "from": "DST Capital(主導)・Goldman Sachs Alternatives・Tribe Capital・Intel Capital",
+   "to": "Higgsfield",
+   "kind": "出資",
+   "amount": "$4億(Series B・評価額 $54億)",
+   "date": "2026-08-17",
+   "note": "AI動画のHiggsfieldの調達。評価額は6か月で約4倍。年間売上 $7億はロイターによると会社の発言で、監査された数字ではない。2026/1の$8,000万調達(評価額 $13億超)の次の回。 過去の動画・番組の手がかりを再確認した分。複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "BNN Bloomberg(ロイター配信、2026/8/17)",
+     "https://bnnbloomberg.ca/business/company-news/2026/08/17/higgsfields-valuation-soars-fourfold-to-us54-billion-in-six-months-on-ai-content-demand"
+    ],
+    [
+     "The Star(ロイター配信、2026/8/17)",
+     "https://www.thestar.com.my/tech/tech-news/2026/08/17/higgsfield039s-valuation-soars-fourfold-to-54-billion-in-six-months-on-ai-content-demand"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Atreides Management(主導)・Baron Capital・Capital Group・Fidelity・Glade Brook Capital Partners・J.P. Morgan",
+   "to": "Legora",
+   "kind": "出資",
+   "amount": "$5.5億(Series E・評価額 $88億)",
+   "date": "2026-10-21",
+   "note": "リーガルAIのLegoraの調達。会社の公式リリースの日付は2026/10/21(報道の日付は一部ずれる)。 過去の動画・番組の手がかりを再確認した分。複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Legora 公式リリース",
+     "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  },
+  {
+   "from": "Accel(主導)・Benchmark・Bessemer・Y Combinator",
+   "to": "Legora",
+   "kind": "出資",
+   "amount": "$5.5億(Series D・評価額 $55.5億)",
+   "date": "2026-03-10",
+   "note": "Series Dは報道で2026/3/10(CB Insightsは2/13)と日付が分かれる。評価額と主導はSiliconANGLEなど複数の報道で一致。 過去の動画・番組の手がかりを再確認した分。複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "SiliconANGLE(2026/3/10)",
+     "https://siliconangle.com/?p=733951"
+    ],
+    [
+     "Legora 公式リリース(Series E。前回のSeries Dにも触れる)",
+     "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
