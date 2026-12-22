@@ -6,6 +6,7 @@ SEC の XBRL(data.sec.gov の companyfacts)から、sec_watch.py の対象の会
 前に記録した数字と比べて、新しく出た数字・あとから変わった数字を知らせる。
 - 記録は inbox/disclosures/metrics_history.json に足すだけ(消さない・書き換えない)。
 - 差分は inbox/disclosures/metrics_diff/日付.md に足すだけ。
+- 1枚資料(docs/compute_deals_2026-11.html)の <!-- METRICS_START --> 〜 <!-- METRICS_END --> の間を、記録から書き直す(前の数字も並べて残す)。
 - 毎週の開示ウォッチ(sec_watch.py)の最後に自動で動く(失敗しても開示ウォッチは止めない)。
 - 一人で動かす: SEC_UA="名前 メール" python3 scripts/metrics_watch.py
   最初の1回は記録を作るだけで、差分は出さない(各社の最新の数字だけ表示)。
@@ -92,6 +93,11 @@ def run(U=None):
     os.makedirs(OUT, exist_ok=True)
     json.dump(newhist, open(HIST, 'w', encoding='utf-8'), ensure_ascii=False, indent=0, sort_keys=True)
     today = datetime.date.today().isoformat()
+    try:
+        if rewrite_page(newhist):
+            print('1枚資料の「数字の履歴」を書き直しました(共有リンクにも出し直してください)')
+    except Exception as e:
+        print('1枚資料の書き直しは見送り:', e)
     if first:
         print(f'数字の記録を作りました: {len(newhist)}件(今回は差分なし)')
         return lines
@@ -104,6 +110,42 @@ def run(U=None):
         with open(p, 'a', encoding='utf-8') as f:
             f.write(f'## {today}\n' + '\n'.join(lines) + '\n\n')
     return lines
+
+
+PAGE = os.path.join(ROOT, 'docs', 'compute_deals_2026-11.html')
+M0, M1 = '<!-- METRICS_START -->', '<!-- METRICS_END -->'
+
+
+def rewrite_page(hist):
+    """1枚資料の「数字の履歴」の節を、記録(足すだけ)から作り直す。前の数字も消えずに残る。"""
+    if not os.path.exists(PAGE):
+        return 0
+    page = open(PAGE, encoding='utf-8').read()
+    if M0 not in page or M1 not in page:
+        return 0
+    groups = {}
+    for k, h in hist.items():
+        if h['end'] < '2025-01-01' or h['kind'] == '1年':
+            continue  # 古い数字・年間の数字は履歴の表には出さない(記録には残る)
+        base = k.split('|改訂')[0]
+        groups.setdefault((h['co'], h['label'], h['kind']), {}).setdefault(h['end'], []).append((h['filed'], h['val'], h['unit'], '|改訂' in k))
+    rows = []
+    for (co, label, kd), by in sorted(groups.items()):
+        ends = sorted(by, reverse=True)[:5]
+        parts = []
+        for e in ends:
+            vs = sorted(by[e])  # 提出日の古い順。訂正があれば古い数字も残す
+            txt = ' → '.join(fmt(v, u) for _, v, u, _ in vs)
+            parts.append(f'{e}: {txt}')
+        rows.append(f'      <tr><td>{co}</td><td>{label}({kd})</td><td>' + '<br>'.join(parts) + '</td></tr>\n')
+    html = (f'{M0}\n  <p class="note" style="margin-top:10px">SECの数字(XBRL)から自動で書き直しています(最終 {datetime.date.today().isoformat()})。新しい期のほうが上です。あとから数字が訂正されたときは「古い数字 → 新しい数字」と並べ、前の数字は消しません。直近5期まで(2025年以降)。設備投資は3か月・6か月累計・9か月累計を分けて載せています。米国の会社だけです。Microsoftの契約残はXBRLの全体の数字で、上の表の「商業分」とは数え方が違います。</p>\n'
+            '  <div class="tw"><table class="stack">\n    <thead><tr><th>会社</th><th>項目</th><th>期末: 数字(新しい順)</th></tr></thead>\n    <tbody>\n'
+            + ''.join(rows) + f'    </tbody>\n  </table></div>\n  {M1}')
+    a, b = page.index(M0), page.index(M1) + len(M1)
+    if page[a:b] != html:
+        open(PAGE, 'w', encoding='utf-8').write(page[:a] + html + page[b:])
+        return 1
+    return 0
 
 
 if __name__ == '__main__':
