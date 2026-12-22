@@ -54,6 +54,7 @@ td.amt{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:now
 .cf.o{color:var(--off);background:var(--offbg)}
 .cf.r{color:var(--rep);background:var(--repbg)}
 .note{font-size:13px;color:var(--sub)}
+@media(max-width:640px){table.stack{min-width:0}table.stack thead{display:none}table.stack tr{display:block;border-bottom:1px solid var(--rule);padding:6px 0}table.stack tr:last-child{border-bottom:0}table.stack td{display:block;border:0;padding:3px 10px}table.stack td:first-child{font-weight:600}}
 .rpo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0}
 .rpo{margin:0;background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:10px 12px}
 .rpo figcaption{font-size:14px;font-weight:600;color:var(--ink)}.rpo figcaption span{font-weight:400;font-size:12px;color:var(--sub)}
@@ -156,6 +157,20 @@ footer{margin-top:32px;font-size:12px;color:var(--sub)}
   </section>
 
   <section class="co">
+  <h2>日本の会社の決算(2026年4〜9月・7〜9月) ― 開示で確かめた数字(1回目)</h2>
+  <p class="note" style="margin-top:10px">各社が公式サイトで公開した決算短信・決算説明資料に書かれた数字です。数え方が会社ごとに違うので、会社どうしの比べ合いには使えません。</p>
+  <div class="tw"><table class="stack">
+    <thead><tr><th>会社</th><th>わかったこと</th><th>出典・確かさ</th></tr></thead>
+    <tbody>
+      <tr><td>ソフトバンクグループ(米国のAIデータセンター向け発電設備)</td><td>子会社Silver Bands 7(SBGとSVF2が出資)が、オハイオ州のPORTS-Pike Technology Campusなど向けの発電関連設備の調達計画を見直した結果、2026年4〜9月に<span class="amt">5,972億円(37.3億ドル)</span>の損失を計上。内訳は、返金されない前渡金4,570億円(28.5億ドル)と、契約の変更・精算1,402億円(8.8億ドル)。前年度から9月末までの支払いの累計は1兆5,009億円(94.8億ドル)。今後10年で最大21億ドルの値引き(リベート)を受ける権利を得たが、金額が確定しないため資産に計上していない。11月12日の追加資料では、9月末の前渡金の残高は66億ドルで、うち56億ドルはPORTS-Pikeの発電プロジェクトに関するもの(34億ドルは近いうちに、22億ドルは2027年末までに回収する予定)、10億ドルは順次の回収を見込むと説明。</td><td class="wl"><a href="https://group.softbank/system/files/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf" target="_blank" rel="noopener">決算短信(英語版)</a> <span class="cf f">開示</span></td></tr>
+      <tr><td>ソフトバンク(通信会社、9434)</td><td>2026年4〜9月の売上は3兆7,987億円(前年同期比+11.7%)、営業利益は6,421億円(+2.1%)。エンタープライズ事業の「クラウド・AI」は売上1,638億円(+440億円、+36.7%)で、増えた440億円の約半分はAI計算基盤の外販。通期予想は売上7兆9,000億円、営業利益1兆1,600億円、純利益6,100億円に上方修正。OpenAIとの合弁「SB OAI Japan」(持分はOpenAI 50%、Cホールディングス50%。Cホールディングスはソフトバンク51%・ソフトバンクグループ49%)は2025年11月に発足し、2026年に「クリスタル・インテリジェンス」を日本で独占展開する計画。</td><td class="wl"><a href="https://www.softbank.jp/corp/set/data/ir/documents/financial_reports/fy2026/pdf/sbkk_financial_report_20261109.pdf" target="_blank" rel="noopener">決算短信</a> <span class="cf f">開示</span></td></tr>
+      <tr><td>NTT(9432)</td><td>2026年4〜9月の営業収益は7兆3,622億円(+8.7%)、営業利益は8,301億円(−12.2%)、当期利益は5,002億円(−16.0%)。通期の設備投資の予想は2兆4,730億円(当初より+430億円)。データセンター事業の4〜9月の投資は2,166億円(13.58億ドル)で、受注残高は3兆1,134億円(197.9億ドル)。受注高は2,185億円(13.7億ドル)と、前年度の大型案件の反動で減ったが、引き合いは多く需要は堅調と説明。DC事業のEBITDAは794億円(DC譲渡益を除く利益率は前年の40%から31%に低下)。</td><td class="wl"><a href="https://group.ntt/jp/ir/library/presentation/2026/261104.pdf" target="_blank" rel="noopener">IR資料(11/4)</a> <span class="cf f">開示</span></td></tr>
+      <tr><td>ソニーグループ(6758)</td><td>2026年7〜9月の売上は3兆4,294億円(+10%)、営業利益は6,223億円(+45%)。イメージセンサーのイメージング&センシング・ソリューション分野は、売上5,776億円(−6%、スマホ向けイメージセンサーの減収)、営業利益1,546億円(+12%)で、四半期として過去最高益。通期の同分野の営業利益見通しは7月の4,200億円から4,500億円に上方修正(熊本の地震の影響はマイナス要因として織り込み済み)。</td><td class="wl"><a href="https://www.sony.com/ja/SonyInfo/IR/library/er/pdf/26q2_sonyspeech.pdf" target="_blank" rel="noopener">決算説明(11/5)</a> <span class="cf f">開示</span></td></tr>
+      </tbody>
+  </table></div>
+  </section>
+
+  <section class="co">
   <h2>設備投資(四半期)の推移 ― 開示で確かめた数字</h2>
   <p class="note" style="margin-top:10px">各社のキャッシュフロー計算書の「有形固定資産の購入」から、四半期ごとの金額を計算しました(単位: 10億ドル)。累計の差から求めた数字です。会社が「設備投資」として別に公表する数字(金融リースの元本返済を含むMetaの$349.1億や、Amazonの通期見込み約$2,200億)とは数え方が違います。Microsoftの2025年4〜6月は、書類から確かめられなかったため「–」にしています。<strong>Metaの7〜9月</strong>は、この表の$34.0B(有形固定資産の購入$33.95B)に、金融リースの元本返済$0.96B(9か月累計$2.769Bから6か月累計$1.805Bを引いた額)を足すと、Metaが10-Qの冒頭で示す設備投資$34.91Bと一致します。数字の差は、数え方の違いです。</p>
   <div class="tw"><table>
@@ -182,7 +197,7 @@ footer{margin-top:32px;font-size:12px;color:var(--sub)}
   <section class="co">
   <h2>ほかの会社の契約残・設備投資 ― 開示で確かめた数字(2026/12/22)</h2>
   <p class="note" style="margin-top:10px">各社の直近の10-Q・10-Kに書かれた数字です。数え方が会社ごとに違うので、会社どうしの比べ合いには使えません。契約の相手の名前は、書類に書いてあるものだけを載せています。</p>
-  <div class="tw"><table>
+  <div class="tw"><table class="stack">
     <thead><tr><th>会社</th><th>項目と金額</th><th>わかったこと</th><th>出典・確かさ</th></tr></thead>
     <tbody>
       <tr><td>Amazon</td><td>2026年通期の設備投資の見込み<br><span class="amt">約$2,200億(据え置き)</span></td><td>2026年1〜3月にOpenAIとの契約を$380億から$1,000億増やして8年に、4〜6月にAnthropicとの協力を10年で$1,000億超に広げたと書いています(AWSのチップ利用を含む)。</td><td class="wl"><a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm" target="_blank" rel="noopener">10-Q(10/30)</a> <span class="cf f">開示</span></td></tr>
