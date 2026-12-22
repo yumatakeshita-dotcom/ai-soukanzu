@@ -41,7 +41,7 @@ def put(p):
     q("INSERT OR IGNORE INTO f (path, data) VALUES (?, ?)", [pre + p, enc(p)])
 
 todo = [p for p in files if pre + p not in have]
-with ThreadPoolExecutor(12) as ex:
+with ThreadPoolExecutor(6) as ex:
     for i, _ in enumerate(ex.map(put, todo), 1):
         if i % 100 == 0: print(i, flush=True)
 got = {r["path"] for r in q("SELECT path FROM f WHERE path LIKE ?", [pre + "/%"])}

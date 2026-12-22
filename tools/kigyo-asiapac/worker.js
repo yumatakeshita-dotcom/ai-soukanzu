@@ -2374,7 +2374,10 @@ var CC = {
   TW: { name: "\u53F0\u6E7E", reg: "\u53F0\u6E7E \u7D4C\u6E08\u90E8\u5546\u696D\u767A\u5C55\u7F72(\u5546\u5DE5\u884C\u653F\u8CC7\u6599\u958B\u653E\u5E73\u53F0)", lic: "\u653F\u5E9C\u8CC7\u6599\u958B\u653E\u6388\u6B0A\u689D\u6B3E \u7B2C1\u7248", licUrl: "https://data.gov.tw/license", url: /* @__PURE__ */ __name((id) => `https://findbiz.nat.gov.tw/fts/query/QueryBar/queryInit.do?banNo=${encodeURIComponent(id)}`, "url") },
   AU: { name: "\u30AA\u30FC\u30B9\u30C8\u30E9\u30EA\u30A2", reg: "\u30AA\u30FC\u30B9\u30C8\u30E9\u30EA\u30A2 ABN Lookup(Australian Business Register)", lic: "CC BY 3.0 AU", licUrl: "https://creativecommons.org/licenses/by/3.0/au/", url: /* @__PURE__ */ __name((id) => `https://abr.business.gov.au/ABN/View?abn=${encodeURIComponent(id)}`, "url") },
   // 2026-11-18 追加: シンガポール(データは D1「kigyo-sg」の表 f に、ファイルと同じ形で入っている)
-  SG: { name: "シンガポール", reg: "シンガポール ACRA(Accounting and Corporate Regulatory Authority)、data.gov.sg", lic: "Singapore Open Data Licence v1.0", licUrl: "https://data.gov.sg/open-data-licence", url: /* @__PURE__ */ __name((id) => `https://www.bizfile.gov.sg/`, "url") }
+  SG: { name: "シンガポール", reg: "シンガポール ACRA(Accounting and Corporate Regulatory Authority)、data.gov.sg", lic: "Singapore Open Data Licence v1.0", licUrl: "https://data.gov.sg/open-data-licence", url: /* @__PURE__ */ __name((id) => `https://www.bizfile.gov.sg/`, "url") },
+  // 2026-12-22 追加: 英国・ノルウェー
+  GB: { name: "英国", reg: "英国 Companies House(BasicCompanyData、稼働中の会社のみ)", lic: "Open Government Licence v3.0", licUrl: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", url: /* @__PURE__ */ __name((id) => `https://find-and-update.company-information.service.gov.uk/company/${encodeURIComponent(id)}`, "url") },
+  NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
 var LEG = /* @__PURE__ */ new Set(["ltd", "limited", "plc", "llp", "llc", "inc", "lp", "cic", "sas", "sarl", "sa", "sasu", "eurl", "sci", "snc", "as", "asa", "ans", "da", "ba", "oy", "oyj", "ab", "gmbh", "ag", "kg", "ug", "bv", "nv", "ou", "tu", "uu", "mu", "fie", "co", "company", "the", "pty", "nl"]);
@@ -2408,7 +2411,9 @@ function createApp(opts = {}) {
   const app = new Hono3();
   const getAsset = opts.getAsset || (async () => null);
   const getSgAsset = opts.getSgAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }];
+  const getGbAsset = opts.getGbAsset || (async () => null);
+  const getNoAsset = opts.getNoAsset || (async () => null);
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2511,7 +2516,22 @@ var worker_default = {
       const bin = Uint8Array.from(atob(d), (ch) => ch.charCodeAt(0));
       return await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
     }, "getSgAsset");
-    return createApp({ getAsset, getSgAsset }).fetch(request, env, ctx);
+    const mk = (getDb) => {
+      let ver;
+      return async (path) => {
+        const [db, key] = getDb(path);
+        if (!db) return null;
+        if (ver === void 0) ver = await db.prepare("SELECT v, z FROM ver ORDER BY v DESC LIMIT 1").first().catch(() => null);
+        if (!ver) return null;
+        const d = await db.prepare("SELECT data FROM f WHERE path = ?").bind(`/${ver.v}${key}`).first("data");
+        if (d == null) return null;
+        const bin = Uint8Array.from(atob(d), (ch) => ch.charCodeAt(0));
+        return await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+      };
+    };
+    const getGbAsset = mk((path) => [path.startsWith("/n/") ? env.DB_UK2 : env.DB_UK, path]);
+    const getNoAsset = mk((path) => [env.NODB, path]);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset }).fetch(request, env, ctx);
   }
 };
 export {

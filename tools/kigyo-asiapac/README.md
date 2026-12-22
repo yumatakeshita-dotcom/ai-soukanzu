@@ -20,3 +20,8 @@
 ## 注意
 - PC の古い元ファイルから `wrangler deploy` すると、シンガポールの部分が消える。PC から出すときは、先に `add_sg_patch.py` と同じ変更を元ファイルに入れる
 - シンガポールのデータを作り直す手順は `tools/kigyo-sg/README.md`
+
+## 2026-12-22 英国・ノルウェーを追加
+- 英国 GB 5,197,245社: D1 `kigyo-uk`(詳細 /c/)と `kigyo-uk2`(検索用 /n/)。ノルウェー NO 1,170,658社: D1 `kigyo-no`。
+- 変更は `add_uk_no_patch.py`(worker.js)と `deploy_worker.py` のバインディング(DB_UK / DB_UK2 / NODB)。ひとつ前の版(SGのみ)は `fe14864e-2cb2-4189-93ce-f978a8d3a87e` に戻せる。
+- 更新: ノルウェーは週1回 `tools/kigyo-no/weekly.sh`。英国は kigyo-uk が約400MBで、新しい版を足す余裕がない(古い版を消すか有料プランが要る)ので、自動更新はまだしない。
