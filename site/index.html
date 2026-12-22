@@ -36265,8 +36265,9 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-22';
+const LAST_CHECK='2026-12-23';
 const UPDATES=[
+ {d:'2026-12-22',co:['openai','anthropic'],cf:'報道',t:'OpenAIとAnthropicが、未公開の高性能AIモデルへの先行アクセスを数億円〜規模で企業に提案と報道(報道ベース・未確認)',src:['Yahoo Finance(2026-12-22)','https://finance.yahoo.com/technology/ai/articles/openai-anthropic-reportedly-proposed-ai-161511236.html','r']},
  {d:'2026-11-10',co:['softbank'],cf:'開示',t:'ソフトバンクグループが、子会社Silver Bands 7の米国AIデータセンター向け発電設備の調達計画の見直しで、2026年4〜9月に5,972億円(37.3億ドル)の損失を計上。返金されない前渡金4,570億円と契約の変更・精算1,402億円の合計。今後10年で最大21億ドルの値引きを受ける権利は資産に計上せず',src:['ソフトバンクグループ 決算短信(2026-11-10)','https://group.softbank/system/files/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf','f']},
  {d:'2026-10-28',co:['msft'],cf:'開示',t:'Microsoftの7〜9月の10-Qで、商業向けの契約残(RPO)は6,770億ドル(前年同期比+73%)。4〜6月末の6,780億ドルからほぼ横ばい。有形固定資産の購入は394億ドル',src:['Microsoft 10-Q(2026-10-28提出)','https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm','f']},
  {d:'2026-10-22',co:['meta'],cf:'開示',t:'Metaの7〜9月の設備投資は349.1億ドル(金融リースの元本返済を含む。有形固定資産の購入は339.5億ドル)。前年同期の約1.8倍(有形固定資産の購入ベース)',src:['Meta 10-Q(2026-10-22提出)','https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm','f']},
