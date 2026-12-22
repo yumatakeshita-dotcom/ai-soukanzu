@@ -9,7 +9,7 @@
    "to": "OpenAI",
    "role": "暫定CEO",
    "date": "2023-11-20",
-   "note": "オルトマン解任後にOpenAIの暫定CEOに就任。数日で解任が覆り、短期間で終わった(本文は検索結果の要約で確認)。",
+   "note": "アルトマン解任後にOpenAIが暫定CEOに起用。数日で解任が覆り短期間で終了。見出しはVarietyで確認、CNBCは開けず。",
    "backfill": true,
    "src": [
     [
@@ -30,7 +30,7 @@
    "to": "Microsoft",
    "role": "新しいAI研究チームの責任者(発表)",
    "date": "2023-11-20",
-   "note": "ナデラCEOが就任を発表。11/22にアルトマンがOpenAIに復帰し、実現せず(本文は検索結果の要約で確認)。",
+   "note": "ナデラCEOが就任を発表。ブロックマンはXで、Pachocki氏らも加わると書いた。11/22にアルトマンがOpenAIに復帰し実現せず。Maginativeの本文で確認。",
    "backfill": true,
    "src": [
     [
@@ -40,10 +40,14 @@
     [
      "CNBC(2023-11-20)",
      "https://www.cnbc.com/2023/11/20/ousted-openai-head-sam-altman-to-lead-microsofts-new-ai-team-ceo-nadella-says.html"
+    ],
+    [
+     "Maginative(2023-11-20)",
+     "https://www.maginative.com/article/microsoft-hires-ousted-openai-leaders-altman-and-brockman-for-new-ai-team/"
     ]
    ],
    "confidence": "報道"
   }
  ],
- "notes": "過去48時間の新しい動きなし(Adam Fry・Hunter Lightman・Dor Levi・Tulloch・Neel Nanda は既に記録済み)。さかのぼり: 2023-11を調査、2件。IR: 本日の役員人事の記録のみ0件。Xは対象164アカウント、記事からたどった投稿の確認は今回なし。YouTubeは見ていない。fetchできない媒体(techflowpost)あり。"
+ "notes": "過去48時間の新しい動きなし(Adam Fry・Hunter Lightman・Dor Levi・Tulloch・Neel Nanda は既に記録済み)。さかのぼり: 2023-11を調査、2件。IR: 本日の役員人事の記録のみ0件。Xは対象164アカウント、記事からたどった投稿の確認は今回なし。YouTubeは見ていない。fetchできない媒体(techflowpost)あり。 追記: 2023-11の2件をVariety・Maginativeの本文で確認。2023-10は検索で確かめられる移籍が見つからず0件。"
 }
