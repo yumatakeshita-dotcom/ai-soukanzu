@@ -96,6 +96,11 @@ def main(days=7, quiet=False):
         summary += " / " + bf
     except Exception as e:  # noqa: BLE001
         summary += f" / 過去動画の取得は失敗({str(e)[:60]})"
+    try:  # 確かめ待ち一覧の件数と、続けて見られないチャンネルの記録(2026/12/23追加)
+        import media_health
+        summary += " / " + media_health.main()
+    except Exception as e:  # noqa: BLE001
+        summary += f" / 健康記録は失敗({str(e)[:60]})"
     if not quiet:
         print(summary)
         print("記録:", os.path.relpath(path, ROOT))

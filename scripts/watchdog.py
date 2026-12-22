@@ -161,6 +161,18 @@ def evaluate(now):
             n = run(['git', 'log', 'origin/main', f'--since={d}T00:00:00+09:00', f'--until={d}T23:59:59+09:00', '--oneline']).strip()
             c = len(n.splitlines()) if n else 0
             rows.append(('OK' if c else '問題', f'{tag} main への push', f'{c}件' + ('' if c else '(朝の作業が1つも push していない)')))
+    # 動画・音声: 2日以上続けて見られないチャンネル・番組(2026/12/23追加。inbox/youtube/health.json)
+    hp = os.path.join(ROOT, 'inbox', 'youtube', 'health.json')
+    if os.path.exists(hp):
+        try:
+            h = json.load(open(hp, encoding='utf-8'))[-1]
+            st = h.get('stuck') or []
+            if st:
+                rows.append(('注意', '動画・音声 続けて見られない', '、'.join(f"{x['name']}({x['days']}日)" for x in st[:5])))
+            else:
+                rows.append(('OK', '動画・音声 見られないもの', f"2日続けて見られないものなし(確かめ待ち {h.get('queue_total')}件)"))
+        except Exception:
+            pass
     # 宿題リスト
     qp = os.path.join(ROOT, 'inbox', 'queue.json')
     if os.path.exists(qp):
