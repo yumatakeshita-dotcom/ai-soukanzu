@@ -491,3 +491,11 @@
 @OpenRouter | money,deep | LLM接続基盤OpenRouter公式
 @DeepLearningAI | deep,moves | Andrew Ng主宰の教育・AIニュース
 @awscloud | money,deep | Amazon Web Services公式。AI提携
+
+# --- 自動で追加 (2026-12-23) --- x_check.py は中身を返さず、WebSearchで公式・本人の確認
+@MeghanBobrowsky | moves,money | WSJ記者。Meta・AI担当
+@_KarenHao | deep,moves | 記者。著書Empire of AI
+@GCP__official_ | vc,money | グロービス・キャピタル公式
+@Spiral_Capital | vc,money | 日本のVC Spiral Capital公式
+@chibatakasi | vc,money | Spiral Capital GP。日本VC
+@DCM_VC | vc,money | VCのDCM公式。日米で投資
