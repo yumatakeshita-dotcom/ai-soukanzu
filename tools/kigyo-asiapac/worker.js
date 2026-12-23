@@ -2465,7 +2465,8 @@ function createApp(opts = {}) {
     if (cp.length < L) return { rows: [], short: true };
     const t = await getAsset(`/n/${fnv(cp.slice(0, L).join("")) % (m.nb || 1)}.json`);
     if (!t) return { rows: [] };
-    return { rows: JSON.parse(t).filter((r) => core(r[2]).startsWith(cq)).slice(0, 80).map((r) => ({ cc: r[0], id: r[1], name: r[4] || r[2], city: r[3], old: r[4] ? r[2] : "" })) };
+    const rankKey = (r) => { const c = core(r[2]); return (c === cq ? 0 : 1) * 1e6 + c.length; };
+    return { rows: JSON.parse(t).filter((r) => core(r[2]).startsWith(cq)).sort((x, y) => rankKey(x) - rankKey(y)).slice(0, 80).map((r) => ({ cc: r[0], id: r[1], name: r[4] || r[2], city: r[3], old: r[4] ? r[2] : "" })) };
   }, "searchOne");
   app.get("/", async (c) => {
     const m = await meta();
