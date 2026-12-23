@@ -98,6 +98,12 @@ def main():
     i, j = s.index("["), s.rindex("]") + 1
     cur = json.loads(s[i:j])
     have = {x["u"] for x in cur}
+    # 直したリンクの対応表: Googleの転送リンクが、直した元記事のURLとして記録済みなら「既にある」と数える
+    try:
+        gmap = json.load(open("scripts/gnews_map.json", encoding="utf-8"))
+    except Exception:
+        gmap = {}
+    have |= {k for k, v in gmap.items() if v in have}
     cutoff = (datetime.now(JST) - timedelta(days=4)).strftime("%Y-%m-%d")
     new = []
     for url, src, r in FEEDS:
