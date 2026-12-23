@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-23T09:05:36.364463+09:00",
+ "pending": 22,
+ "rows": [
+  [
+   "確認待ち",
+   "inbox/money/2026-12-13-openai.json",
+   "投資家(出資者名は報道では未公表) → OpenAI(出資(資金調達ラウンド・第1回) 約110億ドル(評価額1.25兆",
+   "出典URLは自動では開けなかった(HTTP 403)。公式のページのこともある。人が開いて確かめる: https://www.bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-p"
+  ],
+  [
+   "確認待ち",
+   "inbox/money/2026-12-20-depth.json",
+   "SoftBank・Nvidia・Macquarie・1789 Capital・Bezos Expeditions → S",
+   "出典URLは自動では開けなかった(HTTP 403)。公式のページのこともある。人が開いて確かめる: https://www.bloomberg.com/news/articles/2026-01-14/robotics-startup-skild-valued"
+  ],
+  [
+   "注意",
+   "inbox/money/2026-12-20-depth.json",
+   "Skild AI → Zebra Technologies(ロボット事業・旧Fetch Robotics)(買収 金額は",
+   "出典URLが開けなかった(The read operation timed out)。クラウドの許可外のこともある: https://www.businesswire.com/news/home/20260415518240/en/Skild-AI-Acquires-Zebra"
+  ],
+  [
+   "確認待ち",
+   "inbox/money/2026-12-20-depth.json",
+   "Skild AI → ABB Robotics・Universal Robots(Teradyne)・NVIDIA・Fo",
+   "出典URLは自動では開けなかった(HTTP 403)。公式のページのこともある。人が開いて確かめる: https://www.globenewswire.com/news-release/2026/03/17/3256839/0/en/Skild-AI-Expa"
+  ],
+  [
+   "確認待ち",
+   "inbox/money/2026-12-20-depth.json",
+   "Skild AI → VinDynamics(Vingroup)(提携(覚書MOU、ヒューマノイドの共同開発))",
+   "出典URLは自動では開けなかった(HTTP 403)。公式のページのこともある。人が開いて確かめる: https://vingroup.net/en/news/detail/6955/vindynamics-va-skild-ai-hop-tac-chien-l"
+  ],
+  [
+   "注意",
+   "inbox/world/2026-12-23.json",
+   "[インドネシア] インドネシアのdata.go.idは全国の会社一覧ではなく市・県ごとの集計",
+   "日付が無い"
+  ],
+  [
+   "注意",
+   "inbox/world/2026-12-23.json",
+   "[台湾] 台湾の会社登記データは不定期更新、頁面の更新時刻は2026/7/29",
+   "日付が無い"
+  ]
+ ]
+}
