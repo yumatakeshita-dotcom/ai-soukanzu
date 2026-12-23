@@ -1,0 +1,900 @@
+{
+ "date": "2026-12-24",
+ "summary": "過去動画の取得: 30/30チャンネル、新しく106本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 19
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 10
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 9
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 40
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 14
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 1
+  }
+ ],
+ "videos": [
+  {
+   "id": "-7fyB_Umbf8",
+   "title": "The Cartoon Trick Behind a Billion View Video",
+   "age": "5h ago",
+   "channel": "Colin and Samir",
+   "url": "https://www.youtube.com/watch?v=-7fyB_Umbf8"
+  },
+  {
+   "id": "ogCP_rpWhUU",
+   "title": "Mark's first message to Alex Wang",
+   "age": "3h ago",
+   "channel": "Cheeky Pint",
+   "url": "https://www.youtube.com/watch?v=ogCP_rpWhUU"
+  },
+  {
+   "id": "DhTXTDxEJ1o",
+   "title": "The Unexpected Winner of the AI boom",
+   "age": "16h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=DhTXTDxEJ1o"
+  },
+  {
+   "id": "Kalemf7-AE0",
+   "title": "The Simulator You Didn't Know You Needed",
+   "age": "23h ago",
+   "channel": "TBPN",
+   "url": "https://www.youtube.com/watch?v=Kalemf7-AE0"
+  },
+  {
+   "id": "Pji93EeJz1Y",
+   "title": "Amazon CEO: We will LEAVE NYC under Mamdani’s new delivery law",
+   "age": "3h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=Pji93EeJz1Y"
+  },
+  {
+   "id": "iiG-SIcPJEA",
+   "title": "Stripe's early support team",
+   "age": "6h ago",
+   "channel": "a16z",
+   "url": "https://www.youtube.com/watch?v=iiG-SIcPJEA"
+  },
+  {
+   "id": "JGVexP-jaDY",
+   "title": "Dylan Field's advice on how to choose what to build",
+   "age": "6h ago",
+   "channel": "a16z",
+   "url": "https://www.youtube.com/watch?v=JGVexP-jaDY"
+  },
+  {
+   "id": "Nm6s_3kwdZw",
+   "title": "How AI Solved 50 \"Impossible\" Math Problems - Terence Tao",
+   "age": "3h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=Nm6s_3kwdZw"
+  },
+  {
+   "id": "ZbZjO1Qodh0",
+   "title": "Tech Isn't Being Honest About AI and Jobs - Sergey Levine",
+   "age": "6h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=ZbZjO1Qodh0"
+  },
+  {
+   "id": "wEkJ3qe5adM",
+   "title": "Holiday Fireplace with dots",
+   "age": "1h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
+  },
+  {
+   "id": "HW7Z91FmVYU",
+   "title": "What did you ship in 2026 that you’re most proud of?",
+   "age": "3h ago",
+   "channel": "OpenAI",
+   "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
+  },
+  {
+   "id": "QHhe0HktKD0",
+   "title": "Fed likely hikes in January and maybe March, says J.P. Morgan's Kriti Gupta",
+   "age": "11 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=QHhe0HktKD0"
+  },
+  {
+   "id": "gJJI_aFYOy8",
+   "title": "LIVE: President Trump signs farm bill — 12/23/2026",
+   "age": "Streamed 17 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=gJJI_aFYOy8"
+  },
+  {
+   "id": "vUyDq-ac6AI",
+   "title": "Market Close: Stocks Higher, China Trade Deal Extended, Inflation Rises",
+   "age": "17 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=vUyDq-ac6AI"
+  },
+  {
+   "id": "Kuj7cUYWpMo",
+   "title": "Bessent and Greer announce six-month extension of U.S.-China trade truce",
+   "age": "1h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Kuj7cUYWpMo"
+  },
+  {
+   "id": "9J5zoQBoBVg",
+   "title": "Jensen Huang, circular financing, and more top Investopedia's terms of 2026",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=9J5zoQBoBVg"
+  },
+  {
+   "id": "WXxovy99_aY",
+   "title": "Cantor Fitzgerald's Brett Knoblauch on financing the AI boom in 2027",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=WXxovy99_aY"
+  },
+  {
+   "id": "YUDZLiqdx94",
+   "title": "How Nvidia's credit rating cut could impact OpenAI",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=YUDZLiqdx94"
+  },
+  {
+   "id": "pHovYRAO4Ak",
+   "title": "We don't need to be starting a trade war with China right now, says Altimeter's Brad Gerstner",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=pHovYRAO4Ak"
+  },
+  {
+   "id": "72dHJx71r2k",
+   "title": "Squawk Pod: The most important shopping day of the year - 12/23/26 | Audio Only",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=72dHJx71r2k"
+  },
+  {
+   "id": "YBrfF0vjpNw",
+   "title": "Market Midday: Stocks Modestly Higher, Core Inflation Highest In 3 Years, New Home Sales Tank",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=YBrfF0vjpNw"
+  },
+  {
+   "id": "xY3JTsB7ItA",
+   "title": "What Nvidia's credit rating downgrade means for OpenAI",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=xY3JTsB7ItA"
+  },
+  {
+   "id": "WKdBsgkVNsI",
+   "title": "Market Open: Stocks Higher, Inflation Higher, Chip Stocks Mixed",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=WKdBsgkVNsI"
+  },
+  {
+   "id": "FYyyKXLKvDA",
+   "title": "Fed’s preferred inflation gauge was 3.8% in November, higher than expected",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=FYyyKXLKvDA"
+  },
+  {
+   "id": "R4ngaFEHoCw",
+   "title": "Former WH drug policy advisor Kevin Sabet on the government fight over marijuana",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=R4ngaFEHoCw"
+  },
+  {
+   "id": "-wwDBf1fGIU",
+   "title": "Nvidia has more downside than upside potential, says Seaport's Jay Goldberg",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=-wwDBf1fGIU"
+  },
+  {
+   "id": "2LPZWdcHQ1A",
+   "title": "The AI infrastructure buildout is alive and well, says Kevin Mahn",
+   "age": "10h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=2LPZWdcHQ1A"
+  },
+  {
+   "id": "Fn5kLyEVnxw",
+   "title": "401k Cyber Fears",
+   "age": "14h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Fn5kLyEVnxw"
+  },
+  {
+   "id": "iIwLZctPcvs",
+   "title": "Jim Cramer shares his top stocks to gift this holiday season",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=iIwLZctPcvs"
+  },
+  {
+   "id": "CDilUMK7FO8",
+   "title": "Mad Money: Stocks to Gift Young Investors & Cramer’s Exclusive with Paychex 12/22/26 - Audio Only",
+   "age": "21h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=CDilUMK7FO8"
+  },
+  {
+   "id": "N8qU3pJZCvg",
+   "title": "[Hirofumi Yoshimura × Hiroyuki] Things to do by age 50 #HirofumiYoshimura #KojiKato #Politics #Ne...",
+   "age": "21 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=N8qU3pJZCvg"
+  },
+  {
+   "id": "vxKBCFAWsOE",
+   "title": "Will AI Become a \"God\" Through Evolution? Can Humans Maintain Control Over the AI They Created?【N...",
+   "age": "9h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=vxKBCFAWsOE"
+  },
+  {
+   "id": "NxzrPOCiAYI",
+   "title": "[Toyota Leadership] In the AI Era, the Laggard Toyota Finally Fires Back (Autonomous Driving / Wa...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=NxzrPOCiAYI"
+  },
+  {
+   "id": "bRUwwZztpV8",
+   "title": "[Kei Tanaka × Akari Doi] Our impressions of Futa Sakai #KeiTanaka #AkariDoi #MONEYMATE #FormerGol...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=bRUwwZztpV8"
+  },
+  {
+   "id": "yKpNRvobumU",
+   "title": "\"Is the outcome decided the moment you're born!?\" Is \"parent lottery\" more important than effort?...",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=yKpNRvobumU"
+  },
+  {
+   "id": "rpDJG8Z5bxg",
+   "title": "\"Parents who do this are amazing\": Traits of parents who raise kids who know how to work hard / R...",
+   "age": "12h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=rpDJG8Z5bxg"
+  },
+  {
+   "id": "lBsG5do2gXQ",
+   "title": "[The End of the \"Era of Awareness\"] Nike Owns the Conversation, Adidas Owns the Sales #ReiInamoto...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=lBsG5do2gXQ"
+  },
+  {
+   "id": "fJ8CE5C2w7c",
+   "title": "\"It all started with a mouse\": What is the origin story Disney has protected for nearly 100 years...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=fJ8CE5C2w7c"
+  },
+  {
+   "id": "PvdXLNtmCi8",
+   "title": "The \"find someone who can hit the ground running\" approach has reached its limits. With over 50% ...",
+   "age": "14h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=PvdXLNtmCi8"
+  },
+  {
+   "id": "2VEYAxoQR6M",
+   "title": "[Rina Kuroiwa x Makiko Nakamuro] What is the Truth Behind the \"Parent Lottery\"? #BossLottery #Car...",
+   "age": "20h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=2VEYAxoQR6M"
+  },
+  {
+   "id": "ddff618Tbno",
+   "title": "[Hiroki Takahashi vs. Economic Critic] The Katsuma Method for Using NISA! Is Working Too Much a L...",
+   "age": "12h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=ddff618Tbno"
+  },
+  {
+   "id": "g3DsZikOhCw",
+   "title": "[Kei Asakura x Bank Academy] Junior NISA Inequality!? Bonds Are Already Risky... Should You Buy S...",
+   "age": "19h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=g3DsZikOhCw"
+  },
+  {
+   "id": "qA8HLNtvYQU",
+   "title": "【2027年超予測：米国経済】米国はAI投資で堅調／成長率は2.5%／４つのAI関連投資／AI投資は27年が山／インフレは下がるが粘る／1・3・4月に3回利上げ／利下げは28年から",
+   "age": "21 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=qA8HLNtvYQU"
+  },
+  {
+   "id": "-5H6diTV2OE",
+   "title": "【日本の自動車船に追い風？】中国車輸出1000万台超で船が足りない／日本郵船・商船三井・川崎汽船の勝ち筋／官民1兆円で造船ニッポン復活へ／杉村太蔵が海運株を最終ジャッジ【セクター超分析】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=-5H6diTV2OE"
+  },
+  {
+   "id": "aTwu3ggxBqQ",
+   "title": "【宇宙を守るとは何か】宇宙の軍事利用の過去・現在・未来／第3の波が到来／日米露が競う衛星攻撃兵器／3つのセグメントを巡る攻防／スターリンクへの電波妨害とサイバー攻撃",
+   "age": "13h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=aTwu3ggxBqQ"
+  },
+  {
+   "id": "rKZkLzQH7wM",
+   "title": "【ブランド超分析】カルティエ買うならこれ。定番ジュエリー3選 #pivot #カルティエ #ファッション",
+   "age": "14h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=rKZkLzQH7wM"
+  },
+  {
+   "id": "qJRlBQveKt4",
+   "title": "【働くにも訪れるにも価値のあるまちへ】丸の内エリアで展開されるソフト先行型のまちづくりを徹底取材／リカバリールーム とまり木／農と食の拠点MINORIWA／丸の内のイルミネーションが特別な理由は？",
+   "age": "14h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=qJRlBQveKt4"
+  },
+  {
+   "id": "87K9dazVY1Q",
+   "title": "【日本総研の金融×エンジニア職】SMBCグループを支える仕事／現役エンジニア3人が語る魅力･やりがい･働き方／転職市場での強み",
+   "age": "15h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=87K9dazVY1Q"
+  },
+  {
+   "id": "1HzRfkdFSZE",
+   "title": "【事業課題を動かす「プロ人材」のチカラ】採用だけに頼らない新たな人材活用／プロ人材は社員とどう協働する？／三井金属のバリュー策定事例に学ぶ",
+   "age": "17h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=1HzRfkdFSZE"
+  },
+  {
+   "id": "WOucdngS-NQ",
+   "title": "【相続税を払う人の遺産は平均約1.4億円】相続で富裕層入りしたら何から決める？／受け取った資産を眠らせない3つの決断とは／相続税／資産配分／二次相続",
+   "age": "21h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=WOucdngS-NQ"
+  },
+  {
+   "id": "6qxKoLYODTg",
+   "title": "【2027年超予測：フランス大統領選】極右ルペンか極左メランションか？親ロシア政権誕生のリスク／若者の半数以上が極左を支持する背景／バラマキで財政危機＆G7崩壊の懸念／メーデー暴動の危機を専門家が解説",
+   "age": "23h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=6qxKoLYODTg"
+  },
+  {
+   "id": "EgcbyuLfjmQ",
+   "title": "Why Don't Japanese People Buy Art? The Potential of a 1% Global Market Share / The Story Behind a...",
+   "age": "2h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=EgcbyuLfjmQ"
+  },
+  {
+   "id": "paw3yFVGyak",
+   "title": "Student Protests Grow in South Korea Over Impeachment of Supreme Court Chief Justice",
+   "age": "4h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=paw3yFVGyak"
+  },
+  {
+   "id": "CHyUcZdqaTs",
+   "title": "President Trump holds first meeting with new Israeli Prime Minister [WBS]",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=CHyUcZdqaTs"
+  },
+  {
+   "id": "zzldJ-jb6RA",
+   "title": "AEON Explosion: Shut-off Valve Failed, METI Announces Cause [WBS]",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=zzldJ-jb6RA"
+  },
+  {
+   "id": "Q-6Vjsv1Iug",
+   "title": "Toyota in Partnership Talks with Nissan: Engine Tech and Potential Capital Alliance on the Horizo...",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Q-6Vjsv1Iug"
+  },
+  {
+   "id": "r9oGOyF23io",
+   "title": "ICC Appoints 11 Nations for US Negotiations【WBS】",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=r9oGOyF23io"
+  },
+  {
+   "id": "DKW9BRHBg1w",
+   "title": "Lower House Seat Reduction Bill Passed: 31 Proportional Representation Seats Cut【WBS】",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=DKW9BRHBg1w"
+  },
+  {
+   "id": "GT4Vx5XHQ_s",
+   "title": "[Inside Lobbying in Nagatacho] The Real Demands of the Defense and Drone Industries",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GT4Vx5XHQ_s"
+  },
+  {
+   "id": "xFwbuKTb_v0",
+   "title": "The Chichibu Whiskey Taking the World by Storm #CambriaPalace #Ichiro'sMalt #Whiskey #VentureWhis...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=xFwbuKTb_v0"
+  },
+  {
+   "id": "Gg-Wf9KMNoI",
+   "title": "世界初の四輪駆動草刈機を開発！40度の急斜面を攻略する独自技術で現場を支える 筑水キャニコム【知られざるガリバー】",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=Gg-Wf9KMNoI"
+  },
+  {
+   "id": "2xK7J9ZVFlM",
+   "title": "20261223 tvsp txbizall02",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=2xK7J9ZVFlM"
+  },
+  {
+   "id": "GV-FWPgW7so",
+   "title": "20261223 tvsp txbizall03",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=GV-FWPgW7so"
+  },
+  {
+   "id": "N0E8UJ1nBeo",
+   "title": "A Deep Dive into Using Junior NISA! The 2027 NISA Strategy! [Learning About Money]",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=N0E8UJ1nBeo"
+  },
+  {
+   "id": "a2tAy9dWDRM",
+   "title": "Legendary American Actor and Director Clint Eastwood Dies at 96; Star of 'Dirty Harry' and More",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=a2tAy9dWDRM"
+  },
+  {
+   "id": "B8PMbMk23Gk",
+   "title": "Will the Year-End Market Return to Fundamentals? [Morning Satellite Saturday Premium] [TV Tokyo B...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=B8PMbMk23Gk"
+  },
+  {
+   "id": "3WuYXK1CTcE",
+   "title": "イオンモール熊本の爆発事故　事故調査委員会が中間整理を公表　遮断装置のセンサーが作動せず",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=3WuYXK1CTcE"
+  },
+  {
+   "id": "NR68IyZtsfk",
+   "title": "Japan's Version of DOGE: Record-Breaking 3.5 Trillion Yen Returned to Treasury",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=NR68IyZtsfk"
+  },
+  {
+   "id": "72Ano9ZEkI0",
+   "title": "Fair Trade Commission Finds 5 Toyota and Mazda Dealerships in Violation of Subcontract Act",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=72Ano9ZEkI0"
+  },
+  {
+   "id": "pMlaYBrQR9A",
+   "title": "Keisei Oshiage Line Operations Remain Suspended; 5 Injured in Derailment",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=pMlaYBrQR9A"
+  },
+  {
+   "id": "9AWrj7KdlLU",
+   "title": "Mitsui Fudosan Hybrid Wooden Building: Tallest in Japan with Fire and Earthquake Resistance Equal...",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=9AWrj7KdlLU"
+  },
+  {
+   "id": "emYG-rlg1xg",
+   "title": "China's Ministry of Commerce Fines Two Japanese Firms Approximately 12.5 Billion Yen for Unauthor...",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=emYG-rlg1xg"
+  },
+  {
+   "id": "SF1oqzsKxu8",
+   "title": "FY2027 Budget Hits Record 151 Trillion Yen: PM Takaichi Outlines 39 Trillion Yen in New Debt and ...",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=SF1oqzsKxu8"
+  },
+  {
+   "id": "RxRdSyyG21I",
+   "title": "Lower House Seat Reduction Bill Set to Pass; Vote Forced at Session's End",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=RxRdSyyG21I"
+  },
+  {
+   "id": "VLqFIYQqUsI",
+   "title": "Why? Imperial \"allowance\" to be increased automatically… Rising from 6.4 million to 22 million ye...",
+   "age": "14h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=VLqFIYQqUsI"
+  },
+  {
+   "id": "jmg88hz2rkQ",
+   "title": "SpaceX Successfully Recovers Full Rocket: Entering the Era of Reusability and Potential Progress ...",
+   "age": "15h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=jmg88hz2rkQ"
+  },
+  {
+   "id": "FAiN1B_rqVc",
+   "title": "12/23/2026 Weather Forecast ns07",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=FAiN1B_rqVc"
+  },
+  {
+   "id": "lvZkYz1d3Og",
+   "title": "20261223 hi ns06",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=lvZkYz1d3Og"
+  },
+  {
+   "id": "lj6feK5Q8qI",
+   "title": "Empress Emerita's 93rd Birthday; Condition Relatively Stable",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=lj6feK5Q8qI"
+  },
+  {
+   "id": "vRHh5WuPmr0",
+   "title": "US and Israeli Leaders Hold First Meeting; Agree to Prevent Iranian Nuclear Capability; Hamas Str...",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=vRHh5WuPmr0"
+  },
+  {
+   "id": "8flX0vSKMcM",
+   "title": "Lower House Seat Reduction Bill to Pass on the 23rd; Ruling and Opposition Parties Agree to Ban B...",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=8flX0vSKMcM"
+  },
+  {
+   "id": "YdTl3BtI278",
+   "title": "October Monetary Policy Meeting Summary: Multiple Board Members Call for Early Rate Hike",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=YdTl3BtI278"
+  },
+  {
+   "id": "NCbC6mEc2XU",
+   "title": "[Breaking] Keisei Oshiage Line Derailment: 5 Injured, 1 Seriously; No Estimate for Resuming Servi...",
+   "age": "18h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=NCbC6mEc2XU"
+  },
+  {
+   "id": "9J6hNfQy6Cg",
+   "title": "Intel Eyes Massive Deal in China #Intel #Semiconductors #DataCenter #CrescentIsland #NVIDIA #Exports",
+   "age": "20h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=9J6hNfQy6Cg"
+  },
+  {
+   "id": "VI6PsnsAtoY",
+   "title": "8.5% Drop in City Center Prices: Are Condo Prices Shifting? When Is the Right Time to Buy? 【NIKKE...",
+   "age": "20h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=VI6PsnsAtoY"
+  },
+  {
+   "id": "B27brwA7jcg",
+   "title": "The AI Boom and the Earth's \"Water Bankruptcy\": How Can We Overcome It? [Nikkei Morning Plus FT]",
+   "age": "21h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=B27brwA7jcg"
+  },
+  {
+   "id": "U_BjP49t890",
+   "title": "Iran Attacks U.S. Military Base; Middle East Tensions Rise [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=U_BjP49t890"
+  },
+  {
+   "id": "gu6dQ3Vxkoc",
+   "title": "US Consumer Confidence Drops Sharply Amid Post-Midterm Election Pullback 【Morning Satellite】",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=gu6dQ3Vxkoc"
+  },
+  {
+   "id": "eGdBaTfLol8",
+   "title": "S&P downgrades Nvidia; Juan emphasizes strengthened governance [Morning Satellite]",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=eGdBaTfLol8"
+  },
+  {
+   "id": "q-1P4swRV2Y",
+   "title": "Intel May Secure Massive Deal in China, Totaling Over 3 Trillion Yen 【Morning Satellite】",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=q-1P4swRV2Y"
+  },
+  {
+   "id": "OIEwUMv4dQc",
+   "title": "U.S. Semiconductor Export Control Bill Sparks Backlash from Japan, China, and Europe; New Trade F...",
+   "age": "22h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=OIEwUMv4dQc"
+  },
+  {
+   "id": "PKPR-rL9eh0",
+   "title": "【スペースXが世界初のロケット完全回収に成功】下段ブースターに続き上段も回収、コスト10分の1を見込む #Shorts",
+   "age": "10h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=PKPR-rL9eh0"
+  },
+  {
+   "id": "8FpL978pDgU",
+   "title": "【「比例31減」法が成立】戦後最大の衆院定数削減へ #Shorts",
+   "age": "11h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=8FpL978pDgU"
+  },
+  {
+   "id": "DJoH0DU7TXE",
+   "title": "【中国経済の真相 アフタートーク】2027年、激動の中国経済を読む【NIKKEI LIVE】",
+   "age": "12h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=DJoH0DU7TXE"
+  },
+  {
+   "id": "Uy5zQBwPVpE",
+   "title": "【個人向け国債買いやすく】購入単位が1万円→1000円 #Shorts",
+   "age": "12h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Uy5zQBwPVpE"
+  },
+  {
+   "id": "gOLf3XpRsuM",
+   "title": "【AI出遅れApple首位、NVIDIA最下位】#shorts",
+   "age": "13h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=gOLf3XpRsuM"
+  },
+  {
+   "id": "FWoKlmEEd9s",
+   "title": "【輪島朝市の今の様子は】能登半島地震３年　更地に新たな建物、輝き取り戻す町並み【被災地の変化】",
+   "age": "13h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=FWoKlmEEd9s"
+  },
+  {
+   "id": "n-AQpjFUnVw",
+   "title": "【日産がトヨタとエンジン提携交渉】 #Shorts",
+   "age": "13h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=n-AQpjFUnVw"
+  },
+  {
+   "id": "wa7fnGQk9M0",
+   "title": "【テレビ岩手と岩手めんこいテレビが統合へ】系列超え2027年にも持ち株会社 #Shorts",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=wa7fnGQk9M0"
+  },
+  {
+   "id": "AdMepqgP3rM",
+   "title": "【5人けが】京成電鉄で脱線事故　押上―八広間の再開見通し立たず",
+   "age": "16h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=AdMepqgP3rM"
+  },
+  {
+   "id": "Cm7KS4BQfKk",
+   "title": "【上皇さま93歳に　頻脈の症状、投薬治療で比較的安定】 #Shorts",
+   "age": "17h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Cm7KS4BQfKk"
+  },
+  {
+   "id": "BP3EbS1-nW0",
+   "title": "【イーストウッドさん死去】 #Shorts",
+   "age": "19h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=BP3EbS1-nW0"
+  },
+  {
+   "id": "tqToFLZfEqo",
+   "title": "【神戸の還暦ゴンドラ】「カーレーター」　乗り心地、ゴトゴトガタン日本一",
+   "age": "19h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=tqToFLZfEqo"
+  },
+  {
+   "id": "SmcS5bmCDTQ",
+   "title": "【スペースX】世界初ロケット完全回収に成功　再使用でコスト低減に道【スターシップ】",
+   "age": "20h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=SmcS5bmCDTQ"
+  },
+  {
+   "id": "f36g9LQ3MVo",
+   "title": "【AIが「自ら進化」】 #Shorts",
+   "age": "20h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=f36g9LQ3MVo"
+  },
+  {
+   "id": "DVMZvi99Fdc",
+   "title": "Re-release of Ivan Zhao | How Notion rebuilt for the age of AI",
+   "age": "7h ago",
+   "channel": "Reid Hoffman",
+   "url": "https://www.youtube.com/watch?v=DVMZvi99Fdc"
+  }
+ ]
+}
