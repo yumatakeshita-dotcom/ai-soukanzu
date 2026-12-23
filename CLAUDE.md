@@ -145,5 +145,6 @@ docs/                 移行メモなど
 - 引き抜き調査(inbox/moves/)のさかのぼりをするときは、先に `inbox/moves/backfill_notes.md` を読む(検索の仕方の手順。2026/12/23追加)
 
 - 毎日更新の追加確認(2026/12/23追加): 共有リンクとの照合は `scripts/artifact_sha_check.py`(検証値で比べる)、署名待ちの続報の一覧は `docs/daily_update_followups.md`。毎朝の更新で、この2つを確認する
+  - 署名待ちの運用(2026/12/24追加): ニュース検索のとき `python3 scripts/pending_list.py` と `--terms` の言葉でも検索する。調べた件は `--touch 名前の一部`(状況が変わったら `--moved 日付` も)、検索語の当たり外れは `--log 会社キー --hit|--miss --note 一言` で記録する。確定が公式か複数報道で確かめられたら `--draft` で UPDATES の1件分を出す。くわしくは `docs/daily_update_followups.md`
 
 - 日本の資金調達係の検索のコツ(2026/12/23追加): `docs/jp_funding_search_tips.md`(extended検索・PR TIMESは prtimes.com で開く)

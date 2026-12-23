@@ -98,6 +98,8 @@ def draft(a):
     co = ','.join("'%s'" % c for c in a.co.split(','))
     srcjs = ','.join("['%s','%s']" % (n.replace("'", ''), u) for n, u in srcs[:2])
     print("{d:'%s',co:[%s],t:'%s',src:%s}," % (a.date, co, a.text.replace("'", ''), srcjs if len(srcs) == 1 and False else srcjs.split('],[')[0].rstrip(']') + ']'))
+    if a.confirm:
+        print('// 次に: python3 scripts/pending_list.py --touch \'%s\' --moved %s を実行し、そのあと docs/daily_update_followups.md の該当行の末尾に「確定 %s」を書き足す(消さない)' % (a.confirm, a.date, a.date))
     if len(srcs) > 1:
         print('// 2つ目の出典(UPDATES は src が1組なので、必要なら別の件として足す):', srcs[1][0], srcs[1][1])
 
@@ -107,7 +109,7 @@ if __name__ == '__main__':
     ap.add_argument('--terms', action='store_true'); ap.add_argument('--stale', action='store_true')
     ap.add_argument('--draft', action='store_true'); ap.add_argument('--co', default=''); ap.add_argument('--date', default='')
     ap.add_argument('--text', default=''); ap.add_argument('--src', action='append', default=[])
-    ap.add_argument('--touch', default=''); ap.add_argument('--moved', default=''); ap.add_argument('--log', default='')
+    ap.add_argument('--confirm', default=''); ap.add_argument('--touch', default=''); ap.add_argument('--moved', default=''); ap.add_argument('--log', default='')
     ap.add_argument('--hit', action='store_true'); ap.add_argument('--miss', action='store_true'); ap.add_argument('--note', default=''); ap.add_argument('--stats', action='store_true')
     a = ap.parse_args()
     if a.terms:
