@@ -234,6 +234,15 @@ def evaluate(now):
             rows.append(('注意' if age >= 3 else 'OK', '宿題リスト', f'最後に調べたのは {last}({age}日前)' + ('。無料枠切れか、Geminiの調査が止まっている可能性' if age >= 3 else '')))
         else:
             rows.append(('注意', '宿題リスト', 'まだ1件も調べていない'))
+    # 署名待ちの確認(2026/12/24追加): 【最終確認】が7日以上前なら注意
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        import pending_list
+        st = pending_list.stale(now.date())
+        if st:
+            rows.append(('注意', '署名待ちの確認', '、'.join('%s(%s日)' % (n, a) for n, d, a in st[:4]) + '。毎日更新で確かめて【最終確認】の日付を書き換える'))
+    except Exception:
+        pass
     return rows
 
 

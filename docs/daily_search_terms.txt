@@ -1,0 +1,19 @@
+# 毎日更新の検索語(1行=会社キー|検索語。足すだけ)
+openai|OpenAI funding OR compute deal OR executive departs
+anthropic|Anthropic funding OR compute OR executive OR IPO
+xai|xAI SpaceX Colossus OR funding OR executive
+meta|Meta superintelligence data center OR chip deal OR executive
+msft|Microsoft OpenAI OR Anthropic data center OR chip
+gdm|Google DeepMind executive OR TPU deal
+nvidia|Nvidia investment OR acquisition OR export OR executive
+softbank|SoftBank OpenAI OR Stargate OR Arm OR 出資
+mistral|Mistral AI funding OR data center
+tsmc|TSMC Arizona OR Kumamoto OR 2nm OR export
+jasm|JASM 熊本 TSMC 第2工場
+asml|ASML export OR order OR executive
+samsung|Samsung HBM OR foundry OR Nvidia
+skhynix|SK hynix HBM OR investment
+amd|AMD OpenAI OR Meta OR MI450 deal
+broadcom|Broadcom custom chip OR OpenAI OR Anthropic
+oracle|Oracle OpenAI OR Stargate OR debt
+coreweave|CoreWeave contract OR debt OR acquisition
