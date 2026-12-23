@@ -110,8 +110,46 @@ def gemini_quota(date):
     return ok, quota
 
 
+def deepen_history(now):
+    """浅いクローンだと git log の数が0件になるので、直近の履歴だけ取り足す(2026/12/23追加。読むだけ・失敗しても続ける)"""
+    try:
+        since = (now - datetime.timedelta(days=4)).date().isoformat()
+        run(['git', 'fetch', '-q', f'--shallow-since={since}', 'origin', 'main'])
+    except Exception:
+        pass
+
+
+def websearch_alt(date):
+    """Geminiが枠切れの日に、WebSearchで代わりに調べた記録(2026/12/23追加)。
+    inbox/gemini/ のその日のファイル(queue_rewritten など)か、inbox/money・moves のその日のファイルに WebSearch の印があれば、その名前を返す"""
+    hits = []
+    for f in glob.glob(os.path.join(ROOT, 'inbox', 'gemini', f'*{date}*')):
+        if not os.path.basename(f).endswith(('_verified.json', '_verified.md', '_process_raw.json')):
+            hits.append(os.path.relpath(f, ROOT))
+    for sub in ('money', 'moves'):
+        for f in glob.glob(os.path.join(ROOT, 'inbox', sub, f'{date}*')):
+            try:
+                if re.search(r'web[ _-]?search', open(f, encoding='utf-8', errors='ignore').read(), re.I):
+                    hits.append(os.path.relpath(f, ROOT))
+            except OSError:
+                pass
+    return hits
+
+
+def live_last_check():
+    """公開ページ(kigyo-relmap)の LAST_CHECK。取れなければ None(2026/12/23追加。読むだけ)"""
+    import urllib.request
+    try:
+        with urllib.request.urlopen('https://kigyo-relmap.yuma-takeshita.workers.dev/', timeout=30) as r:
+            m = re.search(rb"const LAST_CHECK='([0-9-]+)'", r.read())
+        return m.group(1).decode() if m else None
+    except Exception:
+        return None
+
+
 def evaluate(now):
     rows = []  # (判定, 項目, ひとこと)
+    deepen_history(now)
     for back in (1, 0):
         day = (now - datetime.timedelta(days=back)).date()
         d = day.isoformat()
@@ -142,6 +180,11 @@ def evaluate(now):
                 if q and (q[0] or q[1]):
                     rows.append(('OK', f'{tag} {name}', f'ファイルの日付は前日になっているが、Geminiを呼んだ記録あり(成功 {q[0]}・枠切れ {q[1]})'))
                     continue
+            if not fs and folder == 'inbox/gemini':
+                alt = websearch_alt(d)
+                if alt:
+                    rows.append(('OK', f'{tag} {name}', f'Geminiは枠切れ。代わりのWebSearch調査の記録あり({alt[0]}ほか{len(alt)}件)'))
+                    continue
             if not fs:
                 rows.append(('問題', f'{tag} {name}', f'{folder}/ に {d} のファイルが無い(動かなかったか、push されていない)'))
                 continue
@@ -152,7 +195,9 @@ def evaluate(now):
                 rows.append(('OK', f'{tag} {name}', f'{len(fs)}ファイル'))
         # Gemini の枠
         q = gemini_quota(d) if due((8, 23)) else None
-        if q and q[1] and not q[0]:
+        if q and q[1] and not q[0] and websearch_alt(d):
+            rows.append(('OK', f'{tag} Geminiの無料枠', f'枠切れ {q[1]} 回。代わりのWebSearch調査が動いた'))
+        elif q and q[1] and not q[0]:
             rows.append(('注意', f'{tag} Geminiの無料枠', f'成功 0 回・枠切れ {q[1]} 回(今日の調査は後回し。宿題リストは状態を変えず翌朝に回る)'))
         elif q:
             rows.append(('OK', f'{tag} Geminiの無料枠', f'成功 {q[0]} 回・枠切れ {q[1]} 回'))
@@ -161,6 +206,12 @@ def evaluate(now):
             n = run(['git', 'log', 'origin/main', f'--since={d}T00:00:00+09:00', f'--until={d}T23:59:59+09:00', '--oneline']).strip()
             c = len(n.splitlines()) if n else 0
             rows.append(('OK' if c else '問題', f'{tag} main への push', f'{c}件' + ('' if c else '(朝の作業が1つも push していない)')))
+        if back == 0:
+            lv = live_last_check()
+            if lv is None:
+                rows.append(('注意', '公開ページ', '公開ページの LAST_CHECK を読めなかった(ネットワークの断りか、公開側の不具合)'))
+            else:
+                rows.append(('OK' if lv == d else '問題', '公開ページ', f'LAST_CHECK = {lv}' + ('' if lv == d else f'(今日は {d}。公開が止まっている可能性)')))
     # 動画・音声: 2日以上続けて見られないチャンネル・番組(2026/12/23追加。inbox/youtube/health.json)
     hp = os.path.join(ROOT, 'inbox', 'youtube', 'health.json')
     if os.path.exists(hp):
