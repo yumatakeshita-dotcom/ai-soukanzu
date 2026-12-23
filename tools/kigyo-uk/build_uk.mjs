@@ -33,7 +33,8 @@ const keyList=(r,ix)=>{ const ct=core(r[ix.name]); const res=[[ct,null]]; const 
 await scan((r,ix)=>{ total++; for(const [k] of keyList(r,ix)) cores.push(k); });
 console.log('pass1',total,'keys',cores.length);
 const hot={}; let cur=cores;
-for (let L=2; L<6; L++){ const cnt=new Map(); for(const c of cur){ if(c.length>L){ const p=c.slice(0,L); cnt.set(p,(cnt.get(p)||0)+1);} }
+const MAXL = Number(process.env.MAXL||6);
+for (let L=2; L<MAXL; L++){ const cnt=new Map(); for(const c of cur){ if(c.length>L){ const p=c.slice(0,L); cnt.set(p,(cnt.get(p)||0)+1);} }
   hot[L]=new Set([...cnt].filter(([,n])=>n>T).map(([p])=>p)); cur=cur.filter(c=>c.length>L&&hot[L].has(c.slice(0,L))); }
 cores.length=0; cur=null;
 // 2回目: 箱ごとの一時ファイルに1行ずつ(JSON)足す
@@ -43,7 +44,7 @@ const flush=()=>{ for(const [m,dir] of [[bufN,'n'],[bufD,'c']]){ for(const [i,a]
 await scan((r,ix)=>{ const c=r[ix.industry_code], d=r[ix.industry]; const id=r[ix.id], name=r[ix.name], addr=r[ix.address];
   const olds=oldsOf(r,ix);
   add(bufD, fnv(CC+':'+id)%ND, JSON.stringify([CC,id,name,r[ix.type],addr,r[ix.postal_code],r[ix.established], c?(d?`${c} ${d}`:`SIC ${c}`):(d||''), olds.join(' / ')]));
-  for(const [k,o] of keyList(r,ix)){ let L=2; while(L<6 && k.length>L && hot[L]?.has(k.slice(0,L))) L++;
+  for(const [k,o] of keyList(r,ix)){ let L=2; while(L<MAXL && k.length>L && hot[L]?.has(k.slice(0,L))) L++;
     add(bufN, fnv(k.slice(0,L))%NB, JSON.stringify(o===null?[CC,id,name,addr]:[CC,id,o,addr,name])); }
   if(pending>400000) flush(); });
 flush();
