@@ -1,5 +1,5 @@
 {
- "date": "2026-11-21",
+ "date": "2026-12-23",
  "method": "重要度=つながり40%+直近90日の動き35%+ニュース見出し25%(各指標は対数で0〜1にそろえる)",
  "weights": {
   "links": 0.4,
@@ -12,73 +12,344 @@
    "name": "OpenAI",
    "kind": "会社",
    "links": 86,
-   "recent": 10,
-   "news": 90,
-   "score": 96.2,
+   "recent": 19,
+   "news": 1686,
+   "score": 95.9,
    "rank": 1
   },
   {
    "name": "Nvidia",
    "kind": "投資家",
    "links": 47,
-   "recent": 4,
-   "news": 85,
-   "score": 79.6,
+   "recent": 14,
+   "news": 1865,
+   "score": 88.0,
    "rank": 2
   },
   {
    "name": "Google",
    "kind": "投資家",
    "links": 65,
-   "recent": 2,
-   "news": 17,
-   "score": 66.0,
+   "recent": 9,
+   "news": 340,
+   "score": 80.2,
    "rank": 3
+  },
+  {
+   "name": "Amazon",
+   "kind": "投資家",
+   "links": 48,
+   "recent": 3,
+   "news": 217,
+   "score": 65.6,
+   "rank": 4
   },
   {
    "name": "Accel",
    "kind": "投資家",
    "links": 17,
-   "recent": 5,
-   "news": 6,
-   "score": 60.4,
-   "rank": 4
-  },
-  {
-   "name": "ソフトバンク",
-   "kind": "投資家",
-   "links": 59,
-   "recent": 0,
-   "news": 30,
-   "score": 52.2,
+   "recent": 12,
+   "news": 11,
+   "score": 61.6,
    "rank": 5
-  },
-  {
-   "name": "Khosla Ventures",
-   "kind": "投資家",
-   "links": 11,
-   "recent": 2,
-   "news": 13,
-   "score": 50.8,
-   "rank": 6
-  },
-  {
-   "name": "Founders Fund",
-   "kind": "投資家",
-   "links": 19,
-   "recent": 2,
-   "news": 3,
-   "score": 48.0,
-   "rank": 7
   },
   {
    "name": "Microsoft",
    "kind": "投資家",
    "links": 56,
-   "recent": 0,
-   "news": 5,
-   "score": 42.7,
+   "recent": 1,
+   "news": 169,
+   "score": 57.9,
+   "rank": 6
+  },
+  {
+   "name": "ソフトバンク",
+   "kind": "投資家",
+   "links": 59,
+   "recent": 1,
+   "news": 150,
+   "score": 57.9,
+   "rank": 7
+  },
+  {
+   "name": "Khosla Ventures",
+   "kind": "投資家",
+   "links": 11,
+   "recent": 7,
+   "news": 16,
+   "score": 53.8,
    "rank": 8
+  },
+  {
+   "name": "Founders Fund",
+   "kind": "投資家",
+   "links": 19,
+   "recent": 6,
+   "news": 5,
+   "score": 53.0,
+   "rank": 9
+  },
+  {
+   "name": "Sequoia Capital",
+   "kind": "投資家",
+   "links": 31,
+   "recent": 5,
+   "news": 1,
+   "score": 51.3,
+   "rank": 10
+  },
+  {
+   "name": "Y Combinator",
+   "kind": "投資家",
+   "links": 138,
+   "recent": 0,
+   "news": 16,
+   "score": 49.4,
+   "rank": 11
+  },
+  {
+   "name": "Lightspeed",
+   "kind": "投資家",
+   "links": 6,
+   "recent": 7,
+   "news": 15,
+   "score": 49.3,
+   "rank": 12
+  },
+  {
+   "name": "Andreessen Horowitz",
+   "kind": "投資家",
+   "links": 24,
+   "recent": 2,
+   "news": 14,
+   "score": 47.9,
+   "rank": 13
+  },
+  {
+   "name": "General Catalyst",
+   "kind": "投資家",
+   "links": 7,
+   "recent": 5,
+   "news": 20,
+   "score": 47.9,
+   "rank": 14
+  },
+  {
+   "name": "DeepSeek",
+   "kind": "会社",
+   "links": 7,
+   "recent": 3,
+   "news": 75,
+   "score": 47.4,
+   "rank": 15
+  },
+  {
+   "name": "ByteDance",
+   "kind": "会社",
+   "links": 19,
+   "recent": 3,
+   "news": 6,
+   "score": 46.9,
+   "rank": 16
+  },
+  {
+   "name": "イーロン・マスク",
+   "kind": "人物",
+   "links": 16,
+   "recent": 1,
+   "news": 88,
+   "en": "Elon Musk",
+   "score": 46.0,
+   "rank": 17
+  },
+  {
+   "name": "本田技研工業",
+   "kind": "会社",
+   "links": 35,
+   "recent": 2,
+   "news": 2,
+   "score": 45.5,
+   "rank": 18
+  },
+  {
+   "name": "Tesla",
+   "kind": "会社",
+   "links": 16,
+   "recent": 1,
+   "news": 62,
+   "score": 44.8,
+   "rank": 19
+  },
+  {
+   "name": "Cisco",
+   "kind": "投資家",
+   "links": 29,
+   "recent": 1,
+   "news": 14,
+   "score": 44.7,
+   "rank": 20
+  },
+  {
+   "name": "Palantir",
+   "kind": "会社",
+   "links": 12,
+   "recent": 2,
+   "news": 24,
+   "score": 44.3,
+   "rank": 21
+  },
+  {
+   "name": "Salesforce",
+   "kind": "投資家",
+   "links": 20,
+   "recent": 1,
+   "news": 30,
+   "score": 44.2,
+   "rank": 22
+  },
+  {
+   "name": "Intel",
+   "kind": "投資家",
+   "links": 25,
+   "recent": 0,
+   "news": 212,
+   "score": 44.2,
+   "rank": 23
+  },
+  {
+   "name": "Perplexity",
+   "kind": "会社",
+   "links": 13,
+   "recent": 1,
+   "news": 78,
+   "score": 44.0,
+   "rank": 24
+  },
+  {
+   "name": "グローバル・ブレイン",
+   "kind": "投資家",
+   "links": 35,
+   "recent": 1,
+   "news": 7,
+   "score": 44.0,
+   "rank": 25
+  },
+  {
+   "name": "オリックス",
+   "kind": "会社",
+   "links": 33,
+   "recent": 2,
+   "news": 1,
+   "score": 43.7,
+   "rank": 26
+  },
+  {
+   "name": "Goldman Sachs",
+   "kind": "会社",
+   "links": 17,
+   "recent": 2,
+   "news": 8,
+   "score": 43.6,
+   "rank": 27
+  },
+  {
+   "name": "塩野義製薬",
+   "kind": "会社",
+   "links": 22,
+   "recent": 2,
+   "news": 3,
+   "score": 42.9,
+   "rank": 28
+  },
+  {
+   "name": "DoorDash",
+   "kind": "会社",
+   "links": 19,
+   "recent": 2,
+   "news": 4,
+   "score": 42.5,
+   "rank": 29
+  },
+  {
+   "name": "ElevenLabs",
+   "kind": "会社",
+   "links": 6,
+   "recent": 3,
+   "news": 20,
+   "score": 42.1,
+   "rank": 30
+  },
+  {
+   "name": "Fidelity",
+   "kind": "投資家",
+   "links": 16,
+   "recent": 4,
+   "news": 0,
+   "score": 41.8,
+   "rank": 31
+  },
+  {
+   "name": "Coinbase",
+   "kind": "会社",
+   "links": 91,
+   "recent": 0,
+   "news": 3,
+   "score": 41.3,
+   "rank": 32
+  },
+  {
+   "name": "伊藤忠商事",
+   "kind": "会社",
+   "links": 25,
+   "recent": 1,
+   "news": 6,
+   "score": 41.0,
+   "rank": 33
+  },
+  {
+   "name": "Thrive Capital",
+   "kind": "投資家",
+   "links": 14,
+   "recent": 4,
+   "news": 0,
+   "score": 40.8,
+   "rank": 34
+  },
+  {
+   "name": "Cognition",
+   "kind": "会社",
+   "links": 7,
+   "recent": 1,
+   "news": 103,
+   "score": 40.4,
+   "rank": 35
+  },
+  {
+   "name": "Tencent",
+   "kind": "投資家",
+   "links": 10,
+   "recent": 2,
+   "news": 10,
+   "score": 40.2,
+   "rank": 36
+  },
+  {
+   "name": "Character.AI",
+   "kind": "会社",
+   "links": 7,
+   "recent": 3,
+   "news": 7,
+   "score": 40.0,
+   "rank": 37
+  },
+  {
+   "name": "Sequoia",
+   "kind": "投資家",
+   "links": 1,
+   "recent": 7,
+   "news": 19,
+   "score": 39.9,
+   "rank": 38
   },
   {
    "name": "SOSV",
@@ -86,161 +357,197 @@
    "links": 86,
    "recent": 0,
    "news": 2,
-   "score": 42.3,
-   "rank": 9
+   "score": 39.8,
+   "rank": 39
   },
   {
-   "name": "Sequoia Capital",
+   "name": "Bump",
    "kind": "投資家",
-   "links": 31,
-   "recent": 1,
-   "news": 1,
-   "score": 42.1,
-   "rank": 10
+   "links": 56,
+   "recent": 0,
+   "news": 7,
+   "score": 39.7,
+   "rank": 40
   },
   {
-   "name": "Cisco",
+   "name": "Benchmark",
+   "kind": "投資家",
+   "links": 14,
+   "recent": 1,
+   "news": 16,
+   "score": 39.5,
+   "rank": 41
+  },
+  {
+   "name": "京セラ",
    "kind": "投資家",
    "links": 29,
-   "recent": 1,
-   "news": 1,
-   "score": 41.5,
-   "rank": 11
+   "recent": 0,
+   "news": 35,
+   "score": 39.5,
+   "rank": 42
   },
   {
    "name": "Airbnb",
    "kind": "投資家",
    "links": 73,
    "recent": 0,
-   "news": 2,
-   "score": 41.0,
-   "rank": 12
+   "news": 3,
+   "score": 39.5,
+   "rank": 43
   },
   {
-   "name": "Salesforce",
-   "kind": "投資家",
-   "links": 20,
-   "recent": 0,
-   "news": 16,
-   "score": 40.4,
-   "rank": 13
-  },
-  {
-   "name": "Y Combinator",
-   "kind": "投資家",
-   "links": 138,
-   "recent": 0,
-   "news": 0,
-   "score": 40.0,
-   "rank": 14
-  },
-  {
-   "name": "CapitalG",
-   "kind": "投資家",
-   "links": 11,
-   "recent": 2,
+   "name": "三菱ＵＦＪフィナンシャル・グループ",
+   "kind": "会社",
+   "links": 34,
+   "recent": 1,
    "news": 1,
-   "score": 40.0,
-   "rank": 15
+   "score": 39.2,
+   "rank": 44
   },
   {
-   "name": "Intel",
-   "kind": "投資家",
+   "name": "積水ハウス",
+   "kind": "会社",
    "links": 25,
-   "recent": 0,
-   "news": 10,
-   "score": 39.7,
-   "rank": 16
+   "recent": 2,
+   "news": 0,
+   "score": 39.2,
+   "rank": 45
   },
   {
-   "name": "グローバル・ブレイン",
+   "name": "Tiger Global",
    "kind": "投資家",
-   "links": 35,
-   "recent": 0,
+   "links": 7,
+   "recent": 3,
    "news": 5,
    "score": 39.0,
-   "rank": 17
+   "rank": 46
   },
   {
-   "name": "Qualcomm",
+   "name": "Kleiner Perkins",
+   "kind": "投資家",
+   "links": 11,
+   "recent": 3,
+   "news": 1,
+   "score": 38.6,
+   "rank": 47
+  },
+  {
+   "name": "Canva",
+   "kind": "会社",
+   "links": 46,
+   "recent": 0,
+   "news": 8,
+   "score": 38.5,
+   "rank": 48
+  },
+  {
+   "name": "venture capital",
+   "kind": "会社",
+   "links": 3,
+   "recent": 3,
+   "news": 27,
+   "score": 38.5,
+   "rank": 49
+  },
+  {
+   "name": "Sierra",
+   "kind": "会社",
+   "links": 8,
+   "recent": 1,
+   "news": 41,
+   "score": 38.3,
+   "rank": 50
+  },
+  {
+   "name": "エンジェル投資家",
+   "kind": "投資家",
+   "links": 6,
+   "recent": 4,
+   "news": 2,
+   "score": 38.2,
+   "rank": 51
+  },
+  {
+   "name": "Blackstone",
+   "kind": "投資家",
+   "links": 13,
+   "recent": 2,
+   "news": 2,
+   "score": 37.9,
+   "rank": 52
+  },
+  {
+   "name": "Sakana AI",
+   "kind": "会社",
+   "links": 23,
+   "recent": 1,
+   "news": 2,
+   "score": 37.5,
+   "rank": 53
+  },
+  {
+   "name": "三菱UFJ銀行",
    "kind": "投資家",
    "links": 18,
-   "recent": 0,
-   "news": 13,
-   "score": 38.5,
-   "rank": 18
+   "recent": 1,
+   "news": 4,
+   "score": 37.3,
+   "rank": 54
   },
   {
-   "name": "ジャフコ",
-   "kind": "投資家",
-   "links": 32,
-   "recent": 0,
-   "news": 5,
-   "score": 38.3,
-   "rank": 19
-  },
-  {
-   "name": "Thrive Capital",
-   "kind": "投資家",
-   "links": 14,
-   "recent": 2,
-   "news": 0,
-   "score": 38.0,
-   "rank": 20
-  },
-  {
-   "name": "Amazon",
-   "kind": "投資家",
-   "links": 48,
-   "recent": 0,
-   "news": 2,
-   "score": 37.6,
-   "rank": 21
-  },
-  {
-   "name": "Tesla",
+   "name": "富士通",
    "kind": "会社",
-   "links": 16,
+   "links": 19,
    "recent": 0,
-   "news": 13,
-   "score": 37.6,
-   "rank": 22
+   "news": 50,
+   "score": 37.3,
+   "rank": 55
   },
   {
-   "name": "Tencent",
+   "name": "キリンホールディングス",
+   "kind": "会社",
+   "links": 35,
+   "recent": 1,
+   "news": 0,
+   "score": 37.1,
+   "rank": 56
+  },
+  {
+   "name": "CrowdStrike",
+   "kind": "会社",
+   "links": 12,
+   "recent": 1,
+   "news": 10,
+   "score": 36.8,
+   "rank": 57
+  },
+  {
+   "name": "イビデン",
+   "kind": "会社",
+   "links": 22,
+   "recent": 0,
+   "news": 29,
+   "score": 36.7,
+   "rank": 58
+  },
+  {
+   "name": "グラブ",
+   "kind": "投資家",
+   "links": 68,
+   "recent": 0,
+   "news": 1,
+   "score": 36.6,
+   "rank": 59
+  },
+  {
+   "name": "Index Ventures",
    "kind": "投資家",
    "links": 10,
    "recent": 1,
-   "news": 3,
-   "score": 37.2,
-   "rank": 23
-  },
-  {
-   "name": "Coinbase",
-   "kind": "会社",
-   "links": 91,
-   "recent": 0,
-   "news": 0,
-   "score": 36.7,
-   "rank": 24
-  },
-  {
-   "name": "みずほキャピタル",
-   "kind": "投資家",
-   "links": 35,
-   "recent": 0,
-   "news": 3,
-   "score": 36.7,
-   "rank": 25
-  },
-  {
-   "name": "Palo Alto Networks",
-   "kind": "会社",
-   "links": 9,
-   "recent": 1,
-   "news": 3,
+   "news": 14,
    "score": 36.5,
-   "rank": 26
+   "rank": 60
   },
   {
    "name": "500 Global",
@@ -249,7 +556,7 @@
    "recent": 0,
    "news": 0,
    "score": 36.5,
-   "rank": 27
+   "rank": 61
   },
   {
    "name": "ドアダッシュ",
@@ -258,7 +565,16 @@
    "recent": 0,
    "news": 0,
    "score": 36.3,
-   "rank": 28
+   "rank": 62
+  },
+  {
+   "name": "DST Global",
+   "kind": "投資家",
+   "links": 5,
+   "recent": 3,
+   "news": 4,
+   "score": 36.1,
+   "rank": 63
   },
   {
    "name": "Plug and Play Tech Center",
@@ -267,97 +583,161 @@
    "recent": 0,
    "news": 0,
    "score": 36.1,
-   "rank": 29
+   "rank": 64
   },
   {
-   "name": "DeepSeek",
+   "name": "Baseten",
    "kind": "会社",
-   "links": 7,
-   "recent": 1,
-   "news": 4,
-   "score": 35.9,
-   "rank": 30
+   "links": 3,
+   "recent": 2,
+   "news": 32,
+   "score": 35.7,
+   "rank": 65
   },
   {
-   "name": "ＪＸ金属",
-   "kind": "会社",
-   "links": 15,
-   "recent": 0,
-   "news": 9,
-   "score": 35.2,
-   "rank": 31
-  },
-  {
-   "name": "Andreessen Horowitz",
+   "name": "Qualcomm",
    "kind": "投資家",
-   "links": 24,
+   "links": 18,
    "recent": 0,
-   "news": 4,
-   "score": 35.0,
-   "rank": 32
+   "news": 32,
+   "score": 35.5,
+   "rank": 66
   },
   {
-   "name": "Moonshot AI",
+   "name": "大日本印刷",
    "kind": "会社",
-   "links": 9,
+   "links": 28,
+   "recent": 0,
+   "news": 11,
+   "score": 35.5,
+   "rank": 67
+  },
+  {
+   "name": "アサヒグループホールディングス",
+   "kind": "会社",
+   "links": 28,
    "recent": 1,
-   "news": 2,
-   "score": 34.9,
-   "rank": 33
-  },
-  {
-   "name": "ElevenLabs",
-   "kind": "会社",
-   "links": 6,
-   "recent": 1,
-   "news": 4,
-   "score": 34.8,
-   "rank": 34
-  },
-  {
-   "name": "旭化成",
-   "kind": "会社",
-   "links": 23,
-   "recent": 0,
-   "news": 4,
-   "score": 34.7,
-   "rank": 35
-  },
-  {
-   "name": "グラブ",
-   "kind": "投資家",
-   "links": 68,
-   "recent": 0,
    "news": 0,
-   "score": 34.3,
-   "rank": 36
+   "score": 35.4,
+   "rank": 68
   },
   {
-   "name": "newmo",
+   "name": "SMBCベンチャーキャピタル",
+   "kind": "投資家",
+   "links": 14,
+   "recent": 1,
+   "news": 4,
+   "score": 35.4,
+   "rank": 69
+  },
+  {
+   "name": "CapitalG",
+   "kind": "投資家",
+   "links": 11,
+   "recent": 2,
+   "news": 1,
+   "score": 35.3,
+   "rank": 70
+  },
+  {
+   "name": "キヤノン",
+   "kind": "会社",
+   "links": 34,
+   "recent": 0,
+   "news": 6,
+   "score": 35.3,
+   "rank": 71
+  },
+  {
+   "name": "三菱地所",
+   "kind": "会社",
+   "links": 34,
+   "recent": 0,
+   "news": 6,
+   "score": 35.3,
+   "rank": 72
+  },
+  {
+   "name": "Sandisk",
+   "kind": "会社",
+   "links": 5,
+   "recent": 1,
+   "news": 43,
+   "score": 35.2,
+   "rank": 73
+  },
+  {
+   "name": "光通信",
    "kind": "会社",
    "links": 19,
    "recent": 0,
-   "news": 5,
-   "score": 34.2,
-   "rank": 37
+   "news": 26,
+   "score": 35.2,
+   "rank": 74
   },
   {
-   "name": "venture capital",
-   "kind": "会社",
-   "links": 3,
-   "recent": 1,
-   "news": 9,
-   "score": 34.1,
-   "rank": 38
-  },
-  {
-   "name": "SBIホールディングス",
+   "name": "Coatue",
    "kind": "投資家",
-   "links": 40,
+   "links": 9,
+   "recent": 3,
+   "news": 0,
+   "score": 34.9,
+   "rank": 75
+  },
+  {
+   "name": "日東電工",
+   "kind": "会社",
+   "links": 25,
    "recent": 0,
+   "news": 12,
+   "score": 34.9,
+   "rank": 76
+  },
+  {
+   "name": "日本たばこ産業",
+   "kind": "会社",
+   "links": 26,
+   "recent": 1,
+   "news": 0,
+   "score": 34.8,
+   "rank": 77
+  },
+  {
+   "name": "ジェンスン・フアン",
+   "kind": "人物",
+   "links": 2,
+   "recent": 1,
+   "news": 204,
+   "en": "Jensen Huang",
+   "score": 34.7,
+   "rank": 78
+  },
+  {
+   "name": "ジャフコ",
+   "kind": "投資家",
+   "links": 32,
+   "recent": 0,
+   "news": 5,
+   "score": 34.3,
+   "rank": 79
+  },
+  {
+   "name": "Lux Capital",
+   "kind": "投資家",
+   "links": 9,
+   "recent": 2,
    "news": 1,
-   "score": 33.9,
-   "rank": 39
+   "score": 33.8,
+   "rank": 80
+  },
+  {
+   "name": "みずほ銀行",
+   "kind": "投資家",
+   "links": 17,
+   "recent": 1,
+   "news": 1,
+   "score": 33.8,
+   "rank": 81
   },
   {
    "name": "日本生命保険相互会社",
@@ -366,25 +746,43 @@
    "recent": 0,
    "news": 0,
    "score": 33.8,
-   "rank": 40
+   "rank": 82
   },
   {
-   "name": "Index Ventures",
-   "kind": "投資家",
-   "links": 10,
+   "name": "フジクラ",
+   "kind": "会社",
+   "links": 20,
    "recent": 0,
-   "news": 12,
+   "news": 14,
    "score": 33.7,
-   "rank": 41
+   "rank": 83
   },
   {
-   "name": "Benchmark",
+   "name": "みずほキャピタル",
    "kind": "投資家",
-   "links": 14,
+   "links": 35,
    "recent": 0,
-   "news": 7,
-   "score": 33.5,
-   "rank": 42
+   "news": 3,
+   "score": 33.7,
+   "rank": 84
+  },
+  {
+   "name": "Walmart",
+   "kind": "投資家",
+   "links": 19,
+   "recent": 0,
+   "news": 14,
+   "score": 33.3,
+   "rank": 85
+  },
+  {
+   "name": "Bessemer Venture Partners",
+   "kind": "投資家",
+   "links": 5,
+   "recent": 2,
+   "news": 5,
+   "score": 33.3,
+   "rank": 86
   },
   {
    "name": "Rappi",
@@ -393,16 +791,43 @@
    "recent": 0,
    "news": 0,
    "score": 33.3,
-   "rank": 43
+   "rank": 87
   },
   {
-   "name": "ＳＯＭＰＯホールディングス",
+   "name": "Capital Group",
+   "kind": "投資家",
+   "links": 21,
+   "recent": 1,
+   "news": 0,
+   "score": 33.2,
+   "rank": 88
+  },
+  {
+   "name": "清水建設",
    "kind": "会社",
-   "links": 27,
+   "links": 26,
    "recent": 0,
-   "news": 2,
+   "news": 6,
+   "score": 33.2,
+   "rank": 89
+  },
+  {
+   "name": "ICONIQ",
+   "kind": "投資家",
+   "links": 2,
+   "recent": 3,
+   "news": 10,
    "score": 33.1,
-   "rank": 44
+   "rank": 90
+  },
+  {
+   "name": "旭化成",
+   "kind": "会社",
+   "links": 23,
+   "recent": 0,
+   "news": 8,
+   "score": 33.1,
+   "rank": 91
   },
   {
    "name": "BufferBox",
@@ -411,7 +836,7 @@
    "recent": 0,
    "news": 0,
    "score": 32.9,
-   "rank": 45
+   "rank": 92
   },
   {
    "name": "Chaldal",
@@ -420,7 +845,7 @@
    "recent": 0,
    "news": 0,
    "score": 32.9,
-   "rank": 46
+   "rank": 93
   },
   {
    "name": "Lezzoo",
@@ -429,7 +854,7 @@
    "recent": 0,
    "news": 0,
    "score": 32.9,
-   "rank": 47
+   "rank": 94
   },
   {
    "name": "OrderAhead",
@@ -438,26 +863,7 @@
    "recent": 0,
    "news": 0,
    "score": 32.9,
-   "rank": 48
-  },
-  {
-   "name": "シリーズAラウンド",
-   "kind": "投資家",
-   "links": 13,
-   "recent": 0,
-   "news": 7,
-   "score": 32.9,
-   "rank": 49
-  },
-  {
-   "name": "ジェンスン・フアン",
-   "kind": "人物",
-   "links": 2,
-   "recent": 1,
-   "news": 11,
-   "en": "Jensen Huang",
-   "score": 32.8,
-   "rank": 50
+   "rank": 95
   },
   {
    "name": "インデックス・ベンチャーズ",
@@ -466,106 +872,134 @@
    "recent": 0,
    "news": 0,
    "score": 32.8,
-   "rank": 51
-  },
-  {
-   "name": "Bump",
-   "kind": "投資家",
-   "links": 56,
-   "recent": 0,
-   "news": 0,
-   "score": 32.8,
-   "rank": 52
-  },
-  {
-   "name": "三菱地所",
-   "kind": "会社",
-   "links": 34,
-   "recent": 0,
-   "news": 1,
-   "score": 32.7,
-   "rank": 53
-  },
-  {
-   "name": "Stripe",
-   "kind": "会社",
-   "links": 20,
-   "recent": 0,
-   "news": 3,
-   "score": 32.4,
-   "rank": 54
-  },
-  {
-   "name": "オリックス",
-   "kind": "会社",
-   "links": 33,
-   "recent": 0,
-   "news": 1,
-   "score": 32.4,
-   "rank": 55
-  },
-  {
-   "name": "Perplexity",
-   "kind": "会社",
-   "links": 13,
-   "recent": 0,
-   "news": 6,
-   "score": 32.2,
-   "rank": 56
-  },
-  {
-   "name": "りそなホールディングス",
-   "kind": "会社",
-   "links": 32,
-   "recent": 0,
-   "news": 1,
-   "score": 32.2,
-   "rank": 57
-  },
-  {
-   "name": "Lightspeed",
-   "kind": "投資家",
-   "links": 6,
-   "recent": 1,
-   "news": 2,
-   "score": 32.0,
-   "rank": 58
+   "rank": 96
   },
   {
    "name": "ブースト",
    "kind": "会社",
    "links": 31,
    "recent": 0,
-   "news": 1,
-   "score": 31.9,
-   "rank": 59
+   "news": 3,
+   "score": 32.7,
+   "rank": 97
   },
   {
-   "name": "AstraZeneca",
-   "kind": "会社",
-   "links": 16,
+   "name": "Reddit",
+   "kind": "投資家",
+   "links": 34,
    "recent": 0,
-   "news": 4,
-   "score": 31.9,
-   "rank": 60
+   "news": 2,
+   "score": 32.5,
+   "rank": 98
   },
   {
-   "name": "日立製作所",
-   "kind": "会社",
-   "links": 16,
-   "recent": 0,
-   "news": 4,
-   "score": 31.9,
-   "rank": 61
-  },
-  {
-   "name": "大和ハウス工業",
-   "kind": "会社",
-   "links": 30,
+   "name": "SBIホールディングス",
+   "kind": "投資家",
+   "links": 40,
    "recent": 0,
    "news": 1,
+   "score": 32.4,
+   "rank": 99
+  },
+  {
+   "name": "シリーズAラウンド",
+   "kind": "投資家",
+   "links": 13,
+   "recent": 0,
+   "news": 26,
+   "score": 32.3,
+   "rank": 100
+  },
+  {
+   "name": "味の素",
+   "kind": "会社",
+   "links": 33,
+   "recent": 0,
+   "news": 2,
+   "score": 32.2,
+   "rank": 101
+  },
+  {
+   "name": "Palo Alto Networks",
+   "kind": "会社",
+   "links": 9,
+   "recent": 1,
+   "news": 4,
+   "score": 32.1,
+   "rank": 102
+  },
+  {
+   "name": "Moonshot AI",
+   "kind": "会社",
+   "links": 9,
+   "recent": 1,
+   "news": 4,
+   "score": 32.1,
+   "rank": 103
+  },
+  {
+   "name": "World Labs",
+   "kind": "会社",
+   "links": 10,
+   "recent": 1,
+   "news": 3,
+   "score": 32.1,
+   "rank": 104
+  },
+  {
+   "name": "スズキ",
+   "kind": "会社",
+   "links": 26,
+   "recent": 0,
+   "news": 4,
+   "score": 32.1,
+   "rank": 105
+  },
+  {
+   "name": "Greenoaks",
+   "kind": "投資家",
+   "links": 3,
+   "recent": 3,
+   "news": 3,
+   "score": 32.0,
+   "rank": 106
+  },
+  {
+   "name": "Menlo Ventures",
+   "kind": "投資家",
+   "links": 3,
+   "recent": 3,
+   "news": 3,
+   "score": 32.0,
+   "rank": 107
+  },
+  {
+   "name": "ジェフ・ディーン",
+   "kind": "人物",
+   "links": 2,
+   "recent": 2,
+   "news": 20,
+   "en": "Jeff Dean",
+   "score": 31.8,
+   "rank": 108
+  },
+  {
+   "name": "アドバンテスト",
+   "kind": "会社",
+   "links": 17,
+   "recent": 0,
+   "news": 11,
    "score": 31.7,
-   "rank": 62
+   "rank": 109
+  },
+  {
+   "name": "村田製作所",
+   "kind": "会社",
+   "links": 23,
+   "recent": 0,
+   "news": 5,
+   "score": 31.7,
+   "rank": 110
   },
   {
    "name": "ライトスピード",
@@ -574,43 +1008,43 @@
    "recent": 0,
    "news": 0,
    "score": 31.7,
-   "rank": 63
+   "rank": 111
   },
   {
-   "name": "SBIインベストメント",
+   "name": "ベンチマーク",
    "kind": "投資家",
-   "links": 30,
+   "links": 14,
    "recent": 0,
-   "news": 1,
+   "news": 18,
    "score": 31.7,
-   "rank": 64
+   "rank": 112
   },
   {
-   "name": "塩野義製薬",
+   "name": "レーザーテック",
    "kind": "会社",
-   "links": 22,
+   "links": 21,
+   "recent": 0,
+   "news": 6,
+   "score": 31.5,
+   "rank": 113
+  },
+  {
+   "name": "大和ハウス工業",
+   "kind": "会社",
+   "links": 30,
    "recent": 0,
    "news": 2,
    "score": 31.5,
-   "rank": 65
+   "rank": 114
   },
   {
-   "name": "ＳＢＩホールディングス",
-   "kind": "会社",
-   "links": 29,
+   "name": "デンソー",
+   "kind": "投資家",
+   "links": 24,
    "recent": 0,
-   "news": 1,
+   "news": 4,
    "score": 31.4,
-   "rank": 66
-  },
-  {
-   "name": "Canva",
-   "kind": "会社",
-   "links": 46,
-   "recent": 0,
-   "news": 0,
-   "score": 31.2,
-   "rank": 67
+   "rank": 115
   },
   {
    "name": "ファイアベース",
@@ -619,7 +1053,16 @@
    "recent": 0,
    "news": 0,
    "score": 31.2,
-   "rank": 68
+   "rank": 116
+  },
+  {
+   "name": "Merck",
+   "kind": "会社",
+   "links": 16,
+   "recent": 1,
+   "news": 0,
+   "score": 31.1,
+   "rank": 117
   },
   {
    "name": "THE CHASE MANHATTAN BANK,N.A.LONDONSECS LENDING OMNIBUS ACCOUNT",
@@ -628,62 +1071,133 @@
    "recent": 0,
    "news": 0,
    "score": 31.0,
-   "rank": 69
+   "rank": 118
   },
   {
-   "name": "SMBCベンチャーキャピタル",
-   "kind": "投資家",
-   "links": 14,
+   "name": "任天堂",
+   "kind": "会社",
+   "links": 25,
    "recent": 0,
-   "news": 4,
+   "news": 3,
+   "score": 31.0,
+   "rank": 119
+  },
+  {
+   "name": "ＪＸ金属",
+   "kind": "会社",
+   "links": 15,
+   "recent": 0,
+   "news": 12,
+   "score": 31.0,
+   "rank": 120
+  },
+  {
+   "name": "三菱商事",
+   "kind": "投資家",
+   "links": 28,
+   "recent": 0,
+   "news": 2,
    "score": 30.9,
-   "rank": 70
+   "rank": 121
   },
   {
-   "name": "孫正義",
-   "kind": "人物",
-   "links": 6,
-   "recent": 0,
-   "news": 14,
-   "en": "Masayoshi Son",
-   "score": 30.8,
-   "rank": 71
-  },
-  {
-   "name": "Cognition",
+   "name": "newmo",
    "kind": "会社",
-   "links": 7,
+   "links": 19,
    "recent": 0,
-   "news": 11,
+   "news": 6,
+   "score": 30.7,
+   "rank": 122
+  },
+  {
+   "name": "ＫＤＤＩ",
+   "kind": "会社",
+   "links": 27,
+   "recent": 0,
+   "news": 2,
+   "score": 30.7,
+   "rank": 123
+  },
+  {
+   "name": "三菱重工業",
+   "kind": "会社",
+   "links": 24,
+   "recent": 0,
+   "news": 3,
+   "score": 30.7,
+   "rank": 124
+  },
+  {
+   "name": "ＳＯＭＰＯホールディングス",
+   "kind": "会社",
+   "links": 27,
+   "recent": 0,
+   "news": 2,
+   "score": 30.7,
+   "rank": 125
+  },
+  {
+   "name": "Stripe",
+   "kind": "会社",
+   "links": 20,
+   "recent": 0,
+   "news": 5,
    "score": 30.6,
-   "rank": 72
+   "rank": 126
   },
   {
-   "name": "Walmart",
-   "kind": "投資家",
-   "links": 19,
-   "recent": 0,
-   "news": 2,
-   "score": 30.4,
-   "rank": 73
-  },
-  {
-   "name": "ByteDance",
+   "name": "Verizon",
    "kind": "会社",
-   "links": 19,
-   "recent": 0,
-   "news": 2,
-   "score": 30.4,
-   "rank": 74
+   "links": 15,
+   "recent": 1,
+   "news": 0,
+   "score": 30.6,
+   "rank": 127
   },
   {
-   "name": "三井物産",
+   "name": "Modal",
    "kind": "会社",
-   "links": 19,
+   "links": 8,
+   "recent": 2,
+   "news": 0,
+   "score": 30.6,
+   "rank": 128
+  },
+  {
+   "name": "りそなホールディングス",
+   "kind": "会社",
+   "links": 32,
    "recent": 0,
-   "news": 2,
-   "score": 30.4,
-   "rank": 75
+   "news": 1,
+   "score": 30.6,
+   "rank": 129
+  },
+  {
+   "name": "関西電力",
+   "kind": "会社",
+   "links": 32,
+   "recent": 0,
+   "news": 1,
+   "score": 30.6,
+   "rank": 130
+  },
+  {
+   "name": "荏原製作所",
+   "kind": "会社",
+   "links": 32,
+   "recent": 0,
+   "news": 1,
+   "score": 30.6,
+   "rank": 131
+  },
+  {
+   "name": "日立建機",
+   "kind": "会社",
+   "links": 32,
+   "recent": 0,
+   "news": 1,
+   "score": 30.6,
+   "rank": 132
   },
   {
    "name": "JPモルガン証券",
@@ -692,52 +1206,88 @@
    "recent": 0,
    "news": 0,
    "score": 30.3,
-   "rank": 76
+   "rank": 133
   },
   {
-   "name": "小松製作所",
+   "name": "日立製作所",
    "kind": "会社",
-   "links": 25,
+   "links": 16,
    "recent": 0,
-   "news": 1,
+   "news": 8,
    "score": 30.3,
-   "rank": 77
+   "rank": 134
   },
   {
-   "name": "ＴＯＰＰＡＮホールディングス",
+   "name": "Cursor (Anysphere)",
    "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 1,
-   "score": 30.3,
-   "rank": 78
+   "links": 14,
+   "recent": 1,
+   "news": 0,
+   "score": 30.1,
+   "rank": 135
   },
   {
-   "name": "三菱UFJ銀行",
+   "name": "Peak XV",
    "kind": "投資家",
-   "links": 18,
-   "recent": 0,
-   "news": 2,
-   "score": 30.0,
-   "rank": 79
+   "links": 1,
+   "recent": 2,
+   "news": 32,
+   "score": 30.1,
+   "rank": 136
   },
   {
-   "name": "ゆうちょ銀行",
+   "name": "東京海上ホールディングス",
    "kind": "会社",
-   "links": 24,
+   "links": 30,
+   "recent": 0,
+   "news": 1,
+   "score": 30.1,
+   "rank": 137
+  },
+  {
+   "name": "日本電気",
+   "kind": "会社",
+   "links": 14,
+   "recent": 1,
+   "news": 0,
+   "score": 30.1,
+   "rank": 138
+  },
+  {
+   "name": "SBIインベストメント",
+   "kind": "投資家",
+   "links": 30,
+   "recent": 0,
+   "news": 1,
+   "score": 30.1,
+   "rank": 139
+  },
+  {
+   "name": "Spotify",
+   "kind": "会社",
+   "links": 13,
+   "recent": 0,
+   "news": 12,
+   "score": 29.9,
+   "rank": 140
+  },
+  {
+   "name": "Mercor",
+   "kind": "会社",
+   "links": 5,
+   "recent": 1,
+   "news": 8,
+   "score": 29.9,
+   "rank": 141
+  },
+  {
+   "name": "ＳＢＩホールディングス",
+   "kind": "会社",
+   "links": 29,
    "recent": 0,
    "news": 1,
    "score": 29.9,
-   "rank": 80
-  },
-  {
-   "name": "オリエンタルランド",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 1,
-   "score": 29.9,
-   "rank": 81
+   "rank": 142
   },
   {
    "name": "グレイロック",
@@ -746,34 +1296,80 @@
    "recent": 0,
    "news": 0,
    "score": 29.9,
-   "rank": 82
+   "rank": 143
   },
   {
-   "name": "genesia",
+   "name": "ブレット・テイラー",
+   "kind": "人物",
+   "links": 6,
+   "recent": 1,
+   "news": 5,
+   "en": "Bret Taylor",
+   "score": 29.8,
+   "rank": 144
+  },
+  {
+   "name": "Morgan Stanley",
+   "kind": "会社",
+   "links": 18,
+   "recent": 0,
+   "news": 5,
+   "score": 29.8,
+   "rank": 145
+  },
+  {
+   "name": "Replit",
+   "kind": "会社",
+   "links": 6,
+   "recent": 1,
+   "news": 5,
+   "score": 29.8,
+   "rank": 146
+  },
+  {
+   "name": "Temasek",
    "kind": "投資家",
+   "links": 7,
+   "recent": 2,
+   "news": 0,
+   "score": 29.7,
+   "rank": 147
+  },
+  {
+   "name": "Physical Intelligence",
+   "kind": "会社",
+   "links": 9,
+   "recent": 0,
+   "news": 27,
+   "score": 29.7,
+   "rank": 148
+  },
+  {
+   "name": "オリエンタルランド",
+   "kind": "会社",
    "links": 24,
    "recent": 0,
-   "news": 1,
-   "score": 29.9,
-   "rank": 83
+   "news": 2,
+   "score": 29.7,
+   "rank": 149
   },
   {
-   "name": "ベンチマーク",
-   "kind": "投資家",
-   "links": 14,
-   "recent": 0,
+   "name": "Vistra",
+   "kind": "会社",
+   "links": 2,
+   "recent": 3,
    "news": 3,
-   "score": 29.6,
-   "rank": 84
+   "score": 29.7,
+   "rank": 150
   },
   {
-   "name": "コースラ・ベンチャーズ",
-   "kind": "投資家",
-   "links": 23,
+   "name": "三井物産",
+   "kind": "会社",
+   "links": 19,
    "recent": 0,
-   "news": 1,
+   "news": 4,
    "score": 29.6,
-   "rank": 85
+   "rank": 151
   },
   {
    "name": "日本郵政",
@@ -782,25 +1378,25 @@
    "recent": 0,
    "news": 0,
    "score": 29.5,
-   "rank": 86
+   "rank": 152
   },
   {
-   "name": "Insight Partners",
-   "kind": "投資家",
-   "links": 6,
-   "recent": 0,
-   "news": 11,
-   "score": 29.5,
-   "rank": 87
-  },
-  {
-   "name": "Goldman Sachs",
+   "name": "Manus AI",
    "kind": "会社",
-   "links": 17,
+   "links": 13,
+   "recent": 1,
+   "news": 0,
+   "score": 29.5,
+   "rank": 153
+  },
+  {
+   "name": "ファナック",
+   "kind": "投資家",
+   "links": 23,
    "recent": 0,
    "news": 2,
-   "score": 29.5,
-   "rank": 88
+   "score": 29.4,
+   "rank": 154
   },
   {
    "name": "GOVERNMENT OF NORWAY",
@@ -809,16 +1405,25 @@
    "recent": 0,
    "news": 0,
    "score": 29.3,
-   "rank": 89
+   "rank": 155
   },
   {
-   "name": "島津製作所",
+   "name": "シマノ",
    "kind": "会社",
-   "links": 22,
+   "links": 27,
    "recent": 0,
    "news": 1,
    "score": 29.3,
-   "rank": 90
+   "rank": 156
+  },
+  {
+   "name": "ローム",
+   "kind": "会社",
+   "links": 20,
+   "recent": 0,
+   "news": 3,
+   "score": 29.3,
+   "rank": 157
   },
   {
    "name": "フレックスポート",
@@ -827,26 +1432,34 @@
    "recent": 0,
    "news": 0,
    "score": 29.3,
-   "rank": 91
+   "rank": 158
   },
   {
-   "name": "イーロン・マスク",
-   "kind": "人物",
-   "links": 16,
+   "name": "Kalshi",
+   "kind": "会社",
+   "links": 9,
+   "recent": 1,
+   "news": 1,
+   "score": 29.1,
+   "rank": 159
+  },
+  {
+   "name": "ニデック",
+   "kind": "会社",
+   "links": 22,
    "recent": 0,
    "news": 2,
-   "en": "Elon Musk",
    "score": 29.1,
-   "rank": 92
+   "rank": 160
   },
   {
-   "name": "General Catalyst",
-   "kind": "投資家",
-   "links": 7,
+   "name": "ファーストリテイリング",
+   "kind": "会社",
+   "links": 26,
    "recent": 0,
-   "news": 8,
+   "news": 1,
    "score": 29.0,
-   "rank": 93
+   "rank": 161
   },
   {
    "name": "明治安田生命保険相互会社",
@@ -855,25 +1468,7 @@
    "recent": 0,
    "news": 0,
    "score": 29.0,
-   "rank": 94
-  },
-  {
-   "name": "本田技研工業",
-   "kind": "会社",
-   "links": 35,
-   "recent": 0,
-   "news": 0,
-   "score": 29.0,
-   "rank": 95
-  },
-  {
-   "name": "キリンホールディングス",
-   "kind": "会社",
-   "links": 35,
-   "recent": 0,
-   "news": 0,
-   "score": 29.0,
-   "rank": 96
+   "rank": 162
   },
   {
    "name": "GV(旧グーグル・ベンチャーズ)",
@@ -882,7 +1477,7 @@
    "recent": 0,
    "news": 0,
    "score": 29.0,
-   "rank": 97
+   "rank": 163
   },
   {
    "name": "ファウンダーズ・ファンド",
@@ -891,43 +1486,97 @@
    "recent": 0,
    "news": 0,
    "score": 29.0,
-   "rank": 98
+   "rank": 164
   },
   {
-   "name": "三菱ＵＦＪフィナンシャル・グループ",
-   "kind": "会社",
-   "links": 34,
-   "recent": 0,
-   "news": 0,
-   "score": 28.8,
-   "rank": 99
-  },
-  {
-   "name": "キヤノン",
-   "kind": "会社",
-   "links": 34,
-   "recent": 0,
-   "news": 0,
-   "score": 28.8,
-   "rank": 100
-  },
-  {
-   "name": "Reddit",
+   "name": "ブラックロック",
    "kind": "投資家",
-   "links": 34,
+   "links": 14,
    "recent": 0,
-   "news": 0,
-   "score": 28.8,
-   "rank": 101
+   "news": 7,
+   "score": 28.9,
+   "rank": 165
   },
   {
-   "name": "味の素",
+   "name": "小松製作所",
    "kind": "会社",
-   "links": 33,
+   "links": 25,
    "recent": 0,
-   "news": 0,
+   "news": 1,
+   "score": 28.7,
+   "rank": 166
+  },
+  {
+   "name": "野村ホールディングス",
+   "kind": "会社",
+   "links": 25,
+   "recent": 0,
+   "news": 1,
+   "score": 28.7,
+   "rank": 167
+  },
+  {
+   "name": "大成建設",
+   "kind": "投資家",
+   "links": 21,
+   "recent": 0,
+   "news": 2,
+   "score": 28.7,
+   "rank": 168
+  },
+  {
+   "name": "大林組",
+   "kind": "投資家",
+   "links": 25,
+   "recent": 0,
+   "news": 1,
+   "score": 28.7,
+   "rank": 169
+  },
+  {
+   "name": "中部電力",
+   "kind": "会社",
+   "links": 25,
+   "recent": 0,
+   "news": 1,
+   "score": 28.7,
+   "rank": 170
+  },
+  {
+   "name": "ＳＢＩ新生銀行",
+   "kind": "会社",
+   "links": 21,
+   "recent": 0,
+   "news": 2,
+   "score": 28.7,
+   "rank": 171
+  },
+  {
+   "name": "ＴＯＰＰＡＮホールディングス",
+   "kind": "会社",
+   "links": 25,
+   "recent": 0,
+   "news": 1,
+   "score": 28.7,
+   "rank": 172
+  },
+  {
+   "name": "ブラザー工業",
+   "kind": "会社",
+   "links": 25,
+   "recent": 0,
+   "news": 1,
+   "score": 28.7,
+   "rank": 173
+  },
+  {
+   "name": "Workday",
+   "kind": "投資家",
+   "links": 5,
+   "recent": 1,
+   "news": 5,
    "score": 28.6,
-   "rank": 102
+   "rank": 174
   },
   {
    "name": "大和証券グループ本社",
@@ -936,16 +1585,70 @@
    "recent": 0,
    "news": 0,
    "score": 28.6,
-   "rank": 103
+   "rank": 175
   },
   {
-   "name": "アンドリーセン・ホロウィッツ",
-   "kind": "投資家",
-   "links": 15,
-   "recent": 0,
-   "news": 2,
+   "name": "Instacart",
+   "kind": "会社",
+   "links": 6,
+   "recent": 2,
+   "news": 0,
    "score": 28.6,
-   "rank": 104
+   "rank": 176
+  },
+  {
+   "name": "Zipline",
+   "kind": "会社",
+   "links": 6,
+   "recent": 1,
+   "news": 3,
+   "score": 28.5,
+   "rank": 177
+  },
+  {
+   "name": "アイシン",
+   "kind": "投資家",
+   "links": 24,
+   "recent": 0,
+   "news": 1,
+   "score": 28.4,
+   "rank": 178
+  },
+  {
+   "name": "ゆうちょ銀行",
+   "kind": "会社",
+   "links": 24,
+   "recent": 0,
+   "news": 1,
+   "score": 28.4,
+   "rank": 179
+  },
+  {
+   "name": "マキタ",
+   "kind": "会社",
+   "links": 24,
+   "recent": 0,
+   "news": 1,
+   "score": 28.4,
+   "rank": 180
+  },
+  {
+   "name": "大塚商会",
+   "kind": "会社",
+   "links": 24,
+   "recent": 0,
+   "news": 1,
+   "score": 28.4,
+   "rank": 181
+  },
+  {
+   "name": "genesia",
+   "kind": "投資家",
+   "links": 24,
+   "recent": 0,
+   "news": 1,
+   "score": 28.4,
+   "rank": 182
   },
   {
    "name": "トヨタ自動車",
@@ -954,7 +1657,7 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 105
+   "rank": 183
   },
   {
    "name": "X (Twitter)",
@@ -963,7 +1666,16 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 106
+   "rank": 184
+  },
+  {
+   "name": "AstraZeneca",
+   "kind": "会社",
+   "links": 16,
+   "recent": 0,
+   "news": 4,
+   "score": 28.3,
+   "rank": 185
   },
   {
    "name": "Walt Disney",
@@ -972,7 +1684,16 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 107
+   "rank": 186
+  },
+  {
+   "name": "Cloudflare",
+   "kind": "会社",
+   "links": 9,
+   "recent": 0,
+   "news": 17,
+   "score": 28.3,
+   "rank": 187
   },
   {
    "name": "みずほフィナンシャルグループ",
@@ -981,7 +1702,7 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 108
+   "rank": 188
   },
   {
    "name": "三井住友トラストグループ",
@@ -990,16 +1711,7 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 109
-  },
-  {
-   "name": "関西電力",
-   "kind": "会社",
-   "links": 32,
-   "recent": 0,
-   "news": 0,
-   "score": 28.3,
-   "rank": 110
+   "rank": 189
   },
   {
    "name": "かんぽ生命保険",
@@ -1008,16 +1720,7 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 111
-  },
-  {
-   "name": "荏原製作所",
-   "kind": "会社",
-   "links": 32,
-   "recent": 0,
-   "news": 0,
-   "score": 28.3,
-   "rank": 112
+   "rank": 190
   },
   {
    "name": "エーザイ",
@@ -1026,16 +1729,7 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 113
-  },
-  {
-   "name": "日立建機",
-   "kind": "会社",
-   "links": 32,
-   "recent": 0,
-   "news": 0,
-   "score": 28.3,
-   "rank": 114
+   "rank": 191
   },
   {
    "name": "Doorman",
@@ -1044,34 +1738,52 @@
    "recent": 0,
    "news": 0,
    "score": 28.3,
-   "rank": 115
+   "rank": 192
   },
   {
-   "name": "光通信",
+   "name": "三菱UFJ",
+   "kind": "投資家",
+   "links": 1,
+   "recent": 2,
+   "news": 18,
+   "score": 28.2,
+   "rank": 193
+  },
+  {
+   "name": "HubSpot",
    "kind": "会社",
-   "links": 19,
+   "links": 2,
+   "recent": 2,
+   "news": 6,
+   "score": 28.2,
+   "rank": 194
+  },
+  {
+   "name": "川崎重工業",
+   "kind": "会社",
+   "links": 23,
    "recent": 0,
    "news": 1,
    "score": 28.1,
-   "rank": 116
+   "rank": 195
   },
   {
-   "name": "Danaher",
+   "name": "コースラ・ベンチャーズ",
+   "kind": "投資家",
+   "links": 23,
+   "recent": 0,
+   "news": 1,
+   "score": 28.1,
+   "rank": 196
+  },
+  {
+   "name": "Wells Fargo",
    "kind": "会社",
    "links": 14,
    "recent": 0,
-   "news": 2,
-   "score": 28.0,
-   "rank": 117
-  },
-  {
-   "name": "東京海上ホールディングス",
-   "kind": "会社",
-   "links": 30,
-   "recent": 0,
-   "news": 0,
-   "score": 27.8,
-   "rank": 118
+   "news": 5,
+   "score": 27.9,
+   "rank": 197
   },
   {
    "name": "住友電気工業",
@@ -1080,735 +1792,24 @@
    "recent": 0,
    "news": 0,
    "score": 27.8,
-   "rank": 119
-  },
-  {
-   "name": "ソニーグループ",
-   "kind": "会社",
-   "links": 29,
-   "recent": 0,
-   "news": 0,
-   "score": 27.6,
-   "rank": 120
-  },
-  {
-   "name": "京セラ",
-   "kind": "投資家",
-   "links": 29,
-   "recent": 0,
-   "news": 0,
-   "score": 27.6,
-   "rank": 121
-  },
-  {
-   "name": "東京瓦斯",
-   "kind": "会社",
-   "links": 29,
-   "recent": 0,
-   "news": 0,
-   "score": 27.6,
-   "rank": 122
-  },
-  {
-   "name": "モバイル・インターネットキャピタル",
-   "kind": "投資家",
-   "links": 29,
-   "recent": 0,
-   "news": 0,
-   "score": 27.6,
-   "rank": 123
-  },
-  {
-   "name": "三菱商事",
-   "kind": "投資家",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 124
-  },
-  {
-   "name": "東日本旅客鉄道",
-   "kind": "会社",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 125
-  },
-  {
-   "name": "クボタ",
-   "kind": "会社",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 126
-  },
-  {
-   "name": "アサヒグループホールディングス",
-   "kind": "会社",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 127
-  },
-  {
-   "name": "大日本印刷",
-   "kind": "会社",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 128
-  },
-  {
-   "name": "西武ホールディングス",
-   "kind": "会社",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 129
-  },
-  {
-   "name": "マツキヨココカラ＆カンパニー",
-   "kind": "会社",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 130
-  },
-  {
-   "name": "ソフトバンクグループ(投資事業)",
-   "kind": "投資家",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 131
-  },
-  {
-   "name": "Zベンチャーキャピタル",
-   "kind": "投資家",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 132
-  },
-  {
-   "name": "Paul Graham (programmer)",
-   "kind": "投資家",
-   "links": 28,
-   "recent": 0,
-   "news": 0,
-   "score": 27.3,
-   "rank": 133
-  },
-  {
-   "name": "Hugging Face",
-   "kind": "会社",
-   "links": 10,
-   "recent": 0,
-   "news": 3,
-   "score": 27.1,
-   "rank": 134
-  },
-  {
-   "name": "Temasek",
-   "kind": "投資家",
-   "links": 7,
-   "recent": 1,
-   "news": 0,
-   "score": 27.0,
-   "rank": 135
-  },
-  {
-   "name": "日本製鉄",
-   "kind": "投資家",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 136
-  },
-  {
-   "name": "Berkshire Hathaway",
-   "kind": "投資家",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 137
-  },
-  {
-   "name": "Ramp",
-   "kind": "会社",
-   "links": 7,
-   "recent": 1,
-   "news": 0,
-   "score": 27.0,
-   "rank": 138
-  },
-  {
-   "name": "ＫＤＤＩ",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 139
-  },
-  {
-   "name": "大塚ホールディングス",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 140
-  },
-  {
-   "name": "東海旅客鉄道",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 141
-  },
-  {
-   "name": "鹿島建設",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 142
-  },
-  {
-   "name": "日本取引所グループ",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 143
-  },
-  {
-   "name": "シマノ",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 144
-  },
-  {
-   "name": "キッコーマン",
-   "kind": "会社",
-   "links": 27,
-   "recent": 0,
-   "news": 0,
-   "score": 27.0,
-   "rank": 145
-  },
-  {
-   "name": "CrowdStrike",
-   "kind": "会社",
-   "links": 12,
-   "recent": 0,
-   "news": 2,
-   "score": 26.9,
-   "rank": 146
-  },
-  {
-   "name": "ファーストリテイリング",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 147
-  },
-  {
-   "name": "日本たばこ産業",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 148
-  },
-  {
-   "name": "ＩＮＰＥＸ",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 149
-  },
-  {
-   "name": "スズキ",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 150
-  },
-  {
-   "name": "バンダイナムコホールディングス",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 151
-  },
-  {
-   "name": "清水建設",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 152
-  },
-  {
-   "name": "西日本旅客鉄道",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 153
-  },
-  {
-   "name": "東洋水産",
-   "kind": "会社",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 154
-  },
-  {
-   "name": "セールスフォース・ベンチャーズ",
-   "kind": "投資家",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 155
-  },
-  {
-   "name": "Robert Tappan Morris",
-   "kind": "投資家",
-   "links": 26,
-   "recent": 0,
-   "news": 0,
-   "score": 26.7,
-   "rank": 156
-  },
-  {
-   "name": "Sequoia",
-   "kind": "投資家",
-   "links": 1,
-   "recent": 1,
-   "news": 6,
-   "score": 26.5,
-   "rank": 157
-  },
-  {
-   "name": "Uber / Uber Eats",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 158
-  },
-  {
-   "name": "伊藤忠商事",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 159
-  },
-  {
-   "name": "中外製薬",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 160
-  },
-  {
-   "name": "八十二長野銀行",
-   "kind": "投資家",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 161
-  },
-  {
-   "name": "任天堂",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 162
-  },
-  {
-   "name": "野村ホールディングス",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 163
-  },
-  {
-   "name": "富士フイルムホールディングス",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 164
-  },
-  {
-   "name": "大林組",
-   "kind": "投資家",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 165
-  },
-  {
-   "name": "セコム",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 166
-  },
-  {
-   "name": "パン・パシフィック・インターナショナルホールディングス",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 167
-  },
-  {
-   "name": "積水ハウス",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 168
-  },
-  {
-   "name": "日東電工",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 169
-  },
-  {
-   "name": "大阪瓦斯",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 170
-  },
-  {
-   "name": "レゾナック・ホールディングス",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 171
-  },
-  {
-   "name": "中部電力",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 172
-  },
-  {
-   "name": "富士電機",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 173
-  },
-  {
-   "name": "ＡＮＡホールディングス",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 174
-  },
-  {
-   "name": "協和キリン",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 175
-  },
-  {
-   "name": "東京センチュリー",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 176
-  },
-  {
-   "name": "ミネベアミツミ",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 177
-  },
-  {
-   "name": "ブラザー工業",
-   "kind": "会社",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 178
-  },
-  {
-   "name": "セコイア・キャピタル",
-   "kind": "投資家",
-   "links": 25,
-   "recent": 0,
-   "news": 0,
-   "score": 26.4,
-   "rank": 179
-  },
-  {
-   "name": "Visa",
-   "kind": "会社",
-   "links": 15,
-   "recent": 0,
-   "news": 1,
-   "score": 26.3,
-   "rank": 180
-  },
-  {
-   "name": "三菱電機",
-   "kind": "会社",
-   "links": 15,
-   "recent": 0,
-   "news": 1,
-   "score": 26.3,
-   "rank": 181
-  },
-  {
-   "name": "Helion Energy",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 182
-  },
-  {
-   "name": "デンソー",
-   "kind": "投資家",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 183
-  },
-  {
-   "name": "アイシン",
-   "kind": "投資家",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 184
-  },
-  {
-   "name": "信越化学工業",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 185
-  },
-  {
-   "name": "三菱重工業",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 186
-  },
-  {
-   "name": "豊田通商",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 187
-  },
-  {
-   "name": "ダイキン工業",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 188
-  },
-  {
-   "name": "第一三共",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 189
-  },
-  {
-   "name": "Ｔ＆Ｄホールディングス",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 190
-  },
-  {
-   "name": "カプコン",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 191
-  },
-  {
-   "name": "資生堂",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 192
-  },
-  {
-   "name": "マキタ",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 193
-  },
-  {
-   "name": "日本航空",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 194
-  },
-  {
-   "name": "大塚商会",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 195
-  },
-  {
-   "name": "大東建託",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 196
-  },
-  {
-   "name": "ＭｏｎｏｔａＲＯ",
-   "kind": "会社",
-   "links": 24,
-   "recent": 0,
-   "news": 0,
-   "score": 26.1,
-   "rank": 197
-  },
-  {
-   "name": "Sakana AI",
-   "kind": "会社",
-   "links": 23,
-   "recent": 0,
-   "news": 0,
-   "score": 25.8,
    "rank": 198
   },
   {
-   "name": "Preferred Networks",
-   "kind": "会社",
-   "links": 23,
+   "name": "アンドリーセン・ホロウィッツ",
+   "kind": "投資家",
+   "links": 15,
    "recent": 0,
-   "news": 0,
-   "score": 25.8,
+   "news": 4,
+   "score": 27.8,
    "rank": 199
   },
   {
-   "name": "ファナック",
-   "kind": "投資家",
-   "links": 23,
+   "name": "島津製作所",
+   "kind": "会社",
+   "links": 22,
    "recent": 0,
-   "news": 0,
-   "score": 25.8,
+   "news": 1,
+   "score": 27.7,
    "rank": 200
   }
  ]
