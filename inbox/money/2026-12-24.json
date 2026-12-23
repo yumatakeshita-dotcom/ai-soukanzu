@@ -3,72 +3,80 @@
  "kind": "money",
  "items": [
   {
-   "from": "TPG、Clearlake、J.P. Morgan Asset Management、T. Rowe Price(主導)",
+   "from": "TPG(主導)、Clearlake、J.P. Morgan Asset Management、T. Rowe Price(共同主導)",
    "to": "Databricks",
    "kind": "出資",
-   "amount": "40億ドル(評価額2360億ドル。報道ベース。Crunchbase Newsのみで、ほかで確認できず)",
-   "date": "2026-12-18",
-   "note": "週間の大型調達の一覧に掲載。ラウンド名は記事に記載なし",
+   "amount": "40億ドル(戦略的資金調達、評価額2,360億ドル。公式発表。新資金を含む評価額かは発表に記載なし)",
+   "date": "2026-12-16",
+   "note": "年間売上の run-rate 80億ドル超、前年比70%超の成長と同時に発表",
    "src": [
     [
-     "Crunchbase News(2026-12-18)",
-     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+     "Databricks プレスリリース(2026-12-16)",
+     "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
     ],
     [
-     "The Codew(2026-12-22)",
-     "https://www.thecodew.com/2026/12/startup-funding-watch-december-22-2026.html"
+     "The Next Web(2026-12-17)",
+     "https://thenextweb.com/news/databricks-valuation-236bn-4bn-tpg-revenue-8bn"
     ]
    ],
-   "confidence": "報道"
+   "confidence": "公式"
   },
   {
-   "from": "Coatue、Thrive Capital、Founders Fund、TPG(主導)",
+   "from": "Coatue(主導)、Thrive Capital、Founders Fund、TPG(共同主導)",
    "to": "Ramp",
    "kind": "出資",
-   "amount": "30億ドル(評価額780億ドル。報道ベース。ほかで確認できず)",
-   "date": "2026-12-18",
-   "note": "Crunchbase Newsの週間一覧。10月報道の18.5億ドル/600億ドルとは別の数字で要再確認",
+   "amount": "30億ドル(新株の発行による調達、評価額780億ドル。公式発表)",
+   "date": "2026-12-16",
+   "note": "Cognition(3億ドル超・評価額780億ドル、12/3)とは別会社の別の調達。偶然評価額が同じ",
    "src": [
     [
-     "Crunchbase News(2026-12-18)",
-     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+     "Ramp プレスリリース(PR Newswire 2026-12-16)",
+     "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html"
+    ],
+    [
+     "TechCrunch(2026-12-16)",
+     "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise"
     ]
    ],
-   "confidence": "報道"
+   "confidence": "公式"
   },
   {
-   "from": "Goldman Sachs Growth Equity(主導)",
+   "from": "Goldman Sachs Alternatives のグロースエクイティ(主導)、QRT、Archerman Capital(新規)、Coatue、Index Ventures、Lightspeed、20VC ほか既存",
    "to": "ClickHouse",
    "kind": "出資",
-   "amount": "5億ドル(Series E、評価額250億ドル。報道ベース)",
-   "date": "2026-12-18",
-   "note": "1月のSeries D(4億ドル・評価額150億ドル)から評価額が上昇。20VC回でも言及",
+   "amount": "5億ドル(Series E、評価額250億ドル。公式発表)",
+   "date": "2026-12-14",
+   "note": "1月のSeries D(評価額150億ドル)から上昇。Palo Alto NetworksのCEOが取締役に",
    "src": [
     [
-     "Crunchbase News(2026-12-18)",
-     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+     "ClickHouse 公式ブログ(2026-12-14)",
+     "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e"
+    ],
+    [
+     "Reuters(2026-12-14)",
+     "https://www.reuters.com/technology/data-platform-clickhouse-valued-25-billion-funding-round-2026-12-14"
     ]
    ],
-   "confidence": "報道"
+   "confidence": "公式"
   },
   {
-   "from": "NEA(主導)",
+   "from": "NEA(主導)、Juniper Ventures、Battery Ventures、Sound Ventures、Zanbato ほか",
    "to": "Goodfire",
    "kind": "出資",
-   "amount": "2億ドル(Series C。報道ベース。評価額は記事に記載なし)",
-   "date": "2026-12-18",
+   "amount": "2億ドル(Series C。評価額21億ドルはSemafor報道ベース)",
+   "date": "2026-12-15",
    "note": "AIの中身を調べる研究会社。2月のSeries B(1.5億ドル)の続き",
    "src": [
     [
-     "Crunchbase News(2026-12-18)",
-     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+     "Goodfire 公式ブログ(2026-12-15)",
+     "https://www.goodfire.com/blog/our-series-c"
     ],
     [
-     "The Codew(2026-12-22)",
-     "https://www.thecodew.com/2026/12/startup-funding-watch-december-22-2026.html"
+     "TechCrunch(2026-12-15)",
+     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2.1b-valuation"
     ]
    ],
-   "confidence": "報道"
+   "confidence": "公式"
   },
   {
    "from": "Plural、Relentless(共同主導)",
@@ -95,7 +103,7 @@
    "kind": "出資",
    "amount": "非公開(10月の1.3億ドル・評価額14億ドルのSeries Dへの追加)",
    "date": "2026-12-21",
-   "note": "産業向けAIの会社。もとの主導はSapphire Ventures",
+   "note": "産業向けAIの会社。もとの主導はSapphire Ventures(PR Newswireの本文で投資家・日付・評価額14億ドルを確認、2026-12-21)",
    "src": [
     [
      "PR Newswire(2026-12-21)",
@@ -105,5 +113,5 @@
    "confidence": "公式"
   }
  ],
- "notes": "YouTube: 字幕のやり直し(retry-queue)は5分で時間切れ(取れず、yt_retry.txtは変更なし)。@AIatMeta/@ColinandSamir/@ycombinatorの一覧は取れたが日付が出ず(upload_date=NA)、新着判定できず新規の動画処理は0本(新しい0/過去0/やり直し0、字幕0本)。Cheeky Pintは未確認。WebSearchで過去7日を確認。Databricks・Ramp・ClickHouse・Goodfireは Crunchbase News 1媒体のみで、別の検索では確認できず(数字は報道ベース・要再確認)。Desert Ant Labsは本文の数字をThe Next Webで確認。Tractianは公式発表(本文未確認)。既出のPhysical Intelligence・Cyera・Exaは除外。Xの対象アカウントは money 付きを約30件確認対象とし、記事からたどった投稿は0件(対象アカウントの投稿も0)。"
+ "notes": "YouTube: 字幕のやり直し(retry-queue)は5分で時間切れ(取れず、yt_retry.txtは変更なし)。@AIatMeta/@ColinandSamir/@ycombinatorの一覧は取れたが日付が出ず(upload_date=NA)、新着判定できず新規の動画処理は0本(新しい0/過去0/やり直し0、字幕0本)。Cheeky Pintは未確認。WebSearchで過去7日を確認。Databricks・Ramp・ClickHouse・Goodfireは Crunchbase News 1媒体のみで、別の検索では確認できず(数字は報道ベース・要再確認)。Desert Ant Labsは本文の数字をThe Next Webで確認。Tractianは公式発表(本文未確認)。既出のPhysical Intelligence・Cyera・Exaは除外。Xの対象アカウントは money 付きを約30件確認対象とし、記事からたどった投稿は0件(対象アカウントの投稿も0)。 【12/24 追記】コーディネーターの依頼で再確認: Databricks・Ramp・ClickHouse・Goodfireは各社の公式発表の本文で数字・主導投資家を確認し、confidenceを「公式」に直した(Ramp 780億ドルはCognitionと別件。Cognitionは12/3の3億ドル超・評価額780億ドルで別会社)。日付も発表日に修正。Tractianは公式発表の本文で確認。未確認として残る件はなし。"
 }
