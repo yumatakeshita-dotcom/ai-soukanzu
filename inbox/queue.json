@@ -1573,6 +1573,111 @@
     }
    ],
    "added": "2026-11-21"
+  },
+  {
+   "id": "web-組3-AI買収",
+   "kind": "検索",
+   "theme": "12月のAI買収(Zeno)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-24",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-24-websearch.json",
+     "note": "Zeno確認",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "web-組5-VCファンド",
+   "kind": "検索",
+   "theme": "12月のVCファンド",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-24",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-24-websearch.json",
+     "note": "Scale Asia Fund II確認、他は集計のみ",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "web-組6-世界大型調達",
+   "kind": "検索",
+   "theme": "12月の大型調達",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-24",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-24-websearch.json",
+     "note": "Physical Intelligence確認",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "web-組2-日本AI調達",
+   "kind": "検索",
+   "theme": "12月の日本AI調達",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "本文で確かめられず",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "web-組4-アジアAI",
+   "kind": "検索",
+   "theme": "12月のアジアAI",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-24",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "韓国台湾の案件見つからず",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-24"
   }
  ],
  "built": "2026-11-21"
