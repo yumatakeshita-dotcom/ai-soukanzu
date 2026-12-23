@@ -54,3 +54,9 @@ PCなしで回すための定期タスクと、その決まりごと。
 - 一番大きい仮番号と仮の人の名前を `tools/cloudflare/prov_numbers.json` に持つ(足すだけ)。D1 を読むのはメモが無い最初の1回だけ。以後 `moves_csv.py` は D1 を読まない
 - メモは CSV を作るたびに更新される。**メモを commit して push する**(消えると次の1回だけ D1 を読み直す)
 - タスクの最初の確認: 新しい移籍候補(`d1_done.txt` に無い日付のファイル)が0件なら、`moves_csv.py` も `d1_add.py` も動かさず、そこで終わる(D1 に触らない)
+
+## 読み取り上限の本当の原因と対策(2026-12-23)
+- 毎日、日本時間の朝9時(UTC 0時)に上限が戻った直後から、Worker `kigyo-hito-tsunagari`(houjin)が約1時間半で1日分(500万行)を使い切っていた(12/22は1,746万行)。
+- 原因の問い合わせ: `SELECT num, name FROM corp WHERE pref=? AND city=? AND num<>? ORDER BY since DESC LIMIT ?`(会社ページの「同じ市の会社」)。1回に約8,400行を読み、1日1,900回ほど呼ばれていた(16M行)。ほかの国のD1(kigyo-sg など)は1日数千行で、原因ではない。
+- 対策: 索引 `i_corp_pref_city_since ON corp(pref, city, since DESC, num, name)` を足した(足すだけ。1回の読み取りは約8,400行→12行)。
+- 調べ方: Cloudflare の GraphQL(`d1AnalyticsAdaptiveGroups`=日・分ごとの読み取り行数、`d1QueriesAdaptiveGroups`=問い合わせごとの読み取り行数)。Authorization は環境が付ける。
