@@ -1309,6 +1309,28 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-22"
+  },
+  {
+   "id": "2026-12-22-openai-chatgpt-financial-services",
+   "kind": "新機能",
+   "company": "OpenAI",
+   "date": "2026-12-22",
+   "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "title_ja": "OpenAIが金融向け「ChatGPT for Financial Services」を更新(GPT-6.3 Astra対応・企業の絞り込み機能など)",
+   "translation_ja": "OpenAI公式発表(2026/12/22)より:「より強い金融の推論と判断、改善された金融検索、そして新しいツールが、金融のプロが、より多くの案件をより深く検討するのを助けます。」",
+   "what_ja": "金融専門職向けのChatGPTが更新されました。(1)モデル:今月出たGPT-6.3 Astraを使い、金融の推論が強くなったとされています。OpenAI自社の投資銀行タスク56件の評価で平均50.9%、Claude Fable 5.2は46.8%、1タスクあたりのコストは約70%低いと書かれています(OpenAIの自社測定)。(2)検索:ChatGPTのウェブ検索と同じ基盤で金融専用の検索インデックスを新設し、決算書・決算説明会・投資家資料の細かい注記まで見つけやすくしたとされています。(3)新機能:条件に合う会社を絞り込む「Company Screeners」、メールで転送した融資条件を並べて比べる「Email with ChatGPT」、Excel・Word・PowerPointのアドインでChatGPTの履歴や記憶を共有、決算説明会の録音の該当箇所へ飛べる「Earnings Calls & Live Events」。(4)データ:LSEGのコンセンサス予想とGrata Intelligenceの未上場企業データを追加。S&P Global、MSCI、Moody'sなどとも、各社の契約データをChatGPTのサインインで使えるよう連携を進めていると書かれています。(5)管理者向けに、使えるアプリ・データの制御、部門間の情報の壁を保つ別ワークスペースなどがあります。",
+   "howto": [
+    "公式ページの「Contact sales」から問い合わせる(公式の案内)"
+   ],
+   "howto_note": "法人向けで、料金・提供地域・提供開始日は本文では未確認です。",
+   "sources": [
+    [
+     "OpenAI公式発表(2026/12/22)",
+     "https://openai.com/index/chatgpt-financial-services-updates/"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-23"
   }
  ]
 }
