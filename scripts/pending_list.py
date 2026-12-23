@@ -2,7 +2,9 @@
 """毎日更新の補助(読むだけ。サイトは書き換えない)。
   python3 scripts/pending_list.py            署名待ちの行を、検索語つきで出す
   python3 scripts/pending_list.py --terms    会社ごとの固定の検索語(docs/daily_search_terms.txt)
-  python3 scripts/pending_list.py --stale    【最終確認】が7日以上前の行を出す(watchdog.py が使う)
+  python3 scripts/pending_list.py --stale    最後の動きが7日以上前・最終確認が3日以上前の行を出す(watchdog.py が使う)
+  python3 scripts/pending_list.py --touch 名前の一部 [--moved 日付]   その行だけ確認日(と動き日)を書き換える
+  python3 scripts/pending_list.py --log 会社キー --hit|--miss --note 一言 / --stats   検索語の当たり外れの記録(足すだけ)
   python3 scripts/pending_list.py --draft --co キー,キー --date YYYY-MM-DD --text 一文 --src '媒体名(日付)|URL' [--src ...]
       確定の UPDATES 1件分を出す。出典が公式1つ、または別の媒体2つ以上のときだけ"""
 import os, re, sys, argparse, datetime
@@ -22,18 +24,63 @@ def pending():
             continue
         name = re.split(r'[【(:(]', line[2:], maxsplit=1)[0].strip()
         m = re.search(r'最終確認 (\d{4}-\d{2}-\d{2})', line)
-        out.append((name, m.group(1) if m else None))
+        m2 = re.search(r'最後の動き (\d{4}-\d{2}-\d{2})', line)
+        out.append((name, m.group(1) if m else None, m2.group(1) if m2 else None))
     return out
 
 
+def _age(d, today):
+    return (today - datetime.date.fromisoformat(d)).days if d else 999
+
+
 def stale(today=None, days=7):
+    """最後の動きが days 日以上前の件(長く動いていない)。戻り: (名前, 最後の動き, 日数)"""
     today = today or datetime.date.today()
-    res = []
-    for name, d in pending():
-        age = (today - datetime.date.fromisoformat(d)).days if d else 999
-        if age >= days:
-            res.append((name, d, age))
-    return res
+    return [(n, m, _age(m, today)) for n, c, m in pending() if _age(m, today) >= days]
+
+
+def unchecked(today=None, days=3):
+    """最終確認が days 日以上前の件(確認が止まっている)"""
+    today = today or datetime.date.today()
+    return [(n, c, _age(c, today)) for n, c, m in pending() if _age(c, today) >= days]
+
+
+def touch(part, moved=None):
+    """名前に part を含む行だけ、最終確認を今日に(moved があれば最後の動きも)。ほかの行は触らない"""
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()
+    txt = open(DOC, encoding='utf-8').read()
+    head, sep, rest = txt.partition('## 署名待ち')
+    body, sep2, tail = rest.partition('\n## ')
+    lines, hit = body.split('\n'), 0
+    for i, l in enumerate(lines):
+        if l.startswith('- ') and part in l and '最終確認' in l:
+            l = re.sub(r'最終確認 \d{4}-\d{2}-\d{2}', '最終確認 ' + today, l)
+            if moved:
+                l = re.sub(r'最後の動き \d{4}-\d{2}-\d{2}', '最後の動き ' + moved, l)
+            lines[i], hit = l, hit + 1
+    if hit != 1:
+        sys.exit('断り: 「%s」に合う行が %d 件です(1件だけに合う言葉を指定してください)' % (part, hit))
+    open(DOC, 'w', encoding='utf-8').write(head + sep + '\n'.join(lines) + sep2 + tail)
+    print('更新:', part, '確認', today, ('動き ' + moved) if moved else '')
+
+
+LOG = os.path.join(ROOT, 'inbox', 'search_terms_log.jsonl')
+
+
+def log(key, hit, note):
+    import json
+    with open(LOG, 'a', encoding='utf-8') as f:
+        f.write(json.dumps({'date': (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat(), 'key': key, 'hit': hit, 'note': note}, ensure_ascii=False) + '\n')
+
+
+def stats():
+    import json, collections
+    c = collections.defaultdict(lambda: [0, 0])
+    if os.path.exists(LOG):
+        for l in open(LOG, encoding='utf-8'):
+            r = json.loads(l); c[r['key']][0 if r['hit'] else 1] += 1
+    for k, (h, m) in sorted(c.items()):
+        print('%s 当たり %d・外れ %d' % (k, h, m))
 
 
 def host(u):
@@ -60,17 +107,27 @@ if __name__ == '__main__':
     ap.add_argument('--terms', action='store_true'); ap.add_argument('--stale', action='store_true')
     ap.add_argument('--draft', action='store_true'); ap.add_argument('--co', default=''); ap.add_argument('--date', default='')
     ap.add_argument('--text', default=''); ap.add_argument('--src', action='append', default=[])
+    ap.add_argument('--touch', default=''); ap.add_argument('--moved', default=''); ap.add_argument('--log', default='')
+    ap.add_argument('--hit', action='store_true'); ap.add_argument('--miss', action='store_true'); ap.add_argument('--note', default=''); ap.add_argument('--stats', action='store_true')
     a = ap.parse_args()
     if a.terms:
         for l in open(os.path.join(ROOT, 'docs', 'daily_search_terms.txt'), encoding='utf-8'):
             if l.strip() and not l.startswith('#'):
                 print(l.strip())
+    elif a.touch:
+        touch(a.touch, a.moved or None)
+    elif a.log:
+        log(a.log, a.hit and not a.miss, a.note)
+    elif a.stats:
+        stats()
     elif a.stale:
         for n, d, age in stale():
-            print('%s(最終確認 %s・%s日)' % (n, d or 'なし', age))
+            print('%s(最後の動き %s・%s日)' % (n, d or 'なし', age))
+        for n, d, age in unchecked():
+            print('%s(確認が止まっている: 最終確認 %s・%s日)' % (n, d or 'なし', age))
     elif a.draft:
         draft(a)
     else:
-        for n, d in pending():
-            print('・', n, '(最終確認 %s)' % (d or 'なし'))
+        for n, c, m in pending():
+            print('・', n, '(最終確認 %s・最後の動き %s)' % (c or 'なし', m or 'なし'))
             print('   検索語:', n, 'signed OR 署名 OR announced')

@@ -240,7 +240,10 @@ def evaluate(now):
         import pending_list
         st = pending_list.stale(now.date())
         if st:
-            rows.append(('注意', '署名待ちの確認', '、'.join('%s(%s日)' % (n, a) for n, d, a in st[:4]) + '。毎日更新で確かめて【最終確認】の日付を書き換える'))
+            rows.append(('注意', '署名待ちが長く動いていない', '、'.join('%s(動き %s日前)' % (n, a) for n, d, a in st[:4]) + '。出典を開いて状況を確かめる'))
+        uc = pending_list.unchecked(now.date())
+        if uc:
+            rows.append(('注意', '署名待ちの確認が止まっている', '、'.join('%s(確認 %s日前)' % (n, a) for n, d, a in uc[:4]) + '。毎日更新で調べて【最終確認】を書き換える'))
     except Exception:
         pass
     return rows
