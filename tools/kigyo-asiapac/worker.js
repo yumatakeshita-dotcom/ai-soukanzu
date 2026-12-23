@@ -2381,6 +2381,7 @@ var CC = {
   FI: { name: "フィンランド", reg: "フィンランド 特許登録庁(PRH)YTJオープンデータ(稼働中のみ)", lic: "CC BY 4.0", licUrl: "https://creativecommons.org/licenses/by/4.0/", url: /* @__PURE__ */ __name((id) => `https://tietopalvelu.ytj.fi/yritys/${encodeURIComponent(id)}`, "url") },
   LV: { name: "ラトビア", reg: "ラトビア 企業登記所(Uzņēmumu reģistrs、data.gov.lv、稼働中のみ)", lic: "CC0 1.0", licUrl: "https://creativecommons.org/publicdomain/zero/1.0/", url: /* @__PURE__ */ __name((id) => `https://www.ur.gov.lv/`, "url") },
   FR: { name: "フランス", reg: "フランス INSEE SIRENE(data.gouv.fr、稼働中の法人。個人事業主・非公開を除く。住所は未収録)", lic: "Licence Ouverte 2.0", licUrl: "https://www.etalab.gouv.fr/licence-ouverte-open-licence/", url: /* @__PURE__ */ __name((id) => `https://annuaire-entreprises.data.gouv.fr/entreprise/${encodeURIComponent(id)}`, "url") },
+  CZ: { name: "チェコ", reg: "チェコ統計局(ČSÚ)事業者登録 RES(opendata.csu.gov.cz、稼働中の法人・団体。個人事業主を除く)", lic: "オープンデータ(著作物・データベース権・個人データを含まない旨が data.gov.cz に記載)", licUrl: "https://csu.gov.cz/produkty/registr-ekonomickych-subjektu-otevrena-data", url: /* @__PURE__ */ __name((id) => `https://ares.gov.cz/ekonomicke-subjekty?ico=${encodeURIComponent(id)}`, "url") },
   NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
@@ -2417,7 +2418,7 @@ function createApp(opts = {}) {
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
   const getNoAsset = opts.getNoAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }];
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2463,7 +2464,7 @@ function createApp(opts = {}) {
     if (cp.length < 2) return { rows: [], short: true };
     const m = await srcMeta(s), hot = await srcHot(s);
     let L = 2;
-    while (L < 14 && hot[L]?.has(cp.slice(0, L).join("")) && cp.length > L) L++;
+    while (L < 26 && hot[L]?.has(cp.slice(0, L).join("")) && cp.length > L) L++;
     if (cp.length < L) return { rows: [], short: true };
     const t = await getAsset(`/n/${fnv(cp.slice(0, L).join("")) % (m.nb || 1)}.json`);
     if (!t) return { rows: [] };
@@ -2536,15 +2537,15 @@ var worker_default = {
         return await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
       });
     }, "getSgAsset");
-    const mk = (getDb, tag) => {
+    const mk = (getDb, tag, tf = "f", tv = "ver") => {
       let ver;
       return async (path) => {
         const [db, key] = getDb(path);
         if (!db) return null;
-        if (ver === void 0) ver = JSON.parse(await cachedGet("ver:" + tag + (key.startsWith("/n/") ? "n" : "c"), 600, async () => JSON.stringify(await db.prepare("SELECT v, z FROM ver ORDER BY v DESC LIMIT 1").first().catch(() => null))));
+        if (ver === void 0) ver = JSON.parse(await cachedGet("ver:" + tag + (key.startsWith("/n/") ? "n" : "c"), 600, async () => JSON.stringify(await db.prepare(`SELECT v, z FROM ${tv} ORDER BY v DESC LIMIT 1`).first().catch(() => null))));
         if (!ver) return null;
         return await cachedGet("f:" + tag + ":" + ver.v + key, 86400, async () => {
-          const d = await db.prepare("SELECT data FROM f WHERE path = ?").bind(`/${ver.v}${key}`).first("data").catch(() => void 0);
+          const d = await db.prepare(`SELECT data FROM ${tf} WHERE path = ?`).bind(`/${ver.v}${key}`).first("data").catch(() => void 0);
           if (d == null) return d;
           const bin = Uint8Array.from(atob(d), (ch) => ch.charCodeAt(0));
           return await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
@@ -2556,8 +2557,9 @@ var worker_default = {
     const getEeAsset = mk((path) => [env.EEDB, path], "EE");
     const getFiAsset = mk((path) => [env.FIDB, path], "FI");
     const getLvAsset = mk((path) => [env.LVDB, path], "LV");
+    const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset }).fetch(request, env, ctx);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset }).fetch(request, env, ctx);
   }
 };
 export {
