@@ -2367,7 +2367,7 @@ dl{display:grid;grid-template-columns:8.5em 1fr;gap:8px 14px;margin:0}dt{color:v
 .btn{display:inline-block;padding:8px 14px;border-radius:12px;background:var(--accent2);color:var(--accent);font-weight:700}.btn:hover{text-decoration:none;filter:brightness(.97)}
 .src{color:var(--muted);font-size:12.5px;margin-top:8px}
 footer{max-width:960px;margin:10px auto 0;padding:18px 16px 44px;color:var(--muted);font-size:13px}footer p{margin:6px 0}
-@media (max-width:560px){.hero{padding:24px 16px}.hero h1{font-size:22px}dl{grid-template-columns:1fr}dt{margin-top:6px}.head .av{width:60px;height:60px;font-size:24px}.top form button{padding:9px 12px}}`;
+@media (max-width:560px){.hero{padding:24px 16px}.hero h1{font-size:22px}dl{grid-template-columns:1fr}dt{margin-top:6px}.head .av{width:60px;height:60px;font-size:24px}.top form button{padding:9px 12px}.top .in{flex-wrap:wrap}.top form{flex-basis:100%;order:3}.brand{white-space:normal}.navlink{white-space:normal}}`;
 
 // src/app.mjs
 var CC = {
@@ -2486,7 +2486,8 @@ function createApp(opts = {}) {
     const q = (c.req.query("q") || "").trim().slice(0, 60);
     const { rows, short } = q ? await search(q) : { rows: [], short: true };
     const body = `<h1 class="page">\u300C${esc(q)}\u300D\u306E\u691C\u7D22\u7D50\u679C</h1><div class="card">${short ? "<p>2\u6587\u5B57\u4EE5\u4E0A\u3067\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044(\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u307E\u3059)\u3002</p>" : rows.length ? `<ul class="list">${rows.map((r) => `<li><span class="av sq">${esc(r.cc)}</span><div class="tx"><a href="/e/${esc(r.cc)}/${encodeURIComponent(r.id)}"><b>${esc(r.name)}</b></a><small>${esc(CC[r.cc]?.name || r.cc)}${r.city ? " \u30FB " + esc(r.city) : ""} \u30FB \u767B\u8A18\u756A\u53F7 ${esc(r.id)}${r.old ? " \u30FB \u65E7\u793E\u540D " + esc(r.old) : ""}</small></div></li>`).join("")}</ul>` : "<p>\u898B\u3064\u304B\u308A\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u3066\u3044\u307E\u3059\u3002</p>"}</div>`;
-    return c.html(page({ title: `\u300C${q}\u300D\u306E\u691C\u7D22\u7D50\u679C | ${SITE.name}`, body, noindex: true }));
+    const more = q && !short ? `<div class="card"><p>探している会社が出ませんか? <a href="/report?name=${encodeURIComponent(q)}">会社名と国を知らせる</a>(次の更新の参考にします)</p></div>` : "";
+    return c.html(page({ title: `\u300C${q}\u300D\u306E\u691C\u7D22\u7D50\u679C | ${SITE.name}`, body: body + more, noindex: true }));
   });
   app.get("/e/:cc/:id", async (c) => {
     const cc = c.req.param("cc"), id = c.req.param("id");
@@ -2500,7 +2501,25 @@ function createApp(opts = {}) {
 <p class="src">\u51FA\u5178: ${esc(info.reg)}\u306E\u516C\u958B\u30C7\u30FC\u30BF(<a href="${esc(info.licUrl)}" rel="noopener">${esc(info.lic)}</a>)\u3092\u52A0\u5DE5\u3057\u3066\u4F5C\u6210\u3057\u3066\u3044\u307E\u3059\u3002</p>`;
     return c.html(page({ title: `${r.name}(${info.name}\u30FB${r.id}) | ${SITE.name}`, desc: `${r.name}\u306E\u767B\u8A18\u60C5\u5831\u3002${info.name}${r.city ? "\u30FB" + r.city : ""}\u3002`, body, canonical: `${origin(c)}/e/${cc}/${encodeURIComponent(id)}` }));
   });
-  app.get("/robots.txt", (c) => c.text("User-agent: *\nAllow: /\nDisallow: /search\n"));
+  const reportForm = /* @__PURE__ */ __name((name, msg, ok) => page({ title: "見つからない会社を知らせる | " + SITE.name, noindex: true, body: `<h1 class="page">見つからない会社を知らせる</h1><div class="card">${msg ? `<p><b>${esc(msg)}</b></p>` : ""}${ok ? '<p><a href="/">トップへ戻る</a></p>' : `<p>探している会社が出なかったときに、<b>会社名と国だけ</b>を送れます。お名前・メールアドレス・電話番号などは入力しないでください(保存しません)。次にデータを足す国を決める参考にします。個別の返事はしません。</p>
+<form method="post" action="/report"><p><label>会社名(2〜80文字)<br><input type="text" name="name" value="${esc(name || "")}" maxlength="80" required style="width:100%;font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)"></label></p>
+<p><label>国<br><select name="cc" required style="font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)">${Object.entries(CC).map(([k, v]) => `<option value="${k}">${esc(v.name)}(収録済み)</option>`).join("")}<option value="OTHER" selected>まだ収録していない国</option></select></label></p>
+<p style="display:none"><label>website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+<p><button type="submit">送る</button></p></form>`}</div>` }), "reportForm");
+  app.get("/report", (c) => c.html(reportForm((c.req.query("name") || "").slice(0, 80))));
+  app.post("/report", async (c) => {
+    const f = await c.req.parseBody().catch(() => ({}));
+    if (f.website) return c.html(reportForm("", "ありがとうございました。", true));
+    const name = String(f.name || "").trim().replace(/\s+/g, " ").slice(0, 80), cc = String(f.cc || "");
+    if (name.length < 2) return c.html(reportForm(name, "会社名を2文字以上で入力してください。"), 400);
+    if (!(cc === "OTHER" || CC[cc])) return c.html(reportForm(name, "国を選んでください。"), 400);
+    if (/@|https?:|www\./i.test(name) || (name.replace(/\D/g, "").length >= 7 && name.replace(/[\d\s\-+()]/g, "").length < 2)) return c.html(reportForm("", "メールアドレス・電話番号・URLは入力しないでください。"), 400);
+    const res = opts.saveReport ? await opts.saveReport(c.req.header("cf-connecting-ip") || "", cc, name) : "off";
+    if (res === "limit") return c.html(reportForm(name, "たくさん届いているため、しばらくしてからもう一度お試しください。"), 429);
+    if (res !== "ok") return c.html(reportForm(name, "いまは受け付けられません。"), 503);
+    return c.html(reportForm("", "ありがとうございました。次にデータを足す国の参考にします。", true));
+  });
+  app.get("/robots.txt", (c) => c.text("User-agent: *\nAllow: /\nDisallow: /search\nDisallow: /report\n"));
   app.get("/favicon.ico", (c) => c.body(null, 204));
   return app;
 }
@@ -2537,6 +2556,25 @@ var worker_default = {
         return await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
       });
     }, "getSgAsset");
+    const saveReport = /* @__PURE__ */ __name(async (ip, cc, name) => {
+      if (!env.EEDB) return "off";
+      const sha = async (s) => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].slice(0, 8).map((b) => b.toString(16).padStart(2, "0")).join("");
+      const now = new Date(), day = now.toISOString().slice(0, 10), hour = now.toISOString().slice(0, 13);
+      const rk = new Request("https://kigyo-cache.invalid/rl/" + await sha("kigyo-report:" + ip) + "/" + hour);
+      const hit = await caches.default.match(rk).catch(() => null);
+      const n = hit ? Number(await hit.text()) || 0 : 0;
+      if (n >= 3) return "limit";
+      const dk = new Request("https://kigyo-cache.invalid/rd/" + day);
+      const dh = await caches.default.match(dk).catch(() => null);
+      let dn = dh ? Number(await dh.text()) || 0 : null;
+      if (dn === null) dn = Number(await env.EEDB.prepare("SELECT COUNT(*) AS n FROM reports WHERE day = ?").bind(day).first("n").catch(() => 0)) || 0;
+      if (dn >= 100) return "limit";
+      try {
+        await env.EEDB.prepare("INSERT INTO reports (day, cc, name, at) VALUES (?, ?, ?, ?)").bind(day, cc, name, now.toISOString()).run();
+      } catch (e) { return "err"; }
+      ctx.waitUntil(Promise.all([caches.default.put(rk, new Response(String(n + 1), { headers: { "Cache-Control": "max-age=3600" } })), caches.default.put(dk, new Response(String(dn + 1), { headers: { "Cache-Control": "max-age=3600" } }))]).catch(() => {}));
+      return "ok";
+    }, "saveReport");
     const mk = (getDb, tag, tf = "f", tv = "ver") => {
       let ver;
       return async (path) => {
@@ -2559,7 +2597,7 @@ var worker_default = {
     const getLvAsset = mk((path) => [env.LVDB, path], "LV");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset }).fetch(request, env, ctx);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, saveReport }).fetch(request, env, ctx);
   }
 };
 export {
