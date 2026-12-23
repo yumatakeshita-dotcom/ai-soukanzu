@@ -13,4 +13,4 @@
 
 投稿日の案: 2026-12-26(土) この人の経歴(Noam Shazeer: Google→Character.AI→Google→OpenAI)
 
-進み具合: B まで(32枚、公式・開示・本人など15枚前後。Meena論文の著者表記とWikipediaの食い違い★、OpenAIでの役割の食い違い★)
+進み具合: F まで(38枚、本文note.md、照合0。★: Meena論文とWikipediaの食い違い・OpenAIでの役割・27億ドルの推計)
