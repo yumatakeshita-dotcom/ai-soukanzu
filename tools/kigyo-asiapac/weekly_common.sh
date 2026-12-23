@@ -11,7 +11,8 @@ r=json.loads(urllib.request.urlopen(urllib.request.Request(DB,json.dumps({"sql":
 print(json.dumps(r["result"][0]["results"]))' "$@"; }
 q "CREATE TABLE IF NOT EXISTS src (sha TEXT PRIMARY KEY, v TEXT, at TEXT)" >/dev/null
 if [ "$(q "SELECT v FROM src WHERE sha = ?" "$SHA")" != "[]" ]; then echo "変わりなし"; exit 0; fi
-PT=$(q "SELECT total FROM ver ORDER BY v DESC LIMIT 1" | python3 -I -c 'import json,sys;print(json.load(sys.stdin)[0]["total"])')
+q "CREATE TABLE IF NOT EXISTS ${VERTBL:-ver} (v TEXT PRIMARY KEY, z INTEGER NOT NULL, total INTEGER, at TEXT)" >/dev/null
+PT=$(q "SELECT total FROM ${VERTBL:-ver} ORDER BY v DESC LIMIT 1" | python3 -I -c 'import json,sys;r=json.load(sys.stdin);print(r[0]["total"] if r else 0)')
 SIZE=$(python3 -I -c 'import json,urllib.request;print(json.load(urllib.request.urlopen(urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/b7b515e722cbecf8000c746711d00a41/d1/database/'$DBID'",headers={"Authorization":"Bearer x"})))["result"]["file_size"])')
 echo "今回 $N 社 / 前の版 $PT 社 / DB $SIZE バイト"
 [ "$N" -lt $((PT * 9 / 10)) ] && { echo "件数が大きく減ったので止めます"; exit 2; }
