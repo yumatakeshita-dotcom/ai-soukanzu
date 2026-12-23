@@ -293,7 +293,7 @@
         "inbox/moves・money・deep の 日付_thin.json",
         "inbox/thin/backfill.txt"
       ],
-      "limits": "確かめられなかった会社は名前だけ notes に書く。Cloudflare・D1には書かない。",
+      "limits": "確かめられなかった会社は名前だけ notes に書く。Cloudflare・D1には書かない。各項目に、データ元を確認した日付(date)を必ず入れる(日付なしは品質チェックで注意になる)。",
       "tasks": [
         {
           "name": "調査: 世界企業抽出(データ元の更新と次の国)",

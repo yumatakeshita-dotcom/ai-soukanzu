@@ -112,7 +112,7 @@ YouTubeとポッドキャストの新着から、移籍・出資の手がかり�
 - 情報源: 各国の政府オープンデータ / 現地の報道(36Kr・SCMP・聯合ニュース・The Elec・Sifted・Tech.eu など)
 - 動く時間: 水曜 7:44 / 土曜 7:38
 - 出力先: `inbox/world/日付.json`、inbox/moves・money・deep の 日付_thin.json、`inbox/thin/backfill.txt`
-- 上限・決まり: 確かめられなかった会社は名前だけ notes に書く。Cloudflare・D1には書かない。
+- 上限・決まり: 確かめられなかった会社は名前だけ notes に書く。Cloudflare・D1には書かない。各項目に、データ元を確認した日付(date)を必ず入れる(日付なしは品質チェックで注意になる)。
 - 定期タスク: 調査: 世界企業抽出(データ元の更新と次の国)(水 7:44、`trig_01VpCoAphFginv19u6ZxJdau`)、調査: まだ薄いところ(中国・韓国・欧州) v1(土 7:38、`trig_01WSpxjHnNRCYxWWwV9sNujn`)
 
 ### 深堀り係
