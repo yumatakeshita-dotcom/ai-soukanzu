@@ -217,6 +217,24 @@ def pick(q):
     return xs[0] if xs else None
 
 
+def mark_web(qid, theme, status, file='', note='', count=None):
+    """WebSearchで調べた日を宿題リストに記録する(2026/12/23追加)。項目が無ければ足す。方法は history に 'WebSearch' と残す。
+    調べていないものには使わない(調べた日だけ last_researched に入る)"""
+    q = load()
+    it = next((x for x in q['items'] if x['id'] == qid), None)
+    if it is None:
+        it = {'id': qid, 'kind': '検索', 'theme': theme, 'reason': 'Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)',
+              'priority': 12, 'status': '未', 'last_researched': None, 'attempts': 0, 'history': [], 'added': today()}
+        q['items'].append(it)
+    it['status'] = status
+    if status == '調査済':
+        it['last_researched'] = today()
+    it['attempts'] = it.get('attempts', 0) + 1
+    it['history'].append({'date': today(), 'result': status, 'method': 'WebSearch', 'file': file, 'note': note, 'items': count})
+    save(q)
+    return True
+
+
 def mark(qid, status, file='', note='', count=None):
     q = load()
     for it in q['items']:
@@ -286,6 +304,8 @@ def main():
     sp.add_parser('next')
     r = sp.add_parser('run-next'); r.add_argument('--dry-run', action='store_true')
     m = sp.add_parser('mark'); m.add_argument('id'); m.add_argument('status', choices=STATES); m.add_argument('--note', default='')
+    w = sp.add_parser('web'); w.add_argument('id'); w.add_argument('theme'); w.add_argument('status', choices=STATES)
+    w.add_argument('--file', default=''); w.add_argument('--note', default=''); w.add_argument('--count', type=int, default=None)
     sp.add_parser('status')
     a = ap.parse_args()
     if a.cmd == 'build':
@@ -296,6 +316,8 @@ def main():
         run_next(a.dry_run)
     elif a.cmd == 'mark':
         print('更新しました' if mark(a.id, a.status, note=a.note) else 'その id はありません')
+    elif a.cmd == 'web':
+        mark_web(a.id, a.theme, a.status, a.file, a.note, a.count); print('記録しました(方法: WebSearch)')
     else:
         status()
 
