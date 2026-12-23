@@ -4,6 +4,7 @@ const [,, src, out] = process.argv;
 // 国コードと出典は、ほかの国にも使えるように切り替えられる(2026-11-19。何も指定しなければシンガポール)
 const CC = process.env.CC || 'SG', SOURCE = process.env.SOURCE || 'ACRA, data.gov.sg / Singapore Open Data Licence v1.0';
 const LEG = new Set(["ltd","limited","plc","llp","llc","inc","lp","cic","sas","sarl","sa","sasu","eurl","sci","snc","as","asa","ans","da","ba","oy","oyj","ab","gmbh","ag","kg","ug","bv","nv","ou","tu","uu","mu","fie","co","company","the","pty","nl"]);
+for (const w of (process.env.LEGX||'').split(',')) if (w) LEG.add(w);  // 国ごとの会社の種類の語(2026-12-23。検索の入口から外す)
 const core = (name) => { const s = String(name||"").normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase();
   const toks = s.replace(/[^\p{L}\p{N}]+|_/gu," ").split(" ").filter(Boolean);
   for(;;){ if(toks.length>1&&LEG.has(toks[toks.length-1]))toks.pop(); else if(toks.length>1&&LEG.has(toks[0]))toks.shift();
