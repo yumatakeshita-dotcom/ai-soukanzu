@@ -8,6 +8,7 @@ inbox/ のファイルを数えて、係ごとに「動いた日数・足した�
   - site/agents/weekly.json   … 数字(画面が読む元と同じもの)
   - inbox/agents/weekly/日付.md … 文書版(日付ごとに残る。消さない)
 
+最後に重要度ランキング(importance_rank.py → rank_export.py)も作り直す(inbox/ranking/ と site/data/rankdata.js に足す)。
 使い方: python3 scripts/agent_weekly.py [--days 14] [--today 2026-11-24]
 数え方:
   - 候補の数 = そのファイルの items の件数(確かめで落ちたもの rejected は数えない)
@@ -229,6 +230,13 @@ def main():
     open(os.path.join(ROOT, 'site', 'agents', 'weekly.json'), 'w', encoding='utf-8').write(json.dumps(res, ensure_ascii=False, indent=1))
     open(os.path.join(ROOT, 'site', 'agents', 'weekly.html'), 'w', encoding='utf-8').write(to_html(res))
     print(md)
+    # 重要度ランキングの週1回の再計算と画面用データの書き出し(新しい定期作業は増やさず、この週次の中で動かす。2026/12/23追加)
+    import subprocess
+    for sc in ('importance_rank.py', 'rank_export.py'):
+        try:
+            subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', sc)], check=True, timeout=600)
+        except Exception as e:
+            print(f'(重要度ランキング {sc} は動かせませんでした: {e})')
 
 
 if __name__ == '__main__':
