@@ -2383,16 +2383,20 @@ var CC = {
   FR: { name: "フランス", reg: "フランス INSEE SIRENE(data.gouv.fr、稼働中の法人。個人事業主・非公開を除く。住所は未収録)", lic: "Licence Ouverte 2.0", licUrl: "https://www.etalab.gouv.fr/licence-ouverte-open-licence/", url: /* @__PURE__ */ __name((id) => `https://annuaire-entreprises.data.gouv.fr/entreprise/${encodeURIComponent(id)}`, "url") },
   CZ: { name: "チェコ", reg: "チェコ統計局(ČSÚ)事業者登録 RES(opendata.csu.gov.cz、稼働中の法人・団体。個人事業主を除く)", lic: "オープンデータ(著作物・データベース権・個人データを含まない旨が data.gov.cz に記載)", licUrl: "https://csu.gov.cz/produkty/registr-ekonomickych-subjektu-otevrena-data", url: /* @__PURE__ */ __name((id) => `https://ares.gov.cz/ekonomicke-subjekty?ico=${encodeURIComponent(id)}`, "url") },
   IE: { name: "アイルランド", reg: "アイルランド企業登録局(CRO)Company Records(opendata.cro.ie、稼働中の会社=Normal のみ)", lic: "CC BY 4.0(Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International licence)", licUrl: "https://opendata.cro.ie/dataset/companies", url: /* @__PURE__ */ __name((id) => `https://core.cro.ie/company/${encodeURIComponent(id)}`, "url") },
+  UA: { name: "ウクライナ", reg: "ウクライナ法務省 統一国家登録簿(EDR)(data.gov.ua、登録中の法人のみ。個人事業主・住所は未収録)", lic: "CC BY(Creative Commons Attribution)", licUrl: "https://data.gov.ua/dataset/a1799820-195b-4982-8141-6e84f58103e7", url: /* @__PURE__ */ __name((id) => `https://usr.minjust.gov.ua/content/free-search`, "url") },
+  MD: { name: "モルドバ", reg: "モルドバ公共サービス庁(ASP)国家法人登録簿(RSUD)(asp.gov.md、稼働中の法人・団体。個人事業・農家を除く)", lic: "標準ライセンス(オープンデータ法 109/2025。商用を含む再利用可)", licUrl: "https://dataset.gov.md/", url: /* @__PURE__ */ __name((id) => `https://date.gov.md/`, "url") },
   NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
 var LEG = /* @__PURE__ */ new Set(["ltd", "limited", "plc", "llp", "llc", "inc", "lp", "cic", "sas", "sarl", "sa", "sasu", "eurl", "sci", "snc", "as", "asa", "ans", "da", "ba", "oy", "oyj", "ab", "gmbh", "ag", "kg", "ug", "bv", "nv", "ou", "tu", "uu", "mu", "fie", "co", "company", "the", "pty", "nl"]);
-var core = /* @__PURE__ */ __name((name) => {
+var LEGX_BY = {"UA": ["адвокатське", "акціонерне", "асоціація", "ат", "благодійна", "бф", "бюро", "виробничий", "відповідальністю", "відповідальністі", "го", "господарство", "громадська", "державне", "додатковою", "дп", "з", "комунальне", "кооператив", "кп", "об'єднання", "обмеженою", "обєднання", "організація", "осбб", "пат", "пп", "прат", "приватне", "публічне", "підприємство", "ск", "спк", "споживче", "спілка", "тов", "товариство", "фг", "фгосп", "фермерське", "фонд"], "MD": ["actiuni", "agricultura", "alte", "ao", "ap", "asociatia", "asociatii", "banca", "camera", "colectiv", "comandita", "comerciala", "constructii", "consum", "cooperativa", "cu", "de", "forme", "fundatia", "gospodaria", "ii", "in", "institutia", "intreprindere", "intreprinderea", "limitata", "municipala", "nerezidente", "nume", "obsteasca", "partidul", "pe", "privata", "productie", "publica", "raspundere", "reprezentanta", "sa", "sc", "societatea", "srl", "stat", "straine", "sucursala", "uniunea"]};
+var core = /* @__PURE__ */ __name((name, cc) => {
+  const X = LEGX_BY[cc], has = (w) => LEG.has(w) || (X && X.includes(w));
   const s = String(name || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
   const toks = s.replace(/[^\p{L}\p{N}]+|_/gu, " ").split(" ").filter(Boolean);
   for (; ; ) {
-    if (toks.length > 1 && LEG.has(toks[toks.length - 1])) toks.pop();
-    else if (toks.length > 1 && LEG.has(toks[0])) toks.shift();
+    if (toks.length > 1 && has(toks[toks.length - 1])) toks.pop();
+    else if (toks.length > 1 && has(toks[0])) toks.shift();
     else if (toks.length > 3 && (toks[0] === "trustee" || toks[0] === "trustees") && (toks[1] === "for" || toks[1] === "of")) toks.splice(0, 2);
     else break;
   }
@@ -2419,7 +2423,7 @@ function createApp(opts = {}) {
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
   const getNoAsset = opts.getNoAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }];
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }, { get: opts.getUaAsset || (async () => null), only: "UA" }, { get: opts.getMdAsset || (async () => null), only: "MD" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2461,7 +2465,7 @@ function createApp(opts = {}) {
   }, "search");
   const searchOne = /* @__PURE__ */ __name(async (s, q) => {
     const getAsset = s.get;
-    const cq = core(q), cp = Array.from(cq);
+    const cq = core(q, s.only), cp = Array.from(cq);
     if (cp.length < 2) return { rows: [], short: true };
     const m = await srcMeta(s), hot = await srcHot(s);
     let L = 2;
@@ -2469,8 +2473,8 @@ function createApp(opts = {}) {
     if (cp.length < L) return { rows: [], short: true };
     const t = await getAsset(`/n/${fnv(cp.slice(0, L).join("")) % (m.nb || 1)}.json`);
     if (!t) return { rows: [] };
-    const rankKey = (r) => { const c = core(r[2]); return (c === cq ? 0 : 1) * 1e6 + c.length; };
-    return { rows: JSON.parse(t).filter((r) => core(r[2]).startsWith(cq)).sort((x, y) => rankKey(x) - rankKey(y)).slice(0, 80).map((r) => ({ cc: r[0], id: r[1], name: r[4] || r[2], city: r[3], old: r[4] ? r[2] : "" })) };
+    const rankKey = (r) => { const c = core(r[2], s.only); return (c === cq ? 0 : 1) * 1e6 + c.length; };
+    return { rows: JSON.parse(t).filter((r) => core(r[2], s.only).startsWith(cq)).sort((x, y) => rankKey(x) - rankKey(y)).slice(0, 80).map((r) => ({ cc: r[0], id: r[1], name: r[4] || r[2], city: r[3], old: r[4] ? r[2] : "" })) };
   }, "searchOne");
   app.get("/", async (c) => {
     const m = await meta();
@@ -2596,10 +2600,12 @@ var worker_default = {
     const getEeAsset = mk((path) => [env.EEDB, path], "EE");
     const getFiAsset = mk((path) => [env.FIDB, path], "FI");
     const getLvAsset = mk((path) => [env.LVDB, path], "LV");
+    const getUaAsset = mk((path) => [env.LVDB, path], "UA", "f_ua", "ver_ua");
+    const getMdAsset = mk((path) => [env.FIDB, path], "MD", "f_md", "ver_md");
     const getIeAsset = mk((path) => [env.FIDB, path], "IE", "f_ie", "ver_ie");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, saveReport }).fetch(request, env, ctx);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, saveReport }).fetch(request, env, ctx);
   }
 };
 export {
