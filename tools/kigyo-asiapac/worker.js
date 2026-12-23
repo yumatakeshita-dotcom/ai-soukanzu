@@ -2382,6 +2382,7 @@ var CC = {
   LV: { name: "ラトビア", reg: "ラトビア 企業登記所(Uzņēmumu reģistrs、data.gov.lv、稼働中のみ)", lic: "CC0 1.0", licUrl: "https://creativecommons.org/publicdomain/zero/1.0/", url: /* @__PURE__ */ __name((id) => `https://www.ur.gov.lv/`, "url") },
   FR: { name: "フランス", reg: "フランス INSEE SIRENE(data.gouv.fr、稼働中の法人。個人事業主・非公開を除く。住所は未収録)", lic: "Licence Ouverte 2.0", licUrl: "https://www.etalab.gouv.fr/licence-ouverte-open-licence/", url: /* @__PURE__ */ __name((id) => `https://annuaire-entreprises.data.gouv.fr/entreprise/${encodeURIComponent(id)}`, "url") },
   CZ: { name: "チェコ", reg: "チェコ統計局(ČSÚ)事業者登録 RES(opendata.csu.gov.cz、稼働中の法人・団体。個人事業主を除く)", lic: "オープンデータ(著作物・データベース権・個人データを含まない旨が data.gov.cz に記載)", licUrl: "https://csu.gov.cz/produkty/registr-ekonomickych-subjektu-otevrena-data", url: /* @__PURE__ */ __name((id) => `https://ares.gov.cz/ekonomicke-subjekty?ico=${encodeURIComponent(id)}`, "url") },
+  IE: { name: "アイルランド", reg: "アイルランド企業登録局(CRO)Company Records(opendata.cro.ie、稼働中の会社=Normal のみ)", lic: "CC BY 4.0(Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International licence)", licUrl: "https://opendata.cro.ie/dataset/companies", url: /* @__PURE__ */ __name((id) => `https://core.cro.ie/company/${encodeURIComponent(id)}`, "url") },
   NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
@@ -2418,7 +2419,7 @@ function createApp(opts = {}) {
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
   const getNoAsset = opts.getNoAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }];
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2595,9 +2596,10 @@ var worker_default = {
     const getEeAsset = mk((path) => [env.EEDB, path], "EE");
     const getFiAsset = mk((path) => [env.FIDB, path], "FI");
     const getLvAsset = mk((path) => [env.LVDB, path], "LV");
+    const getIeAsset = mk((path) => [env.FIDB, path], "IE", "f_ie", "ver_ie");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, saveReport }).fetch(request, env, ctx);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, saveReport }).fetch(request, env, ctx);
   }
 };
 export {
