@@ -37,6 +37,8 @@ import xml.etree.ElementTree as ET
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "inbox", "money", "yt_retry.txt")
 DONE = os.path.join(ROOT, "inbox", "money", "yt_retry_done.txt")
+RUN_TIMEOUT = int(os.environ.get("YT_RUN_TIMEOUT", "90"))  # yt-dlp 1回あたりの秒数
+PER_VIDEO = 0  # 1本あたりの最大秒数(0=制限なし)。--per-video で決まる
 BUSY = ("429", "Too Many Requests", "not a bot", "Sign in to confirm", "sorry", "rate-limit")
 
 
@@ -45,7 +47,10 @@ def run_ytdlp(vid, out):
     cmd = ["yt-dlp", "--skip-download", "--write-info-json", "--write-subs", "--write-auto-subs",
            "--sub-langs", "en.*,ja.*", "--sub-format", "json3", "--no-progress",
            "-o", os.path.join(out, "%(id)s"), url]
-    p = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
+    try:  # 1回ごとの時間制限(2026/12/24: 5分で全体が時間切れになり1本も取れなかったため短くした)
+        p = subprocess.run(cmd, capture_output=True, text=True, timeout=RUN_TIMEOUT)
+    except subprocess.TimeoutExpired:
+        return 124, f"ERROR: 時間切れ({RUN_TIMEOUT}秒)Unable to download"
     return p.returncode, (p.stderr or "") + (p.stdout or "")
 
 
@@ -78,6 +83,7 @@ def rss_description(vid, channel_id):
 def fetch(vid, out, waits, channel_id=""):
     res = {"id": vid, "ok": False, "description": "", "transcript": "", "tries": 0,
            "error": "", "desc_source": ""}
+    t0 = time.time()
     for i in range(len(waits) + 1):
         res["tries"] = i + 1
         code, log = run_ytdlp(vid, out)
@@ -102,6 +108,9 @@ def fetch(vid, out, waits, channel_id=""):
         res["error"] = (last[-1] if last else log.strip()[-300:])[:300]
         if not any(b in log for b in BUSY) and code != 0 and "Unable to download" not in log:
             break  # 混雑以外の失敗(非公開など)は待っても同じ
+        if i < len(waits) and PER_VIDEO and time.time() - t0 + waits[i] > PER_VIDEO:
+            res["error"] = (res["error"] + " / 1本の制限時間で次へ")[:300]
+            break  # 待つと制限を超える。この動画は諦めて次へ(キューには残る)
         if i < len(waits):
             print(f"[{vid}] 断られました。{waits[i]}秒待ってやり直します({i + 1}/{len(waits)})",
                   file=sys.stderr)
@@ -141,9 +150,11 @@ def main():
     ap.add_argument("--gap", type=int, default=10, help="動画の間に空ける秒数")
     ap.add_argument("--kind", default="money", help="記録先の inbox/ のフォルダ(money, moves など)")
     ap.add_argument("--no-daily", action="store_true", help="--retry-queue のときの毎日のチャンネル確認(yt_daily.py)を止める")
+    ap.add_argument("--per-video", type=int, default=240, help="1本にかける最大秒数。超えそうなら次の動画へ(0=制限なし)")
     ap.add_argument("--no-queue", action="store_true", help="取れなくても yt_retry.txt に足さない")
     a = ap.parse_args()
-    global QUEUE, DONE
+    global QUEUE, DONE, PER_VIDEO
+    PER_VIDEO = a.per_video
     QUEUE = os.path.join(ROOT, "inbox", a.kind, "yt_retry.txt")
     DONE = os.path.join(ROOT, "inbox", a.kind, "yt_retry_done.txt")
     waits = [int(x) for x in a.waits.split(",") if x.strip()]

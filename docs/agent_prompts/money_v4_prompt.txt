@@ -17,7 +17,7 @@ notes に、見た動画の一覧(チャンネル名・タイトル・URL・字�
 大事: 以前、同期で追加した人物が消える事故があった。このタスクは足すだけで、何も消さない。
 
 YouTubeの調べ方(2026-11-19更新):
- - 動画一覧(過去分も): `yt-dlp --flat-playlist --playlist-end 30 --print "%(id)s|%(upload_date)s|%(title)s" "https://www.youtube.com/@チャンネル名/videos"`
+ - 動画一覧(日付つき・新着判定はこちら。2026/12/24): `python3 scripts/yt_list.py --days 7 [--channel 名前の一部]`(公式RSSから日付を取る)。古い動画のID一覧だけなら次(日付はNAになる): `yt-dlp --flat-playlist --playlist-end 30 --print "%(id)s|%(upload_date)s|%(title)s" "https://www.youtube.com/@チャンネル名/videos"`
  - 説明文と字幕: `python3 scripts/yt_fetch.py --channel チャンネルID --title "タイトル" --date YYYYMMDD --out /tmp/yt 動画ID`。混雑(429)やロボット確認で断られたら、60秒・3分・10分と時間をおいて自動でやり直す(動画の間も10秒空ける)。それでも取れなければ説明文はチャンネルの公式RSSから取り、その動画を inbox/money/yt_retry.txt に足す(次の回に自動でやり直す)。字幕のテキストは /tmp/yt/<ID>.txt。チャンネルIDは `curl -s https://www.youtube.com/@名前 | grep -o '"externalId":"[^"]*"'` で調べる。
  - 断られ方をごまかす工夫(取り方の切り替えなど)はしない。待ってやり直すだけ。字幕が取れないときは WebSearch で「動画タイトル transcript」や番組の公式サイト・書き起こし・紹介記事を探して代わりに使う。
  - 発言の引用は原文も短く残す。
