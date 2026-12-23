@@ -9,3 +9,16 @@
 - 対中チップ輸出規制法案(AI Overwatch Act・MATCH Act・Chip Security Act の合成): 下院331対0で可決・大統領へ送付(2026/12/21、CNBC)。大統領の署名・成立日・対象を確かめる。署名されたら nvidia・asml・tsmc の UPDATES に公式(ホワイトハウス・議会)か複数報道で足す
 - Anthropicの約170億ドルのチップ融資(Blackstone・Apollo・Goldman、Nvidiaが25%保証と報道。2026/12/17 Semafor): 署名・発表されたかを確かめる。発表されたら anthropic・nvidia の UPDATES と、公式で確かめられれば資金の線(investsrc.js)に足す。年明けの確定見込み
 - 確定したら、このファイルの該当行に「確定 日付」を書き足す(消さない)
+
+## 毎日更新の手順への追加(2026/12/24)
+### 1. 共有リンクの照合を軽くする
+- 全件のJSONを保存しなくても、`list_files` の結果から **index.html と data/watchstatus.js の sha256 だけ**を見て、`sha256sum site/index.html site/data/watchstatus.js` と比べればよい(同じなら取り込み不要)
+- 違うときは、アーティファクトの index.html を read_file(paths)で保存して `diff` を取る。2026/12/24 の例: 違いは `const BUILT=` の時刻だけで、リポジトリのほうが新しかった(取り込まない)。違いが BUILT だけ・または リポジトリのほうが新しい場合は、取り込まずそのまま公開してよい
+
+### 2. 署名待ちの毎日確認
+- `python3 scripts/pending_list.py` が、このファイルの「署名待ち」の行を、検索する言葉つきで出す(読むだけ)。毎朝のニュース検索のときに、出た言葉でも1回ずつ検索する
+- 2026/12/24 の確認: 対中チップ規制法案の署名・成立の報道は見つからず(ARIの記事は委員会通過・NDAA案の段階)。Anthropicの約170億ドルの融資は「交渉中」の報道(AOL 12/22)のみ。確定なし
+
+### 3. 検索が薄い日の代わりの調べ方
+- WebSearch に日付つきの言葉で当たっても過去の記事ばかり出る日は、会社ごとの一次の置き場を直接見る: SEC EDGAR(8-K。`scripts/sec_watch.py` の出力 `inbox/disclosures/`)、各社のニュースルーム、TDnet・HKEX(`inbox/ir/`)
+- それでも確かめられなければ「大きな変化なし」で LAST_CHECK だけ更新する(推測で足さない)
