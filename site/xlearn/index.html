@@ -20,13 +20,21 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/22 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/23 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="OpenAI">
+<div class="meta"><span class="co">OpenAI</span><span class="kind">新機能</span><span>2026-12-22</span><span class="cf cf-公式">公式</span></div>
+<h2>OpenAIが金融向け「ChatGPT for Financial Services」を更新(GPT-6.3 Astra対応・企業の絞り込み機能など)</h2><p class="en">The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenAI公式発表(2026/12/22)より:「より強い金融の推論と判断、改善された金融検索、そして新しいツールが、金融のプロが、より多くの案件をより深く検討するのを助けます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>金融専門職向けのChatGPTが更新されました。(1)モデル:今月出たGPT-6.3 Astraを使い、金融の推論が強くなったとされています。OpenAI自社の投資銀行タスク56件の評価で平均50.9%、Claude Fable 5.2は46.8%、1タスクあたりのコストは約70%低いと書かれています(OpenAIの自社測定)。(2)検索:ChatGPTのウェブ検索と同じ基盤で金融専用の検索インデックスを新設し、決算書・決算説明会・投資家資料の細かい注記まで見つけやすくしたとされています。(3)新機能:条件に合う会社を絞り込む「Company Screeners」、メールで転送した融資条件を並べて比べる「Email with ChatGPT」、Excel・Word・PowerPointのアドインでChatGPTの履歴や記憶を共有、決算説明会の録音の該当箇所へ飛べる「Earnings Calls &amp; Live Events」。(4)データ:LSEGのコンセンサス予想とGrata Intelligenceの未上場企業データを追加。S&amp;P Global、MSCI、Moody&#x27;sなどとも、各社の契約データをChatGPTのサインインで使えるよう連携を進めていると書かれています。(5)管理者向けに、使えるアプリ・データの制御、部門間の情報の壁を保つ別ワークスペースなどがあります。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>公式ページの「Contact sales」から問い合わせる(公式の案内)</li></ol><p class="note">法人向けで、料金・提供地域・提供開始日は本文では未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openai.com/index/chatgpt-financial-services-updates/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/22)</a></div>
+</article>
 <article class="card" data-co="Anthropic">
 <div class="meta"><span class="co">Anthropic</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>
 <h2>Claude Opus 5.6とSonnet 5.6が登場(価格は前のモデルと同じ)</h2><p class="en">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</p>
@@ -50,6 +58,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>セキュリティ研究向けのモデルで、ソースコードがなくても脆弱性を見つけて直せるとされています。ChromeのレンダラーでのExploitBench Plusでは、任意のコード実行に成功した割合が82.7%で、比較としてGemini Titaniumが63.5%、Mythos 5.2が36.5%と書かれています(OpenAIの公表値)。審査つきのプログラム「Daybreak」のRed顧客の一部に提供され、Amazon Bedrock経由もあります。Red顧客全員には、拒否を減らしたGPT-6.3 Astraも提供されます。Blue顧客の一部には、拒否を減らしたGPT-6 AstraとGPT-6.1 Solの試験提供が広がります。悪用を防ぐため、アカウント保護と監視を強めたと書かれています。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>Daybreakに申し込み、審査を受ける(公式の案内)</li></ol><p class="note">一般のChatGPTやAPIでは使えません。料金は未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://openai.com/index/introducing-gpt-6-2-cyber/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/21)</a></div>
+</article>
+<article class="card" data-co="OpenRouter">
+<div class="meta"><span class="co">OpenRouter</span><span class="kind">新機能</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>
+<h2>OpenRouterのBatch APIが正式に近い形に拡充(完了通知・結果の分割取得・取り消し・削除)</h2><p class="en">Scaling Batch API: reliable and half-price inference at scale</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>OpenRouter公式ブログ(2026/12/21)より:「9月にBatch APIをベータで始めたとき、狙いは単純でした。すぐ答えが要らないリクエストをまとめ、完了まで24時間の猶予を受け入れ、通常のトークン料金の50%(プロンプトキャッシュと併用すればさらに安く)で使うことです。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>急ぎでない大量の処理(評価、分類、文書の抽出、埋め込み、画像の一括生成など)を、通常の半額で一括で頼める仕組みです。料金の考え方(通常の50%・24時間以内に完了)は9月のベータから変わっていません。今回の追加は使い方の部分です。(1)callback_urlを渡すと、完了・失敗・期限切れ・取り消しのときに署名つきの通知(webhook)が届き、状況を何度も問い合わせる必要がなくなります。(2)大きな結果をページごとに取得できます。(3)実行中のバッチを取り消せます(対応する提供元のみ・組織ごとに順次提供)。実行されなかった分は課金されず、終わった分は課金されると書かれています。(4)終わったバッチの保存データを削除できます。公式の数字:累計984.6M件・3.10Tトークン、137モデル・13提供元、直近30日で517.4M件、完了までの中央値7.0分(2026/11/22〜12/20)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>バッチ作成時に callback_url を指定する</li><li>結果は GET /api/v1/batches/{id}/results でページごとに読む</li><li>取り消しは POST /api/v1/batches/{id}/cancel、削除は DELETE /api/v1/batches/{id}</li></ol><p class="note">エンドポイント名は公式ブログの記載どおり。取り消しは提供元・組織によって未提供の場合があります。個別モデルの割引率は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://openrouter.ai/blog/announcements/batch-api-update/" rel="noopener" target="_blank">OpenRouter公式ブログ(2026/12/21)</a></div>
 </article>
 <article class="card" data-co="OpenAI">
 <div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-18</span><span class="cf cf-公式">公式</span></div>

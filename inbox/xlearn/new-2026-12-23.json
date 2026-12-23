@@ -1,0 +1,56 @@
+{
+ "new": [
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+   "text": "ChatGPT for Financial Services Product Dec 22, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "text": "An update on OpenAI’s approach to safety cases Safety and Alignment Dec 22, 2026"
+  },
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+   "text": "Opening an OpenAI Office in Canada Company Dec 22, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/edwixx/shrinking-full-duplex-speech-training-a-600m-moshi",
+   "text": "Shrinking Full-Duplex Speech: Training a 600M Moshi-Style Model on a Weekend Budget edwixx • Sep 22 • 15"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "text": "What if your data analytics agent can learn in between requests?"
+  },
+  {
+   "company": "Mistral",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "text": "Mistral Discovery: Frontier AI in the hands of scientists"
+  },
+  {
+   "company": "Apple",
+   "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+   "text": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/from-ai-agents-to-human-agency",
+   "text": "From AI agents to human agency: four trends to watch in 2027 2026 saw huge advances in AI agents. What will that mean for the future of work, workers, and human agency? Dec 22, 2026 8 min read"
+  },
+  {
+   "company": "OpenRouter",
+   "url": "https://openrouter.ai/blog/announcements/batch-api-update/",
+   "text": "Scaling Batch API: reliable and half-price inference at scale Since our September beta, the OpenRouter Batch API has grown to 984.6M requests and 3.10T tokens across 137 models, with webhooks, paginat"
+  }
+ ],
+ "failed": [
+  [
+   "Perplexity",
+   "https://www.perplexity.ai/hub/blog",
+   "HTTP Error 403: Forbidden / curl 403"
+  ]
+ ]
+}

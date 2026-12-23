@@ -254,8 +254,13 @@ def daily_max():
         return DEFAULT_DAILY_MAX
 
 
-def calls_today():
-    """今日(日本時間)の呼び出し回数。上限に止められた記録(cap)は数えない。"""
+REFUSED_MAX_GROUNDED = 12  # 2026/12/23: 検索つきで断られた(429)回数がこれに達したら、その日は検索つきを止める(検索なしは続ける)
+
+
+def calls_today(results=None):
+    """今日(日本時間)の呼び出し回数。上限に止められた記録(cap)と、枠切れで断られた記録(429)は数えない
+    (2026/12/23: 断られた呼び出しが1日19回を使い切り、検索なしの見出し選別まで止めていたため)。
+    results を渡すと、その結果の記録だけ数える。"""
     if not os.path.exists(USAGE):
         return 0
     jst = datetime.timezone(datetime.timedelta(hours=9))
@@ -264,7 +269,8 @@ def calls_today():
     for ln in open(USAGE, encoding='utf-8'):
         try:
             e = json.loads(ln)
-            if e.get('result') != 'cap' and datetime.datetime.fromisoformat(e['at']).astimezone(jst).date() == today:
+            ok = (e.get('result') in results) if results else (e.get('result') not in ('cap', '429'))
+            if ok and datetime.datetime.fromisoformat(e['at']).astimezone(jst).date() == today:
                 n += 1
         except Exception:
             continue
@@ -275,6 +281,9 @@ BUSY_WAITS = [20, 60, 120]  # 2026/11/19: 混雑(503・500)のときは時間を
 
 def gen(body):
     cap = daily_max()
+    if body.get('tools') and calls_today(('429',)) >= REFUSED_MAX_GROUNDED:
+        usage_log('-', 'cap')
+        raise QuotaExhausted('今日は検索つきの呼び出しが断られ続けているため、検索つきは止めました(検索なしは使えます)')
     if cap > 0 and calls_today() >= cap:
         usage_log('-', 'cap')  # 自分で決めた上限で止めた記録(回数には数えない)
         raise QuotaExhausted(f'1日の上限 {cap} 回に達したため止めました(inbox/gemini/limits.json で変えられます)')

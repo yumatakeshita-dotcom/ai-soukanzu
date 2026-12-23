@@ -15,6 +15,12 @@
 - 公開先: https://claude.ai/artifact/WnWyUzjmrSVHcxVgzKWPCM (相関図の共有リンクとは別のページ)
 - 定期タスク「週のまとめ 毎週月曜」(日本時間 月曜 9:37。月曜の調査と9:13のサイト反映のあと)が、作る → push → 公開 → プロジェクトに報告 までやる
 
+## 重要度ランキングの変化(2026/12/23追加)
+- `scripts/weekly.py` が `site/data/rankdata.js`(月曜10:57の週次 `agent_weekly.py` → `rank_export.py` が作る)を読み、前の記録(7日以上前)と比べた「上がった・下がった・新しく入った」を、文章版の「重要度ランキングの変化」に入れる(自動)
+- 最初に出るのは **2026-12-28号以降**(12/23が最初の記録のため、前の記録が無い週は載らない)。載らない週は何も出さない
+- 月曜9:37の作成は10:57の週次より前なので、rankdata.js は前の週の月曜の数字。気になるときは先に `python3 scripts/importance_rank.py && python3 scripts/rank_export.py` を動かしてから作る
+- 数字は閲覧数ではなく相関図の中の数字。そう書き添える
+
 ## 集める範囲
 - 大きなニュース: `site/index.html` の UPDATES(毎日の更新記録)のうち、期間内の日付のもの
 - お金の流れ・人の動き・ファンドとVC: `inbox/money` `inbox/moves` `inbox/vc` のうち、出来事の日付が期間内のもの

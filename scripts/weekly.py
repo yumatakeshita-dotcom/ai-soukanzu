@@ -243,6 +243,28 @@ def top_news(start, end, n=10):
     return [{k: v for k, v in r.items() if k != 'sc'} for r in rows[:n]]
 
 
+def rank_changes(n=5):
+    """重要度ランキングの順位の変化(2026/12/23追加)。site/data/rankdata.js(rank_export.py が作る)を読む。
+    前の記録(7日以上前)が無い週は None(今週が最初の記録のとき)。上がった・下がった上位 n 件と、新しく上位200に入ったもの"""
+    p = os.path.join(ROOT, 'site', 'data', 'rankdata.js')
+    if not os.path.exists(p):
+        return None
+    try:
+        t = open(p, encoding='utf-8').read()
+        d = json.loads(t[t.index('const RANKDATA=') + 15:].rstrip().rstrip(';'))
+    except Exception:
+        return None
+    if not d.get('prevdate'):
+        return None
+    mv = [(r['prev'] - r['rank'], r) for r in d['top'] if r.get('prev')]
+    up = sorted([m for m in mv if m[0] > 0], key=lambda m: -m[0])[:n]
+    dn = sorted([m for m in mv if m[0] < 0], key=lambda m: m[0])[:n]
+    new = [r for r in d['top'] if r.get('prev') is None][:n]
+    return {'date': d['date'], 'prevdate': d['prevdate'],
+            'up': [(r['name'], x, r['rank']) for x, r in up], 'down': [(r['name'], -x, r['rank']) for x, r in dn],
+            'new': [(r['name'], r['rank']) for r in new]}
+
+
 def build_issue(date, start, end):
     sec, found, edges = collect(start, end)
     lead_path = os.path.join(LEAD, date + '.md')
@@ -253,7 +275,7 @@ def build_issue(date, start, end):
     from collections import Counter
     return {
         'no': no, 'date': date, 'start': start, 'end': end, 'lead': lead, 'feature': feature,
-        'sections': sec, 'found': found, 'news': top_news(start, end),
+        'rank': rank_changes(), 'sections': sec, 'found': found, 'news': top_news(start, end),
         'counts': {k: len(v) for k, v in sec.items()} | {'found': len(found), 'edges': len(edges)},
         'edge_kinds': dict(Counter(r['k'] for r in edges)),
         'made': datetime.datetime.now(JST).strftime('%Y-%m-%d %H:%M'),
@@ -280,6 +302,12 @@ def to_md(iss):
            '## 今週のポイント', iss['lead'], '']
     if iss.get('feature'):
         out += [f'## 特集: {iss["feature"]["title"]}', iss['feature']['body'], '']
+    rk = iss.get('rank')
+    if rk:
+        out += [f'## 重要度ランキングの変化({jdate(rk["prevdate"])}→{jdate(rk["date"])})',
+                '_つながり・直近90日の動き・ニュース見出しの数から計算した順位です(閲覧数ではありません)。_', '']
+        out += [f'- ▲ {nm}: {x}つ上がって{r}位' for nm, x, r in rk['up']] + [f'- ▼ {nm}: {x}つ下がって{r}位' for nm, x, r in rk['down']] + [f'- NEW {nm}: {r}位で上位200に入りました' for nm, r in rk['new']]
+        out += ['']
     for k, name, desc in SECTIONS:
         rows = iss['sections'][k]
         if not rows:
