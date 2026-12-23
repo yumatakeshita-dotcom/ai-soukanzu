@@ -2342,7 +2342,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .top .in{max-width:960px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center}
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--fg);letter-spacing:.01em;white-space:nowrap}.brand:hover{text-decoration:none}
 .logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#2457d6,#7a5af8);display:grid;place-items:center;color:#fff;font-size:15px}
-.top form{flex:1;display:flex;gap:8px;min-width:0}.navlink{font-weight:700;white-space:nowrap}
+.top form{flex:1;display:flex;gap:8px;min-width:0}select{font:inherit;max-width:40%;padding:9px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}.hero select{border:0;padding:13px 10px;font-size:15px}.navlink{font-weight:700;white-space:nowrap}
 .ev{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.ev:last-child{border-bottom:0}.ev .k{flex:none;min-width:5.6em;text-align:center;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--accent2);color:var(--accent)}.ev .k.hot{background:rgba(217,45,32,.12);color:#d92d20}.ev small{color:var(--muted);display:block;line-height:1.5}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.tabs a{padding:5px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--fg);font-size:14px}.tabs a.on{background:var(--accent);border-color:var(--accent);color:#fff}
 input[type=search]{flex:1;min-width:0;font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}input[type=search]:focus{outline:2px solid var(--accent);outline-offset:1px}
 button{font:inherit;padding:9px 18px;border:0;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
@@ -2367,7 +2367,7 @@ dl{display:grid;grid-template-columns:8.5em 1fr;gap:8px 14px;margin:0}dt{color:v
 .btn{display:inline-block;padding:8px 14px;border-radius:12px;background:var(--accent2);color:var(--accent);font-weight:700}.btn:hover{text-decoration:none;filter:brightness(.97)}
 .src{color:var(--muted);font-size:12.5px;margin-top:8px}
 footer{max-width:960px;margin:10px auto 0;padding:18px 16px 44px;color:var(--muted);font-size:13px}footer p{margin:6px 0}
-@media (max-width:560px){.hero{padding:24px 16px}.hero h1{font-size:22px}dl{grid-template-columns:1fr}dt{margin-top:6px}.head .av{width:60px;height:60px;font-size:24px}.top form button{padding:9px 12px}.top .in{flex-wrap:wrap}.top form{flex-basis:100%;order:3}.brand{white-space:normal}.navlink{white-space:normal}}`;
+@media (max-width:560px){.top form,.hero form{flex-wrap:wrap}.top select,.hero select{order:3;max-width:none;flex:1 1 100%}.hero{padding:24px 16px}.hero h1{font-size:22px}dl{grid-template-columns:1fr}dt{margin-top:6px}.head .av{width:60px;height:60px;font-size:24px}.top form button{padding:9px 12px}.top .in{flex-wrap:wrap}.top form{flex-basis:100%;order:3}.brand{white-space:normal}.navlink{white-space:normal}}`;
 
 // src/app.mjs
 var CC = {
@@ -2385,6 +2385,7 @@ var CC = {
   IE: { name: "アイルランド", reg: "アイルランド企業登録局(CRO)Company Records(opendata.cro.ie、稼働中の会社=Normal のみ)", lic: "CC BY 4.0(Contains Irish Public Sector Data licensed under a Creative Commons Attribution 4.0 International licence)", licUrl: "https://opendata.cro.ie/dataset/companies", url: /* @__PURE__ */ __name((id) => `https://core.cro.ie/company/${encodeURIComponent(id)}`, "url") },
   UA: { name: "ウクライナ", reg: "ウクライナ法務省 統一国家登録簿(EDR)(data.gov.ua、登録中の法人のみ。個人事業主・住所は未収録)", lic: "CC BY(Creative Commons Attribution)", licUrl: "https://data.gov.ua/dataset/a1799820-195b-4982-8141-6e84f58103e7", url: /* @__PURE__ */ __name((id) => `https://usr.minjust.gov.ua/content/free-search`, "url") },
   MD: { name: "モルドバ", reg: "モルドバ公共サービス庁(ASP)国家法人登録簿(RSUD)(asp.gov.md、稼働中の法人・団体。個人事業・農家を除く)", lic: "標準ライセンス(オープンデータ法 109/2025。商用を含む再利用可)", licUrl: "https://dataset.gov.md/", url: /* @__PURE__ */ __name((id) => `https://date.gov.md/`, "url") },
+  SK: { name: "スロバキア", reg: "スロバキア内務省 法人・事業者・公的機関の登録簿(RPO)の一括出力(稼働中の法人。個人事業を除く)", lic: "CC BY 4.0(Register of Legal Persons, Entrepreneurs and Public Authorities, Ministry of Interior of the Slovak Republic)", licUrl: "https://rpo.minv.sk/rpo-api-doc.html", url: /* @__PURE__ */ __name((id) => `https://rpo.statistics.sk/rpo/`, "url") },
   NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
@@ -2407,12 +2408,13 @@ var fnv = /* @__PURE__ */ __name((k) => {
   for (let i = 0; i < k.length; i++) h = Math.imul(h ^ k.charCodeAt(i), 16777619) >>> 0;
   return h;
 }, "fnv");
-function page({ title, desc = "", body, canonical = "", noindex = false }) {
+var ccSelect = /* @__PURE__ */ __name((cc) => `<select name="cc" aria-label="\u56FD\u3067\u7D5E\u308A\u8FBC\u307F"><option value="">\u3059\u3079\u3066\u306E\u56FD</option>${Object.entries(CC).map(([k, v]) => `<option value="${k}"${k === cc ? " selected" : ""}>${v.name}</option>`).join("")}</select>`, "ccSelect");
+function page({ title, desc = "", body, canonical = "", noindex = false, cc = "" }) {
   const srcs = Object.values(CC).map((c) => `${esc(c.reg)}(<a href="${esc(c.licUrl)}" rel="noopener">${esc(c.lic)}</a>)`).join(" \u30FB ");
   return `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc.slice(0, 160))}">${canonical ? `<link rel="canonical" href="${esc(canonical)}">` : ""}${noindex ? '<meta name="robots" content="noindex,follow">' : ""}<meta name="theme-color" content="#2457d6">
 <style>${CSS}</style></head><body>
-<div class="top"><div class="in"><a class="brand" href="/"><span class="logo">\u221E</span>${SITE.name}</a><form action="/search" method="get" role="search"><input type="search" name="q" placeholder="\u4F1A\u793E\u540D(\u4F8B: \u53F0\u7A4D\u96FB / Telstra / \u9D3B\u6D77)" aria-label="\u4F1A\u793E\u540D\u3067\u691C\u7D22"><button>\u691C\u7D22</button></form></div></div>
+<div class="top"><div class="in"><a class="brand" href="/"><span class="logo">\u221E</span>${SITE.name}</a><form action="/search" method="get" role="search"><input type="search" name="q" placeholder="\u4F1A\u793E\u540D(\u4F8B: \u53F0\u7A4D\u96FB / Telstra / \u9D3B\u6D77)" aria-label="\u4F1A\u793E\u540D\u3067\u691C\u7D22">${ccSelect(cc)}<button>\u691C\u7D22</button></form></div></div>
 <main>${body}</main>
 <footer><p>\u5404\u56FD\u306E\u653F\u5E9C\u304C\u516C\u958B\u3057\u3066\u3044\u308B\u4F1A\u793E\u767B\u8A18\u30C7\u30FC\u30BF\u3092\u3001\u52A0\u5DE5\u3057\u3066\u4F5C\u6210\u3057\u3066\u3044\u307E\u3059\u3002\u51FA\u5178: ${srcs}\u3002\u3053\u306E\u30B5\u30FC\u30D3\u30B9\u306E\u5185\u5BB9\u306F\u3001\u5404\u56FD\u306E\u767B\u8A18\u6240\u304C\u4FDD\u8A3C\u3057\u305F\u3082\u306E\u3067\u306F\u3042\u308A\u307E\u305B\u3093\u3002</p><p>\u767B\u8A18\u306E\u6700\u65B0\u306E\u5185\u5BB9\u306F\u3001\u5404\u30DA\u30FC\u30B8\u306E\u300C\u516C\u5F0F\u306E\u767B\u8A18\u3067\u898B\u308B\u300D\u306E\u30EA\u30F3\u30AF\u3067\u3054\u78BA\u8A8D\u304F\u3060\u3055\u3044\u3002\u8AA4\u308A\u3084\u524A\u9664\u306E\u3054\u5E0C\u671B\u306F\u3001\u304A\u554F\u3044\u5408\u308F\u305B\u304F\u3060\u3055\u3044\u3002</p></footer></body></html>`;
 }
@@ -2423,7 +2425,7 @@ function createApp(opts = {}) {
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
   const getNoAsset = opts.getNoAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }, { get: opts.getUaAsset || (async () => null), only: "UA" }, { get: opts.getMdAsset || (async () => null), only: "MD" }];
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }, { get: opts.getUaAsset || (async () => null), only: "UA" }, { get: opts.getMdAsset || (async () => null), only: "MD" }, { get: opts.getSkAsset || (async () => null), only: "SK" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2452,12 +2454,13 @@ function createApp(opts = {}) {
     const r = t && JSON.parse(t).find((x) => x[0] === cc && x[1] === id);
     return r ? { cc: r[0], id: r[1], name: r[2], kind: r[3], city: r[4], post: r[5], since: r[6], sic: r[7], old: r[8] || "" } : null;
   }, "shardRow");
-  const search = /* @__PURE__ */ __name(async (q) => {
-    const rs = await Promise.all(SRC.map((s) => searchOne(s, q).catch(() => ({ rows: [] }))));
+  const search = /* @__PURE__ */ __name(async (q, cc = "") => {
+    const only = cc ? SRC.filter((s) => s.only === cc || !s.only && (cc === "TW" || cc === "AU")) : SRC;
+    const rs = await Promise.all(only.map((s) => searchOne(s, q).catch(() => ({ rows: [] }))));
     if (rs.every((r) => r.short)) return { rows: [], short: true };
     const out = [], lists = rs.map((r) => r.rows || []);
     const seen = /* @__PURE__ */ new Set();
-    for (let i = 0; out.length < 80 && lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length && out.length < 80 && !seen.has(l[i].cc + ":" + l[i].id)) {
+    for (let i = 0; out.length < 80 && lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length && out.length < 80 && (!cc || l[i].cc === cc) && !seen.has(l[i].cc + ":" + l[i].id)) {
       seen.add(l[i].cc + ":" + l[i].id);
       out.push(l[i]);
     }
@@ -2481,7 +2484,7 @@ function createApp(opts = {}) {
     const by = m.by || {};
     const total = m.total || Object.values(by).reduce((a, b) => a + b, 0);
     const body = `<section class="hero"><h1>\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u3001\u4F1A\u793E\u540D\u3067\u8ABF\u3079\u308B</h1><p>\u5404\u56FD\u306E\u653F\u5E9C\u304C\u516C\u958B\u3057\u3066\u3044\u308B\u4F1A\u793E\u767B\u8A18\u304B\u3089\u3001\u73FE\u5B58\u3059\u308B\u4F1A\u793E\u3092\u691C\u7D22\u3067\u304D\u307E\u3059\u3002</p>
-<form action="/search" method="get" role="search"><input type="search" name="q" placeholder="\u4F8B: \u53F0\u7A4D\u96FB / \u9D3B\u6D77 / Telstra / Woolworths" aria-label="\u691C\u7D22"><button>\u691C\u7D22</button></form>
+<form action="/search" method="get" role="search"><input type="search" name="q" placeholder="\u4F8B: \u53F0\u7A4D\u96FB / \u9D3B\u6D77 / Telstra / Woolworths" aria-label="\u691C\u7D22">${ccSelect("")}<button>\u691C\u7D22</button></form>
 <div class="chips"><span>\u63B2\u8F09 ${fmt(total)}\u793E</span>${Object.entries(CC).map(([k, v]) => by[k] ? `<span>${esc(v.name)} ${fmt(by[k])}\u793E</span>` : "").join("")}</div></section>
 <div class="card"><h2>\u63B2\u8F09\u3057\u3066\u3044\u308B\u56FD\u3068\u51FA\u5178</h2><ul class="list">${Object.entries(CC).map(([k, v]) => `<li><span class="av sq">${esc(k)}</span><div class="tx"><b>${esc(v.name)}</b> ${by[k] ? `<span class="muted">${fmt(by[k])}\u793E</span>` : ""}<small>${esc(v.reg)} \u30FB <a href="${esc(v.licUrl)}" rel="noopener">${esc(v.lic)}</a></small></div></li>`).join("")}</ul></div>
 <p class="muted">\u65E5\u672C\u306E\u4F1A\u793E\u306F<a href="https://kigyo-hito-tsunagari.yuma-takeshita.workers.dev/">\u65E5\u672C\u306E\u4F1A\u793E\u3068\u4EBA\u306E\u3064\u306A\u304C\u308A</a>\u3001\u30E8\u30FC\u30ED\u30C3\u30D1\u306E\u4F1A\u793E\u306F<a href="https://kigyo-europe.yuma-takeshita.workers.dev/">\u30E8\u30FC\u30ED\u30C3\u30D1\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B</a>\u3067\u8ABF\u3079\u3089\u308C\u307E\u3059\u3002</p>`;
@@ -2489,10 +2492,11 @@ function createApp(opts = {}) {
   });
   app.get("/search", async (c) => {
     const q = (c.req.query("q") || "").trim().slice(0, 60);
-    const { rows, short } = q ? await search(q) : { rows: [], short: true };
+    const ccq = (c.req.query("cc") || "").toUpperCase(), cc = CC[ccq] ? ccq : "";
+    const { rows, short } = q ? await search(q, cc) : { rows: [], short: true };
     const body = `<h1 class="page">\u300C${esc(q)}\u300D\u306E\u691C\u7D22\u7D50\u679C</h1><div class="card">${short ? "<p>2\u6587\u5B57\u4EE5\u4E0A\u3067\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044(\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u307E\u3059)\u3002</p>" : rows.length ? `<ul class="list">${rows.map((r) => `<li><span class="av sq">${esc(r.cc)}</span><div class="tx"><a href="/e/${esc(r.cc)}/${encodeURIComponent(r.id)}"><b>${esc(r.name)}</b></a><small>${esc(CC[r.cc]?.name || r.cc)}${r.city ? " \u30FB " + esc(r.city) : ""} \u30FB \u767B\u8A18\u756A\u53F7 ${esc(r.id)}${r.old ? " \u30FB \u65E7\u793E\u540D " + esc(r.old) : ""}</small></div></li>`).join("")}</ul>` : "<p>\u898B\u3064\u304B\u308A\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u3066\u3044\u307E\u3059\u3002</p>"}</div>`;
     const more = q && !short ? `<div class="card"><p>探している会社が出ませんか? <a href="/report?name=${encodeURIComponent(q)}">会社名と国を知らせる</a>(次の更新の参考にします)</p></div>` : "";
-    return c.html(page({ title: `\u300C${q}\u300D\u306E\u691C\u7D22\u7D50\u679C | ${SITE.name}`, body: body + more, noindex: true }));
+    return c.html(page({ title: `\u300C${q}\u300D\u306E\u691C\u7D22\u7D50\u679C | ${SITE.name}`, body: body + more, noindex: true, cc }));
   });
   app.get("/e/:cc/:id", async (c) => {
     const cc = c.req.param("cc"), id = c.req.param("id");
@@ -2601,11 +2605,12 @@ var worker_default = {
     const getFiAsset = mk((path) => [env.FIDB, path], "FI");
     const getLvAsset = mk((path) => [env.LVDB, path], "LV");
     const getUaAsset = mk((path) => [env.LVDB, path], "UA", "f_ua", "ver_ua");
+    const getSkAsset = mk((path) => [env.EEDB, path], "SK", "f_sk", "ver_sk");
     const getMdAsset = mk((path) => [env.FIDB, path], "MD", "f_md", "ver_md");
     const getIeAsset = mk((path) => [env.FIDB, path], "IE", "f_ie", "ver_ie");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, saveReport }).fetch(request, env, ctx);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, getSkAsset, saveReport }).fetch(request, env, ctx);
   }
 };
 export {
