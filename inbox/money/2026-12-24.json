@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-24",
+ "kind": "money",
+ "items": [
+  {
+   "from": "TPG、Clearlake、J.P. Morgan Asset Management、T. Rowe Price(主導)",
+   "to": "Databricks",
+   "kind": "出資",
+   "amount": "40億ドル(評価額2360億ドル。報道ベース。Crunchbase Newsのみで、ほかで確認できず)",
+   "date": "2026-12-18",
+   "note": "週間の大型調達の一覧に掲載。ラウンド名は記事に記載なし",
+   "src": [
+    [
+     "Crunchbase News(2026-12-18)",
+     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+    ],
+    [
+     "The Codew(2026-12-22)",
+     "https://www.thecodew.com/2026/12/startup-funding-watch-december-22-2026.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Coatue、Thrive Capital、Founders Fund、TPG(主導)",
+   "to": "Ramp",
+   "kind": "出資",
+   "amount": "30億ドル(評価額780億ドル。報道ベース。ほかで確認できず)",
+   "date": "2026-12-18",
+   "note": "Crunchbase Newsの週間一覧。10月報道の18.5億ドル/600億ドルとは別の数字で要再確認",
+   "src": [
+    [
+     "Crunchbase News(2026-12-18)",
+     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Goldman Sachs Growth Equity(主導)",
+   "to": "ClickHouse",
+   "kind": "出資",
+   "amount": "5億ドル(Series E、評価額250億ドル。報道ベース)",
+   "date": "2026-12-18",
+   "note": "1月のSeries D(4億ドル・評価額150億ドル)から評価額が上昇。20VC回でも言及",
+   "src": [
+    [
+     "Crunchbase News(2026-12-18)",
+     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "NEA(主導)",
+   "to": "Goodfire",
+   "kind": "出資",
+   "amount": "2億ドル(Series C。報道ベース。評価額は記事に記載なし)",
+   "date": "2026-12-18",
+   "note": "AIの中身を調べる研究会社。2月のSeries B(1.5億ドル)の続き",
+   "src": [
+    [
+     "Crunchbase News(2026-12-18)",
+     "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/"
+    ],
+    [
+     "The Codew(2026-12-22)",
+     "https://www.thecodew.com/2026/12/startup-funding-watch-december-22-2026.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Plural、Relentless(共同主導)",
+   "to": "Desert Ant Labs",
+   "kind": "出資",
+   "amount": "2,100万ユーロ(シード。約2,300万ドル)",
+   "date": "2026-12-21",
+   "note": "スマホ・PCで動くAIモデルの新興会社。Relentlessはマップボックス共同創業者のファンド",
+   "src": [
+    [
+     "The Next Web(2026-12-21)",
+     "https://thenextweb.com/news/desert-ant-labs-21m-seed-on-device-ai"
+    ],
+    [
+     "Fortune(2026-12-21)",
+     "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Qatar Investment Authority",
+   "to": "Tractian",
+   "kind": "出資",
+   "amount": "非公開(10月の1.3億ドル・評価額14億ドルのSeries Dへの追加)",
+   "date": "2026-12-21",
+   "note": "産業向けAIの会社。もとの主導はSapphire Ventures",
+   "src": [
+    [
+     "PR Newswire(2026-12-21)",
+     "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "YouTube: 字幕のやり直し(retry-queue)は5分で時間切れ(取れず、yt_retry.txtは変更なし)。@AIatMeta/@ColinandSamir/@ycombinatorの一覧は取れたが日付が出ず(upload_date=NA)、新着判定できず新規の動画処理は0本(新しい0/過去0/やり直し0、字幕0本)。Cheeky Pintは未確認。WebSearchで過去7日を確認。Databricks・Ramp・ClickHouse・Goodfireは Crunchbase News 1媒体のみで、別の検索では確認できず(数字は報道ベース・要再確認)。Desert Ant Labsは本文の数字をThe Next Webで確認。Tractianは公式発表(本文未確認)。既出のPhysical Intelligence・Cyera・Exaは除外。Xの対象アカウントは money 付きを約30件確認対象とし、記事からたどった投稿は0件(対象アカウントの投稿も0)。"
+}
