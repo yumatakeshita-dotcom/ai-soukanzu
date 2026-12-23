@@ -5,9 +5,14 @@
 import re, sys, json, urllib.request, urllib.parse, datetime, os
 B = "https://kigyo-asiapac.yuma-takeshita.workers.dev"
 R = "https://kigyo-relmap.yuma-takeshita.workers.dev/"
-# 下限(これより減ったら異常)。国を足したらここに足す
-MIN = {"台湾": 819965, "オーストラリア": 4760277, "シンガポール": 624977}
+# 国ごとの社数は、トップページに出ている数を読む(データベースは数えない=読み取りの無料枠を使わない)。
+# 前回の記録(inbox/watchdog/kigyo_counts.json)より DROP_PCT % 以上減ったら異常。更新で少し減るのは普通。
+DROP_PCT = 2.0
+# 必ず載っているはずの国(国名がトップに無ければ異常)。国を足したらここに足す
+COUNTRIES = ["台湾", "オーストラリア", "シンガポール", "英国", "フランス", "ノルウェー", "エストニア",
+             "フィンランド", "ラトビア", "チェコ", "アイルランド", "ウクライナ", "モルドバ", "スロバキア"]
 SAMPLES = [("Telstra", "オーストラリア"), ("DBS Bank", "シンガポール"), ("台灣積體電路製造", "台湾")]
+HIST = "inbox/watchdog/kigyo_counts.json"
 
 def get(url, t=30):
     req = urllib.request.Request(url, headers={"User-Agent": "kigyo-health/1.0"})
@@ -20,22 +25,29 @@ lines, problems = [], []
 try:
     st, html = get(B + "/")
     lines.append(f"- 企業検索トップ: {st}")
-    for k, lo in MIN.items():
-        m = re.search(re.escape(k) + r"\s*([\d,]+)社", html)
+    plain = re.sub(r"<[^>]+>", " ", html)
+    try: hist = json.load(open(HIST, encoding="utf-8"))
+    except Exception: hist = {}
+    prev = hist[sorted(hist)[-1]] if hist else {}
+    cur = {}
+    for k in COUNTRIES:
+        m = re.search(re.escape(k) + r"\s*([\d,]{4,})\s*社", plain)
         n = int(m.group(1).replace(",", "")) if m else None
-        ok = n is not None and n >= lo
-        if n is None and k == "シンガポール":
-            # トップに社数が出ない作り(SGはD1)。国の欄が出ていて、検索で実際に会社が返れば正常とみなす
-            try:
-                _, sh = get(B + "/search?q=" + urllib.parse.quote("DBS Bank"))
-                ok = (k + "</b>") in html and "DBS BANK" in sh.upper()
-            except Exception:
-                ok = False
-            lines.append(f"- {k}: 社数は表示なし。国の欄と検索「DBS Bank」で確認" + ("(正常)" if ok else " ★異常"))
-            if not ok: problems.append(f"{k}の国の欄か検索が読めない")
-            continue
-        lines.append(f"- {k}: {n if n is not None else '読めず'}社(下限 {lo:,})" + ("" if ok else " ★異常"))
-        if not ok: problems.append(f"{k}の社数が下限を下回るか読めない({n})")
+        if n is None:
+            lines.append(f"- {k}: 社数が読めず ★異常"); problems.append(f"{k}の社数が読めない"); continue
+        cur[k] = n
+        pv = prev.get(k)
+        note, bad = "", False
+        if pv:
+            pct = (pv - n) * 100.0 / pv
+            if pct >= DROP_PCT: bad = True; note = f"(前回 {pv:,} から {pct:.1f}%減)"
+            elif n != pv: note = f"(前回 {pv:,})"
+        lines.append(f"- {k}: {n:,}社{note}" + (" ★異常" if bad else ""))
+        if bad: problems.append(f"{k}の社数が前回から{DROP_PCT:g}%以上減った({pv:,}→{n:,})")
+    if cur:
+        hist[today] = cur
+        os.makedirs("inbox/watchdog", exist_ok=True)
+        json.dump(hist, open(HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 except Exception as e:
     problems.append(f"企業検索トップに接続できない: {e}"); lines.append(f"- 企業検索トップ: 失敗 {e}")
 for q, k in SAMPLES:
