@@ -138,10 +138,10 @@ def websearch_alt(date):
 
 def live_last_check():
     """公開ページ(kigyo-relmap)の LAST_CHECK。取れなければ None(2026/12/23追加。読むだけ)"""
-    import urllib.request
     try:
-        with urllib.request.urlopen('https://kigyo-relmap.yuma-takeshita.workers.dev/', timeout=30) as r:
-            m = re.search(rb"const LAST_CHECK='([0-9-]+)'", r.read())
+        html = subprocess.run(['curl', '-s', '--max-time', '40', 'https://kigyo-relmap.yuma-takeshita.workers.dev/'],
+                              capture_output=True, timeout=60).stdout
+        m = re.search(rb"const LAST_CHECK='([0-9-]+)'", html)
         return m.group(1).decode() if m else None
     except Exception:
         return None
