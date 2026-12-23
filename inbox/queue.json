@@ -1573,6 +1573,174 @@
     }
    ],
    "added": "2026-11-21"
+  },
+  {
+   "id": "web-poolside-replit",
+   "kind": "検索",
+   "theme": "Poolside・Replitの資金調達・提携(Web検索で確認)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-23",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-23-websearch.json",
+     "note": "出典を開いて確認",
+     "items": 3
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g3-jp-funding",
+   "kind": "検索",
+   "theme": "12/1以降の日本のAI資金調達・提携(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "extended検索で候補は出たが、公式・本文で確かめられず(X投稿まとめのみ)",
+     "items": null
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g4-acquisitions",
+   "kind": "検索",
+   "theme": "12/1以降のAI企業の買収・新設(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-23",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-23-websearch.json",
+     "note": "micro1→OpenHandsのみ確認。Zenoは未確認",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g5-asia",
+   "kind": "検索",
+   "theme": "12/1以降のアジアのAI資金調達(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "extended検索で候補は出たが集計サイトのみで未確認",
+     "items": null
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g5-vc-funds",
+   "kind": "検索",
+   "theme": "12/1以降のVCのAI大型案件・新ファンド(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "集計サイトのみで未確認",
+     "items": null
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g6-global-rounds",
+   "kind": "検索",
+   "theme": "12/1以降のAI大型調達・買収(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-23",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-23-websearch-2.json",
+     "note": "Cognition・Eonを確認",
+     "items": 2
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g7-moves",
+   "kind": "検索",
+   "theme": "12/1以降の幹部・研究者の移籍(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-23",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/moves/2026-12-23-websearch.json",
+     "note": "Weinbergのみ確認",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "web-g8-compute",
+   "kind": "検索",
+   "theme": "12/1以降の計算資源の契約(Web検索)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-23",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-23-websearch-2.json",
+     "note": "Exascale/Fluxionのみ確認(小規模)",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-23"
   }
  ],
  "built": "2026-11-21"

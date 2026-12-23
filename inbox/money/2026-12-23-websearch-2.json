@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-23",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Avenir(主導)、Founders Fund、General Catalyst、Khosla Ventures、Lightspeed Venture Partners",
+   "to": "Cognition",
+   "kind": "出資",
+   "amount": "30億ドル超(評価額780億ドル。報道ベース)",
+   "date": "2026-12-03",
+   "note": "AIコーディングのCognitionが調達。年間売上の run rate は9月の9億ドルから14億ドル超に(報道)",
+   "quote": "more than $3 billion ... $78 billion valuation",
+   "src": [
+    [
+     "Yahoo Finance(Bloomberg報道の紹介 2026-12-03)",
+     "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Georgian(主導)、Sequoia Capital、Lightspeed Venture Partners、Greenoaks、Elad Gil",
+   "to": "Eon",
+   "kind": "出資",
+   "amount": "2.5億ドル(評価額70億ドル。報道ベース)",
+   "date": "2026-12-01",
+   "note": "データのバックアップ・復旧のEonが調達",
+   "quote": "raises $250M at $7B valuation",
+   "src": [
+    [
+     "TechCrunch(2026-12-01)",
+     "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "Fluxion AI",
+   "to": "Exascale Labs",
+   "kind": "支援",
+   "amount": "4600万ドル(GPU320基、36か月。契約額で売上・受注残ではない)",
+   "date": "2026-12",
+   "note": "GPUクラウドFluxion AIが、Exascale LabsからNvidia B300相当のGPU計算資源を借りる契約。サービス開始は2027年3月中旬の見込み。会社の開示資料(8-K添付)で確認",
+   "quote": "$46M: 320 GPUs for 36 months",
+   "src": [
+    [
+     "Exascale Labs 8-K 添付資料(SEC、2026-12)",
+     "https://www.sec.gov/Archives/edgar/data/0002109869/000118518526006069/exascaleex99-1.htm"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ],
+ "notes": "Web検索(extended)で調べ、出典を開いて確かめたものだけ。VC新ファンド(Paradigm 12億ドル等)は集計サイトのみで未確認。移籍はmovesに別ファイル。"
+}

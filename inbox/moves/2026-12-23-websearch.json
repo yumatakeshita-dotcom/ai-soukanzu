@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-23",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Gavin Weinberg",
+   "name_ja": "",
+   "from": "Anthropic",
+   "to": "Encode(AIの責任ある開発を訴える非営利団体)",
+   "role": "",
+   "date": "2026-12-12",
+   "note": "2月にAnthropicに入り、12月の週に退社を発表。Encodeに移る。報道ベース",
+   "src": [
+    [
+     "TechCrunch(2026-12-12)",
+     "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "Web検索(extended)。Adam Fry(OpenAI→Anthropic)・Jonas Adler/Alexander Pritzel(Google→Anthropic)・Neel Nanda(DeepMind→METR)は集計記事だけで本文を開けず未確認。"
+}
