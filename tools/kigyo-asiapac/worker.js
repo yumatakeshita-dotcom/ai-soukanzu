@@ -2342,7 +2342,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .top .in{max-width:960px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center}
 .brand{display:flex;align-items:center;gap:9px;font-weight:800;color:var(--fg);letter-spacing:.01em;white-space:nowrap}.brand:hover{text-decoration:none}
 .logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#2457d6,#7a5af8);display:grid;place-items:center;color:#fff;font-size:15px}
-.top form{flex:1;display:flex;gap:8px;min-width:0}select{font:inherit;max-width:40%;padding:9px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}.hero select{border:0;padding:13px 10px;font-size:15px}.navlink{font-weight:700;white-space:nowrap}
+.grp{font-size:16px;margin:18px 0 4px}.grp small{color:var(--muted,#667);font-weight:400}.grp a{font-size:13px;font-weight:400;margin-left:8px}.top form{flex:1;display:flex;gap:8px;min-width:0}select{font:inherit;max-width:40%;padding:9px 8px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}.hero select{border:0;padding:13px 10px;font-size:15px}.navlink{font-weight:700;white-space:nowrap}
 .ev{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}.ev:last-child{border-bottom:0}.ev .k{flex:none;min-width:5.6em;text-align:center;font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;background:var(--accent2);color:var(--accent)}.ev .k.hot{background:rgba(217,45,32,.12);color:#d92d20}.ev small{color:var(--muted);display:block;line-height:1.5}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.tabs a{padding:5px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--fg);font-size:14px}.tabs a.on{background:var(--accent);border-color:var(--accent);color:#fff}
 input[type=search]{flex:1;min-width:0;font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg)}input[type=search]:focus{outline:2px solid var(--accent);outline-offset:1px}
 button{font:inherit;padding:9px 18px;border:0;border-radius:12px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
@@ -2409,6 +2409,13 @@ var fnv = /* @__PURE__ */ __name((k) => {
   return h;
 }, "fnv");
 var ccSelect = /* @__PURE__ */ __name((cc) => `<select name="cc" aria-label="\u56FD\u3067\u7D5E\u308A\u8FBC\u307F"><option value="">\u3059\u3079\u3066\u306E\u56FD</option>${Object.entries(CC).map(([k, v]) => `<option value="${k}"${k === cc ? " selected" : ""}>${v.name}</option>`).join("")}</select>`, "ccSelect");
+var groupRows = /* @__PURE__ */ __name((rows, q, cc, li) => {
+  if (cc) return `<ul class="list">${rows.map((r) => li(r)).join("")}</ul>`;
+  const g = /* @__PURE__ */ new Map();
+  for (const r of rows) (g.get(r.cc) || g.set(r.cc, []).get(r.cc)).push(r);
+  if (g.size < 2) return `<ul class="list">${rows.map((r) => li(r)).join("")}</ul>`;
+  return [...g.entries()].sort((a, b) => b[1].length - a[1].length).map(([k, rs]) => `<h2 class="grp">${esc(CC[k]?.name || k)} <small>${rs.length}\u4EF6</small> <a href="/search?q=${encodeURIComponent(q)}&cc=${k}">\u3053\u306E\u56FD\u3060\u3051\u898B\u308B</a></h2><ul class="list">${rs.map((r) => li(r)).join("")}</ul>`).join("");
+}, "groupRows");
 function page({ title, desc = "", body, canonical = "", noindex = false, cc = "" }) {
   const srcs = Object.values(CC).map((c) => `${esc(c.reg)}(<a href="${esc(c.licUrl)}" rel="noopener">${esc(c.lic)}</a>)`).join(" \u30FB ");
   return `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -2494,7 +2501,7 @@ function createApp(opts = {}) {
     const q = (c.req.query("q") || "").trim().slice(0, 60);
     const ccq = (c.req.query("cc") || "").toUpperCase(), cc = CC[ccq] ? ccq : "";
     const { rows, short } = q ? await search(q, cc) : { rows: [], short: true };
-    const body = `<h1 class="page">\u300C${esc(q)}\u300D\u306E\u691C\u7D22\u7D50\u679C</h1><div class="card">${short ? "<p>2\u6587\u5B57\u4EE5\u4E0A\u3067\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044(\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u307E\u3059)\u3002</p>" : rows.length ? `<ul class="list">${rows.map((r) => `<li><span class="av sq">${esc(r.cc)}</span><div class="tx"><a href="/e/${esc(r.cc)}/${encodeURIComponent(r.id)}"><b>${esc(r.name)}</b></a><small>${esc(CC[r.cc]?.name || r.cc)}${r.city ? " \u30FB " + esc(r.city) : ""} \u30FB \u767B\u8A18\u756A\u53F7 ${esc(r.id)}${r.old ? " \u30FB \u65E7\u793E\u540D " + esc(r.old) : ""}</small></div></li>`).join("")}</ul>` : "<p>\u898B\u3064\u304B\u308A\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u3066\u3044\u307E\u3059\u3002</p>"}</div>`;
+    const body = `<h1 class="page">\u300C${esc(q)}\u300D\u306E\u691C\u7D22\u7D50\u679C</h1><div class="card">${short ? "<p>2\u6587\u5B57\u4EE5\u4E0A\u3067\u5165\u529B\u3057\u3066\u304F\u3060\u3055\u3044(\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u307E\u3059)\u3002</p>" : rows.length ? `${groupRows(rows, q, cc, (r) => `<li><span class="av sq">${esc(r.cc)}</span><div class="tx"><a href="/e/${esc(r.cc)}/${encodeURIComponent(r.id)}"><b>${esc(r.name)}</b></a><small>${esc(CC[r.cc]?.name || r.cc)}${r.city ? " \u30FB " + esc(r.city) : ""} \u30FB \u767B\u8A18\u756A\u53F7 ${esc(r.id)}${r.old ? " \u30FB \u65E7\u793E\u540D " + esc(r.old) : ""}</small></div></li>`)}` : "<p>\u898B\u3064\u304B\u308A\u307E\u305B\u3093\u3067\u3057\u305F\u3002\u4F1A\u793E\u540D\u306E\u5148\u982D\u304B\u3089\u306E\u4E00\u81F4\u3067\u63A2\u3057\u3066\u3044\u307E\u3059\u3002</p>"}</div>`;
     const more = q && !short ? `<div class="card"><p>探している会社が出ませんか? <a href="/report?name=${encodeURIComponent(q)}">会社名と国を知らせる</a>(次の更新の参考にします)</p></div>` : "";
     return c.html(page({ title: `\u300C${q}\u300D\u306E\u691C\u7D22\u7D50\u679C | ${SITE.name}`, body: body + more, noindex: true, cc }));
   });
