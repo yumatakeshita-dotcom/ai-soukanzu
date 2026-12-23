@@ -499,3 +499,13 @@
 @Spiral_Capital | vc,money | 日本のVC Spiral Capital公式
 @chibatakasi | vc,money | Spiral Capital GP。日本VC
 @DCM_VC | vc,money | VCのDCM公式。日米で投資
+
+# --- 自動で追加 (2026-12-24) --- x_check.py は中身を返さず、WebSearchで公式・本人のプロフィールを確認
+@harvey | money,deep | 法務AIのHarvey公式(新ID)
+@PrimeIntellect | money,deep | 分散型AI学習のPrime Intellect公式
+@tryramp | money,deep | 法人カード・経費のRamp公式
+@CerebrasSystems | money,deep | AI半導体Cerebras公式
+@sriramk | moves,vc | 元ホワイトハウスAI顧問。投資家
+@pkshatech | money,deep | 日本のPKSHA Technology公式
+@SoftBank_Group | money,deep | ソフトバンクグループ公式
+@ABEJA_Inc | money,deep | 日本のAI企業ABEJA公式
