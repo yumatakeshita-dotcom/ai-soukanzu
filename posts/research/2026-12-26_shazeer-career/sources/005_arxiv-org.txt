@@ -1,0 +1,119 @@
+https://arxiv.org/abs/2002.05202
+
+[2002.05202] GLU Variants Improve Transformer 
+ Skip to main content 
+ Search 
+ Search arXiv 
+ Press Enter to search · Advanced search 
+--> 
+ Computer Science > Machine Learning
+ arXiv:2002.05202 (cs)
+ [Submitted on 12 Feb 2020] 
+ Title: GLU Variants Improve Transformer
+ Authors: Noam Shazeer View a PDF of the paper titled GLU Variants Improve Transformer, by Noam Shazeer 
+ View PDF 
+ HTML (experimental) 
+ Abstract: Gated Linear Units ( arXiv:1612.08083 ) consist of the component-wise product of two linear projections, one of which is first passed through a sigmoid function. Variations on GLU are possible, using different nonlinear (or even linear) functions in place of sigmoid. We test these variants in the feed-forward sublayers of the Transformer ( arXiv:1706.03762 ) sequence-to-sequence model, and find that some of them yield quality improvements over the typically-used ReLU or GELU activations.
+ Subjects: 
+ Machine Learning (cs.LG) ; Neural and Evolutionary Computing (cs.NE); Machine Learning (stat.ML) 
+ Cite as: 
+ arXiv:2002.05202 [cs.LG] 
+ (or 
+ arXiv:2002.05202v1 [cs.LG] for this version)
+ https://doi.org/10.48550/arXiv.2002.05202 
+ Focus to learn more 
+ arXiv-issued DOI via DataCite 
+ Submission history
+ From: Noam Shazeer [ view email ] 
+ [v1] 
+ Wed, 12 Feb 2020 19:57:13 UTC (7 KB)
+ Full-text links: 
+ Access Paper:
+View a PDF of the paper titled GLU Variants Improve Transformer, by Noam Shazeer View PDF 
+ HTML (experimental) 
+ TeX Source
+ view license 
+ Additional Features
+ Audio Summary 
+ Current browse context:
+ cs.LG 
+ < prev 
+ | 
+ next > 
+ new 
+ | 
+ recent 
+ | 2020-02 
+ Change to browse by:
+ cs 
+ cs.NE 
+ stat 
+ stat.ML 
+ References & Citations
+ SciX 
+ Google Scholar 
+ Semantic Scholar 
+ 2 blog links 
+ ( what is this? )
+ DBLP - CS Bibliography
+ listing | bibtex 
+ Noam Shazeer 
+ export BibTeX citation 
+ Loading... 
+ BibTeX formatted citation
+ × 
+ loading... 
+ Data provided by: 
+ Bookmark
+ Bibliographic Tools 
+ Bibliographic and Citation Tools
+ Bibliographic Explorer Toggle 
+ Bibliographic Explorer ( What is the Explorer? ) 
+ Connected Papers Toggle 
+ Connected Papers ( What is Connected Papers? ) 
+ Litmaps Toggle 
+ Litmaps ( What is Litmaps? ) 
+ scite.ai Toggle 
+ scite Smart Citations ( What are Smart Citations? ) 
+ Code, Data, Media 
+ Code, Data and Media Associated with this Article
+ alphaXiv Toggle 
+ alphaXiv ( What is alphaXiv? ) 
+ Links to Code Toggle 
+ CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) 
+ DagsHub Toggle 
+ DagsHub ( What is DagsHub? ) 
+ GotitPub Toggle 
+ Gotit.pub ( What is GotitPub? ) 
+ Huggingface Toggle 
+ Hugging Face ( What is Huggingface? ) 
+ ScienceCast Toggle 
+ ScienceCast ( What is ScienceCast? ) 
+ Demos 
+ Demos
+ Replicate Toggle 
+ Replicate ( What is Replicate? ) 
+ Spaces Toggle 
+ Hugging Face Spaces ( What is Spaces? ) 
+ Spaces Toggle 
+ TXYZ.AI ( What is TXYZ.AI? ) 
+ Related Papers 
+ Recommenders and Search Tools
+ Link to Influence Flower 
+ Influence Flower ( What are Influence Flowers? ) 
+ Core recommender toggle 
+ CORE Recommender ( What is CORE? ) 
+ IArxiv recommender toggle 
+ IArxiv Recommender 
+ ( What is IArxiv? ) 
+ Author 
+ Venue 
+ Institution 
+ Topic 
+ About arXivLabs
+ arXivLabs: experimental projects with community collaborators
+ arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+ Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+ Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs .
+ Which authors of this paper are endorsers? |
+ Disable MathJax ( What is MathJax? )
