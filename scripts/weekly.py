@@ -198,6 +198,19 @@ def feature_candidates(start, end):
         lines.append('')
         if n >= 5:
             break
+    # 売上ペースが前より上がった会社(2026/12/24追加)。site/data/runrate.js の各社の行(新しい順)のうち、最新の行が期間内のもの
+    try:
+        t = open(os.path.join(ROOT, 'site', 'data', 'runrate.js'), encoding='utf-8').read()
+        up = []
+        for blk in re.finditer(r"^ (\w+):\{rows:\[(.*?)\],src:", t, re.S | re.M):
+            key, rws = blk.groups()
+            rr = re.findall(r"\['[^']*','([^']*)','[^']*','(\d{4}-\d\d-\d\d)'", rws)
+            if len(rr) >= 2 and start <= rr[0][1] <= end:
+                up.append(f'- {RR_NAMES.get(key, key)}: {rr[1][0]}({rr[1][1]}発表) → {rr[0][0]}({rr[0][1]}発表)')
+        if up:
+            lines += ['', '## 売上ペース(公式発表)が前の発表より上がった会社', '数字の意味・発表日が違うことがあるので、runrate.js の注記を見てから書く。'] + up + ['']
+    except Exception:
+        pass
     if not n:
         lines.append('この期間は、2件以上の動きがあった会社はありませんでした。相関図の「人材の流れ」で、2社を選んで探せます。')
     return '\n'.join(lines) + '\n'

@@ -65,18 +65,21 @@ function rrMultiple(k){
 /* 売上ペースの一覧(会社を並べて見る。2026/12/24追加)
    会社ごとに数字の意味(年換算・ARR・見込み)と発表日が違うので、必ず「数字の意味」「発表日」「注記」を並べて出す。
    各社の一番新しい行だけを出す(古い行は会社の概要に残る)。 */
+const RRNUM={openai:20e9,anthropic:47e9,databricks:8e9,st_ramp:2.5e9,st_cognition:1.4e9,st_sierra:0.4e9,st_elevenlabs:0.5e9,st_glean:0.3e9}; // 並べ替え用の大きさ(ドル)。表示の数字とは別
+let rrSort='new';
 function rrListHtml(){
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const L=Object.keys(RUNRATE).filter(k=>typeof COMPANIES!=='undefined'&&COMPANIES[k]).map(k=>{const R=RUNRATE[k],r=R.rows[0];return{k,name:COMPANIES[k].name,r,src:R.src[0],mul:rrMultiple(k)}}).sort((a,b)=>b.r[3].localeCompare(a.r[3]));
+  const L=Object.keys(RUNRATE).filter(k=>typeof COMPANIES!=='undefined'&&COMPANIES[k]).map(k=>{const R=RUNRATE[k],r=R.rows[0];return{k,name:COMPANIES[k].name,r,src:R.src[0],mul:rrMultiple(k)}}).sort((a,b)=>rrSort==='size'?(RRNUM[b.k]||0)-(RRNUM[a.k]||0):b.r[3].localeCompare(a.r[3]));
   const today=new Date();
   const items=L.map(x=>{const days=Math.max(0,Math.round((today-new Date(x.r[3]))/86400000));
     return `<div class="kk-it"><div><span class="kk-h">${esc(x.name)}</span> <span class="kk-k">${esc(x.r[3])}発表(${days}日前)</span></div><div><b>${esc(x.r[1])}</b> <span class="kk-k">数字の意味: ${esc(x.r[0])}</span></div><div style="font-size:12px">${esc(x.r[2])}</div><div class="kk-s">${esc(x.r[4])}</div><div class="kk-s"><b>評価額との倍率:</b> ${esc(x.mul.txt)}${x.mul.src?` <a href="${esc(x.mul.src[1])}" target="_blank" rel="noopener">${esc(x.mul.src[0])}</a>`:''}</div><div class="kk-s"><a href="${esc(x.src[1])}" target="_blank" rel="noopener">${esc(x.src[0])}</a>(公式)</div></div>`}).join('');
-  return `<div class="kk-doc"><div class="kk-k">iM.....a ・ 売上ペースの一覧</div><h1>公式発表の売上ペース(会社ごと)</h1><p class="kk-lead">会社が公式発表の本文で出した数字だけを、発表が新しい順に並べています。<b>会社ごとに発表の日付と数字の意味(年換算の売上・ARR・見込みなど)が違う</b>ので、そのまま大小を比べないでください。決算で確定した売上ではありません。評価額との倍率は、評価額と売上ペースの発表日が31日以内の会社だけ計算しています。</p>${items}<p class="kk-foot">公式発表のページを開いて本文で確かめたものだけ。報道だけの数字は載せていません。数字は発表時点のもので、その後の値は会社が公表していないものです。</p></div>`;
+  return `<div class="kk-doc"><div class="kk-k">iM.....a ・ 売上ペースの一覧</div><h1>公式発表の売上ペース(会社ごと)</h1><div class="kk-bar"><button type="button" data-rrs="new" ${rrSort==='new'?'class="kk-primary"':''}>発表が新しい順</button><button type="button" data-rrs="size" ${rrSort==='size'?'class="kk-primary"':''}>数字の大きい順</button></div><p class="kk-lead">会社が公式発表の本文で出した数字だけを並べています(初めは発表が新しい順。「数字の大きい順」にもできます)。<b>会社ごとに発表の日付と数字の意味(年換算の売上・ARR・見込みなど)が違う</b>ので、そのまま大小を比べないでください。決算で確定した売上ではありません。評価額との倍率は、評価額と売上ペースの発表日が31日以内の会社だけ計算しています。</p>${items}<p class="kk-foot">公式発表のページを開いて本文で確かめたものだけ。報道だけの数字は載せていません。数字は発表時点のもので、その後の値は会社が公表していないものです。</p></div>`;
 }
 function showRunrateList(){
   if(typeof KK_CSS!=='undefined'&&!document.getElementById('kkcss')){const st=document.createElement('style');st.id='kkcss';st.textContent=KK_CSS;document.head.appendChild(st)}
   let w=document.getElementById('rrwrap');if(!w){w=document.createElement('div');w.id='rrwrap';w.setAttribute('role','dialog');w.setAttribute('aria-label','売上ペースの一覧');w.style.cssText='position:fixed;inset:0;z-index:60;background:var(--bg);overflow:auto;-webkit-overflow-scrolling:touch';document.body.appendChild(w)}
   w.innerHTML=`<div class="kk-in" style="max-width:820px;margin:0 auto;padding:16px 16px 48px"><div class="kk-bar"><button type="button" id="rrclose">◂ 戻る</button></div>${rrListHtml()}</div>`;
   w.style.display='block';w.scrollTop=0;document.documentElement.style.overflow='hidden';
+  w.querySelectorAll('[data-rrs]').forEach(b=>b.addEventListener('click',()=>{rrSort=b.dataset.rrs;showRunrateList()}));
   document.getElementById('rrclose').addEventListener('click',()=>{w.style.display='none';document.documentElement.style.overflow=''});
 }
