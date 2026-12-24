@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-25",
+ "kind": "money",
+ "items": [
+  {
+   "from": "一般社団法人日本ディープラーニング協会(JDLA)",
+   "to": "株式会社NeurestX",
+   "kind": "出資",
+   "amount": "金額非公表(発表ベース)",
+   "date": "2026-12-23",
+   "note": "第三者割当増資。DCON Startup応援基金から。次世代型AI枕とAI/DX支援(出資は11/12付)",
+   "src": [
+    [
+     "PR TIMES NeurestX(2026-12-23)",
+     "https://prtimes.jp/main/html/rd/p/000000002.000182696.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Abies Ventures Fund II 投資事業有限責任組合(Abies Ventures)",
+   "to": "LYKEION株式会社",
+   "kind": "出資",
+   "amount": "金額非公表(発表ベース)",
+   "date": "2026-12-21",
+   "note": "シード(ファーストクローズ)。第三者割当増資。AI基盤『SPHERE』の開発加速",
+   "src": [
+    [
+     "PR TIMES LYKEION(2026-12-21)",
+     "https://prtimes.jp/main/html/rd/p/000000003.000172315.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "見た範囲:過去7日(12/18-12/25)のPR TIMES/seranova一覧。外した:Mazin Studio(登録済み)、Resilire(AI中心でない)、12/17以前のもの(Orboh等は7日超)。検索は標準で薄かったためseranovaの一覧からPR TIMES原文を確認。"
+}
