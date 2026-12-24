@@ -372,6 +372,7 @@ def main():
     ap.add_argument('--git-add', action='store_true', help='書いたファイル(記録の .md・watchstatus.js・status.json)を git add する。見張りの定期タスクはこれを付けて動かす(2026/12/7追加: watchstatus.js を入れ忘れて表示が古くなったため)')
     ap.add_argument('--now', help='日本時間の時刻(例 2026-11-20T10:30)')
     ap.add_argument('--check-status', action='store_true', help='watchstatus.js が最新の記録と合っているか確かめる')
+    ap.add_argument('--no-fresh-check', action='store_true', help='手元が最新かの確認を省く(通常は使わない)')
     a = ap.parse_args()
     if a.check_status:
         sys.exit(check_status())
@@ -383,6 +384,11 @@ def main():
         print('保存: site/data/watchstatus.js')
         return
     run(['git', 'fetch', '-q', 'origin', 'main'])
+    # 2026/12/24追加: 手元が origin/main の最新に追いついていないと「今日の記録が無い」と誤って出る。先に止める(手元の変更は消さない)
+    if not a.no_fresh_check and subprocess.run(['git', 'merge-base', '--is-ancestor', 'origin/main', 'HEAD'], cwd=ROOT).returncode != 0:
+        print('止まりました: 手元が origin/main の最新と違います。判定せずに終わります。')
+        print('先に最新に合わせてください: git fetch origin main && git checkout -B work origin/main(手元の変更は先に退避)')
+        sys.exit(2)
     notes = catchup(now) if a.catchup else []
     rows = evaluate(now)
     rows += stopped_agents(now)
