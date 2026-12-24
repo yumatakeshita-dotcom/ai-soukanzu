@@ -57,13 +57,32 @@ def page_text(url):
     return _PAGE[url]
 
 
+ALIAS = {
+    "a16z": ["andreessen horowitz"],
+    "andreessen horowitz": ["a16z"],
+    "j.p. morgan": ["j.p morgan", "jpmorgan", "jp morgan", "j.p. morgan"],
+    "qia": ["qatar investment authority"],
+    "qatar investment authority": ["qia"],
+    "sequoia capital": ["sequoia"],
+    "gv": ["google ventures"],
+    "nventures": ["nvidia ventures", "nvidia"],
+    "amd ventures": ["amd"],
+    "samsung next": ["samsung"],
+    "tiger global": ["tiger global management"],
+}
+SUFFIX = re.compile(r"\s+(capital|ventures|partners|management|fund|group|investments?)$")
+
+
 def name_in_page(name, url):
-    """出資者の名前が出典の本文にあるか。True/False、ページが開けないときは None。"""
+    """出資者の名前(別名・末尾の Capital/Ventures を外した形も)が出典の本文にあるか。True/False、ページが開けないときは None。"""
     t = page_text(url)
     if t is None:
         return None
-    n = name.lower()
-    return n in t or (" " in n and " ".join(n.split()[:2]) in t)
+    n = name.lower().strip()
+    cands = {n, SUFFIX.sub("", n)} | set(ALIAS.get(n, []))
+    if " " in n:
+        cands.add(" ".join(n.split()[:2]))
+    return any(c and c in t for c in cands)
 
 
 def q(s):

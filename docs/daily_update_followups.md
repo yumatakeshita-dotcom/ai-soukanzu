@@ -43,3 +43,5 @@
 ## 毎朝の取り込み(調査の新着)の注意(2026/12/24追加)
 - commit は `site/data/finds.js` `site/data/relnews.js` `site/index.html` だけを `git add` する。`inbox/gemini/usage.jsonl` は別の記録なので一緒に入れない(2026/12/24は誤って一緒に入った)。
 - 公開のあと、`list_files` の結果を `python3 scripts/artifact_sha_check.py` に渡して、共有リンクとmainの違いを確かめる。ほかのスレッドが同じ共有リンクに公開していることがあるので、公開のたびに最新版(`live`)を取り直し、違うファイルだけ足す。
+- 公開するファイルの選び方(2026/12/24): `list_files` の結果を保存し `python3 scripts/artifact_publish_plan.py 結果.json [パスの一部]` で、共有リンクと中身が違うファイルだけを publish_files 用のJSONで出す。
+- 出資の出典の週次記録(2026/12/24): `python3 scripts/invest_src_stats.py` が `inbox/quality/invest_src_history.json` に 行数・公式/開示つき・格下げの数を足す。毎週の確かめ直し(日曜)のあとに実行する。出典を足す前の名前照合は `invest_src_from_money.py`(別名は `ALIAS`)。
