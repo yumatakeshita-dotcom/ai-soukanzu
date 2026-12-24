@@ -7,11 +7,14 @@ B = "https://kigyo-asiapac.yuma-takeshita.workers.dev"
 R = "https://kigyo-relmap.yuma-takeshita.workers.dev/"
 # 国ごとの社数は、トップページに出ている数を読む(データベースは数えない=読み取りの無料枠を使わない)。
 # 前回の記録(inbox/watchdog/kigyo_counts.json)より DROP_PCT % 以上減ったら異常。更新で少し減るのは普通。
-DROP_PCT = 2.0
+DROP_PCT = 1.0
 # 必ず載っているはずの国(国名がトップに無ければ異常)。国を足したらここに足す
 COUNTRIES = ["台湾", "オーストラリア", "シンガポール", "英国", "フランス", "ノルウェー", "エストニア",
              "フィンランド", "ラトビア", "チェコ", "アイルランド", "ウクライナ", "モルドバ", "スロバキア"]
 SAMPLES = [("Telstra", "オーストラリア"), ("DBS Bank", "シンガポール"), ("台灣積體電路製造", "台湾")]
+# D1の読み取り行数(全DB合計)。無料枠は1日500万行。その7割を超えたら「注意」。Cloudflareの集計を読むだけ
+D1_LIMIT, D1_WARN = 5_000_000, 3_500_000
+ACC = "b7b515e722cbecf8000c746711d00a41"
 HIST = "inbox/watchdog/kigyo_counts.json"
 
 def get(url, t=30):
@@ -21,7 +24,7 @@ def get(url, t=30):
 
 jst = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=9)
 today = jst.strftime("%Y-%m-%d")
-lines, problems = [], []
+lines, problems, notices = [], [], []
 try:
     st, html = get(B + "/")
     lines.append(f"- 企業検索トップ: {st}")
@@ -68,7 +71,23 @@ try:
         problems.append(f"相関図サイトの最終確認日が古い({lc})")
 except Exception as e:
     problems.append(f"相関図サイトに接続できない: {e}"); lines.append("- 相関図サイト: 失敗")
-status = "問題あり" if problems else "すべて順調"
+try:
+    utc = datetime.datetime.now(datetime.timezone.utc).date()
+    q = ('query{viewer{accounts(filter:{accountTag:"%s"}){d1AnalyticsAdaptiveGroups(limit:500,filter:{date_geq:"%s",date_leq:"%s"})'
+         '{dimensions{date} sum{rowsRead}}}}}') % (ACC, utc - datetime.timedelta(days=1), utc)
+    rq = urllib.request.Request("https://api.cloudflare.com/client/v4/graphql", json.dumps({"query": q}).encode(),
+         {"Content-Type": "application/json", "Authorization": "Bearer x", "User-Agent": "kigyo-health/1.0"})
+    g = json.load(urllib.request.urlopen(rq, timeout=30))["data"]["viewer"]["accounts"][0]["d1AnalyticsAdaptiveGroups"]
+    tot = {}
+    for x in g: tot[x["dimensions"]["date"]] = tot.get(x["dimensions"]["date"], 0) + x["sum"]["rowsRead"]
+    lines.append("- D1の読み取り行数(全DB合計・UTC日、上限500万/日): " + " / ".join(
+        f"{d[5:]} {v:,}行({v*100//D1_LIMIT}%)" for d, v in sorted(tot.items())))
+    for d, v in sorted(tot.items()):
+        if v > D1_WARN: notices.append(f"D1の読み取りが{d}に{v:,}行(無料枠の{v*100//D1_LIMIT}%)。350万を超えた")
+except Exception as e:
+    lines.append(f"- D1の読み取り行数: 読めず({e})")
+if notices: lines += ["- 注意: " + n for n in notices]
+status = "問題あり" if problems else ("すべて順調(注意あり)" if notices else "すべて順調")
 out = f"# 企業検索の見張り {today}\n\n**{status}**\n\n" + "\n".join(lines) + "\n"
 if problems: out += "\n## 問題\n" + "\n".join("- " + p for p in problems) + "\n"
 os.makedirs("inbox/watchdog", exist_ok=True)
