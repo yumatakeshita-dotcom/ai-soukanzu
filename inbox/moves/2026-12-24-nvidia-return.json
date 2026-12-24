@@ -1,0 +1,27 @@
+{
+ "date": "2026-12-24",
+ "kind": "moves",
+ "notes": "Jensen Huang の復帰(Nvidia公式発表・8-K、2026/11/23)。コーディネーターの指摘で足した。退任の記録(2026-11-11)は消さず、そのあとに足す。",
+ "items": [
+  {
+   "name_en": "Jensen Huang",
+   "name_ja": "ジェンスン・ファン",
+   "from": "(退任中)",
+   "to": "Nvidia(社長・CEO・取締役に復帰)",
+   "role": "Nvidiaの取締役会が全会一致で復帰を決め、即日有効。暫定CEOだったColette KressはCFOを続け、議長はHarvey C. Jonesが続ける",
+   "date": "2026-11-23",
+   "note": "Nvidia公式発表(8-K添付)で確認。復帰後は2028年度の終わりまで基本給1ドル・現金ボーナスなし・新しい株式報酬なし(12/7の8-K)。辞任の理由は同8-Kで「行動規範と利益相反の方針への違反」と書かれた",
+   "src": [
+    [
+     "Nvidia公式発表「Board Reinstates Jensen Huang」(2026-11-23)",
+     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+    ],
+    [
+     "Nvidia Form 8-K(2026-12-07の報酬委員会の決定)",
+     "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
