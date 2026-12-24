@@ -38,7 +38,9 @@ def save(q):
     json.dump(q, open(Q, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 
 
-AGE = re.compile(r"(\d+)\s*(h|d|w|mo|y)\b")
+AGE = re.compile(r"(\d+)\s*(hours?|days?|weeks?|months?|years?|h|d|w|mo|y)\b")
+AGE_U = {"h": "h", "hour": "h", "hours": "h", "d": "d", "day": "d", "days": "d", "w": "w", "week": "w", "weeks": "w",
+         "mo": "mo", "month": "mo", "months": "mo", "y": "y", "year": "y", "years": "y"}  # 2026/12/24: 「3 months ago」の長い書き方も読む
 STOP = set("the and for with why how what who this that from into your you are was will new now all but not can has have its our out one two ceo ai vs inc llc interview episode podcast live show part week monday tuesday wednesday thursday friday saturday sunday january february march april may june july august september october november december".split())
 _corpus = []
 
@@ -48,7 +50,7 @@ def approx_date(age):
     m = AGE.search(age or "")
     if not m:
         return jst.today().isoformat()
-    n, u = int(m.group(1)), m.group(2)
+    n, u = int(m.group(1)), AGE_U[m.group(2)]
     days = {"h": 0, "d": n, "w": 7 * n, "mo": 30 * n, "y": 365 * n}[u]
     return (jst.today() - datetime.timedelta(days=days)).isoformat()
 

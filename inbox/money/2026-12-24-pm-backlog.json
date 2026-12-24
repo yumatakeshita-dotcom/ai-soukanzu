@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-24",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回・取り込み範囲拡大後)。",
+ "items": [
+  {
+   "from": "Rocket Lab",
+   "to": "Iridium Communications",
+   "kind": "買収",
+   "amount": "1株$54(現金$27+株式)・企業価値 約$80億",
+   "date": "2026-06-29",
+   "note": "Rocket LabがIridiumの全株を取得すると発表。完了は当初2027年なかば予定、2026/12/15にFCCの承認を受け12/17ごろ完了見込みと発表(完了の確認はできていない)。 過去の動画・番組(20VC・TBPN)の題名の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Rocket Lab 8-K(SEC・2026/6)",
+     "https://www.sec.gov/Archives/edgar/data/0001819994/000175392626001085/g085783_ex99-1.htm"
+    ],
+    [
+     "Space.com(2026/6)",
+     "https://www.space.com/space-exploration/launches-spacecraft/the-start-of-a-new-era-rocket-lab-buying-satellite-communications-company-iridium-for-usd8-billion"
+    ]
+   ],
+   "confidence": "開示",
+   "via": "backlog"
+  },
+  {
+   "from": "Nvidia",
+   "to": "Safe Superintelligence(SSI)",
+   "kind": "出資",
+   "amount": "約$50億(Bloomberg報道。両社は金額を公表せず「相当額」とのみ)",
+   "date": "2026-07-28",
+   "note": "NvidiaがSSIに出資し、Vera Rubinの計算資源を提供する長期提携を発表。金額は報道ベース。 過去の動画・番組(20VC・TBPN)の題名の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "DatacenterDynamics(2026/7)",
+     "https://www.datacenterdynamics.com/en/news/nvidia-to-invest-5bn-in-safe-superintelligence-sutskever-firm-to-substantially-increase-gpu-compute/"
+    ],
+    [
+     "The Next Web(2026/7)",
+     "https://thenextweb.com/news/nvidia-ssi-sutskever-investment-vera-rubin-10x-compute"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Sequoia Capital・Benchmark・Coatue(報道による)",
+   "to": "Instinct",
+   "kind": "出資",
+   "amount": "$10億(シリーズC・評価額 $100億。報道ベース)",
+   "date": "2026-09-28",
+   "note": "個人向けAIエージェントのInstinctが、直前のシリーズB(評価額$25億・2026/8)の約4倍の評価額で調達したとの報道。公式発表は見つからず報道ベース。Dealroomの一部記事は$6.47Bと食い違う。 過去の動画・番組(20VC・TBPN)の題名の手がかりから探し、複数の報道・公式発表の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "AI Weekly(2026/9)",
+     "https://aiweekly.co/alerts/instinct-raises-1b-series-c-at-10b-for-personal-ai-agent"
+    ],
+    [
+     "Dealroom(2026/9)",
+     "https://dealroom.co/news/157240-ai-startup-instinct-raises-1b-series-c-at-10b-valuation/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "Bending Spoons",
+   "to": "Miro",
+   "kind": "買収",
+   "amount": "企業価値 約$13.55億(全額現金。純現金込みの株式価値は約$17.9億)",
+   "date": "2026-09-10",
+   "note": "Bending SpoonsがMiroの買収で正式合意。2026年第4四半期の完了予定。Miroの年間経常収益は約$6億。 過去の動画・番組(20VC)の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Reworked(2026/9)",
+     "https://www.reworked.co/collaboration-productivity/bending-spoons-acquires-miro-for-136b/"
+    ],
+    [
+     "Sifted(2026/9)",
+     "https://sifted.eu/articles/bending-spoons-to-buy-miro/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}

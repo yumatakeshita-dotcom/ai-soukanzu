@@ -47,7 +47,49 @@ def parse(t):
     return out
 
 
-def main(leads_only=False, quiet=False):
+def more_pages(t, pages):
+    """続きのページ(公開ページ自身が使う読み込み)を最大 pages 回たどって、動画を足して返す。"""
+    out = []
+    key = re.search(r'"INNERTUBE_API_KEY":"([^"]+)"', t)
+    ver = re.search(r'"INNERTUBE_CONTEXT_CLIENT_VERSION":"([^"]+)"', t)
+    tok = re.findall(r'"continuationCommand":\{"token":"([^"]+)"', t)
+    if not (key and ver and tok):
+        return out
+    tok = tok[-1]
+    for _ in range(pages):
+        body = json.dumps({"context": {"client": {"clientName": "WEB", "clientVersion": ver.group(1), "hl": "en", "gl": "US"}}, "continuation": tok}).encode()
+        req = urllib.request.Request("https://www.youtube.com/youtubei/v1/browse?key=" + key.group(1), data=body,
+                                     headers={"User-Agent": "Mozilla/5.0", "Content-Type": "application/json"})
+        try:
+            r = urllib.request.urlopen(req, timeout=40).read().decode("utf-8", "ignore")
+            d = json.loads(r)
+        except Exception:  # noqa: BLE001
+            break
+        s = json.dumps(d, ensure_ascii=False)
+        vs = []
+        def walk(o):
+            if isinstance(o, dict):
+                if "lockupViewModel" in o:
+                    l = o["lockupViewModel"]; ls = json.dumps(l, ensure_ascii=False)
+                    title = l.get("metadata", {}).get("lockupMetadataViewModel", {}).get("title", {}).get("content")
+                    age = re.findall(r'"content": "([^"]*(?:ago|前)[^"]*)"', ls)
+                    if l.get("contentId") and title:
+                        vs.append({"id": l["contentId"], "title": title, "age": age[0] if age else ""})
+                for v in o.values():
+                    walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    walk(v)
+        walk(d)
+        out += vs
+        nt = re.findall(r'"continuationCommand":\s*\{\s*"token":\s*"([^"]+)"', s)
+        if not vs or not nt:
+            break
+        tok = nt[-1]; time.sleep(2)
+    return out
+
+
+def main(leads_only=False, quiet=False, pages=0):
     os.makedirs(OUT, exist_ok=True)
     seen = set()
     for f in os.listdir(OUT):
@@ -63,6 +105,8 @@ def main(leads_only=False, quiet=False):
             checked.append({"name": name, "ok": False, "error": err}); continue
         try:
             vs = parse(t)
+            if pages:
+                vs += more_pages(t, pages)
         except Exception as e:  # noqa: BLE001
             checked.append({"name": name, "ok": False, "error": "読めない:" + str(e)[:60]}); continue
         n = 0
@@ -91,4 +135,5 @@ def main(leads_only=False, quiet=False):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("--leads", action="store_true")
-    main(ap.parse_args().leads)
+    ap.add_argument("--pages", type=int, default=0, help="100本より先を、続きのページ何回分たどるか")
+    a = ap.parse_args(); main(a.leads, pages=a.pages)

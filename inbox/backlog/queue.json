@@ -635,10 +635,10 @@
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zucke",
    "id": "0c2ee5b00b",
    "newnames": [],
-   "note": "Blue Origin 0B調達の評価額は7月報道300億(調達前)と9月の400億が食い違い、400億は報道1件のみ。SpaceX-Tesla合併協議終了は裏付けなし / 2026-12-22再確認: 調達約$100億・評価額$1,300億(NYT・CNBC等)、WSJ系は$1,400億。成立の公式確認なし。すでにinboxにBlue Originあり",
+   "note": "2026-12-24再確認: Blue Origin の調達はすでに inbox/money にある(2026-12-02・12-11)",
    "published": "2026-12-08",
    "source": "TBPN",
-   "status": "unverified",
+   "status": "checked",
    "title": "SpaceX–Tesla Merger Talks End, Blue Origin Raises $10B+ at $140B, Meta’s New App: IRL | Diet TBPN",
    "url": "https://www.youtube.com/watch?v=2tPJ6bfIc8U",
    "words": [
@@ -1375,10 +1375,10 @@
    "desc": "国内外の注目スタートアップ資金調達と先端技術の動向を解説します。 今回の中心テーマは「宇宙データセンター」と次世代インフラです。米Blue Originは初の外部調達で100億ドル超（評価額1400億ドル超）を獲得し、Amazon・Nvidia・OpenAIが参画。5万機超の軌道上データセンター網「Project Sunrise」や通信網「TeraWave」の構想が動き出しています。 AI領域では、研究の自動化を目指すDiscovery Loopが12億ドル、「AI社員」を開発するViktorが1億ドル、MUFGのCVCが出資したAIクラウド基盤のVerdaが1億8,900万ドルを調達しました。 国内でも、核融合発電「FAST」のStarlight Engineが追加25.45億円（総額86億円）を調達したほか、光学材料のNano Chemix（1.6億円）、政策基盤のPoliPoli（約",
    "id": "197c00af4b",
    "newnames": [],
-   "note": "Blue Origin の外部調達は報道あり(約$100億)が、Amazon・Nvidia・OpenAIの参画は検索で確認できず。Discovery Loopはすでにある / 2026-12-22再確認: 調達約$100億・評価額$1,300億(NYT・CNBC等)、WSJ系は$1,400億。成立の公式確認なし。すでにinboxにBlue Originあり",
+   "note": "2026-12-24再確認: Blue Origin の調達はすでにある",
    "published": "2026-12-09",
    "source": "10分でわかるスタートアップ・資金調達ニュース",
-   "status": "unverified",
+   "status": "checked",
    "title": "宇宙データセンターに100億ドル超が集まる理由は？",
    "url": "",
    "words": [
@@ -2282,6 +2282,27 @@
     "valuation"
    ]
   },
+  "29b2c399bd": {
+   "companies": [
+    "Google",
+    "Meta"
+   ],
+   "desc": "",
+   "id": "29b2c399bd",
+   "newnames": [
+    "Throttles",
+    "Iridium"
+   ],
+   "note": "Rocket Lab→Iridium買収を inbox/money に追加(SEC 8-K)",
+   "published": "2026-07-27",
+   "source": "TBPN",
+   "status": "done",
+   "title": "Open-Source AI Battle, Google Throttles Meta, Micron Margins Moon, Rocket Lab buys Iridium",
+   "url": "https://www.youtube.com/watch?v=IcIG6ehCv24",
+   "words": [
+    "buys"
+   ]
+  },
   "29d20ba51a": {
    "companies": [
     "OpenAI"
@@ -2454,6 +2475,23 @@
    "words": [
     "buy",
     "raised"
+   ]
+  },
+  "2db575e29a": {
+   "companies": [
+    "Perplexity"
+   ],
+   "desc": "",
+   "id": "2db575e29a",
+   "newnames": [],
+   "note": "動きではない(採用の考え方の話)",
+   "published": "2025-12-24",
+   "source": "Stripe",
+   "status": "checked",
+   "title": "Perplexity cofounder and CEO Aravind Srinivas on the first ten hires.",
+   "url": "https://www.youtube.com/watch?v=1mw5rIN3_FM",
+   "words": [
+    "hires"
    ]
   },
   "2dbffc3f57": {
@@ -3064,6 +3102,23 @@
     "raises"
    ]
   },
+  "375d4d88ff": {
+   "companies": [
+    "Apple"
+   ],
+   "desc": "",
+   "id": "375d4d88ff",
+   "newnames": [],
+   "note": "",
+   "published": "2026-09-25",
+   "source": "TBPN",
+   "status": "todo",
+   "title": "YC Demo Day, Spoon = Bent (Again), Boring Company Raises, Apple Duo 2 Predictions",
+   "url": "https://www.youtube.com/watch?v=g0UohiA-PZQ",
+   "words": [
+    "raises"
+   ]
+  },
   "37b39e04cf": {
    "companies": [
     "Google"
@@ -3151,6 +3206,27 @@
    "url": "https://a16z.simplecast.com/episodes/before-blockchains-there-was-state-machine-replication-gGXd4DoC",
    "words": [
     "joined"
+   ]
+  },
+  "395780190a": {
+   "companies": [
+    "Cursor",
+    "NVIDIA",
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "395780190a",
+   "newnames": [
+    "Crushes"
+   ],
+   "note": "すでにある(Nvidia→Hugging Face)",
+   "published": "2026-09-25",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "NVIDIA Crushes Quarter & Buys Hugging Face | OpenAI Cuts Off Cursor",
+   "url": "https://www.youtube.com/watch?v=qb1keGxlQqI",
+   "words": [
+    "buys"
    ]
   },
   "39a1407a79": {
@@ -3253,6 +3329,23 @@
    "url": "",
    "words": [
     "joins"
+   ]
+  },
+  "3bce8bd89b": {
+   "companies": [
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "3bce8bd89b",
+   "newnames": [],
+   "note": "",
+   "published": "2026-09-25",
+   "source": "TBPN",
+   "status": "todo",
+   "title": "Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores $1.2T Valuation | Diet TBPN",
+   "url": "https://www.youtube.com/watch?v=6T420BkXN7s",
+   "words": [
+    "valuation"
    ]
   },
   "3bf1ecc0dd": {
@@ -4593,6 +4686,23 @@
     "valuation"
    ]
   },
+  "4fdffd5dee": {
+   "companies": [
+    "SpaceX"
+   ],
+   "desc": "",
+   "id": "4fdffd5dee",
+   "newnames": [],
+   "note": "",
+   "published": "2026-07-27",
+   "source": "All-In Podcast",
+   "status": "todo",
+   "title": "$50B Fund Manager Breaks Down SpaceX’s Soaring Valuation",
+   "url": "https://www.youtube.com/watch?v=V3luvOVc4to",
+   "words": [
+    "valuation"
+   ]
+  },
   "511e688f67": {
    "companies": [
     "Anthropic",
@@ -5046,6 +5156,23 @@
     "series a"
    ]
   },
+  "5785148183": {
+   "companies": [
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "5785148183",
+   "newnames": [],
+   "note": "",
+   "published": "2026-05-28",
+   "source": "Sequoia Capital",
+   "status": "todo",
+   "title": "How much compute should we buy?  \"All of it\" — Greg Brockman, OpenAI",
+   "url": "https://www.youtube.com/watch?v=LSX06KetQj4",
+   "words": [
+    "buy"
+   ]
+  },
   "580390ec04": {
    "companies": [
     "Anthropic",
@@ -5175,6 +5302,23 @@
    "url": "https://allinchamathjason.libsyn.com/naveen-rao-4d-computing-ais-energy-wall-beating-biology",
    "words": [
     "joins"
+   ]
+  },
+  "59d53b6083": {
+   "companies": [
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "59d53b6083",
+   "newnames": [],
+   "note": "Shazeer→OpenAI はすでに inbox/moves にある",
+   "published": "2026-06-27",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "Midjourney Goes Medical, Noam Shazeer & Dean Ball Join OpenAI | Diet TBPN",
+   "url": "https://www.youtube.com/watch?v=8rYW2eYQfvQ",
+   "words": [
+    "joins(役職)"
    ]
   },
   "59dccff4b4": {
@@ -5490,6 +5634,27 @@
     "left"
    ]
   },
+  "5fb3af5d89": {
+   "companies": [
+    "Cursor",
+    "NVIDIA",
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "5fb3af5d89",
+   "newnames": [
+    "Crushes"
+   ],
+   "note": "Instinct 1B/10B を inbox/money に追加(報道ベース)",
+   "published": "2026-09-25",
+   "source": "20VC with Harry Stebbings",
+   "status": "done",
+   "title": "NVIDIA Crushes Quarter | OpenAI Cuts Off Cursor | Instinct Hits $2.5B Valuation",
+   "url": "https://www.youtube.com/watch?v=8skbt979n2o",
+   "words": [
+    "valuation"
+   ]
+  },
   "5fb964fc08": {
    "companies": [
     "Jensen",
@@ -5612,6 +5777,23 @@
    "url": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
    "words": [
     "joined"
+   ]
+  },
+  "644a689021": {
+   "companies": [
+    "Google"
+   ],
+   "desc": "",
+   "id": "644a689021",
+   "newnames": [],
+   "note": "動きではない(2020年の個人の就職談)",
+   "published": "2020-12-25",
+   "source": "Garry Tan",
+   "status": "checked",
+   "title": "Getting hired at Google after 20 rejections — Hacking the process",
+   "url": "https://www.youtube.com/watch?v=ROw1GMEP_14",
+   "words": [
+    "hired"
    ]
   },
   "654bb61e2d": {
@@ -6036,6 +6218,23 @@
    "url": "https://share.transistor.fm/s/39bf1d0a",
    "words": [
     "acquired"
+   ]
+  },
+  "6b456e9bd1": {
+   "companies": [
+    "Replit"
+   ],
+   "desc": "",
+   "id": "6b456e9bd1",
+   "newnames": [],
+   "note": "",
+   "published": "2026-05-28",
+   "source": "Y Combinator",
+   "status": "todo",
+   "title": "Replit's CEO On The Only Two Jobs Left In The Company Of The Future",
+   "url": "https://www.youtube.com/watch?v=kMYeTRqzAfc",
+   "words": [
+    "left"
    ]
   },
   "6c0c5a30f9": {
@@ -6967,6 +7166,40 @@
     "調達"
    ]
   },
+  "7955b36b80": {
+   "companies": [
+    "Stripe"
+   ],
+   "desc": "",
+   "id": "7955b36b80",
+   "newnames": [],
+   "note": "Stripe→OpenRouter はすでにある",
+   "published": "2026-07-27",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "Frontier Labs Threatened by Kimi? Should the US Ban Chinese Open-Source Models & Stripe Buys PayPal",
+   "url": "https://www.youtube.com/watch?v=rwGTOmdbLQs",
+   "words": [
+    "buys"
+   ]
+  },
+  "796e6d84f8": {
+   "companies": [
+    "Meta"
+   ],
+   "desc": "",
+   "id": "796e6d84f8",
+   "newnames": [],
+   "note": "",
+   "published": "2026-08-26",
+   "source": "Lenny's Podcast",
+   "status": "todo",
+   "title": "Why Instagram Didn't Collapse After Meta's Acquisition | Adam Mosseri (Head of Instagram at Meta)",
+   "url": "https://www.youtube.com/watch?v=mI3LaT0Qlkg",
+   "words": [
+    "acquisition"
+   ]
+  },
   "799209f097": {
    "companies": [
     "Altman",
@@ -7118,6 +7351,23 @@
     "join",
     "raise",
     "valuation"
+   ]
+  },
+  "7b3b8062ee": {
+   "companies": [
+    "Cursor"
+   ],
+   "desc": "",
+   "id": "7b3b8062ee",
+   "newnames": [],
+   "note": "SpaceX→Cursor はすでにある",
+   "published": "2026-08-26",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "Cursor Acquisition Closes, Bezos x Liverpool, Flying Roadster, Car Week, Gen Z Trends",
+   "url": "https://www.youtube.com/watch?v=5eTh-aG1NMM",
+   "words": [
+    "acquisition"
    ]
   },
   "7b4c3da24d": {
@@ -7358,6 +7608,23 @@
     "acquisition",
     "funding",
     "raised",
+    "valuation"
+   ]
+  },
+  "819b0647cb": {
+   "companies": [
+    "Meta"
+   ],
+   "desc": "",
+   "id": "819b0647cb",
+   "newnames": [],
+   "note": "Bending Spoons→Miro買収を inbox/money に追加(報道ベース)",
+   "published": "2026-09-25",
+   "source": "20VC with Harry Stebbings",
+   "status": "done",
+   "title": "Instinct Raising $1B at $10B & Meta Launches Muse | Miro Sells for $1.36B After a $17.5B Valuation",
+   "url": "https://www.youtube.com/watch?v=_tfUQrusRGM",
+   "words": [
     "valuation"
    ]
   },
@@ -7843,7 +8110,7 @@
    "desc": "Sign up for TBPN’s daily newsletter at TBPN.com Diet TBPN delivers the best of today’s TBPN episode in 30 minutes. TBPN is a live tech talk show hosted by John Coogan and Jordi Hays, streaming weekdays 11–2 PT on X and YouTube, with each episode posted to podcast platforms right after. Described by The New York Times as “Silicon Valley’s newest obsession,” the show has recently featured Mark Zucke",
    "id": "8af6d1df23",
    "newnames": [],
-   "note": "Stripe評価額$200B超はWSJ(11/24)の報道で、買い取りの交渉段階・未確定。確定したら足す / 2026-12-22再確認: $2,000億は見つからず、確認できたのは2026/2の$1,590億まで",
+   "note": "2026-12-22再確認 / 2026-12-24再確認: Stripe評価額00B超の報道は見つからず(最新は2026/2の59B)",
    "published": "2026-11-25",
    "source": "TBPN",
    "status": "unverified",
@@ -8866,6 +9133,25 @@
     "joins"
    ]
   },
+  "9bd605fad2": {
+   "companies": [
+    "Anthropic"
+   ],
+   "desc": "",
+   "id": "9bd605fad2",
+   "newnames": [
+    "Causing"
+   ],
+   "note": "動きではない(報酬の議論)",
+   "published": "2026-05-28",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "Why Anthropic Are Causing a Comp Crisis & Why You’d Never Hire From Salesforce or ServiceNow",
+   "url": "https://www.youtube.com/watch?v=vRPBhik_AXU",
+   "words": [
+    "hire"
+   ]
+  },
   "9d3e3b7618": {
    "companies": [
     "Anthropic",
@@ -8936,6 +9222,24 @@
    "words": [
     "joined",
     "leave"
+   ]
+  },
+  "9e04b0f790": {
+   "companies": [
+    "Apple",
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "9e04b0f790",
+   "newnames": [],
+   "note": "すでにある(Bending Spoons→Airtable)",
+   "published": "2026-08-26",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "Bending Spoons Buys Airtable, OpenAI Hits Back at Apple, Spider-Man Ads in BMWs | Diet TBPN",
+   "url": "https://www.youtube.com/watch?v=sSVNrkYkYKc",
+   "words": [
+    "buys"
    ]
   },
   "9e057bc2f4": {
@@ -9713,6 +10017,24 @@
     "hires"
    ]
   },
+  "a772072098": {
+   "companies": [
+    "Nvidia",
+    "SSI"
+   ],
+   "desc": "",
+   "id": "a772072098",
+   "newnames": [],
+   "note": "Nvidia→SSI出資を inbox/money に追加(報道ベース)",
+   "published": "2026-08-26",
+   "source": "TBPN",
+   "status": "done",
+   "title": "Letter Enthusiasts, $250B, Mega-Startup School, SSI x Nvidia, ETN Raises $1.6M",
+   "url": "https://www.youtube.com/watch?v=YzeJRuS_6t4",
+   "words": [
+    "raises"
+   ]
+  },
   "a774a95ee3": {
    "companies": [
     "OpenAI"
@@ -10458,7 +10780,7 @@
    ],
    "desc": "🎧️Podcast ウィジェットのご紹介🎧️ 番組のウィジェットができました。ホーム画面から最新の話題をチェックできます。 https://npx.me/s/FvHTvjIm 注目ニュースのコメント欄とNewsPicksの最新オリジナルコンテンツなどを紹介するAI音声番組。 ◇ニュースキャッチアップ◇ エヌビディア、パープレキシティへ出資協議 https://npx.me/s/F35Ubliy ◇オリジナルコンテンツ◇ マルボロの株に買い殺到、「新型たばこ」の衝撃 https://npx.me/s/ekjYxmKP 【孫正義の一手】PayPayが賭ける「波乱の取引所」 https://npx.me/s/neP6nZ8t 【大問題】巨大テック企業が頭を悩ませる「AIのゴミ」って何だ https://npx.me/s/Ni41roTx ウォール街の招待制キャンプ AIに戦々恐々 https:/",
    "id": "b53b431c42",
-   "note": "エヌビディアのパープレキシティ出資協議は報道(The Information)の協議段階のみ。成立・金額の確認ができない",
+   "note": "2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし",
    "published": "2026-08-24",
    "source": "NewsPicks Daily Briefing",
    "status": "unverified",
@@ -10859,6 +11181,23 @@
     "acquisition"
    ]
   },
+  "bc10dfbb9a": {
+   "companies": [
+    "Apple"
+   ],
+   "desc": "",
+   "id": "bc10dfbb9a",
+   "newnames": [],
+   "note": "",
+   "published": "2026-07-27",
+   "source": "TBPN",
+   "status": "todo",
+   "title": "HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear",
+   "url": "https://www.youtube.com/watch?v=28YJ-fCyDXM",
+   "words": [
+    "funding"
+   ]
+  },
   "bc405ddfe7": {
    "companies": [
     "OpenAI",
@@ -11027,7 +11366,7 @@
    "newnames": [
     "Boomer"
    ],
-   "note": "Stripe $200B評価額は公式・報道で見つからない(確認できたのは2026/2の$159B)。Microsoft code redは動きではない / 2026-12-22再確認: $2,000億は見つからず、確認できたのは2026/2の$1,590億まで",
+   "note": "2026-12-24再確認: Stripe 00Bは見つからず(最新は59B)",
    "published": "2026-11-24",
    "source": "TBPN",
    "status": "unverified",
@@ -12407,6 +12746,25 @@
     "valuation"
    ]
   },
+  "d8153b5857": {
+   "companies": [
+    "Cursor",
+    "SpaceX",
+    "Stripe"
+   ],
+   "desc": "",
+   "id": "d8153b5857",
+   "newnames": [],
+   "note": "すでにある(SpaceX→Cursor)",
+   "published": "2026-08-26",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "SpaceX Buys Cursor for $60BN | Stripe's $8BN OpenRouter Bet",
+   "url": "https://www.youtube.com/watch?v=VN_2Wrq5ozw",
+   "words": [
+    "buys"
+   ]
+  },
   "d823b3324c": {
    "companies": [
     "amazon"
@@ -12423,6 +12781,23 @@
    "words": [
     "入社",
     "就任"
+   ]
+  },
+  "d92221df35": {
+   "companies": [
+    "Nvidia"
+   ],
+   "desc": "",
+   "id": "d92221df35",
+   "newnames": [],
+   "note": "Nvidia→Hugging Face はすでにある",
+   "published": "2026-09-25",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "Model Mayhem, GPT-6 Astra, Why Nvidia Bought Hugging Face | Diet TBPN",
+   "url": "https://www.youtube.com/watch?v=NirTU9CZ--M",
+   "words": [
+    "bought"
    ]
   },
   "d92f8d832b": {
@@ -12458,6 +12833,25 @@
    "url": "https://www.youtube.com/watch?v=WxVpWc8EjxQ",
    "words": [
     "移籍"
+   ]
+  },
+  "da3c99c383": {
+   "companies": [
+    "Moonshot"
+   ],
+   "desc": "",
+   "id": "da3c99c383",
+   "newnames": [
+    "Blows"
+   ],
+   "note": "すでにある(Moonshot 35億ドル)",
+   "published": "2026-08-26",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "Leo Aschenbrenner's Situational Awareness Blows Up | Moonshot AI Raises $3.5B at $35B",
+   "url": "https://www.youtube.com/watch?v=Q6kDZJ0xdSw",
+   "words": [
+    "raises"
    ]
   },
   "da8532fa13": {
@@ -12792,6 +13186,23 @@
    "url": "https://share.transistor.fm/s/40407464",
    "words": [
     "steps down"
+   ]
+  },
+  "df35b282fd": {
+   "companies": [
+    "Anthropic"
+   ],
+   "desc": "",
+   "id": "df35b282fd",
+   "newnames": [],
+   "note": "",
+   "published": "2026-07-27",
+   "source": "Lenny's Podcast",
+   "status": "todo",
+   "title": "The two hires Anthropic wants",
+   "url": "https://www.youtube.com/watch?v=GwMjY4tBX_M",
+   "words": [
+    "hires"
    ]
   },
   "dfc441ab02": {
@@ -13409,6 +13820,23 @@
    "url": "https://a16z.simplecast.com/episodes/elevenlabs-ceo-why-voice-is-the-next-ai-interface-2A6c6cKy",
    "words": [
     "joins"
+   ]
+  },
+  "e9e7115ac6": {
+   "companies": [
+    "a16z"
+   ],
+   "desc": "",
+   "id": "e9e7115ac6",
+   "newnames": [],
+   "note": "",
+   "published": "2026-05-28",
+   "source": "a16z",
+   "status": "todo",
+   "title": "The Founders Who Left Tesla to Rebuild America | a16z",
+   "url": "https://www.youtube.com/watch?v=FnJaDj5zUhY",
+   "words": [
+    "left"
    ]
   },
   "e9fa4cd293": {
@@ -14250,6 +14678,26 @@
     "joins"
    ]
   },
+  "fd8dface71": {
+   "companies": [
+    "OpenAI",
+    "SpaceX"
+   ],
+   "desc": "",
+   "id": "fd8dface71",
+   "newnames": [
+    "Polsia"
+   ],
+   "note": "",
+   "published": "2026-06-27",
+   "source": "20VC with Harry Stebbings",
+   "status": "todo",
+   "title": "OpenAI & SpaceX S1 Drops | Layoffs at Cloudflare & ClickUp | OpenRouter & Polsia Raise Mega Rounds",
+   "url": "https://www.youtube.com/watch?v=jhZsQb3YvDg",
+   "words": [
+    "raise"
+   ]
+  },
   "fdaef0ba77": {
    "companies": [
     "Apple"
@@ -14264,6 +14712,24 @@
    "url": "https://share.transistor.fm/s/55d28b37",
    "words": [
     "joins"
+   ]
+  },
+  "fdca37110a": {
+   "companies": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "desc": "",
+   "id": "fdca37110a",
+   "newnames": [],
+   "note": "動きではない(2021年の出来事の回顧インタビュー)",
+   "published": "2026-08-26",
+   "source": "Lenny's Podcast",
+   "status": "checked",
+   "title": "8 people left OpenAI to start Anthropic",
+   "url": "https://www.youtube.com/watch?v=lozILdmdZyQ",
+   "words": [
+    "left"
    ]
   },
   "fdd5abc915": {
@@ -14317,6 +14783,23 @@
    "url": "https://omny.fm/shows/odd-lots/how-wall-street-is-bracing-for-the-post-jensen-huang-nvidia-era",
    "words": [
     "resignation"
+   ]
+  },
+  "fe57a7364c": {
+   "companies": [
+    "DeepSeek"
+   ],
+   "desc": "",
+   "id": "fe57a7364c",
+   "newnames": [],
+   "note": "DeepSeek の出資はすでに inbox/money にある",
+   "published": "2026-07-27",
+   "source": "20VC with Harry Stebbings",
+   "status": "checked",
+   "title": "DeepSeek Raises at $50BN, Wall St's $725BN AI Question & The Rise of Open Source",
+   "url": "https://www.youtube.com/watch?v=LnzVsY7iEh4",
+   "words": [
+    "raises"
    ]
   },
   "fe9ac3eb3d": {
