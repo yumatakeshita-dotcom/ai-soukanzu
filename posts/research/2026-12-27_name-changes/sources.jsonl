@@ -1,0 +1,13 @@
+{"url": "https://en.wikipedia.org/wiki/Arm_Holdings", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 86057, "date": "2026-12-24", "file": "001_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/ASML", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 51977, "date": "2026-12-24", "file": "002_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Synopsys", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 58784, "date": "2026-12-24", "file": "003_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Lenovo", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 143869, "date": "2026-12-24", "file": "004_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/SK_Hynix", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 32734, "date": "2026-12-24", "file": "005_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Intel", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 216741, "date": "2026-12-24", "file": "006_en-wikipedia-org.txt"}
+{"url": "https://www.mattturck.com/databricks", "host": "www.mattturck.com", "via": "curl", "code": 200, "status": "ok", "chars": 50067, "date": "2026-12-24", "file": "007_www-mattturck-com.txt"}
+{"url": "https://en.wikipedia.org/wiki/Nvidia", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 172788, "date": "2026-12-24", "file": "008_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Qualcomm", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 117442, "date": "2026-12-24", "file": "009_en-wikipedia-org.txt"}
+{"url": "https://www.intel.com/content/www/us/en/history/museum-story-of-intel.html", "host": "www.intel.com", "via": "curl", "code": 403, "status": "blocked", "chars": 263, "date": "2026-12-24"}
+{"url": "https://www.arm.com/company/our-history", "host": "www.arm.com", "via": "curl", "code": 200, "status": "ok", "chars": 491, "date": "2026-12-24", "file": "010_www-arm-com.txt"}
+{"url": "https://www.asml.com/en/company/about-asml/history", "host": "www.asml.com", "via": "curl", "code": 200, "status": "ok", "chars": 8584, "date": "2026-12-24", "file": "011_www-asml-com.txt"}
+{"url": "https://www.synopsys.com/company/about-synopsys.html", "host": "www.synopsys.com", "via": "curl", "code": 404, "status": "blocked", "chars": 0, "date": "2026-12-24"}
