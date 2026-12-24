@@ -9,3 +9,9 @@
 - 公式の人事発表は各社のニュースページ(openai.com/news、anthropic.com/news、blog.google、about.fb.com/news、blogs.microsoft.com、nvidianews.nvidia.com)を直接開き、日付で探す。
 - 2023-10・2023-09 は通常検索・extendedとも月指定では拾えなかった(2026-12-24)。次は人名指定で試す。
 - 新着YouTubeはCNBCなど経済番組が多く、移籍の話は少ない。タイトルに人名と会社名があるものだけ開く。
+
+# 追記(2026-12-25)
+- 月だけ・役職だけでは当たらない。「その月に知っている移籍の人名+会社名」で探すと当たる(2023-09は Panos Panay で発見)。公式ブログの人事ページは直接取れないことが多いので、CNBC・Engadgetなど本文が読める報道で確かめる。
+- 当たりやすい手順: ①その月の大きな移籍を記憶・Wikipediaの人物ページ(年表)から候補にする ②「人名 会社 joins/leaves 年月」で検索 ③CNBCなど本文を WebFetch で開いて日付・役職を確認 ④本文が読めない2媒体目は note に「本文未確認」。
+- 2023-08 の候補の例: Dave Limp(Amazon退任→Blue Origin、発表は別月に注意)、Inflection・Mistral関連。2023-07以前は Wikipedia の会社・人物ページの「2023年」の節も手がかりにする。
+- 適時開示の役員人事は scripts/ir_moves_auto.py が、相関図にある会社のぶんを表から自動で inbox/moves/日付-ir-auto.json に足す(1通りに読めた行だけ。読めない行は inbox/ir/moves_todo-日付.md に残るので、毎回それを見て手で足す)。
