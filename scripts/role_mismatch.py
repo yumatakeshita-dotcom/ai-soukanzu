@@ -76,6 +76,26 @@ def run():
     return uniq
 
 
+def dates_8k():
+    """年表の行の日付と、出典の8-Kのファイル名の日付(8-Kの『最初の出来事の日』)がずれている行。
+    着任日・発効日で入れた行は、ずれて当然(説明に選任日などがあるか確かめる)。ずれていて説明にもないものが直す対象。"""
+    s = open(os.path.join(ROOT, "site", "data", "exectl.js"), encoding="utf-8").read()
+    out, cur = [], None
+    for line in s.split("\n"):
+        mk = re.match(r"^(\w+):\{\s*$", line)
+        if mk:
+            cur = mk.group(1)
+        for m in re.finditer(r"\{d:'([\d-]+)',t:'(\w+)',p:'([^']*)',en:'([^']*)'", line):
+            d, t, p, en = m.groups()
+            for fd in re.findall(r"sec\.gov/Archives/edgar/data/\d+/\d+/[a-z0-9]+-(\d{8})\.htm", line):
+                fd = f"{fd[:4]}-{fd[4:6]}-{fd[6:]}"
+                if fd != d and ("着任" in line or "発効" in line or "有効" in line or "就任" in line):
+                    continue  # 説明に着任・発効などの言葉がある行は、日付のずれが意図的
+                if fd != d:
+                    out.append((cur, p, d, fd))
+    return sorted(set(out))
+
+
 def main():
     rows = run()
     os.makedirs(OUT, exist_ok=True)
@@ -83,6 +103,9 @@ def main():
     L = [f"# 年表と相関図の役職の食い違い({jst.strftime('%Y-%m-%d')})", "",
          "読むだけの一覧です。自動では直しません。出典(年表の行の出典・会社の公式発表)を開いて確かめてから、手で足す形で直します。", ""]
     L += [f"- 件数: {len(rows)}", ""] + [f"- **{r[1]}**({r[0]}) / {r[2]}の図: 役職「{r[3]}」to={r[4]} → {r[5]}" for r in rows]
+    dd = dates_8k()
+    L += ["", f"## 年表の日付と8-Kのファイル名の日付のずれ(説明に着任・発効などの言葉がない行だけ。{len(dd)}件)", ""]
+    L += [f"- {c} / {p}: 年表 {d} ↔ 8-K {fd}。8-Kの本文の「実際に起きた日」を確かめ、ずれていれば実際の日に揃えて発表日を説明に添える" for c, p, d, fd in dd]
     open(path, "w", encoding="utf-8").write("\n".join(L) + "\n")
     return len(rows), path
 
