@@ -45,3 +45,7 @@
 - 公開のあと、`list_files` の結果を `python3 scripts/artifact_sha_check.py` に渡して、共有リンクとmainの違いを確かめる。ほかのスレッドが同じ共有リンクに公開していることがあるので、公開のたびに最新版(`live`)を取り直し、違うファイルだけ足す。
 - 公開するファイルの選び方(2026/12/24): `list_files` の結果を保存し `python3 scripts/artifact_publish_plan.py 結果.json [パスの一部]` で、共有リンクと中身が違うファイルだけを publish_files 用のJSONで出す。
 - 出資の出典の週次記録(2026/12/24): `python3 scripts/invest_src_stats.py` が `inbox/quality/invest_src_history.json` に 行数・公式/開示つき・格下げの数を足す。毎週の確かめ直し(日曜)のあとに実行する。出典を足す前の名前照合は `invest_src_from_money.py`(別名は `ALIAS`)。
+- 出資の出典の今後の手順(2026/12/24):
+  - 足す前の照合は2段階(公式の本文→報道の本文)。どちらにも名前がなければ足さない。`invest_src_from_money.py` が自動でやる。
+  - 日曜の回: `inbox/quality/invest_src_unchecked.md` の残り(BusinessWireだけの行・未確認の行)を会社ごとに公式サイトか報道で照合して付け替える。
+  - 週次の記録(`invest_src_history.json`)が4回分ほどたまってから、「確かさの一覧」に折れ線で出す。

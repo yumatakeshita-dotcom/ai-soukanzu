@@ -3,6 +3,7 @@
 
 対象: kind が「出資」で、confidence が「公式」か「開示」、src に URL があるもの。
 出資する側(from)は「・」「、」「,」「/」で分け、「(リード)」などのかっこと「ほか」は外す。
+2段階の確かめ(2026/12/24): まず公式の出典のページを開いて出資者名を探す。なければ同じ候補の別の出典(報道)で探し、あれば確かさ「報道」で足す。どちらにも無ければ足さない(見送りと表示)。
 足す先: site/data/investsrc.js の /*MONEY_SRC_START*/〜/*MONEY_SRC_END*/(行)と
         /*MONEY_DS_START*/〜/*MONEY_DS_END*/(出典)。足すだけ。すでにある行・キーは飛ばす。
 名前が相関図の点と合わない行は、画面では何も起きない(壊れない)。
@@ -133,7 +134,17 @@ def main():
                     continue
                 seen.add((inv, to, key))
                 if not a.no_verify and name_in_page(inv, src[0][1]) is not True:
-                    print(f"  見送り(出典の本文に名前が見つからない・開けない): {inv} → {to}")
+                    # 2段目: 同じ候補の別の出典(報道)の本文に名前があれば、確かさ「報道」で足す
+                    alt = next((x for x in src[1:] if name_in_page(inv, x[1]) is True), None)
+                    if not alt:
+                        print(f"  見送り(出典の本文に名前が見つからない・開けない): {inv} → {to}")
+                        continue
+                    akey = "im_" + hashlib.md5((alt[1] + "r").encode()).hexdigest()[:8]
+                    if f"{akey}:[" not in txt and akey not in seen:
+                        ds_lines.append(f" {akey}:[{q(alt[0] + '・報道')},{q(alt[1])},'r'],")
+                    seen.add(akey)
+                    print(f"  報道で足す(公式の本文には名前なし): {inv} → {to}")
+                    row_lines.append(f" [{q(inv)},{q(to)},['{akey}'],{q(note[:60] + ' (報道ベース)')},{q(today)}],")
                     continue
                 row_lines.append(f" [{q(inv)},{q(to)},['{key}'],{q(note[:60])},{q(today)}],")
     if not row_lines:
