@@ -179,6 +179,13 @@ def main():
         print('保存:', os.path.relpath(base + '.md', ROOT))
         if a.weekly or now.weekday() == 0:
             weekly(now, d)
+    if not a.no_write:  # 年表と相関図の役職の食い違い(2026/12/24追加。読むだけ。失敗しても止めない)
+        try:
+            import role_mismatch
+            k, pth = role_mismatch.main()
+            print(f'年表と相関図の役職の食い違い: {k}件 → {os.path.relpath(pth, ROOT)}')
+        except Exception as e:  # noqa: BLE001
+            print('役職の食い違いの確認は動かず:', str(e)[:80])
     sys.exit(1 if any(r[0] == '問題' for r in rows) else 0)
 
 

@@ -50,3 +50,8 @@
   - 日曜の回: `inbox/quality/invest_src_unchecked.md` の残り(BusinessWireだけの行・未確認の行)を会社ごとに公式サイトか報道で照合して付け替える。
   - 週次の記録(`invest_src_history.json`)が4回分ほどたまってから、「確かさの一覧」に折れ線で出す。
 - 出資の名前照合の決まり(2026/12/24): 全角半角と「株式会社」の有無は同じ扱い。別名(`ALIAS`)は同じ会社だと確かめられたものだけ。グループ会社・別ファンドは同じ扱いにしない(出資者名の直後に「銀行・キャピタル・証券・信託・アセット・ホールディングス・alternatives・bank」などが続く場合は別会社として、一致にしない)。例: 三菱UFJ銀行と三菱UFJキャピタル、Goldman Sachs と Goldman Sachs Alternatives。`--audit` は機械で読めるページしか照合できない(読めない行は人が目で確かめた記録を優先)。
+
+## 年表と相関図の役職の食い違い(2026/12/24追加)
+- `scripts/role_mismatch.py` が、幹部の年表(`site/data/exectl.js`)の最新の入社・退社(復帰も)と、同じ会社の相関図の人物の役職・`to` を比べ、合わないものを `inbox/quality/role_mismatch/日付.md` に一覧で出す(読むだけ。自動では書き換えない)。毎朝の品質チェック(`quality_check.py`、9:05)の最後に自動で動く。毎朝の更新では、この一覧を見て、出たものを年表の行の出典(8-Kや公式発表)で確かめてから、`site/index.html` の役職・説明を足す形で直す(退任・退社の記録は消さない)
+- 対象の会社は `COKEY`(openai・anthropic・nvidia・xai・gdm・amd)。年表に会社を足したら `COKEY` にも足す
+- 初回(2026/12/24)は2件(プリ氏=Nvidia、ノロッド氏=AMD)。8-Kで確かめて直した
