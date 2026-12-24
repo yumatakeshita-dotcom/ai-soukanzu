@@ -15,3 +15,4 @@
 - 当たりやすい手順: ①その月の大きな移籍を記憶・Wikipediaの人物ページ(年表)から候補にする ②「人名 会社 joins/leaves 年月」で検索 ③CNBCなど本文を WebFetch で開いて日付・役職を確認 ④本文が読めない2媒体目は note に「本文未確認」。
 - 2023-08 の候補の例: Dave Limp(Amazon退任→Blue Origin、発表は別月に注意)、Inflection・Mistral関連。2023-07以前は Wikipedia の会社・人物ページの「2023年」の節も手がかりにする。
 - 適時開示の役員人事は scripts/ir_moves_auto.py が、相関図にある会社のぶんを表から自動で inbox/moves/日付-ir-auto.json に足す(1通りに読めた行だけ。読めない行は inbox/ir/moves_todo-日付.md に残るので、毎回それを見て手で足す)。
+- (2026-12-25) ir_moves_auto.py は ir_watch.py の最後に自動で動く(毎朝の手順0bの中)。日本の人事係(火・金8:14、inbox/moves/日付-jp-hr.json)と同じ人・同じ会社が既にあれば足さない(名前+会社名で照合)。香港(HKEX)は、名前が1人だけで辞任か就任のどちらか1種類のときだけ自動、それ以外は inbox/ir/moves_todo-日付.md に残る。

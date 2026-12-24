@@ -554,6 +554,20 @@ def main():
         except Exception as e:  # noqa
             print('hkex_scan.py を動かせなかった:', str(e)[:100])
 
+    # 役員人事(相関図にある会社)を inbox/moves に自動で足す(2026/12/25追加)。1通りに読めない行は inbox/ir/moves_todo-日付.md に残る。
+    # 失敗しても ir_watch の結果には影響させない
+    if a.only is None:
+        try:
+            import subprocess
+            r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ir_moves_auto.py'), '--date', today],
+                               capture_output=True, timeout=600)
+            print('--- ir_moves_auto.py ---')
+            print(r.stdout.decode('utf-8', 'replace')[-800:])
+            if r.returncode:
+                print('ir_moves_auto.py が失敗(ir_watch の結果には影響なし):', r.stderr.decode('utf-8', 'replace')[-300:])
+        except Exception as e:  # noqa
+            print('ir_moves_auto.py を動かせなかった:', str(e)[:100])
+
 
 if __name__ == '__main__':
     main()

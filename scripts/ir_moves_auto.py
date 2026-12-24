@@ -82,6 +82,33 @@ def parse_rows(text):
     return out
 
 
+HK_NAME = re.compile(r'\b(?:Mr|Ms|Mrs|Dr|Prof)\.?\s+([A-Z][A-Za-z\-\']+(?:\s+[A-Z][A-Za-z\-\']+){1,3})')
+HK_VERB = [('resign', re.compile(r'\b(resign(?:s|ed|ation)?|retire[sd]?|retirement|step down)\b', re.I)),
+           ('appoint', re.compile(r'\b(appoint(?:s|ed|ment)?|re-?designat\w*|elect(?:ed)?)\b', re.I))]
+
+
+def parse_hk(text):
+    """HKEXの役員人事: 名前が1人だけ・動きが辞任か就任の1種類だけのときだけ読む。それ以外は None(手で確認)"""
+    t = nf(text)
+    body = t.split('By Order of the Board')[0]
+    body = re.split(r'\(Stock Code', body, 1)[-1]
+    names = {re.sub(r'\s+', ' ', n) for n in HK_NAME.findall(body)}
+    # 名前の一部だけの重なり(Mr. Lok Kam と Mr. Lok)は同一人物として束ねない=2人以上とみなす
+    if len(names) != 1:
+        return None
+    kinds = [k for k, rx in HK_VERB if rx.search(body)]
+    if len(kinds) != 1:
+        return None
+    m = re.search(r'(?:as|of)\s+(?:an?\s+|the\s+)?((?:Independent\s+)?(?:Non-executive\s+|Executive\s+)?(?:Chairman|Chief [A-Z][a-z]+ Officer|Director|President|Vice[- ]Chairman|CEO|CFO))', body)
+    if not m:
+        return None
+    role = re.sub(r'\s+', ' ', m.group(1)).strip()
+    name = names.pop()
+    if kinds[0] == 'resign':
+        return {'name': name, 'from': '%s(' + role + ')', 'to': '退任・引退', 'role': role + '(退任)'}
+    return {'name': name, 'from': '', 'to': '%s(' + role + ')', 'role': role + '(就任)'}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date')
@@ -89,15 +116,27 @@ def main():
     files = sorted(f for f in glob.glob(os.path.join(ROOT, 'inbox/ir/20??-??-??.json')))
     f = os.path.join(ROOT, 'inbox/ir/%s.json' % a.date) if a.date else files[-1]
     day = os.path.basename(f)[:-5]
-    items = [i for i in json.load(open(f, encoding='utf-8')).get('items', []) if i.get('cat') == '役員人事' and i.get('market', '').startswith('TDnet')]
-    used = set()
+    if not os.path.exists(f):
+        print('今日の開示記録なし:', f); return
+    allitems = [i for i in json.load(open(f, encoding='utf-8')).get('items', []) if i.get('cat') == '役員人事']
+    items = [i for i in allitems if i.get('market', '').startswith('TDnet')]
+    hk = [i for i in allitems if i.get('market', '').startswith('HKEX')]
+    used, have = set(), []
     for g in glob.glob(os.path.join(ROOT, 'inbox/moves/*.json')):
         try:
             for it in json.load(open(g, encoding='utf-8')).get('items', []):
                 for s in it.get('src', []):
                     used.add(s[1])
+                have.append((re.sub(r'\s+', '', nf(it.get('name_ja') or '')).lower(), re.sub(r'\s+', '', nf(it.get('name_en') or '')).lower(),
+                             nf(json.dumps([it.get('from'), it.get('to'), it.get('role')], ensure_ascii=False))))
         except Exception:
             pass
+
+    def dup(name, co):
+        # 同じ人・同じ会社が、日本の人事係など別の出典で既に入っていれば足さない
+        n = re.sub(r'\s+', '', nf(name)).lower()
+        short = re.sub(r'(株式会社|ホールディングス|ＨＤ|HD)', '', nf(co))
+        return any(n and n in (a, b) and short and short in blob for a, b, blob in have)
     new, todo = [], []
     for it in items:
         if it['url'] in used:
@@ -113,11 +152,25 @@ def main():
             if not r:
                 todo.append('- %s: %s の役職「%s」は1通りに分けられず(手で確認) %s' % (it['co'], name, tail, it['url'])); continue
             new_r, old_r = r
-            if new_r == old_r:
+            if new_r == old_r or dup(name, it['co']):
                 continue
             new.append({'name_en': '', 'name_ja': name, 'from': '%s(%s)' % (it['co'], old_r), 'to': '%s(%s)' % (it['co'], new_r),
                         'role': new_r, 'date': it['d'], 'note': '適時開示で確認(表の読み取りは自動・日付は異動の発効日と別)',
                         'src': [['適時開示(%s %s)' % (it['co'], it['d']), it['url']]], 'confidence': '開示'})
+    for it in hk:
+        if it['url'] in used:
+            continue
+        try:
+            r = parse_hk(pdf_text(it['url']))
+        except Exception as e:
+            todo.append('- %s(HKEX・%s): PDFを開けず %s' % (it['co'], it['title'][:50], it['url'])); continue
+        if not r or dup(r['name'], it['co']):
+            if not r:
+                todo.append('- %s(HKEX・%s): 1人・1通りに読めず(手で確認) %s' % (it['co'], it['title'][:50], it['url']))
+            continue
+        new.append({'name_en': r['name'], 'name_ja': '', 'from': r['from'].replace('%s', it['co']), 'to': r['to'].replace('%s', it['co']), 'role': r['role'],
+                    'date': it['d'], 'note': 'HKEX開示で確認(1人だけの発表を自動で読み取り)',
+                    'src': [['HKEX開示(%s %s)' % (it['co'], it['d']), it['url']]], 'confidence': '開示'})
     if new:
         out = os.path.join(ROOT, 'inbox/moves/%s-ir-auto.json' % day)
         n = 2
