@@ -40,6 +40,32 @@ def investors(frm):
     return out
 
 
+_PAGE = {}
+
+
+def page_text(url):
+    """出典のページを開いて本文の文字を返す(同じURLは1回だけ)。開けなければ None。"""
+    if url not in _PAGE:
+        import subprocess
+        try:
+            r = subprocess.run(["curl", "-sL", "-m", "40", "-A", "Mozilla/5.0", url], capture_output=True, timeout=60)
+            t = re.sub(r"<[^>]+>", " ", r.stdout.decode("utf-8", "ignore"))
+            t = re.sub(r"\s+", " ", t).lower()
+            _PAGE[url] = t if len(t) > 500 else None
+        except Exception:  # noqa: BLE001
+            _PAGE[url] = None
+    return _PAGE[url]
+
+
+def name_in_page(name, url):
+    """出資者の名前が出典の本文にあるか。True/False、ページが開けないときは None。"""
+    t = page_text(url)
+    if t is None:
+        return None
+    n = name.lower()
+    return n in t or (" " in n and " ".join(n.split()[:2]) in t)
+
+
 def q(s):
     return "'" + s.replace("\\", "\\\\").replace("'", "\\'") + "'"
 
@@ -47,8 +73,21 @@ def q(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--audit", action="store_true", help="すでに足した行の出資者名が出典の本文にあるか確かめる(読むだけ)")
+    ap.add_argument("--no-verify", action="store_true", help="本文の名前照合を飛ばす(使わない)")
     a = ap.parse_args()
     txt = open(FILE, encoding="utf-8").read()
+    if a.audit:
+        ds = dict(re.findall(r"(im_[0-9a-f]{8}):\['[^']*','([^']+)'", txt))
+        bad = 0
+        for inv, to, key in re.findall(r"\['([^']+)','([^']+)',\['(im_[0-9a-f]{8})'\]", txt):
+            if key in ds:
+                ok = name_in_page(inv, ds[key])
+                if ok is not True:
+                    bad += 1
+                    print(("本文に名前なし" if ok is False else "ページが開けない"), inv, "→", to, ds[key])
+        print(f"名前が確かめられなかった行: {bad}")
+        return 0
     have = set(re.findall(r"\['([^']+)','([^']+)',\['(?:im_[0-9a-f]+)", txt))
     today = jst.strftime("%Y/%m/%d")
     ds_lines, row_lines, seen = [], [], set()
@@ -74,6 +113,9 @@ def main():
                 if (inv, to) in have or (inv, to, key) in seen:
                     continue
                 seen.add((inv, to, key))
+                if not a.no_verify and name_in_page(inv, src[0][1]) is not True:
+                    print(f"  見送り(出典の本文に名前が見つからない・開けない): {inv} → {to}")
+                    continue
                 row_lines.append(f" [{q(inv)},{q(to)},['{key}'],{q(note[:60])},{q(today)}],")
     if not row_lines:
         print("足すものはありません")
