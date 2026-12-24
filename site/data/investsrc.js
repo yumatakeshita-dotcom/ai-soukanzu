@@ -122,6 +122,10 @@ const INVSRC_DS={
  im_6c9bd919:['Corma 公式ブログ(自社サイト 2026-11-16)','https://www.corma.ai/blog/three-months-in','o'],
  im_bc2c6344:['Halter 公式発表(自社サイト 2026-03-25)','https://www.halterhq.com/en-us/news/halter-raises-220m-in-series-e-to-accelerate-global-expansion-of-virtual-fencing','o'],
  im_1a8c415e:['Sardine 公式発表(自社サイト 2025-02-11)','https://www.sardine.ai/press/pr/fraud-and-compliance-productivity','o'],
+  im_b2670374:['Rendezvous Robotics 公式リリース PR Newswire(2026/10/28)','https://www.prnewswire.com/news-releases/rendezvous-robotics-raises-20-million-to-build-spacecraft-that-assemble-themselves-in-orbit-302921693.html','o'],
+ im_ad1b90a4:['TDnet(日本) ＳＢＩホールディングスの開示(2026-12-24)','https://www.release.tdnet.info/inbs/140120261224502648.pdf','f'],
+ im_6ef24994:['PR TIMES NeurestX(2026-12-23)','https://prtimes.jp/main/html/rd/p/000000002.000182696.html','o'],
+ im_f127a1cd:['PR TIMES LYKEION(2026-12-21)','https://prtimes.jp/main/html/rd/p/000000003.000172315.html','o'],
  /*MONEY_DS_END*/
  iv_cogc:['Cognition公式ブログ(2025/9/8、4億ドル超・評価額102億ドル。Founders Fundが主導。Lux Capitalと8VCは前の回を共同で主導したと記載)','https://cognition.ai/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents','o'],
  iv_cogd:['Cognition公式ブログ(2026/5/27、10億ドル超・評価額260億ドル。Lux Capital・General Catalyst・8VCが主導)','https://www.cognition.ai/blog/series-d','o'],
@@ -506,6 +510,13 @@ const INVSRC=[
  ['Sound Ventures','Goodfire',['im_ffb6505f'],'2億ドル(Series C。評価額21億ドルはSemafor報道ベース) 2026/12/15','2026/12/24'],
  ['Zanbato','Goodfire',['im_ffb6505f'],'2億ドル(Series C。評価額21億ドルはSemafor報道ベース) 2026/12/15','2026/12/24'],
  ['Qatar Investment Authority','Tractian',['im_b0c47394'],'非公開(10月の1.3億ドル・評価額14億ドルのSeries Dへの追加) 2026/12/21','2026/12/24'],
+  ['MaC Venture Capital','Rendezvous Robotics',['im_b2670374'],'$20M(シード・評価額は非公開) 2026/10/28','2026/12/25'],
+ ['Toyota Ventures','Rendezvous Robotics',['im_b2670374'],'$20M(シード・評価額は非公開) 2026/10/28','2026/12/25'],
+ ['University of Michigan Endowment','Rendezvous Robotics',['im_b2670374'],'$20M(シード・評価額は非公開) 2026/10/28','2026/12/25'],
+ ['Astera','Rendezvous Robotics',['im_b2670374'],'$20M(シード・評価額は非公開) 2026/10/28','2026/12/25'],
+ ['Industrious Ventures','Rendezvous Robotics',['im_b2670374'],'$20M(シード・評価額は非公開) 2026/10/28','2026/12/25'],
+ ['一般社団法人日本ディープラーニング協会','株式会社NeurestX',['im_6ef24994'],'金額非公表(発表ベース) 2026/12/23','2026/12/25'],
+ ['Abies Ventures Fund II 投資事業有限責任組合','LYKEION株式会社',['im_f127a1cd'],'金額非公表(発表ベース) 2026/12/21','2026/12/25'],
  /*MONEY_SRC_END*/
  /* 2026/11/29 Anthropic上場前後の株主(424B4で確認)。Class Nは議決権なし */
  ['Google','Anthropic',['v_ant424'],'上場と同時の私募で約100億ドル(120,481,927株・Class N)。上場後はClass Nの31.5%(1,774,959,745株)・資本全体の13.4%(議決権なし)。2026年3月の契約で最大200億ドルの追加枠があり、今回の100億ドル分を引いて残り100億ドル','2026/11/29'],
