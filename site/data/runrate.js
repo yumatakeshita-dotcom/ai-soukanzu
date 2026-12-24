@@ -5,8 +5,9 @@
    - このファイルを足した・変えたときは共有リンクのアーティファクトにも公開する */
 const RUNRATE={
  anthropic:{rows:[
-  ['売上ペース(年換算の売上、run-rate)','300億ドル超','2025年末は約90億ドル(会社の発表)','2026-04-06','決算の売上・利益ではなく、会社が公表した年換算の勢い。この発表の時点の数字で、その後の最新値ではない。年100万ドル超を使う法人顧客が1,000社超になったとも発表。']
- ],src:[['Anthropic「Anthropic expands Google and Broadcom compute deal」(2026-04-06、公式)','https://www.anthropic.com/news/google-broadcom-partnership-compute','o']]},
+  ['売上ペース(年換算の売上、run-rate)','470億ドル超','2026年5月上旬に到達(会社の発表)','2026-05-28','決算の売上・利益ではなく、会社が公表した年換算の勢い。650億ドル(Series H、評価額9,650億ドル)の資金調達の発表の中で「earlier this month」と書かれた数字。公式発表の最新値で、その後の値は会社が公表していない。'],
+  ['売上ペース(年換算の売上、run-rate)','300億ドル超','2025年末は約90億ドル(会社の発表)','2026-04-06','決算の売上・利益ではなく、会社が公表した年換算の勢い。過去の数字(2026年4月時点)。新しい値は上の行。年100万ドル超を使う法人顧客が1,000社超になったとも発表。']
+ ],src:[['Anthropic「Anthropic raises $65B Series H at $965B valuation」(2026-05-28、公式)','https://www.anthropic.com/news/series-h','o'],['Anthropic「Anthropic expands Google and Broadcom compute deal」(2026-04-06、公式)','https://www.anthropic.com/news/google-broadcom-partnership-compute','o']]},
  databricks:{rows:[
   ['売上ペース(年換算の売上、run-rate)','80億ドル超','前年比+70%超(2026年7〜9月の四半期。会社の発表)','2026-12-16','決算の売上・利益ではなく、会社が公表した年換算の勢い。非上場のため決算書は公開されていない。同じ発表で、40億ドルの資金調達(評価額2,360億ドル、TPG主導)も発表。']
  ],src:[['Databricks プレスリリース(2026-12-16、公式)','https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year','o']]}
