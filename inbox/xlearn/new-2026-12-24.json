@@ -1,0 +1,31 @@
+{
+ "new": [
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/animating-worlds/",
+   "text": "Animating worlds Research Dec 23, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/tngtech/multi-agent-rl-teaching-llms-to-coordinate",
+   "text": "Multi-Agent RL: Teaching LLMs to Coordinate tngtech • 2 days ago • 8"
+  },
+  {
+   "company": "Cohere",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "text": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse"
+  },
+  {
+   "company": "Databricks",
+   "url": "https://www.databricks.com/blog/mind-gap-between-rocket-ships-and-reality",
+   "text": "Data Strategy December 23, 2026 Mind the gap between rocket ships and reality 7 min read"
+  }
+ ],
+ "failed": [
+  [
+   "Perplexity",
+   "https://www.perplexity.ai/hub/blog",
+   "HTTP Error 403: Forbidden / curl 403"
+  ]
+ ]
+}
