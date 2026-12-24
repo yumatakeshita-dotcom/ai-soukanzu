@@ -50,7 +50,8 @@ def page_text(url):
         import subprocess
         try:
             r = subprocess.run(["curl", "-sL", "-m", "40", "-A", "Mozilla/5.0", url], capture_output=True, timeout=60)
-            t = re.sub(r"<[^>]+>", " ", r.stdout.decode("utf-8", "ignore"))
+            import html
+            t = html.unescape(re.sub(r"<[^>]+>", " ", r.stdout.decode("utf-8", "ignore")))
             t = re.sub(r"\s+", " ", t).lower()
             _PAGE[url] = t if len(t) > 500 else None
         except Exception:  # noqa: BLE001
@@ -58,32 +59,60 @@ def page_text(url):
     return _PAGE[url]
 
 
+# 別名は「同じ会社だと確かめられるもの」だけ。グループ会社・別ファンドは同じ扱いにしない
+# (例: 三菱UFJ銀行と三菱UFJキャピタル、Goldman Sachs と Goldman Sachs Alternatives)。
 ALIAS = {
     "a16z": ["andreessen horowitz"],
     "andreessen horowitz": ["a16z"],
-    "j.p. morgan": ["j.p morgan", "jpmorgan", "jp morgan", "j.p. morgan"],
+    "j.p. morgan": ["j.p morgan", "jpmorgan", "jp morgan"],
     "qia": ["qatar investment authority"],
     "qatar investment authority": ["qia"],
     "sequoia capital": ["sequoia"],
     "gv": ["google ventures"],
-    "nventures": ["nvidia ventures", "nvidia"],
-    "amd ventures": ["amd"],
-    "samsung next": ["samsung"],
+    "nventures": ["nvidia ventures"],
     "tiger global": ["tiger global management"],
+    "ソフトバンクグループ": ["softbank group"],
+    "softbank group": ["ソフトバンクグループ"],
+    "ソフトバンク・ビジョン・ファンド": ["softbank vision fund"],
+    "日本政策投資銀行": ["dbj", "development bank of japan"],
+    "ntt": ["日本電信電話"],
 }
-SUFFIX = re.compile(r"\s+(capital|ventures|partners|management|fund|group|investments?)$")
+# 末尾にあっても別会社にならない一般語(Capital・Ventures など)だけ外す。「銀行」「キャピタル」「アルタナティブ」などは外さない
+GENERIC_TAIL = re.compile(r"\s+(capital|ventures|partners|management|fund|group|investments?)$")
+GUARD = re.compile(r"(銀行|キャピタル|証券|信託|生命|保険|ベンチャー|アセット|インベストメント|ファンド|ホールディングス|グループ|リース|カード|ファイナンス|alternatives|asset|bank|securities|credit|trust|life|insurance|holdings)")
+LEGAL = re.compile(r"(株式会社|\(株\)|有限会社|合同会社|㈱)")
+
+
+def _norm(x):
+    import unicodedata
+    x = unicodedata.normalize("NFKC", x).lower()
+    return re.sub(r"\s+", " ", LEGAL.sub("", x)).strip()
 
 
 def name_in_page(name, url):
-    """出資者の名前(別名・末尾の Capital/Ventures を外した形も)が出典の本文にあるか。True/False、ページが開けないときは None。"""
+    """出資者の名前が出典の本文にあるか(全角半角・株式会社の有無は同じ扱い。別名は ALIAS の同一会社だけ)。
+    True/False、ページが開けないときは None。"""
     t = page_text(url)
     if t is None:
         return None
-    n = name.lower().strip()
-    cands = {n, SUFFIX.sub("", n)} | set(ALIAS.get(n, []))
-    if " " in n:
-        cands.add(" ".join(n.split()[:2]))
-    return any(c and c in t for c in cands)
+    t = _norm(t)
+    n = _norm(name)
+    base = GENERIC_TAIL.sub("", n)
+    cands = {n, base}
+    for al in ALIAS.get(n, []):
+        cands.add(_norm(al))
+    dropped = n[len(base):].strip()  # 外した末尾の語(例: capital)
+    for c in cands:
+        if not c or len(c) < 2:
+            continue
+        i = t.find(c)
+        while i >= 0:
+            rest = t[i + len(c):i + len(c) + 30].lstrip(" ・")
+            # 直後に「別会社を示す語」が続く場合は同じ出資者とみなさない(グループ会社・別ファンド)
+            if not GUARD.match(rest) or (dropped and c == base and rest.startswith(dropped)):
+                return True
+            i = t.find(c, i + 1)
+    return False
 
 
 def q(s):
