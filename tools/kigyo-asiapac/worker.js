@@ -2596,7 +2596,10 @@ var worker_default = {
       return async (path) => {
         const [db, key] = getDb(path);
         if (!db) return null;
-        if (ver === void 0) ver = JSON.parse(await cachedGet("ver:" + tag + (key.startsWith("/n/") ? "n" : "c"), 600, async () => JSON.stringify(await db.prepare(`SELECT v, z FROM ${tv} ORDER BY v DESC LIMIT 1`).first().catch(() => null))));
+        if (!ver) { /* verfix */
+          const t = await cachedGet("ver:" + tag + (key.startsWith("/n/") ? "n" : "c"), 600, async () => { const x = await db.prepare(`SELECT v, z FROM ${tv} ORDER BY v DESC LIMIT 1`).first().catch(() => null); return x ? JSON.stringify(x) : void 0; });
+          ver = t ? JSON.parse(t) : void 0;
+        }
         if (!ver) return null;
         return await cachedGet("f:" + tag + ":" + ver.v + key, 86400, async () => {
           const d = await db.prepare(`SELECT data FROM ${tf} WHERE path = ?`).bind(`/${ver.v}${key}`).first("data").catch(() => void 0);
