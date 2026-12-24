@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Instinct",
+   "company_ja": "インスティンクト",
+   "founded": "",
+   "hq": "サンフランシスコ(報道)",
+   "what": "電話・文字で頼める個人向けAIエージェント",
+   "people": [
+    {
+     "name": "Noah Shinn",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "TechCrunch(2026-09-28)",
+       "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Sequoia Capital・Benchmark・Coatue",
+     "round": "シリーズC(主導)",
+     "amount": "$10億・評価額$100億(報道ベース。Dealroomは$64.7億と食い違う)",
+     "src": [
+      [
+       "TechCrunch(2026-09-28)",
+       "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation"
+      ],
+      [
+       "AI Weekly(2026-09)",
+       "https://aiweekly.co/alerts/instinct-raises-1b-series-c-at-10b-for-personal-ai-agent"
+      ]
+     ]
+    }
+   ],
+   "partners": [],
+   "note": "約1か月前のシリーズB(評価額$25億)の約4倍。設立年・前職は本文で確認できず空欄",
+   "src": [
+    [
+     "TechCrunch(2026-09-28)",
+     "https://techcrunch.com/2026/09/28/viral-ai-agent-instinct-raises-1b-series-c-at-a-10b-valuation"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Polsia",
+   "company_ja": "ポルシア",
+   "founded": "",
+   "hq": "",
+   "what": "AIが会社を作り運営する基盤",
+   "people": [
+    {
+     "name": "Ben Cera",
+     "role": "創業者(1人運営と本人が発言)",
+     "prev": "",
+     "src": [
+      [
+       "Pulse 2.0(2026-05-25)",
+       "https://pulse2.com/polsia-30-million-at-250-million-valuation-raised-for-ai-operations-platform/amp/"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Sound Ventures・True Ventures・Offline Ventures・Adjacent・Tekton Ventures・Drysdale Ventures・Vaynerfund・個人投資家",
+     "round": "シリーズA(主導は記載なし)",
+     "amount": "$3,000万・評価額$2.5億(報道ベース)",
+     "src": [
+      [
+       "Pulse 2.0(2026-05-25)",
+       "https://pulse2.com/polsia-30-million-at-250-million-valuation-raised-for-ai-operations-platform/amp/"
+      ],
+      [
+       "noqta(2026-05)",
+       "https://www.noqta.tn/en/news/polsia-ai-autonomous-company-30m-funding-2026"
+      ]
+     ]
+    }
+   ],
+   "partners": [],
+   "note": "年間売上ペースは約$1,000万に近いと創業者が発言(未検証)。本社・設立年・前職は未確認",
+   "src": [
+    [
+     "Pulse 2.0(2026-05-25)",
+     "https://pulse2.com/polsia-30-million-at-250-million-valuation-raised-for-ai-operations-platform/amp/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Mujin",
+   "company_ja": "ムジン",
+   "founded": "",
+   "hq": "日本",
+   "what": "物流・工場向けのAIロボット制御",
+   "people": [],
+   "investors": [
+    {
+     "name": "NTTグループ(主導)・カタール投資庁(共同主導)・三菱HCキャピタルリアルティ・Salesforce Ventures",
+     "round": "シリーズD 第1クローズ(2025-12-02)",
+     "amount": "合計$2.33億(株式$1.33億+借入$1億)。報道の検索要約ベース、BusinessWire本文は403で未確認",
+     "src": [
+      [
+       "BusinessWire(2025-12-02)",
+       "https://www.businesswire.com/news/home/20251202560677/en"
+      ]
+     ]
+    }
+   ],
+   "partners": [],
+   "note": "第2クローズ(約112億円)の報道はTech Startupsのみで、デンソー・ヒューリック等の参加は他で確認できず。本文未確認が多い",
+   "src": [
+    [
+     "BusinessWire(2025-12-02)",
+     "https://www.businesswire.com/news/home/20251202560677/en"
+    ],
+    [
+     "Tech Startups(2026-12-22)",
+     "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "処理済み: なし(requests.txtなし)。対象選び: inbox/money 12/24-25 の候補から本体に載っていない3社。Xの対象アカウント(deep)228件。記事からたどったXの投稿0件(対象アカウントの投稿0件)。Mujinの人物・設立年は未確認。Miro・SSIは本体に既出のため外した。"
+}
