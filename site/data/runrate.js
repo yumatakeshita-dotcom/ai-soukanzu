@@ -4,6 +4,9 @@
    - 画面は runrateHtml()(index.html の会社の概要から呼ぶ)。決算の「増減と理由」(earnings.js)とは別ファイル。
    - このファイルを足した・変えたときは共有リンクのアーティファクトにも公開する */
 const RUNRATE={
+ anthropic:{rows:[
+  ['売上ペース(年換算の売上、run-rate)','300億ドル超','2025年末は約90億ドル(会社の発表)','2026-04-06','決算の売上・利益ではなく、会社が公表した年換算の勢い。この発表の時点の数字で、その後の最新値ではない。年100万ドル超を使う法人顧客が1,000社超になったとも発表。']
+ ],src:[['Anthropic「Anthropic expands Google and Broadcom compute deal」(2026-04-06、公式)','https://www.anthropic.com/news/google-broadcom-partnership-compute','o']]},
  databricks:{rows:[
   ['売上ペース(年換算の売上、run-rate)','80億ドル超','前年比+70%超(2026年7〜9月の四半期。会社の発表)','2026-12-16','決算の売上・利益ではなく、会社が公表した年換算の勢い。非上場のため決算書は公開されていない。同じ発表で、40億ドルの資金調達(評価額2,360億ドル、TPG主導)も発表。']
  ],src:[['Databricks プレスリリース(2026-12-16、公式)','https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year','o']]}
