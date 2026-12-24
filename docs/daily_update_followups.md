@@ -39,3 +39,7 @@
 - `--draft` に `--confirm 行の名前の一部` を付けると、確定の書き足し方(`--touch` と「確定 日付」)も出す
 - 検索語の当たり外れ(`--log`)は、まだ記録が少ない。**数日分(目安5日)たまってから**、毎日更新の中で `--stats` を見て、当たりが続く語を `docs/daily_search_terms.txt` に足す(元の行は残す)。それまでは記録だけ
 - この仕組みは、2026/12/25 の回で実際に動くのを見てから次を決める
+
+## 毎朝の取り込み(調査の新着)の注意(2026/12/24追加)
+- commit は `site/data/finds.js` `site/data/relnews.js` `site/index.html` だけを `git add` する。`inbox/gemini/usage.jsonl` は別の記録なので一緒に入れない(2026/12/24は誤って一緒に入った)。
+- 公開のあと、`list_files` の結果を `python3 scripts/artifact_sha_check.py` に渡して、共有リンクとmainの違いを確かめる。ほかのスレッドが同じ共有リンクに公開していることがあるので、公開のたびに最新版(`live`)を取り直し、違うファイルだけ足す。
