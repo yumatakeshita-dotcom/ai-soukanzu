@@ -1,0 +1,277 @@
+https://en.wikipedia.org/wiki/Attention_Is_All_You_Need
+
+Attention Is All You Need - Wikipedia 
+ Jump to content 
+ Search 
+ Search 
+ Donate 
+ Create account 
+ Log in 
+ Personal tools 
+ Donate 
+ Create account 
+ Log in 
+ Attention Is All You Need 
+ 17 languages 
+ العربية 
+ Català 
+ Deutsch 
+ Español 
+ فارسی 
+ עברית 
+ Հայերեն 
+ 日本語 
+ 한국어 
+ မြန်မာဘာသာ 
+ Português 
+ Русский 
+ Српски / srpski 
+ Türkçe 
+ Українська 
+ 文言 
+ 中文 
+ Edit links 
+ From Wikipedia, the free encyclopedia 
+ 2017 paper conceptualizing the transformer-based deep learning architecture 
+ "},"participants":{"wt":"{{Plain list|\n* [[Ashish Vaswani]]\n* [[Noam Shazeer]]\n* Niki Parmar\n* Jakob Uszkoreit\n* [[Llion Jones]]\n* [[Aidan Gomez]]\n* Łukasz Kaiser\n* Illia Polosukhin\n}}"},"partners":{"wt":""},"budget":{"wt":""},"funding":{"wt":""},"start":{"wt":"{{start date and age|2017|06|12}}"},"end":{"wt":""},"website":{"wt":"{{Official URL}}"}},"i":0}}]}'> "Attention Is All You Need" 
+ An illustration of main components of the transformer model from the paper 
+ Project type Artificial intelligence research 
+ Sponsors Google 
+ Objective Provide a novel approach to train AI 
+ Participants 
+ Ashish Vaswani 
+ Noam Shazeer 
+ Niki Parmar
+ Jakob Uszkoreit
+ Llion Jones 
+ Aidan Gomez 
+ Łukasz Kaiser
+ Illia Polosukhin
+ Duration June 12, 2017 ; 9 years ago ( 2017-06-12 ) – 
+ Website papers .nips .cc /paper /7181-attention-is-all-you-need 
+ " Attention Is All You Need " [ 1 ] is a 2017 research paper on machine learning authored by eight scientists and engineers working at Google . The paper introduced a new deep learning architecture known as the transformer , based on the attention mechanism proposed in 2014 by Bahdanau et al. [ 2 ] The transformer approach it describes has become the main architecture of a wide variety of artificial intelligence systems, including large language models . [ 3 ] [ 4 ] At the time, the focus of the research was on improving Seq2seq techniques for machine translation , but the authors went further in the paper, foreseeing the technique's potential for other tasks like question answering and what is now known as multimodal generative AI . [ 1 ] 
+ Some early examples on which the team tried their Transformer architecture included English-to-German translation, generating Wikipedia articles on "The Transformer", and parsing . These convinced the team that the Transformer is a general-purpose language model, and not just good for translation. [ 5 ] 
+ As of 2026 , [ update ] the paper has been cited more than 150,000 times, placing it among the top ten most-cited papers of the 21st century. [ 6 ] After the paper was published by Google, each of the eight authors left the company to join other companies or to found startups .
+ Background
+ [ edit ] 
+ The authors of the paper are Ashish Vaswani , Noam Shazeer , Niki Parmar, Jakob Uszkoreit, Llion Jones , Aidan Gomez , Łukasz Kaiser, and Illia Polosukhin. All eight authors were "equal contributors" to the paper; the listed order was randomized (according to the paper itself). After the paper, each of the authors left Google to join other companies or to found startups . [ 7 ] [ 8 ] 
+ The paper's title is a reference to the song " All You Need Is Love " by the Beatles . [ 9 ] The name "Transformer" was picked because Jakob Uszkoreit, one of the paper's authors, liked the sound of that word. [ 5 ] An early design document was titled "Transformers: Iterative Self-Attention and Processing for Various Tasks", and included an illustration of six characters from the Transformers franchise. The team was named Team Transformer. [ 9 ] 
+ Methods discussed and introduced
+ [ edit ] 
+ The paper is best known for introducing the Transformer architecture, which underlies most modern large language models (LLMs). [ 10 ] A key reason why the architecture is preferred by most modern LLMs is the parallelizability of the architecture over its predecessors. This ensures that the operations necessary for training can be accelerated on a GPU , allowing both faster training times and models of bigger sizes to be trained.
+ The paper introduced the following mechanisms as part of the development of the transformer architecture.
+ Scaled dot-product attention and self-attention
+ [ edit ] 
+ The use of the scaled dot-product attention and self-attention mechanism instead of a recurrent neural network (RNN) or long short-term memory (which rely on recurrence) allows for better performance as described in the following paragraph. The paper described the scaled dot-product attention as follows:
+ A t t e n t i o n ( Q u e r y , K e y , V a l u e ) := s o f t m a x ( Q u e r y ⋅ K e y T d k ) ⋅ V a l u e 
+ where Q u e r y , K e y , V a l u e are respectively the query, key, value matrices, and d k is the dimension of the queries and keys, corresponding to the number of columns in their matrices.
+ Here, the softmax function is applied row-wise: let S c o r e := Q u e r y ⋅ K e y T / d k and W e i g h t := s o f t m a x ( S c o r e ) , then the element at row i and column j in the W e i g h t matrix is calculated as
+ W e i g h t i j = exp ⁡ ( S c o r e i j ) ∑ k = 1 m exp ⁡ ( S c o r e i k ) ,
+ where m is the number of columns and rows in the S c o r e and W e i g h t matrices, respectively, corresponding to the length of the context window.
+ Since the model relies on Query, Key, and Value matrices that come from the same source (i.e., the input sequence or context window), this eliminates the need for RNNs, completely ensuring parallelizability for the architecture. This differs from the original form of the Attention mechanism introduced in 2014. Additionally, the paper discusses the use of an additional scaling factor that was found to be most effective with respect to the dimension of the key vectors (represented as d k and initially set to 64 within the paper) in the manner shown above.
+ Cross-attention
+ [ edit ] 
+ In the specific context of translation, which the paper focused on, the Query matrix is usually represented in embeddings corresponding to the target language, while the Key and Value matrices correspond to the source language. In the paper, this form of attention is called encoder-decoder attention ; another common name is cross-attention . More specifically, the authors state that “in ‘encoder-decoder attention’ layers, the queries come from the previous decoder layer, and the memory keys and values come from the output of the encoder”. In analogy with the seq2seq approach (see below), the encoder hereby consumes the source language sequence, while the decoder autoregressively consumes and produces the target language sequence.
+ Multi-head attention
+ [ edit ] 
+ In the self-attention mechanism, queries (Q), keys (K), and values (V) are dynamically generated for each input sequence (typically limited by the size of the context window), allowing the model to focus on different parts of the input sequence at different steps. Multi-head attention enhances this process by introducing multiple parallel attention heads. Each attention head learns different linear projections of the Q, K, and V matrices. This allows the model to capture different aspects of the relationships between words in the sequence simultaneously, rather than focusing on a single aspect.
+ By doing this, multi-head attention ensures that the input embeddings are updated from a more varied and diverse set of perspectives. After the attention outputs from all heads are calculated, they are concatenated and passed through a final linear transformation to generate the output.
+ Positional encoding
+ [ edit ] 
+ Main article: Positional encoding 
+ Since the Transformer does not rely on recurrence or convolution of the text in order to perform encoding and decoding, the paper relied on the use of sine and cosine wave functions to encode the position of the token into the embedding. The methods introduced in the paper are discussed below:
+ P E ( p o s , 2 i ) = sin ⁡ ( p o s / 10000 2 i / d m o d e l ) 
+ P E ( p o s , 2 i + 1 ) = cos ⁡ ( p o s / 10000 2 i / d m o d e l ) 
+ wherein p o s , i , d m o d e l correspond to the position of the word, the current dimension index, and the dimension of the model, respectively. The sine function is used for even indices of the embedding while the cosine function is used for odd indices. The resultant P E embedding is then added to the word at that corresponding position with respect to the current context window. The paper specifically comments on why this method was chosen describing:
+ We chose the sinusoidal version because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training. [ 1 ] 
+ Historical context
+ [ edit ] 
+ Main articles: Transformer (deep learning) § History , and Seq2seq § History 
+ This section's style of writing may not reflect the encyclopedic tone used on Wikipedia . See Wikipedia's guide to writing better articles for suggestions. ( February 2026 ) ( Learn how and when to remove this message ) 
+ See also: Timeline of machine learning 
+ Predecessors
+ [ edit ] 
+ Before transformers, recurrent neural networks (RNNs) were widely used for sequence modelling and generation. A well-cited early example was the Elman network (1990). In theory, the information from one token can propagate arbitrarily far down the sequence, but in practice the vanishing-gradient problem leaves the model's state at the end of a long sentence without precise, extractable information about preceding tokens.
+ A key breakthrough was LSTM (originally described in a 1995 technical report and formally published in 1997), [ 11 ] [ note 1 ] an RNN that introduced gating mechanisms to mitigate the vanishing gradient problem, allowing efficient learning of long-sequence modelling. One key architectural element was the use of multiplicative gating units , in which the outputs of some neurons modulate the outputs of others. These multiplicative units are conceptually distinct from the additive attention mechanism later introduced for sequence-to-sequence models.
+ [ 12 ] Neural networks using multiplicative units were later called sigma-pi networks [ 13 ] or higher-order networks . [ 14 ] LSTM became the standard architecture for long sequence modelling until the 2017 publication of transformers. However, LSTM still used sequential processing, like most other RNNs. [ note 2 ] Specifically, RNNs operate one token at a time from first to last; they cannot operate in parallel over all tokens in a sequence.
+ Transformers allow parallel processing of tokens during training, but standard self-attention has computational and memory costs that grow quadratically with sequence length.
+ Attention with seq2seq
+ [ edit ] 
+ Main article: Seq2seq § History 
+ The idea of encoder–decoder sequence transduction had been developed in the early 2010s; commonly cited as the originators that produced seq2seq are two concurrently published papers from 2014. [ 15 ] [ 16 ] [ original research? ] 
+ A 380M-parameter model for machine translation uses two long short-term memories (LSTM). [ 16 ] Its architecture consists of two parts. The encoder is an LSTM that takes in a sequence of tokens and turns it into a vector. The decoder is another LSTM that converts the vector into a sequence of tokens. Similarly, another 130M-parameter model used gated recurrent units (GRU) instead of LSTM. [ 15 ] Later research showed that GRUs are neither better nor worse than LSTMs for seq2seq. [ 17 ] [ 18 ] 
+ These early seq2seq models had no attention mechanism, and the state vector is accessible only after the last word of the source text was processed. Although in theory such a vector retains the information about the whole original sentence, in practice the information is poorly preserved. This is because the input is processed sequentially by one recurrent network into a fixed -size output vector, which is then processed by another recurrent network into an output. If the input is long, then the output vector would not be able to contain all relevant information, degrading the output. As evidence, reversing the input sentence improved seq2seq translation. [ 19 ] 
+ The RNN search model introduced an attention mechanism to seq2seq for machine translation to solve the bottleneck problem (of the fixed-size output vector), allowing the model to process long-distance dependencies more easily. The name is because it "emulates searching through a source sentence during decoding a translation". [ 2 ] 
+ The relative performances were compared between global (that of RNN search ) and local (sliding window) attention model architectures for machine translation, finding that mixed attention had higher quality than global attention, while local attention reduced translation time. [ 20 ] 
+ In 2016, Google Translate was revamped to Google Neural Machine Translation , which replaced the previous model based on statistical machine translation . The GNMT system was a sequence-to-sequence model with eight LSTM layers in its encoder and eight in its decoder. The first encoder layer was bidirectional, the remaining seven encoder layers were unidirectional, and all eight decoder layers were unidirectional. [ 21 ] It took nine months to develop, and it outperformed the statistical approach, which took ten years to develop. [ 22 ] 
+ Parallelizing attention
+ [ edit ] 
+ Main article: Attention (machine learning) § History 
+ Seq2seq models with attention (including self-attention) still suffered from the same issue with recurrent networks, which is that they are hard to parallelize , which prevented them from being accelerated on GPUs. In 2016, decomposable attention applied a self-attention mechanism to feedforward networks , which are easy to parallelize, and achieved state-of-the-art ( SOTA ) results in textual entailment with an order of magnitude fewer parameters than LSTMs. [ 23 ] One of its authors, Jakob Uszkoreit, suspected that attention without recurrence would be sufficient for language translation, thus the title "attention is All you need". [ 24 ] That hypothesis was against conventional wisdom at the time, and even his father Hans Uszkoreit , a well-known computational linguist, was skeptical. [ 24 ] In the same year, self-attention (called intra-attention or intra-sentence attention ) was proposed for LSTMs. [ 25 ] 
+ The original encoder–decoder Transformer was introduced in the paper " Attention Is All You Need ," submitted to arXiv on 2017-06-12. At the time, the focus of the research was on improving seq2seq for machine translation , by removing its recurrence to process all tokens in parallel, but preserving its dot-product attention mechanism to keep its text processing performance. [ 1 ] This led to the introduction of a multi-head attention model that was easier to parallelize due to the use of independent heads and the lack of recurrence. Its parallelizability was an important factor to its widespread use in large neural networks. [ 26 ] 
+ AI boom era
+ [ edit ] 
+ Soon after developing the Transformer, researchers at Google used a decoder-only variation to generate fictitious Wikipedia articles. [ 27 ] Transformer architecture is now used alongside many generative models that contribute to the ongoing AI boom .
+ The "reference implementation" of the original Transformer was written in a TensorFlow library. [ 28 ] [ 29 ] In language modelling, ELMo (2018) was a bi-directional LSTM that produces contextualized word embeddings , improving upon the line of research from bag of words and word2vec . It was followed by BERT (2018), an encoder-only transformer model. [ 30 ] In October 2019, Google started using BERT to process search queries. [ 31 ] In 2020, Google Translate replaced the previous RNN-encoder–RNN-decoder model by a transformer-encoder–RNN-decoder model. [ 32 ] [ non-primary source needed ] 
+ Starting in 2018, the OpenAI GPT series of decoder-only transformers became state of the art in natural language generation . At the end of 2022, ChatGPT , a chatbot based on a fine-tuned variant of GPT-3.5, became unexpectedly [ 33 ] [ 34 ] popular, triggering a boom around large language models . [ 35 ] 
+ Transformers have been applied in modalities beyond text. Four days after the publication of "Attention is All You Need", a multimodal transformer architecture, MultiModel, was published by most authors of that paper. [ 36 ] The vision transformer adapts the architecture to images by processing image patches as a sequence of tokens. [ 37 ] Transformer models are also used in systems for image and video generation, although these systems differ in how they represent and process their inputs and outputs.
+ Training
+ [ edit ] 
+ This section relies excessively on references to primary sources . Please improve this section by adding secondary or tertiary sources . 
+ Find sources: "Attention Is All You Need" – news · newspapers · books · scholar · JSTOR ( February 2026 ) ( Learn how and when to remove this message ) 
+ While the primary focus of the paper at the time was to improve machine translation, the paper also discussed the use of the architecture on English Constituency Parsing , both with limited and large-sized datasets, achieving a high-score without specific tuning for the task indicating the promising nature of the model for use in a wide-variety of general purpose of seq2seq tasks. [ 38 ] 
+ Dataset - The English-to-German translation model was trained on the 2014 WMT (Workshop on Statistical Machine Translation) English-German dataset, consisting of nearly 4.5 million sentences derived from TED Talks and high-quality news articles. A separate translation model was trained on the much larger 2014 WMT English-French dataset, consisting of 36 million sentences. Both datasets were encoded with byte-pair encoding .
+ Hardware - The models were trained using 8 NVIDIA P100 GPUs . The base models were trained for 100,000 steps, and the big models were trained for 300,000 steps - each step taking about 0.4 seconds to complete for the base models and 1.0 seconds for the big models. The base model was trained for a total of 12 hours, and the big model was trained for a total of 3.5 days. Both the base and big models outperform the 2017 state-of-the-art in both English-German and English-French, while achieving the comparatively lowest training cost. [ 1 ] 
+ Hyperparameters and regularization - For their 100M-parameter Transformer model, the authors increased the learning rate linearly for the first 4000 (warmup) steps and decreased it proportionally to the inverse square root of the current step number. Dropout layers were applied to the output of each sub-layer before normalization, the sums of the embeddings, and the positional encodings. The dropout rate was set to 0.1. Label smoothing was applied with a value of 0.1, which "improves accuracy and BLEU score". [ 1 ] 
+ See also
+ [ edit ] 
+ History of artificial intelligence 
+ List of large language models 
+ Notes
+ [ edit ] 
+ ↑ Gated recurrent units (2014) further reduced its complexity. 
+ ↑ Some architectures, such as RWKV (Receptance Weighted Key Value) or state space models, avoid the issue. 
+ References
+ [ edit ] 
+ {{Cite news|last=Murgia|first=Madhumita|date=23 July 2023|title=Transformers: the Google scientists who pioneered an AI revolution|work=[[Financial Times]]|url=https://www.ft.com/content/37bb01af-ee46-4483-982f-ef3921436a50|url-status=live|access-date=2024-03-22|archive-url=https://web.archive.org/web/20230723040944/https://www.ft.com/content/37bb01af-ee46-4483-982f-ef3921436a50|archive-date=2023-07-23}}</ref>"}},"i":0}}]}'> 1 2 3 4 5 6 Vaswani, Ashish ; Shazeer, Noam ; Parmar, Niki; Uszkoreit, Jakob; Jones, Llion; Gomez, Aidan N ; Kaiser, Łukasz; Polosukhin, Illia (December 2017). Attention is All you Need (PDF) . 31st Conference on Neural Information Processing Systems (NIPS). Advances in Neural Information Processing Systems. Vol. 30. Curran Associates, Inc. arXiv : 1706.03762 . doi : 10.48550/arXiv.1706.03762 . ISBN 978-1-5108-6096-4 . 
+ 1 2 Bahdanau, Dzmitry; Cho, Kyunghyun; Bengio, Yoshua (19 May 2016). "Neural Machine Translation by Jointly Learning to Align and Translate". arXiv : 1409.0473 [ cs.CL ]. 
+ ↑ Shinde, Gitanjali; Wasatkar, Namrata; Mahalle, Parikshit (6 June 2024). Data-Centric Artificial Intelligence for Multidisciplinary Applications . CRC Press . p. 75. ISBN 9781040031131 . Archived from the original on 19 August 2024 . Retrieved 19 August 2024 . 
+ ↑ Murgia, Madhumita (23 July 2023). "Transformers: the Google scientists who pioneered an AI revolution" . Financial Times . Archived from the original on 23 July 2023 . Retrieved 22 March 2024 . 
+ 1 2 Marche, Stephen (23 August 2024). "Was Linguistic A.I. Created by Accident?" . The New Yorker . Condé Nast . ISSN 0028-792X . OCLC 320541675 . Archived from the original on 23 August 2024 . Retrieved 24 August 2024 . 
+ ↑ Pearson, Helen; Ledford, Heidi; Hutson, Matthew; Van Noorden, Richard (15 April 2025). "Exclusive: the most-cited papers of the twenty-first century" . Nature . 640 (8059): 588– 592. Bibcode : 2025Natur.640..588P . doi : 10.1038/d41586-025-01125-9 . PMID 40234577 . Archived from the original on 18 April 2025 . Retrieved 18 April 2025 . 
+ ↑ Murgia, Madhumita (23 July 2023). "Transformers: the Google scientists who pioneered an AI revolution" . Financial Times . Archived from the original on 23 February 2024 . Retrieved 22 March 2025 . 
+ ↑ "Meet the $4 Billion AI Superstars That Google Lost" . Bloomberg . 13 July 2023. Archived from the original on 20 August 2023 . Retrieved 26 January 2024 – via www.bloomberg.com. 
+ 1 2 Levy, Steven. "8 Google Employees Invented Modern AI. Here's the Inside Story" . Wired . ISSN 1059-1028 . Archived from the original on 20 March 2024 . Retrieved 20 March 2024 . 
+ ↑ Ciaramella, Alberto ; Ciaramella, Marco (2024). Introduction to Artificial Intelligence : from data analysis to generative AI . Intellisemantic Editions. pp. 153– 156, 196. ISBN 978-88-947876-0-3 . 
+ ↑ Hochreiter, Sepp ; Schmidhuber, Jürgen (November 1997). "Long Short-Term Memory". Neural Computation . 9 (8): 1735– 1780. doi : 10.1162/neco.1997.9.8.1735 . PMID 9377276 . 
+ ↑ Feldman, J; Ballard, D (September 1982). "Connectionist models and their properties". Cognitive Science . 6 (3): 205– 254. doi : 10.1016/S0364-0213(82)80001-3 . 
+ ↑ Rumelhart, David E.; Hinton, Geoffrey E.; McClelland, James L. (1986). "Interactive Processes in Speech Perception". Parallel Distributed Processing . doi : 10.7551/mitpress/5236.003.0005 . ISBN 978-0-262-29140-8 . 
+ ↑ Giles, C. Lee; Maxwell, Tom (December 1987). "Learning, invariance, and generalization in high-order neural networks". Applied Optics . 26 (23): 4972– 4978. doi : 10.1364/AO.26.004972 . PMID 20523475 . 
+ 1 2 Cho, Kyunghyun; van Merriënboer, Bart; Gulcehre, Caglar; Bahdanau, Dzmitry; Bougares, Fethi; Schwenk, Holger; Bengio, Yoshua (October 2014). "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation" . In Moschitti, Alessandro; Pang, Bo; Daelemans, Walter (eds.). Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP) . Doha, Qatar: Association for Computational Linguistics. pp. 1724– 1734. arXiv : 1406.1078 . doi : 10.3115/v1/D14-1179 . Archived from the original on 6 September 2024 . Retrieved 9 August 2024 . 
+ 1 2 Sutskever, Ilya; Vinyals, Oriol; Le, Quoc Viet (14 December 2014). "Sequence to sequence learning with neural networks". arXiv : 1409.3215 [ cs.CL ]. [first version posted to arXiv on 10 Sep 2014] 
+ ↑ Chung, Junyoung; Gulcehre, Caglar; Cho, KyungHyun; Bengio, Yoshua (2014). "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling". arXiv : 1412.3555 [ cs.NE ]. 
+ ↑ Gruber, Nicole; Jockisch, Alfred (30 June 2020). "Are GRU Cells More Specific and LSTM Cells More Sensitive in Motive Classification of Text?" . Frontiers in Artificial Intelligence . 3 40. doi : 10.3389/frai.2020.00040 . PMC 7861254 . PMID 33733157 . 
+ ↑ Sutskever, Ilya; Vinyals, Oriol; Le, Quoc V (2014). "Sequence to Sequence Learning with Neural Networks" . Advances in Neural Information Processing Systems . 27 . Curran Associates, Inc. arXiv : 1409.3215 . Archived from the original on 27 January 2025 . Retrieved 23 July 2024 . 
+ ↑ Luong, Minh-Thang; Pham, Hieu; Manning, Christopher D. (2015). "Effective Approaches to Attention-based Neural Machine Translation". arXiv : 1508.04025 [ cs.CL ]. 
+ ↑ Wu, Yonghui; et al. (1 September 2016). "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation". arXiv : 1609.08144 [ cs.CL ]. 
+ ↑ Lewis-Kraus, Gideon (14 December 2016). "The Great A.I. Awakening" . The New York Times . Archived from the original on 24 May 2023 . Retrieved 22 June 2023 . 
+ ↑ Parikh, Ankur P.; Täckström, Oscar; Das, Dipanjan; Uszkoreit, Jakob (25 September 2016). "A Decomposable Attention Model for Natural Language Inference". arXiv : 1606.01933 [ cs.CL ]. 
+ 1 2 Levy, Steven. "8 Google Employees Invented Modern AI. Here's the Inside Story" . Wired . Archived from the original on 20 March 2024 . Retrieved 6 August 2024 . 
+ ↑ Cheng, Jianpeng; Dong, Li; Lapata, Mirella (November 2016). "Long Short-Term Memory-Networks for Machine Reading" . In Su, Jian; Duh, Kevin; Carreras, Xavier (eds.). Proceedings of the 2016 Conference on Empirical Methods in Natural Language Processing . Austin, Texas: Association for Computational Linguistics. pp. 551– 561. doi : 10.18653/v1/D16-1053 . Archived from the original on 27 August 2024 . Retrieved 27 August 2024 . 
+ ↑ Peng, Bo; Alcaide, Eric; Anthony, Quentin; Albalak, Alon; Arcadinho, Samuel; Biderman, Stella; Cao, Huanqi; Cheng, Xin; Chung, Michael (10 December 2023). "RWKV: Reinventing RNNs for the transformer Era". arXiv : 2305.13048 [ cs.CL ]. 
+ ↑ Marche, Stephen (23 August 2024). "Was Linguistic A.I. Created by Accident?" . The New Yorker . Retrieved 27 August 2024 . 
+ ↑ Vaswani, Ashish; Bengio, Samy; Brevdo, Eugene; Chollet, Francois; Gomez, Aidan; Gouws, Stephan; Jones, Llion; Kaiser, Łukasz; Kalchbrenner, Nal; Parmar, Niki; Sepassi, Ryan; Shazeer, Noam; Uszkoreit, Jakob (March 2018). Cherry, Colin; Neubig, Graham (eds.). "Tensor2Tensor for Neural Machine Translation" . Proceedings of the 13th Conference of the Association for Machine Translation in the Americas (Volume 1: Research Track) . Boston, MA: Association for Machine Translation in the Americas: 193– 199. Archived from the original on 29 April 2026 . Retrieved 31 March 2026 . 
+ ↑ Kaiser, Łukasz (19 June 2017). "Accelerating Deep Learning Research with the Tensor2Tensor Library" . Google Research Blog . Archived from the original on 15 April 2026 . Retrieved 31 March 2026 . 
+ ↑ Devlin, Jacob; Chang, Ming-Wei; Lee, Kenton; Toutanova, Kristina (11 October 2018). "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding". arXiv : 1810.04805v2 [ cs.CL ]. 
+ ↑ "Google: BERT now used on almost every English query" . Search Engine Land . 15 October 2020. Archived from the original on 6 May 2022 . Retrieved 24 November 2020 . 
+ ↑ Caswell, Isaac; Liang, Bowen (8 June 2020). "Recent Advances in Google Translate" . Google Research . Archived from the original on 4 July 2024 . Retrieved 7 August 2024 . 
+ ↑ "The inside story of how ChatGPT was built from the people who made it" . MIT Technology Review . Archived from the original on 3 March 2023 . Retrieved 6 August 2024 . 
+ ↑ "Introducing ChatGPT" . OpenAI . 30 November 2022. Archived from the original on 5 April 2026 . Retrieved 16 May 2026 . 
+ ↑ Deign, Jason (6 December 2024). "How ChatGPT changed… well, almost everything" . Cisco Newsroom . Retrieved 22 October 2026 . 
+ ↑ Kaiser, Lukasz; Gomez, Aidan N.; Shazeer, Noam; Vaswani, Ashish; Parmar, Niki; Jones, Llion; Uszkoreit, Jakob (16 June 2017). "One Model To Learn Them All". arXiv : 1706.05137v1 [ cs.LG ]. 
+ ↑ Liu, Zhuang; Mao, Hanzi; Wu, Chao-Yuan; Feichtenhofer, Christoph; Darrell, Trevor; Xie, Saining (2022). A ConvNet for the 2020s . Conference on Computer Vision and Pattern Recognition ( CVPR ). pp. 11976– 11986. 
+ ↑ Vaswani, Ashish (23 October 2026). "Attention Is All You Need — paper by Vaswani et al. (2017)" . Elamur Research . Retrieved 22 December 2026 . 
+ External links
+ [ edit ] 
+ "Attention Is All You Need" on Google Research 
+ "Attention Is All You Need" on arXiv 
+ Uszkoreit, Jakob (31 August 2017). "Transformer: A Novel Neural Network Architecture for Language Understanding" . research.google . Retrieved 9 August 2024 . A concurrent blog post on the Google Research blog.
+ v 
+ t 
+ e 
+ Google AI 
+ Google 
+ Google Brain 
+ Google DeepMind 
+ Computer 
+programs AlphaGo Versions 
+ AlphaGo (2015)
+ Master (2016)
+ AlphaGo Zero (2017)
+ AlphaZero (2017)
+ MuZero (2019)
+ Competitions 
+ Fan Hui (2015)
+ Lee Sedol (2016)
+ Ke Jie (2017)
+ In popular culture 
+ AlphaGo (2017)
+ Other 
+ AlphaFold (2018)
+ AlphaStar (2019)
+ AlphaTensor (2022)
+ AlphaDev (2023)
+ FunSearch (2023)
+ AlphaGeometry (2024)
+ AlphaProof (2024)
+ AlphaEvolve (2025)
+ AlphaGenome (2025)
+ Machine 
+learning Neural networks 
+ Inception (2014)
+ WaveNet (2016)
+ MobileNet (2017)
+ Transformer (2017)
+ EfficientNet (2019)
+ Gato (2022)
+ Other 
+ MediaPipe 
+ Quantum Artificial Intelligence Lab 
+ TensorFlow 
+ Tensor Processing Unit 
+ Generative 
+AI Chatbots 
+ Assistant (2016)
+ Sparrow (2022)
+ Gemini (2023)
+ Nano Banana (2025)
+ Models 
+ BERT (2018)
+ XLNet (2019)
+ T5 (2019)
+ LaMDA (2021)
+ Chinchilla (2022)
+ PaLM (2022)
+ Imagen (2023)
+ Gemini (2023)
+ VideoPoet (2024)
+ Gemma (2024)
+ Genie (2024)
+ Veo (2024)
+ Other 
+ DreamBooth (2022)
+ NotebookLM (2023)
+ Vids (2024)
+ Gemini Robotics (2025)
+ Antigravity (2025)
+ See also 
+ " Attention Is All You Need "
+ Future of Go Summit 
+ Generative pre-trained transformer 
+ Google Labs 
+ Google Workspace 
+ Category 
+ Commons 
+ Retrieved from " https://en.wikipedia.org/w/index.php?title=Attention_Is_All_You_Need&oldid=1392944331 " 
+ Categories : 2017 documents 
+ Artificial intelligence papers 
+ Google 
+ 2017 in artificial intelligence 
+ Hidden categories: Articles with short description 
+ Short description is different from Wikidata 
+ Use dmy dates from December 2023 
+ Articles containing potentially dated statements from 2026 
+ All articles containing potentially dated statements 
+ Wikipedia articles with style issues from February 2026 
+ All articles with style issues 
+ All articles that may contain original research 
+ Articles that may contain original research from February 2026 
+ All pages needing factual verification 
+ Wikipedia articles needing factual verification from September 2026 
+ Articles lacking reliable references from February 2026 
+ All articles lacking reliable references 
+ Search 
+ Search 
+ Attention Is All You Need 
+ 17 languages 
+ Add topic

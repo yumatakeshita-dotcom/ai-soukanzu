@@ -28,3 +28,5 @@
 {"url": "https://thenextweb.com/news/googles-gemini-co-lead-noam-shazeer-is-leaving-for-openai", "host": "thenextweb.com", "via": "curl", "code": 200, "status": "ok", "chars": 6413, "date": "2026-12-23", "file": "019_thenextweb-com.txt"}
 {"url": "https://www.infoworld.com/article/4187295/openai-gets-the-attention-it-needs-from-ai-researcher-noam-shazeer-2.html", "host": "www.infoworld.com", "via": "curl", "code": 200, "status": "ok", "chars": 3904, "date": "2026-12-23", "file": "020_www-infoworld-com.txt"}
 {"url": "https://venturebeat.com/ai/google-strikes-licensing-deal-with-character-ai-and-poaches-top-executives-for-deepmind", "host": "venturebeat.com", "via": "curl", "code": 429, "status": "blocked", "chars": 89, "date": "2026-12-23"}
+{"url": "https://en.wikipedia.org/wiki/Attention_Is_All_You_Need", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 30770, "date": "2026-12-24", "file": "021_en-wikipedia-org.txt"}
+{"url": "https://en.wikipedia.org/wiki/Character.ai", "host": "en.wikipedia.org", "via": "curl", "code": 200, "status": "ok", "chars": 25850, "date": "2026-12-24", "file": "022_en-wikipedia-org.txt"}
