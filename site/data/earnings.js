@@ -1752,12 +1752,15 @@ const EARN={
  ],src:[['JX金属 2027年3月期 第1四半期決算短信(JPX適時開示)','https://www2.jpx.co.jp/disc/50160/140120260805510453.pdf','f']]},
 };
 const EARN_CF={f:'開示',o:'公式',r:'報道'};
+function earnPending(){let n=0,c=0,t=0;for(const k in EARN){const r=EARN[k].rows||[];t+=r.length;const m=r.filter(x=>String(x[4]).indexOf('理由は未確認')===0).length;n+=m;if(m)c++;}return{rows:n,cos:c,total:t,all:Object.keys(EARN).length};}
 function earnHtml(){
   const E=EARN[comp];if(!E)return '';
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const rows=E.rows.map(r=>`<li style="display:block;border-top:1px solid var(--line);padding-top:6px"><b>${esc(r[0])}</b> <span class="meta">${esc(r[1])}${r[2]?'(前年 '+esc(r[2])+')':''} ${esc(r[3])}</span><br><span style="font-size:13px">理由: ${esc(r[4])}</span></li>`).join('');
   const src=E.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>(${EARN_CF[s[2]]||''})`).join(' ・ ');
   const V={ok:'数字は、会社の決算発表の本文と照合して一致を確認済み。',part:'数字の一部だけ、決算発表の本文と一致を確認。残りは未確認(SECの提出書類の数字のまま)。',na:'決算発表の本文との照合は未了(未確認)。数字はSECの提出書類(XBRL)のまま。'};
+  const pn=earnPending();const mine=E.rows.filter(x=>String(x[4]).indexOf('理由は未確認')===0).length;
+  const pnote='<p class="meta" style="font-size:12px">'+(mine?'この会社は、会社資料の理由をまだ読めていない項目が'+mine+'件あります(「理由は未確認」と表示)。':'この会社の項目は、会社資料で理由を確認済みです(資料に理由の文がなければ「説明なし」)。')+' 全体では、'+pn.all+'社のうち'+pn.cos+'社・'+pn.rows+'項目が「理由は未確認」です。</p>';
   const vn=E.v?`<p class="meta" style="font-size:12px">確認の状況: ${V[E.v]}</p>`:'';
-  return `<details style="margin-top:14px" open><summary style="cursor:pointer;font-weight:bold;font-size:14px">売上・利益の増減と理由(${esc(E.p)})</summary><p style="font-size:13px">会社の決算資料に書いてある理由を載せています。書いていないものは「説明なし」としています。${EARN_ASOF}時点。</p><ul class="rel">${rows}</ul>${vn}<p class="meta" style="font-size:12px">出典: ${src}</p></details>`;
+  return `<details style="margin-top:14px" open><summary style="cursor:pointer;font-weight:bold;font-size:14px">売上・利益の増減と理由(${esc(E.p)})</summary><p style="font-size:13px">会社の決算資料に書いてある理由を載せています。書いていないものは「説明なし」としています。${EARN_ASOF}時点。</p><ul class="rel">${rows}</ul>${vn}${pnote}<p class="meta" style="font-size:12px">出典: ${src}</p></details>`;
 }
