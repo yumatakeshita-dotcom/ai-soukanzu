@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Mujin",
+   "company_ja": "ムジン",
+   "founded": "",
+   "hq": "東京(米・欧・中国に拠点)",
+   "what": "物流・工場向けのAIロボット制御OS(MujinOS)",
+   "people": [
+    {
+     "name": "Ross Diankov",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Mujin公式(2025-12-02)",
+       "https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/"
+      ]
+     ]
+    },
+    {
+     "name": "Issei Takino",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Mujin公式(2025-12-02)",
+       "https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "NTTグループ(主導)・カタール投資庁(共同主導)・Mitsubishi HC Capital Realty・Salesforce Ventures",
+     "round": "シリーズD 第1クローズ(2025-12-02)",
+     "amount": "$2.33億(株式$1.33億+借入$1億)。公式発表で確認",
+     "src": [
+      [
+       "Mujin公式(2025-12-02)",
+       "https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/"
+      ]
+     ]
+    },
+    {
+     "name": "デンソー・ヒューリック・みずほキャピタル・Artemis Ventures・TGC Square(SK Square系)・東京センチュリー・三井住友信託銀行(GP: 三井住友信託投資)",
+     "round": "シリーズD 追加(2026-12-22)",
+     "amount": "$1.68億(株式$7,000万+借入$9,800万。円では約112億円+約156億円)。会社発表(Business Wire)の転載本文で確認。累計約$5.79億",
+     "src": [
+      [
+       "Business Wire経由Yahoo(2026-12-22)",
+       "https://sg.finance.yahoo.com/news/mujin-secures-168-million-series-134600192.html"
+      ],
+      [
+       "Tech Startups(2026-12-22)",
+       "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more/"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "NTTグループ",
+     "what": "IOWN・計算基盤を使ったAI・ロボットの共同開発",
+     "src": [
+      [
+       "Mujin公式(2025-12-02)",
+       "https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/"
+      ]
+     ]
+    }
+   ],
+   "note": "追加分は「第2クローズ」ではなく「シリーズD追加」。money/12-25の268億円の候補と数字は一致(重複なし)",
+   "src": [
+    [
+     "Mujin公式(2025-12-02)",
+     "https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/"
+    ],
+    [
+     "Business Wire経由Yahoo(2026-12-22)",
+     "https://sg.finance.yahoo.com/news/mujin-secures-168-million-series-134600192.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "12-25の前便のMujinを訂正: 設立年は公式に記載なし('14年'の言及のみ)、共同創業者2名を公式で確認、追加分の出資者は転載本文で確認。借入先は社名非公表。Polsia創業者Ben Ceraの前職(Cloud Kitchens等)は音声番組の説明文・名簿サイト・RocketReachのみで、本人・公式で確かめられず未確認のため入れない。Instinct公式サイトは開けず(instinct.aiは別サイトに転送)、創業者の前職・設立年は未確認のまま。X投稿の確認は0件。"
+}
