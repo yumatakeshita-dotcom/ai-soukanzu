@@ -1732,6 +1732,69 @@
     }
    ],
    "added": "2026-12-25"
+  },
+  {
+   "id": "web-group2",
+   "kind": "検索",
+   "theme": "日本のAI資金調達・提携",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-25",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-25-websearch.json",
+     "note": "Mujin",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "web-group4",
+   "kind": "検索",
+   "theme": "アジアのAI資金調達",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "集計サイトのみ",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "web-group5",
+   "kind": "検索",
+   "theme": "VC・ファンド大型案件",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-25",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "Mettle金額不一致",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-25"
   }
  ],
  "built": "2026-11-21"

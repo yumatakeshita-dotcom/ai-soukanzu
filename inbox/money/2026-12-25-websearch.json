@@ -1,3 +1,36 @@
-{"date":"2026-12-25","kind":"money","items":[
-{"from":"Digi Power X","to":"AI計算基盤の事業者(社名は非公表)","kind":"計算資源の契約","amount":"5年間で1億7,160万ドル(年およそ3,430万ドル)","date":"2026-12-18","note":"公式(SEC 8-K 添付の発表文本文で確認)。IT負荷1.6MW、2027年6月開始予定。相手は『主要なAI計算事業者』とだけ書かれ名前は非公表","src":[["Digi Power X 8-K 添付(2026-12-18)","https://www.sec.gov/Archives/edgar/data/0001854368/000121390026132452/ea031607401ex99-1.htm"]],"confidence":"開示"}
-]}
+{
+"date": "2026-12-25",
+"kind": "money",
+"items": [
+{
+"from": "Digi Power X",
+"to": "AI計算基盤の事業者(社名は非公表)",
+"kind": "計算資源の契約",
+"amount": "5年間で1億7,160万ドル(年およそ3,430万ドル)",
+"date": "2026-12-18",
+"note": "公式(SEC 8-K 添付の発表文本文で確認)。IT負荷1.6MW、2027年6月開始予定。相手は『主要なAI計算事業者』とだけ書かれ名前は非公表",
+"src": [
+[
+"Digi Power X 8-K 添付(2026-12-18)",
+"https://www.sec.gov/Archives/edgar/data/0001854368/000121390026132452/ea031607401ex99-1.htm"
+]
+],
+"confidence": "開示"
+},
+{
+"from": "デンソー、ヒューリック、みずほキャピタル、Artemis Ventures、東京センチュリーほか",
+"to": "Mujin(日本の物流ロボット・フィジカルAI)",
+"kind": "出資",
+"amount": "シリーズDの追加で、新しい出資(株式)が約112億円。借入・信用枠(借り換えを含む)が約156億円で、合計約268億円",
+"date": "2026-12-22",
+"note": "報道ベース(Tech Startups本文で確認。会社の発表ページは未確認)。評価額は非公表。借入は出資ではない",
+"src": [
+[
+"Tech Startups(2026-12-22)",
+"https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more/"
+]
+],
+"confidence": "報道"
+}
+]
+}
