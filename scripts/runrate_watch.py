@@ -23,6 +23,10 @@ WATCH = {
     'Sierra': ('https://sierra.ai/blog', r'href="(/blog/[a-z0-9\-]+)"', 'https://sierra.ai'),
     'Glean': ('https://www.glean.com/press', r'href="(/press/[a-z0-9\-]+)"', 'https://www.glean.com'),
     'Lovable': ('https://lovable.dev/blog', r'href="(/blog/[a-z0-9\-]+)"', 'https://lovable.dev'),
+    'Cursor': ('https://cursor.com/blog', r'href="(/blog/[a-z0-9\-]+)"', 'https://cursor.com'),
+    'Perplexity': ('https://www.perplexity.ai/hub/blog', r'href="(/hub/blog/[a-z0-9\-]+)"', 'https://www.perplexity.ai'),
+    'Mistral': ('https://mistral.ai/news', r'href="(/news/[a-z0-9\-]+)/?"', 'https://mistral.ai'),
+    'Replit': ('https://blog.replit.com', r'href="(/[a-z0-9\-]+)"', 'https://blog.replit.com'),
     'Harvey': ('https://www.harvey.ai/blog', r'href="(/blog/[a-z0-9\-]+)"', 'https://www.harvey.ai'),
 }
 KEY = re.compile(r'run[- ]rate|\bARR\b|annualized (?:revenue|recurring)|annual recurring revenue', re.I)
@@ -43,7 +47,6 @@ def text_of(h):
 def main():
     os.makedirs(OUT, exist_ok=True)
     seen = set(open(SEEN, encoding='utf-8').read().split()) if os.path.exists(SEEN) else set()
-    first = not seen
     today = datetime.date.today().isoformat()
     lines, newseen = [], []
     for co, (idx, pat, base) in WATCH.items():
@@ -52,12 +55,13 @@ def main():
         except Exception as e:
             lines.append(f'- {co}: 一覧ページが開けませんでした({e})')
             continue
+        first_co = not any(x.startswith(base) for x in seen)   # この会社を初めて見る回は、記録するだけ
         for l in links:
             u = base + l
             if u in seen:
                 continue
             newseen.append(u)
-            if first:
+            if first_co:
                 continue
             try:
                 t = text_of(get(u))
@@ -69,7 +73,7 @@ def main():
     if newseen:
         with open(SEEN, 'a', encoding='utf-8') as f:
             f.write('\n'.join(newseen) + '\n')
-    print(f'売上ペースの見張り: 新しく見た記事 {len(newseen)}件' + ('(初回は記録だけ)' if first else ''))
+    print(f'売上ペースの見張り: 新しく見た記事 {len(newseen)}件' + (''))
     if lines:
         p = os.path.join(OUT, today + '.md')
         with open(p, 'a', encoding='utf-8') as f:

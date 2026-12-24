@@ -265,6 +265,27 @@ def rank_changes(n=5):
             'new': [(r['name'], r['rank']) for r in new]}
 
 
+RR_NAMES = {'openai': 'OpenAI', 'anthropic': 'Anthropic', 'databricks': 'Databricks', 'st_cognition': 'Cognition',
+            'st_elevenlabs': 'ElevenLabs', 'st_ramp': 'Ramp', 'st_sierra': 'Sierra', 'st_glean': 'Glean'}
+
+
+def runrate_new(start, end):
+    """売上ペース(公式発表)の欄(2026/12/24追加)。site/data/runrate.js のうち、発表日が今週に入るものだけ。
+    決算の売上とは別の「会社が公表した年換算の数字」。数字の意味・発表日・注記を必ず添える。無い週は空(欄ごと出さない)"""
+    p = os.path.join(ROOT, 'site', 'data', 'runrate.js')
+    if not os.path.exists(p):
+        return []
+    t = open(p, encoding='utf-8').read()
+    out = []
+    for blk in re.finditer(r"^ (\w+):\{rows:\[(.*?)\],src:\[\['([^']*)','([^']*)'", t, re.S | re.M):
+        key, rows, st, su = blk.groups()
+        for m in re.finditer(r"\['([^']*)','([^']*)','([^']*)','(\d{4}-\d\d-\d\d)','([^']*)'\]", rows):
+            what, num, cmp_, d, note = m.groups()
+            if start <= d <= end:
+                out.append({'name': RR_NAMES.get(key, key), 'what': what, 'num': num, 'cmp': cmp_, 'd': d, 'note': note, 'src': [(st, su)]})
+    return sorted(out, key=lambda r: r['d'], reverse=True)
+
+
 def build_issue(date, start, end):
     sec, found, edges = collect(start, end)
     lead_path = os.path.join(LEAD, date + '.md')
@@ -275,7 +296,7 @@ def build_issue(date, start, end):
     from collections import Counter
     return {
         'no': no, 'date': date, 'start': start, 'end': end, 'lead': lead, 'feature': feature,
-        'rank': rank_changes(), 'sections': sec, 'found': found, 'news': top_news(start, end),
+        'rank': rank_changes(), 'runrate': runrate_new(start, end), 'sections': sec, 'found': found, 'news': top_news(start, end),
         'counts': {k: len(v) for k, v in sec.items()} | {'found': len(found), 'edges': len(edges)},
         'edge_kinds': dict(Counter(r['k'] for r in edges)),
         'made': datetime.datetime.now(JST).strftime('%Y-%m-%d %H:%M'),
@@ -307,6 +328,11 @@ def to_md(iss):
         out += [f'## 重要度ランキングの変化({jdate(rk["prevdate"])}→{jdate(rk["date"])})',
                 '_つながり・直近90日の動き・ニュース見出しの数から計算した順位です(閲覧数ではありません)。_', '']
         out += [f'- ▲ {nm}: {x}つ上がって{r}位' for nm, x, r in rk['up']] + [f'- ▼ {nm}: {x}つ下がって{r}位' for nm, x, r in rk['down']] + [f'- NEW {nm}: {r}位で上位200に入りました' for nm, r in rk['new']]
+        out += ['']
+    if iss.get('runrate'):
+        out += ['## 売上ペースの新しい公式発表', '_会社が公式発表で出した「年換算の売上ペース」です。決算で確定した売上ではなく、会社ごとに数字の意味と発表日が違うため、そのまま大小を比べないでください。_', '']
+        for r in iss['runrate']:
+            out += [f'- **{r["name"]}** {r["num"]}(数字の意味: {r["what"]}・{jdate(r["d"])}発表){" " + r["cmp"] if r["cmp"] else ""}', f'  {r["note"]}', '  出典: ' + ' / '.join(f'[{a}]({b})' for a, b in r['src'])]
         out += ['']
     for k, name, desc in SECTIONS:
         rows = iss['sections'][k]
@@ -389,6 +415,11 @@ def issue_html(iss, open_=True):
         if rows:
             body.append(f'<section class="sec {k}"><h3>{e(name)}<small>{len(rows)}件</small></h3>'
                         f'<p class="desc">{e(desc)}</p><ul class="items">{"".join(html_item(r) for r in rows)}</ul></section>')
+    if iss.get('runrate'):
+        li = ''.join(f'<li><b>{e(r["name"])}</b> {e(r["num"])} <small>数字の意味: {e(r["what"])}・{e(jdate(r["d"]))}発表</small><br>{e(r["cmp"])} {e(r["note"])} '
+                     + ''.join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in r['src']) + '</li>' for r in iss['runrate'])
+        body.append(f'<section class="sec found"><h3>売上ペースの新しい公式発表<small>{len(iss["runrate"])}件</small></h3>'
+                    f'<p class="desc">会社が公式発表で出した「年換算の売上ペース」です。決算で確定した売上ではなく、会社ごとに数字の意味と発表日が違うため、そのまま大小を比べないでください。</p><ul class="items">{li}</ul></section>')
     if iss.get('news'):
         items = ''.join(f'<li><a href="{e(r["u"])}" target="_blank" rel="noopener">{e(r["t"])}</a> <small>{e(r["d"])} {e(r["s"])}</small></li>' for r in iss['news'])
         body.append(f'<section class="sec news"><h3>今週の注目ニュース<small>{len(iss["news"])}件</small></h3>'

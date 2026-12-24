@@ -39,16 +39,39 @@ function runrateHtml(){
   return `<details style="margin-top:14px" open><summary style="cursor:pointer;font-weight:bold;font-size:14px">売上ペース(公式発表・決算ではありません)</summary><p style="font-size:13px">会社が公式発表で出した「年換算の売上ペース」です。決算で確定した売上とは別の数字で、前年と同じ条件で比べたものとは限りません。</p><ul style="list-style:none;padding:0;margin:6px 0 0">${rows}</ul><p class="meta" style="font-size:12px">出典: ${src}</p><p style="font-size:13px"><a href="#" onclick="showRunrateList();return false"><b>公式発表の売上ペースを会社ごとに並べて見る ▸</b></a></p></details>`;
 }
 
+/* 評価額と売上ペースの倍率(2026/12/24追加)
+   RRVAL[会社] = {rr:売上ペースの数字(ドル), rd:その発表日, v:評価額(ドル), vt:評価額の表示, vd:評価額の発表日, cf:評価額の確かさ(公式/報道), vs:[出典名,URL]}
+   倍率は「評価額と売上ペースの発表日が31日以内」の会社だけ計算する。離れていれば計算せず理由を出す。評価額が報道だけのときはそう表示する。
+   評価額は会社が公式に書いたものだけ「公式」。足すだけ。 */
+const RRVAL={
+ anthropic:{rr:47e9,rd:'2026-05-28',v:965e9,vt:'9,650億ドル(調達後)',vd:'2026-05-28',cf:'公式',vs:['Anthropic Series H(公式)','https://www.anthropic.com/news/series-h']},
+ databricks:{rr:8e9,rd:'2026-12-16',v:236e9,vt:'2,360億ドル(新資金を含むかは発表に記載なし)',vd:'2026-12-16',cf:'公式',vs:['Databricks プレスリリース(公式)','https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year']},
+ st_ramp:{rr:2.5e9,rd:'2026-12-16',v:78e9,vt:'780億ドル',vd:'2026-12-16',cf:'公式',vs:['Ramp プレスリリース(公式)','https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html']},
+ st_cognition:{rr:1.4e9,rd:'2026-12-03',v:78e9,vt:'780億ドル',vd:'2026-12-03',cf:'公式',vs:['Cognition at $78B(公式)','https://cognition.ai/blog/cognition-at-78b']},
+ st_sierra:{rr:0.4e9,rd:'2026-11-23',v:30e9,vt:'300億ドル(調達の発表時点の評価額)',vd:'2026-11-23',cf:'公式',vs:['Sierra Series F(公式)','https://sierra.ai/blog/series-f-30b']},
+ openai:{rr:20e9,rd:'2026-01-18',v:1.25e12,vt:'1.25兆ドル',vd:'2026-11-06',cf:'報道',vs:['Bloomberg(2026-11-06、報道)','https://www.bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value']}
+};
+function rrMultiple(k){
+  const V=typeof RRVAL!=='undefined'&&RRVAL[k];
+  if(!V)return {txt:'評価額は公式発表で確かめられていないため、倍率は計算しません。',ok:false};
+  const gap=Math.abs((new Date(V.rd)-new Date(V.vd))/86400000);
+  const cf=V.cf==='公式'?'公式発表':'報道ベース';
+  const base=`評価額 ${V.vt}(${V.vd}発表・${cf}) / 売上ペース(${V.rd}発表)`;
+  if(gap>31)return {txt:`${base}。発表日が${Math.round(gap)}日離れていて時期が違うため、倍率は計算しません。`,ok:false};
+  const m=V.v/V.rr;
+  return {txt:`${base}。評価額÷売上ペース = 約${m>=100?Math.round(m):m.toFixed(1)}倍${V.cf==='公式'?'':'(評価額が報道だけの値)'}。`,ok:true,src:V.vs};
+}
+
 /* 売上ペースの一覧(会社を並べて見る。2026/12/24追加)
    会社ごとに数字の意味(年換算・ARR・見込み)と発表日が違うので、必ず「数字の意味」「発表日」「注記」を並べて出す。
    各社の一番新しい行だけを出す(古い行は会社の概要に残る)。 */
 function rrListHtml(){
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const L=Object.keys(RUNRATE).filter(k=>typeof COMPANIES!=='undefined'&&COMPANIES[k]).map(k=>{const R=RUNRATE[k],r=R.rows[0];return{k,name:COMPANIES[k].name,r,src:R.src[0]}}).sort((a,b)=>b.r[3].localeCompare(a.r[3]));
+  const L=Object.keys(RUNRATE).filter(k=>typeof COMPANIES!=='undefined'&&COMPANIES[k]).map(k=>{const R=RUNRATE[k],r=R.rows[0];return{k,name:COMPANIES[k].name,r,src:R.src[0],mul:rrMultiple(k)}}).sort((a,b)=>b.r[3].localeCompare(a.r[3]));
   const today=new Date();
   const items=L.map(x=>{const days=Math.max(0,Math.round((today-new Date(x.r[3]))/86400000));
-    return `<div class="kk-it"><div><span class="kk-h">${esc(x.name)}</span> <span class="kk-k">${esc(x.r[3])}発表(${days}日前)</span></div><div><b>${esc(x.r[1])}</b> <span class="kk-k">数字の意味: ${esc(x.r[0])}</span></div><div style="font-size:12px">${esc(x.r[2])}</div><div class="kk-s">${esc(x.r[4])}</div><div class="kk-s"><a href="${esc(x.src[1])}" target="_blank" rel="noopener">${esc(x.src[0])}</a>(公式)</div></div>`}).join('');
-  return `<div class="kk-doc"><div class="kk-k">iM.....a ・ 売上ペースの一覧</div><h1>公式発表の売上ペース(会社ごと)</h1><p class="kk-lead">会社が公式発表の本文で出した数字だけを、発表が新しい順に並べています。<b>会社ごとに発表の日付と数字の意味(年換算の売上・ARR・見込みなど)が違う</b>ので、そのまま大小を比べないでください。決算で確定した売上ではありません。</p>${items}<p class="kk-foot">公式発表のページを開いて本文で確かめたものだけ。報道だけの数字は載せていません。数字は発表時点のもので、その後の値は会社が公表していないものです。</p></div>`;
+    return `<div class="kk-it"><div><span class="kk-h">${esc(x.name)}</span> <span class="kk-k">${esc(x.r[3])}発表(${days}日前)</span></div><div><b>${esc(x.r[1])}</b> <span class="kk-k">数字の意味: ${esc(x.r[0])}</span></div><div style="font-size:12px">${esc(x.r[2])}</div><div class="kk-s">${esc(x.r[4])}</div><div class="kk-s"><b>評価額との倍率:</b> ${esc(x.mul.txt)}${x.mul.src?` <a href="${esc(x.mul.src[1])}" target="_blank" rel="noopener">${esc(x.mul.src[0])}</a>`:''}</div><div class="kk-s"><a href="${esc(x.src[1])}" target="_blank" rel="noopener">${esc(x.src[0])}</a>(公式)</div></div>`}).join('');
+  return `<div class="kk-doc"><div class="kk-k">iM.....a ・ 売上ペースの一覧</div><h1>公式発表の売上ペース(会社ごと)</h1><p class="kk-lead">会社が公式発表の本文で出した数字だけを、発表が新しい順に並べています。<b>会社ごとに発表の日付と数字の意味(年換算の売上・ARR・見込みなど)が違う</b>ので、そのまま大小を比べないでください。決算で確定した売上ではありません。評価額との倍率は、評価額と売上ペースの発表日が31日以内の会社だけ計算しています。</p>${items}<p class="kk-foot">公式発表のページを開いて本文で確かめたものだけ。報道だけの数字は載せていません。数字は発表時点のもので、その後の値は会社が公表していないものです。</p></div>`;
 }
 function showRunrateList(){
   if(typeof KK_CSS!=='undefined'&&!document.getElementById('kkcss')){const st=document.createElement('style');st.id='kkcss';st.textContent=KK_CSS;document.head.appendChild(st)}
