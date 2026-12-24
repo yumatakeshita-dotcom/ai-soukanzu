@@ -153,6 +153,12 @@ def main():
         metrics_watch.run(U)
     except Exception as e:
         print('数字の差分は今回は見られませんでした:', e)
+    # 売上ペースの新しい公式発表の候補(2026/12/24追加)。失敗しても開示ウォッチは止めない
+    try:
+        import runrate_watch
+        runrate_watch.main()
+    except Exception as e:
+        print('売上ペースの見張りは今回は動きませんでした:', e)
 
 
 if __name__ == '__main__':
