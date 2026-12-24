@@ -1,0 +1,121 @@
+{
+ "items": [
+  {
+   "d": "2026-12-24",
+   "time": "21:08",
+   "market": "HKEX(香港)",
+   "code": "01949",
+   "co": "PLATT NERA",
+   "title": "DISCLOSEABLE TRANSACTION IN RELATION TO THE ACQUISITION OF EQUIPMENT",
+   "hk_cat": "Announcements and Notices - [Discloseable Transaction]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401307.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 7
+   },
+   "snippet": ", hardware and auxiliary equipment, and investment holding and is ultimately beneficially owned as to 99% by Ms. Liu Ling (劉嶺) and 1% by Mr. Du Xiaohui (杜曉輝). To the best of the Directors’ knowledge, information and belief having made all reasonable enquiries, the Seller and its ultimate beneficial owners are Independent Third Parties. INFORMATION OF THE GRO",
+   "import": "自動(inbox/money)",
+   "deal": {
+    "from": "Platt Nera International Limited *",
+    "to": "Equipment",
+    "kind": "買収",
+    "amount": "RMB16,750,000.\n(開示書類の「consideration」の近く)",
+    "ai_hits": {
+     "company": 0,
+     "word": 7
+    },
+    "to_from_definition": false
+   }
+  },
+  {
+   "d": "2026-12-24",
+   "time": "20:43",
+   "market": "HKEX(香港)",
+   "code": "02889",
+   "co": "PATEO",
+   "title": "MAJOR TRANSACTION - ACQUISITION OF 20% EQUITY INTERESTS IN THE TARGET COMPANY; AND NOTICE OF THE EXTRAORDINARY GENERAL MEETING",
+   "hk_cat": "Circulars - [Major Transaction]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401267.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 15
+   },
+   "snippet": "roup; provide guarantees, make external investments, dispose of material assets, waive creditor’s rights, make profit distributions, enter into or terminate material contracts, increase or decrease registered capital, merge, divide, liquidate, dissolve, or change the principal business. During the Transition Period, the Target Group shall not incur capital e",
+   "import": "手動(表題から読んだ「TARGET COMPANY」が会社名として決められない)"
+  },
+  {
+   "d": "2026-12-24",
+   "time": "20:30",
+   "market": "HKEX(香港)",
+   "code": "06108",
+   "co": "NEW RAY MEDIC",
+   "title": "MAJOR TRANSACTION - FORMATION OF JOINT VENTURE",
+   "hk_cat": "Announcements and Notices - [Major Transaction]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401235.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 8
+   },
+   "snippet": "not proceed. Shareholders and potential investors of the Company are advised to exercise caution when dealing in the securities of the Company. INTRODUCTION The Board is pleased to announce that, on 24 December 2026 (after trading hours of the Stock Exchange), China New Rich, an indirect wholly-owned subsidiary of the Company, entered into the JV Agreement w",
+   "import": "手動(表題から相手が決められない)"
+  },
+  {
+   "d": "2026-12-24",
+   "time": "16:46",
+   "market": "HKEX(香港)",
+   "code": "01340",
+   "co": "HUISHENG INTL",
+   "title": "VERY SUBSTANTIAL ACQUISITION IN RELATION TO THE ACQUISITION OF 100% EQUITY INTEREST IN SHANGHAI JINGGUAN INTELLIGENT TECHNOLOGY CO., LTD. AND NOTICE OF EXTRAORDINARY GENERAL MEETING",
+   "hk_cat": "Circulars - [Very Substantial Acquisition]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400646.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 1,
+    "word": 176
+   },
+   "snippet": "The Purchaser is principally engaged in investment holding. INFORMATION OF THE VENDOR The Vendor is a joint stock company established in the PRC with limited liability and is principally engaged in the provision of integrated solutions and services for the treatment of industrial fugitive dust and waste gas and for the monitoring of regional ambient air qual",
+   "import": "手動(出す側の会社の名前が本文から読めない)"
+  }
+ ],
+ "skipped": [
+  {
+   "co": "KINGFARPROPERTY",
+   "title": "MAJOR TRANSACTION IN RELATION TO THE ACQUISITION OF ENTIRE EQUITY INTEREST IN THE TARGET COMPANY",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401315.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "PURAPHARM",
+   "title": "CONNECTED TRANSACTION ISSUE OF NEW SHARES BY WAY OF SUBSCRIPTION UNDER SPECIFIC MANDATE",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401131.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "YUEXIUTRANSPORT",
+   "title": "VOLUNTARY ANNOUNCEMENT: APPLICATION TO NATIONAL ASSOCIATION OF FINANCIAL MARKET INSTITUTIONAL INVESTORS FOR UNIFIED REGISTRATION OF MULTIPLE TYPES OF DEBT FINANCING INSTRUMENTS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401121.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "ES SERVICES",
+   "title": "COMPLETION OF DISCLOSEABLE TRANSACTION IN RELATION TO THE ACQUISITION OF 100% EQUITY INTEREST IN THE TARGET COMPANY",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400682.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "CHINA GAS HOLD",
+   "title": "Discloseable and Connected Transaction - Second Amendment to the Acquisition Agreement in relation to the Put Option",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122400672.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  }
+ ],
+ "date": "2026-12-25",
+ "kind": "ir-scan-hkex",
+ "list_rows": 500,
+ "shortlist": 9,
+ "not_opened_over_limit": 0,
+ "retry_queued": 0
+}

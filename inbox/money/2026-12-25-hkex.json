@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-25",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Platt Nera International Limited *",
+   "to": "Equipment",
+   "kind": "買収",
+   "amount": "RMB16,750,000.\n(開示書類の「consideration」の近く)",
+   "date": "2026-12-24",
+   "region": "香港",
+   "code": "01949",
+   "note": "PLATT NERAのHKEXの発表「DISCLOSEABLE TRANSACTION IN RELATION TO THE ACQUISITION OF EQUIPMENT」で確認(2026-12-24。PDFを開いて証券コード・日付・相手の名前・AI関連の語を照合)。金額は開示書類にある場合のみ記載",
+   "src": [
+    [
+     "HKEX PLATT NERAの開示(2026-12-24)",
+     "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1224/2026122401307.pdf"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
