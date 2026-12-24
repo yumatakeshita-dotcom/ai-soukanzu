@@ -15,7 +15,7 @@
   python3 scripts/quality_check.py --urls 30  # 出典URLを最大30件、実際に開く(開けない=クラウドの許可外のこともあるので「注意」)
 終了コード: 問題があれば 1。Gemini は使わない。
 """
-import argparse, datetime, glob, json, os, re, sys, urllib.request
+import argparse, time, datetime, glob, json, os, re, sys, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -56,13 +56,14 @@ def pending_items():
     return out
 
 
-def check(today, url_limit):
+def check(today, url_limit, budget=0):
     rows = []  # (判定, ファイル, 項目, ひとこと)
     P = pending_items()
     keymap = {}
     for p in P:
         keymap.setdefault(p['key'], []).append(p)
     urls_done = 0
+    t0 = time.time()
     for p in P:
         it, f = p['item'], p['file']
         title = mi.title_of(p['kind'], it)[:60] or '(題なし)'
@@ -70,7 +71,7 @@ def check(today, url_limit):
         raw = it.get('src')
         if not srcs:
             rows.append(('問題', f, title, '出典(src)が無い、またはURLが http で始まらない(この項目は取り込まれない)' if raw is not None else '出典(src)の項目が無い(取り込まれない)'))
-        elif url_limit and urls_done < url_limit and not p['kind'] == 'fun':
+        elif url_limit and urls_done < url_limit and not p['kind'] == 'fun' and not (budget and time.time() - t0 > budget):
             urls_done += 1
             u = srcs[0][1]
             try:
@@ -129,13 +130,42 @@ def to_md(now, n, rows):
     return '\n'.join(L) + '\n'
 
 
+def weekly(now, d):
+    """この7日間の記録(inbox/quality/日付.json)を数えて weekly-日付.md に足す(読むだけ・上書きしない)"""
+    out = os.path.join(d, f'weekly-{now:%Y-%m-%d}.md')
+    if os.path.exists(out):
+        return
+    cnt, days, dups = {}, 0, {}
+    for f in sorted(glob.glob(os.path.join(d, '20??-??-??*.json'))):
+        day = os.path.basename(f)[:10]
+        if (now.date() - datetime.date.fromisoformat(day)).days > 7:
+            continue
+        try:
+            j = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        days += 1
+        for r in j.get('rows', []):
+            cnt[r[0]] = cnt.get(r[0], 0) + 1
+            if r[0] == '情報':
+                dups[r[1]] = dups.get(r[1], 0) + 1
+    L = [f'# 品質チェックの週のまとめ {now:%Y-%m-%d}', '', f'この7日間の記録 {days} 回分。', '']
+    L += [f'- {k}: {v} 件' for k, v in sorted(cnt.items())] or ['- 指摘なし']
+    if dups:
+        L += ['', '重複(情報)が多かったファイル:'] + [f'- {k}: {v} 件' for k, v in sorted(dups.items(), key=lambda x: -x[1])[:5]]
+    open(out, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
+    print('保存:', os.path.relpath(out, ROOT))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--no-write', action='store_true')
     ap.add_argument('--urls', type=int, default=0, help='出典URLを実際に開く件数の上限')
+    ap.add_argument('--budget', type=int, default=0, help='URLを開くのに使う秒数の上限(超えたら残りは開かない。9:13に間に合わせる用)')
+    ap.add_argument('--weekly', action='store_true', help='週のまとめも作る(月曜は自動)')
     a = ap.parse_args()
     now = datetime.datetime.now(JST)
-    n, rows = check(now.date(), a.urls)
+    n, rows = check(now.date(), a.urls, a.budget)
     md = to_md(now, n, rows)
     print(md)
     if not a.no_write:
@@ -147,6 +177,8 @@ def main():
         open(base + '.md', 'w', encoding='utf-8').write(md)
         json.dump({'at': now.isoformat(), 'pending': n, 'rows': rows}, open(base + '.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
         print('保存:', os.path.relpath(base + '.md', ROOT))
+        if a.weekly or now.weekday() == 0:
+            weekly(now, d)
     sys.exit(1 if any(r[0] == '問題' for r in rows) else 0)
 
 
