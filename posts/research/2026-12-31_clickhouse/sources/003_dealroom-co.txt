@@ -1,0 +1,104 @@
+https://dealroom.co/news/170903-clickhouse-buys-xata-to-pull-ai-data-workloads-onto-one-platform/
+
+ClickHouse buys Berlin's Xata to give AI agents their own throwaway databases | Dealroom News 
+ News › ClickHouse buys Berlin's Xata to give AI agents their own th… 
+ M&A Nov 9, 2026, 17:01 UTC 
+ ClickHouse buys Berlin's Xata to give AI agents their own throwaway databases
+ What's the deal? ClickHouse has acquired Berlin-based Xata , an agent-native Postgres company, as part of what it calls the largest platform expansion in its history, announced on 9 November 2026. Terms were not disclosed. Xata's technology lets developers and AI agents instantly branch and clone databases, creating isolated, production-like copies on demand, and lets idle databases scale to zero so they cost nothing while unused.
+ Who is Xata? Founded in 2021 by chief executive Monica Sarbu and CTO Tudor Golubenco, both formerly at Elastic, Xata raised a $5 million seed round led by Index Ventures in 2021 and a $30 million Series A co-led by Index and Redpoint in 2022. Its team joins ClickHouse. Xata says nothing changes for its customers for now; its features will be built into ClickHouse Managed Postgres, and customers will migrate once that service matches what Xata offers today.
+ Why now? AI agents generate unpredictable bursts of queries as they explore and iterate across systems, and they increasingly spin up their own throwaway databases. ClickHouse argues that these workloads overwhelm fragmented data infrastructure and multiply costs. Xata's copy-on-write storage means a multi-terabyte database can be branched in seconds and billed for the differences, not for full copies.
+ What's the endgame? ClickHouse wants to own four workloads at the centre of enterprise AI infrastructure on one platform: transactional data (Managed Postgres, now generally available on AWS), observability and security (built on its September acquisition of RunReveal , in public beta and private preview), and AI engineering through Langfuse , acquired in January, which adds an AI Gateway. That puts it up against Snowflake, Databricks, Datadog and the hyperscalers' own Postgres services at once.
+ The scale: ClickHouse says it now serves more than 5,000 customers, including DoorDash , Ramp , Meta , Tesla , Cisco and Visa. Mercado Libre processes 400 million spans a minute on it for observability.
+ The signal: The deal echoes Databricks' 2025 purchase of serverless Postgres provider Neon: data platforms are racing to become the place where agents keep their memory and sandboxes. It is a strategic bet rather than a proven result, since the Xata-based branching and the dedicated agent tier have not shipped yet.
+ Sources: ClickHouse announcement , ClickHouse blog on Managed Postgres and Xata , Business Wire (9 November 2026)
+ Image: ClickHouse
+ Image credit: Generated with Gemini
+ Knowledge graph 
+ Companies and investors this story names, and Dealroom research on the same subject.
+ Key deal info
+ Type Acquisition 
+ ClickHouse Buyer Deep dive → 
+ Others in this story
+ Index Ventures Power Law #11 → Redpoint Power Law #42 → Xata.io $35M raised · Signal 60 → Langfuse $4.1M raised · Signal 85 → DoorDash $2.5B raised · Signal 87 → Ramp $135M raised · Signal 65 → Meta $590K raised · Signal 31 → Tesla Signal 14 → 
+ AI → 
+ Funding, companies and investors in this sector. 
+ Go deeper
+ The Yandex Mafia
+ 174 VC-backed startups founded by Yandex alumni. $29B combined value, 3 unicorns. The chart shows 21 of them.
+ AI Tech Stack: Retrieval & Knowledge Landscape 2026
+ A live map of the retrieval and knowledge layer, the vector, RAG and memory infrastructure behind grounded AI…
+ AI Tech Stack: Observability, Evaluation & Testing Landscape 2026
+ A live map of the companies making AI systems measurable, the observability, evaluation and testing layer. Co…
+ Deal multiples → 
+ EV/revenue on comparable exits, by sector, region and year. 
+ Intelligence for tech ecosystems 
+ Want direct live access?
+ The source of record on startups, founders and funding, plus the signals on who is rising next. For your team and your AI agents.
+ Explore Platform 
+ Premium Access 
+ Source deals, spot trends, measure an ecosystem. 
+ API 
+ The same graph, inside your own systems. 
+ MCP server 
+ Dealroom in Claude, Cursor and VS Code. 
+ Live 
+ defence tech · Europe 
+ HQ Europe Series A+ 
+ H 
+ Helsing 
+ Munich 
+ 95 
+ Q 
+ Quantum Systems 
+ Munich 
+ 91 
+ T 
+ Tekever 
+ Lisbon 
+ 88 
+ 2,431 companies Export CSV ↓ 
+ just founded · AI agents 
+ Founded Has team 
+ S 
+ Stealth 
+ ex-DeepMind 
+ Day 6 
+ S 
+ Stealth 
+ ex-Stripe 
+ Day 11 
+ S 
+ Stealth 
+ ex-Revolut 
+ Day 19 
+ 184 this week Set alert ⚡ 
+ climate tech · Series B+ 
+ Stage B+ Europe 
+ 1 
+ 1KOMMA5° 
+ Hamburg 
+ 93 
+ E 
+ Enpal 
+ Berlin 
+ 90 
+ A 
+ Aira 
+ Stockholm 
+ 87 
+ 1,908 companies Export CSV ↓ 
+ More top stories
+ 9h ago Palo Alto to buy Israel's Terra Security for ~$450M
+ 8h ago SpaceX recovers both Starship stages in first full orbital rocket recovery
+ 19h ago Chart of the day: Estimated returns for Pigment's investors at the reported $3B SAP price
+ We use cookies for analytics and marketing, only with your consent. You can choose per category. See our cookie policy .
+ Strictly necessary 
+Security and remembering your choice. Always on. 
+ Analytics 
+Google Analytics, to see how the site is used. 
+ Marketing 
+HubSpot, to recognise returning visitors and link visits to our contact records. 
+ Save choices 
+ Reject all 
+ Choose 
+ Accept all
