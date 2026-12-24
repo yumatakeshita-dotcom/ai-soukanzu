@@ -2,7 +2,7 @@
 
 更新: 2026-12-24
 
-checked 678 / done 82 / unverified 51
+checked 678 / done 83 / unverified 50
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -23,7 +23,6 @@ checked 678 / done 82 / unverified 51
 - 2026-11-21 テレ東BIZ「中国軍事企業とつながりか エヌビディア問題の女性」: 報道1件・出資の相手と日付が説明文だけで未確認
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
 - 2026-11-01 The a16z Show「How Bending Spoons Built a $20 Billion Compounder | Luca Ferrari」: Bending Spoonsの$200億という数字を報道で確認できない(IPO時$184億・資料で食い違い)
-- 2026-10-30 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資の宇宙合体衛星やAI回路設計はどう未来を変えるのか？」: Rendezvous Roboticsの2,000万ドル(MaC・Toyota Ventures主導)は集計サイト中心の報道で、相関図の対象(AI・半導体)外のため入れず
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-10-08 10分でわかるスタートアップ・資金調達ニュース「DeepSeekの巨額調達とAI創薬460億円が示す未来とは？」: DeepSeekの調達額・評価額が報道で食い違う(約$74億〜$150億超)・同社の確認なし / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 複数話題のまとめで、トヨタの出資の新しい動きを特定できず

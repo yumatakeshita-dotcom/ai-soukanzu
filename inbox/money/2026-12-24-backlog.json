@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-24",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {
+   "from": "MaC Venture Capital(共同主導)・Toyota Ventures(共同主導)・University of Michigan Endowment・Astera・Industrious Ventures",
+   "to": "Rendezvous Robotics",
+   "kind": "出資",
+   "amount": "$20M(シード・評価額は非公開)",
+   "date": "2026-10-28",
+   "note": "軌道上で自己組み立てする宇宙機の会社の初の価格付きラウンド。会社の公式リリース(PR Newswire)で確認。過去の動画・番組の手がかりから探した。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Rendezvous Robotics 公式リリース PR Newswire(2026/10/28)",
+     "https://www.prnewswire.com/news-releases/rendezvous-robotics-raises-20-million-to-build-spacecraft-that-assemble-themselves-in-orbit-302921693.html"
+    ],
+    [
+     "Payload(2026/10/28)",
+     "https://payloadspace.com/exclusive-rendezvous-robotics-raises-20m-to-develop-self-assembling-spacecraft"
+    ],
+    [
+     "SpaceNews(2026/10/29)",
+     "https://spacenews.com/rendezvous-robotics-raises-20-million-for-self-assembling-spacecraft"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  }
+ ]
+}
