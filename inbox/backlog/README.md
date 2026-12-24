@@ -2,7 +2,7 @@
 
 更新: 2026-12-24
 
-checked 699 / done 89 / unverified 50
+checked 703 / done 89 / unverified 51
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -42,6 +42,7 @@ checked 699 / done 89 / unverified 50
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認 / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
 - 2026-04-14 20VC「20VC: Anj Midha on Investing $300M into Anthropic | The Early Days of 」: Anj MidhaのAMP創業・a16z退任の時期が報道で食い違い、出資額300Mも説明文のみ
+- 2026-03-19 20VC「20VC: The Return of Travis Kalanick: Uber Would Be $1TRN Today With Hi」: 2026-12-24: Kalanick復帰はUber出資の検討(The Information経由の報道)のみで、正式な役職への復帰・出資の成立は確認できず
 - 2026-03-10 AI + a16z「Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get」: 売上2.5億ドルは説明文のみで他の報道と食い違い(TechCrunchは1.5億ドル)
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-23 Big Technology Podcast「OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI」: OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない

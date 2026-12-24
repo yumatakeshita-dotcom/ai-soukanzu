@@ -91,6 +91,40 @@ def noise_reason(title, words, newnames):
     return None
 
 
+# 人名だけの題名の拾い方(2026/12/24追加): 会社名が題名にない回でも、相関図の人物(site/data/personal.js の姓名2語以上)が
+# 題名に出て、題名に「人の動き」の強い言葉があれば手がかりにする。ゲスト紹介(with 名前・ft.・— 名前・| 名前)は除く
+# (インタビュー回を動きとして入れない)。同姓同名のおそれがあるので、確かめる側が本人かを必ず確かめる(person_lead)
+PERSON_MOVE = re.compile(r"\b(hired|hires|poached|poaches|resigns?|resigned|steps? down|stepped down|appointed|named (?:ceo|cto|cfo|coo|chief|head|president)|"
+                         r"departs?|departed|ousted|fired|exits?|leaves|leaving|quits?|defects?)\b|\bjoins\b[^.\n]{0,60}\b(?:as|to lead|to head|to run)\b|移籍|退社|退任|就任|引き抜き", re.I)
+_people = []
+
+
+def person_names():
+    if not _people:
+        try:
+            t = open(os.path.join(ROOT, "site", "data", "personal.js"), encoding="utf-8").read()
+            d, _ = json.JSONDecoder().raw_decode(t[t.index("const PERSONAL=") + len("const PERSONAL="):])
+            names = [k for k in d if re.fullmatch(r"[A-Z][A-Za-z.'’-]+(?: [A-Z][A-Za-z.'’-]+)+", k) and len(k) >= 9]
+            _people.append(re.compile(r"\b(" + "|".join(re.escape(n) for n in sorted(names, key=len, reverse=True)) + r")\b"))
+        except Exception:  # noqa: BLE001
+            _people.append(None)
+    return _people[0]
+
+
+def person_hits(title):
+    """題名にある相関図の人物名(ゲスト紹介の位置にあるものは除く)。"""
+    rx = person_names()
+    if not rx or not PERSON_MOVE.search(title):
+        return []
+    out = []
+    for m in rx.finditer(title):
+        before = title[:m.start()]
+        if re.search(r"(?:\bwith|\bft\.?|\bfeat\.?|\bw/|—|–|\|)\s*$", before, re.I):
+            continue  # ゲスト紹介
+        out.append(m.group(1))
+    return sorted(set(out))
+
+
 def sync():
     q = load(); new = 0
     files = sorted(glob.glob(os.path.join(ROOT, "inbox", "youtube", "2*.json")) + glob.glob(os.path.join(ROOT, "inbox", "podcasts", "2*.json")) +
@@ -105,8 +139,11 @@ def sync():
                 continue
             strong = sorted({m.group(0).lower() for m in STRONG.finditer(text)} | ({"joins(役職)"} if md.join_move(v["title"], v.get("description", "")) else set()))
             cos = sorted({m.group(0) for m in md.CO.finditer(text)})
-            if not strong or not (set(cos) - WEAK_ONLY_CO):
+            ppl = person_hits(v["title"])
+            if (not strong or not (set(cos) - WEAK_ONLY_CO)) and not ppl:
                 continue
+            if ppl and not strong:
+                strong = ["人名+動き"]
             i = vid(v.get("url", ""), v["title"])
             if i in q["items"]:
                 continue
@@ -116,8 +153,24 @@ def sync():
                              "url": v.get("url", ""), "words": strong[:6], "companies": cos[:6],
                              "desc": re.sub(r"\s+", " ", v.get("description", ""))[:400], "status": "todo", "note": "",
                              "newnames": new_names(v["title"])}
+            if ppl:
+                q["items"][i]["person_lead"] = ppl  # 同姓同名に注意。本人かを確かめてから入れる
             new += 1
     save(q); print(f"新しく足した手がかり: {new}件(合計{len(q['items'])})")
+
+
+RECHECK_DAY = 3  # 木曜(月=0)。午後の回の中で週1回、協議段階のものを確かめ直す(2026/12/24。新しい定期作業は作らない)
+RECHECK_RX = re.compile(r"協議|交渉|検討|talks|噂|未確定|計画段階|見立て|確認できず|見つからず|成立")
+
+
+def recheck_list(force=False):
+    """木曜(または --force)に、確かめられなかったもののうち協議段階・成立未確認のものを、7日以上確かめ直していないものから返す。"""
+    if not force and jst.today().weekday() != RECHECK_DAY:
+        return None
+    lim = (jst.today() - datetime.timedelta(days=7)).isoformat()
+    its = [x for x in load()["items"].values() if x["status"] == "unverified" and RECHECK_RX.search(x.get("note", ""))
+           and x.get("rechecked", "") <= lim]
+    return sorted(its, key=lambda x: (x.get("rechecked", ""), x["published"]), reverse=False)
 
 
 def prune():
@@ -197,14 +250,22 @@ def status():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); s = ap.add_subparsers(dest="cmd")
-    s.add_parser("sync"); s.add_parser("prune"); n = s.add_parser("next"); n.add_argument("-n", type=int, default=8); s.add_parser("status")
+    s.add_parser("sync"); s.add_parser("prune"); rc = s.add_parser("recheck"); rc.add_argument("--force", action="store_true"); n = s.add_parser("next"); n.add_argument("-n", type=int, default=8); s.add_parser("status")
     m = s.add_parser("mark"); m.add_argument("id"); m.add_argument("state", choices=["done", "checked", "unverified", "todo"]); m.add_argument("note", nargs="?", default="")
     a = ap.parse_args()
     if a.cmd == "sync": sync()
     elif a.cmd == "prune": prune()
     elif a.cmd == "next":
         for x in todo(a.n): print(json.dumps(x, ensure_ascii=False))
+    elif a.cmd == "recheck":
+        r = recheck_list(a.force)
+        if r is None: print("今日は確かめ直しの曜日ではありません(木曜。--force で強制)")
+        else:
+            print(f"確かめ直す対象: {len(r)}件(多いときは先頭の5件まで。確かめたら mark で状態を書くと、その日が記録されて7日は出ません)")
+            for x in r[:5]: print(json.dumps(x, ensure_ascii=False))
     elif a.cmd == "mark":
-        q = load(); q["items"][a.id]["status"] = a.state; q["items"][a.id]["note"] = a.note; save(q)
+        q = load(); q["items"][a.id]["status"] = a.state; q["items"][a.id]["note"] = a.note
+        if a.state == "unverified": q["items"][a.id]["rechecked"] = jst.today().isoformat()
+        save(q)
     else: status()
 

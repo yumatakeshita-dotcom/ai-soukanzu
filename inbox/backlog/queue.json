@@ -557,6 +557,26 @@
     "hire"
    ]
   },
+  "0ad4f43079": {
+   "companies": [
+    "Jensen"
+   ],
+   "desc": "Follow the besties: https://x.com/chamath https://x.com/Jason https://x.com/DavidSacks https://x.com/friedberg Follow on X: https://x.com/theallinpod Follow on Instagram: https://www.instagram.com/theallinpod Follow on TikTok: https://www.tiktok.com/@allin Follow on LinkedIn: https://www.linkedin.com/company/allinpod Intro Music Credit: https://rb.gy/tppkzl https://x.com/yung_spielburg Intro Video",
+   "id": "0ad4f43079",
+   "newnames": [],
+   "note": "2026-12-24: Jensen Huang のCEO退任(2026/11/12 8-K)はすでに幹部の年表・移籍にある。Sacks氏の解説回",
+   "person_lead": [
+    "David Sacks"
+   ],
+   "published": "2026-11-14",
+   "source": "All-In Podcast",
+   "status": "checked",
+   "title": "David Sacks on Jensen’s Exit: China Wins, America Loses",
+   "url": "https://www.youtube.com/watch?v=3zW2X9OXxC0",
+   "words": [
+    "人名+動き"
+   ]
+  },
   "0b14ddb0d8": {
    "companies": [
     "Cursor"
@@ -3892,6 +3912,7 @@
    "id": "43d42e5511",
    "note": "OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない",
    "published": "2026-09-17",
+   "rechecked": "2026-12-24",
    "source": "TBPN",
    "status": "unverified",
    "title": "Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores $1.2T Valuation | Diet TBPN",
@@ -4864,6 +4885,26 @@
     "joins"
    ]
   },
+  "5384a8db0c": {
+   "companies": [
+    "Jensen"
+   ],
+   "desc": "",
+   "id": "5384a8db0c",
+   "newnames": [],
+   "note": "2026-12-24: Jensen Huang のCEO退任はすでにある。Dylan Patel氏の解説回",
+   "person_lead": [
+    "Jensen Huang"
+   ],
+   "published": "2026-12-16",
+   "source": "TBPN",
+   "status": "checked",
+   "title": "\"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel",
+   "url": "https://www.youtube.com/watch?v=z8_hlGA51ck",
+   "words": [
+    "人名+動き"
+   ]
+  },
   "540c4d9f9e": {
    "companies": [
     "Google",
@@ -5355,6 +5396,27 @@
    "url": "https://www.youtube.com/watch?v=WkktooN6s-w",
    "words": [
     "joins"
+   ]
+  },
+  "5ad4909ac0": {
+   "companies": [
+    "Altman",
+    "OpenAI"
+   ],
+   "desc": "My guest today is Helen Toner, the executive director of CSET. This episode is part two of our series on AI in real life. Helen is a well-known figure in the AI safety and policy community, though she is perhaps best known for having served on the board of OpenAI, where was one of four board members who voted to fire Sam Altman. Since then, AI safety has entered the mainstream, as industry leaders",
+   "id": "5ad4909ac0",
+   "newnames": [],
+   "note": "2026-12-24: 過去(2023年)のAltman解任の話で、新しい動きではない",
+   "person_lead": [
+    "Sam Altman"
+   ],
+   "published": "2026-11-14",
+   "source": "Decoder with Nilay Patel",
+   "status": "checked",
+   "title": "The OpenAI board member who fired Sam Altman says we still can't trust AI CEOs",
+   "url": "",
+   "words": [
+    "人名+動き"
    ]
   },
   "5b29906c87": {
@@ -8112,6 +8174,7 @@
    "newnames": [],
    "note": "2026-12-22再確認 / 2026-12-24再確認: Stripe評価額00B超の報道は見つからず(最新は2026/2の59B)",
    "published": "2026-11-25",
+   "rechecked": "2026-12-24",
    "source": "TBPN",
    "status": "unverified",
    "title": "Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Code Red | Diet TBPN",
@@ -8258,6 +8321,28 @@
    "words": [
     "appointments",
     "joins"
+   ]
+  },
+  "8c34545be7": {
+   "companies": [
+    "Meta",
+    "NVIDIA"
+   ],
+   "desc": "AGENDA: 04:02 NVIDIA's GTC: What You Need to Know 11:39 Meta's 20% Layoffs & Atlassian Lets Go of 1,600 21:42 How to Test AI Fluency in Employees 30:59 Anduril Lands $20BN Army Contract 46:46 Travis Kalanick Returns With Atoms 49:55 If Travis Kalanick Ran Uber Today, Would it be $1TRN Company? 56:03 When is it Right to Replace Founders 01:04:24 Adobe CEO Exit Shock",
+   "id": "8c34545be7",
+   "newnames": [],
+   "note": "2026-12-24: Kalanick復帰はUber出資の検討(The Information経由の報道)のみで、正式な役職への復帰・出資の成立は確認できず",
+   "person_lead": [
+    "Travis Kalanick"
+   ],
+   "published": "2026-03-19",
+   "rechecked": "2026-12-24",
+   "source": "20VC",
+   "status": "unverified",
+   "title": "20VC: The Return of Travis Kalanick: Uber Would Be $1TRN Today With Him | NVIDIA Predicts $1TRN in Revenue: Everything You Need to Know From GTC | Anduril Lands $20BN Army Contract | Adobe CEO Shock Exit: The Dominos Falling",
+   "url": "https://thetwentyminutevc.libsyn.com/20vc-the-return-of-travis-kalanick-uber-would-be-1trn-today-with-him-nvidia-predicts-1trn-in-revenue-everything-you-need-to-know-from-gtc-anduril-lands-20bn-army-contract-adobe-ceo-shock-exit-the-dominos-falling",
+   "words": [
+    "人名+動き"
    ]
   },
   "8c8ea72392": {
@@ -10426,6 +10511,24 @@
     "valuation"
    ]
   },
+  "ade5b05258": {
+   "companies": [],
+   "desc": "",
+   "id": "ade5b05258",
+   "newnames": [],
+   "note": "2026-12-24: Dorseyが採用した『CEOコーチ』の話で人の移籍ではない",
+   "person_lead": [
+    "Jack Dorsey"
+   ],
+   "published": "2026-04-28",
+   "source": "Sequoia Capital",
+   "status": "checked",
+   "title": "Jack Dorsey: \"I hired a CEO coach and learned nothing\" — Here's what he did instead  #podcast",
+   "url": "https://www.youtube.com/watch?v=PKplCUdEII8",
+   "words": [
+    "hired"
+   ]
+  },
   "ae789097c3": {
    "companies": [
     "Oracle"
@@ -10782,6 +10885,7 @@
    "id": "b53b431c42",
    "note": "2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし",
    "published": "2026-08-24",
+   "rechecked": "2026-12-24",
    "source": "NewsPicks Daily Briefing",
    "status": "unverified",
    "title": "【8月25日】PayPayが賭ける「波乱の取引所」 ほか",
@@ -11190,6 +11294,7 @@
    "newnames": [],
    "note": "2026-12-24: Travis Kalanick の2026年の就任報道が見つからず",
    "published": "2026-07-27",
+   "rechecked": "2026-12-24",
    "source": "TBPN",
    "status": "unverified",
    "title": "HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear",
@@ -11368,6 +11473,7 @@
    ],
    "note": "2026-12-24再確認: Stripe 00Bは見つからず(最新は59B)",
    "published": "2026-11-24",
+   "rechecked": "2026-12-24",
    "source": "TBPN",
    "status": "unverified",
    "title": "Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Code Red | Diet TBPN",
