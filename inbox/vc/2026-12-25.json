@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-25",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "シンガポールとUAEの政府系ファンドなど",
+   "fund": "Unbound 第3号ファンド(Unbound Fund III)",
+   "gp": "Unbound(シュラビン・バーティ・ミッタル氏)",
+   "size": "2億ドル(報道ベース・組成完了)",
+   "startup": "",
+   "date": "2026-12-07",
+   "note": "AIとフィンテックの成長期企業向け。インドと米国中心。拠点はアブダビ",
+   "src": [
+    [
+     "Entrepreneur India(2026-12)",
+     "https://india.entrepreneur.com/business-news/shravin-bharti-mittals-unbound-closes-usd-200-mn-fund-iii"
+    ],
+    [
+     "Business Standard(2026-12-07)",
+     "https://www.business-standard.com/companies/start-ups/shravin-bharti-mittal-s-unbound-closes-200-mn-fund-for-ai-fintech-deals-126120701451_1.html"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "lp": "",
+   "fund": "Chemistry 第2号ファンド",
+   "gp": "Chemistry(米サンフランシスコ)",
+   "size": "5億ドル(報道ベース・組成完了、第1号は3.5億ドル)",
+   "startup": "",
+   "date": "2026-12-01",
+   "note": "フィジカルAI・バイオ・計算資源向け。Fortuneに確認した形の報道",
+   "src": [
+    [
+     "The AI Insider(2026-12-01)",
+     "https://theaiinsider.tech/2026/12/01/chemistry-closes-500m-second-fund-to-back-physical-ai-biology-and-compute/"
+    ],
+    [
+     "VC Wire(2026-12-01)",
+     "https://vcwire.tech/2026/12/01/chemistry-closes-second-fund-at-500m/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "金曜の追加回。火曜の12-22分と重複しないものを探した。Unboundは12-18に本文未確認で見送ったが、Entrepreneur Indiaの本文で政府系ファンドの出資を確認。Chemistryは本文で確認(VC Wireは本文未確認)。Proximal(11-18済み)、Artha・Scale Asia(既出)は除外。Alto1号(日本、150億円目標)は日経クロステックの本文で確認したが出資者は事業会社でVCではなく、今回は見送り。Xの対象アカウントは今回は確かめず(0件)。さかのぼりは火曜の回だけなので進めていない。"
+}
