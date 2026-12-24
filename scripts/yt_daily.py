@@ -92,7 +92,7 @@ def main(days=7, quiet=False):
             f.write(f"{v['id']}|{v['channel']}|{v['published']}|{v['title']}\n")
     try:  # 過去動画(各100本)も一緒に取る。失敗しても毎日の確認は止めない(2026/11/21追加)
         import yt_backfill
-        bf = yt_backfill.main(quiet=True)
+        bf = yt_backfill.main(quiet=True, pages=1)  # 2026/12/24: 100本の先も1ページ分(約100本)だけ足す
         summary += " / " + bf
     except Exception as e:  # noqa: BLE001
         summary += f" / 過去動画の取得は失敗({str(e)[:60]})"

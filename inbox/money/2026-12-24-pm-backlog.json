@@ -90,6 +90,50 @@
    ],
    "confidence": "報道",
    "via": "backlog"
+  },
+  {
+   "from": "Sound Ventures(主導)・True Ventures・Offline Ventures ほか",
+   "to": "Polsia",
+   "kind": "出資",
+   "amount": "$3,000万(評価額 $2.5億・報道ベース)",
+   "date": "2026-05-22",
+   "note": "AIエージェント基盤のPolsiaの調達。日付は報道により5/22と5/25。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。公式発表は見つからず報道ベース。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "noqta(2026/5)",
+     "https://noqta.tn/en/news/polsia-ai-autonomous-company-30m-funding-2026"
+    ],
+    [
+     "Fundz(2026/5)",
+     "https://app.fundz.net/fundings/polsia-funding-round-a610f7"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  },
+  {
+   "from": "UAE関連の投資家・Sequoia・Andreessen Horowitz・Temasek(報道による)",
+   "to": "The Boring Company",
+   "kind": "出資",
+   "amount": "$30億(シリーズD・評価額 $230億。報道ベース)",
+   "date": "2026-09",
+   "note": "UAEでのトンネル網の拡大が目的。7月の報道(WSJ)は$40億・評価額約$200億を協議中だったが、実際は$30億・$230億。 過去の動画・番組の手がかりから探し、複数の報道の検索結果の要約が一致した範囲を確認(記事の本文は開けず)。公式発表は見つからず報道ベース。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Reuters(2026/9。galvnews転載)",
+     "https://www.galvnews.com/news_reuters/business/musks-tunnel-startup-the-boring-company-raises-3-billion-at-23-billion-valuation/article_82ae0fd9-70ca-576f-8d81-ec24d5da6b36.html"
+    ],
+    [
+     "Entrepreneur India(2026/9)",
+     "https://india.entrepreneur.com/business-news/elon-musks-boring-company-raises-usd-3-bn-at-usd-23-bn-valuation"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
   }
  ]
 }

@@ -2,7 +2,7 @@
 
 更新: 2026-12-24
 
-checked 693 / done 87 / todo 10 / unverified 48
+checked 699 / done 89 / unverified 50
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -24,6 +24,7 @@ checked 693 / done 87 / todo 10 / unverified 48
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-10-08 10分でわかるスタートアップ・資金調達ニュース「DeepSeekの巨額調達とAI創薬460億円が示す未来とは？」: DeepSeekの調達額・評価額が報道で食い違う(約$74億〜$150億超)・同社の確認なし / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 複数話題のまとめで、トヨタの出資の新しい動きを特定できず
+- 2026-09-25 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-24: OpenAI評価額.2兆は初期の協議段階の報道のみ。成立の確認なし
 - 2026-09-24 20VC「20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Soun」: 話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要
 - 2026-09-23 スタートアップ オフレコ対談(XTech Ventures)「「買収された会社の社長が、本体の社長になる」執行役員・取締役を経てGunosy代表へ。新規事業とM&A戦略｜西尾 健太郎 氏」: Gunosy社長就任(2023/12)は過去の経歴の回想で、検索で未確認
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない
@@ -31,6 +32,7 @@ checked 693 / done 87 / todo 10 / unverified 48
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: Anthropic上場報道($2T)は検索で確認できず
 - 2026-08-12 TBPN「Kushner and Iger Buy The Lakers, Grok 4.6 Launch, NVIDIA Nemotron | Da」: レイカーズ売却は対象外、他は説明文だけでは具体的な動きが特定できない
+- 2026-07-27 TBPN「HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear」: 2026-12-24: Travis Kalanick の2026年の就任報道が見つからず
 - 2026-07-23 20VC「20VC: OpenAI and Anthropic Threatened by Kimi? | Should the US Ban Chi」: Stripe/PayPal買収など報道1件も確認できていない
 - 2026-07-16 20VC「20VC: Apple Sues OpenAI | Zuckerberg Back on X and Challenging Codex a」: Calacanis退任は動画の題名のみで、本人・会社の確認や報道が見つからない
 - 2026-07-02 TBPN「SpaceX Phone, U.S. Stake in OpenAI, Jersey Mike's IPO | Andrew Collins」: 米国のOpenAI出資の具体(金額・相手)を今回確かめきれず
