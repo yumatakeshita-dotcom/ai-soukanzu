@@ -60,3 +60,7 @@ PCなしで回すための定期タスクと、その決まりごと。
 - 原因の問い合わせ: `SELECT num, name FROM corp WHERE pref=? AND city=? AND num<>? ORDER BY since DESC LIMIT ?`(会社ページの「同じ市の会社」)。1回に約8,400行を読み、1日1,900回ほど呼ばれていた(16M行)。ほかの国のD1(kigyo-sg など)は1日数千行で、原因ではない。
 - 対策: 索引 `i_corp_pref_city_since ON corp(pref, city, since DESC, num, name)` を足した(足すだけ。1回の読み取りは約8,400行→12行)。
 - 調べ方: Cloudflare の GraphQL(`d1AnalyticsAdaptiveGroups`=日・分ごとの読み取り行数、`d1QueriesAdaptiveGroups`=問い合わせごとの読み取り行数)。Authorization は環境が付ける。
+
+## Wikidata が使えない日の代わり・仮番号の見直し(2026-12-24)
+- Wikidata が 429 のままのときは `python3 tools/cloudflare/wp_identify.py "日本語名" --en "English" --company 会社 --role 役職` で ja/en の Wikipedia から本人を確かめる。**会社名か役職が記事の冒頭と一致し、候補が1件のときだけ**結び付ける。決められなければ仮番号のまま
+- 毎日の回の最後に `python3 tools/cloudflare/prov_watch.py` を動かす(新しい定期タスクは作らない)。仮番号の人を1回15人ずつ順に調べ、Wikidata に項目がありそうな人を `inbox/moves/prov_watch/日付.md` に書く。**知らせるだけ。番号は書き換えない**(足すだけ)。`state.json` も commit する
