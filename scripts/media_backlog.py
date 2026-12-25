@@ -111,12 +111,21 @@ def person_names():
     return _people[0]
 
 
+# 解説・対談・引用の題名は、人名+動きの言葉があっても動きの報告ではないので拾わない(2026/12/25追加)。
+# 拾わなくした題名は消さず inbox/backlog/skipped_titles.json に理由つきで残す
+PERSON_COMMENTARY = re.compile(r"#podcast|\bpodcast\b|\binterview\b|\bepisode\b|\bsays\b|\bexplains?\b|\breacts?\b|\banalysis\b|[\"“”]|解説|対談|インタビュー", re.I)
+_skipped = []
+
+
 def person_hits(title):
     """題名にある相関図の人物名(ゲスト紹介の位置にあるものは除く)。"""
     rx = person_names()
     if not rx or not PERSON_MOVE.search(title):
         return []
     out = []
+    if PERSON_COMMENTARY.search(title):
+        _skipped.append({"title": title, "reason": "解説・対談・引用の題名(人名+動きの言葉だけでは動きの報告と見ない)"})
+        return []
     for m in rx.finditer(title):
         before = title[:m.start()]
         if re.search(r"(?:\bwith|\bft\.?|\bfeat\.?|\bw/|—|–|\|)\s*$", before, re.I):
@@ -156,6 +165,12 @@ def sync():
             if ppl:
                 q["items"][i]["person_lead"] = ppl  # 同姓同名に注意。本人かを確かめてから入れる
             new += 1
+    if _skipped:  # 拾わなくなった題名は消さず記録に残す(足すだけ)
+        sp = os.path.join(ROOT, "inbox", "backlog", "skipped_titles.json")
+        old = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else []
+        seen = {x["title"] for x in old}
+        old += [dict(x, date=jst.today().isoformat()) for x in _skipped if x["title"] not in seen]
+        json.dump(old, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     save(q); print(f"新しく足した手がかり: {new}件(合計{len(q['items'])})")
 
 
@@ -163,12 +178,13 @@ RECHECK_DAY = 3  # 木曜(月=0)。午後の回の中で週1回、協議段階�
 RECHECK_RX = re.compile(r"協議|交渉|検討|talks|噂|未確定|計画段階|見立て|確認できず|見つからず|成立")
 
 
+
 def recheck_list(force=False):
     """木曜(または --force)に、確かめられなかったもののうち協議段階・成立未確認のものを、7日以上確かめ直していないものから返す。"""
     if not force and jst.today().weekday() != RECHECK_DAY:
         return None
     lim = (jst.today() - datetime.timedelta(days=7)).isoformat()
-    its = [x for x in load()["items"].values() if x["status"] == "unverified" and RECHECK_RX.search(x.get("note", ""))
+    its = [x for x in load()["items"].values() if x["status"] == "unverified" and (x.get("recheck") or RECHECK_RX.search(x.get("note", "")))
            and x.get("rechecked", "") <= lim]
     return sorted(its, key=lambda x: (x.get("rechecked", ""), x["published"]), reverse=False)
 
@@ -265,7 +281,9 @@ if __name__ == "__main__":
             for x in r[:5]: print(json.dumps(x, ensure_ascii=False))
     elif a.cmd == "mark":
         q = load(); q["items"][a.id]["status"] = a.state; q["items"][a.id]["note"] = a.note
-        if a.state == "unverified": q["items"][a.id]["rechecked"] = jst.today().isoformat()
+        if a.state == "unverified":
+            q["items"][a.id]["rechecked"] = jst.today().isoformat()
+            if RECHECK_RX.search(a.note): q["items"][a.id]["recheck"] = True  # 木曜の再確認で拾える印(2026/12/25)
         save(q)
     else: status()
 
