@@ -21,8 +21,8 @@ NEW6 = '2026-11-22'  # 新しい6係(採用〜解説)と品質チェック係を
 
 # 係のid -> 確かめること。f=ファイルの場所({d}=今日の日付)、days=曜日(月=0。省くと毎日)、hm=予定の時刻
 FILES = {
-    'people': [dict(f='inbox/moves/{d}.json', hm=(7, 29), t='引き抜き調査')],
-    'money': [dict(f='inbox/money/{d}.json', days=(0, 1, 3, 4), hm=(7, 52), t='お金の流れ調査')],
+    'people': [dict(f='inbox/moves/{d}*.json', hm=(7, 29), t='引き抜き調査')],
+    'money': [dict(f='inbox/money/{d}*.json', days=(0, 1, 3, 4), hm=(7, 52), t='お金の流れ調査')],
     'fund': [dict(f='inbox/vc/{d}.json', days=(1, 4), hm=(7, 48), t='LP・VC調査')],
     'disclosure': [dict(f='inbox/ir/*{d}*.json', hm=(7, 29), t='決算資料・適時開示(IR)')],
     'media': [dict(f='inbox/youtube/{d}.json', hm=(7, 29), t='YouTube確認')],
