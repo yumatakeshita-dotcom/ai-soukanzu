@@ -1,0 +1,3769 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "リポジトリ内の人物名鑑(Wikidata由来 site/people.json)の「創業者・CEO・会長」と、人物0〜1人の会社の名前が一致したもの。同名の別会社は手で除外",
+ "items": [
+  {
+   "company_en": "TerraPower",
+   "company_key": "vc_terrapower",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Bill Gates(ビル・ゲイツ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bill Gates)",
+       "https://www.wikidata.org/wiki/Q5284"
+      ]
+     ]
+    },
+    {
+     "name": "Nathan Myhrvold(ネイサン・ミルボルド)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Nathan Myhrvold)",
+       "https://www.wikidata.org/wiki/Q365578"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Meta Platforms",
+   "company_key": "vc_metaplatforms",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Mark Zuckerberg(マーク・ザッカーバーグ)",
+     "role": "創業者・CEO(経験者。時期は未確認)・会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Mark Zuckerberg)",
+       "https://www.wikidata.org/wiki/Q36215"
+      ]
+     ]
+    },
+    {
+     "name": "Eduardo Saverin(エドゥアルド・サベリン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Eduardo Saverin)",
+       "https://www.wikidata.org/wiki/Q312663"
+      ]
+     ]
+    },
+    {
+     "name": "Dustin Moskovitz(ダスティン・モスコヴィッツ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Dustin Moskovitz)",
+       "https://www.wikidata.org/wiki/Q370217"
+      ]
+     ]
+    },
+    {
+     "name": "Chris Hughes(クリス・ヒューズ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Chris Hughes)",
+       "https://www.wikidata.org/wiki/Q370321"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Google",
+   "company_key": "vc_google",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Larry Page(ラリー・ペイジ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Larry Page)",
+       "https://www.wikidata.org/wiki/Q4934"
+      ]
+     ]
+    },
+    {
+     "name": "Sergey Brin(セルゲイ・ブリン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sergey Brin)",
+       "https://www.wikidata.org/wiki/Q92764"
+      ]
+     ]
+    },
+    {
+     "name": "Sundar Pichai(サンダー・ピチャイ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sundar Pichai)",
+       "https://www.wikidata.org/wiki/Q3503829"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "GoogleLLC",
+   "company_key": "vc_googlellc",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Larry Page(ラリー・ペイジ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Larry Page)",
+       "https://www.wikidata.org/wiki/Q4934"
+      ]
+     ]
+    },
+    {
+     "name": "Sergey Brin(セルゲイ・ブリン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sergey Brin)",
+       "https://www.wikidata.org/wiki/Q92764"
+      ]
+     ]
+    },
+    {
+     "name": "Sundar Pichai(サンダー・ピチャイ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sundar Pichai)",
+       "https://www.wikidata.org/wiki/Q3503829"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Bain Capital",
+   "company_key": "vc_baincapital",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Mitt Romney(ミット・ロムニー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Mitt Romney)",
+       "https://www.wikidata.org/wiki/Q4496"
+      ]
+     ]
+    },
+    {
+     "name": "Bill Bain(ビル・ベイン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bill Bain)",
+       "https://www.wikidata.org/wiki/Q4908004"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Interval Research Corporation",
+   "company_key": "vc_intervalresearchcorp",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Paul Allen(ポール・アレン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Paul Allen)",
+       "https://www.wikidata.org/wiki/Q162005"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Reddit",
+   "company_key": "vc_reddit",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Aaron Swartz(アーロン・スワーツ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Aaron Swartz)",
+       "https://www.wikidata.org/wiki/Q302817"
+      ]
+     ]
+    },
+    {
+     "name": "Steve Huffman(スティーブ・ホフマン)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Steve Huffman)",
+       "https://www.wikidata.org/wiki/Q7612894"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Oracle Corporation",
+   "company_key": "vc_oraclecorporation",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Larry Ellison(ラリー・エリソン)",
+     "role": "創業者・会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Larry Ellison)",
+       "https://www.wikidata.org/wiki/Q92759"
+      ]
+     ]
+    },
+    {
+     "name": "Bob Miner",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bob Miner)",
+       "https://www.wikidata.org/wiki/Q2744012"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Oklo",
+   "company_key": "vc_oklo",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Sam Altman(サム・アルトマン)",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sam Altman)",
+       "https://www.wikidata.org/wiki/Q7407093"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Twitter",
+   "company_key": "vc_twitter",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jack Dorsey(ジャック・ドーシー)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Jack Dorsey)",
+       "https://www.wikidata.org/wiki/Q335552"
+      ]
+     ]
+    },
+    {
+     "name": "Biz Stone(ビズ・ストーン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Biz Stone)",
+       "https://www.wikidata.org/wiki/Q879247"
+      ]
+     ]
+    },
+    {
+     "name": "Evan Williams(エヴァン・ウィリアムズ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Evan Williams)",
+       "https://www.wikidata.org/wiki/Q561960"
+      ]
+     ]
+    },
+    {
+     "name": "Parag Agrawal(パラッグ・アグラワル)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Parag Agrawal)",
+       "https://www.wikidata.org/wiki/Q100276124"
+      ]
+     ]
+    },
+    {
+     "name": "Dick Costolo(ディック・コストロ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Dick Costolo)",
+       "https://www.wikidata.org/wiki/Q983734"
+      ]
+     ]
+    },
+    {
+     "name": "Noah Glass(ノア・グラス)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Noah Glass)",
+       "https://www.wikidata.org/wiki/Q6596009"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "The Coca-Cola Company",
+   "company_key": "vc_thecocacolacompany",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "John Pemberton(ジョン・ペンバートン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(John Pemberton)",
+       "https://www.wikidata.org/wiki/Q215959"
+      ]
+     ]
+    },
+    {
+     "name": "Asa Griggs Candler(エイサ・G・キャンドラー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Asa Griggs Candler)",
+       "https://www.wikidata.org/wiki/Q744866"
+      ]
+     ]
+    },
+    {
+     "name": "James Quincey(ジェームズ・クインシー)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(James Quincey)",
+       "https://www.wikidata.org/wiki/Q27839505"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Founders Fund",
+   "company_key": "vc_foundersfund",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Peter Thiel(ピーター・ティール)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Peter Thiel)",
+       "https://www.wikidata.org/wiki/Q705525"
+      ]
+     ]
+    },
+    {
+     "name": "Luke Nosek(ルーク・ノゼック)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Luke Nosek)",
+       "https://www.wikidata.org/wiki/Q6702205"
+      ]
+     ]
+    },
+    {
+     "name": "Ken Howery",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Ken Howery)",
+       "https://www.wikidata.org/wiki/Q6387836"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Estée Lauder Companies",
+   "company_key": "vc_estelaudercompanies",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Estée Lauder(エスティ・ローダー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Estée Lauder)",
+       "https://www.wikidata.org/wiki/Q285493"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "SoftBank Telecom",
+   "company_key": "vc_softbanktelecom",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Masayoshi Son(孫正義)",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Masayoshi Son)",
+       "https://www.wikidata.org/wiki/Q717038"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Tencent",
+   "company_key": "vc_tencent",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ma Huateng(馬化騰)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Ma Huateng)",
+       "https://www.wikidata.org/wiki/Q1739008"
+      ]
+     ]
+    },
+    {
+     "name": "Zhang Zhidong(張志東)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Zhang Zhidong)",
+       "https://www.wikidata.org/wiki/Q15934341"
+      ]
+     ]
+    },
+    {
+     "name": "Chen Yidan(陳一丹)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Chen Yidan)",
+       "https://www.wikidata.org/wiki/Q20689208"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Asana Inc.",
+   "company_key": "vc_asana",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Dustin Moskovitz(ダスティン・モスコヴィッツ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Dustin Moskovitz)",
+       "https://www.wikidata.org/wiki/Q370217"
+      ]
+     ]
+    },
+    {
+     "name": "Justin Rosenstein(ジャスティン・ローゼンスタイン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Justin Rosenstein)",
+       "https://www.wikidata.org/wiki/Q6318086"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Las Vegas Sands",
+   "company_key": "vc_lasvegassands",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Sheldon Adelson(シェルドン・アデルソン)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sheldon Adelson)",
+       "https://www.wikidata.org/wiki/Q319137"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Samsung",
+   "company_key": "samsung",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Lee Byung-chul(李秉喆)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Lee Byung-chul)",
+       "https://www.wikidata.org/wiki/Q445643"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Otis Worldwide Corporation",
+   "company_key": "vc_otisworldwidecorpora",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Elisha Otis(エリシャ・オーチス)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Elisha Otis)",
+       "https://www.wikidata.org/wiki/Q171413"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Sun Microsystems",
+   "company_key": "vc_sunmicrosystems",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Bill Joy(ビル・ジョイ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bill Joy)",
+       "https://www.wikidata.org/wiki/Q335047"
+      ]
+     ]
+    },
+    {
+     "name": "Vinod Khosla(ビノッド・コースラ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Vinod Khosla)",
+       "https://www.wikidata.org/wiki/Q738005"
+      ]
+     ]
+    },
+    {
+     "name": "Andy Bechtolsheim(アンディ・ベクトルシャイム)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Andy Bechtolsheim)",
+       "https://www.wikidata.org/wiki/Q65344"
+      ]
+     ]
+    },
+    {
+     "name": "Scott McNealy(スコット・マクネリ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Scott McNealy)",
+       "https://www.wikidata.org/wiki/Q1668164"
+      ]
+     ]
+    },
+    {
+     "name": "Jonathan I. Schwartz(ジョナサン・シュワルツ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Jonathan I. Schwartz)",
+       "https://www.wikidata.org/wiki/Q713734"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "MGM Resorts International",
+   "company_key": "vc_mgmresortsinternatio",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Kirk Kerkorian(カーク・カーコリアン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Kirk Kerkorian)",
+       "https://www.wikidata.org/wiki/Q356068"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Hilton Worldwide",
+   "company_key": "vc_hiltonworldwide",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Conrad Hilton(コンラッド・ヒルトン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Conrad Hilton)",
+       "https://www.wikidata.org/wiki/Q324956"
+      ]
+     ]
+    },
+    {
+     "name": "Jonathan D. Gray",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Jonathan D. Gray)",
+       "https://www.wikidata.org/wiki/Q16211302"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Inflection AI",
+   "company_key": "vc_inflection",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Reid Hoffman(リード・ギャレット・ホフマン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Reid Hoffman)",
+       "https://www.wikidata.org/wiki/Q211098"
+      ]
+     ]
+    },
+    {
+     "name": "Mustafa Suleyman(ムスタファ・シュリーマン)",
+     "role": "創業者・会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Mustafa Suleyman)",
+       "https://www.wikidata.org/wiki/Q16847797"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Maveron",
+   "company_key": "vc_maveron",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Howard Schultz(ハワード・シュルツ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Howard Schultz)",
+       "https://www.wikidata.org/wiki/Q472330"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Snap Inc.",
+   "company_key": "vc_snap",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Evan Spiegel(エヴァン・スピーゲル)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Evan Spiegel)",
+       "https://www.wikidata.org/wiki/Q15439301"
+      ]
+     ]
+    },
+    {
+     "name": "Bobby Murphy(ボビー・マーフィー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bobby Murphy)",
+       "https://www.wikidata.org/wiki/Q19663471"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Deere & Company",
+   "company_key": "vc_deerecompany",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "John Deere",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(John Deere)",
+       "https://www.wikidata.org/wiki/Q1776475"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "X Corp.",
+   "company_key": "aq_xcorp",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Linda Yaccarino(リンダ・ヤッカリーノ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Linda Yaccarino)",
+       "https://www.wikidata.org/wiki/Q115655652"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Khosla Ventures",
+   "company_key": "vc_khoslaventures",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Vinod Khosla(ビノッド・コースラ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Vinod Khosla)",
+       "https://www.wikidata.org/wiki/Q738005"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "01.AI",
+   "company_key": "vc_01ai",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Kai-Fu Lee(李開復)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Kai-Fu Lee)",
+       "https://www.wikidata.org/wiki/Q699605"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "The Hershey Company",
+   "company_key": "vc_thehersheycompany",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Milton S. Hershey",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Milton S. Hershey)",
+       "https://www.wikidata.org/wiki/Q737720"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Instacart",
+   "company_key": "vc_instacart",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Fidji Simo",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Fidji Simo)",
+       "https://www.wikidata.org/wiki/Q64853019"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Haven Inc.",
+   "company_key": "vc_haven",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Atul Gawande(アトゥール・ガワンデ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Atul Gawande)",
+       "https://www.wikidata.org/wiki/Q2751383"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Metaweb",
+   "company_key": "vc_metaweb",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "William Daniel Hillis(ダニエル・ヒリス)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(William Daniel Hillis)",
+       "https://www.wikidata.org/wiki/Q92942"
+      ]
+     ]
+    },
+    {
+     "name": "John Giannandrea(ジョン・ジャナンドレア)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(John Giannandrea)",
+       "https://www.wikidata.org/wiki/Q47522400"
+      ]
+     ]
+    },
+    {
+     "name": "Veda Hlubinka-Cook(ヴェーダ・フルービンカ＝クック)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Veda Hlubinka-Cook)",
+       "https://www.wikidata.org/wiki/Q7343081"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Eli Lilly and Company",
+   "company_key": "vc_elilillyandcompany",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Eli Lilly(イーライ・リリー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Eli Lilly)",
+       "https://www.wikidata.org/wiki/Q2984214"
+      ]
+     ]
+    },
+    {
+     "name": "David A. Ricks",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(David A. Ricks)",
+       "https://www.wikidata.org/wiki/Q118706826"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Google Nest",
+   "company_key": "vc_googlenest",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tony Fadell(トニー・ファデル)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Tony Fadell)",
+       "https://www.wikidata.org/wiki/Q92879"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Wynn Resorts",
+   "company_key": "vc_wynnresorts",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Steve Wynn(スティーヴ・ウィン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Steve Wynn)",
+       "https://www.wikidata.org/wiki/Q524369"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Toshiba",
+   "company_key": "vc_toshiba",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tanaka Hisashige(田中久重)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Tanaka Hisashige)",
+       "https://www.wikidata.org/wiki/Q717411"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Standard Chartered",
+   "company_key": "vc_standardchartered",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "James Wilson(ジェームズ・ウィルソン (イギリス政治家))",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(James Wilson)",
+       "https://www.wikidata.org/wiki/Q94765"
+      ]
+     ]
+    },
+    {
+     "name": "Bill Winters",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bill Winters)",
+       "https://www.wikidata.org/wiki/Q19663112"
+      ]
+     ]
+    },
+    {
+     "name": "José Viñals Íñiguez",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(José Viñals Íñiguez)",
+       "https://www.wikidata.org/wiki/Q21032614"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Airbnb",
+   "company_key": "vc_airbnb",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Brian Chesky(ブライアン・チェスキー)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Brian Chesky)",
+       "https://www.wikidata.org/wiki/Q4963341"
+      ]
+     ]
+    },
+    {
+     "name": "Joe Gebbia(ジョー・ゲビア)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Joe Gebbia)",
+       "https://www.wikidata.org/wiki/Q19560551"
+      ]
+     ]
+    },
+    {
+     "name": "Nathan Blecharczyk",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Nathan Blecharczyk)",
+       "https://www.wikidata.org/wiki/Q19538950"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Affirm",
+   "company_key": "vc_affirm",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Max Levchin(マックス・レヴチン)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Max Levchin)",
+       "https://www.wikidata.org/wiki/Q93014"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Citadel",
+   "company_key": "vc_citadel",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Kenneth C. Griffin(ケネス・グリフィン)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Kenneth C. Griffin)",
+       "https://www.wikidata.org/wiki/Q3195170"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Dropbox",
+   "company_key": "vc_dropbox",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Drew Houston",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Drew Houston)",
+       "https://www.wikidata.org/wiki/Q5307199"
+      ]
+     ]
+    },
+    {
+     "name": "Arash Ferdowsi",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Arash Ferdowsi)",
+       "https://www.wikidata.org/wiki/Q4784346"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Venrock",
+   "company_key": "vc_venrock",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Laurance Rockefeller(ローランス・ロックフェラー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Laurance Rockefeller)",
+       "https://www.wikidata.org/wiki/Q932272"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Carlyle Group",
+   "company_key": "vc_carlylegroup",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "David Rubenstein(デビッド・ルーベンスタイン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(David Rubenstein)",
+       "https://www.wikidata.org/wiki/Q3018737"
+      ]
+     ]
+    },
+    {
+     "name": "Daniel A. D'Aniello",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Daniel A. D'Aniello)",
+       "https://www.wikidata.org/wiki/Q5216326"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Domino's Pizza",
+   "company_key": "vc_dominospizza",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tom Monaghan(トム・モナハン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Tom Monaghan)",
+       "https://www.wikidata.org/wiki/Q944733"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Medtronic plc",
+   "company_key": "vc_medtronicplc",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Earl Bakken(アール・バッケン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Earl Bakken)",
+       "https://www.wikidata.org/wiki/Q1276995"
+      ]
+     ]
+    },
+    {
+     "name": "Omar Ishrak(オマー・イシュラック)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Omar Ishrak)",
+       "https://www.wikidata.org/wiki/Q83780224"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Colgate-Palmolive Company",
+   "company_key": "vc_colgatepalmolivecomp",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "William Colgate",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(William Colgate)",
+       "https://www.wikidata.org/wiki/Q1380079"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Strategy",
+   "company_key": "vc_strategy",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Michael J. Saylor",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Michael J. Saylor)",
+       "https://www.wikidata.org/wiki/Q6831501"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Impulse Space",
+   "company_key": "vc_impulsespace",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tom Mueller(トム・ミュラー)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Tom Mueller)",
+       "https://www.wikidata.org/wiki/Q16957590"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Intellectual Ventures",
+   "company_key": "vc_intellectualventures",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Nathan Myhrvold(ネイサン・ミルボルド)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Nathan Myhrvold)",
+       "https://www.wikidata.org/wiki/Q365578"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Red Hat",
+   "company_key": "vc_redhat",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Bob Young(ボブ・ヤング (ビジネスマン))",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bob Young)",
+       "https://www.wikidata.org/wiki/Q2717411"
+      ]
+     ]
+    },
+    {
+     "name": "Marc Ewing",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Marc Ewing)",
+       "https://www.wikidata.org/wiki/Q3288011"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Flipkart",
+   "company_key": "vc_flipkart",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Sachin Bansal",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sachin Bansal)",
+       "https://www.wikidata.org/wiki/Q16215695"
+      ]
+     ]
+    },
+    {
+     "name": "Binny Bansal",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Binny Bansal)",
+       "https://www.wikidata.org/wiki/Q17486463"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Paytm",
+   "company_key": "vc_paytm",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Vijay Shekhar Sharma",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Vijay Shekhar Sharma)",
+       "https://www.wikidata.org/wiki/Q23761601"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Impossible Foods",
+   "company_key": "vc_impossiblefoods",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Patrick O. Brown(パトリック・O・ブラウン)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Patrick O. Brown)",
+       "https://www.wikidata.org/wiki/Q546092"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Boston Dynamics",
+   "company_key": "vc_bostondynamics",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Marc Raibert(マーク・レイバート)",
+     "role": "創業者・CEO(経験者。時期は未確認)・会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Marc Raibert)",
+       "https://www.wikidata.org/wiki/Q6755817"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Social Capital",
+   "company_key": "vc_socialcapital",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Chamath Palihapitiya(チャマス・パリハピティヤ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Chamath Palihapitiya)",
+       "https://www.wikidata.org/wiki/Q16734050"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Meituan",
+   "company_key": "vc_meituan",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Wang Xing(王興)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Wang Xing)",
+       "https://www.wikidata.org/wiki/Q18235069"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Best Buy",
+   "company_key": "vc_bestbuy",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Hubert Joly",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Hubert Joly)",
+       "https://www.wikidata.org/wiki/Q16193174"
+      ]
+     ]
+    },
+    {
+     "name": "Richard M. Schulze",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Richard M. Schulze)",
+       "https://www.wikidata.org/wiki/Q7327564"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Southwest Airlines",
+   "company_key": "vc_southwestairlines",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Herb Kelleher(ハーバート・ケレハー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Herb Kelleher)",
+       "https://www.wikidata.org/wiki/Q764247"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Quip",
+   "company_key": "vc_quip",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Bret Taylor(ブレット・テイラー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bret Taylor)",
+       "https://www.wikidata.org/wiki/Q4961964"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "OYO Rooms",
+   "company_key": "vc_oyorooms",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ritesh Agarwal",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Ritesh Agarwal)",
+       "https://www.wikidata.org/wiki/Q61070629"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Boston Scientific",
+   "company_key": "vc_bostonscientific",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "John Abele(ジョン・エベール)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(John Abele)",
+       "https://www.wikidata.org/wiki/Q4272092"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Nicholas",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Peter Nicholas)",
+       "https://www.wikidata.org/wiki/Q7176091"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Meiji Yasuda Life",
+   "company_key": "vc_meijiyasudalife",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Yasuda Zenjirō(安田善次郎)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Yasuda Zenjirō)",
+       "https://www.wikidata.org/wiki/Q3571972"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Zynga",
+   "company_key": "vc_zynga",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Mark Pincus(マーク・ピンクス)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Mark Pincus)",
+       "https://www.wikidata.org/wiki/Q729842"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Songza",
+   "company_key": "vc_songza",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Aza Raskin(エイザ・ラスキン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Aza Raskin)",
+       "https://www.wikidata.org/wiki/Q1057010"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "YouTube Next Lab and Audience Development Group",
+   "company_key": "vc_youtubenextlabandaud",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Fred Seibert(フレッド・セイバート)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Fred Seibert)",
+       "https://www.wikidata.org/wiki/Q3086955"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Prudential Financial",
+   "company_key": "vc_prudentialfinancial",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "John F. Dryden",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(John F. Dryden)",
+       "https://www.wikidata.org/wiki/Q5624820"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Airbus",
+   "company_key": "vc_airbus",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Guillaume Faury(ギヨーム・フォーリィ)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Guillaume Faury)",
+       "https://www.wikidata.org/wiki/Q33158035"
+      ]
+     ]
+    },
+    {
+     "name": "Amparo Moraleda(アンパロ・モラレダ・マルティネス)",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Amparo Moraleda)",
+       "https://www.wikidata.org/wiki/Q5673253"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Foursquare Labs, Inc.",
+   "company_key": "vc_foursquarelabs",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Dennis Crowley(デニス・クローリー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Dennis Crowley)",
+       "https://www.wikidata.org/wiki/Q1189061"
+      ]
+     ]
+    },
+    {
+     "name": "Naveen Selvadurai(ナビン・セルバドライ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Naveen Selvadurai)",
+       "https://www.wikidata.org/wiki/Q4553231"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Dodgeball",
+   "company_key": "vc_dodgeball",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Dennis Crowley(デニス・クローリー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Dennis Crowley)",
+       "https://www.wikidata.org/wiki/Q1189061"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "bKash",
+   "company_key": "un_bkash",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Iqbal Quadir",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Iqbal Quadir)",
+       "https://www.wikidata.org/wiki/Q3347269"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Lightbank",
+   "company_key": "vc_lightbank",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Eric Lefkofsky(エリック・レフコスキー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Eric Lefkofsky)",
+       "https://www.wikidata.org/wiki/Q4310209"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Robinhood",
+   "company_key": "vc_robinhood",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Vlad Tenev(ウラジミール・テネフ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Vlad Tenev)",
+       "https://www.wikidata.org/wiki/Q56248473"
+      ]
+     ]
+    },
+    {
+     "name": "Baiju Bhatt(バイジュ・バット)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Baiju Bhatt)",
+       "https://www.wikidata.org/wiki/Q55760424"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Optum",
+   "company_key": "aq_optum",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Andrew Witty",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Andrew Witty)",
+       "https://www.wikidata.org/wiki/Q18121649"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Kleiner Perkins Caufield & Byers",
+   "company_key": "vc_kleinerperkinscaufie",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Eugene Kleiner(ユージーン・クライナー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Eugene Kleiner)",
+       "https://www.wikidata.org/wiki/Q1261225"
+      ]
+     ]
+    },
+    {
+     "name": "Thomas Perkins(トム・パーキンス)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Thomas Perkins)",
+       "https://www.wikidata.org/wiki/Q3530838"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Paychex",
+   "company_key": "vc_paychex",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tom Golisano(トム・ゴリサリーノ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Tom Golisano)",
+       "https://www.wikidata.org/wiki/Q3297814"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Kroger",
+   "company_key": "vc_kroger",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Bernard Kroger(バーナード・ヘンリー・クローガー)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bernard Kroger)",
+       "https://www.wikidata.org/wiki/Q4893337"
+      ]
+     ]
+    },
+    {
+     "name": "Rodney McMullen",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Rodney McMullen)",
+       "https://www.wikidata.org/wiki/Q16732385"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Gartner",
+   "company_key": "vc_gartner",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Gideon Gartner",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Gideon Gartner)",
+       "https://www.wikidata.org/wiki/Q5559588"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Royal Caribbean Group",
+   "company_key": "vc_royalcaribbeangroup",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Arne Wilhelmsen",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Arne Wilhelmsen)",
+       "https://www.wikidata.org/wiki/Q11959103"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "DiDi",
+   "company_key": "vc_didi",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Cheng Wei(程維)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Cheng Wei)",
+       "https://www.wikidata.org/wiki/Q27244453"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Deliveroo",
+   "company_key": "vc_deliveroo",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Will Shu(ウィル・シュー)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Will Shu)",
+       "https://www.wikidata.org/wiki/Q28528695"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Allison Transmission",
+   "company_key": "vc_allisontransmission",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "James A. Allison(ジェイムズ・アリソン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(James A. Allison)",
+       "https://www.wikidata.org/wiki/Q206393"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "ONE Championship",
+   "company_key": "vc_onechampionship",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Chatri Sityodtong(チャトリ・シットヨートン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Chatri Sityodtong)",
+       "https://www.wikidata.org/wiki/Q5087784"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Halliburton",
+   "company_key": "vc_halliburton",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Erle P. Halliburton(アール・P・ハリバートン)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Erle P. Halliburton)",
+       "https://www.wikidata.org/wiki/Q5389753"
+      ]
+     ]
+    },
+    {
+     "name": "David J. Lesar(デイヴィッド・J・レザー)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(David J. Lesar)",
+       "https://www.wikidata.org/wiki/Q3018139"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Cruise",
+   "company_key": "vc_cruise",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Kyle Vogt(カイル・フォークト)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Kyle Vogt)",
+       "https://www.wikidata.org/wiki/Q28112845"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Nextdoor",
+   "company_key": "vc_nextdoor",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Sarah Friar",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Sarah Friar)",
+       "https://www.wikidata.org/wiki/Q107434318"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Honeywell",
+   "company_key": "vc_honeywell",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Albert Butz(アルバート・バッツ)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Albert Butz)",
+       "https://www.wikidata.org/wiki/Q118156"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Kimberly-Clark",
+   "company_key": "vc_kimberlyclark",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Charles B. Clark",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Charles B. Clark)",
+       "https://www.wikidata.org/wiki/Q1063631"
+      ]
+     ]
+    },
+    {
+     "name": "Thomas J. Falk",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Thomas J. Falk)",
+       "https://www.wikidata.org/wiki/Q7791054"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Trend Micro",
+   "company_key": "vc_trendmicro",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Eva Chen(陳怡樺)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Eva Chen)",
+       "https://www.wikidata.org/wiki/Q5415024"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "GREE, Inc.",
+   "company_key": "vc_gree",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Yoshikazu Tanaka(田中良和)",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Yoshikazu Tanaka)",
+       "https://www.wikidata.org/wiki/Q6134636"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "GungHo Online Entertainment",
+   "company_key": "vc_gunghoonlineentertai",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Taizō Son(孫泰蔵)",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Taizō Son)",
+       "https://www.wikidata.org/wiki/Q10126538"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "International Paper",
+   "company_key": "vc_internationalpaper",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Hugh J. Chisholm",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Hugh J. Chisholm)",
+       "https://www.wikidata.org/wiki/Q5931230"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Warner Music Group",
+   "company_key": "vc_warnermusicgroup",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Michael Lynton(マイケル・リントン)",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Michael Lynton)",
+       "https://www.wikidata.org/wiki/Q14927550"
+      ]
+     ]
+    },
+    {
+     "name": "Stephen Cooper",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Stephen Cooper)",
+       "https://www.wikidata.org/wiki/Q7608947"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Circle",
+   "company_key": "vc_circle",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jeremy Allaire",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Jeremy Allaire)",
+       "https://www.wikidata.org/wiki/Q6181059"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Teradyne",
+   "company_key": "vc_teradyne",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Nick DeWolf",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Nick DeWolf)",
+       "https://www.wikidata.org/wiki/Q7027005"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "AutoZone",
+   "company_key": "vc_autozone",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Pitt Hyde",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Pitt Hyde)",
+       "https://www.wikidata.org/wiki/Q7199072"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Lenskart",
+   "company_key": "vc_lenskart",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Peyush Bansal",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Peyush Bansal)",
+       "https://www.wikidata.org/wiki/Q22958497"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Wiz",
+   "company_key": "vc_wiz",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Asaf Rappaport",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Asaf Rappaport)",
+       "https://www.wikidata.org/wiki/Q47507930"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Wiz, Inc.",
+   "company_key": "vc_wizinc",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Asaf Rappaport",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Asaf Rappaport)",
+       "https://www.wikidata.org/wiki/Q47507930"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Just Eat Takeaway",
+   "company_key": "vc_justeattakeaway",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jitse Groen",
+     "role": "創業者・CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Jitse Groen)",
+       "https://www.wikidata.org/wiki/Q60146021"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Just Eat",
+   "company_key": "vc_justeat",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jitse Groen",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Jitse Groen)",
+       "https://www.wikidata.org/wiki/Q60146021"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Samokat",
+   "company_key": "vc_samokat",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Rodion Shishkov",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Rodion Shishkov)",
+       "https://www.wikidata.org/wiki/Q101413663"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Paystack",
+   "company_key": "vc_paystack",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ezra Olubi",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Ezra Olubi)",
+       "https://www.wikidata.org/wiki/Q108335239"
+      ]
+     ]
+    },
+    {
+     "name": "Shola Akinlade",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Shola Akinlade)",
+       "https://www.wikidata.org/wiki/Q107365878"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Momentus Space",
+   "company_key": "vc_momentusspace",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Mikhail Kokorich",
+     "role": "創業者",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Mikhail Kokorich)",
+       "https://www.wikidata.org/wiki/Q109494078"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Delta Air Lines",
+   "company_key": "vc_deltaairlines",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Frank Blake",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Frank Blake)",
+       "https://www.wikidata.org/wiki/Q1437140"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Singtel",
+   "company_key": "vc_singtel",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Chua Sock Koong",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Chua Sock Koong)",
+       "https://www.wikidata.org/wiki/Q5115191"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Flex Ltd.",
+   "company_key": "vc_flexltd",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Revathi Advaithi",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Revathi Advaithi)",
+       "https://www.wikidata.org/wiki/Q99880011"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Ocado",
+   "company_key": "vc_ocado",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Michael Grade(マイケル・グレード)",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Michael Grade)",
+       "https://www.wikidata.org/wiki/Q1520078"
+      ]
+     ]
+    },
+    {
+     "name": "Stuart Rose",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Stuart Rose)",
+       "https://www.wikidata.org/wiki/Q2618302"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "XPO, Inc.",
+   "company_key": "vc_xpoinc",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Brad Jacobs(ブラッド・ジェイコブス (実業家))",
+     "role": "会長(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Brad Jacobs)",
+       "https://www.wikidata.org/wiki/Q4955022"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Cognizant Technology Solutions",
+   "company_key": "vc_cognizanttechnologys",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Francisco D'Souza",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Francisco D'Souza)",
+       "https://www.wikidata.org/wiki/Q5483294"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Chevron Corporation",
+   "company_key": "vc_chevroncorporation",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Mike Wirth(マイク・ワース)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Mike Wirth)",
+       "https://www.wikidata.org/wiki/Q48562446"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Northrop Grumman Corporation",
+   "company_key": "vc_northropgrummancorpo",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Kathy J. Warden",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Kathy J. Warden)",
+       "https://www.wikidata.org/wiki/Q60445729"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Workday, Inc.",
+   "company_key": "vc_workday",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Aneel Bhusri",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Aneel Bhusri)",
+       "https://www.wikidata.org/wiki/Q18352311"
+      ]
+     ]
+    },
+    {
+     "name": "David Duffield",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(David Duffield)",
+       "https://www.wikidata.org/wiki/Q5233095"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "MetLife",
+   "company_key": "vc_metlife",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Steven A. Kandarian",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Steven A. Kandarian)",
+       "https://www.wikidata.org/wiki/Q5188669"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "UiPath",
+   "company_key": "vc_uipath",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Daniel Dines",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Daniel Dines)",
+       "https://www.wikidata.org/wiki/Q105729183"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Chipotle Mexican Grill",
+   "company_key": "vc_chipotlemexicangrill",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Brian Niccol",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Brian Niccol)",
+       "https://www.wikidata.org/wiki/Q117249140"
+      ]
+     ]
+    },
+    {
+     "name": "Steve Ells",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Steve Ells)",
+       "https://www.wikidata.org/wiki/Q7612483"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Ola Cabs",
+   "company_key": "vc_olacabs",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Bhavish Aggarwal",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Bhavish Aggarwal)",
+       "https://www.wikidata.org/wiki/Q22575791"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Allstate",
+   "company_key": "vc_allstate",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tom Wilson",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Tom Wilson)",
+       "https://www.wikidata.org/wiki/Q7791174"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "McKesson Corporation",
+   "company_key": "vc_mckessoncorporation",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "John Hammergren(ジョン・ハマーグレン)",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(John Hammergren)",
+       "https://www.wikidata.org/wiki/Q1700352"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Adyen",
+   "company_key": "vc_adyen",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Pieter van der Does",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Pieter van der Does)",
+       "https://www.wikidata.org/wiki/Q56248504"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "Lyft",
+   "company_key": "vc_lyft",
+   "what": "会社",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Logan Green",
+     "role": "CEO(経験者。時期は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Wikidata(Logan Green)",
+       "https://www.wikidata.org/wiki/Q16731590"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wikidata(人物の所属・役割の記録)",
+     "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ]
+}
