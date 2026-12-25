@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "ユニコーンとVC投資先の経営陣(公式ページ・公式IR。確認日2026/12/25)",
+ "items": [
+  {
+   "company_en": "Gong",
+   "company_key": "un_gong",
+   "what": "営業会話のAI分析",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Amit Bendov",
+     "role": "CEO・共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Gong 公式 About",
+       "https://www.gong.io/about"
+      ]
+     ]
+    },
+    {
+     "name": "Eilon Reshef",
+     "role": "最高製品責任者・共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Gong 公式 About",
+       "https://www.gong.io/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Gong 公式 About",
+     "https://www.gong.io/about"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Grafana Labs",
+   "company_key": "un_grafanalabs",
+   "what": "オブザーバビリティ",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Raj Dutt",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Grafana Labs 公式 About",
+       "https://grafana.com/about/grafana-labs"
+      ]
+     ]
+    },
+    {
+     "name": "Torkel Ödegaard",
+     "role": "共同創業者・CGO(Grafanaの作者)",
+     "prev": "",
+     "src": [
+      [
+       "Grafana Labs 公式 About",
+       "https://grafana.com/about/grafana-labs"
+      ]
+     ]
+    },
+    {
+     "name": "Anthony Woods",
+     "role": "共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Grafana Labs 公式 About",
+       "https://grafana.com/about/grafana-labs"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Grafana Labs 公式 About",
+     "https://grafana.com/about/grafana-labs"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Paxos",
+   "company_key": "un_paxos",
+   "what": "規制準拠のブロックチェーン基盤",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Charles Cascarilla",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Paxos 公式 About",
+       "https://www.paxos.com/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Paxos 公式 About",
+     "https://www.paxos.com/about"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "ClickHouse",
+   "company_key": "un_clickhouse",
+   "what": "分析用データベース",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Aaron Katz",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "ClickHouse 公式 Our Story",
+       "http://clickhouse.com/company/our-story"
+      ]
+     ]
+    },
+    {
+     "name": "Alexey Milovidov",
+     "role": "共同創業者・CTO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "ClickHouse 公式 Our Story",
+       "http://clickhouse.com/company/our-story"
+      ]
+     ]
+    },
+    {
+     "name": "Yury Izrailevsky",
+     "role": "共同創業者・社長(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "ClickHouse 公式 Our Story",
+       "http://clickhouse.com/company/our-story"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "ClickHouse 公式 Our Story",
+     "http://clickhouse.com/company/our-story"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Applied Intuition",
+   "company_key": "un_appliedintuition",
+   "what": "自動運転・機械向けソフト",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Qasar Younis",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Applied Intuition 公式 About",
+       "https://www.appliedintuition.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Ludwig",
+     "role": "共同創業者・CTO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Applied Intuition 公式 About",
+       "https://www.appliedintuition.com/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Applied Intuition 公式 About",
+     "https://www.appliedintuition.com/about"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Intercom",
+   "company_key": "un_intercom",
+   "what": "顧客対応ソフト",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Eoghan McCabe",
+     "role": "共同創業者・CEO・会長(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Intercom 公式 About",
+       "https://www.intercom.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Des Traynor",
+     "role": "共同創業者・最高戦略責任者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Intercom 公式 About",
+       "https://www.intercom.com/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Intercom 公式 About",
+     "https://www.intercom.com/about"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Matillion",
+   "company_key": "un_matillion",
+   "what": "データ統合",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Girish Pancha",
+     "role": "CEO(2026年8月就任)",
+     "prev": "",
+     "src": [
+      [
+       "Matillion 公式 プレスリリース(2026/8/4)",
+       "https://www.matillion.com/news/matillion-unveils-new-ceo"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Scullion",
+     "role": "創業者・元CEO(取締役として残留と公式発表)",
+     "prev": "",
+     "src": [
+      [
+       "Matillion 公式 プレスリリース(2026/8/4)",
+       "https://www.matillion.com/news/matillion-unveils-new-ceo"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Matillion 公式 プレスリリース(2026/8/4)",
+     "https://www.matillion.com/news/matillion-unveils-new-ceo"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Nexthink",
+   "company_key": "un_nexthink",
+   "what": "従業員のデジタル体験管理",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Pedro Bados",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Nexthink 公式 Leadership",
+       "https://nexthink.com/company/leadership"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Nexthink 公式 Leadership",
+     "https://nexthink.com/company/leadership"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Aqua Security",
+   "company_key": "un_aquasecurity",
+   "what": "クラウドネイティブのセキュリティ",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Mike Dube",
+     "role": "CEO(2025年11月就任)",
+     "prev": "",
+     "src": [
+      [
+       "Aqua Security 公式 プレスリリース(2025/11/6)",
+       "https://www.aquasec.com/news/aqua-security-announces-leadership-transition-as-company-enters-its-next-phase-of-growth"
+      ]
+     ]
+    },
+    {
+     "name": "Dror Davidoff",
+     "role": "共同創業者・元CEO(戦略アドバイザー)",
+     "prev": "",
+     "src": [
+      [
+       "Aqua Security 公式 プレスリリース(2025/11/6)",
+       "https://www.aquasec.com/news/aqua-security-announces-leadership-transition-as-company-enters-its-next-phase-of-growth"
+      ]
+     ]
+    },
+    {
+     "name": "Amir Jerbi",
+     "role": "共同創業者・元CTO(戦略アドバイザー)",
+     "prev": "",
+     "src": [
+      [
+       "Aqua Security 公式 プレスリリース(2025/11/6)",
+       "https://www.aquasec.com/news/aqua-security-announces-leadership-transition-as-company-enters-its-next-phase-of-growth"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Aqua Security 公式 プレスリリース(2025/11/6)",
+     "https://www.aquasec.com/news/aqua-security-announces-leadership-transition-as-company-enters-its-next-phase-of-growth"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Delivery Hero",
+   "company_key": "vc_deliveryhero",
+   "what": "フードデリバリー",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Niklas Östberg",
+     "role": "共同創業者・CEO(公式発表2026/9/24)",
+     "prev": "",
+     "src": [
+      [
+       "Delivery Hero 公式IR Team",
+       "https://ir.deliveryhero.com/team"
+      ]
+     ]
+    },
+    {
+     "name": "Marie-Anne Popp",
+     "role": "CFO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Delivery Hero 公式IR Team",
+       "https://ir.deliveryhero.com/team"
+      ]
+     ]
+    },
+    {
+     "name": "Pieter-Jan Vandepitte",
+     "role": "COO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Delivery Hero 公式IR Team",
+       "https://ir.deliveryhero.com/team"
+      ]
+     ]
+    },
+    {
+     "name": "Johannes Bruder",
+     "role": "CPO・経営委員(2026年1月就任)",
+     "prev": "",
+     "src": [
+      [
+       "Delivery Hero 公式IR Team",
+       "https://ir.deliveryhero.com/team"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Delivery Hero 公式IR Team",
+     "https://ir.deliveryhero.com/team"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "HelloFresh",
+   "company_key": "vc_hellofresh",
+   "what": "ミールキット",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Dominik Richter",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "HelloFresh 公式IR Corporate Governance",
+       "https://ir.hellofreshgroup.com/corporate-governance"
+      ]
+     ]
+    },
+    {
+     "name": "Fabien Simon",
+     "role": "CFO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "HelloFresh 公式IR Corporate Governance",
+       "https://ir.hellofreshgroup.com/corporate-governance"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "HelloFresh 公式IR Corporate Governance",
+     "https://ir.hellofreshgroup.com/corporate-governance"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Wealthsimple",
+   "company_key": "vc_wealthsimple",
+   "what": "資産運用アプリ",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Michael Katchen",
+     "role": "共同創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Wealthsimple 公式 About",
+       "https://wealthsimple.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Brett Huneycutt",
+     "role": "共同創業者・CPO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Wealthsimple 公式 About",
+       "https://wealthsimple.com/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wealthsimple 公式 About",
+     "https://wealthsimple.com/about"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Domo",
+   "company_key": "vc_domo",
+   "what": "ビジネスインテリジェンス",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Josh James",
+     "role": "創業者・CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Domo 公式 Executives",
+       "http://domo.com/company/executives"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Domo 公式 Executives",
+     "http://domo.com/company/executives"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Zepto",
+   "company_key": "vc_zepto",
+   "what": "クイックコマース(インド)",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Aadit Palicha",
+     "role": "MD・CEO(公式の株主総会記録)",
+     "prev": "",
+     "src": [
+      [
+       "Zepto 公式 年次総会の記録(2026/9/17)",
+       "https://zepto-payload-cms-prod.s3.ap-south-1.amazonaws.com/media/Zepto_6th_AGM_Transcript_2026.pdf"
+      ]
+     ]
+    },
+    {
+     "name": "Kaivalya Vohra",
+     "role": "常勤取締役・技術製品担当社長(公式の株主総会記録)",
+     "prev": "",
+     "src": [
+      [
+       "Zepto 公式 年次総会の記録(2026/9/17)",
+       "https://zepto-payload-cms-prod.s3.ap-south-1.amazonaws.com/media/Zepto_6th_AGM_Transcript_2026.pdf"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Zepto 公式 年次総会の記録(2026/9/17)",
+     "https://zepto-payload-cms-prod.s3.ap-south-1.amazonaws.com/media/Zepto_6th_AGM_Transcript_2026.pdf"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
