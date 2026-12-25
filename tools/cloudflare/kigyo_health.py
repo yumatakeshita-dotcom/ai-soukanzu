@@ -7,11 +7,15 @@ B = "https://kigyo-asiapac.yuma-takeshita.workers.dev"
 R = "https://kigyo-relmap.yuma-takeshita.workers.dev/"
 # 国ごとの社数は、トップページに出ている数を読む(データベースは数えない=読み取りの無料枠を使わない)。
 # 前回の記録(inbox/watchdog/kigyo_counts.json)より DROP_PCT % 以上減ったら異常。更新で少し減るのは普通。
+# 判定: 国が丸ごと消えた(載っていない・0社・半分以下)=赤。DROP_PCT〜50%の減りは「注意」(登記の更新で減ることがある)。
+# 比べる相手は前回と、直近の記録の最大値の両方(一度減ったまま「普通」になるのを防ぐ)
 DROP_PCT = 1.0
+GONE_PCT = 50.0
 # 必ず載っているはずの国(国名がトップに無ければ異常)。国を足したらここに足す
 COUNTRIES = ["台湾", "オーストラリア", "シンガポール", "英国", "フランス", "ノルウェー", "エストニア",
              "フィンランド", "ラトビア", "チェコ", "アイルランド", "ウクライナ", "モルドバ", "スロバキア"]
-SAMPLES = [("Telstra", "オーストラリア"), ("DBS Bank", "シンガポール"), ("台灣積體電路製造", "台湾")]
+SAMPLES = [("Telstra", "オーストラリア"), ("DBS Bank", "シンガポール"), ("台灣積體電路製造", "台湾"),
+           ("Tesco PLC", "英国"), ("TotalEnergies", "フランス")]
 # D1の読み取り行数(全DB合計)。無料枠は1日500万行。その7割を超えたら「注意」。Cloudflareの集計を読むだけ
 D1_LIMIT, D1_WARN = 5_000_000, 3_500_000
 ACC = "b7b515e722cbecf8000c746711d00a41"
@@ -33,32 +37,52 @@ try:
     except Exception: hist = {}
     prev = hist[sorted(hist)[-1]] if hist else {}
     cur = {}
+    peak = {}
+    for d in sorted(hist)[-14:]:
+        for k, v in hist[d].items(): peak[k] = max(peak.get(k, 0), v)
     for k in COUNTRIES:
         m = re.search(re.escape(k) + r"\s*([\d,]{4,})\s*社", plain)
         n = int(m.group(1).replace(",", "")) if m else None
         if n is None:
-            lines.append(f"- {k}: 社数が読めず ★異常"); problems.append(f"{k}の社数が読めない"); continue
+            lines.append(f"- {k}: 社数が読めず(国が消えた可能性) ★異常"); problems.append(f"{k}がトップに載っていない/社数が読めない(国が丸ごと消えた可能性)"); continue
+        if n == 0:
+            lines.append(f"- {k}: 0社 ★異常"); problems.append(f"{k}が0社"); continue
         cur[k] = n
-        pv = prev.get(k)
-        note, bad = "", False
-        if pv:
-            pct = (pv - n) * 100.0 / pv
-            if pct >= DROP_PCT: bad = True; note = f"(前回 {pv:,} から {pct:.1f}%減)"
-            elif n != pv: note = f"(前回 {pv:,})"
-        lines.append(f"- {k}: {n:,}社{note}" + (" ★異常" if bad else ""))
-        if bad: problems.append(f"{k}の社数が前回から{DROP_PCT:g}%以上減った({pv:,}→{n:,})")
+        pv, pk = prev.get(k), peak.get(k)
+        note, bad, warn = "", False, False
+        base = max(pv or 0, pk or 0)
+        if base:
+            pct = (base - n) * 100.0 / base
+            if pct >= GONE_PCT: bad = True; note = f"(これまでの最大 {base:,} から {pct:.0f}%減)"
+            elif pct >= DROP_PCT: warn = True; note = f"(これまでの最大 {base:,} から {pct:.1f}%減)"
+            elif pv and n != pv: note = f"(前回 {pv:,})"
+        lines.append(f"- {k}: {n:,}社{note}" + (" ★異常" if bad else " 注意" if warn else ""))
+        if bad: problems.append(f"{k}の社数が半分以下に減った({base:,}→{n:,})。国が丸ごと消えた可能性")
+        elif warn: notices.append(f"{k}の社数が{pct:.1f}%減った({base:,}→{n:,})。登記の更新なら問題なし")
+    if cur:
+        tot, ptot = sum(cur.values()), sum(prev.values()) if prev else 0
+        pk_tot = max([sum(v.values()) for v in list(hist.values())[-14:]] or [0])
+        lines.append(f"- 合計: {tot:,}社" + (f"(直近の最大 {pk_tot:,})" if pk_tot and tot != pk_tot else ""))
+        if pk_tot and (pk_tot - tot) * 100.0 / pk_tot >= DROP_PCT:
+            (problems if (pk_tot - tot) * 100.0 / pk_tot >= GONE_PCT else notices).append(f"合計が直近の最大 {pk_tot:,} から {tot:,} に減った")
     if cur:
         hist[today] = cur
         os.makedirs("inbox/watchdog", exist_ok=True)
         json.dump(hist, open(HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 except Exception as e:
     problems.append(f"企業検索トップに接続できない: {e}"); lines.append(f"- 企業検索トップ: 失敗 {e}")
+try:
+    st, mj = get(B + "/c/meta.json"); mj = json.loads(mj)
+    lines.append(f"- データの更新日: 台湾・オーストラリア {mj.get('built','?')}(他の国は月次・随時の更新で、サイト上に日付なし)")
+except Exception as e:
+    lines.append(f"- データの更新日: 読めず({e})")
 for q, k in SAMPLES:
     try:
         st, h = get(B + "/search?q=" + urllib.parse.quote(q))
         hit = ("/c/" in h) or ("company" in h.lower()) or (q.split()[0].lower() in h.lower())
         lines.append(f"- 検索「{q}」: {st}")
         if st != 200: problems.append(f"検索「{q}」が{st}")
+        elif h.count('href="/e/') < 1: problems.append(f"検索「{q}」({k})が見つからない(その国が検索から消えた可能性)")
     except Exception as e:
         problems.append(f"検索「{q}」に失敗: {e}"); lines.append(f"- 検索「{q}」: 失敗")
 try:
