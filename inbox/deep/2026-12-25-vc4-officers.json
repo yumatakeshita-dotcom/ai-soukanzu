@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC投資先4社の経営陣(SEC書類で確認)",
+ "items": [
+  {
+   "company_en": "Coinbase",
+   "company_key": "vc_coinbase",
+   "what": "暗号資産取引所",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Brian Armstrong",
+     "role": "会長・CEO",
+     "prev": "",
+     "src": [
+      [
+       "Coinbase 委任状説明書 DEF 14A(2024)",
+       "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000080/coin-20240425.htm"
+      ]
+     ]
+    },
+    {
+     "name": "Emilie Choi",
+     "role": "社長・COO",
+     "prev": "",
+     "src": [
+      [
+       "Coinbase 委任状説明書 DEF 14A(2024)",
+       "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000080/coin-20240425.htm"
+      ]
+     ]
+    },
+    {
+     "name": "Alesia Haas",
+     "role": "CFO",
+     "prev": "",
+     "src": [
+      [
+       "Coinbase 委任状説明書 DEF 14A(2024)",
+       "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000080/coin-20240425.htm"
+      ]
+     ]
+    },
+    {
+     "name": "Paul Grewal",
+     "role": "最高法務責任者",
+     "prev": "",
+     "src": [
+      [
+       "Coinbase 委任状説明書 DEF 14A(2024)",
+       "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000080/coin-20240425.htm"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Coinbase 委任状説明書 DEF 14A(2024)",
+     "https://www.sec.gov/Archives/edgar/data/1679788/000167978824000080/coin-20240425.htm"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Block, Inc.",
+   "company_key": "vc_block",
+   "what": "決済・金融(旧Square)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jack Dorsey",
+     "role": "共同創業者・会長・CEO",
+     "prev": "",
+     "src": [
+      [
+       "Block 委任状説明書 DEF 14A(2025)",
+       "https://www.sec.gov/Archives/edgar/data/1512673/000095017025058701/sq-20250425.htm"
+      ]
+     ]
+    },
+    {
+     "name": "Roelof Botha",
+     "role": "筆頭社外取締役",
+     "prev": "",
+     "src": [
+      [
+       "Block 委任状説明書 DEF 14A(2025)",
+       "https://www.sec.gov/Archives/edgar/data/1512673/000095017025058701/sq-20250425.htm"
+      ]
+     ]
+    },
+    {
+     "name": "Jim McKelvey",
+     "role": "共同創業者・取締役",
+     "prev": "",
+     "src": [
+      [
+       "Block 委任状説明書 DEF 14A(2025)",
+       "https://www.sec.gov/Archives/edgar/data/1512673/000095017025058701/sq-20250425.htm"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Block 委任状説明書 DEF 14A(2025)",
+     "https://www.sec.gov/Archives/edgar/data/1512673/000095017025058701/sq-20250425.htm"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "SoFi",
+   "company_key": "vc_sofi",
+   "what": "ネット金融",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Anthony Noto",
+     "role": "CEO・取締役",
+     "prev": "",
+     "src": [
+      [
+       "SoFi 10-K/A(2021年度)",
+       "https://www.sec.gov/Archives/edgar/data/1818874/000181887422000058/sofi-20211231.htm"
+      ]
+     ]
+    },
+    {
+     "name": "Christopher Lapointe",
+     "role": "CFO",
+     "prev": "",
+     "src": [
+      [
+       "SoFi 10-K/A(2021年度)",
+       "https://www.sec.gov/Archives/edgar/data/1818874/000181887422000058/sofi-20211231.htm"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SoFi 10-K/A(2021年度)",
+     "https://www.sec.gov/Archives/edgar/data/1818874/000181887422000058/sofi-20211231.htm"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Baidu",
+   "company_key": "vc_baidu",
+   "what": "検索・AI(中国)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Robin Li",
+     "role": "共同創業者・会長・CEO",
+     "prev": "",
+     "src": [
+      [
+       "Baidu 年次報告書 20-F(2025年度)",
+       "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Baidu 年次報告書 20-F(2025年度)",
+     "https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
