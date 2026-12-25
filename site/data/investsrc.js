@@ -5,6 +5,7 @@
    どれも、出典のページを実際に開いて、その出資が書いてあることを確かめたものだけ。
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
+ v_mujd:['Mujin公式プレスリリース(2025/12/2、シリーズD 第1クローズ$2.33億)','https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/','o'],
  dg_zpipo:['Zhipu(Knowledge Atlas Technology)香港上場の目論見書(HKEX、2025/12/30。株主・出資者の章)','https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf','f'],
  dg_aliabr:['Alibaba 2026年3月期 年次報告書(SEC提出、2026/5/20付。MoonshotAIへ約8億ドルを出資し約36%を保有)','https://www.sec.gov/Archives/edgar/data/1577552/000119312526274928/d133513dex991.pdf','f'],
  dg_mmpro:['MiniMax 香港上場の目論見書(HKEX、2025/12/31。Alibabaが関係会社を通じ約13.66%を保有する主要株主)','https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1231/2025123100025.pdf','f'],
@@ -585,4 +586,8 @@ const INVSRC=[
  ['Index Ventures','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
  ['Khosla Ventures','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
  ['Lightspeed','ClickHouse',['v_ch400'],'シリーズD 4億ドルに参加(ClickHouse公式ブログ)','2026/12/20'],
+ ['NTT','Mujin',['v_mujd'],'シリーズD 第1クローズ(株式$1.33億)に主導(Mujin公式、2025/12/2。報道ではなく公式で確認)','2026/12/25'],
+ ['Qatar Investment Authority','Mujin',['v_mujd'],'シリーズD 第1クローズ(株式$1.33億)に共同主導(Mujin公式、2025/12/2。報道ではなく公式で確認)','2026/12/25'],
+ ['Salesforce Ventures','Mujin',['v_mujd'],'シリーズD 第1クローズ(株式$1.33億)に参加(Mujin公式、2025/12/2。報道ではなく公式で確認)','2026/12/25'],
+ ['Mitsubishi HC Capital Realty','Mujin',['v_mujd'],'シリーズD 第1クローズ(株式$1.33億)に参加(Mujin公式、2025/12/2。報道ではなく公式で確認)','2026/12/25'],
 ];
