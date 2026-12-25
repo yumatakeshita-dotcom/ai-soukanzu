@@ -113,6 +113,10 @@ def main():
                     have.add(x["u"]); new.append(x)
         except Exception as e:
             print("取れなかった:", src, url[:70], e)
+    # 対応表にある転送リンクは、保存の時点で元記事のURLにする(わからないものはそのまま残す)
+    for x in new:
+        if x["u"] in gmap:
+            x["u"] = gmap[x["u"]]
     picked = gemini_pick(new) if new else None
     for k, x in enumerate(new):
         x["a"] = 1 if (k in picked if picked is not None else bool(KW.search(x["t"]))) else 0
