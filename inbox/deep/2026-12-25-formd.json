@@ -1,0 +1,655 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "SEC Form Dの役員・取締役(scripts/people_formd.py)。所在地・設立年・業種を目で確かめたものだけ。住所は取り込まない",
+ "items": [
+  {
+   "company_en": "OpenRouter",
+   "company_key": "vc_openrouter",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Christopher Clark",
+     "role": "取締役(SEC Form D 25-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(OpenRouter, Inc.、25-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/2073423/000207342325000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Alexander Atallah",
+     "role": "取締役・役員(SEC Form D 25-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(OpenRouter, Inc.、25-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/2073423/000207342325000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Murphy",
+     "role": "取締役(SEC Form D 25-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(OpenRouter, Inc.、25-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/2073423/000207342325000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Anjney Midha",
+     "role": "取締役(SEC Form D 25-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(OpenRouter, Inc.、25-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/2073423/000207342325000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(OpenRouter, Inc.、25-AUG-202)",
+     "https://www.sec.gov/Archives/edgar/data/2073423/000207342325000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Axonius",
+   "company_key": "un_axonius",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ofri Shur",
+     "role": "取締役・役員(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Wendy A. Zheng",
+     "role": "役員(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Fred A. Ball",
+     "role": "取締役(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Kenneth A. Fox",
+     "role": "取締役(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Anne A. Delsanto",
+     "role": "取締役(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Dean Sysman",
+     "role": "取締役・役員(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Amit Karp",
+     "role": "取締役(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Matt A. Weigand",
+     "role": "取締役(SEC Form D 14-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(AXONIUS, INC.、14-AUG-202)",
+     "https://www.sec.gov/Archives/edgar/data/1787130/000178713025000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Hadrian Automation",
+   "company_key": "vc_hadrianautomation",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Christopher Power",
+     "role": "取締役・役員・プロモーター(SEC Form D 31-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hadrian Automation, Inc.、31-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Delian Asparouhov",
+     "role": "取締役(SEC Form D 31-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hadrian Automation, Inc.、31-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Brandon Reeves",
+     "role": "取締役(SEC Form D 31-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hadrian Automation, Inc.、31-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Katherine Boyle",
+     "role": "取締役(SEC Form D 31-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hadrian Automation, Inc.、31-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Dayna Grayson",
+     "role": "取締役(SEC Form D 31-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hadrian Automation, Inc.、31-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Hadrian Automation, Inc.、31-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1863211/000186321125000003/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "7AI",
+   "company_key": "vc_7ai",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Shardul Shah",
+     "role": "取締役(SEC Form D 04-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(7AI, Inc.、04-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1997387/000199738725000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Asheem Chandna",
+     "role": "取締役(SEC Form D 04-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(7AI, Inc.、04-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1997387/000199738725000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Lior Div Cohen",
+     "role": "取締役・役員(SEC Form D 04-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(7AI, Inc.、04-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1997387/000199738725000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Yonatan Striem Amit",
+     "role": "取締役・役員(SEC Form D 04-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(7AI, Inc.、04-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1997387/000199738725000003/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(7AI, Inc.、04-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1997387/000199738725000003/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Beyond Meat",
+   "company_key": "vc_beyondmeat",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Colleen A. Jay",
+     "role": "取締役(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Teri L. Witteman",
+     "role": "役員(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Nandita Bakhshi",
+     "role": "取締役(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Jonathan L. Nelson",
+     "role": "役員(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Ethan Brown",
+     "role": "取締役・役員(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Raymond J. Lane",
+     "role": "取締役(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Dariush L. Ajami, Ph.D.",
+     "role": "役員(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    },
+    {
+     "name": "Kathy N. Waller",
+     "role": "取締役(SEC Form D 14-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(BEYOND MEAT, INC.、14-OCT-202)",
+     "https://www.sec.gov/Archives/edgar/data/1655210/000165521025000194/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Matternet",
+   "company_key": "vc_matternet",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Andreas Raptopoulos",
+     "role": "取締役・役員(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matternet, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+      ]
+     ]
+    },
+    {
+     "name": "Saurabh J. Ranjan",
+     "role": "取締役(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matternet, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+      ]
+     ]
+    },
+    {
+     "name": "Laurence J. Marton",
+     "role": "取締役(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matternet, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+      ]
+     ]
+    },
+    {
+     "name": "Jason J. Secore",
+     "role": "役員(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matternet, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+      ]
+     ]
+    },
+    {
+     "name": "Alexander J. Norman-Elvenich",
+     "role": "役員(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matternet, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+      ]
+     ]
+    },
+    {
+     "name": "Chris Dawson",
+     "role": "取締役(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matternet, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Matternet, Inc.、19-MAR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1681608/000123191926000264/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Nominal",
+   "company_key": "vc_nominal",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Alfred Lin",
+     "role": "取締役(SEC Form D 06-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Nominal, Inc.、06-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Bryce Strauss",
+     "role": "取締役・役員(SEC Form D 06-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Nominal, Inc.、06-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Cameron McCord",
+     "role": "取締役・役員(SEC Form D 06-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Nominal, Inc.、06-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Jason Hoch",
+     "role": "取締役(SEC Form D 06-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Nominal, Inc.、06-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Brandon Reeves",
+     "role": "取締役(SEC Form D 06-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Nominal, Inc.、06-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Paul Kwan",
+     "role": "取締役(SEC Form D 06-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Nominal, Inc.、06-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Nominal, Inc.、06-MAR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1956231/000195623126000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Chowbus",
+   "company_key": "vc_chowbus",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Linxin Wen",
+     "role": "取締役・役員(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Yining Wei",
+     "role": "取締役(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Harley Miller",
+     "role": "取締役(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Jonathan Fan",
+     "role": "役員(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Suyu Zhang",
+     "role": "取締役・役員(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Roberts",
+     "role": "取締役(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Mark Lawrence",
+     "role": "取締役(SEC Form D 19-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Chowbus, Inc.、19-FEB-202)",
+     "https://www.sec.gov/Archives/edgar/data/1710691/000171069126000003/"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
