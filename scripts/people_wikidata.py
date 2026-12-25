@@ -9,7 +9,7 @@
 """
 import json, re, sys, time, urllib.request, urllib.parse, datetime, os
 
-PAUSE = 65  # Wikidataは「1分に1回」まで(2026/12/25に連続で叩いて制限に当たった)
+PAUSE = 62  # Wikidataは「1分に1回」まで(2026/12/25に連続で叩いて制限に当たった)
 UA = {'User-Agent': 'ai-soukanzu-research/1.0 (relationship map; non-commercial)'}
 CO_RE = re.compile(r'compan|business|firm|startup|corporation|brand|enterprise|manufactur|retailer|bank|platform|service|developer|publisher|maker|provider|conglomerate|subsidiary|network|app\b|software|online|fund|capital|venture', re.I)
 
@@ -36,7 +36,7 @@ def sparql(q):
         if r:
             return r.get('results', {}).get('bindings', [])
         time.sleep(5)
-    return []
+    return None
 
 
 def main():
@@ -74,17 +74,25 @@ def main():
                  ('CEO', '?c p:P169 ?s. ?s ps:P169 ?p. OPTIONAL{?s pq:P582 ?en} OPTIONAL{?s pq:P580 ?st}'),
                  ('会長', '?c p:P488 ?s. ?s ps:P488 ?p. OPTIONAL{?s pq:P582 ?en} OPTIONAL{?s pq:P580 ?st}')]
         rows = []
+        failed = False
         for role, pt in parts:
-            for b in sparql(H % pt):
+            res = sparql(H % pt)
+            if res is None:
+                failed = True
+                break
+            for b in res:
                 if b.get('en'):
                     continue  # 終了日あり=元CEO・元会長は足さない
                 b['role'] = {'value': role}
                 rows.append(b)
             time.sleep(PAUSE)
+        if failed:
+            print('制限で失敗。この100社は調べ済みにしない', flush=True)
+            continue
         pids = sorted({b['p']['value'].rsplit('/', 1)[-1] for b in rows})
         ja = {}
         for j in range(0, len(pids), 150):
-            for b in sparql('SELECT ?p ?pj WHERE{VALUES ?p{%s} ?p rdfs:label ?pj FILTER(lang(?pj)="ja")}' % ' '.join('wd:' + q for q in pids[j:j + 150])):
+            for b in (sparql('SELECT ?p ?pj WHERE{VALUES ?p{%s} ?p rdfs:label ?pj FILTER(lang(?pj)="ja")}' % ' '.join('wd:' + q for q in pids[j:j + 150])) or []):
                 ja[b['p']['value'].rsplit('/', 1)[-1]] = b['pj']['value']
         for b in rows:
             b['pj'] = {'value': ja.get(b['p']['value'].rsplit('/', 1)[-1], '')}
