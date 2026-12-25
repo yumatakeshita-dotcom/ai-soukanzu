@@ -1,0 +1,3960 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "SEC Form D 2020Q1-2022Q4を加えた分。所在地・設立年・業種で目視確認。中間名は取り込まない",
+ "items": [
+  {
+   "company_en": "Impossible Foods",
+   "company_key": "vc_impossiblefoods",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Patrick Brown",
+     "role": "取締役・役員(SEC Form D 23-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、23-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787121001228/"
+      ]
+     ]
+    },
+    {
+     "name": "David Lee",
+     "role": "役員(SEC Form D 2020-03-23 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、2020-03-23)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787120000251/"
+      ]
+     ]
+    },
+    {
+     "name": "Dennis Woodside",
+     "role": "役員(SEC Form D 2020-03-23 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、2020-03-23)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787120000251/"
+      ]
+     ]
+    },
+    {
+     "name": "Dana Wagner",
+     "role": "役員(SEC Form D 2020-03-23 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、2020-03-23)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787120000251/"
+      ]
+     ]
+    },
+    {
+     "name": "Kathleen Bonanno",
+     "role": "取締役(SEC Form D 2020-03-23 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、2020-03-23)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787120000251/"
+      ]
+     ]
+    },
+    {
+     "name": "Bart Swanson",
+     "role": "取締役(SEC Form D 23-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、23-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787121001228/"
+      ]
+     ]
+    },
+    {
+     "name": "Vanessa Wittman",
+     "role": "取締役(SEC Form D 23-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、23-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787121001228/"
+      ]
+     ]
+    },
+    {
+     "name": "Fedele Bauccio",
+     "role": "取締役(SEC Form D 23-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impossible Foods Inc.、23-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1580614/000094787121001228/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Impossible Foods Inc.、23-NOV-202)",
+     "https://www.sec.gov/Archives/edgar/data/1580614/000094787121001228/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "HashiCorp",
+   "company_key": "vc_hashicorp",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Mitchell Hashimoto",
+     "role": "取締役・役員・プロモーター(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Armon Dadgar",
+     "role": "取締役・役員・プロモーター(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    },
+    {
+     "name": "David McJannet",
+     "role": "取締役・役員(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Scott Raney",
+     "role": "取締役(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Susan Ledger",
+     "role": "取締役(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Glenn Solomon",
+     "role": "取締役(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Navin Chaddha",
+     "role": "取締役(SEC Form D 2020-03-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+       "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(HashiCorp, Inc.、2020-03-17)",
+     "https://www.sec.gov/Archives/edgar/data/1720671/000172067120000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Casetext",
+   "company_key": "vc_casetext",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jacob Heller",
+     "role": "取締役・役員(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Casetext, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Laura Safdie",
+     "role": "取締役・役員(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Casetext, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Jim Curry",
+     "role": "取締役(SEC Form D 07-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Casetext, Inc.、07-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1632585/000163258522000001/"
+      ]
+     ]
+    },
+    {
+     "name": "John Buttrick",
+     "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Casetext, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Rebecca Lynn",
+     "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Casetext, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeroen Plink",
+     "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Casetext, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Casetext, Inc.、2020-03-13)",
+     "https://www.sec.gov/Archives/edgar/data/1632585/000163258520000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Sourcegraph",
+   "company_key": "un_sourcegraph",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Beyang Liu",
+     "role": "取締役・役員(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Sourcegraph, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Samuel Slack",
+     "role": "取締役・役員(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Sourcegraph, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Andrew Reed",
+     "role": "取締役(SEC Form D 10-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Sourcegraph, Inc.、10-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000002/"
+      ]
+     ]
+    },
+    {
+     "name": "David Sacks",
+     "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Sourcegraph, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Scott Raney",
+     "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Sourcegraph, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Daniel Friedland",
+     "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Sourcegraph, Inc.、2020-03-13)",
+       "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Sourcegraph, Inc.、2020-03-13)",
+     "https://www.sec.gov/Archives/edgar/data/1805649/000180564920000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Ally Financial",
+   "company_key": "vc_allyfinancial",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jeffrey Brown",
+     "role": "取締役・役員(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "John Stack",
+     "role": "取締役(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Brian Sharples",
+     "role": "取締役(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Douglas Timmerman",
+     "role": "役員(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Marjorie Magner",
+     "role": "取締役(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Kim Fennebresque",
+     "role": "取締役(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Mayree Clark",
+     "role": "取締役(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    },
+    {
+     "name": "William Cary",
+     "role": "取締役(SEC Form D 2020-03-02 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Ally Financial Inc.、2020-03-02)",
+       "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Ally Financial Inc.、2020-03-02)",
+     "https://www.sec.gov/Archives/edgar/data/40729/000004072920000006/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "DigitalOcean",
+   "company_key": "vc_digitalocean",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Yancey Spruill",
+     "role": "取締役・役員(SEC Form D 2020-05-21 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、2020-05-21)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191920000032/"
+      ]
+     ]
+    },
+    {
+     "name": "Warren Jenson",
+     "role": "取締役(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Norman",
+     "role": "役員(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    },
+    {
+     "name": "Pratima Arora",
+     "role": "取締役(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    },
+    {
+     "name": "William Sorenson",
+     "role": "役員(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    },
+    {
+     "name": "Hilary Schneider",
+     "role": "取締役(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeffrey Guy",
+     "role": "役員(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    },
+    {
+     "name": "Warren Adelman",
+     "role": "取締役(SEC Form D 13-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DigitalOcean Holdings, Inc.、13-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1582961/000123191921000076/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(DigitalOcean Holdings, Inc.、2020-05-21)",
+     "https://www.sec.gov/Archives/edgar/data/1582961/000123191920000032/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Matterport",
+   "company_key": "vc_matterport",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "RJ Pittman",
+     "role": "取締役・役員(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Jason Krikorian",
+     "role": "取締役(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Carlos Kokron",
+     "role": "取締役(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Hebert",
+     "role": "取締役(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Gustafson",
+     "role": "取締役(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    },
+    {
+     "name": "James Fay",
+     "role": "役員(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Bell",
+     "role": "取締役(SEC Form D 24-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Matterport, Inc.、24-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Matterport, Inc.、24-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1544035/000143444120000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Boom Technology",
+   "company_key": "vc_boom",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Nathaniel Scholl",
+     "role": "取締役・役員(SEC Form D 2020-04-30 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Boom Technology, Inc.、2020-04-30)",
+       "https://www.sec.gov/Archives/edgar/data/1671828/000167182820000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeff Holden",
+     "role": "取締役(SEC Form D 2020-04-30 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Boom Technology, Inc.、2020-04-30)",
+       "https://www.sec.gov/Archives/edgar/data/1671828/000167182820000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Greg McAdoo",
+     "role": "取締役(SEC Form D 2020-04-30 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Boom Technology, Inc.、2020-04-30)",
+       "https://www.sec.gov/Archives/edgar/data/1671828/000167182820000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Brad Downes",
+     "role": "役員(SEC Form D 2020-04-30 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Boom Technology, Inc.、2020-04-30)",
+       "https://www.sec.gov/Archives/edgar/data/1671828/000167182820000003/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Boom Technology, Inc.、2020-04-30)",
+     "https://www.sec.gov/Archives/edgar/data/1671828/000167182820000003/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Morning Consult",
+   "company_key": "un_morningconsult",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Michael Ramlet",
+     "role": "取締役・役員(SEC Form D 2020-04-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、2020-04-17)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208020000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Eric Salama",
+     "role": "取締役(SEC Form D 09-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、09-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Karen Van Bergen",
+     "role": "取締役(SEC Form D 09-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、09-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "David ibnAle",
+     "role": "取締役(SEC Form D 09-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、09-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Evan Judge",
+     "role": "役員(SEC Form D 2020-04-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、2020-04-17)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208020000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ben Fitzgerald",
+     "role": "取締役(SEC Form D 2020-04-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、2020-04-17)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208020000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Craig Shelburne",
+     "role": "取締役(SEC Form D 2020-04-17 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Morning Consult Holdings, Inc.、2020-04-17)",
+       "https://www.sec.gov/Archives/edgar/data/1772080/000177208020000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Morning Consult Holdings, Inc.、2020-04-17)",
+     "https://www.sec.gov/Archives/edgar/data/1772080/000177208020000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "REEF Technology",
+   "company_key": "un_reeftechnology",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ari Ojalvo",
+     "role": "取締役・役員(SEC Form D 2020-04-16 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、2020-04-16)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000094787120000386/"
+      ]
+     ]
+    },
+    {
+     "name": "Aziz Ihsanoglu",
+     "role": "取締役・役員(SEC Form D 2020-04-16 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、2020-04-16)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000094787120000386/"
+      ]
+     ]
+    },
+    {
+     "name": "Eddie James",
+     "role": "役員(SEC Form D 16-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、16-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000180833820000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ervin Tu",
+     "role": "取締役(SEC Form D 16-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、16-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000180833820000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Andrew Kofman",
+     "role": "取締役(SEC Form D 16-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、16-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000180833821000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Alpert",
+     "role": "取締役(SEC Form D 16-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、16-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000180833821000001/"
+      ]
+     ]
+    },
+    {
+     "name": "David Kownator",
+     "role": "役員(SEC Form D 2020-04-16 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、2020-04-16)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000094787120000386/"
+      ]
+     ]
+    },
+    {
+     "name": "Bradley Yen",
+     "role": "役員(SEC Form D 2020-04-16 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(REEF Technology Inc.、2020-04-16)",
+       "https://www.sec.gov/Archives/edgar/data/1808338/000094787120000386/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(REEF Technology Inc.、2020-04-16)",
+     "https://www.sec.gov/Archives/edgar/data/1808338/000094787120000386/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Dataiku",
+   "company_key": "un_dataiku",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Edward Bush",
+     "role": "役員・プロモーター(SEC Form D 12-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、12-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279322000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Daniel Brennan",
+     "role": "役員・プロモーター(SEC Form D 12-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、12-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279322000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Marc Batty",
+     "role": "取締役・プロモーター(SEC Form D 16-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、16-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279321000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Clement Stenac",
+     "role": "取締役・プロモーター(SEC Form D 16-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、16-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279321000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Daniel Sun",
+     "role": "役員・プロモーター(SEC Form D 16-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、16-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279321000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ed Bush",
+     "role": "役員・プロモーター(SEC Form D 16-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、16-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279321000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Campbell",
+     "role": "取締役(SEC Form D 12-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、12-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279322000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Elissa Fink",
+     "role": "取締役(SEC Form D 12-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dataiku Inc.、12-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1822793/000182279322000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Dataiku Inc.、12-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1822793/000182279322000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Dapper Labs",
+   "company_key": "un_dapperlabs",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Roham Gharegozlou",
+     "role": "取締役・役員(SEC Form D 31-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、31-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Cheng",
+     "role": "役員(SEC Form D 21-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、21-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000156761922020680/"
+      ]
+     ]
+    },
+    {
+     "name": "Stephanie Lemmerman",
+     "role": "役員(SEC Form D 21-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、21-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000156761922020680/"
+      ]
+     ]
+    },
+    {
+     "name": "Scott Shipman",
+     "role": "役員(SEC Form D 22-SEP-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、22-SEP-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000005/"
+      ]
+     ]
+    },
+    {
+     "name": "Dietrich Shirley",
+     "role": "役員(SEC Form D 31-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、31-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Jody Rebak",
+     "role": "役員(SEC Form D 31-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、31-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Alex Shih",
+     "role": "取締役(SEC Form D 31-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、31-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Hamilton Helmer",
+     "role": "取締役(SEC Form D 31-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Dapper Labs Inc.、31-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Dapper Labs Inc.、31-MAR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1735169/000173516921000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Panther Labs, Inc.",
+   "company_key": "un_pantherlabsinc",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Shvetank Jain",
+     "role": "取締役(SEC Form D 29-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Panther Labs Inc.、29-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1789614/000178961420000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Gaurav Gupta",
+     "role": "取締役(SEC Form D 29-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Panther Labs Inc.、29-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1789614/000178961420000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Panther Labs Inc.、29-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1789614/000178961420000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Docusign",
+   "company_key": "vc_docusign",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Daniel Springer",
+     "role": "取締役・役員(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Cynthia Gaylor",
+     "role": "取締役(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Solvik",
+     "role": "取締役(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Inhi Suh",
+     "role": "取締役(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Tram Phi",
+     "role": "役員(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Blake Irving",
+     "role": "取締役(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Kirsten Wolberg",
+     "role": "役員(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    },
+    {
+     "name": "Teresa Briggs",
+     "role": "取締役(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(DOCUSIGN, INC.、20-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1261333/000126133320000150/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "UiPath",
+   "company_key": "vc_uipath",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Daniel Dines",
+     "role": "取締役・役員(SEC Form D 20-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、20-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000173472220000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Richard Wong",
+     "role": "取締役(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    },
+    {
+     "name": "Jennifer Tejada",
+     "role": "取締役(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    },
+    {
+     "name": "Thomas Mendoza",
+     "role": "取締役(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    },
+    {
+     "name": "Kimberly Hammonds",
+     "role": "取締役(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Gordon",
+     "role": "取締役(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    },
+    {
+     "name": "Philippe Botteri",
+     "role": "取締役(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    },
+    {
+     "name": "Ted Kummert",
+     "role": "役員(SEC Form D 11-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(UiPath, Inc.、11-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1734722/000123191921000015/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(UiPath, Inc.、20-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1734722/000173472220000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Auth0",
+   "company_key": "vc_auth0",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Carlos Pace",
+     "role": "取締役・役員・プロモーター(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "David Cowan",
+     "role": "取締役(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Barry Plaga",
+     "role": "役員(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeremy Freeland",
+     "role": "役員(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Jennifer Ceran",
+     "role": "取締役(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Karan Mehandru",
+     "role": "取締役(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Monica Enand",
+     "role": "取締役(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Anders Ranum",
+     "role": "取締役(SEC Form D 15-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Auth0, Inc.、15-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Auth0, Inc.、15-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1624287/000162428720000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Lighter Capital",
+   "company_key": "vc_lightercapital",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Erik Benson",
+     "role": "取締役・役員(SEC Form D 16-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+      ]
+     ]
+    },
+    {
+     "name": "Melissa Widner",
+     "role": "取締役・役員(SEC Form D 16-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+      ]
+     ]
+    },
+    {
+     "name": "Marc Verissimo",
+     "role": "取締役(SEC Form D 16-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+      ]
+     ]
+    },
+    {
+     "name": "Molly Otter",
+     "role": "取締役(SEC Form D 16-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+      ]
+     ]
+    },
+    {
+     "name": "Howard Silby",
+     "role": "取締役(SEC Form D 16-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+      ]
+     ]
+    },
+    {
+     "name": "Nicholas Baker",
+     "role": "役員(SEC Form D 16-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Lighter Capital Inc.、16-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1603301/000157242620000114/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Klaviyo",
+   "company_key": "vc_klaviyo",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Edward Hallen",
+     "role": "取締役・役員(SEC Form D 18-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、18-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Andrew Bialecki",
+     "role": "取締役・役員(SEC Form D 18-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、18-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Amanda Whalen",
+     "role": "役員(SEC Form D 02-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、02-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583022000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Jennifer Ceren",
+     "role": "取締役(SEC Form D 02-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、02-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583022000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Stephen Wietrecki",
+     "role": "役員(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583020000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ping Li",
+     "role": "取締役(SEC Form D 18-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、18-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Tony Weisman",
+     "role": "取締役(SEC Form D 18-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、18-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Landon Edmond",
+     "role": "役員(SEC Form D 18-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Klaviyo, Inc.、18-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1835830/000183583021000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Klaviyo, Inc.、18-MAY-202)",
+     "https://www.sec.gov/Archives/edgar/data/1835830/000183583021000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Flexe",
+   "company_key": "un_flexe",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Edmond Yue",
+     "role": "取締役(SEC Form D 19-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、19-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915721000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ryan Sarver",
+     "role": "取締役(SEC Form D 19-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、19-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915721000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Mike Galgon",
+     "role": "取締役(SEC Form D 19-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、19-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915721000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Raj Atluru",
+     "role": "取締役(SEC Form D 19-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、19-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915721000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Robert Speith",
+     "role": "取締役(SEC Form D 21-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、21-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Hassan Natha",
+     "role": "役員(SEC Form D 21-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、21-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Galgon",
+     "role": "取締役(SEC Form D 21-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、21-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Dianne Randolph",
+     "role": "取締役(SEC Form D 21-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(FLEXE, Inc.、21-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1659157/000165915722000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(FLEXE, Inc.、19-JAN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1659157/000165915721000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Twilio",
+   "company_key": "vc_twilio",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jeffrey Lawson",
+     "role": "取締役・役員(SEC Form D 28-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、28-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+      ]
+     ]
+    },
+    {
+     "name": "Chee Chew",
+     "role": "役員(SEC Form D 16-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、16-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000124323320000011/"
+      ]
+     ]
+    },
+    {
+     "name": "Rick Dalzell",
+     "role": "取締役(SEC Form D 16-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、16-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000124323320000011/"
+      ]
+     ]
+    },
+    {
+     "name": "Khozema Shipchandler",
+     "role": "役員(SEC Form D 28-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、28-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+      ]
+     ]
+    },
+    {
+     "name": "Byron Deeter",
+     "role": "取締役(SEC Form D 28-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、28-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeff Epstein",
+     "role": "取締役(SEC Form D 28-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、28-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeff Immelt",
+     "role": "取締役(SEC Form D 28-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、28-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+      ]
+     ]
+    },
+    {
+     "name": "George Hu",
+     "role": "役員(SEC Form D 28-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(TWILIO INC、28-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(TWILIO INC、28-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1447669/000116840421000008/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Biosplice Therapeutics",
+   "company_key": "un_biosplicetherapeutics",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Cevdet Samikoglu",
+     "role": "取締役・役員(SEC Form D 24-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Joy Ghosh",
+     "role": "取締役(SEC Form D 03-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、03-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Arman Oruc",
+     "role": "役員(SEC Form D 03-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、03-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894021000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Karen McGinnis",
+     "role": "取締役(SEC Form D 24-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Susannah Gray",
+     "role": "取締役(SEC Form D 24-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Gur Roshwalb",
+     "role": "取締役(SEC Form D 24-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Yusuf Yazici",
+     "role": "役員(SEC Form D 24-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Scott Bulcao",
+     "role": "役員(SEC Form D 24-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(BioSplice Therapeutics, Inc.、24-AUG-202)",
+     "https://www.sec.gov/Archives/edgar/data/1848940/000184894022000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "BetterUp",
+   "company_key": "vc_betterup",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Eduardo Medina",
+     "role": "取締役・役員(SEC Form D 26-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Alexi Robichaux",
+     "role": "取締役・役員(SEC Form D 26-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Kevin Rubin",
+     "role": "役員(SEC Form D 07-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、07-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403224000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Vinh Le",
+     "role": "役員(SEC Form D 14-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、14-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403224000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Emily Melton",
+     "role": "取締役(SEC Form D 26-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Doug Pepper",
+     "role": "取締役(SEC Form D 26-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+      ]
+     ]
+    },
+    {
+     "name": "David Hatfield",
+     "role": "取締役(SEC Form D 26-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Will Kohler",
+     "role": "取締役(SEC Form D 26-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(BetterUP, Inc.、26-FEB-202)",
+     "https://www.sec.gov/Archives/edgar/data/1664032/000166403221000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Highspot",
+   "company_key": "un_highspot",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Oliver Sharp",
+     "role": "取締役・役員(SEC Form D 25-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、25-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748121000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Haley Katsman",
+     "role": "役員(SEC Form D 13-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、13-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748122000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Weil",
+     "role": "役員(SEC Form D 13-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、13-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748122000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Jonathan Perera",
+     "role": "役員(SEC Form D 13-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、13-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748122000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Amy Johnson",
+     "role": "役員(SEC Form D 13-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、13-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748122000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Tracey Newell",
+     "role": "取締役(SEC Form D 13-JAN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、13-JAN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748122000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ravi Mohan",
+     "role": "取締役(SEC Form D 25-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、25-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748121000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Blake Bartlett",
+     "role": "取締役(SEC Form D 25-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(HIGHSPOT, INC.、25-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1577481/000157748121000003/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(HIGHSPOT, INC.、25-FEB-202)",
+     "https://www.sec.gov/Archives/edgar/data/1577481/000157748121000003/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Roblox",
+   "company_key": "vc_roblox",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "David Baszucki",
+     "role": "取締役・役員・プロモーター(SEC Form D 31-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、31-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000128825721000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Debra Messing",
+     "role": "役員(SEC Form D 14-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、14-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000131509822000074/"
+      ]
+     ]
+    },
+    {
+     "name": "Christopher Carvalho",
+     "role": "取締役(SEC Form D 15-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、15-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000131509822000075/"
+      ]
+     ]
+    },
+    {
+     "name": "Gina Mastantuono",
+     "role": "取締役(SEC Form D 15-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、15-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000131509822000075/"
+      ]
+     ]
+    },
+    {
+     "name": "Gregory Baszucki",
+     "role": "取締役(SEC Form D 31-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、31-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000128825721000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Craig Donato",
+     "role": "役員(SEC Form D 31-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、31-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000128825721000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Guthrie",
+     "role": "役員(SEC Form D 31-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、31-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000128825721000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Andrea Wong",
+     "role": "取締役(SEC Form D 31-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Roblox Corp、31-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1315098/000128825721000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Roblox Corp、31-AUG-202)",
+     "https://www.sec.gov/Archives/edgar/data/1315098/000128825721000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Bill.com, LLC",
+   "company_key": "vc_billcomllc",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Rene Lacerte",
+     "role": "取締役・役員(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "Stephen Fisher",
+     "role": "取締役(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "Steven Piaker",
+     "role": "取締役(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "Bora Chung",
+     "role": "役員(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "Colleen Taylor",
+     "role": "取締役(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "Allison Mnookin",
+     "role": "取締役(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "Thomas Clayton",
+     "role": "役員(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    },
+    {
+     "name": "John Rettig",
+     "role": "役員(SEC Form D 15-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Bill.com Holdings, Inc.、15-JUN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1786352/000120919121040572/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Netlify",
+   "company_key": "vc_netlify",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Christian Bach",
+     "role": "取締役・役員(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Mathias Christensen",
+     "role": "取締役・役員(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Laura Yao",
+     "role": "取締役・役員(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Amer Ali",
+     "role": "取締役・役員(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Ohad Eder-Pressman",
+     "role": "取締役(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Tom Preston-Werner",
+     "role": "取締役(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Levine",
+     "role": "取締役(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    },
+    {
+     "name": "Mamoon Hamid",
+     "role": "取締役(SEC Form D 14-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Netlify, Inc.、14-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Netlify, Inc.、14-JUN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1672598/000167259821000003/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Blue Owl Capital",
+   "company_key": "vc_blueowlcapital",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Douglas Ostrover",
+     "role": "取締役・役員(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Craig Packer",
+     "role": "取締役・役員(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Sean Ward",
+     "role": "取締役・役員(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Marc Lipschultz",
+     "role": "取締役・役員(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Rees",
+     "role": "取締役・役員(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Andrew Polland",
+     "role": "役員(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Andrew Komaroff",
+     "role": "取締役(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    },
+    {
+     "name": "Claudia Holz",
+     "role": "取締役(SEC Form D 02-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(BLUE OWL CAPITAL INC.、02-JUN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1823945/000120919121037302/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Alba Orbital",
+   "company_key": "vc_albaorbital",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Thomas Walkinshaw",
+     "role": "取締役・役員(SEC Form D 14-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Alba Orbital Inc.、14-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1861578/000186157821000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Alba Orbital Inc.、14-MAY-202)",
+     "https://www.sec.gov/Archives/edgar/data/1861578/000186157821000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "CloudWalk",
+   "company_key": "st_cloudwalk",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Luis Lima Silva",
+     "role": "取締役・役員(SEC Form D 12-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CloudWalk, Inc.、12-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1766402/000176640221000001/"
+      ]
+     ]
+    },
+    {
+     "name": "James Aviles",
+     "role": "取締役(SEC Form D 12-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CloudWalk, Inc.、12-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1766402/000176640221000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Bruno Freitas",
+     "role": "取締役(SEC Form D 12-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CloudWalk, Inc.、12-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1766402/000176640221000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Everson Lopes",
+     "role": "取締役(SEC Form D 12-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CloudWalk, Inc.、12-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1766402/000176640221000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(CloudWalk, Inc.、12-MAY-202)",
+     "https://www.sec.gov/Archives/edgar/data/1766402/000176640221000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Squarespace",
+   "company_key": "vc_squarespace",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Anthony Casalena",
+     "role": "取締役・役員(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Anton Levy",
+     "role": "取締役(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Marcela Martin",
+     "role": "役員(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Paul Gubbay",
+     "role": "役員(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Fleisher",
+     "role": "取締役(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Liza Landsman",
+     "role": "取締役(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Jonathan Klein",
+     "role": "取締役(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    },
+    {
+     "name": "Courtenay O'Connor",
+     "role": "役員(SEC Form D 13-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Squarespace, Inc.、13-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Squarespace, Inc.、13-APR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1496963/000095017221000056/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Chainalysis",
+   "company_key": "un_chainalysis",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Michael Gronager",
+     "role": "取締役・役員・プロモーター(SEC Form D 06-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chainalysis Inc.、06-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1666923/000123191921000037/"
+      ]
+     ]
+    },
+    {
+     "name": "Rakib Azad",
+     "role": "役員(SEC Form D 06-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chainalysis Inc.、06-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1666923/000123191921000037/"
+      ]
+     ]
+    },
+    {
+     "name": "Philippe Botteri",
+     "role": "取締役(SEC Form D 06-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chainalysis Inc.、06-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1666923/000123191921000037/"
+      ]
+     ]
+    },
+    {
+     "name": "Sarah Tavel",
+     "role": "取締役(SEC Form D 06-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chainalysis Inc.、06-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1666923/000123191921000037/"
+      ]
+     ]
+    },
+    {
+     "name": "Lee Fixel",
+     "role": "取締役(SEC Form D 06-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Chainalysis Inc.、06-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1666923/000123191921000036/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Chainalysis Inc.、06-APR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1666923/000123191921000037/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Hootsuite",
+   "company_key": "vc_hootsuite",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Tom Keiser",
+     "role": "取締役・役員(SEC Form D 16-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、16-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000148038722000004/"
+      ]
+     ]
+    },
+    {
+     "name": "Irina Novoselsky",
+     "role": "取締役・役員(SEC Form D 23-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、23-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000148038724000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Ryan Donovan",
+     "role": "役員(SEC Form D 06-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、06-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000148038721000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Sara Clemens",
+     "role": "取締役(SEC Form D 06-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、06-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000148038721000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Shahrzad Rafati",
+     "role": "取締役(SEC Form D 06-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、06-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000148038721000006/"
+      ]
+     ]
+    },
+    {
+     "name": "Margaret Lower",
+     "role": "役員(SEC Form D 08-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、08-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000156761922021417/"
+      ]
+     ]
+    },
+    {
+     "name": "Matt Fingerhut",
+     "role": "役員(SEC Form D 08-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、08-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000156761922021417/"
+      ]
+     ]
+    },
+    {
+     "name": "Natalia Williams",
+     "role": "役員(SEC Form D 14-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Hootsuite Inc.、14-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1480387/000148038722000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Hootsuite Inc.、16-JUN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1480387/000148038722000004/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Cadence Solutions, Inc.",
+   "company_key": "un_cadencesolutionsinc",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Christopher Altchek",
+     "role": "取締役・役員(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CADENCE SOLUTIONS, INC.、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1872109/000187210921000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Kareem Zaki",
+     "role": "取締役(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CADENCE SOLUTIONS, INC.、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1872109/000187210921000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Hemant Taneja",
+     "role": "取締役(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(CADENCE SOLUTIONS, INC.、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1872109/000187210921000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(CADENCE SOLUTIONS, INC.、15-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1872109/000187210921000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Niantic",
+   "company_key": "un_niantic",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Megan Quinn",
+     "role": "取締役・役員(SEC Form D 07-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Niantic, Inc.、07-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1656111/000165611121000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Gilman Louie",
+     "role": "取締役(SEC Form D 07-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Niantic, Inc.、07-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1656111/000165611121000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Courtney Greene Power",
+     "role": "役員(SEC Form D 07-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Niantic, Inc.、07-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1656111/000165611121000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Kenji Okubo",
+     "role": "取締役(SEC Form D 07-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Niantic, Inc.、07-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1656111/000165611121000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Niantic, Inc.、07-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1656111/000165611121000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "ThoughtSpot",
+   "company_key": "un_thoughtspot",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Sudheesh Nair",
+     "role": "取締役・役員(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Ajeet Singh",
+     "role": "取締役(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Quentin Clark",
+     "role": "取締役(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Sven Strohband",
+     "role": "取締役(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Arif Janmohamed",
+     "role": "取締役(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Ravi Mhatre",
+     "role": "取締役(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Mohit Daswani",
+     "role": "役員(SEC Form D 30-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(ThoughtSpot, Inc.、30-NOV-202)",
+     "https://www.sec.gov/Archives/edgar/data/1896285/000189628521000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Medium",
+   "company_key": "vc_medium",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Evan Williams",
+     "role": "取締役・役員(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Trevor O'Brien",
+     "role": "取締役・役員(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Mariam Naficy",
+     "role": "取締役(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Colin Kaepernick",
+     "role": "取締役(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Teresa Burlison",
+     "role": "役員(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Christopher Stone",
+     "role": "取締役(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Ben Horowitz",
+     "role": "取締役(SEC Form D 19-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Medium Corp、19-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Medium Corp、19-NOV-202)",
+     "https://www.sec.gov/Archives/edgar/data/1894594/000189461021000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Liquidity Services",
+   "company_key": "vc_liquidityservices",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "William P. Angrick, III",
+     "role": "取締役・役員(SEC Form D 06-FEB-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、06-FEB-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546825000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Novelette Murray",
+     "role": "役員(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    },
+    {
+     "name": "Steven Weiskircher",
+     "role": "役員(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    },
+    {
+     "name": "Patrick Gross",
+     "role": "取締役(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    },
+    {
+     "name": "George Ellis",
+     "role": "取締役(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    },
+    {
+     "name": "Beatriz Infante",
+     "role": "取締役(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    },
+    {
+     "name": "Edward Kolodzieski",
+     "role": "取締役(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    },
+    {
+     "name": "Jorge Celaya",
+     "role": "役員(SEC Form D 02-NOV-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(LIQUIDITY SERVICES INC、02-NOV-202)",
+       "https://www.sec.gov/Archives/edgar/data/1235468/000123546821000164/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(LIQUIDITY SERVICES INC、06-FEB-202)",
+     "https://www.sec.gov/Archives/edgar/data/1235468/000123546825000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Autify",
+   "company_key": "vc_autify",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ryo Chikazawa",
+     "role": "取締役・役員(SEC Form D 20-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Autify, Inc.、20-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1782325/000178232521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Takayuki Shimizu",
+     "role": "取締役(SEC Form D 20-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Autify, Inc.、20-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1782325/000178232521000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Masaya Kubota",
+     "role": "取締役(SEC Form D 20-OCT-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Autify, Inc.、20-OCT-202)",
+       "https://www.sec.gov/Archives/edgar/data/1782325/000178232521000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Autify, Inc.、20-OCT-202)",
+     "https://www.sec.gov/Archives/edgar/data/1782325/000178232521000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Turo",
+   "company_key": "un_turo",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Howard Hartenbaum",
+     "role": "取締役(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Tom Wang",
+     "role": "役員(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Brook Porter",
+     "role": "取締役(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Mark Stein",
+     "role": "取締役(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Albert Mangahas",
+     "role": "役員(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Alex Benn",
+     "role": "役員(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Joey Levin",
+     "role": "取締役(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Shripriya Mahesh",
+     "role": "取締役(SEC Form D 21-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Turo Inc.、21-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Turo Inc.、21-MAR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1514587/000151458722000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Alif Semiconductor",
+   "company_key": "aq_alif",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Syed Ali",
+     "role": "取締役・役員(SEC Form D 16-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Alif Semiconductor, Inc.、16-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1772926/000177292622000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Arif Janmohamed",
+     "role": "取締役(SEC Form D 16-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Alif Semiconductor, Inc.、16-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1772926/000177292622000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Mamoon Hamid",
+     "role": "取締役(SEC Form D 16-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Alif Semiconductor, Inc.、16-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1772926/000177292622000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Alif Semiconductor, Inc.、16-MAR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1772926/000177292622000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "double jump.tokyo",
+   "company_key": "vc_doublejumptokyo",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Yukinori Matsuya",
+     "role": "取締役(SEC Form D 07-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Takashi Fujishima",
+     "role": "取締役(SEC Form D 07-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Ryo Manzoku",
+     "role": "取締役(SEC Form D 07-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Hiroyuki Kawamoto",
+     "role": "取締役(SEC Form D 07-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Hironobu Ueno",
+     "role": "取締役(SEC Form D 07-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Guo Yihong",
+     "role": "役員(SEC Form D 07-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(double jump.tokyo Inc.、07-JUN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1931965/000193196522000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Docker",
+   "company_key": "vc_docker",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Scott Johnston",
+     "role": "取締役・役員(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Beardon",
+     "role": "取締役(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Horing",
+     "role": "取締役(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Arjun Sethi",
+     "role": "取締役(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Scott Baumgartner",
+     "role": "役員(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Enrique Salem",
+     "role": "取締役(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Fenton",
+     "role": "取締役(SEC Form D 11-APR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Docker, Inc.、11-APR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Docker, Inc.、11-APR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1516587/000151658722000002/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Rigetti Computing",
+   "company_key": "vc_rigetticomputing",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Cathy McCarthy",
+     "role": "取締役(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "Ray Johnson",
+     "role": "取締役(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "Michael Clifton",
+     "role": "取締役(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "H. Sandford",
+     "role": "取締役(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "Mike Harburn",
+     "role": "役員(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "Brian Sereda",
+     "role": "役員(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "David Cowan",
+     "role": "取締役(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    },
+    {
+     "name": "Greg Peters",
+     "role": "役員(SEC Form D 22-AUG-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+       "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Rigetti Computing, Inc.、22-AUG-202)",
+     "https://www.sec.gov/Archives/edgar/data/1838359/000183835922000004/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Coalition",
+   "company_key": "un_coalition",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Nick Shalek",
+     "role": "取締役(SEC Form D 08-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Coalition, Inc.、08-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1937129/000193712922000001/"
+      ]
+     ]
+    },
+    {
+     "name": "John Hering",
+     "role": "取締役(SEC Form D 08-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Coalition, Inc.、08-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1937129/000193712922000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Shardul Shah",
+     "role": "取締役(SEC Form D 08-JUL-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Coalition, Inc.、08-JUL-202)",
+       "https://www.sec.gov/Archives/edgar/data/1937129/000193712922000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Coalition, Inc.、08-JUL-202)",
+     "https://www.sec.gov/Archives/edgar/data/1937129/000193712922000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Getaround",
+   "company_key": "vc_getaround",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Sam Zaid",
+     "role": "取締役・役員(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Neil Suslak",
+     "role": "取締役(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Bruno Bowden",
+     "role": "取締役(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Jeffrey Russakow",
+     "role": "取締役(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Spencer Jackson",
+     "role": "役員(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Tom Alderman",
+     "role": "役員(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Ahmed Fattouh",
+     "role": "取締役(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    },
+    {
+     "name": "Sy Fahimi",
+     "role": "役員(SEC Form D 15-DEC-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Getaround, Inc、15-DEC-202)",
+       "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Getaround, Inc、15-DEC-202)",
+     "https://www.sec.gov/Archives/edgar/data/1839608/000120919122061438/"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
