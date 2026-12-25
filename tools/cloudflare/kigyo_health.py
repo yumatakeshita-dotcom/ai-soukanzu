@@ -71,11 +71,16 @@ try:
         json.dump(hist, open(HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 except Exception as e:
     problems.append(f"企業検索トップに接続できない: {e}"); lines.append(f"- 企業検索トップ: 失敗 {e}")
+# 更新日: 取り込み側の記録(tools/ 以下のREADME・meta.json)で日付が確かめられる国だけ。分からない国は「不明」。
+# 週次で足している国(チェコ・エストニアなど)の最新の版の日付は、このリポジトリに記録がないので不明のまま。
+KNOWN_DATES = {"英国": ("2026-12-21", "tools/kigyo-uk/README.md"), "ノルウェー": ("2026-12-21", "tools/kigyo-no/README.md")}
 try:
     st, mj = get(B + "/c/meta.json"); mj = json.loads(mj)
-    lines.append(f"- データの更新日: 台湾・オーストラリア {mj.get('built','?')}(他の国は月次・随時の更新で、サイト上に日付なし)")
+    for k in ("台湾", "オーストラリア"): KNOWN_DATES[k] = (mj.get("built", "?"), "サイトの meta.json")
 except Exception as e:
-    lines.append(f"- データの更新日: 読めず({e})")
+    lines.append(f"- 台湾・オーストラリアの更新日: 読めず({e})")
+lines.append("- データの更新日(確かめられたものだけ): " + " / ".join(
+    f"{k} {KNOWN_DATES[k][0]}" if k in KNOWN_DATES else f"{k} 不明" for k in COUNTRIES))
 for q, k in SAMPLES:
     try:
         st, h = get(B + "/search?q=" + urllib.parse.quote(q))
@@ -112,7 +117,8 @@ except Exception as e:
     lines.append(f"- D1の読み取り行数: 読めず({e})")
 if notices: lines += ["- 注意: " + n for n in notices]
 status = "問題あり" if problems else ("すべて順調(注意あり)" if notices else "すべて順調")
-out = f"# 企業検索の見張り {today}\n\n**{status}**\n\n" + "\n".join(lines) + "\n"
+head = ("**【赤】" + "／".join(problems) + "**\n\n") if problems else ""
+out = f"# 企業検索の見張り {today}\n\n{head}**{status}**\n\n" + "\n".join(lines) + "\n"
 if problems: out += "\n## 問題\n" + "\n".join("- " + p for p in problems) + "\n"
 os.makedirs("inbox/watchdog", exist_ok=True)
 open(f"inbox/watchdog/kigyo-{today}.md", "w", encoding="utf-8").write(out)
