@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/23 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/25 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -34,6 +34,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>金融専門職向けのChatGPTが更新されました。(1)モデル:今月出たGPT-6.3 Astraを使い、金融の推論が強くなったとされています。OpenAI自社の投資銀行タスク56件の評価で平均50.9%、Claude Fable 5.2は46.8%、1タスクあたりのコストは約70%低いと書かれています(OpenAIの自社測定)。(2)検索:ChatGPTのウェブ検索と同じ基盤で金融専用の検索インデックスを新設し、決算書・決算説明会・投資家資料の細かい注記まで見つけやすくしたとされています。(3)新機能:条件に合う会社を絞り込む「Company Screeners」、メールで転送した融資条件を並べて比べる「Email with ChatGPT」、Excel・Word・PowerPointのアドインでChatGPTの履歴や記憶を共有、決算説明会の録音の該当箇所へ飛べる「Earnings Calls &amp; Live Events」。(4)データ:LSEGのコンセンサス予想とGrata Intelligenceの未上場企業データを追加。S&amp;P Global、MSCI、Moody&#x27;sなどとも、各社の契約データをChatGPTのサインインで使えるよう連携を進めていると書かれています。(5)管理者向けに、使えるアプリ・データの制御、部門間の情報の壁を保つ別ワークスペースなどがあります。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>公式ページの「Contact sales」から問い合わせる(公式の案内)</li></ol><p class="note">法人向けで、料金・提供地域・提供開始日は本文では未確認です。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://openai.com/index/chatgpt-financial-services-updates/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/22)</a></div>
+</article>
+<article class="card" data-co="Tencent">
+<div class="meta"><span class="co">Tencent</span><span class="kind">新モデル</span><span>2026-12-22</span><span class="cf cf-公式">公式</span></div>
+<h2>TencentがオープンウェイトのAIモデル「Hy4.1 flash」を公開(テキスト+画像入力・100万トークン)</h2><p class="en">Hy4.1 flash (open-weight model card on Hugging Face)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Hugging Faceのモデルカードより:「Hy4.1 flashは、これまでのHyモデルの中で最もコストパフォーマンスが高いモデルです。総パラメータ2200億(うちEngram 640億)、1トークンあたりの稼働は120億だけ。テキストと画像を入力でき、テキストを出力し、最大100万トークンの文脈に対応します。」「Hy4と比べ、スライドの編集・文書・表計算の作業が大きく強くなりました。」「WorkBuddyでのコンピューター操作は、OSWorld 2.1で成功率74.9%、Hy4 flashより6.8ポイント上です。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>Tencentが、誰でも重みをダウンロードできる形(オープンウェイト)で出した大きめのAIモデルです。全体は2200億ですが、実際に動くのは1回あたり120億分だけなので、大きさのわりに軽く動かせる作りです(モデルカードの説明)。写真などの画像を読み込めて、文脈は約100万トークンまで扱えます。前のHy4 flashより、資料づくり・文書・表計算、ウェブの画面を組み立てる作業、パソコン操作が強くなったとあります。OSWorld 2.1の74.9%はTencent自身の測定値(公式の自社発表)で、第三者の確認はまだ見ていません。ライセンスは「Tencent Hy License」(Apache 2.0などではない独自のもの)で、商用利用の前に条文の確認が必要です。INT4(軽量版)も同時に公開されています。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Faceの「tencent/Hy4.1-flash」のページを開き、モデルカードのQuickstart(Transformers)の例を使う</li><li>自分のサーバーで動かす場合は、モデルカードにあるvLLMまたはSGLangの手順でサーバーを立て、OpenAI互換のAPIとして呼び出す</li><li>軽く試すなら、軽量版「Hy4.1-flash-INT4」を使う</li></ol><p class="note">手順は公式モデルカードの目次・見出しで確かめたもの。実際に動かしてはいません。モデルを動かすには大きなGPUが必要と思われますが、必要な台数はまだ確認していません(未確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/tencent/Hy4.1-flash" rel="noopener" target="_blank">Hugging Face モデルカード(Tencent公式)</a><a href="https://huggingface.co/tencent/Hy4.1-flash-INT4" rel="noopener" target="_blank">Hugging Face 軽量版(INT4)</a></div>
 </article>
 <article class="card" data-co="Anthropic">
 <div class="meta"><span class="co">Anthropic</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>

@@ -1355,6 +1355,35 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-23"
+  },
+  {
+   "id": "2026-12-22-tencent-hy41-flash",
+   "kind": "新モデル",
+   "company": "Tencent",
+   "date": "2026-12-22",
+   "title_en": "Hy4.1 flash (open-weight model card on Hugging Face)",
+   "title_ja": "TencentがオープンウェイトのAIモデル「Hy4.1 flash」を公開(テキスト+画像入力・100万トークン)",
+   "translation_ja": "Hugging Faceのモデルカードより:「Hy4.1 flashは、これまでのHyモデルの中で最もコストパフォーマンスが高いモデルです。総パラメータ2200億(うちEngram 640億)、1トークンあたりの稼働は120億だけ。テキストと画像を入力でき、テキストを出力し、最大100万トークンの文脈に対応します。」「Hy4と比べ、スライドの編集・文書・表計算の作業が大きく強くなりました。」「WorkBuddyでのコンピューター操作は、OSWorld 2.1で成功率74.9%、Hy4 flashより6.8ポイント上です。」",
+   "what_ja": "Tencentが、誰でも重みをダウンロードできる形(オープンウェイト)で出した大きめのAIモデルです。全体は2200億ですが、実際に動くのは1回あたり120億分だけなので、大きさのわりに軽く動かせる作りです(モデルカードの説明)。写真などの画像を読み込めて、文脈は約100万トークンまで扱えます。前のHy4 flashより、資料づくり・文書・表計算、ウェブの画面を組み立てる作業、パソコン操作が強くなったとあります。OSWorld 2.1の74.9%はTencent自身の測定値(公式の自社発表)で、第三者の確認はまだ見ていません。ライセンスは「Tencent Hy License」(Apache 2.0などではない独自のもの)で、商用利用の前に条文の確認が必要です。INT4(軽量版)も同時に公開されています。",
+   "howto": [
+    "Hugging Faceの「tencent/Hy4.1-flash」のページを開き、モデルカードのQuickstart(Transformers)の例を使う",
+    "自分のサーバーで動かす場合は、モデルカードにあるvLLMまたはSGLangの手順でサーバーを立て、OpenAI互換のAPIとして呼び出す",
+    "軽く試すなら、軽量版「Hy4.1-flash-INT4」を使う"
+   ],
+   "howto_note": "手順は公式モデルカードの目次・見出しで確かめたもの。実際に動かしてはいません。モデルを動かすには大きなGPUが必要と思われますが、必要な台数はまだ確認していません(未確認)。",
+   "sources": [
+    [
+     "Hugging Face モデルカード(Tencent公式)",
+     "https://huggingface.co/tencent/Hy4.1-flash"
+    ],
+    [
+     "Hugging Face 軽量版(INT4)",
+     "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-25",
+   "date_note": "日付はHugging Faceのリポジトリ作成日(2026-12-22)。公式の発表日は未確認(報道では12/23〜24と食い違う)。公式サイト hy.tencent.ai は中身を読み込む作りで読めず、確かめていません。"
   }
  ]
 }
