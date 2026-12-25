@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC投資先の経営陣(公式ページ。確認日2026/12/25)",
+ "items": [
+  {
+   "company_en": "Lux Capital",
+   "company_key": "vc_luxcapital",
+   "what": "ベンチャーキャピタル",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Josh Wolfe",
+     "role": "共同創業者・パートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Lux Capital 公式 People",
+       "https://luxcapital.com/people/josh-wolfe"
+      ]
+     ]
+    },
+    {
+     "name": "Peter Hébert",
+     "role": "共同創業者・マネージングパートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Lux Capital 公式 People",
+       "https://luxcapital.com/people/josh-wolfe"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Lux Capital 公式 People",
+     "https://luxcapital.com/people/josh-wolfe"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "First Round Capital",
+   "company_key": "vc_firstroundcapital",
+   "what": "ベンチャーキャピタル",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Josh Kopelman",
+     "role": "共同創業者・パートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "First Round 公式 Josh Kopelman",
+       "https://firstround.com/person/josh-kopelman"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "First Round 公式 Josh Kopelman",
+     "https://firstround.com/person/josh-kopelman"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
