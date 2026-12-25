@@ -21,8 +21,8 @@ NEW6 = '2026-11-22'  # 新しい6係(採用〜解説)と品質チェック係を
 
 # 係のid -> 確かめること。f=ファイルの場所({d}=今日の日付)、days=曜日(月=0。省くと毎日)、hm=予定の時刻
 FILES = {
-    'people': [dict(f='inbox/moves/{d}*.json', hm=(7, 29), t='引き抜き調査')],
-    'money': [dict(f='inbox/money/{d}*.json', days=(0, 1, 3, 4), hm=(7, 52), t='お金の流れ調査')],
+    'people': [dict(f=('inbox/moves/{d}.json', 'inbox/moves/{d}-websearch.json', 'inbox/moves/{d}-backfill.json'), hm=(7, 29), t='引き抜き調査')],
+    'money': [dict(f=('inbox/money/{d}.json', 'inbox/money/{d}-extra.json', 'inbox/money/{d}-websearch.json'), days=(0, 1, 3, 4), hm=(7, 52), t='お金の流れ調査')],
     'fund': [dict(f='inbox/vc/{d}.json', days=(1, 4), hm=(7, 48), t='LP・VC調査')],
     'disclosure': [dict(f='inbox/ir/*{d}*.json', hm=(7, 29), t='決算資料・適時開示(IR)')],
     'media': [dict(f='inbox/youtube/{d}.json', hm=(7, 29), t='YouTube確認')],
@@ -78,6 +78,11 @@ def gemini_ok(d, files_for, gemini_quota):
     return bool(q and (q[0] or q[1]))
 
 
+def pats(c):
+    """f は1つの場所か、場所の組(どれか1つあれば動いた)"""
+    return [c['f']] if isinstance(c['f'], str) else list(c['f'])
+
+
 def evaluate(now):
     import watchdog as wd
     d = now.date().isoformat()
@@ -107,10 +112,10 @@ def evaluate(now):
                 res.append(('off', c['t']))
             elif not due(c['hm']):
                 res.append(('wait', c['t'] + f'({c["hm"][0]}:{c["hm"][1]:02d}の予定)'))
-            elif glob.glob(os.path.join(ROOT, c['f'].format(d=d))):
+            elif any(glob.glob(os.path.join(ROOT, x.format(d=d))) for x in pats(c)):
                 res.append(('ok', c['t']))
             else:
-                res.append(('ng', c['t'] + f'({c["f"].format(d=d)} が無い)'))
+                res.append(('ng', c['t'] + '(' + ' か '.join(x.format(d=d) for x in pats(c)) + ' が無い)'))
         kinds = {r[0] for r in res}
         det = '・'.join(r[1] for r in res if r[0] in ('ok', 'ng', 'wait')) or ' '
         if 'ng' in kinds:
