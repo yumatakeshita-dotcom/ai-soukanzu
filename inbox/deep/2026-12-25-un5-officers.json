@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "ユニコーンとVC投資先の経営陣(公式ページ。確認日2026/12/25)",
+ "items": [
+  {
+   "company_en": "Okta",
+   "company_key": "vc_okta",
+   "what": "アイデンティティ管理",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Todd McKinnon",
+     "role": "CEO・会長・共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Okta 公式 Leadership",
+       "https://www.okta.com/company/leadership/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Okta 公式 Leadership",
+     "https://www.okta.com/company/leadership/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Nutanix",
+   "company_key": "vc_nutanix",
+   "what": "ハイブリッドクラウド基盤",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Rajiv Ramaswami",
+     "role": "CEO(公式ページの表記。2026年に後任探しを公式発表)",
+     "prev": "",
+     "src": [
+      [
+       "Nutanix 公式 Leadership",
+       "https://www.nutanix.com/company/leadership"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Nutanix 公式 Leadership",
+     "https://www.nutanix.com/company/leadership"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Rubrik",
+   "company_key": "vc_rubrik",
+   "what": "データセキュリティ",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Bipul Sinha",
+     "role": "CEO・会長・共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Rubrik 公式 Leadership",
+       "https://www.rubrik.com/company/about/leadership"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Rubrik 公式 Leadership",
+     "https://www.rubrik.com/company/about/leadership"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Docusign",
+   "company_key": "vc_docusign",
+   "what": "電子契約",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Allan Thygesen",
+     "role": "CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Docusign 公式 Leadership",
+       "https://www.docusign.com/company/leadership"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Docusign 公式 Leadership",
+     "https://www.docusign.com/company/leadership"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Autodesk",
+   "company_key": "vc_autodesk",
+   "what": "設計・CADソフト",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Andrew Anagnost",
+     "role": "社長・CEO・取締役(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Autodesk 公式 Executive Bios",
+       "https://www.autodesk.com/company/newsroom/corporate-info/executive-bios"
+      ]
+     ]
+    },
+    {
+     "name": "Janesh Moorjani",
+     "role": "CFO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Autodesk 公式 Executive Bios",
+       "https://www.autodesk.com/company/newsroom/corporate-info/executive-bios"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Autodesk 公式 Executive Bios",
+     "https://www.autodesk.com/company/newsroom/corporate-info/executive-bios"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Yugabyte",
+   "company_key": "un_yugabyte",
+   "what": "分散データベース",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Karthik Ranganathan",
+     "role": "共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Yugabyte 公式 About",
+       "https://www.yugabyte.com/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Kannan Muthukkaruppan",
+     "role": "共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Yugabyte 公式 About",
+       "https://www.yugabyte.com/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Mikhail Bautin",
+     "role": "共同創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Yugabyte 公式 About",
+       "https://www.yugabyte.com/about/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Yugabyte 公式 About",
+     "https://www.yugabyte.com/about/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Turo",
+   "company_key": "un_turo",
+   "what": "車の個人間シェア",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Andre Haddad",
+     "role": "CEO・会長(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Turo 公式 Meet the team",
+       "https://turo.com/us/en/meet-the-team"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Turo 公式 Meet the team",
+     "https://turo.com/us/en/meet-the-team"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Culture Amp",
+   "company_key": "un_cultureamp",
+   "what": "従業員体験",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Caroline Rawlinson",
+     "role": "CEO(公式発表による任命)",
+     "prev": "",
+     "src": [
+      [
+       "Culture Amp 公式 発表",
+       "https://www.cultureamp.com/company/announcements/culture-amp-appoints-caroline-rawlinson-as-ceo"
+      ]
+     ]
+    },
+    {
+     "name": "Didier Elzinga",
+     "role": "創業者・執行会長(公式発表)",
+     "prev": "",
+     "src": [
+      [
+       "Culture Amp 公式 発表",
+       "https://www.cultureamp.com/company/announcements/culture-amp-appoints-caroline-rawlinson-as-ceo"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Culture Amp 公式 発表",
+     "https://www.cultureamp.com/company/announcements/culture-amp-appoints-caroline-rawlinson-as-ceo"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "SmartHR",
+   "company_key": "un_smarthr",
+   "what": "人事労務ソフト",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "芹澤 雅人",
+     "role": "代表取締役CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "SmartHR 公式 役員紹介",
+       "https://smarthr.co.jp/company/management/"
+      ]
+     ]
+    },
+    {
+     "name": "倉橋 隆文",
+     "role": "取締役COO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "SmartHR 公式 役員紹介",
+       "https://smarthr.co.jp/company/management/"
+      ]
+     ]
+    },
+    {
+     "name": "森 雄志",
+     "role": "取締役CFO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "SmartHR 公式 役員紹介",
+       "https://smarthr.co.jp/company/management/"
+      ]
+     ]
+    },
+    {
+     "name": "安達 隆",
+     "role": "CPO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "SmartHR 公式 役員紹介",
+       "https://smarthr.co.jp/company/management/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SmartHR 公式 役員紹介",
+     "https://smarthr.co.jp/company/management/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
