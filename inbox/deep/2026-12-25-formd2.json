@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "SEC Form D 2024Q4-2025Q2を加えた分。所在地・設立年で目視確認したものだけ",
+ "items": [
+  {
+   "company_en": "Vouch",
+   "company_key": "vc_vouch",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Nicholas Shalek",
+     "role": "取締役(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Vouch, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1781375/000128864925000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Meyer Malka",
+     "role": "取締役(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Vouch, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1781375/000128864925000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Samuel Hodges",
+     "role": "取締役・役員(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Vouch, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1781375/000128864925000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Kellyn Wulff",
+     "role": "役員(SEC Form D 19-MAR-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Vouch, Inc.、19-MAR-202)",
+       "https://www.sec.gov/Archives/edgar/data/1781375/000128864925000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Vouch, Inc.、19-MAR-202)",
+     "https://www.sec.gov/Archives/edgar/data/1781375/000128864925000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Impulse Space",
+   "company_key": "vc_impulsespace",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Michael John Linse",
+     "role": "取締役(SEC Form D 11-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impulse Space, Inc.、11-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1920171/000192017125000001/"
+      ]
+     ]
+    },
+    {
+     "name": "John William John Raymond",
+     "role": "取締役(SEC Form D 11-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impulse Space, Inc.、11-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1920171/000192017125000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Eric John Romo",
+     "role": "取締役・役員(SEC Form D 11-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impulse Space, Inc.、11-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1920171/000192017125000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Margaret John Abernathy",
+     "role": "役員(SEC Form D 11-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impulse Space, Inc.、11-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1920171/000192017125000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Thomas John Mueller",
+     "role": "取締役・役員(SEC Form D 11-JUN-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Impulse Space, Inc.、11-JUN-202)",
+       "https://www.sec.gov/Archives/edgar/data/1920171/000192017125000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Impulse Space, Inc.、11-JUN-202)",
+     "https://www.sec.gov/Archives/edgar/data/1920171/000192017125000001/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Tutor Intelligence",
+   "company_key": "vc_tutorintelligence",
+   "what": "資金調達(Form D)",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Joshua Gruenstein",
+     "role": "取締役・役員(SEC Form D 14-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Tutor Intelligence, Inc.、14-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1893758/000189375825000001/"
+      ]
+     ]
+    },
+    {
+     "name": "Alon Kosowsky-Sachs",
+     "role": "取締役・役員(SEC Form D 14-MAY-202 の届け出に記載)",
+     "prev": "",
+     "src": [
+      [
+       "SEC Form D(Tutor Intelligence, Inc.、14-MAY-202)",
+       "https://www.sec.gov/Archives/edgar/data/1893758/000189375825000001/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "SEC Form D(Tutor Intelligence, Inc.、14-MAY-202)",
+     "https://www.sec.gov/Archives/edgar/data/1893758/000189375825000001/"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
