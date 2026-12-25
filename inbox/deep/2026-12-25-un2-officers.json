@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "ユニコーン2社の経営陣(公式ページ)",
+ "items": [
+  {
+   "company_en": "Automation Anywhere",
+   "company_key": "un_automationanywhere",
+   "what": "業務自動化(RPA)",
+   "date": "2003-01-01",
+   "people": [
+    {
+     "name": "Mihir Shukla",
+     "role": "共同創業者・会長・CEO",
+     "prev": "",
+     "src": [
+      [
+       "Automation Anywhere 公式 経営陣",
+       "https://www.automationanywhere.com/company/leadership-team"
+      ]
+     ]
+    },
+    {
+     "name": "Neeti Mehta Shukla",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Automation Anywhere 公式 経営陣",
+       "https://www.automationanywhere.com/company/leadership-team"
+      ]
+     ]
+    },
+    {
+     "name": "Ankur Kothari",
+     "role": "共同創業者・COO",
+     "prev": "",
+     "src": [
+      [
+       "Automation Anywhere 公式 経営陣",
+       "https://www.automationanywhere.com/company/leadership-team"
+      ]
+     ]
+    },
+    {
+     "name": "Rushabh Parmani",
+     "role": "共同創業者",
+     "prev": "",
+     "src": [
+      [
+       "Automation Anywhere 公式 経営陣",
+       "https://www.automationanywhere.com/company/leadership-team"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Automation Anywhere 公式 経営陣",
+     "https://www.automationanywhere.com/company/leadership-team"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Chainalysis",
+   "company_key": "un_chainalysis",
+   "what": "ブロックチェーン分析",
+   "date": "2024-12-03",
+   "people": [
+    {
+     "name": "Jonathan Levin",
+     "role": "共同創業者・CEO(2024/12〜)",
+     "prev": "",
+     "src": [
+      [
+       "Chainalysis公式ブログ(Levin氏のCEO就任)",
+       "https://www.chainalysis.com/blog/jonathan-levin-cofounder-ceo/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Chainalysis公式ブログ(Levin氏のCEO就任)",
+     "https://www.chainalysis.com/blog/jonathan-levin-cofounder-ceo/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}

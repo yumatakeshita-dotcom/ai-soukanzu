@@ -9,7 +9,7 @@
 """
 import json, re, sys, time, urllib.request, urllib.parse, datetime, os
 
-PAUSE = 65  # Wikidataは「1分に1回」まで(2026/12/25に連続で叩いて制限に当たった)
+PAUSE = 62  # Wikidataは「1分に1回」まで(2026/12/25に連続で叩いて制限に当たった)
 UA = {'User-Agent': 'ai-soukanzu-research/1.0 (relationship map; non-commercial)'}
 CO_RE = re.compile(r'compan|business|firm|startup|corporation|brand|enterprise|manufactur|retailer|bank|platform|service|developer|publisher|maker|provider|conglomerate|subsidiary|network|app\b|software|online|fund|capital|venture', re.I)
 
