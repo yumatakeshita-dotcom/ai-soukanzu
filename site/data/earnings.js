@@ -1841,8 +1841,8 @@ const EARN={
 };
 const EARN_CF={f:'開示',o:'公式',r:'報道'};
 function earnPending(){let n=0,c=0,t=0;for(const k in EARN){const r=EARN[k].rows||[];t+=r.length;const m=r.filter(x=>String(x[4]).indexOf('理由は未確認')===0).length;n+=m;if(m)c++;}return{rows:n,cos:c,total:t,all:Object.keys(EARN).length};}
-function earnHtml(){
-  const E=EARN[comp];if(!E)return '';
+function earnHtml(key){
+  const E=EARN[key||comp];if(!E)return '';
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const rows=E.rows.map(r=>`<li style="display:block;border-top:1px solid var(--line);padding-top:6px"><b>${esc(r[0])}</b> <span class="meta">${esc(r[1])}${r[2]?'(前年 '+esc(r[2])+')':''} ${esc(r[3])}</span><br><span style="font-size:13px">理由: ${esc(r[4])}</span></li>`).join('');
   const src=E.src.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>(${EARN_CF[s[2]]||''})`).join(' ・ ');
