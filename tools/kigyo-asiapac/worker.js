@@ -2386,6 +2386,7 @@ var CC = {
   UA: { name: "ウクライナ", reg: "ウクライナ法務省 統一国家登録簿(EDR)(data.gov.ua、登録中の法人のみ。個人事業主・住所は未収録)", lic: "CC BY(Creative Commons Attribution)", licUrl: "https://data.gov.ua/dataset/a1799820-195b-4982-8141-6e84f58103e7", url: /* @__PURE__ */ __name((id) => `https://usr.minjust.gov.ua/content/free-search`, "url") },
   MD: { name: "モルドバ", reg: "モルドバ公共サービス庁(ASP)国家法人登録簿(RSUD)(asp.gov.md、稼働中の法人・団体。個人事業・農家を除く)", lic: "標準ライセンス(オープンデータ法 109/2025。商用を含む再利用可)", licUrl: "https://dataset.gov.md/", url: /* @__PURE__ */ __name((id) => `https://date.gov.md/`, "url") },
   SK: { name: "スロバキア", reg: "スロバキア内務省 法人・事業者・公的機関の登録簿(RPO)の一括出力(稼働中の法人。個人事業を除く)", lic: "CC BY 4.0(Register of Legal Persons, Entrepreneurs and Public Authorities, Ministry of Interior of the Slovak Republic)", licUrl: "https://rpo.minv.sk/rpo-api-doc.html", url: /* @__PURE__ */ __name((id) => `https://rpo.statistics.sk/rpo/`, "url") },
+  CA: { name: "カナダ(連邦法人)", reg: "カナダ産業省 Corporations Canada 連邦法人データベース(稼働中の連邦法人のみ。州の登記は含まない)", lic: "Open Government Licence - Canada", licUrl: "https://open.canada.ca/en/open-government-licence-canada", url: /* @__PURE__ */ __name((id) => `https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDsplyCrpPrflRprt.html?corpId=${encodeURIComponent(id)}&V_TOKEN=0&lang=eng`, "url") },
   NO: { name: "ノルウェー", reg: "ノルウェー Brønnøysundregistrene(Enhetsregisteret、稼働中のみ)", lic: "NLOD 2.0", licUrl: "https://data.norge.no/nlod/en/2.0", url: /* @__PURE__ */ __name((id) => `https://virksomhet.brreg.no/nb/oppslag/enheter/${encodeURIComponent(id)}`, "url") }
 };
 var SITE = { name: "\u30A2\u30B8\u30A2\u30FB\u30AA\u30BB\u30A2\u30CB\u30A2\u306E\u4F1A\u793E\u3092\u8ABF\u3079\u308B" };
@@ -2432,7 +2433,7 @@ function createApp(opts = {}) {
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
   const getNoAsset = opts.getNoAsset || (async () => null);
-  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }, { get: opts.getUaAsset || (async () => null), only: "UA" }, { get: opts.getMdAsset || (async () => null), only: "MD" }, { get: opts.getSkAsset || (async () => null), only: "SK" }];
+  const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }, { get: opts.getUaAsset || (async () => null), only: "UA" }, { get: opts.getMdAsset || (async () => null), only: "MD" }, { get: opts.getSkAsset || (async () => null), only: "SK" }, { get: opts.getCaAsset || (async () => null), only: "CA" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
   const srcMeta = /* @__PURE__ */ __name(async (s) => s.meta ||= JSON.parse(await s.get("/c/meta.json").catch(() => null) || "{}"), "srcMeta");
   const srcHot = /* @__PURE__ */ __name(async (s) => {
@@ -2615,12 +2616,13 @@ var worker_default = {
     const getFiAsset = mk((path) => [env.FIDB, path], "FI");
     const getLvAsset = mk((path) => [env.LVDB, path], "LV");
     const getUaAsset = mk((path) => [env.LVDB, path], "UA", "f_ua", "ver_ua");
+    const getCaAsset = mk((path) => [env.LVDB, path], "CA", "f_ca", "ver_ca");
     const getSkAsset = mk((path) => [env.EEDB, path], "SK", "f_sk", "ver_sk");
     const getMdAsset = mk((path) => [env.FIDB, path], "MD", "f_md", "ver_md");
     const getIeAsset = mk((path) => [env.FIDB, path], "IE", "f_ie", "ver_ie");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, getSkAsset, saveReport }).fetch(request, env, ctx);
+    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, getSkAsset, getCaAsset, saveReport }).fetch(request, env, ctx);
   }
 };
 export {
