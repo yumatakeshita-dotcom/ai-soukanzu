@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC投資先の経営陣(公式ページ。確認日2026/12/25)",
+ "items": [
+  {
+   "company_en": "Betaworks",
+   "company_key": "vc_betaworks",
+   "what": "ベンチャースタジオ・投資",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "John Borthwick",
+     "role": "創業者・CEO・マネージングパートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Betaworks 公式 Team",
+       "https://www.betaworks.com/team"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Betaworks 公式 Team",
+     "https://www.betaworks.com/team"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Initialized Capital",
+   "company_key": "vc_initializedcapital",
+   "what": "シード投資VC",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Garry Tan",
+     "role": "創業者・ボードパートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Initialized 公式 Team / About",
+       "https://initialized.com/team"
+      ]
+     ]
+    },
+    {
+     "name": "Brett Gibson",
+     "role": "マネージングパートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Initialized 公式 Team / About",
+       "https://initialized.com/team"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Initialized 公式 Team / About",
+     "https://initialized.com/team"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Norwest",
+   "company_key": "vc_norwest",
+   "what": "ベンチャー・グロース投資",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Jeff Crowe",
+     "role": "シニア・マネージングパートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Norwest 公式 ブログ(2026/11/12)",
+       "https://www.norwest.com/blog/norwest-18"
+      ]
+     ]
+    },
+    {
+     "name": "Jon Kossow",
+     "role": "マネージングパートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Norwest 公式 ブログ(2026/11/12)",
+       "https://www.norwest.com/blog/norwest-18"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Norwest 公式 ブログ(2026/11/12)",
+     "https://www.norwest.com/blog/norwest-18"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
