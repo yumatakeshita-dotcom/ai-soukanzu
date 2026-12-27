@@ -37628,16 +37628,18 @@ function cfDiff(v){return v>0?`<span style="color:var(--uses);font-weight:700">+
 /* 売上・利益の「理由」の確認状況(data/earnings.js の EARN を数える。2026/12/27追加) */
 function cfEarnNote(){
   if(typeof EARN==='undefined')return '';
-  let tot=0,unread=0,searched=0,cos=0;const lst=[];
-  for(const k in EARN){const r=EARN[k].rows||[];if(!r.length)continue;cos++;let u=0,sr=0;r.forEach(x=>{tot++;const t=String(x[4]);if(t.indexOf('理由は未確認')===0){unread++;u++;if(t.indexOf('説明資料も探した')>=0){searched++;sr++}}});if(u){const sc=(EARN[k].src&&EARN[k].src[0]&&EARN[k].src[0][0])||k;lst.push({k,u,sr,n:r.length,nm:sc.replace(/\s*\d{4}年.*$/,'').replace(/\s*\(\d{4}\/.*$/,'')})}}
+  let tot=0,unread=0,searched=0,cos=0,nodesc=0;const lst=[];
+  for(const k in EARN){const r=EARN[k].rows||[];if(!r.length)continue;cos++;let u=0,sr=0;r.forEach(x=>{tot++;const t=String(x[4]);if(t.indexOf('理由は未確認')===0){unread++;u++;if(/説明資料も探した|公開ページが見つからなかった|公開が見つからず/.test(t)){searched++;sr++}}else if(t.indexOf('説明なし')===0)nodesc++});if(u){const sc=(EARN[k].src&&EARN[k].src[0]&&EARN[k].src[0][0])||k;lst.push({k,u,sr,n:r.length,nm:sc.replace(/\s*\d{4}年.*$/,'').replace(/\s*\(\d{4}\/.*$/,'')})}}
   lst.sort((x,y)=>y.u-x.u||(x.nm>y.nm?1:-1));
   if(!tot)return '';
   const ok=tot-unread;
-  return `<p class="meta" style="margin:0 0 12px;max-width:70ch;font-size:13px"><b>売上・利益の理由の確認状況</b>(${cos}社・${tot.toLocaleString()}項目): 会社の資料で理由を確かめた(資料に理由が無いと確かめたものも含む)のは${ok.toLocaleString()}項目。まだ確かめられていない「理由は未確認」は${unread.toLocaleString()}項目で、そのうち${searched.toLocaleString()}項目は会社の説明資料も探したが見つからなかったものです。</p>`+cfEarnList(lst);
+  return `<p class="meta" style="margin:0 0 12px;max-width:70ch;font-size:13px"><b>売上・利益の理由の確認状況</b>(${cos}社・${tot.toLocaleString()}項目): 会社の資料で理由を確かめた(資料に理由が無いと確かめたものも含む)のは${ok.toLocaleString()}項目。まだ確かめられていない「理由は未確認」は${unread.toLocaleString()}項目で、そのうち${searched.toLocaleString()}項目は会社の説明資料も探したが見つからなかったもの(資料なし)です。決算発表・短信・説明資料などを読んで、理由の文がないと確かめた「説明なし」は${nodesc.toLocaleString()}項目あります。</p>`+cfEarnList(lst);
 }
 function cfEarnList(lst){
   if(!lst.length)return '';
-  return `<details class="cfe" style="margin:0 0 14px;max-width:900px"><summary style="cursor:pointer;font-size:13px;font-weight:700">「理由は未確認」が残る会社の一覧(${lst.length}社)を見る</summary><p class="meta" style="font-size:12px;margin:6px 0">項目の多い順。「資料も探した」は、短信は読めたが説明資料の公開ページが見つからなかった項目の数です。会社名を押すと、その会社の図を開きます(図のない会社は押せません)。</p><ul style="list-style:none;margin:0;padding:0;display:grid;gap:4px;max-height:360px;overflow:auto;font-size:13px">${lst.map(x=>`<li style="display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;border:1px solid var(--line);border-radius:6px;padding:5px 8px;background:var(--surface)">${(typeof COMPANIES!=='undefined'&&COMPANIES[x.k])?`<a href="#" data-ek="${kkEsc(x.k)}" style="color:var(--invest);font-weight:700;overflow-wrap:anywhere">${kkEsc(x.nm)}</a>`:`<span style="font-weight:700;overflow-wrap:anywhere">${kkEsc(x.nm)}</span>`}<span class="meta" style="font-size:12px">未確認 ${x.u}/${x.n}項目${x.sr?`・資料も探した ${x.sr}`:''}</span></li>`).join('')}</ul></details>`;
+  const nd=lst.filter(x=>x.sr>=x.u).length,ot=lst.length-nd;
+  const item=x=>`<li data-nd="${x.sr>=x.u?1:0}" style="display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;border:1px solid var(--line);border-radius:6px;padding:5px 8px;background:var(--surface)">${(typeof COMPANIES!=='undefined'&&COMPANIES[x.k])?`<a href="#" data-ek="${kkEsc(x.k)}" style="color:var(--invest);font-weight:700;overflow-wrap:anywhere">${kkEsc(x.nm)}</a>`:`<span style="font-weight:700;overflow-wrap:anywhere">${kkEsc(x.nm)}</span>`}<span class="meta" style="font-size:12px">未確認 ${x.u}/${x.n}項目${x.sr?`・資料なし ${x.sr}`:''}</span></li>`;
+  return `<details class="cfe" style="margin:0 0 14px;max-width:900px"><summary style="cursor:pointer;font-size:13px;font-weight:700">「理由は未確認」が残る会社の一覧(${lst.length}社)を見る</summary><p class="meta" style="font-size:12px;margin:6px 0">項目の多い順。「資料なし」は、短信は読めたが説明資料の公開ページが見つからなかった項目の数です。資料を読んで理由の文がなかった項目は、未確認ではなく「説明なし」として各社の図に出ています。会社名を押すと、その会社の図を開きます(図のない会社は押せません)。</p><div class="cfe-bar" role="group" aria-label="絞り込み" style="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px;font-size:13px">${[['all','すべて('+lst.length+'社)'],['nd','資料なしの会社('+nd+'社)'],['ot','資料はあるが理由が読めていない会社('+ot+'社)']].map(([v,t],i)=>`<button type="button" data-f="${v}" aria-pressed="${i===0}">${t}</button>`).join('')}</div><ul class="cfe-ul" style="list-style:none;margin:0;padding:0;display:grid;gap:4px;max-height:360px;overflow:auto;font-size:13px">${lst.map(item).join('')}</ul></details>`;
 }
 function cfListRender(rows){
   const S={pct:(a,b)=>b.pct-a.pct||b.tot-a.tot,tot:(a,b)=>b.o+b.f+b.s-(a.o+a.f+a.s)||b.pct-a.pct,r:(a,b)=>b.r-a.r||a.pct-b.pct};
@@ -37661,6 +37663,7 @@ function cfListRender(rows){
   .cfl .meter i{display:block;height:100%}
   .cfl .cnt{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);align-items:center}
   .cfl .cnt a{color:var(--invest);margin-left:auto}
+  .cfe-bar button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}
   </style>
   <p style="font-size:13px;color:var(--muted);margin:0 0 10px;max-width:70ch">各社の図の線・数字のうち、会社・政府の発表(公式)や法定の書類(開示)で確かめられたものの割合です。人の動き(採用・退任)は、本人の投稿で確かめたもの(本人)も数えています。報道だけのものは毎週、公式発表・開示書類で確かめ直しています。割合が高い会社ほど、「確かな版」の資料にしたときに中身が厚くなります。</p>
   <div class="cfl-top"><div class="main"><b>${allPct}%</b><small>全体で確かめた割合(${all.ok.toLocaleString()} / ${all.tot.toLocaleString()}件)</small></div><div><b>${rows.length}</b><small>出典のある会社</small></div><div><b>${hi}</b><small>60%以上(5件以上)の会社</small></div>${histHtml}</div>
@@ -37670,6 +37673,7 @@ function cfListRender(rows){
    <span class="meter" aria-hidden="true"><i style="width:${x.f*100/x.tot}%;background:var(--invest)"></i><i style="width:${x.o*100/x.tot}%;background:var(--active)"></i><i style="width:${x.s*100/x.tot}%;background:var(--pink)"></i><i style="width:${x.r*100/x.tot}%;background:var(--left);opacity:.55"></i></span>
    <span class="cnt">${x.o?cfBadge('o')+x.o:''} ${x.f?cfBadge('f')+x.f:''} ${x.s?cfBadge('s')+x.s:''} <span>参考(報道など) ${x.r}</span><a href="#" data-k="${kkEsc(x.k)}">確かな版を見る ▸</a></span></li>`).join('')}</ol>`;
   FEEDEL.querySelectorAll('.cfl-bar button').forEach(b=>b.addEventListener('click',()=>{cfListSort=b.dataset.s;cfListRender(rows)}));
+  FEEDEL.querySelectorAll('.cfe-bar button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));b.closest('.cfe').querySelectorAll('.cfe-ul li').forEach(li=>{li.style.display=(f==='all'||(f==='nd')===(li.dataset.nd==='1'))?'flex':'none'})}));
   FEEDEL.querySelectorAll('.cfe a[data-ek]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();build(a.dataset.ek)}));
   FEEDEL.querySelectorAll('.cfl a[data-k]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();build(a.dataset.k);kkShow()}));
 }
