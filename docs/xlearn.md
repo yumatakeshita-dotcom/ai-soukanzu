@@ -13,3 +13,7 @@
 - Geminiが使えない日の手順(2026/12/25追加): `find` が「検索つきは止めました」で止まったら、WebSearchで「new AI model release 日付」を調べ、出てきた集計サイトは手がかりにだけ使う。載せるのは、各社の公式ページ(公式ブログ・公式GitHub・Hugging Faceのモデルページ)を自分で開いて、発表日と内容が書いてあったものだけ。集計サイトだけのものは載せない。読めない公式ドメインは報告に書く(許可を足す候補)
 - Perplexity(2026/12/27): perplexity.ai/hub/blog は403で読めない。回避は試みない。読めないので、公式の別の公開ページ(X本人投稿など)か大手報道で確かめ、確かめられなければ載せない。
 - 2026/12/27: Kimi K3.2 Flash(12/25)は集計サイトのみで、Hugging Face の moonshotai にも無く未確認のため見送り。Gemini Helium も公式ブログの本文が読めず見送り。
+- 毎日の回の追加手順(2026/12/27):
+  - Moonshot(Kimi)は、Hugging Face の https://huggingface.co/moonshotai を毎回開き、新しいモデルのページ(発表日・内容が書いてあるもの)があるかを見る。無ければ載せない(集計サイトだけの Kimi は載せない)。
+  - Geminiが使えない日の検索語の例: `new AI model release 日付`、`<会社名> new model official announcement 日付`、`<会社名> huggingface new model 日付`。出てきた集計サイトは手がかりだけにし、公式ページを自分で開いて確かめたものだけ載せる。
+  - Xの本人投稿での確かめ: ログインなしでは `x_check.py @名前`(プロフィール一覧)は読めず、投稿の埋め込みしか確かめられない。投稿のURLが分かっている場合だけ `python3 scripts/x_check.py 投稿URL` を使う。URLが分からなければ使わない。
