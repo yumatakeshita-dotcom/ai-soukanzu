@@ -52,6 +52,7 @@ def profile(handle):
         "found": found,
         "name": title.replace(" / X", ""),
         "bio": html.unescape(desc.group(1)) if desc else "",
+        **({"note": "確認できない(ログインなしではプロフィールが見えない)。WebSearchで「site:x.com 名前 公式」を検索して確かめる。回避はしない"} if found is None else {}),
     }
 
 
