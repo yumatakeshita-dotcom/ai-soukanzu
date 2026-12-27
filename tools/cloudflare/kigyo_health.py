@@ -19,6 +19,7 @@ SAMPLES = [("Telstra", "オーストラリア"), ("DBS Bank", "シンガポー�
 # D1の読み取り行数(全DB合計)。無料枠は1日500万行。その7割を超えたら「注意」。Cloudflareの集計を読むだけ
 D1_LIMIT, D1_WARN = 5_000_000, 3_500_000
 ACC = "b7b515e722cbecf8000c746711d00a41"
+STALE_DAYS = 45  # 台湾・オーストラリアのデータがこの日数より古いと「注意」
 HIST = "inbox/watchdog/kigyo_counts.json"
 
 def get(url, t=30):
@@ -38,6 +39,10 @@ try:
     prev = hist[sorted(hist)[-1]] if hist else {}
     cur = {}
     peak = {}
+    # トップに載っているのに COUNTRIES に無い国(足し忘れ)を知らせる
+    seen = {a for a, _ in re.findall(r"([^\s\d,]+)\s*([\d,]{4,})\s*社", plain)} - {"掲載"}
+    for k in sorted(seen - set(COUNTRIES)):
+        notices.append(f"トップに載っている「{k}」が見張りの国の一覧に無い(COUNTRIES に足す)")
     for d in sorted(hist)[-14:]:
         for k, v in hist[d].items(): peak[k] = max(peak.get(k, 0), v)
     for k in COUNTRIES:
@@ -77,6 +82,10 @@ KNOWN_DATES = {"英国": ("2026-12-21", "tools/kigyo-uk/README.md"), "ノルウ�
 try:
     st, mj = get(B + "/c/meta.json"); mj = json.loads(mj)
     for k in ("台湾", "オーストラリア"): KNOWN_DATES[k] = (mj.get("built", "?"), "サイトの meta.json")
+    try:
+        age = (jst.date() - datetime.date.fromisoformat(mj.get("built", "")[:10])).days
+        if age > STALE_DAYS: notices.append(f"台湾・オーストラリアのデータが{age}日前のまま({mj.get('built')[:10]})。更新の要否を確かめる")
+    except Exception: pass
 except Exception as e:
     lines.append(f"- 台湾・オーストラリアの更新日: 読めず({e})")
 lines.append("- データの更新日(確かめられたものだけ): " + " / ".join(
@@ -96,8 +105,10 @@ try:
     lc = m.group(1) if m else "?"
     lines.append(f"- 相関図サイト: {st} / 最終確認日 {lc}")
     if st != 200: problems.append(f"相関図サイトが{st}")
-    elif lc != "?" and (jst.date() - datetime.date.fromisoformat(lc)).days > 2:
-        problems.append(f"相関図サイトの最終確認日が古い({lc})")
+    elif lc != "?":
+        dd = (jst.date() - datetime.date.fromisoformat(lc)).days
+        if dd > 2: problems.append(f"相関図サイトの最終確認日が古い({lc})")
+        elif dd == 2: notices.append(f"相関図サイトの最終確認日が2日前({lc})。明日も動かなければ赤になる")
 except Exception as e:
     problems.append(f"相関図サイトに接続できない: {e}"); lines.append("- 相関図サイト: 失敗")
 try:
