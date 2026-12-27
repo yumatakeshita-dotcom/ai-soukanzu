@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-27",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Dragoneer・Lightspeed・Disruptive・Iconiq・Goldman Sachs Alternatives成長投資部門・JPMorganChase・CPP Investments・General Catalyst・Plural・Stepstone",
+   "to": "Helsing(ミュンヘン)",
+   "kind": "出資",
+   "amount": "18億ドル(シリーズE、評価額180億ドル。会社の発表)",
+   "date": "2026-07-13",
+   "region": "欧州",
+   "backfill": true,
+   "note": "確かな発表日は2026-07-13(会社の公式発表・Reuters・Bloomberg)。5/11にFT報道の12億ドル案は同じ話の前段で別の調達ではない。12月に出回った「12/22-23に18億ドル」は集計サイトの誤った日付とみて外した。主導者は会社は個別に示していない。",
+   "src": [
+    [
+     "Helsing 公式発表(2026-07-13)",
+     "https://helsing.ai/newsroom/helsing-raises-1-8bn-in-series-e"
+    ],
+    [
+     "Reuters(2026-07-13)",
+     "https://www.reuters.com/business/aerospace-defense/europes-helsing-raises-18-billion-valuing-defence-group-18-billion-2026-07-13"
+    ],
+    [
+     "Bloomberg(2026-07-13)",
+     "http://www.bloomberg.com/news/articles/2026-07-13/drone-startup-helsing-raises-at-18-billion-with-goldman-backing"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "Helsingの本当の発表日=2026-07-13(公式)。"
+}
