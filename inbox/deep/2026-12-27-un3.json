@@ -1,0 +1,96 @@
+{
+ "date": "2026-12-27",
+ "kind": "deep",
+ "note": "海外ユニコーン 公式ページの経営陣",
+ "items": [
+  {
+   "company_en": "Miro",
+   "company_key": "un_miro",
+   "what": "公式ページの経営陣記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jeff Chow",
+     "role": "最高プロダクト・技術責任者(Chief Product & Technology Officer)(公式ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Miro Leadership(公式、2026/12/27確認)",
+       "https://miro.com/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Justin Coulombe",
+     "role": "最高財務責任者(CFO)(公式ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Miro Leadership(公式、2026/12/27確認)",
+       "https://miro.com/about/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Miro Leadership(公式、2026/12/27確認)",
+     "https://miro.com/about/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Cockroach Labs",
+   "company_key": "un_cockroachlabs",
+   "what": "公式ページの経営陣記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Peter Mattis",
+     "role": "共同創業者・最高技術責任者(CTO)(公式ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Cockroach Labs About(公式、2026/12/27確認)",
+       "https://www.cockroachlabs.com/about/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Cockroach Labs About(公式、2026/12/27確認)",
+     "https://www.cockroachlabs.com/about/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Calendly",
+   "company_key": "un_calendly",
+   "what": "公式ページの経営陣記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Shahara Jasion",
+     "role": "最高財務責任者(CFO)(公式ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Calendly About(公式、2026/12/27確認)",
+       "https://www.calendly.com/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Calendly About(公式、2026/12/27確認)",
+     "https://www.calendly.com/about"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
