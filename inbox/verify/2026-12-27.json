@@ -67,7 +67,7 @@
 {
 "what": "Greenoaks・Benchmark→Sierra",
 "label": "約15億ドル・評価額約300億ドル",
-"result": "数字が違う(Sierra公式ブログ2026/11/23は17.5億ドル・評価額300億ドル、主導はGreenoaksとLightspeed。書き換えず、出典も足していない)",
+"result": "数字が違う→公式の数字に直した(17.5億ドル・評価額300億ドル、主導はGreenoaksとLightspeed、2026/11/23)。表示を公式にし、当初の報道「約15億ドル」は説明文に残した",
 "src": [
 "Sierra公式ブログ",
 "https://sierra.ai/blog/series-f-30b"
@@ -83,5 +83,5 @@
 ]
 }
 ],
-"notes": "9件調べ6件確認(続き分はTenstorrent)。Prometheusは公式ページが見つからず未確認。Meta人の動きは本人投稿URLのあるものが今回見つからず見送り。"
+"notes": "9件調べ6件確認(続き分はTenstorrent)。Prometheusは公式ページが見つからず未確認。Meta人の動きは本人投稿URLのあるものが今回見つからず見送り。 Sierraは investsrc.js の6番目の値で表示を公式に切り替える仕組みを index.html の applyInvSrc に足した(元の値は説明文に残る)。"
 }

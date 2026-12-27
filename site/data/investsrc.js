@@ -153,6 +153,7 @@ const INVSRC_DS={
  v_zip15:['Zipline公式発表(2026/11/5、15億ドル・評価額215億ドル。Paradigm・WCM・Layer Globalが主導、Valor・Fidelityなどが参加)','https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network','o'],
  v_crusf:['Crusoe公式発表(2026/9/17、シリーズF 39億ドル・評価額309億ドル。QIAなどが参加)','https://crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding','o'],
  v_tens15:['Tenstorrent公式発表(2026/10/19、シリーズE 15億ドル・評価額62億ドル。Trace CapitalとInnovation Xが主導、ARK Invest・Fidelityなどが参加)','https://tenstorrent.com/newsroom/tenstorrent-announces-series-e','o'],
+ v_sierf:['Sierra公式ブログ(2026/11/23、シリーズF 17.5億ドル・評価額300億ドル。GreenoaksとLightspeedが主導、Benchmark・Sequoia・GV・Tiger Globalも継続参加)','https://sierra.ai/blog/series-f-30b','o'],
 };
 const INVSRC=[
  /* 2026/12/07 中国勢: Zhipuの上場目論見書で確かめた出資者(AlibabaとXiaomiは目論見書に見当たらず、出典は足していない) */
@@ -626,4 +627,9 @@ const INVSRC=[
  ['Innovation X','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに主導(Tenstorrent公式発表)','2026/12/27'],
  ['ARK Invest','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに参加(Tenstorrent公式発表)','2026/12/27'],
  ['Fidelity','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに参加(Tenstorrent公式発表)','2026/12/27'],
+
+ /* 2026/12/27 公式の数字に直した(報道の約15億ドルは説明文に当初の報道として残す) */
+ ['Lightspeed','Sierra',['v_sierf'],'シリーズF 17.5億ドル・評価額300億ドルに主導(Sierra公式ブログ、2026/11/23)','2026/12/27','17.5億ドル・評価額300億ドル'],
+ ['Greenoaks','Sierra',['v_sierf'],'シリーズF 17.5億ドル・評価額300億ドルに主導(Sierra公式ブログ、2026/11/23)','2026/12/27','17.5億ドル・評価額300億ドル'],
+ ['Benchmark','Sierra',['v_sierf'],'シリーズF 17.5億ドル・評価額300億ドルに参加(Sierra公式ブログ、2026/11/23)','2026/12/27','17.5億ドル・評価額300億ドル'],
 ];

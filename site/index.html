@@ -37441,8 +37441,10 @@ function applyInvSrc(c,d){
   const nm=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'').replace(/(inc|corp|corporation|株式会社|holdings|group|グループ)$/,'');
   const by=Object.fromEntries(d.N.map(n=>[n.id,n]));
   d.E.forEach(e=>{if(e.k!=='invest'&&e.k!=='invest2')return;const A=by[e.a],B=by[e.b];if(!A||!B)return;
-    INVSRC.forEach(([a,b,keys,note,dt])=>{if(nm(A.name)!==nm(a)||nm(B.name)!==nm(b))return;
+    INVSRC.forEach(([a,b,keys,note,dt,ov])=>{if(nm(A.name)!==nm(a)||nm(B.name)!==nm(b))return;
       (keys||[]).forEach(key=>{if(DS[key]&&!(e.src||[]).includes(key)){e.src=(e.src||[]).concat([key]);if(e.cf&&(dsCf(key)==='o'||dsCf(key)==='f'))e.cf=''}});
+      /* 公式の数字が報道と違うとき(2026/12/27): 6番目に公式の表示を書くと、線の表示を公式にし、元の値は説明文に残す(消さない) */
+      if(ov&&e.label&&!(e.d||'').includes('当初の報道:')){const old=e.label;e.label=ov;e.d=`【公式発表で確認(${dt||''})】${note}。当初の報道: ${old}。以下は当初の説明。`+(e.d||'')}
       if(note&&!(e.d||'').includes('出典で確認'))e.d=(e.d||'')+`(${dt||''}、出典で確認: ${note})`})});
 }
 /* 線に「その後の動き」を足す(2026/11/23)。元の説明は消さず、あとに足すだけ。[片方の名前, もう片方の名前, 線の説明にある言葉, 足す文, 出典キー] */
