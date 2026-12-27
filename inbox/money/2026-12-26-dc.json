@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-26",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Vistra",
+   "to": "Amazon(AWS)",
+   "kind": "支援",
+   "amount": "1,872MW(既存のBeaver Valley原発・20年契約)。新設SMR(X-energy製)960MWは調査段階・計画で未確定。価格は非公開",
+   "date": "2026-12-21",
+   "note": "ペンシルベニア州の原発から20年の電力供給。2027/1開始・2029/1に全量。同地で小型炉の検討も",
+   "src": [
+    [
+     "Vistra 8-K 別紙(2026-12-21)",
+     "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"
+    ],
+    [
+     "ESG News(2026-12)",
+     "https://esgnews.com/amazon-vistra-20-year-nuclear-power-deal/"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ],
+ "notes": "見た範囲: 海外の電力契約・日本のDC新設・JASM。外したもの: Chevron-Microsoft Kilby(2026-06発表)、TeraWulf-Anthropic Hawesville 401MW(2026-07発表)、Williams Project Argo 2.5GW(12/2・期間外・顧客非公開)、JASM 3nm(2月決定・10月承認の既出)、日本は12/22〜26の新規発表を確認できず。"
+}
