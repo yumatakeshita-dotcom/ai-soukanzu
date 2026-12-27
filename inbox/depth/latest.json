@@ -9,7 +9,9 @@
    "移籍": 0,
    "提携": 0,
    "子会社": 0
-  }
+  },
+  "private": false,
+  "order": 90
  },
  {
   "thin": 85,
@@ -21,7 +23,9 @@
    "移籍": 0,
    "提携": 2,
    "子会社": 1
-  }
+  },
+  "private": true,
+  "order": 77
  },
  {
   "thin": 74,
@@ -33,7 +37,9 @@
    "移籍": 0,
    "提携": 1,
    "子会社": 1
-  }
+  },
+  "private": true,
+  "order": 66
  },
  {
   "thin": 73,
@@ -45,7 +51,9 @@
    "移籍": 2,
    "提携": 4,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 65
  },
  {
   "thin": 72,
@@ -57,7 +65,9 @@
    "移籍": 0,
    "提携": 0,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 64
  },
  {
   "thin": 71,
@@ -69,7 +79,9 @@
    "移籍": 2,
    "提携": 1,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 63
  },
  {
   "thin": 70,
@@ -81,7 +93,9 @@
    "移籍": 0,
    "提携": 3,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 62
  },
  {
   "thin": 69,
@@ -93,7 +107,9 @@
    "移籍": 0,
    "提携": 2,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 61
  },
  {
   "thin": 68,
@@ -105,175 +121,9 @@
    "移籍": 2,
    "提携": 4,
    "子会社": 0
-  }
- },
- {
-  "thin": 67,
-  "name": "Perplexity",
-  "key": "perplexity",
-  "dims": {
-   "資金": 9,
-   "幹部": 4,
-   "移籍": 2,
-   "提携": 0,
-   "子会社": 0
-  }
- },
- {
-  "thin": 67,
-  "name": "Hugging Face",
-  "key": "hf",
-  "dims": {
-   "資金": 9,
-   "幹部": 3,
-   "移籍": 0,
-   "提携": 0,
-   "子会社": 1
-  }
- },
- {
-  "thin": 67,
-  "name": "Runway",
-  "key": "st_runway",
-  "dims": {
-   "資金": 4,
-   "幹部": 3,
-   "移籍": 0,
-   "提携": 3,
-   "子会社": 1
-  }
- },
- {
-  "thin": 67,
-  "name": "Glean",
-  "key": "st_glean",
-  "dims": {
-   "資金": 6,
-   "幹部": 4,
-   "移籍": 0,
-   "提携": 3,
-   "子会社": 0
-  }
- },
- {
-  "thin": 67,
-  "name": "Together AI",
-  "key": "st_together",
-  "dims": {
-   "資金": 4,
-   "幹部": 5,
-   "移籍": 0,
-   "提携": 4,
-   "子会社": 0
-  }
- },
- {
-  "thin": 66,
-  "name": "Safe Superintelligence",
-  "key": "ssi",
-  "dims": {
-   "資金": 8,
-   "幹部": 3,
-   "移籍": 3,
-   "提携": 0,
-   "子会社": 0
-  }
- },
- {
-  "thin": 66,
-  "name": "ElevenLabs",
-  "key": "st_elevenlabs",
-  "dims": {
-   "資金": 10,
-   "幹部": 2,
-   "移籍": 0,
-   "提携": 1,
-   "子会社": 1
-  }
- },
- {
-  "thin": 66,
-  "name": "Black Forest Labs",
-  "key": "st_bfl",
-  "dims": {
-   "資金": 4,
-   "幹部": 4,
-   "移籍": 1,
-   "提携": 2,
-   "子会社": 1
-  }
- },
- {
-  "thin": 66,
-  "name": "Sierra",
-  "key": "st_sierra",
-  "dims": {
-   "資金": 8,
-   "幹部": 2,
-   "移籍": 0,
-   "提携": 3,
-   "子会社": 0
-  }
- },
- {
-  "thin": 64,
-  "name": "Harvey",
-  "key": "st_harvey",
-  "dims": {
-   "資金": 14,
-   "幹部": 3,
-   "移籍": 0,
-   "提携": 3,
-   "子会社": 0
-  }
- },
- {
-  "thin": 64,
-  "name": "Poolside",
-  "key": "st_poolside",
-  "dims": {
-   "資金": 2,
-   "幹部": 2,
-   "移籍": 0,
-   "提携": 6,
-   "子会社": 1
-  }
- },
- {
-  "thin": 62,
-  "name": "Reflection AI",
-  "key": "st_reflection",
-  "dims": {
-   "資金": 5,
-   "幹部": 2,
-   "移籍": 2,
-   "提携": 3,
-   "子会社": 1
-  }
- },
- {
-  "thin": 61,
-  "name": "Scale AI",
-  "key": "scale",
-  "dims": {
-   "資金": 8,
-   "幹部": 4,
-   "移籍": 3,
-   "提携": 1,
-   "子会社": 0
-  }
- },
- {
-  "thin": 60,
-  "name": "Moonshot AI",
-  "key": "st_moonshot",
-  "dims": {
-   "資金": 3,
-   "幹部": 3,
-   "移籍": 0,
-   "提携": 2,
-   "子会社": 3
-  }
+  },
+  "private": true,
+  "order": 60
  },
  {
   "thin": 60,
@@ -285,55 +135,163 @@
    "移籍": 1,
    "提携": 4,
    "子会社": 1
-  }
+  },
+  "private": false,
+  "order": 60
  },
  {
-  "thin": 59,
-  "name": "Figure AI",
-  "key": "st_figure",
+  "thin": 67,
+  "name": "Perplexity",
+  "key": "perplexity",
   "dims": {
-   "資金": 8,
-   "幹部": 9,
-   "移籍": 0,
-   "提携": 1,
-   "子会社": 0
-  }
- },
- {
-  "thin": 59,
-  "name": "Lambda",
-  "key": "st_lambda",
-  "dims": {
-   "資金": 4,
-   "幹部": 7,
-   "移籍": 0,
-   "提携": 5,
-   "子会社": 0
-  }
- },
- {
-  "thin": 58,
-  "name": "Mistral AI",
-  "key": "mistral",
-  "dims": {
-   "資金": 15,
-   "幹部": 6,
-   "移籍": 4,
+   "資金": 9,
+   "幹部": 4,
+   "移籍": 2,
    "提携": 0,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 59
  },
  {
-  "thin": 55,
-  "name": "Sakana AI",
-  "key": "sakana",
+  "thin": 67,
+  "name": "Hugging Face",
+  "key": "hf",
   "dims": {
-   "資金": 19,
+   "資金": 9,
+   "幹部": 3,
+   "移籍": 0,
+   "提携": 0,
+   "子会社": 1
+  },
+  "private": true,
+  "order": 59
+ },
+ {
+  "thin": 67,
+  "name": "Runway",
+  "key": "st_runway",
+  "dims": {
+   "資金": 4,
+   "幹部": 3,
+   "移籍": 0,
+   "提携": 3,
+   "子会社": 1
+  },
+  "private": true,
+  "order": 59
+ },
+ {
+  "thin": 67,
+  "name": "Glean",
+  "key": "st_glean",
+  "dims": {
+   "資金": 6,
    "幹部": 4,
-   "移籍": 4,
-   "提携": 2,
+   "移籍": 0,
+   "提携": 3,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 59
+ },
+ {
+  "thin": 67,
+  "name": "Together AI",
+  "key": "st_together",
+  "dims": {
+   "資金": 4,
+   "幹部": 5,
+   "移籍": 0,
+   "提携": 4,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 59
+ },
+ {
+  "thin": 66,
+  "name": "Safe Superintelligence",
+  "key": "ssi",
+  "dims": {
+   "資金": 8,
+   "幹部": 3,
+   "移籍": 3,
+   "提携": 0,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 58
+ },
+ {
+  "thin": 66,
+  "name": "ElevenLabs",
+  "key": "st_elevenlabs",
+  "dims": {
+   "資金": 10,
+   "幹部": 2,
+   "移籍": 0,
+   "提携": 1,
+   "子会社": 1
+  },
+  "private": true,
+  "order": 58
+ },
+ {
+  "thin": 66,
+  "name": "Black Forest Labs",
+  "key": "st_bfl",
+  "dims": {
+   "資金": 4,
+   "幹部": 4,
+   "移籍": 1,
+   "提携": 2,
+   "子会社": 1
+  },
+  "private": true,
+  "order": 58
+ },
+ {
+  "thin": 66,
+  "name": "Sierra",
+  "key": "st_sierra",
+  "dims": {
+   "資金": 8,
+   "幹部": 2,
+   "移籍": 0,
+   "提携": 3,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 58
+ },
+ {
+  "thin": 64,
+  "name": "Harvey",
+  "key": "st_harvey",
+  "dims": {
+   "資金": 14,
+   "幹部": 3,
+   "移籍": 0,
+   "提携": 3,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 56
+ },
+ {
+  "thin": 64,
+  "name": "Poolside",
+  "key": "st_poolside",
+  "dims": {
+   "資金": 2,
+   "幹部": 2,
+   "移籍": 0,
+   "提携": 6,
+   "子会社": 1
+  },
+  "private": true,
+  "order": 56
  },
  {
   "thin": 55,
@@ -345,7 +303,107 @@
    "移籍": 0,
    "提携": 4,
    "子会社": 2
-  }
+  },
+  "private": false,
+  "order": 55
+ },
+ {
+  "thin": 62,
+  "name": "Reflection AI",
+  "key": "st_reflection",
+  "dims": {
+   "資金": 5,
+   "幹部": 2,
+   "移籍": 2,
+   "提携": 3,
+   "子会社": 1
+  },
+  "private": true,
+  "order": 54
+ },
+ {
+  "thin": 61,
+  "name": "Scale AI",
+  "key": "scale",
+  "dims": {
+   "資金": 8,
+   "幹部": 4,
+   "移籍": 3,
+   "提携": 1,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 53
+ },
+ {
+  "thin": 60,
+  "name": "Moonshot AI",
+  "key": "st_moonshot",
+  "dims": {
+   "資金": 3,
+   "幹部": 3,
+   "移籍": 0,
+   "提携": 2,
+   "子会社": 3
+  },
+  "private": true,
+  "order": 52
+ },
+ {
+  "thin": 59,
+  "name": "Figure AI",
+  "key": "st_figure",
+  "dims": {
+   "資金": 8,
+   "幹部": 9,
+   "移籍": 0,
+   "提携": 1,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 51
+ },
+ {
+  "thin": 59,
+  "name": "Lambda",
+  "key": "st_lambda",
+  "dims": {
+   "資金": 4,
+   "幹部": 7,
+   "移籍": 0,
+   "提携": 5,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 51
+ },
+ {
+  "thin": 58,
+  "name": "Mistral AI",
+  "key": "mistral",
+  "dims": {
+   "資金": 15,
+   "幹部": 6,
+   "移籍": 4,
+   "提携": 0,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 50
+ },
+ {
+  "thin": 55,
+  "name": "Sakana AI",
+  "key": "sakana",
+  "dims": {
+   "資金": 19,
+   "幹部": 4,
+   "移籍": 4,
+   "提携": 2,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 47
  },
  {
   "thin": 54,
@@ -357,7 +415,9 @@
    "移籍": 0,
    "提携": 2,
    "子会社": 2
-  }
+  },
+  "private": true,
+  "order": 46
  },
  {
   "thin": 51,
@@ -369,7 +429,9 @@
    "移籍": 0,
    "提携": 2,
    "子会社": 4
-  }
+  },
+  "private": true,
+  "order": 43
  },
  {
   "thin": 50,
@@ -381,7 +443,9 @@
    "移籍": 15,
    "提携": 0,
    "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 42
  },
  {
   "thin": 50,
@@ -393,19 +457,9 @@
    "移籍": 1,
    "提携": 4,
    "子会社": 1
-  }
- },
- {
-  "thin": 47,
-  "name": "Databricks",
-  "key": "databricks",
-  "dims": {
-   "資金": 19,
-   "幹部": 8,
-   "移籍": 7,
-   "提携": 0,
-   "子会社": 0
-  }
+  },
+  "private": true,
+  "order": 42
  },
  {
   "thin": 40,
@@ -417,7 +471,23 @@
    "移籍": 0,
    "提携": 9,
    "子会社": 3
-  }
+  },
+  "private": false,
+  "order": 40
+ },
+ {
+  "thin": 47,
+  "name": "Databricks",
+  "key": "databricks",
+  "dims": {
+   "資金": 19,
+   "幹部": 8,
+   "移籍": 7,
+   "提携": 0,
+   "子会社": 0
+  },
+  "private": true,
+  "order": 39
  },
  {
   "thin": 39,
@@ -429,7 +499,9 @@
    "移籍": 0,
    "提携": 6,
    "子会社": 1
-  }
+  },
+  "private": true,
+  "order": 31
  },
  {
   "thin": 36,
@@ -441,7 +513,9 @@
    "移籍": 3,
    "提携": 2,
    "子会社": 2
-  }
+  },
+  "private": true,
+  "order": 28
  },
  {
   "thin": 36,
@@ -453,7 +527,9 @@
    "移籍": 0,
    "提携": 4,
    "子会社": 2
-  }
+  },
+  "private": true,
+  "order": 28
  },
  {
   "thin": 28,
@@ -465,7 +541,9 @@
    "移籍": 11,
    "提携": 13,
    "子会社": 0
-  }
+  },
+  "private": false,
+  "order": 28
  },
  {
   "thin": 28,
@@ -477,19 +555,9 @@
    "移籍": 2,
    "提携": 16,
    "子会社": 1
-  }
- },
- {
-  "thin": 27,
-  "name": "Cursor (Anysphere)",
-  "key": "cursor",
-  "dims": {
-   "資金": 9,
-   "幹部": 10,
-   "移籍": 10,
-   "提携": 0,
-   "子会社": 2
-  }
+  },
+  "private": false,
+  "order": 28
  },
  {
   "thin": 26,
@@ -501,7 +569,23 @@
    "移籍": 16,
    "提携": 9,
    "子会社": 1
-  }
+  },
+  "private": false,
+  "order": 26
+ },
+ {
+  "thin": 27,
+  "name": "Cursor (Anysphere)",
+  "key": "cursor",
+  "dims": {
+   "資金": 9,
+   "幹部": 10,
+   "移籍": 10,
+   "提携": 0,
+   "子会社": 2
+  },
+  "private": true,
+  "order": 19
  },
  {
   "thin": 20,
@@ -513,19 +597,9 @@
    "移籍": 19,
    "提携": 16,
    "子会社": 0
-  }
- },
- {
-  "thin": 16,
-  "name": "Preferred Networks",
-  "key": "pfn",
-  "dims": {
-   "資金": 9,
-   "幹部": 7,
-   "移籍": 4,
-   "提携": 6,
-   "子会社": 5
-  }
+  },
+  "private": true,
+  "order": 12
  },
  {
   "thin": 10,
@@ -537,7 +611,23 @@
    "移籍": 34,
    "提携": 20,
    "子会社": 5
-  }
+  },
+  "private": false,
+  "order": 10
+ },
+ {
+  "thin": 16,
+  "name": "Preferred Networks",
+  "key": "pfn",
+  "dims": {
+   "資金": 9,
+   "幹部": 7,
+   "移籍": 4,
+   "提携": 6,
+   "子会社": 5
+  },
+  "private": true,
+  "order": 8
  },
  {
   "thin": 7,
@@ -549,7 +639,9 @@
    "移籍": 43,
    "提携": 21,
    "子会社": 2
-  }
+  },
+  "private": true,
+  "order": -1
  },
  {
   "thin": 0,
@@ -561,6 +653,8 @@
    "移籍": 13,
    "提携": 14,
    "子会社": 4
-  }
+  },
+  "private": true,
+  "order": -8
  }
 ]
