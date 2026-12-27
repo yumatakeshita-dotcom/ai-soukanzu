@@ -11,3 +11,5 @@
 - z.ai(Zhipu・GLM)の調べ(2026/11/21): ブログの記事は https://z.ai/blog/glm-5.3 の形だが、ページは中身をあとから読み込む作りで、クラウドからは空の枠(約600バイト)しか読めない。一覧ページ(z.ai/blog/)は404。更新履歴は docs.z.ai/release-notes.md にあるが、docs.z.ai は未許可で読めない。docs.z.ai が許可されたら sources.txt に `Z.ai | https://docs.z.ai/release-notes.md` を足す。それまでは報道(最新はGLM-5.3、2026/8、報道ベース)で補う
 - 本体のメニュー「AIの新着解説」(2026/11/21追加): index.html の `openXlearn()` が `xlearn/index.html` を別タブで開く(ホームの入口カードもある)。共有リンクのアーティファクトでは `xlearn/index.html` を `files` に足して公開しないと開けない(毎朝の更新は index.html しか公開しないため、9:19のタスクが解説ページを更新したら、共有リンクにも公開する)
 - Geminiが使えない日の手順(2026/12/25追加): `find` が「検索つきは止めました」で止まったら、WebSearchで「new AI model release 日付」を調べ、出てきた集計サイトは手がかりにだけ使う。載せるのは、各社の公式ページ(公式ブログ・公式GitHub・Hugging Faceのモデルページ)を自分で開いて、発表日と内容が書いてあったものだけ。集計サイトだけのものは載せない。読めない公式ドメインは報告に書く(許可を足す候補)
+- Perplexity(2026/12/27): perplexity.ai/hub/blog は403で読めない。回避は試みない。読めないので、公式の別の公開ページ(X本人投稿など)か大手報道で確かめ、確かめられなければ載せない。
+- 2026/12/27: Kimi K3.2 Flash(12/25)は集計サイトのみで、Hugging Face の moonshotai にも無く未確認のため見送り。Gemini Helium も公式ブログの本文が読めず見送り。
