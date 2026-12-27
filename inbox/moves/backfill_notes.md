@@ -16,3 +16,8 @@
 - 2023-08 の候補の例: Dave Limp(Amazon退任→Blue Origin、発表は別月に注意)、Inflection・Mistral関連。2023-07以前は Wikipedia の会社・人物ページの「2023年」の節も手がかりにする。
 - 適時開示の役員人事は scripts/ir_moves_auto.py が、相関図にある会社のぶんを表から自動で inbox/moves/日付-ir-auto.json に足す(1通りに読めた行だけ。読めない行は inbox/ir/moves_todo-日付.md に残るので、毎回それを見て手で足す)。
 - (2026-12-25) ir_moves_auto.py は ir_watch.py の最後に自動で動く(毎朝の手順0bの中)。日本の人事係(火・金8:14、inbox/moves/日付-jp-hr.json)と同じ人・同じ会社が既にあれば足さない(名前+会社名で照合)。香港(HKEX)は、名前が1人だけで辞任か就任のどちらか1種類のときだけ自動、それ以外は inbox/ir/moves_todo-日付.md に残る。
+
+# 追記(2026-12-27) 引き継ぎ
+- さかのぼりは2か月続けて空振り(2023-10・2023-09・2023-08)。**月ごとに探すのをやめ、人名リストから先に当たる方式にする。** 手順: ①Wikipedia の「OpenAI」「Anthropic」「DeepMind」「Meta AI」「xAI」「Mistral」などの人物・沿革の節から、2023年の入社・退社・就任の人名と月を拾って一覧にする ②その人名+会社名で検索し、CNBC・Engadget など本文が読める報道で日付と役職を確かめる ③月ごとの空振りは backfill.txt に「0件」と書くだけにして、人名リストの上から順に進める。進み具合は backfill.txt の最後に書く。
+- 2023-08 は 0件で済み(Dave Limp は Amazon→Blue Origin でAI企業外)。次は人名リスト方式で 2023-07 から。
+- SGX(シンガポール取引所)は自動取得を相手側が断る(403)。**回避しない。** 代わりに、各社のIR(投資家向け)ページと報道(Business Times、The Edge Singapore など)で確かめる。対象は相関図にあるシンガポール上場の会社の役員人事・出資・買収。確かめた本文だけ inbox/moves・money に足し、読めなければ足さない。ir/status.json の sgx ok:false は報告に1行書くだけでよい。
