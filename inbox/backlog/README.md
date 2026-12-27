@@ -2,7 +2,7 @@
 
 更新: 2026-12-27
 
-checked 708 / done 89 / unverified 52
+checked 711 / done 89 / unverified 49
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -15,9 +15,7 @@ checked 708 / done 89 / unverified 52
 - 2026-12-03 テレ東BIZ「フアンCEO公聴会前に書面公開 副社長「女性スパイがエヌビディア入社を希望」」: 入社希望の話は報道の確認が1件のみ・動きではない
 - 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず
 - 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
-- 2026-11-26 PIVOT「【NVIDIAフアンCEO電撃復帰の理由】トランプ直接介入の裏側／株価30%急落で政権が動いた？／対中迂回輸出規制と公聴会の行方／AI開発競」: フアンCEO復帰は検索で確認できず
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: 2026-12-22再確認 / 2026-12-24再確認: Stripe評価額00B超の報道は見つからず(最新は2026/2の59B)
-- 2026-11-25 PIVOT「【26日(木)12:00~生配信】NVIDIAフアンCEO復帰でマーケットはどう動く／決算超えでも戻らぬ株価の正体／トランプ政権の異例介入／」: フアンCEO復帰は検索で確認できず(公聴会・Megaspeed報道のみ)
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: 2026-12-24再確認: Stripe 00Bは見つからず(最新は59B)
 - 2026-11-21 テレ東BIZ「中国軍事企業とつながりか エヌビディア問題の女性」: 報道1件・出資の相手と日付が説明文だけで未確認
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
@@ -43,7 +41,6 @@ checked 708 / done 89 / unverified 52
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認 / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
 - 2026-04-14 20VC「20VC: Anj Midha on Investing $300M into Anthropic | The Early Days of 」: Anj MidhaのAMP創業・a16z退任の時期が報道で食い違い、出資額300Mも説明文のみ
-- 2026-03-19 20VC「20VC: The Return of Travis Kalanick: Uber Would Be $1TRN Today With Hi」: 2026-12-24: Kalanick復帰はUber出資の検討(The Information経由の報道)のみで、正式な役職への復帰・出資の成立は確認できず
 - 2026-03-10 AI + a16z「Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get」: 売上2.5億ドルは説明文のみで他の報道と食い違い(TechCrunchは1.5億ドル)
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-23 Big Technology Podcast「OpenAI’s $50 Billion Fundraise, AI Advertising Game Theory, Apple’s AI」: OpenAI $500億ラウンドは計画段階の話で、確定した金額・出資者が1件の検索で確認できない
