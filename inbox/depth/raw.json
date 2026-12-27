@@ -2,18 +2,18 @@
  {
   "key": "openai",
   "name": "OpenAI",
-  "nodes": 102,
-  "edges": 130,
-  "people": 55,
-  "exec": 55,
+  "nodes": 122,
+  "edges": 152,
+  "people": 65,
+  "exec": 65,
   "kinds": {
-   "member": 55,
-   "invest": 14,
-   "moved": 14,
+   "member": 65,
+   "invest": 17,
+   "moved": 22,
    "conflict": 2,
    "invest2": 1,
    "from": 21,
-   "link": 4,
+   "link": 5,
    "deal": 12,
    "uses": 4,
    "owns": 2,
@@ -23,14 +23,14 @@
  {
   "key": "anthropic",
   "name": "Anthropic",
-  "nodes": 75,
-  "edges": 97,
-  "people": 31,
-  "exec": 31,
+  "nodes": 88,
+  "edges": 111,
+  "people": 32,
+  "exec": 32,
   "kinds": {
-   "member": 31,
-   "invest": 27,
-   "from": 15,
+   "member": 32,
+   "invest": 39,
+   "from": 16,
    "moved": 3,
    "govern": 2,
    "invest2": 3,
@@ -62,20 +62,20 @@
  {
   "key": "meta",
   "name": "Meta",
-  "nodes": 85,
-  "edges": 116,
-  "people": 52,
-  "exec": 52,
+  "nodes": 91,
+  "edges": 123,
+  "people": 53,
+  "exec": 53,
   "kinds": {
-   "member": 52,
+   "member": 53,
    "invest": 3,
    "owns": 5,
    "from": 20,
-   "link": 5,
+   "link": 7,
    "conflict": 6,
-   "moved": 13,
+   "moved": 14,
    "invest2": 1,
-   "deal": 10,
+   "deal": 13,
    "fun": 1
   }
  },
@@ -111,16 +111,16 @@
  {
   "key": "gdm",
   "name": "Google DeepMind",
-  "nodes": 36,
-  "edges": 43,
-  "people": 17,
-  "exec": 17,
+  "nodes": 42,
+  "edges": 49,
+  "people": 20,
+  "exec": 20,
   "kinds": {
-   "member": 17,
+   "member": 20,
    "invest": 3,
    "owns": 1,
    "link": 3,
-   "moved": 9,
+   "moved": 12,
    "deal": 4,
    "uses": 2,
    "from": 4
@@ -129,29 +129,30 @@
  {
   "key": "msft",
   "name": "Microsoft",
-  "nodes": 40,
-  "edges": 45,
-  "people": 26,
-  "exec": 26,
+  "nodes": 53,
+  "edges": 61,
+  "people": 32,
+  "exec": 32,
   "kinds": {
-   "member": 26,
+   "member": 32,
    "invest2": 4,
-   "from": 5,
-   "deal": 6,
+   "from": 6,
+   "deal": 7,
+   "moved": 5,
    "invest": 1,
-   "link": 3
+   "link": 6
   }
  },
  {
   "key": "mistral",
   "name": "Mistral AI",
-  "nodes": 20,
-  "edges": 20,
+  "nodes": 25,
+  "edges": 25,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
-   "invest": 10,
+   "invest": 15,
    "from": 3,
    "moved": 1
   }
@@ -192,18 +193,18 @@
  {
   "key": "nvidia",
   "name": "Nvidia",
-  "nodes": 55,
-  "edges": 63,
+  "nodes": 62,
+  "edges": 71,
   "people": 19,
   "exec": 19,
   "kinds": {
    "member": 19,
    "invest2": 7,
    "link": 2,
-   "deal": 13,
+   "deal": 14,
    "from": 1,
    "moved": 1,
-   "invest": 17,
+   "invest": 24,
    "owns": 1,
    "conflict": 2
   }
@@ -331,13 +332,13 @@
  {
   "key": "databricks",
   "name": "Databricks",
-  "nodes": 26,
-  "edges": 30,
+  "nodes": 30,
+  "edges": 34,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
-   "invest": 14,
+   "invest": 18,
    "from": 6,
    "invest2": 1,
    "moved": 1
@@ -346,13 +347,13 @@
  {
   "key": "hf",
   "name": "Hugging Face",
-  "nodes": 11,
-  "edges": 11,
+  "nodes": 13,
+  "edges": 13,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 7,
+   "invest": 9,
    "owns": 1
   }
  },
@@ -406,8 +407,8 @@
  {
   "key": "stripe",
   "name": "Stripe",
-  "nodes": 27,
-  "edges": 30,
+  "nodes": 28,
+  "edges": 31,
   "people": 12,
   "exec": 12,
   "kinds": {
@@ -415,7 +416,7 @@
    "invest": 8,
    "moved": 4,
    "link": 4,
-   "owns": 2
+   "owns": 3
   }
  },
  {
@@ -468,14 +469,14 @@
  {
   "key": "uber",
   "name": "Uber / Uber Eats",
-  "nodes": 31,
-  "edges": 36,
+  "nodes": 32,
+  "edges": 37,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
    "invest": 7,
-   "link": 6,
+   "link": 7,
    "conflict": 2,
    "from": 2,
    "moved": 2,
@@ -531,16 +532,16 @@
  {
   "key": "doordash",
   "name": "DoorDash",
-  "nodes": 23,
-  "edges": 29,
+  "nodes": 25,
+  "edges": 31,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
    "invest": 4,
    "from": 4,
-   "owns": 4,
-   "link": 5
+   "owns": 5,
+   "link": 6
   }
  },
  {
@@ -654,14 +655,15 @@
  {
   "key": "arm",
   "name": "Arm",
-  "nodes": 7,
-  "edges": 7,
+  "nodes": 8,
+  "edges": 8,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "owns": 1,
    "link": 1,
+   "invest": 1,
    "conflict": 1
   }
  },
@@ -922,14 +924,14 @@
  {
   "key": "amilabs",
   "name": "AMI Labs",
-  "nodes": 9,
-  "edges": 9,
-  "people": 2,
-  "exec": 2,
+  "nodes": 11,
+  "edges": 12,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 2,
+   "member": 4,
    "invest": 5,
-   "from": 1,
+   "from": 2,
    "link": 1
   }
  },
@@ -1076,13 +1078,13 @@
  {
   "key": "st_nscale",
   "name": "Nscale",
-  "nodes": 9,
-  "edges": 10,
+  "nodes": 15,
+  "edges": 16,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
-   "invest": 2,
+   "invest": 8,
    "moved": 1,
    "link": 3
   }
@@ -1175,14 +1177,14 @@
  {
   "key": "st_neuralink",
   "name": "Neuralink",
-  "nodes": 9,
-  "edges": 11,
+  "nodes": 10,
+  "edges": 12,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 1,
-   "link": 4
+   "link": 5
   }
  },
  {
@@ -1352,14 +1354,14 @@
  {
   "key": "st_boring",
   "name": "The Boring Company",
-  "nodes": 8,
-  "edges": 8,
+  "nodes": 13,
+  "edges": 13,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
-   "invest": 1,
-   "link": 1,
+   "invest": 5,
+   "link": 2,
    "owns": 3,
    "conflict": 1
   }
@@ -1684,12 +1686,12 @@
  {
   "key": "st_cloudwalk",
   "name": "CloudWalk",
-  "nodes": 6,
-  "edges": 5,
-  "people": 1,
-  "exec": 1,
+  "nodes": 10,
+  "edges": 9,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "member": 1,
+   "member": 5,
    "invest": 3,
    "link": 1
   }
@@ -1711,12 +1713,12 @@
  {
   "key": "st_wiz",
   "name": "Wiz",
-  "nodes": 13,
-  "edges": 13,
-  "people": 4,
-  "exec": 4,
+  "nodes": 14,
+  "edges": 14,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "member": 4,
+   "member": 5,
    "invest": 2,
    "link": 3,
    "from": 1,
@@ -1740,13 +1742,13 @@
  {
   "key": "st_legora",
   "name": "Legora",
-  "nodes": 8,
-  "edges": 9,
+  "nodes": 16,
+  "edges": 17,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 3,
+   "invest": 11,
    "link": 2,
    "owns": 1
   }
@@ -1898,14 +1900,14 @@
  {
   "key": "us_AAPL",
   "name": "Apple",
-  "nodes": 75,
-  "edges": 89,
+  "nodes": 80,
+  "edges": 94,
   "people": 48,
   "exec": 48,
   "kinds": {
    "member": 48,
    "invest": 6,
-   "link": 13,
+   "link": 18,
    "conflict": 1,
    "moved": 5,
    "owns": 13,
@@ -1915,49 +1917,50 @@
  {
   "key": "us_AMZN",
   "name": "Amazon",
-  "nodes": 42,
-  "edges": 45,
+  "nodes": 48,
+  "edges": 52,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
-   "invest": 3,
-   "link": 4,
+   "invest": 5,
+   "link": 5,
    "owns": 12,
    "invest2": 1,
    "conflict": 1,
-   "deal": 2
+   "from": 1,
+   "deal": 5
   }
  },
  {
   "key": "us_GOOGL",
   "name": "Alphabet",
-  "nodes": 54,
-  "edges": 64,
-  "people": 25,
-  "exec": 25,
+  "nodes": 66,
+  "edges": 76,
+  "people": 27,
+  "exec": 27,
   "kinds": {
-   "member": 25,
+   "member": 27,
    "invest": 10,
-   "link": 4,
+   "link": 6,
    "owns": 13,
    "invest2": 1,
    "from": 2,
-   "moved": 6,
-   "deal": 3
+   "moved": 8,
+   "deal": 9
   }
  },
  {
   "key": "us_TSLA",
   "name": "Tesla",
-  "nodes": 22,
-  "edges": 27,
+  "nodes": 24,
+  "edges": 30,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
    "invest": 3,
-   "link": 6,
+   "link": 9,
    "conflict": 1,
    "owns": 2
   }
@@ -1965,28 +1968,29 @@
  {
   "key": "us_AVGO",
   "name": "Broadcom",
-  "nodes": 25,
-  "edges": 26,
+  "nodes": 26,
+  "edges": 27,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
    "invest": 6,
    "link": 3,
-   "owns": 6
+   "owns": 6,
+   "deal": 1
   }
  },
  {
   "key": "us_LLY",
   "name": "Eli Lilly",
-  "nodes": 39,
-  "edges": 50,
+  "nodes": 41,
+  "edges": 52,
   "people": 29,
   "exec": 29,
   "kinds": {
    "member": 29,
    "invest": 4,
-   "link": 12,
+   "link": 14,
    "owns": 5
   }
  },
@@ -1994,13 +1998,13 @@
   "key": "us_SPCX",
   "name": "SpaceX",
   "nodes": 27,
-  "edges": 45,
+  "edges": 48,
   "people": 13,
   "exec": 13,
   "kinds": {
    "member": 13,
    "invest": 6,
-   "link": 21,
+   "link": 24,
    "owns": 3,
    "moved": 2
   }
@@ -2008,14 +2012,14 @@
  {
   "key": "us_WMT",
   "name": "Walmart",
-  "nodes": 28,
-  "edges": 35,
+  "nodes": 36,
+  "edges": 43,
   "people": 18,
   "exec": 18,
   "kinds": {
    "member": 18,
    "invest": 4,
-   "link": 8,
+   "link": 16,
    "owns": 4,
    "moved": 1
   }
@@ -2023,14 +2027,14 @@
  {
   "key": "us_JPM",
   "name": "JPMorgan Chase",
-  "nodes": 28,
-  "edges": 30,
+  "nodes": 34,
+  "edges": 36,
   "people": 20,
   "exec": 20,
   "kinds": {
    "member": 20,
-   "invest": 3,
-   "link": 2,
+   "invest": 4,
+   "link": 7,
    "moved": 1,
    "owns": 4
   }
@@ -2038,14 +2042,14 @@
  {
   "key": "us_BRK",
   "name": "Berkshire Hathaway",
-  "nodes": 37,
-  "edges": 43,
+  "nodes": 40,
+  "edges": 47,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
    "invest": 8,
-   "link": 7,
+   "link": 11,
    "owns": 5,
    "invest2": 7
   }
@@ -2053,14 +2057,14 @@
  {
   "key": "us_MU",
   "name": "Micron Technology",
-  "nodes": 26,
-  "edges": 29,
+  "nodes": 28,
+  "edges": 31,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
    "invest": 4,
-   "link": 4,
+   "link": 6,
    "owns": 4,
    "deal": 1
   }
@@ -2068,14 +2072,14 @@
  {
   "key": "us_AMD",
   "name": "AMD",
-  "nodes": 31,
-  "edges": 36,
+  "nodes": 35,
+  "edges": 40,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
-   "invest": 4,
-   "link": 5,
+   "invest": 5,
+   "link": 8,
    "owns": 6,
    "from": 1,
    "moved": 1,
@@ -2085,68 +2089,68 @@
  {
   "key": "us_V",
   "name": "Visa",
-  "nodes": 26,
-  "edges": 28,
+  "nodes": 29,
+  "edges": 31,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
    "invest": 3,
    "moved": 1,
-   "link": 4,
+   "link": 7,
    "owns": 3
   }
  },
  {
   "key": "us_XOM",
   "name": "ExxonMobil",
-  "nodes": 21,
-  "edges": 23,
+  "nodes": 26,
+  "edges": 28,
   "people": 16,
   "exec": 16,
   "kinds": {
    "member": 16,
-   "link": 3,
+   "link": 8,
    "owns": 4
   }
  },
  {
   "key": "us_JNJ",
   "name": "Johnson & Johnson",
-  "nodes": 28,
-  "edges": 33,
+  "nodes": 30,
+  "edges": 35,
   "people": 19,
   "exec": 19,
   "kinds": {
    "member": 19,
    "invest": 3,
-   "link": 6,
+   "link": 8,
    "owns": 5
   }
  },
  {
   "key": "us_MA",
   "name": "Mastercard",
-  "nodes": 24,
-  "edges": 26,
+  "nodes": 26,
+  "edges": 28,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
    "invest": 4,
-   "link": 3,
+   "link": 5,
    "owns": 5
   }
  },
  {
   "key": "us_ABBV",
   "name": "AbbVie",
-  "nodes": 13,
-  "edges": 13,
-  "people": 3,
-  "exec": 3,
+  "nodes": 24,
+  "edges": 24,
+  "people": 14,
+  "exec": 14,
   "kinds": {
-   "member": 3,
+   "member": 14,
    "invest": 3,
    "link": 2,
    "owns": 5
@@ -2155,42 +2159,42 @@
  {
   "key": "us_COST",
   "name": "Costco",
-  "nodes": 12,
-  "edges": 16,
-  "people": 7,
-  "exec": 7,
+  "nodes": 22,
+  "edges": 26,
+  "people": 15,
+  "exec": 15,
   "kinds": {
-   "member": 7,
+   "member": 15,
    "invest": 3,
-   "link": 5,
+   "link": 7,
    "owns": 1
   }
  },
  {
   "key": "us_CVX",
   "name": "Chevron",
-  "nodes": 13,
-  "edges": 14,
-  "people": 4,
-  "exec": 4,
+  "nodes": 33,
+  "edges": 34,
+  "people": 15,
+  "exec": 15,
   "kinds": {
-   "member": 4,
+   "member": 15,
    "invest": 4,
-   "link": 2,
+   "link": 11,
    "owns": 4
   }
  },
  {
   "key": "us_KO",
   "name": "Coca-Cola",
-  "nodes": 18,
-  "edges": 23,
-  "people": 9,
-  "exec": 9,
+  "nodes": 30,
+  "edges": 36,
+  "people": 19,
+  "exec": 19,
   "kinds": {
-   "member": 9,
+   "member": 19,
    "invest": 3,
-   "link": 6,
+   "link": 9,
    "owns": 4,
    "invest2": 1
   }
@@ -2198,42 +2202,43 @@
  {
   "key": "us_PG",
   "name": "Procter & Gamble",
-  "nodes": 15,
-  "edges": 20,
-  "people": 7,
-  "exec": 7,
+  "nodes": 33,
+  "edges": 38,
+  "people": 18,
+  "exec": 18,
   "kinds": {
-   "member": 7,
+   "member": 18,
    "invest": 3,
-   "link": 6,
+   "link": 13,
    "owns": 4
   }
  },
  {
   "key": "us_CSCO",
   "name": "Cisco",
-  "nodes": 21,
-  "edges": 25,
-  "people": 7,
-  "exec": 7,
+  "nodes": 33,
+  "edges": 37,
+  "people": 16,
+  "exec": 16,
   "kinds": {
-   "member": 7,
+   "member": 16,
    "invest": 6,
-   "link": 5,
+   "link": 8,
    "owns": 7
   }
  },
  {
   "key": "us_PLTR",
   "name": "Palantir",
-  "nodes": 13,
-  "edges": 16,
-  "people": 7,
-  "exec": 7,
+  "nodes": 20,
+  "edges": 24,
+  "people": 13,
+  "exec": 13,
   "kinds": {
-   "member": 7,
+   "member": 13,
    "invest": 5,
-   "link": 4
+   "link": 4,
+   "moved": 2
   }
  },
  {
@@ -2267,14 +2272,14 @@
  {
   "key": "us_ORCL",
   "name": "Oracle",
-  "nodes": 17,
-  "edges": 21,
-  "people": 7,
-  "exec": 7,
+  "nodes": 27,
+  "edges": 31,
+  "people": 16,
+  "exec": 16,
   "kinds": {
-   "member": 7,
+   "member": 16,
    "invest": 3,
-   "link": 6,
+   "link": 7,
    "owns": 4,
    "deal": 1
   }
@@ -2296,14 +2301,14 @@
  {
   "key": "us_BAC",
   "name": "Bank of America",
-  "nodes": 16,
-  "edges": 19,
+  "nodes": 18,
+  "edges": 21,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 4,
-   "link": 3,
+   "link": 5,
    "moved": 1,
    "owns": 5
   }
@@ -2311,14 +2316,14 @@
  {
   "key": "us_GE",
   "name": "GE Aerospace",
-  "nodes": 16,
-  "edges": 19,
+  "nodes": 18,
+  "edges": 21,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
    "invest": 4,
-   "link": 4,
+   "link": 6,
    "owns": 4
   }
  },
@@ -2384,13 +2389,13 @@
  {
   "key": "us_RY",
   "name": "Royal Bank of Canada",
-  "nodes": 12,
-  "edges": 13,
+  "nodes": 13,
+  "edges": 14,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
-   "invest": 3,
+   "invest": 4,
    "link": 3,
    "owns": 3
   }
@@ -2398,6 +2403,21 @@
  {
   "key": "us_AMAT",
   "name": "Applied Materials",
+  "nodes": 16,
+  "edges": 18,
+  "people": 6,
+  "exec": 6,
+  "kinds": {
+   "member": 6,
+   "invest": 3,
+   "link": 6,
+   "owns": 2,
+   "deal": 1
+  }
+ },
+ {
+  "key": "us_NFLX",
+  "name": "Netflix",
   "nodes": 14,
   "edges": 16,
   "people": 6,
@@ -2405,21 +2425,7 @@
   "kinds": {
    "member": 6,
    "invest": 3,
-   "link": 5,
-   "owns": 2
-  }
- },
- {
-  "key": "us_NFLX",
-  "name": "Netflix",
-  "nodes": 13,
-  "edges": 15,
-  "people": 6,
-  "exec": 6,
-  "kinds": {
-   "member": 6,
-   "invest": 3,
-   "link": 3,
+   "link": 4,
    "owns": 3
   }
  },
@@ -2440,14 +2446,14 @@
  {
   "key": "us_PANW",
   "name": "Palo Alto Networks",
-  "nodes": 11,
-  "edges": 12,
+  "nodes": 12,
+  "edges": 13,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
    "invest": 3,
-   "link": 2,
+   "link": 3,
    "owns": 4
   }
  },
@@ -2468,15 +2474,15 @@
  {
   "key": "us_CAT",
   "name": "Caterpillar",
-  "nodes": 18,
-  "edges": 23,
+  "nodes": 19,
+  "edges": 24,
   "people": 9,
   "exec": 9,
   "kinds": {
    "member": 9,
    "invest": 4,
    "conflict": 1,
-   "link": 5,
+   "link": 6,
    "owns": 4
   }
  },
@@ -2497,14 +2503,14 @@
  {
   "key": "us_WFC",
   "name": "Wells Fargo",
-  "nodes": 17,
-  "edges": 20,
+  "nodes": 18,
+  "edges": 22,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
    "invest": 3,
-   "link": 5,
+   "link": 7,
    "owns": 3,
    "moved": 1
   }
@@ -2512,42 +2518,43 @@
  {
   "key": "us_LRCX",
   "name": "Lam Research",
-  "nodes": 12,
-  "edges": 15,
+  "nodes": 14,
+  "edges": 17,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 3,
-   "link": 4,
-   "owns": 2
+   "link": 5,
+   "owns": 2,
+   "deal": 1
   }
  },
  {
   "key": "us_GS",
   "name": "Goldman Sachs",
-  "nodes": 16,
-  "edges": 19,
+  "nodes": 20,
+  "edges": 23,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
-   "invest": 5,
-   "link": 4,
+   "invest": 7,
+   "link": 6,
    "owns": 2
   }
  },
  {
   "key": "us_AMGN",
   "name": "Amgen",
-  "nodes": 13,
-  "edges": 14,
+  "nodes": 15,
+  "edges": 16,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 2,
+   "link": 4,
    "owns": 3,
    "invest2": 1
   }
@@ -2569,14 +2576,14 @@
  {
   "key": "us_IBM",
   "name": "IBM",
-  "nodes": 17,
-  "edges": 21,
+  "nodes": 20,
+  "edges": 24,
   "people": 9,
   "exec": 9,
   "kinds": {
    "member": 9,
    "invest": 3,
-   "link": 5,
+   "link": 8,
    "owns": 4
   }
  },
@@ -2613,14 +2620,14 @@
  {
   "key": "us_AXP",
   "name": "American Express",
-  "nodes": 15,
-  "edges": 18,
+  "nodes": 16,
+  "edges": 19,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
    "invest": 4,
-   "link": 4,
+   "link": 5,
    "owns": 2,
    "moved": 1
   }
@@ -2670,15 +2677,16 @@
  {
   "key": "us_DIS",
   "name": "Walt Disney",
-  "nodes": 19,
-  "edges": 23,
-  "people": 9,
-  "exec": 9,
+  "nodes": 24,
+  "edges": 28,
+  "people": 10,
+  "exec": 10,
   "kinds": {
-   "member": 9,
+   "member": 10,
    "invest": 4,
-   "link": 5,
-   "owns": 5
+   "link": 8,
+   "owns": 5,
+   "from": 1
   }
  },
  {
@@ -2698,14 +2706,14 @@
  {
   "key": "us_MCD",
   "name": "McDonald's",
-  "nodes": 15,
-  "edges": 19,
+  "nodes": 16,
+  "edges": 20,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
    "invest": 3,
-   "link": 6,
+   "link": 7,
    "owns": 2
   }
  },
@@ -2726,14 +2734,14 @@
  {
   "key": "us_PEP",
   "name": "PepsiCo",
-  "nodes": 17,
-  "edges": 20,
+  "nodes": 19,
+  "edges": 22,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
    "invest": 4,
-   "link": 4,
+   "link": 6,
    "owns": 5
   }
  },
@@ -2754,15 +2762,15 @@
  {
   "key": "us_VZ",
   "name": "Verizon",
-  "nodes": 16,
-  "edges": 18,
+  "nodes": 17,
+  "edges": 19,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 3,
    "link": 4,
-   "owns": 5
+   "owns": 6
   }
  },
  {
@@ -2782,14 +2790,14 @@
  {
   "key": "us_BLK",
   "name": "BlackRock",
-  "nodes": 23,
-  "edges": 27,
+  "nodes": 24,
+  "edges": 28,
   "people": 10,
   "exec": 10,
   "kinds": {
    "member": 10,
    "invest": 8,
-   "link": 4,
+   "link": 5,
    "moved": 1,
    "owns": 4
   }
@@ -2797,15 +2805,16 @@
  {
   "key": "us_NEE",
   "name": "NextEra Energy",
-  "nodes": 13,
-  "edges": 16,
+  "nodes": 14,
+  "edges": 17,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 3,
    "link": 4,
-   "owns": 3
+   "owns": 3,
+   "deal": 1
   }
  },
  {
@@ -2825,15 +2834,16 @@
  {
   "key": "us_KLAC",
   "name": "KLA",
-  "nodes": 12,
-  "edges": 12,
+  "nodes": 13,
+  "edges": 13,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 3,
    "link": 1,
-   "owns": 4
+   "owns": 4,
+   "deal": 1
   }
  },
  {
@@ -2897,15 +2907,15 @@
  {
   "key": "us_CRM",
   "name": "Salesforce",
-  "nodes": 20,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 30,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
-   "invest": 6,
-   "link": 5,
-   "owns": 4,
+   "invest": 7,
+   "link": 9,
+   "owns": 5,
    "from": 1
   }
  },
@@ -2939,28 +2949,28 @@
  {
   "key": "us_PFE",
   "name": "Pfizer",
-  "nodes": 18,
-  "edges": 21,
+  "nodes": 19,
+  "edges": 22,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
    "invest": 3,
-   "link": 4,
+   "link": 5,
    "owns": 7
   }
  },
  {
   "key": "us_DHR",
   "name": "Danaher",
-  "nodes": 15,
-  "edges": 18,
+  "nodes": 16,
+  "edges": 19,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 4,
+   "link": 5,
    "owns": 6
   }
  },
@@ -2981,14 +2991,14 @@
  {
   "key": "us_SCHW",
   "name": "Charles Schwab",
-  "nodes": 10,
-  "edges": 11,
+  "nodes": 11,
+  "edges": 12,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
    "invest": 4,
-   "link": 2,
+   "link": 3,
    "owns": 2
   }
  },
@@ -3009,14 +3019,14 @@
  {
   "key": "us_ACN",
   "name": "Accenture",
-  "nodes": 13,
-  "edges": 15,
+  "nodes": 15,
+  "edges": 17,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
-   "invest": 3,
-   "link": 4,
+   "invest": 4,
+   "link": 5,
    "owns": 3
   }
  },
@@ -3051,14 +3061,14 @@
  {
   "key": "us_T",
   "name": "AT&T",
-  "nodes": 17,
-  "edges": 18,
+  "nodes": 18,
+  "edges": 19,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
    "invest": 3,
-   "link": 3,
+   "link": 4,
    "owns": 5
   }
  },
@@ -3121,14 +3131,14 @@
  {
   "key": "us_SPGI",
   "name": "S&P Global",
-  "nodes": 15,
-  "edges": 17,
+  "nodes": 16,
+  "edges": 18,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 4,
-   "link": 4,
+   "link": 5,
    "owns": 4
   }
  },
@@ -3163,28 +3173,28 @@
  {
   "key": "us_LMT",
   "name": "Lockheed Martin",
-  "nodes": 15,
-  "edges": 18,
+  "nodes": 16,
+  "edges": 19,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
    "invest": 3,
-   "link": 5,
+   "link": 6,
    "owns": 3
   }
  },
  {
   "key": "us_MDT",
   "name": "Medtronic",
-  "nodes": 16,
-  "edges": 20,
+  "nodes": 17,
+  "edges": 21,
   "people": 8,
   "exec": 8,
   "kinds": {
    "member": 8,
    "invest": 3,
-   "link": 5,
+   "link": 6,
    "owns": 4
   }
  },
@@ -3249,14 +3259,14 @@
  {
   "key": "us_SPOT",
   "name": "Spotify",
-  "nodes": 14,
-  "edges": 16,
+  "nodes": 15,
+  "edges": 17,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 3,
+   "link": 4,
    "owns": 5
   }
  },
@@ -3291,14 +3301,14 @@
  {
   "key": "us_MCK",
   "name": "McKesson",
-  "nodes": 12,
-  "edges": 13,
+  "nodes": 13,
+  "edges": 14,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 3,
+   "link": 4,
    "owns": 2
   }
  },
@@ -3333,14 +3343,14 @@
  {
   "key": "us_SBUX",
   "name": "Starbucks",
-  "nodes": 17,
-  "edges": 22,
+  "nodes": 19,
+  "edges": 24,
   "people": 10,
   "exec": 10,
   "kinds": {
    "member": 10,
    "invest": 3,
-   "link": 6,
+   "link": 8,
    "moved": 1,
    "owns": 2
   }
@@ -3348,14 +3358,14 @@
  {
   "key": "us_ADP",
   "name": "ADP",
-  "nodes": 11,
-  "edges": 13,
+  "nodes": 12,
+  "edges": 14,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 2,
+   "link": 3,
    "conflict": 1,
    "owns": 2
   }
@@ -3391,24 +3401,27 @@
  {
   "key": "us_SNDK",
   "name": "Sandisk",
-  "nodes": 8,
-  "edges": 9,
+  "nodes": 9,
+  "edges": 10,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "link": 4,
+   "invest": 1,
    "deal": 1
   }
  },
  {
   "key": "us_APP",
   "name": "アップラビン A",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 9,
+  "edges": 8,
+  "people": 8,
+  "exec": 8,
+  "kinds": {
+   "member": 8
+  }
  },
  {
   "key": "us_PH",
@@ -3498,15 +3511,16 @@
  {
   "key": "us_SO",
   "name": "Southern Company",
-  "nodes": 12,
-  "edges": 12,
+  "nodes": 13,
+  "edges": 13,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
    "invest": 4,
    "link": 2,
-   "owns": 3
+   "owns": 3,
+   "deal": 1
   }
  },
  {
@@ -3555,15 +3569,16 @@
  {
   "key": "us_DELL",
   "name": "Dell Technologies",
-  "nodes": 12,
-  "edges": 15,
+  "nodes": 13,
+  "edges": 16,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 4,
    "link": 4,
-   "owns": 2
+   "owns": 2,
+   "deal": 1
   }
  },
  {
@@ -3639,15 +3654,16 @@
  {
   "key": "us_DUK",
   "name": "Duke Energy",
-  "nodes": 12,
-  "edges": 14,
+  "nodes": 15,
+  "edges": 17,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
    "link": 3,
-   "owns": 3
+   "owns": 3,
+   "deal": 3
   }
  },
  {
@@ -3709,14 +3725,14 @@
  {
   "key": "us_SNOW",
   "name": "Snowflake",
-  "nodes": 16,
-  "edges": 19,
+  "nodes": 17,
+  "edges": 20,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 6,
-   "link": 4,
+   "link": 5,
    "moved": 1,
    "owns": 2
   }
@@ -3767,14 +3783,14 @@
  {
   "key": "us_GD",
   "name": "General Dynamics",
-  "nodes": 14,
-  "edges": 17,
+  "nodes": 15,
+  "edges": 18,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 4,
-   "link": 4,
+   "link": 5,
    "owns": 3
   }
  },
@@ -3910,13 +3926,13 @@
  {
   "key": "us_BX",
   "name": "Blackstone",
-  "nodes": 13,
-  "edges": 14,
+  "nodes": 16,
+  "edges": 17,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
-   "invest": 5,
+   "invest": 8,
    "link": 2,
    "moved": 1,
    "owns": 2
@@ -3953,12 +3969,12 @@
  {
   "key": "us_MNST",
   "name": "Monster Beverage",
-  "nodes": 10,
-  "edges": 11,
-  "people": 2,
-  "exec": 2,
+  "nodes": 11,
+  "edges": 12,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 2,
+   "member": 3,
    "invest": 4,
    "link": 2,
    "owns": 3
@@ -3982,15 +3998,16 @@
  {
   "key": "us_CEG",
   "name": "Constellation Energy",
-  "nodes": 10,
-  "edges": 10,
-  "people": 2,
-  "exec": 2,
+  "nodes": 14,
+  "edges": 14,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 2,
+   "member": 3,
    "invest": 4,
    "link": 2,
-   "owns": 2
+   "owns": 2,
+   "deal": 3
   }
  },
  {
@@ -4110,14 +4127,14 @@
  {
   "key": "us_KKR",
   "name": "KKR",
-  "nodes": 14,
-  "edges": 16,
+  "nodes": 15,
+  "edges": 17,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 3,
-   "link": 3,
+   "link": 4,
    "owns": 5
   }
  },
@@ -4138,14 +4155,14 @@
  {
   "key": "us_SNPS",
   "name": "Synopsys",
-  "nodes": 13,
-  "edges": 14,
+  "nodes": 15,
+  "edges": 16,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 3,
-   "link": 3,
+   "link": 5,
    "owns": 4
   }
  },
@@ -4182,14 +4199,14 @@
  {
   "key": "us_BAM",
   "name": "Brookfield Asset Management",
-  "nodes": 16,
-  "edges": 18,
+  "nodes": 17,
+  "edges": 19,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
    "invest": 6,
-   "link": 5,
+   "link": 6,
    "owns": 1,
    "deal": 3
   }
@@ -4239,14 +4256,14 @@
  {
   "key": "us_HLT",
   "name": "Hilton",
-  "nodes": 12,
-  "edges": 14,
+  "nodes": 13,
+  "edges": 15,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
    "invest": 5,
-   "link": 3,
+   "link": 4,
    "owns": 1
   }
  },
@@ -4352,12 +4369,12 @@
  {
   "key": "us_WMB",
   "name": "Williams Companies",
-  "nodes": 9,
-  "edges": 9,
-  "people": 2,
-  "exec": 2,
+  "nodes": 10,
+  "edges": 10,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 2,
+   "member": 3,
    "invest": 3,
    "link": 3,
    "owns": 1
@@ -4393,11 +4410,13 @@
  {
   "key": "us_ABNB",
   "name": "エアビーアンドビー A",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 4,
+  "edges": 3,
+  "people": 3,
+  "exec": 3,
+  "kinds": {
+   "member": 3
+  }
  },
  {
   "key": "us_CI",
@@ -4445,14 +4464,14 @@
  {
   "key": "us_EOG",
   "name": "EOG Resources",
-  "nodes": 11,
-  "edges": 13,
+  "nodes": 12,
+  "edges": 14,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 3,
-   "link": 3,
+   "link": 4,
    "owns": 3
   }
  },
@@ -4474,14 +4493,14 @@
  {
   "key": "us_NOC",
   "name": "Northrop Grumman",
-  "nodes": 17,
-  "edges": 19,
+  "nodes": 19,
+  "edges": 21,
   "people": 6,
   "exec": 6,
   "kinds": {
    "member": 6,
    "invest": 3,
-   "link": 4,
+   "link": 6,
    "owns": 6
   }
  },
@@ -4503,11 +4522,13 @@
  {
   "key": "us_SPG",
   "name": "サイモン・プロパティー・グループ",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 5,
+  "edges": 4,
+  "people": 4,
+  "exec": 4,
+  "kinds": {
+   "member": 4
+  }
  },
  {
   "key": "us_ROST",
@@ -4540,11 +4561,13 @@
  {
   "key": "us_RACE",
   "name": "フェラーリ",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 12,
+  "edges": 11,
+  "people": 11,
+  "exec": 11,
+  "kinds": {
+   "member": 11
+  }
  },
  {
   "key": "us_GM",
@@ -4564,43 +4587,50 @@
  {
   "key": "us_ORLY",
   "name": "オライリー・オートモティブ",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 11,
+  "edges": 10,
+  "people": 10,
+  "exec": 10,
+  "kinds": {
+   "member": 10
+  }
  },
  {
   "key": "us_AJG",
   "name": "アーサー J ギャラガー",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 4,
+  "edges": 3,
+  "people": 3,
+  "exec": 3,
+  "kinds": {
+   "member": 3
+  }
  },
  {
   "key": "us_FDX",
   "name": "FedEx",
-  "nodes": 12,
-  "edges": 13,
+  "nodes": 13,
+  "edges": 14,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 4,
-   "link": 2,
+   "link": 3,
    "owns": 3
   }
  },
  {
   "key": "us_TGT",
   "name": "ターゲット",
-  "nodes": 1,
-  "edges": 0,
-  "people": 0,
-  "exec": 0,
-  "kinds": {}
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
+  "kinds": {
+   "member": 3,
+   "link": 2
+  }
  },
  {
   "key": "us_NSC",
@@ -4620,13 +4650,13 @@
  {
   "key": "st_ramp",
   "name": "Ramp",
-  "nodes": 11,
-  "edges": 11,
+  "nodes": 13,
+  "edges": 13,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 6,
+   "invest": 8,
    "link": 2
   }
  },
@@ -4660,13 +4690,13 @@
  {
   "key": "st_lovable",
   "name": "Lovable",
-  "nodes": 14,
-  "edges": 14,
+  "nodes": 15,
+  "edges": 15,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
-   "invest": 10,
+   "invest": 11,
    "link": 2
   }
  },
@@ -4700,12 +4730,12 @@
  {
   "key": "st_figure",
   "name": "Figure AI",
-  "nodes": 12,
-  "edges": 11,
-  "people": 1,
-  "exec": 1,
+  "nodes": 20,
+  "edges": 19,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "member": 1,
+   "member": 9,
    "invest": 8,
    "link": 1,
    "conflict": 1
@@ -4756,15 +4786,16 @@
  {
   "key": "st_replit",
   "name": "Replit",
-  "nodes": 9,
-  "edges": 10,
+  "nodes": 19,
+  "edges": 20,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "link": 4,
    "owns": 1,
-   "moved": 1
+   "moved": 1,
+   "invest": 10
   }
  },
  {
@@ -4798,14 +4829,14 @@
   "key": "st_characterai",
   "name": "Character.AI",
   "nodes": 8,
-  "edges": 9,
+  "edges": 10,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
    "invest": 1,
    "link": 4,
-   "moved": 1
+   "moved": 2
   }
  },
  {
@@ -4895,13 +4926,13 @@
  {
   "key": "st_discord",
   "name": "Discord",
-  "nodes": 11,
-  "edges": 12,
+  "nodes": 12,
+  "edges": 13,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
-   "invest": 5,
+   "invest": 6,
    "link": 3
   }
  },
@@ -4996,13 +5027,13 @@
  {
   "key": "st_deepseek",
   "name": "DeepSeek",
-  "nodes": 13,
-  "edges": 13,
+  "nodes": 16,
+  "edges": 17,
   "people": 1,
   "exec": 1,
   "kinds": {
    "member": 1,
-   "invest": 4,
+   "invest": 8,
    "link": 2,
    "owns": 4,
    "conflict": 2
@@ -5011,15 +5042,15 @@
  {
   "key": "st_coreweave",
   "name": "CoreWeave",
-  "nodes": 17,
-  "edges": 19,
+  "nodes": 19,
+  "edges": 21,
   "people": 5,
   "exec": 5,
   "kinds": {
    "member": 5,
-   "invest": 3,
+   "invest": 4,
    "link": 7,
-   "owns": 2,
+   "owns": 3,
    "deal": 2
   }
  },
@@ -5106,14 +5137,15 @@
  {
   "key": "st_skild",
   "name": "Skild AI",
-  "nodes": 8,
-  "edges": 8,
+  "nodes": 9,
+  "edges": 9,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
    "invest": 5,
-   "link": 1
+   "link": 1,
+   "owns": 1
   }
  },
  {
@@ -5201,12 +5233,12 @@
  {
   "key": "st_bytedance",
   "name": "ByteDance",
-  "nodes": 20,
-  "edges": 23,
-  "people": 10,
-  "exec": 10,
+  "nodes": 21,
+  "edges": 24,
+  "people": 11,
+  "exec": 11,
   "kinds": {
-   "member": 10,
+   "member": 11,
    "invest": 7,
    "link": 4,
    "owns": 2
@@ -5299,13 +5331,13 @@
  {
   "key": "st_helsing",
   "name": "Helsing",
-  "nodes": 14,
-  "edges": 17,
+  "nodes": 21,
+  "edges": 24,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
-   "invest": 6,
+   "invest": 13,
    "link": 6,
    "owns": 1
   }
@@ -5424,14 +5456,14 @@
  {
   "key": "jp_6758",
   "name": "ソニーグループ",
-  "nodes": 35,
-  "edges": 34,
+  "nodes": 36,
+  "edges": 35,
   "people": 17,
   "exec": 17,
   "kinds": {
    "member": 17,
    "invest": 12,
-   "link": 5
+   "link": 6
   }
  },
  {
@@ -5449,13 +5481,14 @@
  {
   "key": "jp_6857",
   "name": "アドバンテスト",
-  "nodes": 18,
-  "edges": 17,
+  "nodes": 19,
+  "edges": 18,
   "people": 7,
   "exec": 7,
   "kinds": {
    "member": 7,
-   "invest": 10
+   "invest": 10,
+   "deal": 1
   }
  },
  {
@@ -5498,13 +5531,13 @@
  {
   "key": "jp_8001",
   "name": "伊藤忠商事",
-  "nodes": 28,
-  "edges": 27,
+  "nodes": 29,
+  "edges": 28,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 12,
+   "invest": 13,
    "link": 1
   }
  },
@@ -5624,13 +5657,14 @@
  {
   "key": "jp_4063",
   "name": "信越化学工業",
-  "nodes": 25,
-  "edges": 24,
+  "nodes": 26,
+  "edges": 25,
   "people": 14,
   "exec": 14,
   "kinds": {
    "member": 14,
-   "invest": 10
+   "invest": 10,
+   "deal": 1
   }
  },
  {
@@ -5799,12 +5833,12 @@
  {
   "key": "jp_8591",
   "name": "オリックス",
-  "nodes": 37,
-  "edges": 36,
-  "people": 23,
-  "exec": 23,
+  "nodes": 38,
+  "edges": 37,
+  "people": 24,
+  "exec": 24,
   "kinds": {
-   "member": 23,
+   "member": 24,
    "invest": 10,
    "link": 3
   }
@@ -5824,14 +5858,15 @@
  {
   "key": "jp_6701",
   "name": "日本電気",
-  "nodes": 17,
-  "edges": 16,
+  "nodes": 19,
+  "edges": 18,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 11,
-   "moved": 1
+   "moved": 1,
+   "link": 2
   }
  },
  {
@@ -5938,13 +5973,13 @@
  {
   "key": "jp_6902",
   "name": "デンソー",
-  "nodes": 25,
-  "edges": 25,
+  "nodes": 26,
+  "edges": 26,
   "people": 12,
   "exec": 12,
   "kinds": {
    "member": 12,
-   "invest": 10,
+   "invest": 11,
    "link": 3
   }
  },
@@ -6027,13 +6062,14 @@
  {
   "key": "jp_6146",
   "name": "ディスコ",
-  "nodes": 14,
-  "edges": 13,
+  "nodes": 15,
+  "edges": 14,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 10
+   "invest": 10,
+   "deal": 1
   }
  },
  {
@@ -6229,12 +6265,12 @@
  {
   "key": "jp_4307",
   "name": "野村総合研究所",
-  "nodes": 13,
-  "edges": 12,
-  "people": 2,
-  "exec": 2,
+  "nodes": 15,
+  "edges": 14,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 2,
+   "member": 4,
    "invest": 10
   }
  },
@@ -6265,13 +6301,14 @@
  {
   "key": "jp_6920",
   "name": "レーザーテック",
-  "nodes": 24,
-  "edges": 23,
+  "nodes": 25,
+  "edges": 24,
   "people": 11,
   "exec": 11,
   "kinds": {
    "member": 11,
    "invest": 10,
+   "deal": 1,
    "link": 2
   }
  },
@@ -6328,12 +6365,12 @@
  {
   "key": "jp_9101",
   "name": "日本郵船",
-  "nodes": 25,
-  "edges": 24,
-  "people": 12,
-  "exec": 12,
+  "nodes": 26,
+  "edges": 25,
+  "people": 13,
+  "exec": 13,
   "kinds": {
-   "member": 12,
+   "member": 13,
    "invest": 10,
    "link": 2
   }
@@ -6380,13 +6417,14 @@
  {
   "key": "jp_2502",
   "name": "アサヒグループホールディングス",
-  "nodes": 30,
-  "edges": 29,
+  "nodes": 31,
+  "edges": 30,
   "people": 18,
   "exec": 18,
   "kinds": {
    "member": 18,
    "invest": 10,
+   "owns": 1,
    "link": 1
   }
  },
@@ -6581,13 +6619,14 @@
  {
   "key": "jp_4004",
   "name": "レゾナック・ホールディングス",
-  "nodes": 26,
-  "edges": 25,
+  "nodes": 27,
+  "edges": 26,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10
+   "invest": 10,
+   "deal": 1
   }
  },
  {
@@ -6694,13 +6733,13 @@
  {
   "key": "jp_8473",
   "name": "ＳＢＩホールディングス",
-  "nodes": 30,
-  "edges": 29,
+  "nodes": 31,
+  "edges": 30,
   "people": 19,
   "exec": 19,
   "kinds": {
    "member": 19,
-   "invest": 10
+   "invest": 11
   }
  },
  {
@@ -6756,12 +6795,12 @@
  {
   "key": "jp_6383",
   "name": "ダイフク",
-  "nodes": 13,
-  "edges": 12,
-  "people": 2,
-  "exec": 2,
+  "nodes": 14,
+  "edges": 13,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 2,
+   "member": 3,
    "invest": 10
   }
  },
@@ -6905,13 +6944,14 @@
  {
   "key": "jp_6361",
   "name": "荏原製作所",
-  "nodes": 37,
-  "edges": 36,
+  "nodes": 38,
+  "edges": 37,
   "people": 22,
   "exec": 22,
   "kinds": {
    "member": 22,
    "invest": 10,
+   "deal": 1,
    "link": 4
   }
  },
@@ -7202,13 +7242,13 @@
  {
   "key": "jp_8439",
   "name": "東京センチュリー",
-  "nodes": 27,
-  "edges": 26,
+  "nodes": 28,
+  "edges": 27,
   "people": 15,
   "exec": 15,
   "kinds": {
    "member": 15,
-   "invest": 10,
+   "invest": 11,
    "link": 1
   }
  },
@@ -7614,12 +7654,12 @@
  {
   "key": "un_faire",
   "name": "Faire",
-  "nodes": 3,
-  "edges": 2,
-  "people": 1,
-  "exec": 1,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 1,
+   "member": 3,
    "invest": 1
   }
  },
@@ -7637,24 +7677,24 @@
  {
   "key": "un_cyera",
   "name": "Cyera",
-  "nodes": 5,
-  "edges": 4,
+  "nodes": 13,
+  "edges": 12,
   "people": 3,
   "exec": 3,
   "kinds": {
    "member": 3,
-   "invest": 1
+   "invest": 9
   }
  },
  {
   "key": "un_biosplicetherapeutics",
   "name": "Biosplice Therapeutics",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 10,
+  "edges": 9,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "member": 1
+   "member": 9
   }
  },
  {
@@ -7727,12 +7767,13 @@
  {
   "key": "un_instinct",
   "name": "Instinct",
-  "nodes": 2,
-  "edges": 1,
+  "nodes": 5,
+  "edges": 4,
   "people": 1,
   "exec": 1,
   "kinds": {
-   "member": 1
+   "member": 1,
+   "invest": 3
   }
  },
  {
@@ -7817,12 +7858,12 @@
  {
   "key": "un_dapperlabs",
   "name": "Dapper Labs",
-  "nodes": 3,
-  "edges": 2,
-  "people": 1,
-  "exec": 1,
+  "nodes": 11,
+  "edges": 10,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "member": 1,
+   "member": 9,
    "invest": 1
   }
  },
@@ -7885,23 +7926,25 @@
  {
   "key": "un_gong",
   "name": "Gong",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_automationanywhere",
   "name": "Automation Anywhere",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 4
   }
  },
  {
@@ -7918,12 +7961,13 @@
  {
   "key": "un_tenstorrent",
   "name": "Tenstorrent",
-  "nodes": 4,
-  "edges": 3,
+  "nodes": 11,
+  "edges": 10,
   "people": 3,
   "exec": 3,
   "kinds": {
-   "member": 3
+   "member": 3,
+   "invest": 7
   }
  },
  {
@@ -7962,12 +8006,13 @@
  {
   "key": "un_higgsfield",
   "name": "Higgsfield",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 1
+   "member": 3,
+   "invest": 4
   }
  },
  {
@@ -8100,23 +8145,24 @@
  {
   "key": "un_checkr",
   "name": "Checkr",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "un_dataiku",
   "name": "Dataiku",
-  "nodes": 3,
-  "edges": 2,
-  "people": 1,
-  "exec": 1,
+  "nodes": 11,
+  "edges": 10,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "member": 1,
+   "member": 9,
    "invest": 1
   }
  },
@@ -8169,12 +8215,13 @@
  {
   "key": "un_chainalysis",
   "name": "Chainalysis",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 6
   }
  },
  {
@@ -8191,12 +8238,13 @@
  {
   "key": "un_dataminr",
   "name": "Dataminr",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -8259,12 +8307,13 @@
  {
   "key": "un_niantic",
   "name": "Niantic",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
@@ -8294,12 +8343,13 @@
  {
   "key": "un_papayaglobal",
   "name": "PAPAYA Global",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -8317,23 +8367,25 @@
  {
   "key": "un_coalition",
   "name": "Coalition",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 4
   }
  },
  {
   "key": "un_commure",
   "name": "Commure",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 8
   }
  },
  {
@@ -8350,12 +8402,13 @@
  {
   "key": "un_n26",
   "name": "N26",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -8474,45 +8527,48 @@
  {
   "key": "un_calendly",
   "name": "Calendly",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 3,
+  "edges": 2,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1
+   "member": 2
   }
  },
  {
   "key": "un_contentful",
   "name": "Contentful",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 3
   }
  },
  {
   "key": "un_forter",
   "name": "Forter",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_grafanalabs",
   "name": "Grafana Labs",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 3
   }
  },
  {
@@ -8541,12 +8597,13 @@
  {
   "key": "un_workrise",
   "name": "Workrise",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -8608,12 +8665,12 @@
  {
   "key": "un_sourcegraph",
   "name": "Sourcegraph",
-  "nodes": 3,
-  "edges": 2,
-  "people": 1,
-  "exec": 1,
+  "nodes": 9,
+  "edges": 8,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "member": 1,
+   "member": 7,
    "invest": 1
   }
  },
@@ -8699,23 +8756,25 @@
  {
   "key": "un_exabeam",
   "name": "Exabeam",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
   "key": "un_paxos",
   "name": "Paxos",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
@@ -8744,12 +8803,13 @@
  {
   "key": "un_highspot",
   "name": "Highspot",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 9
   }
  },
  {
@@ -8777,12 +8837,13 @@
  {
   "key": "un_algolia",
   "name": "Algolia",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -8810,12 +8871,13 @@
  {
   "key": "un_eightfoldai",
   "name": "Eightfold.ai",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -8844,35 +8906,36 @@
  {
   "key": "un_webflow",
   "name": "Webflow",
-  "nodes": 3,
-  "edges": 2,
-  "people": 1,
-  "exec": 1,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1,
+   "member": 2,
    "invest": 1
   }
  },
  {
   "key": "un_bkash",
   "name": "bKash",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 3,
+  "edges": 2,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1
+   "member": 2
   }
  },
  {
   "key": "un_flixmobility",
   "name": "FlixMobility",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -8935,23 +8998,24 @@
  {
   "key": "un_clickhouse",
   "name": "ClickHouse",
-  "nodes": 11,
-  "edges": 10,
-  "people": 0,
-  "exec": 0,
+  "nodes": 19,
+  "edges": 18,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 10
+   "invest": 15,
+   "member": 3
   }
  },
  {
   "key": "un_cockroachlabs",
   "name": "Cockroach Labs",
-  "nodes": 4,
-  "edges": 3,
-  "people": 1,
-  "exec": 1,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1,
+   "member": 2,
    "invest": 2
   }
  },
@@ -8970,12 +9034,13 @@
  {
   "key": "un_iterable",
   "name": "Iterable",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -9016,23 +9081,25 @@
  {
   "key": "un_ankorstore",
   "name": "Ankorstore",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 5
   }
  },
  {
   "key": "un_thoughtspot",
   "name": "ThoughtSpot",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 9
   }
  },
  {
@@ -9049,12 +9116,13 @@
  {
   "key": "un_lightricks",
   "name": "Lightricks",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -9130,12 +9198,13 @@
  {
   "key": "un_alan",
   "name": "Alan",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -9187,12 +9256,13 @@
  {
   "key": "un_smarthr",
   "name": "SmartHR",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 4
   }
  },
  {
@@ -9232,12 +9302,13 @@
  {
   "key": "un_cultureamp",
   "name": "Culture Amp",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -9255,34 +9326,37 @@
  {
   "key": "un_matillion",
   "name": "Matillion",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_nousresearch",
   "name": "Nous Research",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
   "key": "un_podium",
   "name": "Podium",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
@@ -9388,12 +9462,12 @@
  {
   "key": "un_pantherlabsinc",
   "name": "Panther Labs, Inc.",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 4,
+  "edges": 3,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 1
+   "member": 3
   }
  },
  {
@@ -9422,23 +9496,25 @@
  {
   "key": "un_stash",
   "name": "Stash",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_miro",
   "name": "Miro",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 1
+   "member": 3,
+   "owns": 1
   }
  },
  {
@@ -9491,12 +9567,13 @@
  {
   "key": "un_yugabyte",
   "name": "Yugabyte",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 3
   }
  },
  {
@@ -9525,12 +9602,13 @@
  {
   "key": "un_appliedintuition",
   "name": "Applied Intuition",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -9593,12 +9671,13 @@
  {
   "key": "un_axonius",
   "name": "Axonius",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 8
   }
  },
  {
@@ -9626,23 +9705,25 @@
  {
   "key": "un_intercom",
   "name": "Intercom",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_rohlik",
   "name": "Rohlik",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 3
   }
  },
  {
@@ -9704,12 +9785,13 @@
  {
   "key": "un_nexthink",
   "name": "Nexthink",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
@@ -9836,23 +9918,25 @@
  {
   "key": "un_ajaib",
   "name": "Ajaib",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_aquasecurity",
   "name": "Aqua Security",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 3
   }
  },
  {
@@ -9880,12 +9964,12 @@
  {
   "key": "un_cadencesolutionsinc",
   "name": "Cadence Solutions, Inc.",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 5,
+  "edges": 4,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 1
+   "member": 4
   }
  },
  {
@@ -9913,23 +9997,24 @@
  {
   "key": "un_dunamu",
   "name": "Dunamu",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "un_flexe",
   "name": "Flexe",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 10,
+  "edges": 9,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "member": 1
+   "member": 9
   }
  },
  {
@@ -10037,12 +10122,12 @@
  {
   "key": "un_masterworks",
   "name": "Masterworks",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 4,
+  "edges": 3,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 1
+   "member": 3
   }
  },
  {
@@ -10059,12 +10144,12 @@
  {
   "key": "un_morningconsult",
   "name": "Morning Consult",
-  "nodes": 2,
-  "edges": 1,
-  "people": 1,
-  "exec": 1,
+  "nodes": 9,
+  "edges": 8,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "member": 1
+   "member": 8
   }
  },
  {
@@ -10115,34 +10200,37 @@
  {
   "key": "un_reeftechnology",
   "name": "REEF Technology",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 8
   }
  },
  {
   "key": "un_quizlet",
   "name": "Quizlet",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
   "key": "un_shifttechnology",
   "name": "Shift Technology",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 2
   }
  },
  {
@@ -10160,23 +10248,25 @@
  {
   "key": "un_sift",
   "name": "Sift",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
   "key": "un_smartasset",
   "name": "SmartAsset",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
@@ -10204,12 +10294,13 @@
  {
   "key": "un_spendesk",
   "name": "Spendesk",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
@@ -10226,12 +10317,13 @@
  {
   "key": "un_taxfix",
   "name": "Taxfix",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 3,
+  "edges": 2,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 1
   }
  },
  {
@@ -10259,23 +10351,25 @@
  {
   "key": "un_tractable",
   "name": "Tractable",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 8
   }
  },
  {
   "key": "un_turo",
   "name": "Turo",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 9
   }
  },
  {
@@ -10360,12 +10454,13 @@
  {
   "key": "un_payhawk",
   "name": "Payhawk",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 3
   }
  },
  {
@@ -10472,34 +10567,37 @@
  {
   "key": "vc_foundersfund",
   "name": "Founders Fund",
-  "nodes": 16,
-  "edges": 15,
-  "people": 0,
-  "exec": 0,
+  "nodes": 21,
+  "edges": 20,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 15
+   "invest": 17,
+   "member": 3
   }
  },
  {
   "key": "vc_block",
   "name": "Block, Inc.",
-  "nodes": 11,
-  "edges": 10,
-  "people": 0,
-  "exec": 0,
+  "nodes": 14,
+  "edges": 13,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 10
+   "invest": 10,
+   "member": 3
   }
  },
  {
   "key": "vc_initializedcapital",
   "name": "Initialized Capital",
-  "nodes": 10,
-  "edges": 9,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 9
+   "invest": 9,
+   "member": 2
   }
  },
  {
@@ -10516,45 +10614,49 @@
  {
   "key": "vc_coinbase",
   "name": "Coinbase",
-  "nodes": 10,
-  "edges": 9,
-  "people": 0,
-  "exec": 0,
+  "nodes": 14,
+  "edges": 13,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 9
+   "invest": 9,
+   "member": 4
   }
  },
  {
   "key": "vc_sofi",
   "name": "SoFi",
-  "nodes": 9,
-  "edges": 8,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 8
+   "invest": 8,
+   "member": 2
   }
  },
  {
   "key": "vc_baidu",
   "name": "Baidu",
-  "nodes": 9,
-  "edges": 8,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 8
+   "invest": 8,
+   "member": 1
   }
  },
  {
   "key": "vc_intervalresearchcorp",
   "name": "Interval Research Corporation",
-  "nodes": 9,
-  "edges": 8,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 8
+   "invest": 8,
+   "member": 1
   }
  },
  {
@@ -10571,12 +10673,13 @@
  {
   "key": "vc_betaworks",
   "name": "Betaworks",
-  "nodes": 9,
-  "edges": 8,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 8
+   "invest": 8,
+   "member": 1
   }
  },
  {
@@ -10604,56 +10707,61 @@
  {
   "key": "vc_founderinstitute",
   "name": "Founder Institute",
-  "nodes": 9,
-  "edges": 8,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 8
+   "invest": 8,
+   "member": 1
   }
  },
  {
   "key": "vc_uipath",
   "name": "UiPath",
-  "nodes": 8,
-  "edges": 7,
-  "people": 0,
-  "exec": 0,
+  "nodes": 16,
+  "edges": 15,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 7
+   "invest": 7,
+   "member": 8
   }
  },
  {
   "key": "vc_deliveroo",
   "name": "Deliveroo",
-  "nodes": 8,
-  "edges": 7,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 7
+   "invest": 7,
+   "member": 1
   }
  },
  {
   "key": "vc_robinhood",
   "name": "Robinhood",
-  "nodes": 8,
-  "edges": 7,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 7
+   "invest": 7,
+   "member": 2
   }
  },
  {
   "key": "vc_didi",
   "name": "DiDi",
-  "nodes": 8,
-  "edges": 7,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 7
+   "invest": 7,
+   "member": 1
   }
  },
  {
@@ -10670,124 +10778,134 @@
  {
   "key": "vc_instacart",
   "name": "Instacart",
-  "nodes": 8,
-  "edges": 7,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 4,
+  "exec": 4,
   "kinds": {
    "invest": 6,
-   "owns": 1
+   "owns": 1,
+   "member": 4
   }
  },
  {
   "key": "vc_dropbox",
   "name": "Dropbox",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_opentable",
   "name": "OpenTable",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_khoslaventures",
   "name": "Khosla Ventures",
-  "nodes": 14,
-  "edges": 13,
-  "people": 0,
-  "exec": 0,
+  "nodes": 19,
+  "edges": 18,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 13
+   "invest": 17,
+   "member": 1
   }
  },
  {
   "key": "vc_wolt",
   "name": "Wolt",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 1
   }
  },
  {
   "key": "vc_getir",
   "name": "Getir",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 1
   }
  },
  {
   "key": "vc_oraclecorporation",
   "name": "Oracle Corporation",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_kleinerperkinscaufie",
   "name": "Kleiner Perkins Caufield & Byers",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_benchmark",
   "name": "Benchmark",
-  "nodes": 11,
-  "edges": 10,
+  "nodes": 13,
+  "edges": 12,
   "people": 1,
   "exec": 1,
   "kinds": {
-   "invest": 9,
+   "invest": 11,
    "member": 1
   }
  },
  {
   "key": "vc_floodgatefund",
   "name": "Floodgate Fund",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_capitalg",
   "name": "CapitalG",
-  "nodes": 11,
-  "edges": 10,
-  "people": 0,
-  "exec": 0,
+  "nodes": 17,
+  "edges": 16,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 10
+   "invest": 11,
+   "member": 5
   }
  },
  {
@@ -10804,45 +10922,49 @@
  {
   "key": "vc_autodesk",
   "name": "Autodesk",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_ocado",
   "name": "Ocado",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
   "key": "vc_grubhub",
   "name": "Grubhub",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 1
   }
  },
  {
   "key": "vc_toast",
   "name": "Toast, Inc.",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 2
   }
  },
  {
@@ -10914,191 +11036,207 @@
  {
   "key": "vc_airbnb",
   "name": "Airbnb",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 6
+   "invest": 6,
+   "member": 3,
+   "link": 2
   }
  },
  {
   "key": "vc_sequoiacapital",
   "name": "Sequoia Capital",
-  "nodes": 15,
-  "edges": 14,
+  "nodes": 19,
+  "edges": 18,
   "people": 2,
   "exec": 2,
   "kinds": {
-   "invest": 12,
+   "invest": 16,
    "member": 2
   }
  },
  {
   "key": "vc_docusign",
   "name": "Docusign",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 15,
+  "edges": 14,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 9
   }
  },
  {
   "key": "vc_flipkart",
   "name": "Flipkart",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_snap",
   "name": "Snap Inc.",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_affirm",
   "name": "Affirm",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
   "key": "vc_opendoor",
   "name": "Opendoor",
-  "nodes": 8,
-  "edges": 7,
-  "people": 1,
-  "exec": 1,
+  "nodes": 9,
+  "edges": 8,
+  "people": 2,
+  "exec": 2,
   "kinds": {
    "invest": 5,
-   "member": 1,
+   "member": 2,
    "from": 1
   }
  },
  {
   "key": "vc_venrock",
   "name": "Venrock",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
   "key": "vc_cruise",
   "name": "Cruise",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_insightventurepartne",
   "name": "Insight Venture Partners",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 5
   }
  },
  {
   "key": "vc_intelcapital",
   "name": "Intel Capital",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 6
+   "invest": 8,
+   "member": 4
   }
  },
  {
   "key": "vc_kuaishou",
   "name": "Kuaishou",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_accel",
   "name": "Accel",
-  "nodes": 16,
-  "edges": 15,
-  "people": 0,
-  "exec": 0,
+  "nodes": 22,
+  "edges": 21,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 15
+   "invest": 19,
+   "member": 2
   }
  },
  {
   "key": "vc_charlesriverventures",
   "name": "Charles River Ventures",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_firstroundcapital",
   "name": "First Round Capital",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
   "key": "vc_luxcapital",
   "name": "Lux Capital",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 6
+   "invest": 10,
+   "member": 2
   }
  },
  {
   "key": "vc_lightbank",
   "name": "Lightbank",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
@@ -11126,23 +11264,25 @@
  {
   "key": "vc_hiltonworldwide",
   "name": "Hilton Worldwide",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_expeditorsinternatio",
   "name": "Expeditors International",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 3
   }
  },
  {
@@ -11159,12 +11299,13 @@
  {
   "key": "vc_justeat",
   "name": "Just Eat",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
@@ -11192,23 +11333,25 @@
  {
   "key": "vc_justeattakeaway",
   "name": "Just Eat Takeaway",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
   "key": "vc_deliveryhero",
   "name": "Delivery Hero",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 4
   }
  },
  {
@@ -11269,12 +11412,13 @@
  {
   "key": "vc_meituan",
   "name": "Meituan",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
@@ -11335,12 +11479,13 @@
  {
   "key": "vc_talabat",
   "name": "Talabat",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
@@ -11379,12 +11524,13 @@
  {
   "key": "vc_hellofresh",
   "name": "HelloFresh",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
@@ -11401,12 +11547,13 @@
  {
   "key": "vc_foursquarelabs",
   "name": "Foursquare Labs, Inc.",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 2
   }
  },
  {
@@ -11445,12 +11592,13 @@
  {
   "key": "vc_chowbus",
   "name": "Chowbus",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 7
   }
  },
  {
@@ -11467,12 +11615,13 @@
  {
   "key": "vc_samokat",
   "name": "Samokat",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 1
   }
  },
  {
@@ -11500,12 +11649,13 @@
  {
   "key": "vc_boweryfarming",
   "name": "Bowery Farming",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 14,
+  "edges": 13,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 8
   }
  },
  {
@@ -11599,23 +11749,25 @@
  {
   "key": "vc_wealthnavi",
   "name": "WealthNavi",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 4
   }
  },
  {
   "key": "vc_blueowlcapital",
   "name": "Blue Owl Capital",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 16,
+  "edges": 15,
+  "people": 10,
+  "exec": 10,
   "kinds": {
-   "invest": 5
+   "invest": 5,
+   "member": 10
   }
  },
  {
@@ -11632,34 +11784,37 @@
  {
   "key": "vc_norwest",
   "name": "Norwest",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_domo",
   "name": "Domo",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_docker",
   "name": "Docker",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 8
   }
  },
  {
@@ -11676,102 +11831,110 @@
  {
   "key": "vc_zynga",
   "name": "Zynga",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_nutanix",
   "name": "Nutanix",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_rubrik",
   "name": "Rubrik",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_okta",
   "name": "Okta",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 5,
+   "member": 2
   }
  },
  {
   "key": "vc_oyorooms",
   "name": "OYO Rooms",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_workday",
   "name": "Workday, Inc.",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_carlylegroup",
   "name": "Carlyle Group",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_mongodb",
   "name": "MongoDB",
-  "nodes": 7,
-  "edges": 6,
-  "people": 1,
-  "exec": 1,
+  "nodes": 8,
+  "edges": 7,
+  "people": 2,
+  "exec": 2,
   "kinds": {
    "invest": 4,
-   "member": 1,
+   "member": 2,
    "moved": 1
   }
  },
  {
   "key": "vc_gumi",
   "name": "gumi Inc.",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
@@ -11799,12 +11962,13 @@
  {
   "key": "vc_intellectualventures",
   "name": "Intellectual Ventures",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
@@ -11832,23 +11996,25 @@
  {
   "key": "vc_indexventures",
   "name": "Index Ventures",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 6
+   "invest": 8,
+   "member": 1
   }
  },
  {
   "key": "vc_greylockpartners",
   "name": "Greylock Partners",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 4
+   "invest": 5,
+   "member": 5
   }
  },
  {
@@ -11865,12 +12031,13 @@
  {
   "key": "vc_lightspeedventurepar",
   "name": "Lightspeed Venture Partners",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 4
   }
  },
  {
@@ -11920,45 +12087,49 @@
  {
   "key": "vc_batteryventures",
   "name": "Battery Ventures",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 14,
+  "edges": 13,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 4
+   "invest": 5,
+   "member": 8
   }
  },
  {
   "key": "vc_redpointventures",
   "name": "Redpoint Ventures",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 29,
+  "edges": 28,
+  "people": 24,
+  "exec": 24,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 24
   }
  },
  {
   "key": "vc_meritechcapitalpartn",
   "name": "Meritech Capital Partners",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_institutionalventure",
   "name": "Institutional Venture Partners",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 4
   }
  },
  {
@@ -11975,34 +12146,36 @@
  {
   "key": "vc_baincapitalventures",
   "name": "Bain Capital Ventures",
-  "nodes": 7,
-  "edges": 6,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 6
+   "invest": 7,
+   "member": 5
   }
  },
  {
   "key": "vc_greycroftpartners",
   "name": "Greycroft Partners",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 4
   }
  },
  {
   "key": "vc_idgventures",
   "name": "IDG Ventures",
-  "nodes": 5,
-  "edges": 4,
+  "nodes": 6,
+  "edges": 5,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 4
+   "invest": 5
   }
  },
  {
@@ -12019,34 +12192,37 @@
  {
   "key": "vc_maveron",
   "name": "Maveron",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_foundationcapital",
   "name": "Foundation Capital",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 5
   }
  },
  {
   "key": "vc_firstmarkcapital",
   "name": "FirstMark Capital",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 5
   }
  },
  {
@@ -12063,12 +12239,13 @@
  {
   "key": "vc_atlasventure",
   "name": "Atlas Venture",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 15,
+  "edges": 14,
+  "people": 10,
+  "exec": 10,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 10
   }
  },
  {
@@ -12085,34 +12262,36 @@
  {
   "key": "vc_scaleventurepartners",
   "name": "Scale Venture Partners",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 5
   }
  },
  {
   "key": "vc_bloombergbeta",
   "name": "Bloomberg Beta",
-  "nodes": 5,
-  "edges": 4,
+  "nodes": 6,
+  "edges": 5,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 4
+   "invest": 5
   }
  },
  {
   "key": "vc_madronaventuregroup",
   "name": "Madrona Venture Group",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 7
   }
  },
  {
@@ -12140,45 +12319,49 @@
  {
   "key": "vc_sapphireventures",
   "name": "Sapphire Ventures",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 15,
+  "edges": 14,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 5
+   "invest": 8,
+   "member": 6
   }
  },
  {
   "key": "vc_augustcapital",
   "name": "August Capital",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 6
   }
  },
  {
   "key": "vc_socialcapital",
   "name": "Social Capital",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_councilcapital",
   "name": "Council Capital",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 6
   }
  },
  {
@@ -12195,23 +12378,25 @@
  {
   "key": "vc_boxgroup",
   "name": "BoxGroup",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 16,
+  "edges": 15,
+  "people": 11,
+  "exec": 11,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 11
   }
  },
  {
   "key": "vc_playgroundglobal",
   "name": "Playground Global",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 15,
+  "edges": 14,
+  "people": 10,
+  "exec": 10,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 10
   }
  },
  {
@@ -12228,23 +12413,25 @@
  {
   "key": "vc_foresitecapital",
   "name": "Foresite Capital",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 8
   }
  },
  {
   "key": "vc_pearvc",
   "name": "Pear VC",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 16,
+  "edges": 15,
+  "people": 11,
+  "exec": 11,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 11
   }
  },
  {
@@ -12261,188 +12448,205 @@
  {
   "key": "vc_foundercollective",
   "name": "Founder Collective",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 4
   }
  },
  {
   "key": "vc_aonplc",
   "name": "Aon plc",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_statestreetcorporati",
   "name": "State Street Corporation",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_southwestairlines",
   "name": "Southwest Airlines",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 4
   }
  },
  {
   "key": "vc_deltaairlines",
   "name": "Delta Air Lines",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_thehersheycompany",
   "name": "The Hershey Company",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_hormel",
   "name": "Hormel",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_chipotlemexicangrill",
   "name": "Chipotle Mexican Grill",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_kimberlyclark",
   "name": "Kimberly-Clark",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_halliburton",
   "name": "Halliburton",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_northropgrummancorpo",
   "name": "Northrop Grumman Corporation",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_honeywell",
   "name": "Honeywell",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_leidos",
   "name": "Leidos",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_colgatepalmolivecomp",
   "name": "Colgate-Palmolive Company",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_gartner",
   "name": "Gartner",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_mgmresortsinternatio",
   "name": "MGM Resorts International",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 4
   }
  },
  {
   "key": "vc_chevroncorporation",
   "name": "Chevron Corporation",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
@@ -12459,144 +12663,157 @@
  {
   "key": "vc_eatoncorporation",
   "name": "Eaton Corporation",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_internationalpaper",
   "name": "International Paper",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_verisign",
   "name": "Verisign",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_norfolksouthernrailw",
   "name": "Norfolk Southern Railway",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_bestbuy",
   "name": "Best Buy",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_kroger",
   "name": "Kroger",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_dollargeneral",
   "name": "Dollar General",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_paychex",
   "name": "Paychex",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_deerecompany",
   "name": "Deere & Company",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_fico",
   "name": "FICO",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_citizensfinancialgro",
   "name": "Citizens Financial Group",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
   "key": "vc_dominospizza",
   "name": "Domino's Pizza",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
   "key": "vc_crh",
   "name": "CRH",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
@@ -12646,12 +12863,13 @@
  {
   "key": "vc_inflection",
   "name": "Inflection AI",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 2
   }
  },
  {
@@ -12681,35 +12899,37 @@
  {
   "key": "vc_flocksafety",
   "name": "Flock Safety",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
   "key": "vc_matterport",
   "name": "Matterport",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 8
   }
  },
  {
   "key": "vc_roblox",
   "name": "Roblox",
-  "nodes": 7,
-  "edges": 6,
-  "people": 1,
-  "exec": 1,
+  "nodes": 15,
+  "edges": 14,
+  "people": 9,
+  "exec": 9,
   "kinds": {
    "invest": 4,
-   "member": 1,
+   "member": 9,
    "moved": 1
   }
  },
@@ -12738,12 +12958,13 @@
  {
   "key": "vc_shippio",
   "name": "Shippio",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 1
   }
  },
  {
@@ -12782,12 +13003,14 @@
  {
   "key": "vc_baseten",
   "name": "Baseten",
-  "nodes": 6,
-  "edges": 5,
-  "people": 0,
-  "exec": 0,
+  "nodes": 19,
+  "edges": 18,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 5
+   "invest": 16,
+   "member": 1,
+   "deal": 1
   }
  },
  {
@@ -12815,12 +13038,13 @@
  {
   "key": "vc_klaviyo",
   "name": "Klaviyo",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 8
   }
  },
  {
@@ -12848,23 +13072,25 @@
  {
   "key": "vc_redhat",
   "name": "Red Hat",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_optimizely",
   "name": "Optimizely",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -12881,12 +13107,13 @@
  {
   "key": "vc_rigetticomputing",
   "name": "Rigetti Computing",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 9
   }
  },
  {
@@ -12903,23 +13130,25 @@
  {
   "key": "vc_googlenest",
   "name": "Google Nest",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_netlify",
   "name": "Netlify",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 8
   }
  },
  {
@@ -12947,12 +13176,13 @@
  {
   "key": "vc_upstart",
   "name": "Upstart Holdings",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -12980,45 +13210,49 @@
  {
   "key": "vc_getaround",
   "name": "Getaround",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 8
   }
  },
  {
   "key": "vc_grab",
   "name": "Grab",
-  "nodes": 4,
-  "edges": 3,
+  "nodes": 5,
+  "edges": 4,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "owns": 1
   }
  },
  {
   "key": "vc_digitalocean",
   "name": "DigitalOcean",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 8
   }
  },
  {
   "key": "vc_adyen",
   "name": "Adyen",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -13035,12 +13269,13 @@
  {
   "key": "vc_heroku",
   "name": "Heroku",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
@@ -13090,12 +13325,13 @@
  {
   "key": "vc_softbanktelecom",
   "name": "SoftBank Telecom",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -13112,12 +13348,13 @@
  {
   "key": "vc_lightercapital",
   "name": "Lighter Capital",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 6
   }
  },
  {
@@ -13145,34 +13382,37 @@
  {
   "key": "vc_tcv",
   "name": "TCV",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 4
+   "invest": 5,
+   "member": 7
   }
  },
  {
   "key": "vc_rreventures",
   "name": "RRE Ventures",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 6
   }
  },
  {
   "key": "vc_contrary",
   "name": "Contrary",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 5
   }
  },
  {
@@ -13189,12 +13429,13 @@
  {
   "key": "vc_canaanpartners",
   "name": "Canaan Partners",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 15,
+  "edges": 14,
+  "people": 11,
+  "exec": 11,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 11
   }
  },
  {
@@ -13233,23 +13474,25 @@
  {
   "key": "vc_unusualventures",
   "name": "Unusual Ventures",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 7
   }
  },
  {
   "key": "vc_wingventurecapital",
   "name": "Wing Venture Capital",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 13,
+  "edges": 12,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 9
   }
  },
  {
@@ -13266,12 +13509,13 @@
  {
   "key": "vc_9gag",
   "name": "9GAG",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 5
   }
  },
  {
@@ -13288,89 +13532,97 @@
  {
   "key": "vc_estelaudercompanies",
   "name": "Estée Lauder Companies",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_thejmsmuckercompany",
   "name": "The J.M. Smucker Company",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_thecignagroup",
   "name": "The Cigna Group",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_bakerhughes",
   "name": "Baker Hughes",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_autozone",
   "name": "AutoZone",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 4
   }
  },
  {
   "key": "vc_otisworldwidecorpora",
   "name": "Otis Worldwide Corporation",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_occidentalpetroleum",
   "name": "Occidental Petroleum",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_churchdwight",
   "name": "Church & Dwight",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -13387,45 +13639,49 @@
  {
   "key": "vc_elilillyandcompany",
   "name": "Eli Lilly and Company",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_cognizanttechnologys",
   "name": "Cognizant Technology Solutions",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 4
   }
  },
  {
   "key": "vc_allstate",
   "name": "Allstate",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_textron",
   "name": "Textron",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
@@ -13442,188 +13698,205 @@
  {
   "key": "vc_netapp",
   "name": "NetApp",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_moodyscorporation",
   "name": "Moody's Corporation",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_flexltd",
   "name": "Flex Ltd.",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_metlife",
   "name": "MetLife",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_gehealthcare",
   "name": "GE HealthCare",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_teledyne",
   "name": "Teledyne Technologies",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_nucor",
   "name": "Nucor",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_thecocacolacompany",
   "name": "The Coca-Cola Company",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_royalcaribbeangroup",
   "name": "Royal Caribbean Group",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_equifax",
   "name": "Equifax",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_mtbank",
   "name": "M&T Bank",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_medtronicplc",
   "name": "Medtronic plc",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_stanleyblackdecker",
   "name": "Stanley Black & Decker",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_dollartree",
   "name": "Dollar Tree",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_mckessoncorporation",
   "name": "McKesson Corporation",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_publicserviceenterpr",
   "name": "Public Service Enterprise Group",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_allyfinancial",
   "name": "Ally Financial",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 8
   }
  },
  {
@@ -13729,12 +14002,13 @@
  {
   "key": "vc_dodgeball",
   "name": "Dodgeball",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -13828,12 +14102,13 @@
  {
   "key": "vc_metaweb",
   "name": "Metaweb",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
@@ -13905,12 +14180,13 @@
  {
   "key": "vc_youtubenextlabandaud",
   "name": "YouTube Next Lab and Audience Development Group",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -13927,12 +14203,13 @@
  {
   "key": "vc_songza",
   "name": "Songza",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14081,12 +14358,13 @@
  {
   "key": "vc_googlellc",
   "name": "GoogleLLC",
-  "nodes": 5,
-  "edges": 4,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 4
+   "invest": 4,
+   "member": 3
   }
  },
  {
@@ -14213,12 +14491,13 @@
  {
   "key": "vc_01ai",
   "name": "01.AI",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14279,56 +14558,61 @@
  {
   "key": "vc_chartercommunication",
   "name": "Charter Communications",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_aptiv",
   "name": "Aptiv",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_albaorbital",
   "name": "Alba Orbital",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_ryder",
   "name": "Ryder",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_trendmicro",
   "name": "Trend Micro",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14389,23 +14673,25 @@
  {
   "key": "vc_scienceexchange",
   "name": "Science Exchange",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_campfire",
   "name": "Campfire",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
@@ -14433,23 +14719,25 @@
  {
   "key": "vc_kyash",
   "name": "Kyash",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_mixi",
   "name": "Mixi",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
@@ -14477,12 +14765,13 @@
  {
   "key": "vc_unbabel",
   "name": "Unbabel",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 4
   }
  },
  {
@@ -14532,12 +14821,13 @@
  {
   "key": "vc_lexxpluss",
   "name": "LexxPluss",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14576,12 +14866,13 @@
  {
   "key": "vc_twilio",
   "name": "Twilio",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 8
   }
  },
  {
@@ -14631,23 +14922,25 @@
  {
   "key": "vc_nextdoor",
   "name": "Nextdoor",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 3
   }
  },
  {
   "key": "vc_codecademy",
   "name": "Codecademy",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14675,12 +14968,13 @@
  {
   "key": "vc_gitlab",
   "name": "GitLab",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
@@ -14697,12 +14991,13 @@
  {
   "key": "vc_benchling",
   "name": "Benchling",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14785,12 +15080,13 @@
  {
   "key": "vc_revcomm",
   "name": "RevComm",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
@@ -14807,23 +15103,25 @@
  {
   "key": "vc_polipoli",
   "name": "PoliPoli",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_beatrust",
   "name": "Beatrust",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
@@ -14851,23 +15149,25 @@
  {
   "key": "vc_miive",
   "name": "miive",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 1
   }
  },
  {
   "key": "vc_nominal",
   "name": "Nominal",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 6
   }
  },
  {
@@ -14994,12 +15294,13 @@
  {
   "key": "vc_wizinc",
   "name": "Wiz, Inc.",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -15016,12 +15317,13 @@
  {
   "key": "vc_airbus",
   "name": "Airbus",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -15038,12 +15340,13 @@
  {
   "key": "vc_squarespace",
   "name": "Squarespace",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -15104,56 +15407,61 @@
  {
   "key": "vc_impulsespace",
   "name": "Impulse Space",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 6
   }
  },
  {
   "key": "vc_hadrianautomation",
   "name": "Hadrian Automation",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
   "key": "vc_rescale",
   "name": "Rescale",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_beyondmeat",
   "name": "Beyond Meat",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
   "key": "vc_sunmicrosystems",
   "name": "Sun Microsystems",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
@@ -15192,12 +15500,13 @@
  {
   "key": "vc_hootsuite",
   "name": "Hootsuite",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -15236,12 +15545,13 @@
  {
   "key": "vc_lenskart",
   "name": "Lenskart",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -15313,12 +15623,13 @@
  {
   "key": "vc_onechampionship",
   "name": "ONE Championship",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -15346,12 +15657,13 @@
  {
   "key": "vc_hashicorp",
   "name": "HashiCorp",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 7
   }
  },
  {
@@ -15379,12 +15691,13 @@
  {
   "key": "vc_singtel",
   "name": "Singtel",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -15401,12 +15714,13 @@
  {
   "key": "vc_quip",
   "name": "Quip",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -15445,23 +15759,25 @@
  {
   "key": "vc_impossiblefoods",
   "name": "Impossible Foods",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 12,
+  "edges": 11,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 9
   }
  },
  {
   "key": "vc_standardchartered",
   "name": "Standard Chartered",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -15489,23 +15805,25 @@
  {
   "key": "vc_billcomllc",
   "name": "Bill.com, LLC",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
   "key": "vc_gree",
   "name": "GREE, Inc.",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -15533,58 +15851,62 @@
  {
   "key": "vc_olacabs",
   "name": "Ola Cabs",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_gunghoonlineentertai",
   "name": "GungHo Online Entertainment",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_paytm",
   "name": "Paytm",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_bostondynamics",
   "name": "Boston Dynamics",
-  "nodes": 5,
-  "edges": 4,
-  "people": 1,
-  "exec": 1,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
    "invest": 2,
-   "member": 1,
+   "member": 2,
    "moved": 1
   }
  },
  {
   "key": "vc_metaplatforms",
   "name": "Meta Platforms",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -15612,45 +15934,49 @@
  {
   "key": "vc_fujitsu",
   "name": "Fujitsu",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_toshiba",
   "name": "Toshiba",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_baincapital",
   "name": "Bain Capital",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 3
+   "invest": 3,
+   "member": 2
   }
  },
  {
   "key": "vc_280north",
   "name": "280 North, Inc.",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -15700,12 +16026,13 @@
  {
   "key": "vc_boom",
   "name": "Boom Technology",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -15832,12 +16159,13 @@
  {
   "key": "vc_warnermusicgroup",
   "name": "Warner Music Group",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -15922,12 +16250,13 @@
  {
   "key": "vc_entergy",
   "name": "Entergy",
-  "nodes": 3,
-  "edges": 2,
+  "nodes": 6,
+  "edges": 5,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "deal": 3
   }
  },
  {
@@ -15955,12 +16284,13 @@
  {
   "key": "vc_teradyne",
   "name": "Teradyne",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -15988,12 +16318,13 @@
  {
   "key": "vc_prudentialfinancial",
   "name": "Prudential Financial",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -16021,12 +16352,13 @@
  {
   "key": "vc_bostonscientific",
   "name": "Boston Scientific",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -16043,12 +16375,13 @@
  {
   "key": "vc_lasvegassands",
   "name": "Las Vegas Sands",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -16087,12 +16420,13 @@
  {
   "key": "vc_wynnresorts",
   "name": "Wynn Resorts",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -16131,12 +16465,13 @@
  {
   "key": "vc_allisontransmission",
   "name": "Allison Transmission",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -16164,12 +16499,13 @@
  {
   "key": "vc_strategy",
   "name": "Strategy",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -16351,12 +16687,13 @@
  {
   "key": "vc_xpoinc",
   "name": "XPO, Inc.",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -16417,23 +16754,25 @@
  {
   "key": "vc_liquidityservices",
   "name": "Liquidity Services",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
   "key": "vc_haven",
   "name": "Haven Inc.",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -16560,12 +16899,13 @@
  {
   "key": "vc_equipmentshare",
   "name": "EquipmentShare",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -16604,12 +16944,13 @@
  {
   "key": "vc_ginkgobioworks",
   "name": "Ginkgo Bioworks",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
@@ -16725,12 +17066,13 @@
  {
   "key": "vc_vistra",
   "name": "Vistra",
-  "nodes": 5,
-  "edges": 4,
+  "nodes": 7,
+  "edges": 6,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 4
+   "invest": 5,
+   "deal": 1
   }
  },
  {
@@ -16780,12 +17122,13 @@
  {
   "key": "vc_ninite",
   "name": "Ninite",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -16901,12 +17244,13 @@
  {
   "key": "vc_beeper",
   "name": "Beeper",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -16934,12 +17278,13 @@
  {
   "key": "vc_momentusspace",
   "name": "Momentus Space",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -17253,23 +17598,25 @@
  {
   "key": "vc_paystack",
   "name": "Paystack",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_posterous",
   "name": "Posterous",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -17297,13 +17644,14 @@
  {
   "key": "vc_openrouter",
   "name": "OpenRouter",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 4,
+  "exec": 4,
   "kinds": {
    "invest": 2,
-   "owns": 1
+   "owns": 1,
+   "member": 4
   }
  },
  {
@@ -17320,34 +17668,37 @@
  {
   "key": "vc_xobni",
   "name": "Xobni",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_asana",
   "name": "Asana Inc.",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_socialcam",
   "name": "Socialcam",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -17375,23 +17726,25 @@
  {
   "key": "vc_verbling",
   "name": "Verbling",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_samsara",
   "name": "Samsara",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -17408,23 +17761,25 @@
  {
   "key": "vc_zapier",
   "name": "Zapier",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_zerocater",
   "name": "ZeroCater",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -17485,12 +17840,13 @@
  {
   "key": "vc_tablecheck",
   "name": "TableCheck",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -18068,12 +18424,13 @@
  {
   "key": "vc_meijiyasudalife",
   "name": "Meiji Yasuda Life",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -18112,12 +18469,13 @@
  {
   "key": "vc_tokyocenturycorporat",
   "name": "Tokyo Century Corporation",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -18145,12 +18503,13 @@
  {
   "key": "vc_fuyogenerallease",
   "name": "Fuyo General Lease",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -18354,12 +18713,13 @@
  {
   "key": "vc_lyft",
   "name": "Lyft",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -18387,35 +18747,37 @@
  {
   "key": "vc_pagerduty",
   "name": "PagerDuty",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
   "key": "vc_reddit",
   "name": "Reddit",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_hubspot",
   "name": "HubSpot",
-  "nodes": 4,
-  "edges": 3,
-  "people": 1,
-  "exec": 1,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
    "invest": 2,
-   "member": 1
+   "member": 4
   }
  },
  {
@@ -18432,12 +18794,12 @@
  {
   "key": "vc_hadrian",
   "name": "Hadrian",
-  "nodes": 3,
-  "edges": 2,
+  "nodes": 5,
+  "edges": 4,
   "people": 0,
   "exec": 0,
   "kinds": {
-   "invest": 2
+   "invest": 4
   }
  },
  {
@@ -18476,23 +18838,25 @@
  {
   "key": "vc_theathletic",
   "name": "The Athletic",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_7ai",
   "name": "7AI",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -18553,12 +18917,13 @@
  {
   "key": "vc_cribl",
   "name": "Cribl",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -18575,12 +18940,13 @@
  {
   "key": "vc_medium",
   "name": "Medium",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 7
   }
  },
  {
@@ -18729,23 +19095,25 @@
  {
   "key": "vc_hebbia",
   "name": "Hebbia",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
   "key": "vc_justworks",
   "name": "Justworks",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -18762,12 +19130,13 @@
  {
   "key": "vc_servicetitan",
   "name": "ServiceTitan",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -18784,12 +19153,13 @@
  {
   "key": "vc_vouch",
   "name": "Vouch",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
@@ -18839,23 +19209,25 @@
  {
   "key": "vc_opentrons",
   "name": "Opentrons",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
   "key": "vc_egenesis",
   "name": "eGenesis",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -18872,12 +19244,13 @@
  {
   "key": "vc_betterup",
   "name": "BetterUp",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
@@ -18916,13 +19289,14 @@
  {
   "key": "vc_citadel",
   "name": "Citadel",
-  "nodes": 4,
-  "edges": 3,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2,
-   "owns": 1
+   "invest": 3,
+   "owns": 1,
+   "member": 1
   }
  },
  {
@@ -18961,34 +19335,37 @@
  {
   "key": "vc_k2space",
   "name": "K2 Space",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_auth0",
   "name": "Auth0",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 11,
+  "edges": 10,
+  "people": 8,
+  "exec": 8,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 8
   }
  },
  {
   "key": "vc_circle",
   "name": "Circle",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -19016,12 +19393,13 @@
  {
   "key": "vc_plangrid",
   "name": "PlanGrid",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -19060,23 +19438,25 @@
  {
   "key": "vc_hacomono",
   "name": "hacomono",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 7
   }
  },
  {
   "key": "vc_facilo",
   "name": "Facilo",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -19104,34 +19484,37 @@
  {
   "key": "vc_cate",
   "name": "CaTe",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_mov",
   "name": "mov",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
   "key": "vc_trustdock",
   "name": "TRUSTDOCK",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -19181,45 +19564,49 @@
  {
   "key": "vc_roms",
   "name": "ROMS",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_estie",
   "name": "estie",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_bitbiome",
   "name": "bitBiome",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
   "key": "vc_jdsc",
   "name": "JDSC",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -19280,12 +19667,13 @@
  {
   "key": "vc_amplitude",
   "name": "Amplitude",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -19302,34 +19690,37 @@
  {
   "key": "vc_casetext",
   "name": "Casetext",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 10,
+  "edges": 9,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 7
   }
  },
  {
   "key": "vc_disqus",
   "name": "Disqus",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
   "key": "vc_firebase",
   "name": "Firebase",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 2
   }
  },
  {
@@ -19346,12 +19737,13 @@
  {
   "key": "vc_hacobu",
   "name": "Hacobu",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -19368,23 +19760,25 @@
  {
   "key": "vc_mazrica",
   "name": "Mazrica",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
   "key": "vc_matternet",
   "name": "Matternet",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 6
   }
  },
  {
@@ -19401,23 +19795,25 @@
  {
   "key": "vc_fulldepth",
   "name": "FullDepth",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
   "key": "vc_icare",
   "name": "iCARE",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -19434,23 +19830,25 @@
  {
   "key": "vc_upsider",
   "name": "UPSIDER",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 6
   }
  },
  {
   "key": "vc_schoo",
   "name": "Schoo",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -19478,34 +19876,37 @@
  {
   "key": "vc_helpfeel",
   "name": "Helpfeel",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
   "key": "vc_luup",
   "name": "Luup",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 4
   }
  },
  {
   "key": "vc_turing",
   "name": "TURING",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 8,
+  "edges": 7,
+  "people": 5,
+  "exec": 5,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 5
   }
  },
  {
@@ -19522,12 +19923,13 @@
  {
   "key": "vc_autify",
   "name": "Autify",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -19566,12 +19968,13 @@
  {
   "key": "vc_biztex",
   "name": "BizteX",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 3
   }
  },
  {
@@ -19599,23 +20002,25 @@
  {
   "key": "vc_regali",
   "name": "REGALI",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
   "key": "vc_acall",
   "name": "acall",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 4,
+  "edges": 3,
+  "people": 1,
+  "exec": 1,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 1
   }
  },
  {
@@ -19819,12 +20224,13 @@
  {
   "key": "vc_doublejumptokyo",
   "name": "double jump.tokyo",
-  "nodes": 3,
-  "edges": 2,
-  "people": 0,
-  "exec": 0,
+  "nodes": 9,
+  "edges": 8,
+  "people": 6,
+  "exec": 6,
   "kinds": {
-   "invest": 2
+   "invest": 2,
+   "member": 6
   }
  },
  {
@@ -20039,12 +20445,13 @@
  {
   "key": "vc_tutorintelligence",
   "name": "Tutor Intelligence",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 7,
+  "edges": 6,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "invest": 1
+   "invest": 4,
+   "member": 2
   }
  },
  {
@@ -20281,12 +20688,13 @@
  {
   "key": "vc_numeracle",
   "name": "Numeracle",
-  "nodes": 2,
-  "edges": 1,
-  "people": 0,
-  "exec": 0,
+  "nodes": 6,
+  "edges": 5,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "invest": 1
+   "invest": 1,
+   "member": 4
   }
  },
  {
@@ -20715,12 +21123,12 @@
  {
   "key": "aq_alif",
   "name": "Alif Semiconductor",
-  "nodes": 3,
-  "edges": 2,
-  "people": 1,
-  "exec": 1,
+  "nodes": 6,
+  "edges": 5,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 1,
+   "member": 4,
    "invest": 1
   }
  },
@@ -21339,13 +21747,14 @@
  {
   "key": "aq_ebay",
   "name": "eBay",
-  "nodes": 6,
-  "edges": 5,
+  "nodes": 7,
+  "edges": 6,
   "people": 2,
   "exec": 2,
   "kinds": {
    "member": 2,
-   "invest": 3
+   "invest": 3,
+   "owns": 1
   }
  },
  {
@@ -22178,12 +22587,12 @@
  {
   "key": "aq_xcorp",
   "name": "X Corp.",
-  "nodes": 5,
-  "edges": 4,
-  "people": 1,
-  "exec": 1,
+  "nodes": 6,
+  "edges": 5,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1,
+   "member": 2,
    "invest": 3
   }
  },
@@ -22310,12 +22719,12 @@
  {
   "key": "aq_optum",
   "name": "Optum",
-  "nodes": 4,
-  "edges": 3,
-  "people": 1,
-  "exec": 1,
+  "nodes": 5,
+  "edges": 4,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1,
+   "member": 2,
    "invest": 2
   }
  },
@@ -22491,12 +22900,13 @@
   "key": "aq_demandware",
   "name": "Demandware",
   "nodes": 4,
-  "edges": 3,
+  "edges": 4,
   "people": 1,
   "exec": 1,
   "kinds": {
    "member": 1,
-   "invest": 2
+   "invest": 2,
+   "owns": 1
   }
  },
  {
@@ -22682,14 +23092,14 @@
  {
   "key": "tsmc",
   "name": "TSMC",
-  "nodes": 18,
-  "edges": 19,
+  "nodes": 27,
+  "edges": 28,
   "people": 4,
   "exec": 4,
   "kinds": {
    "member": 4,
    "invest": 2,
-   "deal": 7,
+   "deal": 16,
    "owns": 3,
    "link": 1,
    "moved": 1,
@@ -22728,16 +23138,17 @@
  {
   "key": "samsung",
   "name": "Samsung",
-  "nodes": 12,
-  "edges": 11,
-  "people": 1,
-  "exec": 1,
+  "nodes": 16,
+  "edges": 15,
+  "people": 2,
+  "exec": 2,
   "kinds": {
-   "member": 1,
+   "member": 2,
    "conflict": 2,
    "deal": 6,
    "uses": 1,
-   "invest": 1
+   "invest": 3,
+   "owns": 1
   }
  },
  {
@@ -22770,12 +23181,12 @@
  {
   "key": "terrapower",
   "name": "TerraPower",
-  "nodes": 8,
-  "edges": 7,
-  "people": 2,
-  "exec": 2,
+  "nodes": 9,
+  "edges": 8,
+  "people": 3,
+  "exec": 3,
   "kinds": {
-   "member": 2,
+   "member": 3,
    "invest": 2,
    "deal": 1,
    "owns": 1,
@@ -22824,12 +23235,12 @@
  {
   "key": "talen",
   "name": "Talen Energy",
-  "nodes": 4,
-  "edges": 4,
-  "people": 1,
-  "exec": 1,
+  "nodes": 12,
+  "edges": 12,
+  "people": 9,
+  "exec": 9,
   "kinds": {
-   "member": 1,
+   "member": 9,
    "deal": 1,
    "owns": 2
   }
@@ -22863,14 +23274,15 @@
  {
   "key": "applieddigital",
   "name": "Applied Digital",
-  "nodes": 4,
-  "edges": 3,
-  "people": 1,
-  "exec": 1,
+  "nodes": 11,
+  "edges": 10,
+  "people": 7,
+  "exec": 7,
   "kinds": {
-   "member": 1,
+   "member": 7,
    "deal": 1,
-   "owns": 1
+   "owns": 1,
+   "invest": 1
   }
  },
  {
@@ -22892,12 +23304,12 @@
  {
   "key": "tencent",
   "name": "Tencent",
-  "nodes": 11,
-  "edges": 10,
-  "people": 2,
-  "exec": 2,
+  "nodes": 13,
+  "edges": 12,
+  "people": 4,
+  "exec": 4,
   "kinds": {
-   "member": 2,
+   "member": 4,
    "owns": 1,
    "link": 1,
    "invest": 5,
@@ -22916,6 +23328,20 @@
    "owns": 1,
    "deal": 4,
    "conflict": 2
+  }
+ },
+ {
+  "key": "smic",
+  "name": "SMIC(中芯国際)",
+  "nodes": 17,
+  "edges": 18,
+  "people": 3,
+  "exec": 3,
+  "kinds": {
+   "member": 3,
+   "invest": 5,
+   "owns": 9,
+   "deal": 1
   }
  },
  {

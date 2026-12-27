@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-28",
+ "kind": "moves",
+ "notes": "薄さ係の週次深掘り。Groq公式ページで確認した人の動き。",
+ "items": [
+  {
+   "name_en": "Jonathan Ross",
+   "name_ja": "ジョナサン・ロス",
+   "from": "Groq",
+   "to": "Nvidia",
+   "role": "Groq創業者(Nvidiaに移りライセンス技術の拡大を担当)",
+   "date": "2025-12-24",
+   "note": "Groq公式発表に名前が出ている。Groqの社長Sunny Madraらも同時にNvidiaへ。Groqは独立会社として続き、CFOのSimon Edwardsが新CEOに。(深掘り)",
+   "src": [
+    [
+     "Groq公式(2025-12-24)",
+     "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "name_en": "Sunny Madra",
+   "name_ja": "",
+   "from": "Groq",
+   "to": "Nvidia",
+   "role": "Groq社長",
+   "date": "2025-12-24",
+   "note": "Groq公式発表に名前が出ている。(深掘り)",
+   "src": [
+    [
+     "Groq公式(2025-12-24)",
+     "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "name_en": "Simon Edwards",
+   "name_ja": "",
+   "from": "Groq(CFO)",
+   "to": "Groq",
+   "role": "CEOに就任",
+   "date": "2025-12-24",
+   "note": "Groq公式発表に「Simon EdwardsがCEOに就く」とある。(深掘り)",
+   "src": [
+    [
+     "Groq公式(2025-12-24)",
+     "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  }
+ ]
+}
