@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-28",
+ "kind": "money",
+ "notes": "薄さ係の週次深掘り。対象: MiniMax・Groq・Physical Intelligence(Skild・Midjourney・AMI Labsは12/20に実施済みのため飛ばした)。Geminiは検索つきが断られる日が続くためWebSearchとページ本文で確認。Physical Intelligenceの12/16の206億ドル評価の調達は12/24の記録に既にあり、Forbes本文で再確認しただけなので足していない。",
+ "items": [
+  {
+   "from": "Groq(公式発表)",
+   "to": "Nvidia",
+   "kind": "提携(非独占ライセンス)",
+   "amount": "非公表(CNBCは約200億ドルと報道、会社は金額を出していない)",
+   "date": "2025-12-24",
+   "note": "Groq公式サイトのページを開いて確認。Groqが技術の非独占ライセンスをNvidiaに出し、創業者Jonathan Ross・社長Sunny MadraらがNvidiaに移る。Groqは独立会社として続き、Simon Edwardsが新CEO。GroqCloudは続く。金額は公式には出ていない。11/21の記録の本文未確認分を公式ページで確かめ直したもの。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Groq公式(2025-12-24)",
+     "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  },
+  {
+   "from": "一般投資家(香港公募)・Alibaba・Tencentなど既存株主",
+   "to": "MiniMax",
+   "kind": "上場(香港取引所IPO)",
+   "amount": "約48億香港ドル(約6.2億ドル)を調達。公募価格165香港ドル",
+   "date": "2026-01-09",
+   "note": "CNBCの本文で確認。初日の終値は345香港ドル(公募価格の2.09倍)。直近の目論見書では2025年9月までの9か月の売上5,340万ドル(前年同期比約174%増)、純損失5.12億ドル、累計利用者2億人超。調達金額の使い道は研究開発。Alibaba・Tencentが出資者という点もCNBC本文にある。報道ベース。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "CNBC(2026-01-09)",
+     "https://www.cnbc.com/2026/01/09/minimax-hong-kong-ipo-ai-tigers-zhipu.html"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  }
+ ]
+}
