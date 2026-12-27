@@ -3,7 +3,7 @@
 あわせて index.html の BUILT(データの時点)を今の日本時間に更新する。
 使い方: python3 scripts/fetch_relnews.py [--dry]
 """
-import json, re, sys, urllib.request, urllib.parse, html
+import os, json, re, sys, urllib.request, urllib.parse, html
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -99,6 +99,35 @@ def gemini_pick(items):
         return None
 
 
+def resolve_now(urls):
+    """転送リンクの行き先を resolve_gnews.js で調べる。わかったものだけ {転送リンク: 元URL} で返す"""
+    import subprocess, tempfile, re as _re
+    d = tempfile.mkdtemp()
+    lst, out = d + "/urls.txt", d + "/out.jsonl"
+    open(lst, "w").write("\n".join(urls) + "\n")
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    env = dict(os.environ)
+    if "NODE_PATH" not in env:
+        try:
+            env["NODE_PATH"] = subprocess.run(["npm", "root", "-g"], capture_output=True, text=True, timeout=30).stdout.strip()
+        except Exception:
+            pass
+    try:
+        subprocess.run(["node", os.path.join(root, "scripts", "resolve_gnews.js"), lst, out, "6"], cwd=d, env=env, timeout=300, check=False)
+    except subprocess.TimeoutExpired:
+        pass
+    got = {}
+    if os.path.exists(out):
+        for line in open(out, encoding="utf-8"):
+            try:
+                o = json.loads(line)
+            except Exception:
+                continue
+            t = o.get("to") or ""
+            if t.startswith(("https://", "http://")) and not _re.search(r'["\\<>\s]', t) and "google.com" not in t.split("/")[2] and len(t) < 2000:
+                got[o["from"]] = t
+    return got
+
 def main():
     dry = "--dry" in sys.argv
     p = "site/data/relnews.js"
@@ -125,6 +154,21 @@ def main():
     for x in new:
         if x["u"] in gmap:
             x["u"] = gmap[x["u"]]
+    # 対応表にないものは、取り込む時点でブラウザで行き先を調べる(2026/12/27追加)。
+    # わからない・調べられないときは転送リンクのまま入れる(取り込みは止めない)
+    todo = sorted({x["u"] for x in new if x["u"].startswith("https://news.google.com/rss/articles/")})
+    if todo and not dry:
+        try:
+            got = resolve_now(todo)
+            if got:
+                gmap.update(got)
+                json.dump(gmap, open("scripts/gnews_map.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+                for x in new:
+                    if x["u"] in got:
+                        x["u"] = got[x["u"]]
+            print(f"転送リンクを元記事に直した: {len(got)}/{len(todo)}件")
+        except Exception as e:
+            print("転送リンクの解決に失敗(転送リンクのまま入れる):", e)
     picked = gemini_pick(new) if new else None
     for k, x in enumerate(new):
         x["a"] = 1 if (k in picked if picked is not None else bool(KW.search(x["t"]))) else 0
