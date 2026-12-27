@@ -1,1 +1,74 @@
-{"date":"2026-12-28","kind":"moves","items":[{"name_en":"Arthur Mensch","name_ja":"アルチュール・ムンシュ","from":"Google DeepMind","to":"Mistral AI","role":"共同創業者・CEO","date":"2023-05-31","backfill":true,"note":"2023年5月にDeepMindを離れMistral AIを共同創業(日付は月のみ確認・5/31は便宜)。本文確認はWikipedia1媒体のみ","src":[["Wikipedia: Arthur Mensch(2026-12-28確認)","https://en.wikipedia.org/wiki/Arthur_Mensch"],["Futura Sciences","https://www.futura-sciences.com/en/they-invented-artificial-intelligence-arthur-mensch-the-frenchman-taking-on-the-ai-giants_23352"]],"confidence":"報道"}],"notes":"2023-06のさかのぼり(人名指定方式)。Mistral創業チーム(Mensch・Lample・Lacroix)は2023-04創業で6月ではないが、Mensch退社の月(2023-05)を拾った。LampleとLacroixの移籍元(Meta)はFutura1媒体のみで本文未確認のため足さない。6月の他の移籍は人名指定でも見つからず。"}
+{
+ "date": "2026-12-28",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Arthur Mensch",
+   "name_ja": "アルチュール・ムンシュ",
+   "from": "Google DeepMind",
+   "to": "Mistral AI",
+   "role": "共同創業者・CEO",
+   "date": "2023-05-31",
+   "backfill": true,
+   "note": "2023年5月にDeepMindを離れMistral AIを共同創業(日付は月のみ確認・5/31は便宜)。DeepMind約3年はEcole Polytechnique本文で確認",
+   "src": [
+    [
+     "Wikipedia: Arthur Mensch(2026-12-28確認)",
+     "https://en.wikipedia.org/wiki/Arthur_Mensch"
+    ],
+    [
+     "Ecole Polytechnique(2023-12-10)",
+     "https://www.polytechnique.edu/en/news/mistral-ai-french-ai-nugget-co-founded-two-x-alumni-raised-eu500-mlns-2023"
+    ],
+    [
+     "Futura Sciences",
+     "https://www.futura-sciences.com/en/they-invented-artificial-intelligence-arthur-mensch-the-frenchman-taking-on-the-ai-giants_23352"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Timothée Lacroix",
+   "name_ja": "ティモテ・ラクロワ",
+   "from": "Meta",
+   "to": "Mistral AI",
+   "role": "共同創業者・CTO",
+   "date": "2023-04-28",
+   "backfill": true,
+   "note": "Metaの研究者から2023年4月創業のMistral AIへ(創業日はWikipedia)。Metaの研究者だった点はEcole Polytechnique本文で確認",
+   "src": [
+    [
+     "Ecole Polytechnique(2023-12-10)",
+     "https://www.polytechnique.edu/en/news/mistral-ai-french-ai-nugget-co-founded-two-x-alumni-raised-eu500-mlns-2023"
+    ],
+    [
+     "Wikipedia: Mistral AI(2026-12-28確認)",
+     "https://en.wikipedia.org/wiki/Mistral_AI"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Guillaume Lample",
+   "name_ja": "ギヨーム・ランプル",
+   "from": "Meta",
+   "to": "Mistral AI",
+   "role": "共同創業者・チーフサイエンティスト",
+   "date": "2023-04-28",
+   "backfill": true,
+   "note": "MetaのLLaMA開発者の1人からMistral AI共同創業。Meta在籍は『LLaMAの作者の1人』の記述に基づく(雇用の明記は本文未確認・報道ベース)",
+   "src": [
+    [
+     "Ecole Polytechnique(2023-12-10)",
+     "https://www.polytechnique.edu/en/news/mistral-ai-french-ai-nugget-co-founded-two-x-alumni-raised-eu500-mlns-2023"
+    ],
+    [
+     "Wikipedia: Mistral AI(2026-12-28確認)",
+     "https://en.wikipedia.org/wiki/Mistral_AI"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "2023-06のさかのぼり(人名指定方式)。Mistral創業チーム(Mensch・Lample・Lacroix)は2023-04創業で6月ではないが、Mensch退社の月(2023-05)を拾った。LampleとLacroixの移籍元(Meta)はFutura1媒体のみで本文未確認のため足さない。6月の他の移籍は人名指定でも見つからず。 追記: Polytechnique本文でMensch=DeepMind約3年、Lacroix=Meta研究者を確認。Lampleは雇用の明記なし(LLaMA作者の1人)で報道ベース。"
+}
