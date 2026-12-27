@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-28",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "gear",
+   "p": "サム・アルトマン(OpenAI)",
+   "en": "Sam Altman",
+   "t": "スマホでいちばん使うアプリはChatGPTではなくSlack",
+   "note": "2024年1月、ビル・ゲイツのポッドキャスト「Unconfuse Me」で、いちばん使うアプリを聞かれて答えた。本人は「ChatGPTと言いたいけど」と冗談を言い、Slackは「一日中」使っていて、メールよりずっと多いと話した。2番目はiMessage。報道(Business Insider)の転載記事で確かめた。",
+   "y": "2024",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/28",
+   "src": [
+    [
+     "Business Insider(Yahoo!テックの転載、2024/1/12)",
+     "https://tech.yahoo.com/apps/articles/sam-altman-says-most-used-165713279.html"
+    ]
+   ],
+   "link": "openai"
+  },
+  {
+   "cat": "gear",
+   "p": "サム・アルトマン(OpenAI)",
+   "en": "Sam Altman",
+   "t": "手書きは、ポケットに入るスパイラルノートとユニボールのペン",
+   "note": "2024年9月、書き方を紹介するポッドキャストの対談で、ページを外せてポケットに入るスパイラルノートが使いやすいと話し、ユニボールのマイクロペンを「全体的に最高のペン」、無印良品の0.36・0.37のダークブルーも良いペンと答えた。2〜3日でノート1冊を使い切るほど書くという(対談の文字起こしを載せた日本語の記事による)。司会のDavid Perell本人のX投稿で対談があったことは確かめた。",
+   "y": "2024",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/28",
+   "src": [
+    [
+     "David Perell氏のX投稿(2024/9/24)",
+     "https://x.com/david_perell/status/1838425252772077636"
+    ],
+    [
+     "対談の文字起こし(note、Zun-Beho、2024/9/24)",
+     "https://note.com/akikito/n/n157e6c559a07"
+    ]
+   ],
+   "link": "openai"
+  }
+ ],
+ "notes": "2026-12-28(月)=gear欄。Gemini枠切れ(やり直しの列に足した)のためWebSearchで探した。外したもの: ジェンスン・ファンの革ジャン(既出、Fortuneは403で開けず)、リサ・スー(愛用品の発言が見つからず)、ナデラのWunderlist/Surface Duo(まとめ記事だけで原文が開けず)。アルトマンのSlack・ノートは既出なし。"
+}
