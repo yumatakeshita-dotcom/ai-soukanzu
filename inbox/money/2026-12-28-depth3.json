@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-28",
+ "kind": "money",
+ "notes": "薄さ係の追加確認(次の候補1・2)。MiniMax増資の完了を香港取引所の完了通知で確認。Together AIとGlean(Aryn買収)を足した。Runway×Lionsgate出資は公式発表のページを開けず(集計サイトのみ)足していない。Glean単体の2026年の新規調達の報道は見つからず。",
+ "items": [
+  {
+   "from": "機関投資家など6者以上(Morgan Stanley・UBSが取りまとめ)",
+   "to": "MiniMax",
+   "kind": "出資(第三者割当・転換社債の完了)",
+   "amount": "新株3,560万株を1株268香港ドルで総額約95.4億香港ドル(手取り約94.4億)。転換社債65億香港ドルは7/16に発行完了(手取り約64.3億)",
+   "date": "2026-07-16",
+   "note": "香港取引所の完了通知のPDFを開いて確認。株式の割当は7/14、社債の発行は7/16に完了。割当先は独立した第三者で、新たに主要株主になった者はいない。社債はウィーン取引所に上場申請。7/10の公告の「実行は条件しだい」の部分を実行済みに更新するもの。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "香港取引所 MiniMax完了通知(2026-07-16)",
+     "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0716/2026071601147.pdf"
+    ]
+   ],
+   "confidence": "開示",
+   "via": "depth"
+  },
+  {
+   "from": "Aramco Ventures(主導)・Vista Equity Partners・General Catalyst・Emergence Capital・Nvidia・March Capital・Pegatron・SentinelOne系S Ventures ほか",
+   "to": "Together AI",
+   "kind": "出資(Series C)",
+   "amount": "8億ドル(評価額83億ドル)",
+   "date": "2026-07-01",
+   "note": "TechCrunchの記事本文で確認。直前の調達は2025年2月のSeries B(3.05億ドル、評価額33億ドル)。会社の発表(BusinessWire)へのリンクが記事内にあるが、そのページ自体は開いていない。報道ベース。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "TechCrunch(2026-07-01)",
+     "https://techcrunch.com/2026/07/01/neocloud-together-ai-raises-800m-leaps-to-8-3b-valuation/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "depth"
+  },
+  {
+   "from": "Glean",
+   "to": "Aryn",
+   "kind": "買収",
+   "amount": "非公表",
+   "date": "2026-03",
+   "note": "Arynの公式サイトのトップに「ArynはGleanに買収されました」とある(ページを開いて確認)。買収の日付(2026年3月)と、Gleanにとって初の買収という点は検索結果の要約だけで、本文では未確認。価格は非公表。Arynの文書解析をGleanの製品に組み込む。(深掘り)",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Aryn公式サイト",
+     "https://www.aryn.ai/"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "depth"
+  }
+ ]
+}

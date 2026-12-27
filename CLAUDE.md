@@ -155,3 +155,5 @@ docs/                 移行メモなど
 - 日本の資金調達係の検索のコツ(2026/12/23追加): `docs/jp_funding_search_tips.md`(extended検索・PR TIMESは prtimes.com で開く)
 
 - まだ薄いところ調査(中国・韓国・欧州、毎週)の定点確認(2026/12/27追加): 作業の最初に `inbox/thin/followups.md` を読む。呉永輝氏の次の所属、Nscaleの資金・契約解除、Helsingの注意点が書いてある。新しい確認が取れたら、その行に日付を足す(足すだけ)
+
+- 薄さ一覧の「非公開」の印(2026/12/28追加): `scripts/depth_rank.py` が上場していない会社に「非公開」の印を付け、深掘りの順番を決める「順番点」(薄さ−8点)を足した。薄さの数字と数え方は変えていない。上場の会社は `LISTED` に足す(足すだけ)。`inbox/depth/latest.json` に `private` と `order` が入る
