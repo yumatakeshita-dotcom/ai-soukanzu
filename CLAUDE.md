@@ -151,3 +151,5 @@ docs/                 移行メモなど
   - 署名待ちの運用(2026/12/24追加): ニュース検索のとき `python3 scripts/pending_list.py` と `--terms` の言葉でも検索する。調べた件は `--touch 名前の一部`(状況が変わったら `--moved 日付` も)、検索語の当たり外れは `--log 会社キー --hit|--miss --note 一言` で記録する。確定が公式か複数報道で確かめられたら `--draft` で UPDATES の1件分を出す。くわしくは `docs/daily_update_followups.md`
 
 - 日本の資金調達係の検索のコツ(2026/12/23追加): `docs/jp_funding_search_tips.md`(extended検索・PR TIMESは prtimes.com で開く)
+
+- まだ薄いところ調査(中国・韓国・欧州、毎週)の定点確認(2026/12/27追加): 作業の最初に `inbox/thin/followups.md` を読む。呉永輝氏の次の所属、Nscaleの資金・契約解除、Helsingの注意点が書いてある。新しい確認が取れたら、その行に日付を足す(足すだけ)
