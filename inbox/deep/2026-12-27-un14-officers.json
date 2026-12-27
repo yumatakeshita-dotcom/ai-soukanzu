@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC・投資先の代表(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "Intel Capital",
+   "company_key": "vc_intelcapital",
+   "what": "Intelのベンチャー投資部門",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Anthony Lin",
+     "role": "Head of Intel Capital・コーポレートバイスプレジデント(公式Teamページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Intel Capital 公式 Team",
+       "https://www.intelcapital.com/team/"
+      ]
+     ]
+    },
+    {
+     "name": "Andy Fligel",
+     "role": "シニアマネージングディレクター(公式Teamページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Intel Capital 公式 Team",
+       "https://www.intelcapital.com/team/"
+      ]
+     ]
+    },
+    {
+     "name": "Srini Ananth",
+     "role": "マネージングディレクター・北米(公式Teamページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Intel Capital 公式 Team",
+       "https://www.intelcapital.com/team/"
+      ]
+     ]
+    },
+    {
+     "name": "Jennifer Ard",
+     "role": "マネージングディレクター・投資運営責任者(公式Teamページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Intel Capital 公式 Team",
+       "https://www.intelcapital.com/team/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Intel Capital 公式 Team",
+     "https://www.intelcapital.com/team/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Grubhub",
+   "company_key": "vc_grubhub",
+   "what": "フードデリバリー(米国)",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Howard Migdal",
+     "role": "CEO(2023年3月13日の公式発表時点。いまの役職は未確認)",
+     "prev": "",
+     "src": [
+      [
+       "Grubhub 公式プレスリリース(PR Newswire 2023/3/13)",
+       "https://www.prnewswire.com/news-releases/just-eat-takeawaycom-announces-leadership-changes-with-its-north-america-segment-301770503.html"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Grubhub 公式プレスリリース(PR Newswire 2023/3/13)",
+     "https://www.prnewswire.com/news-releases/just-eat-takeawaycom-announces-leadership-changes-with-its-north-america-segment-301770503.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
