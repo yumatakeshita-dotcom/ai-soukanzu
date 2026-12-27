@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC投資先の経営陣(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "Wiz",
+   "company_key": "vc_wiz",
+   "what": "クラウドセキュリティ",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Assaf Rappaport",
+     "role": "CEO(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Wiz 公式 About(Leadership)",
+       "https://www.wiz.io/about"
+      ]
+     ]
+    },
+    {
+     "name": "Ami Luttwak",
+     "role": "CTO(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Wiz 公式 About(Leadership)",
+       "https://www.wiz.io/about"
+      ]
+     ]
+    },
+    {
+     "name": "Yinon Costica",
+     "role": "VP Product(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Wiz 公式 About(Leadership)",
+       "https://www.wiz.io/about"
+      ]
+     ]
+    },
+    {
+     "name": "Roy Reznik",
+     "role": "VP R&D(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Wiz 公式 About(Leadership)",
+       "https://www.wiz.io/about"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Wiz 公式 About(Leadership)",
+     "https://www.wiz.io/about"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Samsara",
+   "company_key": "vc_samsara",
+   "what": "IoT・フリート管理",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Sanjit Biswas",
+     "role": "CEO・共同創業者(公式Leadershipページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Samsara 公式 Leadership",
+       "https://www.samsara.com/company/leadership"
+      ]
+     ]
+    },
+    {
+     "name": "John Bicket",
+     "role": "CTO・共同創業者(公式Leadershipページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Samsara 公式 Leadership",
+       "https://www.samsara.com/company/leadership"
+      ]
+     ]
+    },
+    {
+     "name": "Dominic Phillips",
+     "role": "CFO(公式Leadershipページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Samsara 公式 Leadership",
+       "https://www.samsara.com/company/leadership"
+      ]
+     ]
+    },
+    {
+     "name": "Marc Andreessen",
+     "role": "取締役(公式Leadershipページのboard欄に掲載)",
+     "prev": "",
+     "src": [
+      [
+       "Samsara 公式 Leadership",
+       "https://www.samsara.com/company/leadership"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Samsara 公式 Leadership",
+     "https://www.samsara.com/company/leadership"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
