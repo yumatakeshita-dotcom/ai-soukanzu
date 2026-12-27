@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "日本のVC投資先の役員(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "Luup",
+   "company_key": "vc_luup",
+   "what": "電動マイクロモビリティのシェアリング",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "岡井 大輝",
+     "role": "代表取締役CEO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Luup 公式 会社情報(メンバー)",
+       "https://luup.sc/company/"
+      ]
+     ]
+    },
+    {
+     "name": "向山 哲史",
+     "role": "取締役CFO(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Luup 公式 会社情報(メンバー)",
+       "https://luup.sc/company/"
+      ]
+     ]
+    },
+    {
+     "name": "牧田 涼太郎",
+     "role": "執行役員COO・共同創業(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Luup 公式 会社情報(メンバー)",
+       "https://luup.sc/company/"
+      ]
+     ]
+    },
+    {
+     "name": "岡田 直道",
+     "role": "CTO・共同創業(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Luup 公式 会社情報(メンバー)",
+       "https://luup.sc/company/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Luup 公式 会社情報(メンバー)",
+     "https://luup.sc/company/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Kyash",
+   "company_key": "vc_kyash",
+   "what": "デジタルウォレット・送金",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "鷹取 真一",
+     "role": "代表取締役社長・創業者(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Kyash 公式 会社概要",
+       "https://www.kyash.co/company"
+      ]
+     ]
+    },
+    {
+     "name": "鳥越 宏行",
+     "role": "取締役副社長(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Kyash 公式 会社概要",
+       "https://www.kyash.co/company"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Kyash 公式 会社概要",
+     "https://www.kyash.co/company"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
