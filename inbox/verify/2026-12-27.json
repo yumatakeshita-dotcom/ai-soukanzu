@@ -1,8 +1,87 @@
-{"date":"2026-12-27","checked":[
-{"what":"OpenAI・Coatueほか→Blue Origin(出資)","label":"100億ドル超(シリーズA)","result":"確認(評価額1,400億ドル超。Coatue・Bezos主導、Amazon・NVIDIA・OpenAIも参加)","src":["Blue Origin公式発表(2026/12/7)","https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"]},
-{"what":"Samsung Electronics・EQT Scaleup Europe Fund・PSG Equity・Advent・BlackRock運用ファンド・ルクセンブルク大公国→Mistral AI","label":"€30億(シリーズD)","result":"確認","src":["Mistral AI公式発表(2026/9/8)","https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier"]},
-{"what":"Georgian・G Squared・Prysm・Coatue・a16z・Craft・YC・Accenture・Okta・Databricks→Replit","label":"4億ドル","result":"確認(評価額90億ドル)","src":["Replit公式ブログ(2026/3/11)","https://replit.com/blog/replit-raises-400-million-dollars"]},
-{"what":"Paradigm・WCM・Layer Global・Valor・Fidelity→Zipline","label":"15億ドル","result":"確認(評価額215億ドル)","src":["Zipline公式発表(2026/11/5)","https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network"]},
-{"what":"QIA→Crusoe","label":"シリーズF 39億ドル","result":"確認(評価額309億ドル)","src":["Crusoe公式発表(2026/9/17)","https://crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"]},
-{"what":"The Boring Company 30億ドル(UAE主導)","label":"$30億","result":"見つからない(会社の公式ページは開けず、報道・出資者のサイトの転載のみ。今回は足していない)","src":["DBL Partners転載","https://dbl.vc/the-boring-company-series-d-funding-round-announcement"]}
-],"notes":"6件調べ5件確認。出資の線は site/data/investsrc.js に出典を足した(index.html の確かめ直し欄ではなく、前回までと同じ足し方)。"}
+{
+"date": "2026-12-27",
+"checked": [
+{
+"what": "OpenAI・Coatueほか→Blue Origin(出資)",
+"label": "100億ドル超(シリーズA)",
+"result": "確認(評価額1,400億ドル超。Coatue・Bezos主導、Amazon・NVIDIA・OpenAIも参加)",
+"src": [
+"Blue Origin公式発表(2026/12/7)",
+"https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
+]
+},
+{
+"what": "Samsung Electronics・EQT Scaleup Europe Fund・PSG Equity・Advent・BlackRock運用ファンド・ルクセンブルク大公国→Mistral AI",
+"label": "€30億(シリーズD)",
+"result": "確認",
+"src": [
+"Mistral AI公式発表(2026/9/8)",
+"https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier"
+]
+},
+{
+"what": "Georgian・G Squared・Prysm・Coatue・a16z・Craft・YC・Accenture・Okta・Databricks→Replit",
+"label": "4億ドル",
+"result": "確認(評価額90億ドル)",
+"src": [
+"Replit公式ブログ(2026/3/11)",
+"https://replit.com/blog/replit-raises-400-million-dollars"
+]
+},
+{
+"what": "Paradigm・WCM・Layer Global・Valor・Fidelity→Zipline",
+"label": "15億ドル",
+"result": "確認(評価額215億ドル)",
+"src": [
+"Zipline公式発表(2026/11/5)",
+"https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network"
+]
+},
+{
+"what": "QIA→Crusoe",
+"label": "シリーズF 39億ドル",
+"result": "確認(評価額309億ドル)",
+"src": [
+"Crusoe公式発表(2026/9/17)",
+"https://crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+]
+},
+{
+"what": "The Boring Company 30億ドル(UAE主導)",
+"label": "$30億",
+"result": "見つからない(会社の公式ページは開けず、報道・出資者のサイトの転載のみ。今回は足していない)",
+"src": [
+"DBL Partners転載",
+"https://dbl.vc/the-boring-company-series-d-funding-round-announcement"
+]
+},
+{
+"what": "Trace Capitalほか→Tenstorrent",
+"label": "$15億",
+"result": "確認(シリーズE、評価額62億ドル)",
+"src": [
+"Tenstorrent公式発表(2026/10/19)",
+"https://tenstorrent.com/newsroom/tenstorrent-announces-series-e"
+]
+},
+{
+"what": "Greenoaks・Benchmark→Sierra",
+"label": "約15億ドル・評価額約300億ドル",
+"result": "数字が違う(Sierra公式ブログ2026/11/23は17.5億ドル・評価額300億ドル、主導はGreenoaksとLightspeed。書き換えず、出典も足していない)",
+"src": [
+"Sierra公式ブログ",
+"https://sierra.ai/blog/series-f-30b"
+]
+},
+{
+"what": "The Boring Company 30億ドル(再確認)",
+"label": "$30億",
+"result": "一部のみ(SEC Form D 2026/9/10で約31.99億ドル販売・投資家141者は確認。出資者の名前は書かれていないため、各出資者の線には出典を足していない)",
+"src": [
+"SEC Form D(CIK 1737630)",
+"https://www.sec.gov/Archives/edgar/data/1737630/000173763026000003/0001737630-26-000003-index.html"
+]
+}
+],
+"notes": "9件調べ6件確認(続き分はTenstorrent)。Prometheusは公式ページが見つからず未確認。Meta人の動きは本人投稿URLのあるものが今回見つからず見送り。"
+}

@@ -152,6 +152,7 @@ const INVSRC_DS={
  v_rep400:['Replit公式ブログ(2026/3/11、4億ドル・評価額90億ドル。Georgian・G Squared・Prysm Capital・YC・Coatue・a16z・Craft Ventures・QIAなどと、Accenture・Databricks・Oktaの各ベンチャー部門が参加)','https://replit.com/blog/replit-raises-400-million-dollars','o'],
  v_zip15:['Zipline公式発表(2026/11/5、15億ドル・評価額215億ドル。Paradigm・WCM・Layer Globalが主導、Valor・Fidelityなどが参加)','https://www.zipline.com/newsroom/zipline-raises-1-5-billion-to-build-nationwide-drone-delivery-network','o'],
  v_crusf:['Crusoe公式発表(2026/9/17、シリーズF 39億ドル・評価額309億ドル。QIAなどが参加)','https://crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding','o'],
+ v_tens15:['Tenstorrent公式発表(2026/10/19、シリーズE 15億ドル・評価額62億ドル。Trace CapitalとInnovation Xが主導、ARK Invest・Fidelityなどが参加)','https://tenstorrent.com/newsroom/tenstorrent-announces-series-e','o'],
 };
 const INVSRC=[
  /* 2026/12/07 中国勢: Zhipuの上場目論見書で確かめた出資者(AlibabaとXiaomiは目論見書に見当たらず、出典は足していない) */
@@ -619,4 +620,10 @@ const INVSRC=[
  ['Valor Equity Partners','Zipline',['v_zip15'],'15億ドルに参加(Zipline公式発表)','2026/12/27'],
  ['Fidelity','Zipline',['v_zip15'],'15億ドルに参加(Zipline公式発表)','2026/12/27'],
  ['QIA','Crusoe',['v_crusf'],'シリーズF 39億ドルに参加(Crusoe公式発表・QIA公式発表)','2026/12/27'],
+
+ /* 2026/12/27 確かめ直し(毎週・続き): 公式発表で確かめた出資 */
+ ['Trace Capital','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに主導(Tenstorrent公式発表)','2026/12/27'],
+ ['Innovation X','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに主導(Tenstorrent公式発表)','2026/12/27'],
+ ['ARK Invest','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに参加(Tenstorrent公式発表)','2026/12/27'],
+ ['Fidelity','Tenstorrent',['v_tens15'],'シリーズE 15億ドルに参加(Tenstorrent公式発表)','2026/12/27'],
 ];
