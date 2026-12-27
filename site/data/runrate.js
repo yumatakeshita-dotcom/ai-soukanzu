@@ -29,7 +29,11 @@ const RUNRATE={
  ],src:[['Glean プレスリリース(2026-05-28、公式)','https://www.glean.com/press/glean-surpasses-300m-arr-unrivaled-enterprise-context-fuels-ai-adoption','o']]},
  databricks:{rows:[
   ['売上ペース(年換算の売上、run-rate)','80億ドル超','前年比+70%超(2026年7〜9月の四半期。会社の発表)','2026-12-16','決算の売上・利益ではなく、会社が公表した年換算の勢い。非上場のため決算書は公開されていない。同じ発表で、40億ドルの資金調達(評価額2,360億ドル、TPG主導)も発表。']
- ],src:[['Databricks プレスリリース(2026-12-16、公式)','https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year','o']]}
+ ],src:[['Databricks プレスリリース(2026-12-16、公式)','https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year','o']]},
+ st_lovable:{rows:[
+  ['年換算の売上(ARR)','1億ドル超','最初の100万ドルから8か月(会社の発表)','2025-07-23','決算の売上・利益ではなく、会社が公表した年換算の勢い。公式ブログの本文に「Today, Lovable officially passed $100m in ARR - in just 8 months since our first $1M」とある。その後の値(報道では2026年2月に4億ドル超)は会社の公式ページでは確かめられていないため載せていない。'],
+  ['年換算の売上(ARR)','1,000万ドル','2か月で到達(会社の発表。記事の見出しのみ)','2025-01-28','決算の売上・利益ではなく、会社が公表した年換算の勢い。公式ブログの見出し「Zero to $10M ARR in 2 months」で確かめた(本文に詳しい説明はない)。過去の数字。']
+ ],src:[['Lovable公式ブログ「$100M ARR & Lovable Agent」(2025-07-23、公式)','https://lovable.dev/blog/agent','o'],['Lovable公式ブログ「Zero to $10M ARR in 2 months」(2025-01-28、公式)','https://lovable.dev/blog/2025-01-29-zero-to-10m-arr-in-2-months','o']]}
 };
 function runrateHtml(){
   const R=RUNRATE[comp];if(!R)return '';
