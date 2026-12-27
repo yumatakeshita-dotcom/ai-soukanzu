@@ -80,8 +80,16 @@ def gemini_pick(items):
             lines = "\n".join(f"{i}: {x['t']}" for i, x in enumerate(chunk))
             prompt = ("次の見出しのうち、AI企業・半導体・AI向けの計算資源やデータセンター・スタートアップの資金調達や買収・"
                       "AI関連企業の幹部の人事に関係するものの番号だけを選び、JSONの数字の配列だけを返してください(例: [0,3,5])。\n" + lines)
-            r = g.gen({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0}})
-            m = re.search(r"\[[\d,\s]*\]", g.resp_text(r))
+            # 1回の失敗で全体を諦めず、2回までやり直す。だめなら全体をキーワード判定にもどす
+            m = None
+            for _try in range(2):
+                try:
+                    r = g.gen({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0}})
+                    m = re.search(r"\[[\d,\s]*\]", g.resp_text(r))
+                    if m:
+                        break
+                except Exception as e:
+                    print("Gemini選別の再試行:", str(e)[:80])
             if not m:
                 return None
             keep |= {b + i for i in json.loads(m.group(0)) if 0 <= i < len(chunk)}
