@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "日本の非上場会社の経営陣(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "Schoo",
+   "company_key": "vc_schoo",
+   "what": "オンライン学習",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "森 健志郎",
+     "role": "代表取締役社長CEO(公式経営陣紹介の表記)",
+     "prev": "",
+     "src": [
+      [
+       "Schoo 公式 経営陣紹介",
+       "https://corp.schoo.jp/company/boardmembers"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Schoo 公式 経営陣紹介",
+     "https://corp.schoo.jp/company/boardmembers"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "LexxPluss",
+   "company_key": "vc_lexxpluss",
+   "what": "自動搬送ロボット",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "阿蘓 将也",
+     "role": "ファウンダー兼CEO(公式会社概要の表記)",
+     "prev": "",
+     "src": [
+      [
+       "LexxPluss 公式 会社概要",
+       "https://lexxpluss.com/jp/about-us/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "LexxPluss 公式 会社概要",
+     "https://lexxpluss.com/jp/about-us/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "ROMS",
+   "company_key": "vc_roms",
+   "what": "物流・小売向け自動化",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "前野 洋介",
+     "role": "代表取締役(公式会社概要の表記)",
+     "prev": "",
+     "src": [
+      [
+       "ROMS 公式 会社概要",
+       "https://roms.inc/about-us"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "ROMS 公式 会社概要",
+     "https://roms.inc/about-us"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Facilo",
+   "company_key": "vc_facilo",
+   "what": "不動産仲介DX",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "市川 紘",
+     "role": "代表取締役CEO(公式会社概要の表記)",
+     "prev": "",
+     "src": [
+      [
+       "Facilo 公式 会社概要",
+       "https://www.facilo.jp/company/"
+      ]
+     ]
+    },
+    {
+     "name": "梅林 泰孝",
+     "role": "代表取締役CTO(公式会社概要の表記)",
+     "prev": "",
+     "src": [
+      [
+       "Facilo 公式 会社概要",
+       "https://www.facilo.jp/company/"
+      ]
+     ]
+    },
+    {
+     "name": "浅岡 純子",
+     "role": "取締役COO(公式会社概要の表記)",
+     "prev": "",
+     "src": [
+      [
+       "Facilo 公式 会社概要",
+       "https://www.facilo.jp/company/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Facilo 公式 会社概要",
+     "https://www.facilo.jp/company/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
