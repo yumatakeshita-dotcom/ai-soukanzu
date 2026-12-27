@@ -1,14 +1,15 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-25
+更新: 2026-12-27
 
-checked 705 / done 89 / unverified 51
+checked 708 / done 89 / unverified 52
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
+- 2026-12-23 NewsPicks Daily Briefing「【12月24日】AI時代「周回遅れ」のトヨタが反撃の狼煙 ほか」: 2026/12/27 協議段階: 日産がトヨタとエンジン分野で提携交渉・資本受け入れも視野(日経報道を時事・ロイター等が転載、12/23付)。トヨタは決定事項なし・資本提携は検討していないと説明。成立・公式発表なし
 - 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
 - 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
 - 2026-12-03 テレ東BIZ「フアンCEO公聴会前に書面公開 副社長「女性スパイがエヌビディア入社を希望」」: 入社希望の話は報道の確認が1件のみ・動きではない
