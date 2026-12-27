@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-27",
+ "kind": "moves",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分。",
+ "items": [
+  {
+   "name_en": "Dave Dugan",
+   "name_ja": "",
+   "from": "Meta(グローバルクライアント・エージェンシー担当VP)",
+   "to": "OpenAI",
+   "role": "グローバル広告ソリューション担当VP(COOのBrad Lightcapに報告)",
+   "date": "2026-03-23",
+   "note": "ChatGPT広告の本格化に向けた採用。複数の報道で一致(本人の投稿は未確認)。TBPNの題名の手がかりから確認。",
+   "src": [
+    [
+     "Skift(2026/03/23)",
+     "https://skift.com/2026/03/23/openai-gets-serious-about-chatgpt-ads-hires-former-meta-exec/"
+    ],
+    [
+     "Yahoo Finance",
+     "https://finance.yahoo.com/sectors/technology/articles/openai-hires-former-meta-executive-150400254.html"
+    ]
+   ],
+   "confidence": "報道",
+   "backfill": true,
+   "via": "backlog"
+  }
+ ]
+}

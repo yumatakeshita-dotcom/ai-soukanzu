@@ -2,7 +2,7 @@
 
 更新: 2026-12-27
 
-checked 711 / done 89 / unverified 49
+checked 719 / done 90 / todo 3 / unverified 50
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -37,6 +37,7 @@ checked 711 / done 89 / unverified 49
 - 2026-07-02 TBPN「SpaceX Phone, U.S. Stake in OpenAI, Jersey Mike's IPO | Andrew Collins」: 米国のOpenAI出資の具体(金額・相手)を今回確かめきれず
 - 2026-06-18 20VC「20VC: SpaceX Soars to $2.7TRN | Anthropic's Fable Banned by US Governm」: 未来日付の主張(Fable禁止等)を独立報道で確かめられていない
 - 2026-06-04 20VC「20VC: Anthropic Files to Go Public | Token Budgeting Panic Hits Corpor」: Cognition B調達は未確認
+- 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: Apple-Intelは予備合意の報道(WSJ 5/8)・正式発表なし。DeepSeekは0B超の調達報道だが出資者が報道で割れる。12/27
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: Abridge調達の日付・額の報道が未確認 / 2026-12-22再確認: 2026年の調達は見つからず、最新はSeries E(2025/6、$53億)
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認 / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
