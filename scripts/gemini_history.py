@@ -123,6 +123,22 @@ def usage_by_date():
     return u
 
 
+def active_dates():
+    # 検索の言葉の記録はなくても、調査をした記録がある日(Geminiの呼び出し成功、または inbox の各調査のその日のファイル)
+    ds = set()
+    for k, c in usage_by_date().items():
+        if c.get('ok'):
+            ds.add(k)
+    for sub in ('gemini', 'moves', 'money', 'vc', 'deep', 'world'):
+        for f in glob.glob(os.path.join(ROOT, 'inbox', sub, '20??-??-??*')):
+            b = os.path.basename(f)
+            if sub == 'gemini' and b.endswith(('_verified.json', '_verified.md')) is False and b.startswith('20'):
+                ds.add(b[:10])
+            elif sub != 'gemini':
+                ds.add(b[:10])
+    return ds
+
+
 def gap_rows(rs):
     # 最初の記録の日から今日までで、調査の記録がない日。理由は usage.jsonl で確かめられる分だけ書く
     import datetime
@@ -132,14 +148,17 @@ def gap_rows(rs):
     d0 = datetime.date.fromisoformat(ds[0])
     d1 = max(datetime.date.today(), datetime.date.fromisoformat(ds[-1]))
     u = usage_by_date()
+    act = active_dates()
     out = []
     d = d0
     while d <= d1:
         k = d.isoformat()
         if k not in ds:
             c = u.get(k) or {}
-            if c.get('ok'):
-                why = f"呼び出しは成功{c['ok']}回あるが、履歴に出る調査の記録はなし"
+            if k in act:
+                why = '調査あり(検索の言葉の記録なし)' + (f"・Gemini呼び出し成功{c['ok']}回" if c.get('ok') else '')
+            elif False:
+                why = ''
             elif c.get('429'):
                 why = f"Gemini側に断られた(429)記録が{c['429']}回"
             elif c:
@@ -172,7 +191,7 @@ def word_counts(rs, month=None):
 def streak_banner(rs):
     # 記録のない日が今日まで3日以上続いていたら、ページの先頭で知らせる(見張り役とは別に、このページだけの表示)
     import datetime
-    gaps = [k for k, _ in gap_rows(rs)]
+    gaps = [k for k, w in gap_rows(rs) if not w.startswith('調査あり')]
     today = datetime.date.today()
     n = 0
     d = today
@@ -181,7 +200,7 @@ def streak_banner(rs):
         d -= datetime.timedelta(days=1)
     if n < 3:
         return ''
-    return f'<p class="ng">注意: このページに出る調査の記録(検索の言葉つき)がない日が今日まで{n}日続いています。理由は下の「調査がない日」で確かめられる分だけ載せています。</p>'
+    return f'<p class="ng">注意: どの調査の記録もない日が今日まで{n}日続いています。理由は下の「調査がない日」で確かめられる分だけ載せています。</p>'
 
 
 def month_html(rs):
@@ -199,10 +218,10 @@ def month_html(rs):
 def summary_html(rs):
     gaps = gap_rows(rs)
     q, c = word_counts(rs)
-    g = ''.join(f'<li><b>{esc(k)}</b> 調査の記録なし({esc(w)})</li>' for k, w in gaps[-20:]) or '<li class="m">なし</li>'
+    g = ''.join(f'<li><b>{esc(k)}</b> {esc(w) if w.startswith('調査あり') else '調査の記録なし(' + esc(w) + ')'}</li>' for k, w in gaps[-20:]) or '<li class="m">なし</li>'
     qh = ''.join(f'<li>{esc(a)}:{b}回</li>' for a, b in q) or '<li class="m">なし</li>'
     ch = ''.join(f'<li>{esc(a)}:{b}件</li>' for a, b in c) or '<li class="m">なし</li>'
-    return ('<details><summary>調査がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
+    return ('<details><summary>検索の言葉の記録がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
             '<details><summary>よく調べられた会社(検索の言葉の頭の単語・上位15)</summary><ul>' + qh + '</ul></details>'
             '<details><summary>候補によく出た会社(上位15)</summary><ul>' + ch + '</ul></details>' + month_html(rs))
 
