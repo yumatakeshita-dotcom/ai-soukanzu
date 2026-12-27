@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "日本の非上場会社の経営陣(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "TRUSTDOCK",
+   "company_key": "vc_trustdock",
+   "what": "eKYC・デジタル本人確認",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "千葉 孝浩",
+     "role": "代表取締役 執行役員CEO(公式企業情報の表記)",
+     "prev": "",
+     "src": [
+      [
+       "TRUSTDOCK 公式 企業情報",
+       "https://biz.trustdock.io/company"
+      ]
+     ]
+    },
+    {
+     "name": "肥後 彰秀",
+     "role": "取締役 執行役員CISO(公式企業情報の表記)",
+     "prev": "",
+     "src": [
+      [
+       "TRUSTDOCK 公式 企業情報",
+       "https://biz.trustdock.io/company"
+      ]
+     ]
+    },
+    {
+     "name": "草嶋 健介",
+     "role": "取締役 執行役員CFO(公式企業情報の表記)",
+     "prev": "",
+     "src": [
+      [
+       "TRUSTDOCK 公式 企業情報",
+       "https://biz.trustdock.io/company"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "TRUSTDOCK 公式 企業情報",
+     "https://biz.trustdock.io/company"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "BizteX",
+   "company_key": "vc_biztex",
+   "what": "業務自動化(RPA・iPaaS)",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "嶋田 光敏",
+     "role": "代表取締役 Founder/CEO(公式会社案内の表記)",
+     "prev": "",
+     "src": [
+      [
+       "BizteX 公式 会社案内",
+       "https://www.biztex.co.jp/company/"
+      ]
+     ]
+    },
+    {
+     "name": "田島 聡一",
+     "role": "社外取締役(公式会社案内ボードメンバーの表記)",
+     "prev": "",
+     "src": [
+      [
+       "BizteX 公式 会社案内",
+       "https://www.biztex.co.jp/company/"
+      ]
+     ]
+    },
+    {
+     "name": "鈴木 琢巳",
+     "role": "社外取締役(公式会社案内ボードメンバーの表記)",
+     "prev": "",
+     "src": [
+      [
+       "BizteX 公式 会社案内",
+       "https://www.biztex.co.jp/company/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "BizteX 公式 会社案内",
+     "https://www.biztex.co.jp/company/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
