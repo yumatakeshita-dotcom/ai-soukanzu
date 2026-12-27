@@ -312,6 +312,15 @@ def to_md(now, rows):
     L = [f'# 見張り役の記録 {now:%Y-%m-%d %H:%M}(日本時間)', '',
          f'**結果: ' + ('問題あり' if prob else ('注意あり' if warn else 'すべて順調')) + f'**(問題 {len(prob)} / 注意 {len(warn)} / OK {sum(r[0]=="OK" for r in rows)})', '',
          '| 判定 | 項目 | ひとこと |', '|---|---|---|']
+    # 全体停止の1行(2026/12/27追加。足すだけ・表の行は消さない): 問題が8件以上で、毎朝の更新も止まっているとき
+    try:
+        import re, datetime as _dt
+        m = next((re.search(r'LAST_CHECK = (\d{4}-\d{2}-\d{2})', r[2]) for r in prob if r[1].endswith('毎朝の更新(6:43)') and 'LAST_CHECK' in r[2]), None)
+        if m and len(prob) >= 8:
+            d = (now.date() - _dt.date.fromisoformat(m.group(1))).days
+            L.insert(4, f'**全体停止の疑い: 毎朝の更新が {d} 日止まっています**(問題 {len(prob)} 件の多くは同じ原因。まず再開を待つ)。'); L.insert(5, '')
+    except Exception:
+        pass
     for r in sorted(rows, key=lambda r: ['問題', '注意', 'OK', '時刻前'].index(r[0])):
         L.append(f'| {r[0]} | {r[1]} | {r[2]} |')
     if now.weekday() == 0:  # 月曜は、先週のGemini使用回数・やり直し・宿題リストの消化を付ける(2026/11/20追加)
