@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-28",
+ "kind": "money",
+ "topic": "Geminiの枠切れ分(組2・4・5をWebSearchで)",
+ "items": [
+  {
+   "from": "Brick & Mortar Ventures・NEA(共同リード)・Coral Capital",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "23億円(シリーズA、約1,500万ドル)",
+   "date": "2026-12-25",
+   "note": "建設資材の積算・見積・受発注を自動化するAI「AISekisan Platform」の会社。会社の公式発表(PR TIMES)と自社サイトの本文で、金額・共同リード・日付を確認。",
+   "quote": "",
+   "src": [["H2Corporation公式(2026/12/25)", "https://www.h2corporation.co.jp/post/series-a-announcement"], ["PR TIMES(2026/12/25)", "https://prtimes.com/main/html/rd/p/000000005.000148057.html"]],
+   "confidence": "公式",
+   "via": "websearch"
+  },
+  {
+   "from": "ケイツーインベストメント・レジェンドキャピタル・クラフトン・NOW IB Capital・ピノパートナーズ・未来アセットベンチャー投資・DSCインベストメント・サジェパートナーズ(韓国語表記からの読み。名前の英語表記は未確認)",
+   "to": "Dalpha(달파、韓国)",
+   "kind": "出資",
+   "amount": "470億ウォン(シリーズA、累計603億ウォン)",
+   "date": "2026-12-21",
+   "note": "人の行動を予測・シミュレーションする「ソーシャル・ワールドモデル」の会社。韓国の報道(韓国経済 Hansbiz)の本文で金額・投資家・日付を確認。会社の公式発表は未確認で報道ベース。ドル換算(約3,500万ドル)は一部媒体の換算で未確認。",
+   "quote": "",
+   "src": [["Hansbiz(2026/12/21)", "http://www.hansbiz.co.kr/news/articleView.html?idxno=896522"]],
+   "confidence": "報道",
+   "via": "websearch"
+  },
+  {
+   "from": "RDI Fund・SIDBI(インド側の主な出資者)",
+   "to": "Blume Ventures(Fund V)",
+   "kind": "出資",
+   "amount": "2,400クロール・ルピー(約2.6億ドル、ファンド最終クローズ)",
+   "date": "2026-12-18",
+   "note": "インドのVC Blume Venturesが第5号ファンドを最終クローズ。DeepTech Indiaの記事本文(12/20付)で金額とRDI Fund・SIDBIの主導を確認。発表日12/18は他の報道・一覧の記載で、本文では未確認。Blume自身の発表は未確認で報道ベース。",
+   "quote": "",
+   "src": [["DeepTech India(2026/12/20)", "https://thedeeptech.in/article/blume-ventures-closes-its-fifth-fund-at-2-400-crore-with-the-rdi-fund-and-sidbi-leading-its-indian-investors"]],
+   "confidence": "報道",
+   "via": "websearch"
+  }
+ ]
+}

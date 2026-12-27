@@ -1740,8 +1740,8 @@
    "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
    "priority": 12,
    "status": "調査済",
-   "last_researched": "2026-12-25",
-   "attempts": 1,
+   "last_researched": "2026-12-28",
+   "attempts": 2,
    "history": [
     {
      "date": "2026-12-25",
@@ -1749,6 +1749,14 @@
      "method": "WebSearch",
      "file": "inbox/money/2026-12-25-websearch.json",
      "note": "Mujin",
+     "items": 1
+    },
+    {
+     "date": "2026-12-28",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-28-websearch.json",
+     "note": "H2Corporation(公式で確認)",
      "items": 1
     }
    ],
@@ -1760,9 +1768,9 @@
    "theme": "アジアのAI資金調達",
    "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
    "priority": 12,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 1,
+   "status": "調査済",
+   "last_researched": "2026-12-28",
+   "attempts": 2,
    "history": [
     {
      "date": "2026-12-25",
@@ -1771,6 +1779,14 @@
      "file": "",
      "note": "集計サイトのみ",
      "items": 0
+    },
+    {
+     "date": "2026-12-28",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-28-websearch.json",
+     "note": "Dalpha(報道ベース)",
+     "items": 1
     }
    ],
    "added": "2026-12-25"
@@ -1781,9 +1797,9 @@
    "theme": "VC・ファンド大型案件",
    "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
    "priority": 12,
-   "status": "未",
-   "last_researched": null,
-   "attempts": 1,
+   "status": "調査済",
+   "last_researched": "2026-12-28",
+   "attempts": 2,
    "history": [
     {
      "date": "2026-12-25",
@@ -1792,6 +1808,14 @@
      "file": "",
      "note": "Mettle金額不一致",
      "items": 0
+    },
+    {
+     "date": "2026-12-28",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-28-websearch.json",
+     "note": "Blume Fund V(報道ベース)",
+     "items": 1
     }
    ],
    "added": "2026-12-25"
