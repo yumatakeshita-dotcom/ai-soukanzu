@@ -67,10 +67,13 @@ def state_of(it, verify):
 
 
 def to_md(rs):
+    gp = gap_rows(rs)
     L = ['# Geminiの調べ方の履歴', '',
          'Gemini API で調べたときに、Geminiが**自分で打った検索の言葉**、**見たページ**、**出てきた候補**を日付ごとに並べた目次です。',
          'GeminiアプリやNotebookLMの履歴には出ないため、ここに残しています(`python3 scripts/gemini_history.py` で自動で作り直し)。',
          '見やすい版: inbox/gemini/history.html(共有リンクにも公開)', '']
+    if gp:
+        L += ['## 調査の記録がない日(最近20日分)', ''] + [f'- {k}: {w}' for k, w in gp[-20:]] + ['']
     for r in sorted(rs, key=lambda x: x['id'], reverse=True):
         p = r.get('process') or {}
         L += [f"## {r['id']}　{r.get('topic','')}", '', f"- モデル: {r.get('model') or '(不明)'}　/　候補 {len(r.get('items') or [])}件" + (f"　/　{r['note']}" if r.get('note') else ''), '']
@@ -104,6 +107,77 @@ a{color:var(--accent)}.q{display:inline-block;background:var(--bg);border:1px so
 </style>''')
 
 
+def usage_by_date():
+    # usage.jsonl(呼び出しの記録)から、日ごとの結果の数を数える。読むだけ
+    import collections
+    u = collections.defaultdict(collections.Counter)
+    try:
+        for l in open(os.path.join(GDIR, 'usage.jsonl'), encoding='utf-8'):
+            try:
+                d = json.loads(l)
+                u[d['at'][:10]][d.get('result', '')] += 1
+            except Exception:
+                pass
+    except Exception:
+        pass
+    return u
+
+
+def gap_rows(rs):
+    # 最初の記録の日から今日までで、調査の記録がない日。理由は usage.jsonl で確かめられる分だけ書く
+    import datetime
+    ds = sorted({r['date'] for r in rs if re.match(r'\d{4}-\d\d-\d\d$', r.get('date') or '')})
+    if not ds:
+        return []
+    d0 = datetime.date.fromisoformat(ds[0])
+    d1 = max(datetime.date.today(), datetime.date.fromisoformat(ds[-1]))
+    u = usage_by_date()
+    out = []
+    d = d0
+    while d <= d1:
+        k = d.isoformat()
+        if k not in ds:
+            c = u.get(k) or {}
+            if c.get('ok'):
+                why = f"呼び出しは成功{c['ok']}回あるが、履歴に出る調査の記録はなし"
+            elif c.get('429'):
+                why = f"Gemini側に断られた(429)記録が{c['429']}回"
+            elif c:
+                why = '呼び出しの記録: ' + '、'.join(f'{a}={b}回' for a, b in c.items())
+            else:
+                why = '呼び出しの記録なし。理由は記録からは分からない'
+            out.append((k, why))
+        d += datetime.timedelta(days=1)
+    return out
+
+
+def word_counts(rs):
+    # よく調べられる会社: 検索の言葉の頭の単語と、候補の会社名を数える
+    import collections
+    q = collections.Counter()
+    c = collections.Counter()
+    for r in rs:
+        for w in (r.get('process') or {}).get('queries') or []:
+            t = w.split()
+            if t:
+                q[t[0]] += 1
+        for it in r.get('items') or []:
+            if it.get('会社名'):
+                c[it['会社名']] += 1
+    return q.most_common(15), c.most_common(15)
+
+
+def summary_html(rs):
+    gaps = gap_rows(rs)
+    q, c = word_counts(rs)
+    g = ''.join(f'<li><b>{esc(k)}</b> 調査の記録なし({esc(w)})</li>' for k, w in gaps[-20:]) or '<li class="m">なし</li>'
+    qh = ''.join(f'<li>{esc(a)}:{b}回</li>' for a, b in q) or '<li class="m">なし</li>'
+    ch = ''.join(f'<li>{esc(a)}:{b}件</li>' for a, b in c) or '<li class="m">なし</li>'
+    return ('<details><summary>調査がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
+            '<details><summary>よく調べられた会社(検索の言葉の頭の単語・上位15)</summary><ul>' + qh + '</ul></details>'
+            '<details><summary>候補によく出た会社(上位15)</summary><ul>' + ch + '</ul></details>')
+
+
 def to_html(rs):
     B = []
     for i, r in enumerate(sorted(rs, key=lambda x: x['id'], reverse=True)):
@@ -122,7 +196,7 @@ def to_html(rs):
     return ('<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Gemini調査の履歴</title>' + CSS + '</head><body><div class="wrap"><h1>Gemini調査の履歴</h1>'
             '<p>Gemini API の調査で、Geminiが打った検索の言葉・見たページ・出てきた候補を日付ごとに残しています。毎朝8:23の調査のあとに自動で増えます。</p>'
-            + ''.join(B) + '</div></body></html>')
+            + summary_html(rs) + ''.join(B) + '</div></body></html>')
 
 
 def build():
