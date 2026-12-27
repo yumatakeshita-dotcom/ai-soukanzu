@@ -531,3 +531,12 @@
 @AppliedInt | money,deep | 自動運転向けAIのApplied Intuition公式
 @Stockmark_japan | money,deep | 日本のAI企業ストックマーク公式
 @DustHQ | money,deep | 企業向けAIエージェントDust公式
+
+# --- 自動で追加 (2026-12-28) --- x_check.py は中身を返さず、WebSearchでXの公式・本人のプロフィールと投稿を確認
+@Zai_org | money,deep | 中国AI Z.ai(旧Zhipu)公式。香港上場
+@LangChainAI | money,deep | AIエージェント基盤LangChain公式
+@weights_biases | money,deep | AI開発基盤W&B公式。CoreWeave傘下
+@MTemkin | vc,money | TechCrunch記者。VC・スタートアップ担当
+@SansanJapan | money,deep | 日本の上場SaaS Sansan公式。AI機能
+@freeeDevelopers | deep,money | freee開発者向け公式。AI連携
+@Yosuke0630 | money,deep | マネーフォワードCEO辻庸介氏本人
