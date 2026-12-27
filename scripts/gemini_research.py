@@ -198,13 +198,13 @@ def resp_text(resp):
 USAGE = os.path.join(OUT_DIR, 'usage.jsonl')
 
 
-def usage_log(model_name, result, resp=None):
+def usage_log(model_name, result, resp=None, grounded=None):
     try:
         um = (resp or {}).get('usageMetadata') or {}
         os.makedirs(OUT_DIR, exist_ok=True)
         with open(USAGE, 'a', encoding='utf-8') as f:
             f.write(json.dumps({'at': datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'), 'model': model_name,
-                                'result': result, 'in': um.get('promptTokenCount'), 'out': um.get('candidatesTokenCount')},
+                                'result': result, 'in': um.get('promptTokenCount'), 'out': um.get('candidatesTokenCount'), **({'grounded': grounded} if grounded is not None else {})},
                                ensure_ascii=False) + '\n')
     except Exception:
         pass
@@ -254,10 +254,10 @@ def daily_max():
         return DEFAULT_DAILY_MAX
 
 
-REFUSED_MAX_GROUNDED = 12  # 2026/12/23: 検索つきで断られた(429)回数がこれに達したら、その日は検索つきを止める(検索なしは続ける)
+REFUSED_MAX_GROUNDED = 4  # 2026/12/27: 12→4(全モデル1周分)。1周で全部断られたら、その日の検索つきは止める。 2026/12/23: 検索つきで断られた(429)回数がこれに達したら、その日は検索つきを止める(検索なしは続ける)
 
 
-def calls_today(results=None):
+def calls_today(results=None, grounded=None):
     """今日(日本時間)の呼び出し回数。上限に止められた記録(cap)と、枠切れで断られた記録(429)は数えない
     (2026/12/23: 断られた呼び出しが1日19回を使い切り、検索なしの見出し選別まで止めていたため)。
     results を渡すと、その結果の記録だけ数える。"""
@@ -270,6 +270,8 @@ def calls_today(results=None):
         try:
             e = json.loads(ln)
             ok = (e.get('result') in results) if results else (e.get('result') not in ('cap', '429'))
+            if grounded is not None and e.get('grounded') is not grounded:
+                ok = False
             if ok and datetime.datetime.fromisoformat(e['at']).astimezone(jst).date() == today:
                 n += 1
         except Exception:
@@ -281,7 +283,7 @@ BUSY_WAITS = [20, 60, 120]  # 2026/11/19: 混雑(503・500)のときは時間を
 
 def gen(body):
     cap = daily_max()
-    if body.get('tools') and calls_today(('429',)) >= REFUSED_MAX_GROUNDED:
+    if body.get('tools') and calls_today(('429',), True) >= REFUSED_MAX_GROUNDED:
         usage_log('-', 'cap')
         raise QuotaExhausted('今日は検索つきの呼び出しが断られ続けているため、検索つきは止めました(検索なしは使えます)')
     if cap > 0 and calls_today() >= cap:
@@ -300,7 +302,7 @@ def gen(body):
                 return r
             except RuntimeError as e:
                 last = e
-                usage_log(m, next((c for c in ('429', '503', '500', '404') if f' {c}' in str(e)), 'error'))
+                usage_log(m, next((c for c in ('429', '503', '500', '404') if f' {c}' in str(e)), 'error'), grounded=bool(body.get('tools')))
                 if (' 503' in str(e) or ' 500' in str(e)) and i < len(BUSY_WAITS):
                     print(f'[{m}] 混雑のため {BUSY_WAITS[i]}秒待ってやり直す', file=sys.stderr)
                     time.sleep(BUSY_WAITS[i])
