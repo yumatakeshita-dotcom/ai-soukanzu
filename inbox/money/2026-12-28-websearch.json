@@ -11,7 +11,16 @@
    "date": "2026-12-25",
    "note": "建設資材の積算・見積・受発注を自動化するAI「AISekisan Platform」の会社。会社の公式発表(PR TIMES)と自社サイトの本文で、金額・共同リード・日付を確認。",
    "quote": "",
-   "src": [["H2Corporation公式(2026/12/25)", "https://www.h2corporation.co.jp/post/series-a-announcement"], ["PR TIMES(2026/12/25)", "https://prtimes.com/main/html/rd/p/000000005.000148057.html"]],
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ],
+    [
+     "PR TIMES(2026/12/25)",
+     "https://prtimes.com/main/html/rd/p/000000005.000148057.html"
+    ]
+   ],
    "confidence": "公式",
    "via": "websearch"
   },
@@ -23,7 +32,12 @@
    "date": "2026-12-21",
    "note": "人の行動を予測・シミュレーションする「ソーシャル・ワールドモデル」の会社。韓国の報道(韓国経済 Hansbiz)の本文で金額・投資家・日付を確認。会社の公式発表は未確認で報道ベース。ドル換算(約3,500万ドル)は一部媒体の換算で未確認。",
    "quote": "",
-   "src": [["Hansbiz(2026/12/21)", "http://www.hansbiz.co.kr/news/articleView.html?idxno=896522"]],
+   "src": [
+    [
+     "Hansbiz(2026/12/21)",
+     "http://www.hansbiz.co.kr/news/articleView.html?idxno=896522"
+    ]
+   ],
    "confidence": "報道",
    "via": "websearch"
   },
@@ -35,8 +49,51 @@
    "date": "2026-12-18",
    "note": "インドのVC Blume Venturesが第5号ファンドを最終クローズ。DeepTech Indiaの記事本文(12/20付)で金額とRDI Fund・SIDBIの主導を確認。発表日12/18は他の報道・一覧の記載で、本文では未確認。Blume自身の発表は未確認で報道ベース。",
    "quote": "",
-   "src": [["DeepTech India(2026/12/20)", "https://thedeeptech.in/article/blume-ventures-closes-its-fifth-fund-at-2-400-crore-with-the-rdi-fund-and-sidbi-leading-its-indian-investors"]],
+   "src": [
+    [
+     "DeepTech India(2026/12/20)",
+     "https://thedeeptech.in/article/blume-ventures-closes-its-fifth-fund-at-2-400-crore-with-the-rdi-fund-and-sidbi-leading-its-indian-investors"
+    ]
+   ],
    "confidence": "報道",
+   "via": "websearch"
+  },
+  {
+   "from": "(出資者名は非公表)",
+   "to": "Mudita Venture Partners(Fund II)",
+   "kind": "出資",
+   "amount": "ファンド総額1.2億ドル(最終クローズ。第1号の3倍)",
+   "date": "2026-12-03",
+   "note": "デトロイトのVC。AIファーストのB2Bソフトのシード〜シリーズAに1〜250万ドルずつ。すでにFund IIから16社に出資。会社の発表文(ACCESS Newswire配信、Yahoo Financeの転載を開いて確認)。発表日はこの配信の12/3。DBusinessの記事は11/30付で日付が分かれる。出資者(LP)は書かれていない。",
+   "quote": "",
+   "src": [
+    [
+     "Mudita Venture Partners発表(ACCESS Newswire、2026/12/3)",
+     "https://finance.yahoo.com/technology/ai/articles/mudita-venture-partners-closes-120-164900322.html"
+    ],
+    [
+     "DBusiness(2026/11/30)",
+     "https://www.dbusiness.com/daily-news/mudita-venture-partners-in-detroit-closes-120m-fund-ii-focus-on-transformative-ai/"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "websearch"
+  },
+  {
+   "from": "EIF・EBRD・IFC・PFR(ポーランド開発基金)・BGK・Erste Asset Management・PZU ほか",
+   "to": "Cogito Capital Partners(Cogito Fund II)",
+   "kind": "出資",
+   "amount": "ファンド総額1.8億ユーロ(約2億ドル、最終クローズ)",
+   "date": "2026-12-17",
+   "note": "ワルシャワとニューヨークの成長期テック向けVC。当初の目標1.25億ユーロを超えて最終クローズ。会社の公式発表(cogitocap.com、12/17付)の本文で金額・出資者・日付を確認。各出資者の金額は非公開。",
+   "quote": "",
+   "src": [
+    [
+     "Cogito Capital公式(2026/12/17)",
+     "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/"
+    ]
+   ],
+   "confidence": "公式",
    "via": "websearch"
   }
  ]
