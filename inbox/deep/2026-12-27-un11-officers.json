@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC・アクセラレーターの代表(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "Accel",
+   "company_key": "vc_accel",
+   "what": "ベンチャーキャピタル",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Jim Swartz",
+     "role": "共同創業者(1983年、公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Accel 公式 Team",
+       "https://www.accel.com/team/jim-swartz"
+      ]
+     ]
+    },
+    {
+     "name": "Arthur Patterson",
+     "role": "共同創業者(1983年、公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Accel 公式 Team",
+       "https://www.accel.com/team/jim-swartz"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Accel 公式 Team",
+     "https://www.accel.com/team/jim-swartz"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Insight Partners",
+   "company_key": "vc_insightventurepartne",
+   "what": "ベンチャー・PE投資",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Jeff Horing",
+     "role": "共同創業者(1995年)・マネージングディレクター(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Insight Partners 公式 Team",
+       "https://www.insightpartners.com/team/jeff-horing/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Insight Partners 公式 Team",
+     "https://www.insightpartners.com/team/jeff-horing/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Index Ventures",
+   "company_key": "vc_indexventures",
+   "what": "ベンチャーキャピタル",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Danny Rimer",
+     "role": "パートナー(公式ページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Index Ventures 公式 Team",
+       "https://www.indexventures.com/team/danny-rimer/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Index Ventures 公式 Team",
+     "https://www.indexventures.com/team/danny-rimer/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Founder Institute",
+   "company_key": "vc_founderinstitute",
+   "what": "プレシード・アクセラレーター",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Adeo Ressi",
+     "role": "共同創業者・会長(公式記事の表記)",
+     "prev": "",
+     "src": [
+      [
+       "Founder Institute 公式 記事",
+       "https://fi.co/insight/who-is-adeo-ressi"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Founder Institute 公式 記事",
+     "https://fi.co/insight/who-is-adeo-ressi"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
