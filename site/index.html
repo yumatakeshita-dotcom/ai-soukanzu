@@ -37628,12 +37628,18 @@ function cfDiff(v){return v>0?`<span style="color:var(--uses);font-weight:700">+
 /* 売上・利益の「理由」の確認状況(data/earnings.js の EARN を数える。2026/12/27追加) */
 function cfEarnNote(){
   if(typeof EARN==='undefined')return '';
-  let tot=0,unread=0,searched=0,cos=0,nodesc=0;const lst=[];
-  for(const k in EARN){const r=EARN[k].rows||[];if(!r.length)continue;cos++;let u=0,sr=0;r.forEach(x=>{tot++;const t=String(x[4]);if(t.indexOf('理由は未確認')===0){unread++;u++;if(/説明資料も探した|公開ページが見つからなかった|公開が見つからず/.test(t)){searched++;sr++}}else if(t.indexOf('説明なし')===0)nodesc++});if(u){const sc=(EARN[k].src&&EARN[k].src[0]&&EARN[k].src[0][0])||k;lst.push({k,u,sr,n:r.length,nm:sc.replace(/\s*\d{4}年.*$/,'').replace(/\s*\(\d{4}\/.*$/,'')})}}
-  lst.sort((x,y)=>y.u-x.u||(x.nm>y.nm?1:-1));
+  let tot=0,unread=0,searched=0,cos=0,nodesc=0;const lst=[],ndl=[];
+  for(const k in EARN){const r=EARN[k].rows||[];if(!r.length)continue;cos++;let u=0,sr=0,nd=0;r.forEach(x=>{tot++;const t=String(x[4]);if(t.indexOf('理由は未確認')===0){unread++;u++;if(/説明資料も探した|公開ページが見つからなかった|公開が見つからず/.test(t)){searched++;sr++}}else if(t.indexOf('説明なし')===0){nodesc++;nd++}});if(nd){const sc0=(EARN[k].src&&EARN[k].src[0]&&EARN[k].src[0][0])||k;ndl.push({k,nd,n:r.length,jp:k.indexOf('jp_')===0,nm:sc0.replace(/\s*\d{4}年.*$/,'').replace(/\s*\(\d{4}\/.*$/,'')})}if(u){const sc=(EARN[k].src&&EARN[k].src[0]&&EARN[k].src[0][0])||k;lst.push({k,u,sr,n:r.length,nm:sc.replace(/\s*\d{4}年.*$/,'').replace(/\s*\(\d{4}\/.*$/,'')})}}
+  lst.sort((x,y)=>y.u-x.u||(x.nm>y.nm?1:-1));ndl.sort((x,y)=>y.nd-x.nd||(x.nm>y.nm?1:-1));
   if(!tot)return '';
   const ok=tot-unread;
-  return `<p class="meta" style="margin:0 0 12px;max-width:70ch;font-size:13px"><b>売上・利益の理由の確認状況</b>(${cos}社・${tot.toLocaleString()}項目): 会社の資料で理由を確かめた(資料に理由が無いと確かめたものも含む)のは${ok.toLocaleString()}項目。まだ確かめられていない「理由は未確認」は${unread.toLocaleString()}項目で、そのうち${searched.toLocaleString()}項目は会社の説明資料も探したが見つからなかったもの(資料なし)です。決算発表・短信・説明資料などを読んで、理由の文がないと確かめた「説明なし」は${nodesc.toLocaleString()}項目あります。</p>`+cfEarnList(lst);
+  return `<p class="meta" style="margin:0 0 12px;max-width:70ch;font-size:13px"><b>売上・利益の理由の確認状況</b>(${cos}社・${tot.toLocaleString()}項目): 会社の資料で理由を確かめた(資料に理由が無いと確かめたものも含む)のは${ok.toLocaleString()}項目。まだ確かめられていない「理由は未確認」は${unread.toLocaleString()}項目で、そのうち${searched.toLocaleString()}項目は会社の説明資料も探したが見つからなかったもの(資料なし)です。決算発表・短信・説明資料などを読んで、理由の文がないと確かめた「説明なし」は${nodesc.toLocaleString()}項目あります。</p>`+cfEarnList(lst)+cfNoDescList(ndl);
+}
+function cfNoDescList(lst){
+  if(!lst.length)return '';
+  const jp=lst.filter(x=>x.jp).length,ot=lst.length-jp;
+  const item=x=>`<li data-g="${x.jp?'jp':'ot'}" style="display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;border:1px solid var(--line);border-radius:6px;padding:5px 8px;background:var(--surface)">${(typeof COMPANIES!=='undefined'&&COMPANIES[x.k])?`<a href="#" data-ek="${kkEsc(x.k)}" style="color:var(--invest);font-weight:700;overflow-wrap:anywhere">${kkEsc(x.nm)}</a>`:`<span style="font-weight:700;overflow-wrap:anywhere">${kkEsc(x.nm)}</span>`}<span class="meta" style="font-size:12px">説明なし ${x.nd}/${x.n}項目</span></li>`;
+  return `<details class="cfe cfe2" style="margin:0 0 14px;max-width:900px"><summary style="cursor:pointer;font-size:13px;font-weight:700">「説明なし」の項目がある会社の一覧(${lst.length}社)を見る</summary><p class="meta" style="font-size:12px;margin:6px 0">会社の資料(決算発表・短信・説明資料など)を読んで、増減の理由の文がないと確かめた項目です。推測では埋めていません。会社名を押すと、その会社の図を開きます(図のない会社は押せません)。</p><div class="cfe-bar" role="group" aria-label="絞り込み" style="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px;font-size:13px">${[['all','すべて('+lst.length+'社)'],['jp','日本の会社('+jp+'社)'],['ot','米国など('+ot+'社)']].map(([v,t],i)=>`<button type="button" data-f="${v}" aria-pressed="${i===0}">${t}</button>`).join('')}</div><ul class="cfe-ul" style="list-style:none;margin:0;padding:0;display:grid;gap:4px;max-height:360px;overflow:auto;font-size:13px">${lst.map(item).join('')}</ul></details>`;
 }
 function cfEarnList(lst){
   if(!lst.length)return '';
@@ -37673,7 +37679,7 @@ function cfListRender(rows){
    <span class="meter" aria-hidden="true"><i style="width:${x.f*100/x.tot}%;background:var(--invest)"></i><i style="width:${x.o*100/x.tot}%;background:var(--active)"></i><i style="width:${x.s*100/x.tot}%;background:var(--pink)"></i><i style="width:${x.r*100/x.tot}%;background:var(--left);opacity:.55"></i></span>
    <span class="cnt">${x.o?cfBadge('o')+x.o:''} ${x.f?cfBadge('f')+x.f:''} ${x.s?cfBadge('s')+x.s:''} <span>参考(報道など) ${x.r}</span><a href="#" data-k="${kkEsc(x.k)}">確かな版を見る ▸</a></span></li>`).join('')}</ol>`;
   FEEDEL.querySelectorAll('.cfl-bar button').forEach(b=>b.addEventListener('click',()=>{cfListSort=b.dataset.s;cfListRender(rows)}));
-  FEEDEL.querySelectorAll('.cfe-bar button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));b.closest('.cfe').querySelectorAll('.cfe-ul li').forEach(li=>{li.style.display=(f==='all'||(f==='nd')===(li.dataset.nd==='1'))?'flex':'none'})}));
+  FEEDEL.querySelectorAll('.cfe-bar button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));b.closest('.cfe').querySelectorAll('.cfe-ul li').forEach(li=>{li.style.display=(f==='all'||(li.dataset.g?li.dataset.g===f:(f==='nd')===(li.dataset.nd==='1')))?'flex':'none'})}));
   FEEDEL.querySelectorAll('.cfe a[data-ek]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();build(a.dataset.ek)}));
   FEEDEL.querySelectorAll('.cfl a[data-k]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();build(a.dataset.k);kkShow()}));
 }
