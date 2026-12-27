@@ -1,0 +1,61 @@
+{
+ "new": [
+  {
+   "company": "OpenAI",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "text": "A Sonnet for Another Machine Safety and Alignment Dec 23, 2026"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+   "text": "Backpropagation-Free Challenge: Pretrain an LLM on CPU With EGNIUM FINAL-Bench • 1 day ago • 8"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/lerobot/streaming-dataloader",
+   "text": "Streaming 100 TB+ Robot Datasets lerobot • 5 days ago • 6"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/lerobot/robot-folding",
+   "text": "Unfolding Robotics: The Open-Source Recipe for Teaching a Robot to Fold Your Clothes lerobot • 6 days ago • 6"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/BreadStudio/two-programs-one-video",
+   "text": "Two Programs, One Video. Can You Tell Who Wrote the Code? BreadStudio • 3 days ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/kapturecx/solving-the-data-problem-for-indic-a-technical-rep",
+   "text": "Solving the Data Problem for Indic: A Technical Report kapturecx • 5 days ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/kelseye/train-text-to-image-from-scratch",
+   "text": "One Machine, Five Days: Training a Text-to-Image Model from Scratch kelseye • 5 days ago • 3"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ridloabelian/nusastack-qwen3-8b-mlx-4bit",
+   "text": "Shipping 7 Indonesian Domain-Specialized Qwen3-8B Models to Apple Silicon MLX 4-bit (~4.7 GB RAM) ridloabelian • 7 days ago • 3"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/anakin87/qwen-craft-crew",
+   "text": "Training a Small Swarm to Build Together anakin87 • 6 days ago • 3"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/Vardaan97/qwen4-reads-deepseek-engram",
+   "text": "Can Qwen4 read DeepSeek's n-gram table? A tokeniser bridge, and the two controls that change the conclusion Vardaan97 • 8 days ago • 3"
+  }
+ ],
+ "failed": [
+  [
+   "Perplexity",
+   "https://www.perplexity.ai/hub/blog",
+   "HTTP Error 403: Forbidden / curl 403"
+  ]
+ ]
+}

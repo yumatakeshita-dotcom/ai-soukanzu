@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/25 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/27 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -162,6 +162,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>ChatGPTのMac版アプリから使える、パソコン操作の新機能です。画面を見て、クリック・入力・アプリの切り替えを代わりにやってくれます。声で頼むこともでき、途中で文字と声を切り替えられます。従来は『画面を撮る→送る→結果を見る』の繰り返しでしたが、Skydiveは画面全体のライブ映像と声を連続でモデルに送るため速い、と公式は説明しています。OpenAIの自社測定では、同じモデル(GPT-6.1 Terra)の従来のコンピューター操作に比べ、反応が17倍(標準)または26倍(最速)速く、OSWorld 2.1では正確さはほぼ同じで1件あたり約2分(従来は約11分)でした。画面に丸や文字を重ねて『ここをクリック』と教えることもできます。制限:ページやアプリの読み込みを待つ必要があり、速度はその影響を受けます。第三者の確認はまだです。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>ChatGPTのMacデスクトップアプリを最新版にし、左下のプロフィールの右にある新しいアイコンをクリックして始める(公式の記載)</li><li>2回目以降は、ChatGPTのアイコン、Dockの同じアイコン、またはキーボードショートカットで開始できる(公式の記載)</li><li>やめるときは、画面の停止ボタン、Escキーを2回、または開始と同じショートカット(公式の記載)</li><li>メッセージ送信やファイルの完全削除など一部の操作は、数秒止まって確認を求める(公式の記載)</li></ol><p class="note">提供範囲は、Macのみ・Pro(EEA/英国/スイス除く)とBusiness Premiumのみ。Windowsと欧州は『まもなく』とされ、日付は未確認。使える時間は契約ごとに違い、Pro 100で週5時間、Pro 200で週10時間、Business Premiumで週5時間(公式の記載)。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://openai.com/index/meet-skydive/" rel="noopener" target="_blank">OpenAI公式発表(2026/12/14)</a></div>
+</article>
+<article class="card" data-co="DeepSeek">
+<div class="meta"><span class="co">DeepSeek</span><span class="kind">新モデル</span><span>2026-12-14</span><span class="cf cf-公式">公式</span></div>
+<h2>DeepSeekが V4.1 Flash を更新。パソコン操作(Computer Use)と並列の道具呼び出しが強化</h2><p class="en">DeepSeek-V4.1-Flash-1214 Update (DeepSeek change log)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>DeepSeek APIの更新履歴(公式、2026/12/14)より:「DeepSeek V4.1 Flash はNVIDIAとAscend 950DTのGPUで共同学習され、最新版 DeepSeek-V4.1-Flash-1214 に更新されました。新モデルはウェブ・アプリ・APIですぐに使えます。APIの呼び出し方と料金は変わりません。deepseek-flash を指定すれば最新モデルが使えます。」「長い作業でパソコンを自律的に操作する力が大きく上がりました。必要な権限と明確な指示があれば、背景でパソコンを操作し、画面を読んで一連の操作をこなせます。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>既存の deepseek-flash が新版(1214)に置き換わった更新です。公式は、前の版(V4.1-Flash-1017)より各テストで大きく伸びたとして、Terminal Bench 4.1 が61.1、Terminal Bench Science 0.1 が46.5、SWE-sweep が13.1、OSWorld V2.1 が83.3(*)、THU-ResearchMath が65.7と書いています。これらはDeepSeek自身が出した数字です。コーディングの点数は Claude Code の枠組みで測ったもの、OSWorld V2.1 の*は公式のオフライン版(82課題)での測定、THU-ResearchMath は清華大学の研究レベルの数学65問の非公開テストと注記されています。出力の長さは前版と同程度で、道具を並列に呼ぶことで結果待ちの回数を減らし、作業全体の時間が短くなるとされています。パソコンの自動操作や、ゼロからのプロジェクト作り(3Dモデリング、動画から動く場面の再構成)も強くなったとされています。第三者の検証は未確認です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>API・ウェブ・アプリで deepseek-flash を指定すると最新版(1214)が使える。呼び出し方と料金は変わらない(公式)</li><li>パソコン操作は、DeepSeek Harness・Codex・Claude Code・OpenCode などの枠組みで、DSH CUA・Trycua・Codex CUA などの実行環境と組み合わせて使える。設定は公式の Computer Use の案内を参照(公式)</li></ol><p class="note">パソコン操作は、必要な権限を与えて明確な指示を出す前提です。設定の詳細は公式の更新履歴ページと Computer Use の案内を見てください。重みの公開については、公式の更新履歴ページには書かれておらず未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://api-docs.deepseek.com/updates" rel="noopener" target="_blank">DeepSeek API 更新履歴(2026/12/14)</a></div>
 </article>
 <article class="card" data-co="OpenAI">
 <div class="meta"><span class="co">OpenAI</span><span class="kind">新モデル</span><span>2026-12-11</span><span class="cf cf-公式">公式</span></div>

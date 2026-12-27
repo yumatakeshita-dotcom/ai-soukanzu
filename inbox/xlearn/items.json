@@ -1384,6 +1384,29 @@
    "confidence": "公式",
    "checked": "2026-12-25",
    "date_note": "日付はHugging Faceのリポジトリ作成日(2026-12-22)。公式の発表日は未確認(報道では12/23〜24と食い違う)。公式サイト hy.tencent.ai は中身を読み込む作りで読めず、確かめていません。"
+  },
+  {
+   "id": "2026-12-14-deepseek-v4-1-flash-1214",
+   "kind": "新モデル",
+   "company": "DeepSeek",
+   "date": "2026-12-14",
+   "title_en": "DeepSeek-V4.1-Flash-1214 Update (DeepSeek change log)",
+   "title_ja": "DeepSeekが V4.1 Flash を更新。パソコン操作(Computer Use)と並列の道具呼び出しが強化",
+   "translation_ja": "DeepSeek APIの更新履歴(公式、2026/12/14)より:「DeepSeek V4.1 Flash はNVIDIAとAscend 950DTのGPUで共同学習され、最新版 DeepSeek-V4.1-Flash-1214 に更新されました。新モデルはウェブ・アプリ・APIですぐに使えます。APIの呼び出し方と料金は変わりません。deepseek-flash を指定すれば最新モデルが使えます。」「長い作業でパソコンを自律的に操作する力が大きく上がりました。必要な権限と明確な指示があれば、背景でパソコンを操作し、画面を読んで一連の操作をこなせます。」",
+   "what_ja": "既存の deepseek-flash が新版(1214)に置き換わった更新です。公式は、前の版(V4.1-Flash-1017)より各テストで大きく伸びたとして、Terminal Bench 4.1 が61.1、Terminal Bench Science 0.1 が46.5、SWE-sweep が13.1、OSWorld V2.1 が83.3(*)、THU-ResearchMath が65.7と書いています。これらはDeepSeek自身が出した数字です。コーディングの点数は Claude Code の枠組みで測ったもの、OSWorld V2.1 の*は公式のオフライン版(82課題)での測定、THU-ResearchMath は清華大学の研究レベルの数学65問の非公開テストと注記されています。出力の長さは前版と同程度で、道具を並列に呼ぶことで結果待ちの回数を減らし、作業全体の時間が短くなるとされています。パソコンの自動操作や、ゼロからのプロジェクト作り(3Dモデリング、動画から動く場面の再構成)も強くなったとされています。第三者の検証は未確認です。",
+   "howto": [
+    "API・ウェブ・アプリで deepseek-flash を指定すると最新版(1214)が使える。呼び出し方と料金は変わらない(公式)",
+    "パソコン操作は、DeepSeek Harness・Codex・Claude Code・OpenCode などの枠組みで、DSH CUA・Trycua・Codex CUA などの実行環境と組み合わせて使える。設定は公式の Computer Use の案内を参照(公式)"
+   ],
+   "howto_note": "パソコン操作は、必要な権限を与えて明確な指示を出す前提です。設定の詳細は公式の更新履歴ページと Computer Use の案内を見てください。重みの公開については、公式の更新履歴ページには書かれておらず未確認です。",
+   "sources": [
+    [
+     "DeepSeek API 更新履歴(2026/12/14)",
+     "https://api-docs.deepseek.com/updates"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-27"
   }
  ]
 }
