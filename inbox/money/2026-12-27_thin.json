@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-27",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Jiuhe Venture Capital(九合創投)ほか(復旦・清華関連の出資者)",
+   "to": "AetherQuist(上海)",
+   "kind": "出資",
+   "amount": "約1億元(約1,400万ドル、シード。報道ベース)",
+   "date": "2026-12-21",
+   "region": "中国",
+   "note": "AIチップどうしをつなぐI/Oチップ(銅線・光)を作る上海の新会社。出資者のJiuheが発表したと報道。会社名の正式な中国語名は未確認。",
+   "src": [
+    [
+     "The Next Web(2026-12-22)",
+     "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "KT Investment(KT)・Shinhan Asset Management(アンカー)・KT Cloud・Shinhan Venture Investment",
+   "to": "KT科学技術革新投資ファンド(800億ウォン)",
+   "kind": "出資",
+   "amount": "800億ウォン(ファンド組成完了。報道ベース)",
+   "date": "2026-12-23",
+   "region": "韓国",
+   "note": "AIチップ・フィジカルAIなどに投資するKTのVC子会社の新ファンド。KT InvestmentはRebellionsなどに早期投資した実績。来年Rebellions・Megazone Cloudなど7社の上場を狙う。",
+   "src": [
+    [
+     "Seoul Economic Daily(2026-12-23)",
+     "https://en.sedaily.com/business/2026/12/23/kt-raises-80-billion-won-fund-to-expand-ai-chip-physical-ai"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "from": "高新投資グループ・Grand Mount Capital(共同主導)ほか(Guoxing Capital・Chindata・Legendなど)",
+   "to": "Infinigence AI(無問芯穹)",
+   "kind": "出資",
+   "amount": "7億元超(約1.03億ドル、シリーズB。累計22億元超。報道ベース)",
+   "date": "2026-05-07",
+   "region": "中国",
+   "backfill": true,
+   "note": "さかのぼり2026-05。清華大学の王教授の教え子(夏立雪CEO)が2023年5月に作ったAI基盤会社。DAS CapitalはHangzhou High-Tech Financial Investmentが共同主導と記すなど主導者の表記が媒体で割れるため、Yicaiの記載(発表した会社の言葉)に従った。",
+   "src": [
+    [
+     "Yicai Global(2026-05-08)",
+     "https://www.yicaiglobal.com/news/chinas-infinigence-ai-raises-usd1029-million-in-new-funding-round"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "中国: Yicai・TNW(2件)。韓国: Seoul Economic Daily(1件)。欧州: 新規0件(Helsing 12/23・Nscale 12/21の12月の調達記事は集計サイトだけで、本物の発表は7月・3月の別の回のため外した。Nvidia-Hugging Face買収のEU審査移管は既存の続報だがEU公式ページを開けず外した)。外した: Moonshot身体性AIチーム、Desert Ant Labs(既存)。さかのぼり2026-05は韓国Upstage 5,600億ウォン・Rebellions 6,400億ウォン、Moonshot 20億ドルが既に記録済みで、Infinigenceのみ新規。"
+}

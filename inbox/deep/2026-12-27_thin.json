@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-27",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Infinigence AI",
+   "company_ja": "無問芯穹(インフィニジェンス・エーアイ)",
+   "founded": "2023-05",
+   "hq": "中国・上海",
+   "what": "複数種類のAIチップをまとめて動かして計算力を提供する、AI向けの基盤(インフラ)会社",
+   "people": "Xia Lixue(CEO)・Dai Guohao(チーフサイエンティスト)・Wang Yu(清華大学の教授、2人の指導教員)",
+   "investors": "高新投資グループ・Grand Mount Capital(2026-05シリーズB主導)、Guoxing Capital、Chindata、Legend Capital ほか",
+   "partners": "未確認",
+   "region": "中国",
+   "backfill": true,
+   "note": "さかのぼり2026-05。累計調達22億元超(報道ベース)。",
+   "src": [
+    [
+     "Yicai Global(2026-05-08)",
+     "https://www.yicaiglobal.com/news/chinas-infinigence-ai-raises-usd1029-million-in-new-funding-round"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "company_en": "AetherQuist",
+   "company_ja": "AetherQuist(上海)",
+   "founded": "未確認",
+   "hq": "中国・上海",
+   "what": "AIプロセッサ同士のデータのやり取りを速くする、銅線・光両対応のI/Oチップを設計する会社",
+   "people": "未確認",
+   "investors": "Jiuhe Venture Capital ほか(復旦・清華関連)",
+   "partners": "未確認",
+   "region": "中国",
+   "note": "シード約1億元。",
+   "src": [
+    [
+     "The Next Web(2026-12-22)",
+     "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "新しい会社2社(中国)。韓国・欧州は新規なし。"
+}
