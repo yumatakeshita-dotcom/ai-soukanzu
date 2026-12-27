@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "d": "2026-12-27",
+   "time": "18:08",
+   "market": "HKEX(香港)",
+   "code": "09660",
+   "co": "HORIZONROBOT-W",
+   "title": "VOLUNTARY ANNOUNCEMENT ENTERING INTO OF STRATEGIC COOPERATION FRAMEWORK AGREEMENT",
+   "hk_cat": "Announcements and Notices - [Other - Business Update]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 5
+   },
+   "snippet": "areholders of the Company and potential investors with updated information in relation to the latest business development of the Group. The board (the “Board”) of directors (the “Directors”) of the Company is pleased to announce that, on December 25, 2026, the Company entered into a strategic cooperation framework agreement (the “Strategic Cooperation Framew",
+   "import": "手動(表題から相手が決められない)"
+  }
+ ],
+ "skipped": [
+  {
+   "co": "WOER",
+   "title": "UPDATE ANNOUNCEMENT ON DISCLOSEABLE TRANSACTION IN RELATION TO THE INVESTMENT AGREEMENT",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122800021.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "JUNSHI BIO",
+   "title": "VOLUNTARY ANNOUNCEMENT - JS217 FOR INJECTION RECEIVED THE ACCEPTANCE NOTICE FOR THE INVESTIGATIONAL NEW DRUG APPLICATION",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700119.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "SHENZHEN INVEST",
+   "title": "INSIDE INFORMATION POSSIBLE DISCLOSEABLE TRANSACTION PROPOSED SUBSCRIPTION FOR A SHARES OF TARGET COMPANY",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700023.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "XINHUA WINSHARE",
+   "title": "CONNECTED TRANSACTION ACQUISITION OF THE PROPERTY",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700011.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "SIMCERE PHARMA",
+   "title": "DISCLOSEABLE TRANSACTION - ENTERING INTO THE COLLABORATION AGREEMENT AND THE LICENSE AGREEMENT WITH INVENTISBIO",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700007.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  }
+ ],
+ "date": "2026-12-28",
+ "kind": "ir-scan-hkex",
+ "list_rows": 584,
+ "shortlist": 6,
+ "not_opened_over_limit": 0,
+ "retry_queued": 0
+}
