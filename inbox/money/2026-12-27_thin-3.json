@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-27",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Third Point(主導)・NVIDIA・Apollo系ファンド・Citadel・Hudson Bay Capital・Abu Dhabi Investment Council・8090 Industries",
+   "to": "Nscale(ロンドン)",
+   "kind": "出資",
+   "amount": "33.6億ドル(上場前の転換社債。最初の23.6億ドル+NVIDIAの追加10億ドル。会社の発表)",
+   "date": "2026-09-25",
+   "region": "欧州",
+   "backfill": true,
+   "note": "上場時に自動で株に変わる社債。NVIDIAの分は議決権なしの株。11/12のS-1/Aでは、NVIDIAの合計は20億ドル(うち10億ドルは11/16ごろの実行予定、実行の確認書類は未確認)と更新。IPOは2027年に延期(Bloomberg 12/3、3月が有力)。12/9にBloomberg・TechCrunchが、資金待ちでウェストバージニア州のMonarch施設(Anthropic向け・最大約446億ドルの契約)の建設を一時停止と報道。FTは12/21に構造崩落も報道。2026-03のシリーズC(20億ドル)とは別。「12/21シリーズC 20億ドル」は集計サイトの誤記とみて外した。",
+   "src": [
+    [
+     "Nscale 公式発表(2026-09-25)",
+     "https://www.nscale.com/press-releases/pre-ipo-convertible-financing"
+    ],
+    [
+     "SEC S-1/A(2026-11-12)",
+     "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+    ],
+    [
+     "TechCrunch(2026-12-10)",
+     "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "Nscaleの裏取り。12月に新しい調達の発表は確認できず(9/25の転換社債が正)。"
+}
