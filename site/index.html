@@ -37623,6 +37623,15 @@ function cfHistBase(){if(typeof CFHIST==='undefined'||!CFHIST.length)return null
   const w=new Date(t.getTime()-7*864e5);const wd=w.getFullYear()+'-'+String(w.getMonth()+1).padStart(2,'0')+'-'+String(w.getDate()).padStart(2,'0');
   const old=CFHIST.filter(h=>h.d<td);if(!old.length)return null;const wk=old.filter(h=>h.d<=wd);return wk.length?wk[wk.length-1]:old[0]}
 function cfDiff(v){return v>0?`<span style="color:var(--uses);font-weight:700">+${v}</span>`:v<0?`<span style="color:var(--conflict);font-weight:700">${v}</span>`:'±0'}
+/* 売上・利益の「理由」の確認状況(data/earnings.js の EARN を数える。2026/12/27追加) */
+function cfEarnNote(){
+  if(typeof EARN==='undefined')return '';
+  let tot=0,unread=0,searched=0,cos=0;
+  for(const k in EARN){const r=EARN[k].rows||[];if(!r.length)continue;cos++;r.forEach(x=>{tot++;const t=String(x[4]);if(t.indexOf('理由は未確認')===0){unread++;if(t.indexOf('説明資料も探した')>=0)searched++}})}
+  if(!tot)return '';
+  const ok=tot-unread;
+  return `<p class="meta" style="margin:0 0 12px;max-width:70ch;font-size:13px"><b>売上・利益の理由の確認状況</b>(${cos}社・${tot.toLocaleString()}項目): 会社の資料で理由を確かめた(資料に理由が無いと確かめたものも含む)のは${ok.toLocaleString()}項目。まだ確かめられていない「理由は未確認」は${unread.toLocaleString()}項目で、そのうち${searched.toLocaleString()}項目は会社の説明資料も探したが見つからなかったものです。</p>`;
+}
 function cfListRender(rows){
   const S={pct:(a,b)=>b.pct-a.pct||b.tot-a.tot,tot:(a,b)=>b.o+b.f+b.s-(a.o+a.f+a.s)||b.pct-a.pct,r:(a,b)=>b.r-a.r||a.pct-b.pct};
   rows.sort(S[cfListSort]);
@@ -37648,6 +37657,7 @@ function cfListRender(rows){
   </style>
   <p style="font-size:13px;color:var(--muted);margin:0 0 10px;max-width:70ch">各社の図の線・数字のうち、会社・政府の発表(公式)や法定の書類(開示)で確かめられたものの割合です。人の動き(採用・退任)は、本人の投稿で確かめたもの(本人)も数えています。報道だけのものは毎週、公式発表・開示書類で確かめ直しています。割合が高い会社ほど、「確かな版」の資料にしたときに中身が厚くなります。</p>
   <div class="cfl-top"><div class="main"><b>${allPct}%</b><small>全体で確かめた割合(${all.ok.toLocaleString()} / ${all.tot.toLocaleString()}件)</small></div><div><b>${rows.length}</b><small>出典のある会社</small></div><div><b>${hi}</b><small>60%以上(5件以上)の会社</small></div>${histHtml}</div>
+  ${cfEarnNote()}
   <div class="cfl-bar" role="group" aria-label="並べ方"><span class="meta">並べ方</span>${[['pct','確かめた割合が高い順'],['tot','公式・開示の数が多い順'],['r','報道だけが多い順']].map(([v,t])=>`<button type="button" data-s="${v}" aria-pressed="${cfListSort===v}">${t}</button>`).join('')}</div>
   <ol class="cfl">${rows.map(x=>`<li><span class="nm">${kkEsc(x.name)}</span><span class="pc">${x.pct}%${HB&&HB.c&&HB.c[x.k]!=null&&HB.c[x.k]!==x.pct?`<small style="display:block;font-size:11px;font-weight:400;color:var(--muted)">${hd(HB.d)}から ${cfDiff(x.pct-HB.c[x.k])}</small>`:''}</span>
    <span class="meter" aria-hidden="true"><i style="width:${x.f*100/x.tot}%;background:var(--invest)"></i><i style="width:${x.o*100/x.tot}%;background:var(--active)"></i><i style="width:${x.s*100/x.tot}%;background:var(--pink)"></i><i style="width:${x.r*100/x.tot}%;background:var(--left);opacity:.55"></i></span>
