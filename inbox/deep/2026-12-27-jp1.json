@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-27",
+ "kind": "deep",
+ "note": "日本の未上場会社の公式ページの代表・役員",
+ "items": [
+  {
+   "company_en": "Shippio",
+   "company_key": "vc_shippio",
+   "what": "公式ページの役員記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "佐藤 孝徳",
+     "role": "代表取締役 CEO(公式の会社情報ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Shippio 会社情報(公式、2026/12/27確認)",
+       "https://www.shippio.io/corp/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Shippio 会社情報(公式、2026/12/27確認)",
+     "https://www.shippio.io/corp/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Kyash",
+   "company_key": "vc_kyash",
+   "what": "公式ページの役員記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "鷹取 真一",
+     "role": "代表取締役社長(公式の会社概要ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Kyash 会社概要(公式、2026/12/27確認)",
+       "https://www.kyash.co/company"
+      ]
+     ]
+    },
+    {
+     "name": "鳥越 宏行",
+     "role": "取締役副社長(公式の会社概要ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Kyash 会社概要(公式、2026/12/27確認)",
+       "https://www.kyash.co/company"
+      ]
+     ]
+    },
+    {
+     "name": "北澤 直",
+     "role": "社外取締役(公式の会社概要ページに記載、2026/12/27確認)",
+     "prev": "",
+     "src": [
+      [
+       "Kyash 会社概要(公式、2026/12/27確認)",
+       "https://www.kyash.co/company"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Kyash 会社概要(公式、2026/12/27確認)",
+     "https://www.kyash.co/company"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Campfire",
+   "company_key": "vc_campfire",
+   "what": "公式ページの役員記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "家入 一真",
+     "role": "代表取締役(2023/04/03の公式発表に記載)",
+     "prev": "",
+     "src": [
+      [
+       "CAMPFIRE 新経営体制のお知らせ(公式、2023/04/03)",
+       "https://campfire.co.jp/press/2023/04/03/board/"
+      ]
+     ]
+    },
+    {
+     "name": "中島 真",
+     "role": "取締役(2023/04/03の公式発表に記載)",
+     "prev": "",
+     "src": [
+      [
+       "CAMPFIRE 新経営体制のお知らせ(公式、2023/04/03)",
+       "https://campfire.co.jp/press/2023/04/03/board/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "CAMPFIRE 新経営体制のお知らせ(公式、2023/04/03)",
+     "https://campfire.co.jp/press/2023/04/03/board/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
