@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-25",
+ "kind": "deep",
+ "note": "VC投資先の経営陣(公式ページ。確認日2026/12/27)",
+ "items": [
+  {
+   "company_en": "Confluent",
+   "company_key": "vc_confluent",
+   "what": "データストリーミング基盤",
+   "date": "2026-12-25",
+   "people": [
+    {
+     "name": "Jay Kreps",
+     "role": "CEO・共同創業者(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Confluent 公式 About(Management Team)",
+       "https://www.confluent.io/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Jun Rao",
+     "role": "共同創業者・Apache Kafka共同開発者(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Confluent 公式 About(Management Team)",
+       "https://www.confluent.io/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Neha Narkhede",
+     "role": "共同創業者・取締役(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Confluent 公式 About(Management Team)",
+       "https://www.confluent.io/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Rohan Sivaram",
+     "role": "CFO(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Confluent 公式 About(Management Team)",
+       "https://www.confluent.io/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Steve Deasy",
+     "role": "CTO(公式Aboutページの表記)",
+     "prev": "",
+     "src": [
+      [
+       "Confluent 公式 About(Management Team)",
+       "https://www.confluent.io/about/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Confluent 公式 About(Management Team)",
+     "https://www.confluent.io/about/"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
