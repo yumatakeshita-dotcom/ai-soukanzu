@@ -46,6 +46,8 @@ AI_COMPANY = re.compile(r'OpenAI|Anthropic|ChatGPT|Gemini|NVIDIA|エヌビディ
 AI_WORD = re.compile(r'生成AI|(?<![A-Za-z])AI(?![a-z])|人工知能|LLM|大規模言語|GPU|データセンター|半導体|機械学習|ディープラーニング')
 ALLI_PARTNER = re.compile(r'^(?P<p>[^「」]+?)と(?:の)?(?:の)?(?P<k>包括的?業務提携|資本業務提携|資本提携|業務提携|業務連携|包括連携|共同開発|協業|アライアンス)')
 ALLI_BOTH = re.compile(r'^(?P<a>[^「」]+?)と(?P<b>[^「」]+?)の(?P<k>包括的?業務提携|資本業務提携|資本提携|業務提携|業務連携|共同開発|協業|アライアンス)')
+# 自動で足す判定用(2026/12/28): 半導体・GPU・データセンターだけの会社(商社・部材など)は自動で足さない。AI企業名か、AIそのものの語が2回以上
+AI_WORD_STRICT = re.compile(r'生成AI|(?<![A-Za-z])AI(?![a-z])|人工知能|LLM|大規模言語|機械学習|ディープラーニング')
 TITLE_C = re.compile(r'CDO|CIO|CTO|CAIO|最高(技術|情報|デジタル|データ|AI)', re.I)
 
 # 本文から提携の相手を読み取る(2026/11/24追加): 表題が長くて相手が決まらないときの代わり
@@ -316,11 +318,11 @@ def main():
                 deal, how, why = pick_deal(c['title'], filer, mode, text)
                 sq = W.squash(text)
                 co_ok = bool(re.search(r'(コード番号|証券コード|コード)[^0-9A-Za-z]{0,12}' + re.escape(c['code']), sq)) or W.squash(filer) in sq
-                strong = n_co >= 1 or n_w >= 2
+                strong = n_co >= 1 or len(AI_WORD_STRICT.findall(W.nfkc(text))) >= 2
                 if deal and not co_ok:
                     why = '本文に会社名・証券コードが見つからない'
                 elif deal and not strong:
-                    why = 'AIらしさが弱い(AI企業名がなく、AI系の語が2回未満)'
+                    why = 'AIらしさが弱い(AI企業名がなく、AIそのものの語が2回未満。半導体・GPUだけでは自動で足さない)'
                 elif deal and not (W.squash(deal[1]) in sq or W.squash(W.clean_name(deal[1])) in sq):
                     why = '相手の名前が本文で確かめられない'
                 rec['import'] = '手動(' + (why or '理由不明') + ')'
