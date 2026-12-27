@@ -151,12 +151,14 @@ def gap_rows(rs):
     return out
 
 
-def word_counts(rs):
-    # よく調べられる会社: 検索の言葉の頭の単語と、候補の会社名を数える
+def word_counts(rs, month=None):
+    # よく調べられる会社: 検索の言葉の頭の単語と、候補の会社名を数える(month='2026-12' ならその月だけ)
     import collections
     q = collections.Counter()
     c = collections.Counter()
     for r in rs:
+        if month and not (r.get('date') or '').startswith(month):
+            continue
         for w in (r.get('process') or {}).get('queries') or []:
             t = w.split()
             if t:
@@ -167,6 +169,33 @@ def word_counts(rs):
     return q.most_common(15), c.most_common(15)
 
 
+def streak_banner(rs):
+    # 記録のない日が今日まで3日以上続いていたら、ページの先頭で知らせる(見張り役とは別に、このページだけの表示)
+    import datetime
+    gaps = [k for k, _ in gap_rows(rs)]
+    today = datetime.date.today()
+    n = 0
+    d = today
+    while d.isoformat() in gaps:
+        n += 1
+        d -= datetime.timedelta(days=1)
+    if n < 3:
+        return ''
+    return f'<p class="ng">注意: このページに出る調査の記録(検索の言葉つき)がない日が今日まで{n}日続いています。理由は下の「調査がない日」で確かめられる分だけ載せています。</p>'
+
+
+def month_html(rs):
+    months = sorted({(r.get('date') or '')[:7] for r in rs if re.match(r'\d{4}-\d\d', r.get('date') or '')}, reverse=True)
+    out = ''
+    for m in months:
+        q, c = word_counts(rs, m)
+        n = sum(1 for r in rs if (r.get('date') or '').startswith(m))
+        qh = '、'.join(f'{esc(a)} {b}' for a, b in q[:10]) or 'なし'
+        ch = '、'.join(f'{esc(a)} {b}' for a, b in c[:10]) or 'なし'
+        out += f'<li><b>{m}</b>({n}回) 検索: {qh}<br>候補: {ch}</li>'
+    return '<details><summary>月ごとの偏り(上位10)</summary><ul>' + out + '</ul></details>'
+
+
 def summary_html(rs):
     gaps = gap_rows(rs)
     q, c = word_counts(rs)
@@ -175,7 +204,7 @@ def summary_html(rs):
     ch = ''.join(f'<li>{esc(a)}:{b}件</li>' for a, b in c) or '<li class="m">なし</li>'
     return ('<details><summary>調査がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
             '<details><summary>よく調べられた会社(検索の言葉の頭の単語・上位15)</summary><ul>' + qh + '</ul></details>'
-            '<details><summary>候補によく出た会社(上位15)</summary><ul>' + ch + '</ul></details>')
+            '<details><summary>候補によく出た会社(上位15)</summary><ul>' + ch + '</ul></details>' + month_html(rs))
 
 
 def to_html(rs):
@@ -196,7 +225,7 @@ def to_html(rs):
     return ('<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             '<title>Gemini調査の履歴</title>' + CSS + '</head><body><div class="wrap"><h1>Gemini調査の履歴</h1>'
             '<p>Gemini API の調査で、Geminiが打った検索の言葉・見たページ・出てきた候補を日付ごとに残しています。毎朝8:23の調査のあとに自動で増えます。</p>'
-            + summary_html(rs) + ''.join(B) + '</div></body></html>')
+            + streak_banner(rs) + summary_html(rs) + ''.join(B) + '</div></body></html>')
 
 
 def build():
