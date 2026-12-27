@@ -517,3 +517,10 @@
 @IncubateFund | vc,money | 日本のVCインキュベイトファンド公式
 @corp_karakuri | money,deep | 日本のAI企業KARAKURI公式
 @ispace_inc | money,deep | 日本の月面探査ispace公式
+
+# --- 自動で追加 (2026-12-27) --- x_check.py は中身を返さず、WebSearchで公式・本人のプロフィールを確認
+@anduriltech | money,deep | 防衛テックAnduril公式。大型調達
+@Kyoto_iCAP | vc,money | 京都大学系VC 京都iCAP公式
+@wiz_io | money,deep | クラウド安全のWiz公式
+@btaylor | moves,money | Sierra共同創業者。OpenAI取締役
+@bfl_ml | money,deep | 画像AI FLUXのBlack Forest Labs公式
