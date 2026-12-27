@@ -39,5 +39,16 @@
   },
   "queue_total": 845,
   "stuck": []
+ },
+ {
+  "d": "2026-12-28",
+  "queue": {
+   "done": 90,
+   "checked": 719,
+   "unverified": 50,
+   "todo": 3
+  },
+  "queue_total": 862,
+  "stuck": []
  }
 ]

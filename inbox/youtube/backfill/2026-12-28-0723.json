@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-28",
+ "summary": "過去動画の取得: 30/30チャンネル、新しく26本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 7
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 3
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 10
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "l1KH7jmTB3w",
+   "title": "Why Mark Zuckerberg wants his employees to fight",
+   "age": "3h ago",
+   "channel": "Cheeky Pint",
+   "url": "https://www.youtube.com/watch?v=l1KH7jmTB3w"
+  },
+  {
+   "id": "EnVM0kVMoHg",
+   "title": "What Music History Says About AI",
+   "age": "9h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=EnVM0kVMoHg"
+  },
+  {
+   "id": "Fmz0Fp_j188",
+   "title": "Robots will be everywhere and you won’t notice - Sergey Levine",
+   "age": "3h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=Fmz0Fp_j188"
+  },
+  {
+   "id": "CCljb9DAMGE",
+   "title": "[Rina Kuroiwa x Makiko Nakamuro] Is Parenting Just a Game of Chance? #BossGacha #Career #WorkStyl...",
+   "age": "22 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=CCljb9DAMGE"
+  },
+  {
+   "id": "OcN5tivvoKU",
+   "title": "The Mask Slips During Interviews: Human Capability Matters When 95% of AI Initiatives Fail #NewsP...",
+   "age": "9h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=OcN5tivvoKU"
+  },
+  {
+   "id": "zG85SB1Rdqk",
+   "title": "\"Not Making Decisions Is the Biggest Risk\": The Downfall of Bosses Who Can't Let Go of Self-Prese...",
+   "age": "9h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=zG85SB1Rdqk"
+  },
+  {
+   "id": "x5Q1R5qgOC0",
+   "title": "[Hideto Tomabechi x Kohei Saito] The AI That Surpassed Humanity in One Year #KoheiSaito #HidetoTo...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=x5Q1R5qgOC0"
+  },
+  {
+   "id": "KYc9sWj_Oe0",
+   "title": "\"No Japanese companies are measuring results\": How to turn AI speed into profit? The \"build-and-f...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=KYc9sWj_Oe0"
+  },
+  {
+   "id": "skTEYl2JZiI",
+   "title": "\"Is HR Just a Side Job for You?\" Growing Companies Prioritize HR Over Sales. An HR Pro Reveals th...",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=skTEYl2JZiI"
+  },
+  {
+   "id": "JLhVRt70Wyg",
+   "title": "Securing a large quantity of \"embargoed GPUs\": The story behind a Japanese company's \"loss of pro...",
+   "age": "12h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=JLhVRt70Wyg"
+  },
+  {
+   "id": "xUJCxi1vkss",
+   "title": "【ReHacQ生配信】まったり忘年会2026！【堀大輔vs溝口勇児vs箕輪厚介vs高橋弘樹】",
+   "age": "Streamed 5h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=xUJCxi1vkss"
+  },
+  {
+   "id": "1myf3Y0wbRQ",
+   "title": "[ReHacQ Livestream] Politicians' Relaxed Year-End Party 2026! [Shinichi Isa vs. Shin Tsuchida vs....",
+   "age": "Streamed 7h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=1myf3Y0wbRQ"
+  },
+  {
+   "id": "vDcRfM7T-G4",
+   "title": "[Osamu Suzuki & Hiroki Takahashi] Behind the scenes of the Naoki-Man drama... Don't underestimate...",
+   "age": "Streamed 9h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=vDcRfM7T-G4"
+  },
+  {
+   "id": "h2LTWgfHUC4",
+   "title": "【2027年超予測：トヨタの構造改革】中国エコシステムの世界化／世界の３ブロック／抗中市場は日本圧勝／中立市場は中国猛攻／レクサスの欧州危機／勝負車「カローラコンセプト」／サプライヤーへの最後通牒",
+   "age": "22 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=h2LTWgfHUC4"
+  },
+  {
+   "id": "ZSFsHfz9fpo",
+   "title": "【2027年ヒット予測】反AIと人間証明書／ポスト・トランプは誰か／レトロブーム加速／未解決問題解決／街角で偶然すれ違う音楽SNS／NEXTブロッコリー／ホワイトハッカーの価値上昇【ランキング超分析】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=ZSFsHfz9fpo"
+  },
+  {
+   "id": "ruEECbL143I",
+   "title": "On-Location Recording in Gotsu! Gals, Rappers, and Wrestlers Take Over!? [Atsushi Tamura's TaMaRiBa]",
+   "age": "3h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=ruEECbL143I"
+  },
+  {
+   "id": "JO2GtHVTeb8",
+   "title": "What’s the Reality? The \"Female Announcer 30-Year-Old Retirement Myth\" #CareerFrom47 #FemaleAnnou...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=JO2GtHVTeb8"
+  },
+  {
+   "id": "snZZdvE-Z0w",
+   "title": "The Architects Behind Tokyo Skytree! Japan's Largest Architectural Firm \"Nikken Sekkei\" [2026 Sec...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=snZZdvE-Z0w"
+  },
+  {
+   "id": "ZRi27fl7LRQ",
+   "title": "“メガバンクとは違う”成長戦略「金融とくらしが融合」　りそなHD南社長が描く成長戦略【モーサテサタデー完全版】【テレ東BIZ大賞2026ノミネート】",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=ZRi27fl7LRQ"
+  },
+  {
+   "id": "doZDJk9cEUg",
+   "title": "Will US Stocks Make Big Moves After the Midterms!? Where Are Prices Headed by Year-End? | Eiji Ho...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=doZDJk9cEUg"
+  },
+  {
+   "id": "uvWwGwsc4pk",
+   "title": "20261227 tn ns105",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=uvWwGwsc4pk"
+  },
+  {
+   "id": "mCT52Sc7qkU",
+   "title": "Protest demonstration against the new Israeli government",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=mCT52Sc7qkU"
+  },
+  {
+   "id": "yWSpW7oWMs0",
+   "title": "Kadomatsu decorations at DisneySea",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=yWSpW7oWMs0"
+  },
+  {
+   "id": "1-MyktMRP_w",
+   "title": "20261227 tn ns102",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=1-MyktMRP_w"
+  },
+  {
+   "id": "RWlUOeo06hE",
+   "title": "Russia Possibly Preparing Large-Scale Attack on Ukraine for Year-End, Despite Ceasefire Agreement...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=RWlUOeo06hE"
+  },
+  {
+   "id": "Cynx5XparNs",
+   "title": "【2026年バズった動画】空飛ぶ「ロードスター」 #Shorts",
+   "age": "11h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=Cynx5XparNs"
+  }
+ ]
+}
