@@ -228,11 +228,15 @@
    "partners": [
     {
      "name": "米通貨監督庁(OCC)",
-     "what": "全国信託銀行の免許を申請中(The Block報道)",
+     "what": "全国信託銀行の免許を申請中。Fortune(2026-12-17)は予備的な条件付き承認を受けたと報道(営業開始前)",
      "src": [
       [
        "The Block(2026-05-20)",
        "https://www.theblock.co/post/402029/catena-labs-lands-30-million-series-a-files-for-national-trust-bank-charter-to-underpin-agentic-finance"
+      ],
+      [
+       "Fortune(2026-12-17)",
+       "https://fortune.com/2026/12/17/exclusive-circle-cofounder-startup-catena-hires-first-cfo-build-bank-ai-agents"
       ]
      ]
     }
@@ -348,5 +352,5 @@
    "confidence": "公式"
   }
  ],
- "notes": "選んだ会社: Goodfire・Catena Labs・Arcee AI(直近のmoves/money/vcに出て、index.htmlにほぼ載っていないもの)。requests.txtは無し。検索結果の抜粋と公式ブログで確認(techcrunch・fortune本文のcurl確認はできず、Goodfire公式本文のみcurlで確認。他は本文未確認の部分あり)。Xの対象アカウント(deep対象)は約19件、記事からたどって確かめた投稿は0件、対象アカウントの投稿は0件(記事に埋め込み投稿なし)。Arcee Series Bの金額は非公表、1.5億ドル以上はFortune報道(関係者の話)。Catena設立年は報道により2022。"
+ "notes": "選んだ会社: Goodfire・Catena Labs・Arcee AI。requests.txtは無し。本文を開いて確認済み: Goodfire公式、Catena公式(ブログ・About)、Arcee公式(Series B・2025年の戦略ラウンド)、Fortune(Arcee 2026-09-16、Catena 2026-12-17)。TechCrunch・Battery Ventures・The Block・FinTech Futuresなどは検索抜粋のみ。訂正: Fortune(12/17)はCatenaが米通貨監督庁(OCC)から信託銀行免許の予備的な条件付き承認を受けたと報じた(まだ営業開始前)。Arcee Series Bの金額は非公表で、Fortuneは関係者の話として1.5億ドル以上、評価額は「プレマネーで10億ドル」と書く(会社は「10億ドル超」)。Xの対象アカウントは約19件、記事から確かめた投稿は0件。"
 }

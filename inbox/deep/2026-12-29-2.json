@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-29",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Skild AI",
+   "company_ja": "スキルドAI",
+   "founded": "2023",
+   "hq": "米ペンシルベニア州ピッツバーグ",
+   "what": "あらゆるロボットを動かす汎用の「ロボットの脳」を作る",
+   "people": [
+    {
+     "name": "Deepak Pathak",
+     "role": "共同創業者・CEO(カーネギーメロン大の教授)",
+     "prev": "カーネギーメロン大学",
+     "src": [
+      [
+       "The Next Web(2026-12-11)",
+       "http://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast"
+      ],
+      [
+       "Reuters(2026-03-16)",
+       "http://www.reuters.com/business/media-telecom/skild-ai-nvidia-deploy-robot-brain-blackwell-assembly-lines-2026-03-16"
+      ]
+     ]
+    },
+    {
+     "name": "Abhinav Gupta",
+     "role": "共同創業者・社長(カーネギーメロン大の教授)",
+     "prev": "カーネギーメロン大学",
+     "src": [
+      [
+       "The Next Web(2026-12-11)",
+       "http://thenextweb.com/news/abhinav-gupta-skild-ai-robot-foundation-model-tnw-podcast"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "SoftBank(主導)・NVentures(NVIDIA)・Macquarie Capital・Bezos Expeditions",
+     "round": "Series C(2026-01-14)",
+     "amount": "約14億ドル・評価額140億ドル超(会社発表)",
+     "src": [
+      [
+       "Skild AI公式(2026-01-14)",
+       "http://skild.ai/blogs/series-c"
+      ],
+      [
+       "BusinessWire(2026-01-14)",
+       "https://www.businesswire.com/news/home/20260114335623/en/Skild-AI-Raises-1.4B-Now-Valued-Over-14B"
+      ]
+     ]
+    },
+    {
+     "name": "Lightspeed・Felicis・Coatue・Sequoia(追加出資)、LG・Schneider Electric・CommonSpirit・Salesforce Ventures(戦略投資家)",
+     "round": "Series C",
+     "amount": "同上",
+     "src": [
+      [
+       "Skild AI公式(2026-01-14)",
+       "http://skild.ai/blogs/series-c"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "ABB Robotics・Universal Robots(Teradyne)・MiR・NVIDIA",
+     "what": "2026年3月、各社のロボットにSkild Brainを組み込む提携(会社発表)",
+     "src": [
+      [
+       "Skild AI公式(2026-03-19)",
+       "https://www.skild.ai/blogs/reindustrial-revolution"
+      ],
+      [
+       "GlobeNewswire(2026-03-16)",
+       "https://www.globenewswire.com/news-release/2026/03/17/3256839/0/en/Skild-AI-Expands-Generalized-Robot-Intelligence-Across-Industries-With-ABB-Robotics-Universal-Robots-and-NVIDIA.html"
+      ]
+     ]
+    },
+    {
+     "name": "NVIDIA・Foxconn",
+     "what": "Blackwellシステムの精密組み立てにSkild Brainを導入",
+     "src": [
+      [
+       "GlobeNewswire(2026-03-16)",
+       "https://www.globenewswire.com/news-release/2026/03/17/3256839/0/en/Skild-AI-Expands-Generalized-Robot-Intelligence-Across-Industries-With-ABB-Robotics-Universal-Robots-and-NVIDIA.html"
+      ],
+      [
+       "Reuters(2026-03-16)",
+       "http://www.reuters.com/business/media-telecom/skild-ai-nvidia-deploy-robot-brain-blackwell-assembly-lines-2026-03-16"
+      ]
+     ]
+    },
+    {
+     "name": "住友電装・三井物産",
+     "what": "ワイヤーハーネスの組み立て自動化、業務用キッチンでの試験導入(会社ブログ)",
+     "src": [
+      [
+       "Skild AI公式(2026-09-10)",
+       "https://www.skild.ai/blogs/how-to-make-100m"
+      ]
+     ]
+    },
+    {
+     "name": "LG CNS・Samsung・HD Hyundai",
+     "what": "韓国の工場・物流の自動化で協議(LG CNSと統合を検討、他は協議中。朝鮮ビズ報道)",
+     "src": [
+      [
+       "朝鮮ビズ(2026-09-23)",
+       "https://biz.chosun.com/en/en-it/2026/09/23/J4YLJQOQV5EIJPIKFYNRCGPYSE"
+      ]
+     ]
+    }
+   ],
+   "note": "CMU教授2人が創業。2026/1に14億ドル調達(評価額140億ドル超)、ABB・UR・NVIDIAと提携。",
+   "src": [
+    [
+     "Skild AI公式(2026-01-14)",
+     "http://skild.ai/blogs/series-c"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Legora",
+   "company_ja": "レゴーラ",
+   "founded": "2023(旧社名Leya)",
+   "hq": "スウェーデン・ストックホルム(ニューヨークにも拠点)",
+   "what": "弁護士向けのAI業務基盤(法務AI)",
+   "people": [
+    {
+     "name": "Max Junestrand",
+     "role": "共同創業者・CEO",
+     "prev": "-",
+     "src": [
+      [
+       "Y Combinator",
+       "https://www.ycombinator.com/companies/legora"
+      ]
+     ]
+    },
+    {
+     "name": "Sigge Labor",
+     "role": "共同創業者・社長",
+     "prev": "-",
+     "src": [
+      [
+       "Y Combinator",
+       "https://www.ycombinator.com/companies/legora"
+      ],
+      [
+       "Dealroom",
+       "https://dealroom.co/companies/legora-1"
+      ]
+     ]
+    },
+    {
+     "name": "August Erséus",
+     "role": "共同創業者",
+     "prev": "-",
+     "src": [
+      [
+       "Dealroom(報道ベース。公式では未確認)",
+       "https://dealroom.co/companies/legora-1"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Atreides Management(主導)・Baron Capital・Capital Group・Fidelity・Glade Brook・J.P. Morgan",
+     "round": "Series E(2026-10-21)",
+     "amount": "5.5億ドル・評価額88億ドル(会社発表)",
+     "src": [
+      [
+       "Legora公式(2026-10-21)",
+       "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
+      ],
+      [
+       "Reuters(2026-10-21)",
+       "https://www.reuters.com/legal/transactional/legal-ai-startup-legora-valued-88-billion-new-550-million-funding-round-2026-10-21"
+      ]
+     ]
+    },
+    {
+     "name": "Accel(Series D主導)・Atlassian・NVentures(NVIDIA)ほか",
+     "round": "Series D(2026-03)＋延長(2026-04-30)",
+     "amount": "合計6億ドル・評価額56億ドル(会社発表)",
+     "src": [
+      [
+       "Legora公式(2026-04-30)",
+       "https://legora.com/newsroom/legora-extends-series-d-with-additional-50-million-welcomes-atlassian-and-nventures-as-investors"
+      ]
+     ]
+    },
+    {
+     "name": "Pershing Square(Bill Ackman氏のファンド)",
+     "round": "Series E",
+     "amount": "2,000万ドル(Ackman氏の投稿を伝えるBloomberg報道)",
+     "src": [
+      [
+       "Bloomberg(2026-12-07)",
+       "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch"
+      ]
+     ]
+    },
+    {
+     "name": "Benchmark・Redpoint・Y Combinator・ICONIQ・General Catalyst・Bessemer・Menlo Ventures・Salesforce Ventures ほか",
+     "round": "既存",
+     "amount": "-",
+     "src": [
+      [
+       "Legora公式(2026-10-21)",
+       "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
+      ],
+      [
+       "Menlo Ventures(2026-03-10)",
+       "http://menlovc.com/perspective/the-legal-ai-inflection-point-our-investment-in-legora"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "Cleary Gottlieb・Goodwin・Linklaters・White & Case・Dentons・Barclays",
+     "what": "導入している顧客(会社のY Combinatorページの記載)",
+     "src": [
+      [
+       "Y Combinator",
+       "https://www.ycombinator.com/companies/legora"
+      ]
+     ]
+    },
+    {
+     "name": "Pershing Square",
+     "what": "法務チームがHarvey AIからLegoraに切り替えたと、Ackman氏がXで述べた(Bloomberg報道)",
+     "src": [
+      [
+       "Bloomberg(2026-12-07)",
+       "https://www.bloomberg.com/news/articles/2026-12-07/ackman-s-hedge-fund-invested-in-legora-after-legal-team-s-switch"
+      ]
+     ]
+    }
+   ],
+   "note": "2023年創業のスウェーデン発。2026/10に88億ドル評価。ARRは2億ドル超(会社発表)。",
+   "src": [
+    [
+     "Legora公式(2026-10-21)",
+     "https://legora.com/newsroom/legora-raises-550-million-series-e-at-8.8-billion-valuation-to-accelerate-growth"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "コーディネーター依頼の続き(候補①)。本文を開いて確認: Skild公式のSeries C・提携ブログ、Legora公式のSeries E。それ以外(Reuters・Bloomberg・Dealroom・朝鮮ビズ・住友電装/三井物産の記述)は検索抜粋で、本文未確認。Bloombergの2,000万ドルはAckman氏のX投稿を伝える報道で、投稿そのものは未確認。index.htmlには両社がすでに少し載っているため、足りない分を中心に書いた(重複の厳密な照合はしていない)。Xの投稿は記事からたどれず0件。"
+}
