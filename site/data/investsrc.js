@@ -139,6 +139,7 @@ const INVSRC_DS={
  im_0354d562:['H2Corporation公式(2026/12/25)','https://www.h2corporation.co.jp/post/series-a-announcement','o'],
  im_038d2f64:['Mudita Venture Partners発表(ACCESS Newswire、2026/12/3)','https://finance.yahoo.com/technology/ai/articles/mudita-venture-partners-closes-120-164900322.html','o'],
  im_4211cfaa:['Cogito Capital公式(2026/12/17)','https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/','o'],
+ im_amp_anth:['Dealroom(2026/4、AMPの1.3B調達の記事。本文に「AMPはAnthropicの2026年2月の300億ドルのラウンドに3億ドルを出資済み」と記載。記事の本文を開いて確認。Anthropic公式の発表ではない)','https://app.dealroom.co/news/note/anj-midha-s-amp-raises-1-3b-to-build-a-shared-power-grid-for-ai-compute','r'],
  /*MONEY_DS_END*/
  iv_cogc:['Cognition公式ブログ(2025/9/8、4億ドル超・評価額102億ドル。Founders Fundが主導。Lux Capitalと8VCは前の回を共同で主導したと記載)','https://cognition.ai/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents','o'],
  iv_cogd:['Cognition公式ブログ(2026/5/27、10億ドル超・評価額260億ドル。Lux Capital・General Catalyst・8VCが主導)','https://www.cognition.ai/blog/series-d','o'],
@@ -562,6 +563,7 @@ const INVSRC=[
  ['BGK','Cogito Capital Partners',['im_4211cfaa'],'ファンド総額1.8億ユーロ(約2億ドル、最終クローズ) 2026/12/17','2026/12/28'],
  ['Erste Asset Management','Cogito Capital Partners',['im_4211cfaa'],'ファンド総額1.8億ユーロ(約2億ドル、最終クローズ) 2026/12/17','2026/12/28'],
  ['PZU','Cogito Capital Partners',['im_4211cfaa'],'ファンド総額1.8億ユーロ(約2億ドル、最終クローズ) 2026/12/17','2026/12/28'],
+ ['AMP','Anthropic',['im_amp_anth'],'3億ドル(約300億ドルのラウンドの一部・報道ベース) 2026/02','2026/12/28'],
  /*MONEY_SRC_END*/
  /* 2026/11/29 Anthropic上場前後の株主(424B4で確認)。Class Nは議決権なし */
  ['Google','Anthropic',['v_ant424'],'上場と同時の私募で約100億ドル(120,481,927株・Class N)。上場後はClass Nの31.5%(1,774,959,745株)・資本全体の13.4%(議決権なし)。2026年3月の契約で最大200億ドルの追加枠があり、今回の100億ドル分を引いて残り100億ドル','2026/11/29'],
