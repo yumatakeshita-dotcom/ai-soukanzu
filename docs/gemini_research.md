@@ -6,6 +6,7 @@
 > 3. 検索なしのGemini呼び出しは通る日が多い。答えは検索語のヒントにだけ使い、事実としては使わない。
 > 4. 取り込み済みと重ならないか、`grep -il 名前 inbox/money/*.json` で確かめる。push の前に `git fetch origin main` で最新を取り込む。
 > 5. 1日18回の上限は上げない。やり直す列は翌朝の「Geminiの枠切れ分をやり直す」が消化する。
+> 6. (2026/12/29)検索つきの呼び出しは、全モデルが1周して断られた(429が4回)時点で、その日の残りの検索つきを止めて cap を1行記録する(`scripts/gemini_research.py` の `REFUSED_MAX_GROUNDED`)。止めるのは検索つきだけで、検索なしは続ける。止まった日は上の1〜4のとおりWebSearchに切り替える。
 
 NotebookLM に渡している資料(共有フォルダの `notebooklm/` と `notebooklm-code/`)を、Google の Gemini API に渡して、
 相関図に**まだ無い**企業・人物・取引・移籍を、出典URLと確かさの印付きで探す試作です。
