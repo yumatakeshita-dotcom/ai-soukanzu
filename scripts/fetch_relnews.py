@@ -143,13 +143,48 @@ def main():
     have |= {k for k, v in gmap.items() if v in have}
     cutoff = (datetime.now(JST) - timedelta(days=4)).strftime("%Y-%m-%d")
     new = []
-    for url, src, r in FEEDS:
-        try:
-            for x in parse(get(url), src, r):
-                if x["u"] not in have and x["d"] >= cutoff:
-                    have.add(x["u"]); new.append(x)
-        except Exception as e:
-            print("取れなかった:", src, url[:70], e)
+    # 見出しの重複を防ぐ(2026/12/28追加): 題名の記号・空白をそろえた形が、すでにある見出しや今回の別の見出しと同じなら足さない
+    # (すでに載っている見出しは消さない・これから足す分だけ防ぐ)
+    def norm(t):
+        return re.sub(r"[\s\W_]+", "", (t or "").lower())[:60]
+    seen_t = {norm(x.get("t")) for x in cur[:3000]}
+    seen_t.discard("")
+    skipped = 0
+    failed = []
+    def run(feeds):
+        nonlocal skipped
+        bad = []
+        for url, src, r in feeds:
+            try:
+                for x in parse(get(url), src, r):
+                    if x["u"] not in have and x["d"] >= cutoff:
+                        nt = norm(x["t"])
+                        have.add(x["u"])
+                        if nt and nt in seen_t:
+                            skipped += 1
+                            continue
+                        seen_t.add(nt); new.append(x)
+            except Exception as e:
+                print("取れなかった:", src, url[:70], e)
+                bad.append((url, src, r, str(e)[:60]))
+        return bad
+    failed = run(FEEDS)
+    if failed:  # 取れなかったものは少し待って1回だけやり直す(2026/12/28追加)
+        import time
+        time.sleep(8)
+        again = run([(u, s_, r_) for u, s_, r_, _ in failed])
+        failed = [f for f in failed if f[0] in {a[0] for a in again}]
+        print(f"取れなかった{len(failed) + 0}本(やり直し後)。重複の見出しを飛ばした: {skipped}件")
+        if failed and not dry:
+            try:
+                os.makedirs("inbox/quality", exist_ok=True)
+                with open("inbox/quality/news_fetch_fail.log", "a", encoding="utf-8") as w:
+                    for u, s_, r_, e in failed:
+                        w.write(f"{datetime.now(JST):%Y-%m-%d %H:%M}\t{s_}\t{u[:90]}\t{e}\n")
+            except Exception:
+                pass
+    elif skipped:
+        print(f"重複の見出しを飛ばした: {skipped}件")
     # 対応表にある転送リンクは、保存の時点で元記事のURLにする(わからないものはそのまま残す)
     for x in new:
         if x["u"] in gmap:
