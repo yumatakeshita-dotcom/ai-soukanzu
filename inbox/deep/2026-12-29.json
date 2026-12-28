@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-29",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "Goodfire",
+   "company_ja": "グッドファイア",
+   "founded": "2024",
+   "hq": "米カリフォルニア州サンフランシスコ",
+   "what": "AIの内部の動きを読み解く解釈可能性の研究会社",
+   "people": [
+    {
+     "name": "Eric Ho",
+     "role": "共同創業者・CEO",
+     "prev": "RippleMatch(Balsamと共同創業)",
+     "src": [
+      [
+       "Battery Ventures(2026-12-16)",
+       "https://www.battery.com/blog/our-investment-in-goodfire"
+      ],
+      [
+       "TechCrunch(2026-12-15)",
+       "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+      ]
+     ]
+    },
+    {
+     "name": "Daniel Balsam",
+     "role": "共同創業者・CTO",
+     "prev": "RippleMatch",
+     "src": [
+      [
+       "Battery Ventures(2026-12-16)",
+       "https://www.battery.com/blog/our-investment-in-goodfire"
+      ]
+     ]
+    },
+    {
+     "name": "Tom McGrath",
+     "role": "共同創業者・チーフサイエンティスト",
+     "prev": "Google DeepMind(解釈可能性チームの共同創設者)",
+     "src": [
+      [
+       "Battery Ventures(2026-12-16)",
+       "https://www.battery.com/blog/our-investment-in-goodfire"
+      ],
+      [
+       "Goodfire公式",
+       "https://goodfire.com/"
+      ]
+     ]
+    },
+    {
+     "name": "Nick Cammarata",
+     "role": "研究者",
+     "prev": "OpenAI(解釈可能性研究の立ち上げに関わった一人)",
+     "src": [
+      [
+       "Battery Ventures(2026-12-16)",
+       "https://www.battery.com/blog/our-investment-in-goodfire"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "NEA",
+     "round": "Series C(主導)",
+     "amount": "2億ドル(会社発表。評価額21億ドルはSemafor報道)",
+     "src": [
+      [
+       "Goodfire公式(2026-12-15)",
+       "https://www.goodfire.com/blog/our-series-c"
+      ],
+      [
+       "TechCrunch(2026-12-15)",
+       "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+      ]
+     ]
+    },
+    {
+     "name": "Battery Ventures・Sound Ventures・Zanbato",
+     "round": "Series C(新規)",
+     "amount": "同上",
+     "src": [
+      [
+       "Goodfire公式(2026-12-15)",
+       "https://www.goodfire.com/blog/our-series-c"
+      ]
+     ]
+    },
+    {
+     "name": "B Capital",
+     "round": "Series B主導(2026-02)",
+     "amount": "1.5億ドル・評価額12.5億ドル(会社発表)",
+     "src": [
+      [
+       "Goodfire公式(2026-02-05)",
+       "https://www.goodfire.com/blog/our-series-b"
+      ]
+     ]
+    },
+    {
+     "name": "Anthropic",
+     "round": "Series A(2025-04)",
+     "amount": "額は非公表",
+     "src": [
+      [
+       "Battery Ventures(2026-12-16)",
+       "https://www.battery.com/blog/our-investment-in-goodfire"
+      ]
+     ]
+    },
+    {
+     "name": "Lightspeed・Menlo Ventures・Salesforce Ventures・DFJ Growth・South Park Commons ほか",
+     "round": "既存",
+     "amount": "-",
+     "src": [
+      [
+       "Goodfire公式(2026-12-15)",
+       "https://www.goodfire.com/blog/our-series-c"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "OpenAI",
+     "what": "2026年11月、社内モデルを調べる外部4機関の1つに選ばれた(Battery Venturesの記述)",
+     "src": [
+      [
+       "Battery Ventures(2026-12-16)",
+       "https://www.battery.com/blog/our-investment-in-goodfire"
+      ]
+     ]
+    }
+   ],
+   "note": "元OpenAI・DeepMind出身の研究者が創業。Anthropicが初のスタートアップ出資をした先。12/15に2億ドル調達。",
+   "src": [
+    [
+     "Goodfire公式(2026-12-15)",
+     "https://www.goodfire.com/blog/our-series-c"
+    ],
+    [
+     "TechCrunch(2026-12-15)",
+     "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Catena Labs",
+   "company_ja": "カテナ・ラボ",
+   "founded": "2022(FinTech Futures報道)",
+   "hq": "米国(ボストン発表)",
+   "what": "AIエージェント向けの規制された銀行・金融基盤",
+   "people": [
+    {
+     "name": "Sean Neville",
+     "role": "共同創業者・CEO",
+     "prev": "Circle共同創業者(USDCの考案)",
+     "src": [
+      [
+       "Catena公式",
+       "https://catena.com/about"
+      ],
+      [
+       "BusinessWire(2025-05-20)",
+       "https://www.businesswire.com/news/home/20250520361792/en"
+      ]
+     ]
+    },
+    {
+     "name": "Matt Venables",
+     "role": "共同創業者・CTO",
+     "prev": "Circle(製品エンジニアリング担当SVP、FinTech Futures報道)",
+     "src": [
+      [
+       "Catena公式",
+       "https://catena.com/about"
+      ],
+      [
+       "FinTech Futures(2026-05-26)",
+       "https://www.fintechfutures.com/venture-capital-funding/catena-files-for-national-trust-bank-charter-secures-30m-in-series-a-funding"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "a16z crypto・Acrew Capital",
+     "round": "Series A共同主導(2026-05)",
+     "amount": "3000万ドル(会社発表。合計4800万ドル)",
+     "src": [
+      [
+       "Catena公式(2026-05-14)",
+       "https://catena.com/blog/banking-governance-platform-for-ai-agents-open"
+      ],
+      [
+       "Fortune(2026-05-20)",
+       "https://fortune.com/2026/05/20/catena-labs-series-a-sean-neville-ai-native-bank"
+      ]
+     ]
+    },
+    {
+     "name": "Breyer Capital・General Catalyst・QED・Oak HC/FT・Fin Capital・Coinbase Ventures・IDG Capital",
+     "round": "Series A参加",
+     "amount": "-",
+     "src": [
+      [
+       "Catena公式(2026-05-14)",
+       "https://catena.com/blog/banking-governance-platform-for-ai-agents-open"
+      ]
+     ]
+    },
+    {
+     "name": "a16z crypto(主導)・Breyer Capital・Circle Ventures・Coinbase Ventures・CoinFund・Pillar VC",
+     "round": "シード(2025-05)",
+     "amount": "1800万ドル",
+     "src": [
+      [
+       "BusinessWire(2025-05-20)",
+       "https://www.businesswire.com/news/home/20250520361792/en"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "米通貨監督庁(OCC)",
+     "what": "全国信託銀行の免許を申請中(The Block報道)",
+     "src": [
+      [
+       "The Block(2026-05-20)",
+       "https://www.theblock.co/post/402029/catena-labs-lands-30-million-series-a-files-for-national-trust-bank-charter-to-underpin-agentic-finance"
+      ]
+     ]
+    }
+   ],
+   "note": "Circle共同創業者が率いる。AIエージェントが取引できる銀行を目指し、12月に初のCFOを採用(Fortune)。",
+   "src": [
+    [
+     "Fortune(2026-12-17)",
+     "https://fortune.com/2026/12/17/exclusive-circle-cofounder-startup-catena-hires-first-cfo-build-bank-ai-agents"
+    ],
+    [
+     "Catena公式(2026-05-14)",
+     "https://catena.com/blog/banking-governance-platform-for-ai-agents-open"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Arcee AI",
+   "company_ja": "アーシーAI",
+   "founded": "2023",
+   "hq": "米カリフォルニア州サンフランシスコ",
+   "what": "米国製のオープンウェイトAIモデル(Trinity)を作る会社",
+   "people": [
+    {
+     "name": "Mark McQuade",
+     "role": "共同創業者・CEO",
+     "prev": "Roboflow(顧客エンジニアリング・提携。本人LinkedIn由来の記述)",
+     "src": [
+      [
+       "Emergence Capital",
+       "http://www.emcap.com/portfolio/arcee-ai"
+      ],
+      [
+       "Arcee公式(2025-07-30)",
+       "http://arcee.ai/blog/arcee-ai-announces-new-strategic-funding-round"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Vista Equity Partners・Cambium Capital・Emergence Capital",
+     "round": "Series B主導(2026-09-16)",
+     "amount": "額は非公表(Fortuneは関係者の話として1.5億ドル以上と報道)。評価額は10億ドル超(会社発表)",
+     "src": [
+      [
+       "Arcee公式(2026-09-16)",
+       "https://www.arcee.ai/blog/arcee-ai-raises-series-b-to-build-the-future-of-american-open-models"
+      ],
+      [
+       "Fortune(2026-09-16)",
+       "https://fortune.com/2026/09/16/arcee-ai-trained-four-models-for-20-million-now-its-worth-1-billion"
+      ]
+     ]
+    },
+    {
+     "name": "M12(Microsoft)・AI10 Ventures・Hitachi・IAG・P7・Wipro",
+     "round": "Series B参加",
+     "amount": "-",
+     "src": [
+      [
+       "GlobeNewswire(2026-09-16)",
+       "https://www.globenewswire.com/news-release/2026/09/16/3363293/0/en/arcee-ai-reaches-1b-valuation-with-series-b-funding-to-advance-frontier-open-weight-ai.html"
+      ]
+     ]
+    },
+    {
+     "name": "Prosperity7 Ventures・M12",
+     "round": "戦略ラウンド主導(2025-07)",
+     "amount": "額は非公表",
+     "src": [
+      [
+       "Arcee公式(2025-07-30)",
+       "http://arcee.ai/blog/arcee-ai-announces-new-strategic-funding-round"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "米エネルギー省(DOE)",
+     "what": "科学向けAIで連携(会社発表)",
+     "src": [
+      [
+       "Arcee公式(2026-09-16)",
+       "https://www.arcee.ai/blog/arcee-ai-raises-series-b-to-build-the-future-of-american-open-models"
+      ]
+     ]
+    },
+    {
+     "name": "Hitachi・Wipro・M12",
+     "what": "出資者でもある事業提携先の候補(提携内容は確認できず)",
+     "src": [
+      [
+       "GlobeNewswire(2026-09-16)",
+       "https://www.globenewswire.com/news-release/2026/09/16/3363293/0/en/arcee-ai-reaches-1b-valuation-with-series-b-funding-to-advance-frontier-open-weight-ai.html"
+      ]
+     ]
+    }
+   ],
+   "note": "約2,000万ドルで2025年のモデル4種を学習(会社発表)。400B規模のTrinity Largeを公開。",
+   "src": [
+    [
+     "GlobeNewswire(2026-09-16)",
+     "https://www.globenewswire.com/news-release/2026/09/16/3363293/0/en/arcee-ai-reaches-1b-valuation-with-series-b-funding-to-advance-frontier-open-weight-ai.html"
+    ],
+    [
+     "Fortune(2026-09-16)",
+     "https://fortune.com/2026/09/16/arcee-ai-trained-four-models-for-20-million-now-its-worth-1-billion"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "選んだ会社: Goodfire・Catena Labs・Arcee AI(直近のmoves/money/vcに出て、index.htmlにほぼ載っていないもの)。requests.txtは無し。検索結果の抜粋と公式ブログで確認(techcrunch・fortune本文のcurl確認はできず、Goodfire公式本文のみcurlで確認。他は本文未確認の部分あり)。Xの対象アカウント(deep対象)は約19件、記事からたどって確かめた投稿は0件、対象アカウントの投稿は0件(記事に埋め込み投稿なし)。Arcee Series Bの金額は非公表、1.5億ドル以上はFortune報道(関係者の話)。Catena設立年は報道により2022。"
+}
