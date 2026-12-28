@@ -4,6 +4,9 @@
    毎日の更新・調査の新着がそのまま反映される。出資の線(invest・invest2)だけを使う。
    本体(index.html)からは showInvest(名前) を呼ぶだけ。 */
 let invSel=-1;
+let invFlt='all'; /* 表示の絞り込み(2026/12/28追加): all=すべて(今までの表示) / src=出典のあるもの / off=公式・開示で確かめたものだけ */
+function invKeep(e){if(invFlt==='all')return true;if(invFlt==='src')return !!(e.src&&e.src.length);const c=invCfName(e);return c==='o'||c==='f'||c==='公式'||c==='開示'}
+function invCfName(e){if(!e.src||typeof DS==='undefined')return '';let best='';e.src.forEach(k=>{const c=DS[k]?dsCf(k):'';if(c&&(CFRANK[c]||0)>(CFRANK[best]||0))best=c});return best}
 /* data/investsrc.js の出典を、名前が合う出資の線に足す(足すだけ。すでにある出典・説明は消さない。2026/11/21) */
 function invApplySrc(G){
   if(G._invsrc||typeof INVSRC==='undefined')return;G._invsrc=1;
@@ -58,6 +61,9 @@ function showInvest(q){
   .inv-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:16px}
   .inv-cols>section{min-width:0}.inv-cols h3{margin:0 0 4px;font-size:15px}.inv-cols>section>p{margin:0 0 8px;font-size:13px;color:var(--muted)}
   .inv-l{color:var(--invest)}
+  .inv-flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0;font-size:13px;color:var(--muted)}
+  .inv-flt button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}
+  .inv-flt button[aria-pressed="true"]{background:var(--active);border-color:var(--active);color:var(--bg)}
   .inv-top{list-style:none;margin:0;padding:0;display:grid;gap:4px}
   .inv-top li{display:flex;gap:8px;align-items:baseline;border-bottom:1px solid var(--line);padding:4px 0;min-width:0}
   .inv-top button{font:inherit;background:none;border:0;color:var(--active);cursor:pointer;padding:0;text-align:left;font-weight:700;overflow-wrap:anywhere}
@@ -66,16 +72,18 @@ function showInvest(q){
   </style>
   <p class="meta" style="margin:0 0 12px;max-width:72ch">会社(人でも選べます)を選ぶと、<b>その会社に出資している企業・人</b>と、<b>その会社が出資している先</b>を並べます。相関図にある出資の線から、開いたときにまとめています(網羅ではありません)。印は線の出典から自動で決まります。出典が付いていない線は「出典の記録なし」と出します。</p>
   <div class="inv-f"><label for="invq">会社・人の名前</label><input id="invq" type="search" placeholder="例: OpenAI、ソフトバンクグループ、Nvidia" autocomplete="off" value="${invSel>=0?cmEsc(G.nodes[invSel].n):''}"><ul class="inv-sug" id="invsug" hidden></ul></div>
+  <div class="inv-flt" role="group" aria-label="出典で絞る"><span>表示:</span>
+    <button type="button" data-flt="all" aria-pressed="${invFlt==='all'}">すべて</button><button type="button" data-flt="src" aria-pressed="${invFlt==='src'}">出典あり</button><button type="button" data-flt="off" aria-pressed="${invFlt==='off'}">公式・開示だけ</button></div>
   <div id="invout"></div>`;
   const out=document.getElementById('invout');
   function render(){
     const {inc,out:o2}=invEdges();
     if(invSel<0){const t=invTop();
       out.innerHTML=`<div class="inv-cols"><section><h3>出資先が多い企業・人</h3><p>相関図に出資の線が多い順(上位30)。名前を押すと中身が見られます。</p><ul class="inv-top">${t.inv.map(x=>`<li><button type="button" data-ii="${x.i}">${cmEsc(G.nodes[x.i].n)}</button><small>${x.c}先</small></li>`).join('')}</ul></section><section><h3>出資を受けている数が多い会社</h3><p>出資者が多い順(上位30)。</p><ul class="inv-top">${t.to.map(x=>`<li><button type="button" data-ii="${x.i}">${cmEsc(G.nodes[x.i].n)}</button><small>${x.c}者</small></li>`).join('')}</ul></section></div>`;return}
-    const n=G.nodes[invSel],a=inc[invSel],b=o2[invSel];
+    const n=G.nodes[invSel],a0=inc[invSel],b0=o2[invSel],a=a0.filter(invKeep),b=b0.filter(invKeep),cnt=(x,y)=>invFlt==='all'?`${x.length}件`:`${x.length}件(全${y.length}件のうち)`;
     out.innerHTML=`<h2 style="font-size:18px;margin:18px 0 0">${cmName(invSel)} <span class="cm-k">${cmTypeLabel(invSel)}</span></h2><p class="meta" style="margin:2px 0 0">出資している先 ${b.length}件 ・ 出資を受けている ${a.length}件${n.code?` ・ <a href="#" data-cmgo="${cmEsc(n.code)}">この会社の相関図を開く</a>`:''}</p>
-    <div class="inv-cols"><section><h3>${cmEsc(n.n)} に出資している</h3><p>${a.length}件</p>${a.length?`<ul class="cm-l">${invRows(a,e=>e.a)}</ul>`:'<p class="meta">相関図に出資の線がありません。</p>'}</section>
-    <section><h3>${cmEsc(n.n)} が出資している先</h3><p>${b.length}件</p>${b.length?`<ul class="cm-l">${invRows(b,e=>e.b)}</ul>`:'<p class="meta">相関図に出資の線がありません。</p>'}</section></div>
+    <div class="inv-cols"><section><h3>${cmEsc(n.n)} に出資している</h3><p>${cnt(a,a0)}</p>${a.length?`<ul class="cm-l">${invRows(a,e=>e.a)}</ul>`:(a0.length?'<p class="meta">この絞り込みに合う線がありません。「すべて」にもどすと見られます。</p>':'<p class="meta">相関図に出資の線がありません。</p>')}</section>
+    <section><h3>${cmEsc(n.n)} が出資している先</h3><p>${cnt(b,b0)}</p>${b.length?`<ul class="cm-l">${invRows(b,e=>e.b)}</ul>`:'<p class="meta">相関図に出資の線がありません。</p>'}</section></div>
     <p class="note" style="margin-top:16px"><button type="button" class="cm-more" id="invback">← 一覧にもどる</button></p>`;
   }
   render();
@@ -85,6 +93,7 @@ function showInvest(q){
   input.addEventListener('input',suggest);
   input.addEventListener('keydown',ev=>{if(ev.key==='Enter'){const i=cmPick(input.value);if(i>=0){invSel=i;sug.hidden=true;input.value=G.nodes[i].n;render()}}});
   sug.addEventListener('click',ev=>{const li=ev.target.closest('li[data-ii]');if(!li)return;invSel=Number(li.dataset.ii);sug.hidden=true;input.value=G.nodes[invSel].n;render();window.scrollTo(0,0)});
+  document.querySelector('.inv-flt').addEventListener('click',ev=>{const b=ev.target.closest('button[data-flt]');if(!b)return;invFlt=b.dataset.flt;document.querySelectorAll('.inv-flt button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.flt===invFlt)));render()});
   out.addEventListener('click',ev=>{
     const a=ev.target.closest('a[data-cmgo]');if(a){ev.preventDefault();build(a.dataset.cmgo);return}
     const bt=ev.target.closest('button[data-ii]');if(bt){invSel=Number(bt.dataset.ii);input.value=G.nodes[invSel].n;render();window.scrollTo(0,0);return}

@@ -231,3 +231,103 @@
 
 ## 2026/12/28 ブラザー工業(最新と前の4件の報告書のどれにも無い)
 - STATE STREET BANK AND TRUST COMPANY 505103 1.64%
+
+## 2026/12/28 三菱ＵＦＪフィナンシャル・グループ(最新と前の4件の報告書のどれにも無い)
+- THE BANK OF NEW YORK MELLON140042 1.0%
+
+## 2026/12/28 三菱商事(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 16.65%
+- STATE STREET BANK AND TRUST COMPANY 505104 10.91%
+- 日本カストディ銀行(信託口) 5.28%
+- 明治安田生命保険相互会社 3.41%
+- 日本マスタートラスト信託銀行(退職給付信託口・議決権受託者行使型) 2.62%
+- STATE STREET BANK AND TRUST COMPANY 505001 1.51%
+- JP MORGAN CHASE BANK 385781 1.29%
+- 日本マスタートラスト信託銀行(退職給付信託口・日本郵船口) 1.22%
+- 日本マスタートラスト信託銀行(退職給付信託口・三菱電機口) 0.96%
+- CITIBANK, N.A.-NY, AS DEPOSITARY BANK FOR DEPOSITARY SHARE HOLDERS 0.85%
+
+## 2026/12/28 三菱重工業(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 15.69%
+- 日本カストディ銀行(信託口) 5.23%
+- THE BANK OF NEW YORK MELLON AS DEPOSITARY BANK FOR DEPOSITARY RECEIPT HOLDERS 3.4%
+- STATE STREET BANK AND TRUST COMPANY 505001 3.19%
+- THE BANK OF NEW YORK MELLON AS DEPOSITARY BANK FOR DR HOLDERS 1.68%
+- GOVERNMENT OF NORWAY 1.53%
+- 明治安田生命保険相互会社 1.44%
+- JP MORGAN CHASE BANK 385781 1.38%
+- BNYM AS AGT⁄CLTS 10 PERCENT 1.17%
+- 三菱重工持株会 1.02%
+
+## 2026/12/28 村田製作所(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 17.2%
+- 日本カストディ銀行(信託口) 6.7%
+- STATE STREET BANK AND TRUST COMPANY 505001 2.9%
+- 日本生命保険相互会社 2.7%
+- 明治安田生命保険相互会社 2.6%
+- 京都銀行 1.8%
+- GOVERNMENT OF NORWAY 1.5%
+- BNYM AS AGT⁄CLTS NON TREATY JASDEC 1.3%
+- JP MORGAN CHASE BANK 385781 1.3%
+- STATE STREET BANK AND TRUST COMPANY 505103 1.2%
+
+## 2026/12/28 テルモ(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 22.3%
+- 日本カストディ銀行(信託口) 9.5%
+- 第一生命保険 3.5%
+- STATE STREET BANK AND TRUST COMPANY 505223 3.1%
+- 明治安田生命保険相互会社 3.0%
+- STATE STREET BANK AND TRUST COMPANY 505103 2.0%
+- 公益財団法人テルモ生命科学振興財団 2.0%
+- STATE STREET BANK AND TRUST COMPANY 505001 1.9%
+- HSBC HONG KONG-TREASURY SERVICES A⁄C ASIAN EQUITIES DERIVATIVES 1.6%
+- THE CHASE MANHATTAN BANK,N.A.LONDONSECS LENDING OMNIBUS ACCOUNT 1.5%
+
+## 2026/12/28 日本製鉄(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 13.9%
+- THE CHASE MANHATTAN BANK,N.A.LONDONSECS LENDING OMNIBUS ACCOUNT 1.9%
+- 日本生命保険相互会社 1.8%
+- JP MORGAN CHASE BANK 385642 1.8%
+- JP MORGAN CHASE BANK 385781 1.4%
+- STATE STREET BANK AND TRUST COMPANY 505001 1.4%
+
+## 2026/12/28 商船三井(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 17.62%
+- 日本カストディ銀行(信託口) 5.32%
+- GOLDMAN SACHS INTERNATIONAL 2.07%
+- BNP PARIBAS NEW YORK BRANCH–PRIME BROKERAGE SEGREGATION ACCOUNT 1.68%
+- JP MORGAN CHASE BANK 385781 1.34%
+- 三井住友銀行 1.31%
+- 三井住友海上火災保険 1.3%
+- STATE STREET BANK AND TRUST COMPANY 505001 1.14%
+- BCSL CLIENT RE BBPLC NYBR 1.06%
+- 野村證券 0.96%
+
+## 2026/12/28 キッコーマン(最新と前の4件の報告書のどれにも無い)
+- 有限会社くしがた 2.25%
+- 公益財団法人野田産業科学研究所 2.01%
+
+## 2026/12/28 ＮＩＰＰＯＮ|ＥＸＰＲＥＳＳホールディングス(最新と前の4件の報告書のどれにも無い)
+- 日本マスタートラスト信託銀行(信託口) 13.4%
+- 朝日生命保険相互会社 7.0%
+- NX持株会 4.6%
+- BNP PARIBAS NEW YORK BRANCH-PRIME BROKERAGE CLEARANCE ACCOUNT 3.9%
+- UBS AG LONDON A⁄C IPB SEGREGATED CLIENT ACCOUNT 3.6%
+- 損害保険ジャパン 2.8%
+- STATE STREET BANK AND TRUST COMPANY 510312 2.7%
+- STATE STREET BANK AND TRUST COMPANY 510311 2.3%
+- シティインデックスイレブンス 1.9%
+
+## 2026/12/28 ＫＯＫＵＳＡＩ|ＥＬＥＣＴＲＩＣ(最新と前の4件の報告書のどれにも無い)
+- QATAR HOLDING LLC 4.93%
+
+## 2026/12/28 エムスリー(最新と前の4件の報告書のどれにも無い)
+- ソニーグループ 34.5%
+- 日本マスタートラスト信託銀行 14.6%
+- 日本カストディ銀行 8.5%
+- 谷村格 2.9%
+- STATE STREET BANK AND TRUST COMPANY 505001 2.6%
+- NORTHERN TRUST CO.(AVFC) SUB A⁄C AMERICAN CLIENTS 2.3%
+- CITIBANK, N.A.-NY, AS DEPOSITARY BANK FOR DEPOSITARY SHARE HOLDERS 2.0%
+- OASIS JAPAN STRATEGI C FUND Y LTD. 1.3%
+- JP MORGAN CHASE BANK 385781 1.0%

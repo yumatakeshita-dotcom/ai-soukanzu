@@ -94,9 +94,9 @@ def main():
     json.dump({'res': res, 'rows': rows, 'ds': ds}, open('/tmp/holders_result.json', 'w'), ensure_ascii=False, indent=1)
     if a.apply and rows:
         p = os.path.join(ROOT, 'site/data/investsrc.js'); sj = open(p, encoding='utf-8').read()
-        add_ds = ''.join(" %s:%s,\n" % (k, json.dumps(v, ensure_ascii=False).replace('"', "'")) for k, v in ds.items() if (k + ':') not in sj)
-        have = set(re.findall(r"^\s*\['([^']+)','([^']+)'", sj, re.M))
-        add_rows = ''.join(" %s,\n" % json.dumps(r, ensure_ascii=False).replace('"', "'") for r in rows if (r[0], r[1]) not in have)
+        add_ds = ''.join(" %s:%s,\n" % (k, json.dumps(v, ensure_ascii=False)) for k, v in ds.items() if (k + ':') not in sj)
+        have = set(re.findall(r"^\s*\[[\"']([^\"']+)[\"'], ?[\"']([^\"']+)[\"']", sj, re.M))
+        add_rows = ''.join(" %s,\n" % json.dumps(r, ensure_ascii=False) for r in rows if (r[0], r[1]) not in have)
         sj = sj.replace(' /*MONEY_DS_END*/', add_ds + ' /*MONEY_DS_END*/').replace(' /*MONEY_SRC_END*/', add_rows + ' /*MONEY_SRC_END*/')
         open(p, 'w', encoding='utf-8').write(sj); print('足した 行', add_rows.count('\n'), '出典', add_ds.count('\n'))
     ng = [r for r in res if r.get('ng')]

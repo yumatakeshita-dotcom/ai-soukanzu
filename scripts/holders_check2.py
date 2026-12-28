@@ -44,9 +44,10 @@ def main():
                 per = re.search(r'第(\d+)期', title).group(1)
                 key = 'yh_%s_%s' % (code, did[-4:].lower()); got = []
                 for nm, lab, y in todo:
-                    p = round(float(lab.rstrip('%')), 2); i0 = nt.find(hc.norm(nm)[:5])
-                    if i0 >= 0 and ('%.2f' % p).replace('.', '') in nt[i0:i0 + 450]:
-                        got.append((nm, lab, y))
+                    p = round(float(lab.rstrip('%')), 2); pre = hc.norm(nm)[:10]
+                    # 名前の頭(口座番号つきの名義は番号まで)が表のどの行にあっても、その行のすぐあとに同じ比率があれば合う(2026/12/28)
+                    hit = any(('%.2f' % p).replace('.', '') in nt[mm.start():mm.start() + 450] for mm in re.finditer(re.escape(pre), nt))
+                    if hit: got.append((nm, lab, y))
                 if got:
                     ds[key] = ['%s %s(第%s期、%s提出、大株主の状況で確認%s)。線の数字は前の期のものと一致' % (t, kind, per, date, '、' + asof + '現在' if asof else ''),
                                'https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/%s.pdf' % did, 'f']
@@ -59,9 +60,9 @@ def main():
             print(t, 'ERR', e, flush=True)
     if a.apply and rows:
         p = os.path.join(ROOT, 'site/data/investsrc.js'); sj = open(p, encoding='utf-8').read()
-        add_ds = ''.join(" %s:%s,\n" % (k, json.dumps(v, ensure_ascii=False).replace('"', "'")) for k, v in ds.items() if (k + ':') not in sj)
-        have = set(re.findall(r"^\s*\['([^']+)', ?'([^']+)'", sj, re.M))
-        add_rows = ''.join(" %s,\n" % json.dumps(r, ensure_ascii=False).replace('"', "'") for r in rows if (r[0], r[1]) not in have)
+        add_ds = ''.join(" %s:%s,\n" % (k, json.dumps(v, ensure_ascii=False)) for k, v in ds.items() if (k + ':') not in sj)
+        have = set(re.findall(r"^\s*\[[\"']([^\"']+)[\"'], ?[\"']([^\"']+)[\"']", sj, re.M))
+        add_rows = ''.join(" %s,\n" % json.dumps(r, ensure_ascii=False) for r in rows if (r[0], r[1]) not in have)
         sj = sj.replace(' /*MONEY_DS_END*/', add_ds + ' /*MONEY_DS_END*/').replace(' /*MONEY_SRC_END*/', add_rows + ' /*MONEY_SRC_END*/')
         open(p, 'w', encoding='utf-8').write(sj); print('足した 行', add_rows.count('\n'), '出典', add_ds.count('\n'))
     if left:
