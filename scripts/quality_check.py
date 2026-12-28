@@ -130,6 +130,38 @@ def to_md(now, n, rows):
     return '\n'.join(L) + '\n'
 
 
+def agent_of(path):
+    """ファイルの場所から調査の係を決める(例: inbox/money/2026-12-28-depth.json → money/depth)"""
+    parts = path.split('/')
+    kind = parts[1] if len(parts) > 2 else '?'
+    base = os.path.splitext(parts[-1])[0]
+    suf = base[11:].lstrip('-') or '本体'
+    return f'{kind}/{suf}'
+
+
+def agent_lines(now, d):
+    """係ごとの指摘の内訳(重複=情報の割合つき)を返す。サイトには出さない(2026/12/28追加)"""
+    per = {}
+    for f in sorted(glob.glob(os.path.join(d, '20??-??-??*.json'))):
+        if (now.date() - datetime.date.fromisoformat(os.path.basename(f)[:10])).days > 7:
+            continue
+        try:
+            j = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        for r in j.get('rows', []):
+            c = per.setdefault(agent_of(r[1]), {})
+            c[r[0]] = c.get(r[0], 0) + 1
+    if not per:
+        return []
+    L = ['', '## 係ごとの内訳(重複の割合)', '', '| 係 | 指摘 計 | 重複(情報) | 重複の割合 | 問題 | 注意 | 確認待ち |', '|---|---|---|---|---|---|---|']
+    for k, c in sorted(per.items(), key=lambda x: -sum(x[1].values())):
+        t = sum(c.values())
+        L.append(f"| {k} | {t} | {c.get('情報', 0)} | {round(100 * c.get('情報', 0) / t)}% | {c.get('問題', 0)} | {c.get('注意', 0)} | {c.get('確認待ち', 0)} |")
+    L += ['', '※ 指摘された候補だけの内訳です(指摘なしの候補は数えていません)。']
+    return L
+
+
 def weekly(now, d):
     """この7日間の記録(inbox/quality/日付.json)を数えて weekly-日付.md に足す(読むだけ・上書きしない)"""
     out = os.path.join(d, f'weekly-{now:%Y-%m-%d}.md')
@@ -153,6 +185,7 @@ def weekly(now, d):
     L += [f'- {k}: {v} 件' for k, v in sorted(cnt.items())] or ['- 指摘なし']
     if dups:
         L += ['', '重複(情報)が多かったファイル:'] + [f'- {k}: {v} 件' for k, v in sorted(dups.items(), key=lambda x: -x[1])[:5]]
+    L += agent_lines(now, d)
     open(out, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('保存:', os.path.relpath(out, ROOT))
 
