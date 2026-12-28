@@ -48,3 +48,7 @@
 - `person_hits` は、題名に podcast・interview・says・explains・引用符・解説・対談などがあれば人名+動きの手がかりに数えない。過去に確かめた done 89件はすべて会社名の経路で入ったもので、この条件の影響を受けない(試験済み)。拾わなくなった題名は `inbox/backlog/skipped_titles.json` に理由つきで足す(消さない)
 - 確かめられなかったもののうち協議・交渉・成立未確認の理由のものに `recheck: true` の印を付けた(21件。`mark ... unverified` の理由に該当の言葉があれば自動で付く)。木曜の `recheck` はこの印か理由の言葉で拾う
 - 共有リンクへ backlog.js を公開したら、公開後に read で中身を比べて合っているか確かめる(新しい定期作業は作らない)
+
+## 新しい手がかりが0件の回の使い方(2026/12/28追加)
+- 新しい手がかりが0件の回は、最後に確かめてから7日以上たった未確認(unverified)を、古い順に10件まで見直す。`python3 scripts/media_backlog.py recheck --force` で候補が出る。
+- WebSearchで公式・複数の報道を確かめ、確認できたものだけ通常どおり inbox/money・moves に足して `done`。できないものは `mark ID unverified "日付 再確認: 理由"` で理由を更新して残す(消さない)。定期タスクの時刻・回数は変えない。

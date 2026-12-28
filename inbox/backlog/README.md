@@ -27,7 +27,7 @@ checked 723 / done 95 / unverified 47
 - 2026-09-24 20VC「20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Soun」: 話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要
 - 2026-09-23 スタートアップ オフレコ対談(XTech Ventures)「「買収された会社の社長が、本体の社長になる」執行役員・取締役を経てGunosy代表へ。新規事業とM&A戦略｜西尾 健太郎 氏」: Gunosy社長就任(2023/12)は過去の経歴の回想で、検索で未確認
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない
-- 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: Index/Town・Anthropic/Descartesの報道を本回では確認できず
+- 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: 2026-12-28 再確認: Anthropic×Decartの買収中止はBloomberg系の複数報道で確認(協議の撤回で成立した取引ではないため入れない)。Index×Townは報道なし(ポッドキャストのみ)
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: 2026-12-28 再確認: 「$2兆のIPO」は確認できず。実際はS-1機密提出(2026/6/1)・評価額$9,650億(別件として既存)
 - 2026-08-12 TBPN「Kushner and Iger Buy The Lakers, Grok 4.6 Launch, NVIDIA Nemotron | Da」: レイカーズ売却は対象外、他は説明文だけでは具体的な動きが特定できない
@@ -38,7 +38,7 @@ checked 723 / done 95 / unverified 47
 - 2026-06-18 20VC「20VC: SpaceX Soars to $2.7TRN | Anthropic's Fable Banned by US Governm」: 未来日付の主張(Fable禁止等)を独立報道で確かめられていない
 - 2026-06-04 20VC「20VC: Anthropic Files to Go Public | Token Budgeting Panic Hits Corpor」: Cognition B調達は未確認
 - 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: Apple-Intelは予備合意の報道(WSJ 5/8)・正式発表なし。DeepSeekは0B超の調達報道だが出資者が報道で割れる。12/27
-- 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: Abridge調達の日付・額の報道が未確認 / 2026-12-22再確認: 2026年の調達は見つからず、最新はSeries E(2025/6、$53億)
+- 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: 2026-12-28 再確認: 2026/4のSeries E延長(.16億・評価額3億)はFortune系の報道のみで公式発表なし。入れない
 - 2026-05-08 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: DeepSeekは既にinbox。Apple-Intelは未確認 / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
 - 2026-04-14 20VC「20VC: Anj Midha on Investing $300M into Anthropic | The Early Days of 」: Anj MidhaのAMP創業・a16z退任の時期が報道で食い違い、出資額300Mも説明文のみ
