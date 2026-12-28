@@ -1,0 +1,16 @@
+{
+ "new": [
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/lerobot/language-conditioned-policies",
+   "text": "Prompting Robots with LeRobot lerobot • 7 days ago • 3"
+  }
+ ],
+ "failed": [
+  [
+   "Perplexity",
+   "https://www.perplexity.ai/hub/blog",
+   "HTTP Error 403: Forbidden / curl 403"
+  ]
+ ]
+}
