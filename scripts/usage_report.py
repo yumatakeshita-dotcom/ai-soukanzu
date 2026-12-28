@@ -59,14 +59,26 @@ for s in log:
             cnt[name] += 1
             break
 
+# 毎日更新(2026-12-28追加): commit の名前ではなく、その日の終わりの時点の LAST_CHECK の値の日数で数える
+lc_days = set()
+for i in range(a.days, -1, -1):
+    day = jst.today() - datetime.timedelta(days=i)
+    end = f"{(day + datetime.timedelta(days=1)).isoformat()}T00:00:00+09:00"
+    rev = subprocess.run(["git", "rev-list", "-1", f"--before={end}", "origin/main"], capture_output=True, text=True).stdout.strip()
+    if rev:
+        txt = subprocess.run(["git", "show", f"{rev}:site/index.html"], capture_output=True, text=True).stdout
+        m = re.search(r"const LAST_CHECK='(\d{4}-\d{2}-\d{2})'", txt)
+        if m and m.group(1) >= since:
+            lc_days.add(m.group(1))
+
 out = [f"# 定期タスクの使用量の目安 ({since} 〜 {jst.today()})", "",
        "※ トークン数そのものは取れません。main への commit の件数(=その回に変更が出た回数)と、",
        "inbox/ に増えたファイル数からの目安です。変更が無かった回は数えられません。", "",
        "| 定期タスク | モデル | commit した回数 | 記録ファイルが出た日数 |", "|---|---|---|---|"]
 for key, name, model in TASKS:
-    fd = days_with_files(FILES[name], since) if name in FILES else None
+    fd = days_with_files(FILES[name], since) if name in FILES else (lc_days if name == "AI企業の相関図 毎日更新" else None)
     out.append(f"| {name} | {model} | {cnt.get(name, 0)} | {len(fd) if fd is not None else '-'} |")
-out += ["", "※「記録ファイルが出た日数」は inbox/ の日付名ファイルの日数(まとめて取り込まれた回も数えられる)。'-' は記録ファイルが無い種類。"]
+out += ["", "※「記録ファイルが出た日数」は inbox/ の日付名ファイルの日数(まとめて取り込まれた回も数えられる)。'-' は記録ファイルが無い種類。毎日更新は、その日の終わりの LAST_CHECK の日付の数。"]
 
 out += ["", "## inbox/ に増えたファイル(期間内の日付名)", "", "| 種類 | 件数 |", "|---|---|"]
 for kind in ["moves", "money", "vc", "world", "deep", "verify", "disclosures", "usage"]:

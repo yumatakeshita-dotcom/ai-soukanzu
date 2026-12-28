@@ -224,6 +224,18 @@ def evaluate(now):
                 rows.append(('OK', '動画・音声 見られないもの', f"2日続けて見られないものなし(確かめ待ち {h.get('queue_total')}件)"))
         except Exception:
             pass
+    # 見張り役自身の抜け(2026/12/28追加): 過去3日のうち、記録の.mdが1つも無い日は注意。
+    # 新しい定期タスクは作らず、毎朝動くこの見張り役に足した確認(上限で止まった日の気づき用)
+    try:
+        miss = []
+        for back in (1, 2, 3):
+            dd = (now - datetime.timedelta(days=back)).date().isoformat()
+            if not glob.glob(os.path.join(ROOT, 'inbox', 'watchdog', dd + '*.md')):
+                miss.append(dd)
+        if miss:
+            rows.append(('注意', '見張り役の記録が無い日', '、'.join(miss) + '(見張り役自身が動かなかった可能性。使用量の上限や push 失敗を疑う)'))
+    except Exception:
+        pass
     # 宿題リスト
     qp = os.path.join(ROOT, 'inbox', 'queue.json')
     if os.path.exists(qp):
