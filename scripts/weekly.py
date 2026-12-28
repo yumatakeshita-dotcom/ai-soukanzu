@@ -367,6 +367,9 @@ def to_md(iss):
 
 # ---------- ページ(HTML) ----------
 
+FOLD_TOP = 10
+
+
 def e(x):
     return html.escape(str(x or ''), quote=True)
 
@@ -426,8 +429,11 @@ def issue_html(iss, open_=True):
     for k, name, desc in SECTIONS:
         rows = iss['sections'][k]
         if rows:
+            # 注目の会社など多い欄は、上位10件だけ開いて残りは折りたたむ(消さない。2026/12/28から)
+            top, rest = (rows[:FOLD_TOP], rows[FOLD_TOP:]) if k == 'deep' else (rows, [])
+            fold = (f'<details class="fold"><summary>残り{len(rest)}件を開く</summary><ul class="items">{"".join(html_item(r) for r in rest)}</ul></details>' if rest else '')
             body.append(f'<section class="sec {k}"><h3>{e(name)}<small>{len(rows)}件</small></h3>'
-                        f'<p class="desc">{e(desc)}</p><ul class="items">{"".join(html_item(r) for r in rows)}</ul></section>')
+                        f'<p class="desc">{e(desc)}</p><ul class="items">{"".join(html_item(r) for r in top)}</ul>{fold}</section>')
     if iss.get('runrate'):
         li = ''.join(f'<li><b>{e(r["name"])}</b> {e(r["num"])} <small>数字の意味: {e(r["what"])}・{e(jdate(r["d"]))}発表</small><br>{e(r["cmp"])} {e(r["note"])} '
                      + ''.join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in r['src']) + '</li>' for r in iss['runrate'])
@@ -512,6 +518,7 @@ button:hover{border-color:var(--active)} button:focus-visible,summary:focus-visi
 .past summary{cursor:pointer;list-style:none} .past summary::-webkit-details-marker{display:none}
 .past summary .no{font-size:16px} .past .sum{font-size:12px;color:var(--muted)}
 .past[open]{gap:14px;display:flex;flex-direction:column}
+.fold{margin-top:8px} .fold summary{cursor:pointer;font-size:13px;color:var(--active)} .fold summary:focus-visible{outline:2px solid var(--active);outline-offset:2px}
 h2{font-size:14px;margin:0;color:var(--muted);letter-spacing:.06em}
 footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
 footer a{color:var(--active)}
