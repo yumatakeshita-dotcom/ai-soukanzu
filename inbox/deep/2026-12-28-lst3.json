@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-28",
+ "kind": "deep",
+ "note": "上場企業の追加役員",
+ "items": [
+  {
+   "company_en": "Southern Copper",
+   "company_key": "us_SCCO",
+   "what": "10-Kの署名欄の役員",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Raul Jacob Ruisanchez",
+     "role": "Vice President, Finance, Treasurer and Chief Financial Officer(SEC 10-K 2026-02-27 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Southern Copper 10-K 2026-02-27(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/"
+      ]
+     ]
+    },
+    {
+     "name": "Lina A. Vingerhoets Vilca",
+     "role": "Comptroller (Principal Accounting Officer)(SEC 10-K 2026-02-27 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Southern Copper 10-K 2026-02-27(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Southern Copper 10-K 2026-02-27(SEC)",
+     "https://www.sec.gov/Archives/edgar/data/1001838/000110465926021492/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "MercadoLibre",
+   "company_key": "us_MELI",
+   "what": "10-Kの署名欄の役員",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Ariel Szarfsztejn",
+     "role": "President and Chief Executive Officer(SEC 10-K 2026-02-25 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "MercadoLibre 10-K 2026-02-25(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "MercadoLibre 10-K 2026-02-25(SEC)",
+     "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000006/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "丸紅",
+   "company_key": "jp_8002",
+   "what": "有価証券報告書の役員一覧",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "柿木 真澄",
+     "role": "取締役会長(2026年6月12日提出の有価証券報告書の役員一覧に記載)",
+     "prev": "",
+     "src": [
+      [
+       "丸紅 有価証券報告書(kabutore.biz転記)",
+       "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=8002"
+      ]
+     ]
+    },
+    {
+     "name": "古谷 孝之",
+     "role": "専務執行役員 CFO(2026年6月12日提出の有価証券報告書に記載の執行役員)",
+     "prev": "",
+     "src": [
+      [
+       "丸紅 有価証券報告書(kabutore.biz転記)",
+       "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=8002"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "丸紅 有価証券報告書(kabutore.biz転記)",
+     "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=8002"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
