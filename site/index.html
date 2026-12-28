@@ -36269,8 +36269,10 @@ const PHCLINK='<a href="credits.html" target="_blank" rel="noopener">写真の�
 function phCredit(u){const c=u&&PHCRED[u.slice(-24)];return `<p class="meta" style="margin:-2px 0 6px;font-size:11px">${c?'写真: '+c.replace(/[<>&]/g,'')+' / ':''}${PHCLINK}</p>`}
 // ===== 毎日の更新記録(定期タスクがここに追記する) =====
 /* UPDATES_START */
-const LAST_CHECK='2026-12-28';
+const LAST_CHECK='2026-12-29';
 const UPDATES=[
+ {d:'2026-12-27',co:['nvidia','tsmc','asml','skhynix','samsung'],cf:'報道',t:'トランプ氏が先端AIチップの対中輸出規制法案に署名せず、署名なしで成立させると表明。2027年1月1日ごろ成立の見通し(報道ベース)',src:['CNBC(2026-12-27)','https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html']},
+ {d:'2026-12-27',co:['skhynix','nvidia','tsmc'],cf:'報道',t:'SK hynixがHBM4E(8層・32GB)の量産を予定より早く開始。ベースダイはTSMC製、量産品はNvidiaの次世代向けと報道',src:['Korea Times(2026-12-27)','https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e']},
  {d:'2026-12-26',co:['openai','softbank','nvidia'],cf:'報道',t:'ソフトバンクが、OpenAI向けオハイオDCを担うSB Energyの上場を一時停止とBloombergが報道。再開時期は未定。報道日は12/25か12/26か未確認。Bloomberg原文は未確認(二次引用のみ・報道ベース)。1,050億ドルの保証はNVIDIA 8-K(2026/8/17)で確認済み、約4,300億ドルのリースはS-1の記載とされるが直接は未確認',src:['TFTC(2026-12-26、Bloomberg報道を引用)','https://www.tftc.io/softbank-sb-energy-ipo-pause-ohio-ai-campus-nvidia-backstop','r']},
  {d:'2026-12-24',co:['skhynix'],cf:'報道',t:'SK hynixが取締役会承認のうえ、AI・半導体投資の外部ファンドに13.4兆ウォン(約100億ドル)を2027年に出資する予定と開示(報道ベース)',src:['The Next Web(2026-12-24、Bloomberg・届出を引用)','https://thenextweb.com/news/sk-hynix-10b-ai-semiconductor-fund-2027','r']},
  {d:'2026-12-24',co:['nvidia','tsmc','asml'],cf:'報道',t:'トランプ氏が先端AIチップの対中輸出を制限する議会可決の法案に署名する意向を表明。署名・成立はまだ(報道ベース)',src:['PBS NewsHour/AP(2026-12-24)','https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china','r']},
