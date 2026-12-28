@@ -62,3 +62,5 @@
 - 2026/12/23: `scripts/media_health.py` が `yt_daily.py` の最後に動き、`inbox/youtube/health.json` に毎日(確かめ待ち一覧の件数・2日以上続けて見られないチャンネル/番組)を足す(同じ日は置き換え)。見張り役が読んで、続けて見られないものがあれば「注意」で出す
 
 - 2026/12/24: `yt_backfill.py --pages N`(100本より先を続きのページでN回分たどる)を足した。毎日の `yt_daily.py` は `pages=1`。同じ日に古さの読み取り(`approx_date`)が「3 months ago」の長い書き方を読めず全部「今日」になっていた不具合を直した
+
+- コミット名の本数(2026/12/29追加): add の前に `git commit -m "$(python3 scripts/media_commit_msg.py)"` で、新着の本数が入った名前が出る(読むだけ)。
