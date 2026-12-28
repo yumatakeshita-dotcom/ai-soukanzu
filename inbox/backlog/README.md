@@ -2,18 +2,18 @@
 
 更新: 2026-12-28
 
-checked 723 / done 95 / unverified 47
+checked 724 / done 95 / unverified 46
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
 
 ## 確かめられなかったもの(理由つき)
 
-- 2026-12-23 NewsPicks Daily Briefing「【12月24日】AI時代「周回遅れ」のトヨタが反撃の狼煙 ほか」: 2026/12/27 協議段階: 日産がトヨタとエンジン分野で提携交渉・資本受け入れも視野(日経報道を時事・ロイター等が転載、12/23付)。トヨタは決定事項なし・資本提携は検討していないと説明。成立・公式発表なし
+- 2026-12-23 NewsPicks Daily Briefing「【12月24日】AI時代「周回遅れ」のトヨタが反撃の狼煙 ほか」: 2026-12-28 再確認: 日産×トヨタのエンジン提携交渉は日経(12/23)を時事・共同・中日が報道。初期の交渉段階で成立なし。トヨタは資本提携を検討していないとの報道もあり、協議段階のまま
 - 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
 - 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
 - 2026-12-03 テレ東BIZ「フアンCEO公聴会前に書面公開 副社長「女性スパイがエヌビディア入社を希望」」: 入社希望の話は報道の確認が1件のみ・動きではない
-- 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 楽天・三木谷氏の「全自動の家」出資は、検索で報道が見つからず
+- 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 2026-12-28 再確認: 三木谷氏『全自動の家』出資は検索で報道なし(別の調達記事のみ)
 - 2026-11-26 20VC with Harry Stebbings「Anthropic's IPO: How It Changes Venture | Applied Compute, Bill.com & 」: 題名は上場とM&Aの話題。具体的な金額・相手が説明文だけでは取り出せない
 - 2026-11-25 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: 2026-12-22再確認 / 2026-12-24再確認: Stripe評価額00B超の報道は見つからず(最新は2026/2の59B)
 - 2026-11-24 TBPN「Stripe Eyes $200B Valuation, The Boomer Bubble, Microsoft Declares Cod」: 2026-12-24再確認: Stripe 00Bは見つからず(最新は59B)
@@ -22,10 +22,9 @@ checked 723 / done 95 / unverified 47
 - 2026-11-01 The a16z Show「How Bending Spoons Built a $20 Billion Compounder | Luca Ferrari」: Bending Spoonsの$200億という数字を報道で確認できない(IPO時$184億・資料で食い違い)
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-10-08 10分でわかるスタートアップ・資金調達ニュース「DeepSeekの巨額調達とAI創薬460億円が示す未来とは？」: DeepSeekの調達額・評価額が報道で食い違う(約$74億〜$150億超)・同社の確認なし / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
-- 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 複数話題のまとめで、トヨタの出資の新しい動きを特定できず
+- 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 2026-12-28 再確認: 「豪HEO」で検索しても該当の報道なし。複数話題のまとめ回で特定できず
 - 2026-09-25 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-24: OpenAI評価額.2兆は初期の協議段階の報道のみ。成立の確認なし
 - 2026-09-24 20VC「20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Soun」: 話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要
-- 2026-09-23 スタートアップ オフレコ対談(XTech Ventures)「「買収された会社の社長が、本体の社長になる」執行役員・取締役を経てGunosy代表へ。新規事業とM&A戦略｜西尾 健太郎 氏」: Gunosy社長就任(2023/12)は過去の経歴の回想で、検索で未確認
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: 2026-12-28 再確認: Anthropic×Decartの買収中止はBloomberg系の複数報道で確認(協議の撤回で成立した取引ではないため入れない)。Index×Townは報道なし(ポッドキャストのみ)
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
