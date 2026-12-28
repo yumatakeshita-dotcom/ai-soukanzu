@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "kind": "money",
+ "notes": "未確認の再確認(協議段階だったものが成立)。",
+ "items": [
+  {
+   "from": "Amazon($500億、うち$150億が当初。残りは条件つき)・NVIDIA($300億)・SoftBank($300億)",
+   "to": "OpenAI",
+   "kind": "出資",
+   "amount": "$1,100億(出資前の評価額 $7,300億)",
+   "date": "2026-02-27",
+   "note": "OpenAIが過去最大の資金調達を完了。Amazonの残り$350億は条件つき(報道ベース)。2025/12の「$7,500億で協議」の手がかりの続報。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "Tom's Hardware(2026/02/27)",
+     "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-raises-110-billion-in-largest-ever-private-tech-funding-round"
+    ],
+    [
+     "Irish Times(2026/02/27)",
+     "https://www.irishtimes.com/business/2026/02/27/openai-secures-up-to-93bn-in-record-funding-deal/"
+    ]
+   ],
+   "confidence": "報道",
+   "via": "backlog"
+  }
+ ]
+}
