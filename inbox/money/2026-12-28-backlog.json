@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を確かめた分。",
+ "items": [
+  {
+   "from": "OpenAI",
+   "to": "TBPN",
+   "kind": "買収",
+   "amount": "非公表(FT報道: 数億ドル規模の下の方、報道ベース)",
+   "date": "2026-04-02",
+   "note": "OpenAIがテック番組TBPNを買収。番組は編集の独立を保つとOpenAIが説明。金額は非公表で、FTの報道は報道ベース。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "OpenAI 公式発表(2026/04/02)",
+     "https://openai.com/index/openai-acquires-tbpn/"
+    ],
+    [
+     "Bloomberg(2026/04/02)",
+     "https://www.bloomberg.com/news/articles/2026-04-02/openai-buys-tech-talk-show-tbpn-in-rare-move-into-media-business"
+    ]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  }
+ ]
+}
