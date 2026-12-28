@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-29",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Joe Benton",
+   "name_ja": "ジョー・ベントン",
+   "from": "Anthropic",
+   "to": "METR",
+   "role": "AI安全の独立評価機関に参加",
+   "date": "2026-08",
+   "note": "Anthropicを8月下旬に退社しMETRへ(TechCrunch本文で確認・日付は月まで・報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Josh Engels",
+   "name_ja": "ジョシュ・エンゲルス",
+   "from": "Google DeepMind(AGI安全チーム)",
+   "to": "METR",
+   "role": "AI安全の独立評価機関に参加",
+   "date": "2026-08",
+   "note": "DeepMindを8月に退社しMETRへ(TechCrunch本文で確認・日付は月まで・報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Bilal Chughtai",
+   "name_ja": "ビラル・チュグタイ",
+   "from": "Google DeepMind(AGI安全・整合性研究)",
+   "to": "Coefficient Giving(旧Open Philanthropy)",
+   "role": "AI安全の資金提供団体に参加",
+   "date": "2026-09",
+   "note": "9月に退社を表明、その後移籍(時期は記事に無し)(TechCrunch本文で確認・日付は月まで・報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Gavin Weinberg",
+   "name_ja": "ギャビン・ワインバーグ",
+   "from": "Anthropic(安全の特別プロジェクト)",
+   "to": "Encode",
+   "role": "AI安全の非営利団体で法案づくりに参加",
+   "date": "2026-12",
+   "note": "12月にSNSで移籍を発表(カリフォルニアSB 27など)(TechCrunch本文で確認・日付は月まで・報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Jasmine Wang",
+   "name_ja": "ジャスミン・ワン",
+   "from": "OpenAI(安全研究・10月に解雇)",
+   "to": "Encode",
+   "role": "AI安全の法案提言に参加",
+   "date": "2026-12",
+   "note": "最近Encodeに参加(参加月は記事に無く月は未確定)(TechCrunch本文で確認・日付は月まで・報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Vie McCoy",
+   "name_ja": "ヴィー・マッコイ",
+   "from": "OpenAI(研究者)",
+   "to": "Coevolution(人とAIの共存の取り組み)",
+   "role": "立ち上げ側で参加",
+   "date": "2026-12",
+   "note": "12月に退社しCoevolutionへ(TechCrunch本文で確認・日付は月まで・報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "TechCrunch 12/25『pace-quitting』本文で6件確認(日付は月まで)。Neel Nanda・Mrinank Sharma等は既収録。Xの対象アカウントは今回確かめず(0件)。YouTube再試行キュー・新着は未実施。IR: TDnet/HKEX確認、役員人事の手作業分なし(カカクコムTOBはmoneyへ自動)。SGXは403で読めず。さかのぼり2023-05: Lample・Lacroixは既収録、Metaからの移籍元を本文で確かめられず0件。"
+}
