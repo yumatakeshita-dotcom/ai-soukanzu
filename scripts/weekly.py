@@ -330,6 +330,21 @@ def md_item(r):
     return s
 
 
+
+def press_only(iss, n=15):
+    """報道ベースのまま残っている話の一覧(2026/12/28追加。出典を公式・開示で確かめるまで残す)"""
+    out = []
+    if iss['date'] < '2026-12-28':  # 過去の号は書き換えない
+        return [], 0
+    for k, _n, _d in SECTIONS:
+        for r in iss['sections'].get(k, []):
+            if k == 'deep':
+                continue
+            if r.get('c') == '報道' or '報道ベース' in r.get('t', ''):
+                out.append(r)
+    return out[:n], len(out)
+
+
 def to_md(iss):
     out = [f'# 今週のAIのお金と人の動き 第{iss["no"]}号',
            f'{jdate(iss["start"])}〜{jdate(iss["end"])} / 発行 {jdate(iss["date"])}', '',
@@ -358,6 +373,12 @@ def to_md(iss):
         out += [md_item(r) for r in iss['found'][:12]]
         if len(iss['found']) > 12:
             out.append(f'- ほか {len(iss["found"]) - 12}件は相関図の「調査の新着」で見られます')
+        out.append('')
+    po, pn = press_only(iss)
+    if po:
+        out += [f'## 報道ベースのまま残っている話({pn}件)',
+                '_公式発表・開示書類で確かめられていない話です。確認が取れたら次号以降で書き直します。_', '']
+        out += [f'- {r["t"][:90]}{"…" if len(r["t"]) > 90 else ""}(' + (r['src'][0][0] if r.get('src') else '出典なし') + ')' for r in po]
         out.append('')
     out += ['---',
             '〔公式〕は会社の発表、〔報道〕は報道ベースです。金額は報道ベースや契約の上限のことがあり、そのときは本文に書いています。',
@@ -449,6 +470,11 @@ def issue_html(iss, open_=True):
         body.append(f'<section class="sec found"><h3>調査で見つかった過去の動き<small>{len(iss["found"])}件</small></h3>'
                     f'<p class="desc">今週の調査で見つかった、これまで相関図に無かった動き</p>'
                     f'<ul class="items">{"".join(html_item(r) for r in rows)}</ul>{more}</section>')
+    po, pn = press_only(iss)
+    if po:
+        li = ''.join(f'<li>{e(r["t"][:90])}{"…" if len(r["t"]) > 90 else ""} <small>{e(r["src"][0][0]) if r.get("src") else "出典なし"}</small></li>' for r in po)
+        body.append(f'<section class="sec updates"><h3>報道ベースのまま残っている話<small>{pn}件</small></h3>'
+                    f'<p class="desc">公式発表・開示書類で確かめられていない話です。確認が取れたら次号以降で書き直します。</p><ul class="items">{li}</ul></section>')
     head = (f'<span class="no">第{iss["no"]}号</span>'
             f'<span class="range">{e(jdate(iss["start"]))}〜{e(jdate(iss["end"]))}</span>')
     md = e(to_md(iss))
@@ -561,6 +587,17 @@ def render_page(issues):
 '''
 
 
+def note_draft(iss):
+    """note用の下書きのたたき台(投稿はしない。2026/12/28追加)。深掘りは人が書き足す"""
+    po, pn = press_only(iss)
+    out = [f'# 【下書き・未投稿】週のまとめ 第{iss["no"]}号({jdate(iss["start"])}〜{jdate(iss["end"])})のたたき台', '',
+           '深掘り(関係・背景)は、公式発表と提出書類で確かめてから書き足す。報道だけの話は「報道ベース」と書く。', '',
+           '## 今週のポイント', iss['lead'], '']
+    out += ['## 深掘りの候補(大きなニュース)'] + [f'- {r["t"][:120]}' + (f'(出典: {r["src"][0][1]})' if r.get('src') else '') for r in iss['sections'].get('updates', [])[:6]]
+    out += ['', '## 報道ベースのまま(要確認)'] + [f'- {r["t"][:100]}' for r in po] + ['']
+    return '\n'.join(out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--date')
@@ -586,6 +623,9 @@ def main():
         return
     for iss in issues:
         open(os.path.join(NL, iss['date'] + '.md'), 'w', encoding='utf-8').write(to_md(iss))
+        if iss is issues[-1]:
+            os.makedirs(os.path.join(NL, 'draft'), exist_ok=True)
+            open(os.path.join(NL, 'draft', iss['date'] + '.md'), 'w', encoding='utf-8').write(note_draft(iss))
         if iss.get('feature'):
             os.makedirs(os.path.join(NL, 'note'), exist_ok=True)
             open(os.path.join(NL, 'note', iss['date'] + '.md'), 'w', encoding='utf-8').write(to_note(iss['feature'], iss['date']))
