@@ -29,6 +29,18 @@ def pending():
     return out
 
 
+def deadlines():
+    """行に【期限 日付】があれば {名前: 日付}(並べ替えと表示だけに使う)"""
+    txt = open(DOC, encoding='utf-8').read()
+    sec = txt.split('## 署名待ち', 1)[-1].split('\n## ', 1)[0]
+    out = {}
+    for line in sec.splitlines():
+        m = re.search(r'期限 (\d{4}-\d{2}-\d{2})', line)
+        if line.startswith('- ') and m:
+            out[re.split(r'[【(:(]', line[2:], maxsplit=1)[0].strip()] = m.group(1)
+    return out
+
+
 def _age(d, today):
     return (today - datetime.date.fromisoformat(d)).days if d else 999
 
@@ -130,6 +142,11 @@ if __name__ == '__main__':
     elif a.draft:
         draft(a)
     else:
-        for n, c, m in pending():
-            print('・', n, '(最終確認 %s・最後の動き %s)' % (c or 'なし', m or 'なし'))
+        dl = deadlines()
+        today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date()
+        rows = sorted(pending(), key=lambda r: (dl.get(r[0]) or '9999-99-99'))
+        for n, c, m in rows:
+            d = dl.get(n)
+            tag = ('【期限 %s・あと%s日】' % (d, (datetime.date.fromisoformat(d) - today).days)) if d else ''
+            print('・', n, tag + '(最終確認 %s・最後の動き %s)' % (c or 'なし', m or 'なし'))
             print('   検索語:', n, 'signed OR 署名 OR announced')
