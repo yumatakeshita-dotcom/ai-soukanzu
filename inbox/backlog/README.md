@@ -29,7 +29,7 @@ checked 723 / done 95 / unverified 47
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: OpenAIの評価額1.2兆ドルは『検討中』の話で、確定した動きではない
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: Index/Town・Anthropic/Descartesの報道を本回では確認できず
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
-- 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: Anthropic上場報道($2T)は検索で確認できず
+- 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: 2026-12-28 再確認: 「$2兆のIPO」は確認できず。実際はS-1機密提出(2026/6/1)・評価額$9,650億(別件として既存)
 - 2026-08-12 TBPN「Kushner and Iger Buy The Lakers, Grok 4.6 Launch, NVIDIA Nemotron | Da」: レイカーズ売却は対象外、他は説明文だけでは具体的な動きが特定できない
 - 2026-07-27 TBPN「HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear」: 2026-12-24: Travis Kalanick の2026年の就任報道が見つからず
 - 2026-07-23 20VC「20VC: OpenAI and Anthropic Threatened by Kimi? | Should the US Ban Chi」: Stripe/PayPal買収など報道1件も確認できていない
@@ -45,7 +45,7 @@ checked 723 / done 95 / unverified 47
 - 2026-03-10 AI + a16z「Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get」: 売上2.5億ドルは説明文のみで他の報道と食い違い(TechCrunchは1.5億ドル)
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-09 TBPN「a16z’s $15B Raise, Tim Cook Exit Rumors, Meta Goes Nuclear | Ben Horow」: a16zの5B調達(2026/1/9)は確認できたがファンド組成で出資元が特定できず形に合わない
-- 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: General CatalystのAnthropic出資(評価額600億ドル時)は説明文のみ。金額・日付を公式や複数報道で確認できず
+- 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: 2026-12-28 再確認: GCはSeries F($1,830億、ICONIQ主導)の出資者に名前があるが、金額・「$600億時」の出資は確認できず
 - 2025-09-18 20VC「20VC: Opendoor's CEO on The Greatest Turnaround in Tech | OpenAI and O」: Replit調達額の検索確認をしていない・動きが特定できず
 - 2025-09-02 Masters of Scale「Grab’s rise from rideshare to superapp in Asia, with Anthony Tan」: 日付が古い紹介回で、具体的な動きが特定できない
 - 2025-08-19 TBPN「Chamath Is Back With New SPAC, AI Scrutiny, China’s Moon Push | Pete D」: 具体的な辞任・取引が説明文から特定できない
