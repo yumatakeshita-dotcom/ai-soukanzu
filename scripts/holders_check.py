@@ -106,4 +106,5 @@ def main():
             for r in ng:
                 f.write('\n## 2026/12/28 %s (%s、%s提出)\n' % (r['t'], r['doc'], r['date']))
                 for nm, lab in r['ng']: f.write('- %s %s\n' % (nm, lab))
-main()
+if __name__ == "__main__":
+    main()
