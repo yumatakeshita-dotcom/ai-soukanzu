@@ -1,0 +1,83 @@
+{
+ "date": "2026-12-29",
+ "kind": "moves",
+ "items": [
+  {
+   "name_en": "Joe Benton",
+   "from": "Anthropic",
+   "to": "METR",
+   "role": "AI安全の独立評価機関に参加",
+   "date": "2026-09-10",
+   "note": "NBCの初インタビュー(9/10頃)で移籍先METRを確認。退社は8月下旬(TechCrunch)。報道ベース・2媒体",
+   "src": [
+    [
+     "NBC News(2026-09)",
+     "https://www.nbcnews.com/tech/security/two-ai-researchers-leave-anthropic-google-safety-concerns-rcna597086"
+    ],
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Josh Engels",
+   "from": "Google DeepMind",
+   "to": "METR",
+   "role": "AI安全の独立評価機関に参加",
+   "date": "2026-09-10",
+   "note": "NBCの初インタビュー(9/10頃)で移籍先METRを確認。退社は8月(TechCrunch)。報道ベース・2媒体",
+   "src": [
+    [
+     "NBC News(2026-09)",
+     "https://www.nbcnews.com/tech/security/two-ai-researchers-leave-anthropic-google-safety-concerns-rcna597086"
+    ],
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "name_en": "Gavin Weinberg",
+   "from": "Anthropic",
+   "to": "Encode",
+   "role": "AI安全の非営利団体で法案づくりに参加",
+   "date": "2026-12-07",
+   "note": "本人のXで、2月にAnthropic入社・9月に退社と書き、12/7にEncode参加を発表(投稿本文は冒頭のみ確認)。先の12月表記は退社ではなく参加発表日",
+   "src": [
+    [
+     "本人のX(2026-12-07)",
+     "https://x.com/gavinlweinberg/status/2130010968424157291"
+    ],
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ]
+   ],
+   "confidence": "本人の発言"
+  },
+  {
+   "name_en": "Jasmine Wang",
+   "from": "OpenAI",
+   "to": "Encode",
+   "role": "AI安全の法案提言に参加",
+   "date": "2026-12-07",
+   "note": "OpenAIを10月に離れた(同社は調査の結果とし、本人たちは異議。Newsweekで確認)。Encode参加の発表は12/7(報道ベース)",
+   "src": [
+    [
+     "TechCrunch(2026-12-25)",
+     "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+    ],
+    [
+     "Newsweek(2026-10)",
+     "https://www.newsweek.com/trio-workers-fired-openai-read-warning-letter-full-12545081"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "午前分6件の裏取り。Weinbergは本人のX(x_checkで本文・日付確認)、Benton・EngelsはNBC本文、WangはNewsweek本文。Vie McCoy・Chughtaiは2媒体目なし(報道1媒体のまま)。METR(metr.org/about)とEncode(encodeai.org/who-we-are)は公式サイトで実在確認、非営利。さかのぼり2023-04: Hintonは既収録・Mensch/Lample/Lacroixは既収録で新規0件。"
+}
