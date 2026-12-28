@@ -61,15 +61,11 @@ for s in log:
 
 # 毎日更新(2026-12-28追加): commit の名前ではなく、その日の終わりの時点の LAST_CHECK の値の日数で数える
 lc_days = set()
-for i in range(a.days, -1, -1):
-    day = jst.today() - datetime.timedelta(days=i)
-    end = f"{(day + datetime.timedelta(days=1)).isoformat()}T00:00:00+09:00"
-    rev = subprocess.run(["git", "rev-list", "-1", f"--before={end}", "origin/main"], capture_output=True, text=True).stdout.strip()
-    if rev:
-        txt = subprocess.run(["git", "show", f"{rev}:site/index.html"], capture_output=True, text=True).stdout
-        m = re.search(r"const LAST_CHECK='(\d{4}-\d{2}-\d{2})'", txt)
-        if m and m.group(1) >= since:
-            lc_days.add(m.group(1))
+for line in subprocess.run(["git", "log", "origin/main", f"--since={since}", "-G^const LAST_CHECK=", "-p", "--unified=0", "--", "site/index.html"],
+                           capture_output=True, text=True).stdout.splitlines():
+    m = re.match(r"\+const LAST_CHECK='(\d{4}-\d{2}-\d{2})'", line)
+    if m and m.group(1) >= since:
+        lc_days.add(m.group(1))
 
 out = [f"# 定期タスクの使用量の目安 ({since} 〜 {jst.today()})", "",
        "※ トークン数そのものは取れません。main への commit の件数(=その回に変更が出た回数)と、",
