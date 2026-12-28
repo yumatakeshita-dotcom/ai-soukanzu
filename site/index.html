@@ -36687,7 +36687,8 @@ function colossusHtml(){
 // 毎朝の調査タスク(引き抜き・お金の流れ・LP/VC・深堀り)の候補のうち、出典つきのものを各社の図に足す。
 // 名前を会社の一覧(COMPANIES・ALIAS)と照らし、その会社の図にだけ人物・会社と線を足す。既存の人物・線はそのまま(重なる線は足さない)
 let FIDX=null,FIDX2=null;
-function fnorm(s){return String(s||'').toLowerCase().normalize('NFKC').replace(/[\s・,、.()()'’"“”\-]/g,'')}
+const FNORM_C=new Map();
+function fnorm(s){const k=typeof s==='string'?s:null;if(k!==null&&FNORM_C.has(k))return FNORM_C.get(k);const r=String(s||'').toLowerCase().normalize('NFKC').replace(/[\s・,、.()()'’"“”\-]/g,'');if(k!==null){if(FNORM_C.size>200000)FNORM_C.clear();FNORM_C.set(k,r)}return r}
 function findIndex(){
   if(FIDX)return FIDX;FIDX={};
   const put=(n,k)=>{const x=fnorm(n);if(x.length>=3&&!(x in FIDX))FIDX[x]=k};
@@ -36701,8 +36702,15 @@ function findIndex(){
   return FIDX;
 }
 const EN_CO={gdm:'Google DeepMind',xai:'xAI',cursor:'Anysphere',softbank:'SoftBank Group',rakuten:'Rakuten',mercari:'Mercari',ly:'LY Corporation',pfn:'Preferred Networks'};
+/* 2026/12/28: 起動が遅い原因は、全社の図を作るたびに同じ名前を何千回も照らし直していたこと。同じ名前の答えは1回だけ求めて覚える(答えは同じ・データは消さない) */
+const FRES_C=new Map();
 function fres(s){
-  if(!s)return null;const I=findIndex();
+  if(!s)return null;
+  if(FRES_C.has(s))return FRES_C.get(s);
+  const r=fres0(s);FRES_C.set(s,r);return r;
+}
+function fres0(s){
+  const I=findIndex();
   {const x2=fnorm(String(s).replace(/[((][^))]*[))]/g,' ').trim());if(x2.length===2&&FIDX2[x2])return FIDX2[x2]}
   for(const part of String(s).replace(/[((][^))]*[))]/g,' ').split(/\s*[\/／]\s*/)){
     const w=part.trim().split(/\s+/).filter(Boolean);
