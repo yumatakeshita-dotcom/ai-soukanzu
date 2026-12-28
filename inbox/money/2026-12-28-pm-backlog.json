@@ -13,10 +13,38 @@
    "quote": "",
    "video": "",
    "src": [
-    ["Factory 公式発表(2026/09/15)", "https://factory.com/news/5-billion-valuation"],
-    ["AI Business Review(2026/09/20)", "https://www.aibusinessreview.org/2026/09/20/factory-ai-coding-agent-5b-valuation/"]
+    [
+     "Factory 公式発表(2026/09/15)",
+     "https://factory.com/news/5-billion-valuation"
+    ],
+    [
+     "AI Business Review(2026/09/20)",
+     "https://www.aibusinessreview.org/2026/09/20/factory-ai-coding-agent-5b-valuation/"
+    ]
    ],
    "confidence": "公式",
+   "via": "backlog"
+  },
+  {
+   "from": "AMP(Anjney Midha)",
+   "to": "Anthropic",
+   "kind": "出資",
+   "amount": "$3億(約$300億の調達ラウンドの一部・報道ベース)",
+   "date": "2026-02",
+   "note": "元a16zジェネラルパートナーのAnj Midhaが率いるAMPが、Anthropicの約$300億・評価額$3,800億のラウンドに$3億を出資と報道(The Information、Dealroom)。金額はForm ADV等の報道で、Anthropicの公式発表ではない。20VCの手がかりから確認。",
+   "quote": "",
+   "video": "",
+   "src": [
+    [
+     "The Information",
+     "https://www.theinformation.com/briefings/exclusive-former-andreessen-general-partner-midha-raises-1-3-billion"
+    ],
+    [
+     "Dealroom",
+     "https://app.dealroom.co/news/note/anj-midha-s-amp-raises-1-3b-to-build-a-shared-power-grid-for-ai-compute"
+    ]
+   ],
+   "confidence": "報道",
    "via": "backlog"
   }
  ]
