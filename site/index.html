@@ -37479,8 +37479,13 @@ function applyEdgeNotes(c,d){
 }
 function applyVerifyPpl(c,d){
   const by=Object.fromEntries(d.N.map(n=>[n.id,n]));
+  /* 2026/12/28: 起動を速くするため、人の名前から行を先に引けるようにした(行の順番・結果は同じ) */
+  if(!window._vpIdx){const m=new Map();VERIFY_PPL.forEach((r,i)=>{if(!m.has(r[0]))m.set(r[0],[]);m.get(r[0]).push([i,r])});window._vpIdx=m}
+  const vi=window._vpIdx;
   d.E.forEach(e=>{const A=by[e.a],B=by[e.b];if(!A||!B)return;
-    VERIFY_PPL.forEach(([nm,other,key,note,...rest])=>{
+    const cand=(vi.get(A.name)||[]).concat(A.name===B.name?[]:(vi.get(B.name)||[])).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+    if(!cand.length)return;
+    cand.forEach(([nm,other,key,note,...rest])=>{
       let dt='2026/11/18',only=null,kind='';   /* 5番目からの続き: 日付・会社の図の一覧・線の種類(2026/11/19にまとめた) */
       rest.forEach(x=>{if(Array.isArray(x))only=x;else if(x==='from'||x==='moved')kind=x;else if(/^\d{4}\/\d+\/\d+$/.test(x||''))dt=x});
       if(only&&!only.includes(c))return;   /* この会社の図にだけ付ける */
