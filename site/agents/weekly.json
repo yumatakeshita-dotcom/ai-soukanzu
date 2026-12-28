@@ -127,21 +127,28 @@
    "runs7": 0,
    "items7": 0,
    "by_day": {},
-   "advice": "要確認",
-   "why": "直近7日に記録がない(動いていない可能性)"
+   "advice": "そのまま",
+   "why": "数え方を直した初回(x_accounts.txt は日付がなく、行数 448 を基準にした。来週から増えた数を出す)"
   },
   {
    "id": "gemini",
    "name": "Gemini係",
    "planned7": 7,
-   "runs": 0,
+   "runs": 6,
    "items": 0,
-   "zero_runs": 0,
-   "runs7": 0,
+   "zero_runs": 6,
+   "runs7": 5,
    "items7": 0,
-   "by_day": {},
-   "advice": "要確認",
-   "why": "直近7日に記録がない(動いていない可能性)"
+   "by_day": {
+    "2026-12-17": 0,
+    "2026-12-23": 0,
+    "2026-12-24": 0,
+    "2026-12-25": 0,
+    "2026-12-27": 0,
+    "2026-12-28": 0
+   },
+   "advice": "そのまま",
+   "why": "検索つきの呼び出しが断られ中で、WebSearchの調べに切り替え中(候補0件の日が続く。数え方は inbox/gemini/ の記録から)"
   },
   {
    "id": "world",
@@ -164,7 +171,7 @@
   {
    "id": "deep",
    "name": "深堀り係",
-   "planned7": 1,
+   "planned7": 2,
    "runs": 3,
    "items": 70,
    "zero_runs": 0,
@@ -247,7 +254,7 @@
   {
    "id": "jp_hr",
    "name": "日本の人事係",
-   "planned7": 7,
+   "planned7": 3,
    "runs": 13,
    "items": 1,
    "zero_runs": 12,

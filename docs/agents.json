@@ -321,7 +321,7 @@
         "会社の公式サイト(About・Team・ニュース)",
         "報道・本人のX"
       ],
-      "when": "金曜 7:41",
+      "when": "火・金 7:41(2026/12/28から週2回)",
       "outputs": [
         "inbox/deep/日付.json"
       ],
@@ -330,7 +330,7 @@
         {
           "name": "調査: 深堀り部屋(会社の相関図の候補) v3",
           "id": "trig_01FhtMQdnwVmKHcqseNmsnEe",
-          "cron": "金 7:41",
+          "cron": "火・金 7:41",
           "on": true
         }
       ],
@@ -708,7 +708,7 @@
         "適時開示(TDnet)",
         "各社のニュースリリース・PR TIMES"
       ],
-      "when": "火・金 8:14",
+      "when": "月・水・金 8:14(2026/12/28に週3回へ。火・金の古い予約 trig_01LTqTRRZkWax8LXtNwcSn3h も残っている)",
       "outputs": [
         "inbox/moves/日付-jp-hr.json"
       ],
@@ -718,6 +718,12 @@
           "name": "【日本の人事係】日本の上場企業の役員人事(AI担当) 火・金 v2",
           "id": "trig_01LTqTRRZkWax8LXtNwcSn3h",
           "cron": "火・金 8:14",
+          "on": true
+        },
+        {
+          "name": "【日本の人事係】日本の上場企業の役員人事(AI担当・TDnet一覧つき) v2(2026/12/28に毎日→月・水・金)",
+          "id": "trig_01TVnq6zXWZza3pAPVyBuw1y",
+          "cron": "月・水・金 8:14",
           "on": true
         }
       ],

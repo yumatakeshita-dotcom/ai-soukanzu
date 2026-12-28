@@ -114,12 +114,70 @@ def collect(days):
                 per[who].setdefault(day.isoformat(), []).append(n)
             else:
                 other += 1
+    # 2026-12-28: X係は inbox/x_accounts.txt(日付なし)、Gemini係は inbox/gemini/ に記録するため、別に数える
+    for day, n in gemini_days(start).items():
+        per['gemini'].setdefault(day, [])
+        if not per['gemini'][day]:
+            per['gemini'][day].append(0)
     return start, per, seed, other, seen
+
+
+def gemini_days(start):
+    """Gemini係が動いた日: usage.jsonl の成功した呼び出し、または日付-websearch.md(検索つきが断られた日の代わり)がある日。"""
+    days = {}
+    try:
+        for ln in open(os.path.join(INBOX, 'gemini', 'usage.jsonl'), encoding='utf-8'):
+            try:
+                d = json.loads(ln)
+            except Exception:
+                continue
+            if d.get('result') != 'ok' or not d.get('at'):
+                continue
+            # 記録は UTC。日本時間の日付にする
+            t = datetime.datetime.fromisoformat(d['at'].replace('Z', '+00:00')) + datetime.timedelta(hours=9)
+            day = t.date()
+            if start <= day <= TODAY:
+                days[day.isoformat()] = days.get(day.isoformat(), 0) + 1
+    except OSError:
+        pass
+    for p in glob.glob(os.path.join(INBOX, 'gemini', '*-websearch*.md')):
+        m = re.match(r'(\d{4}-\d{2}-\d{2})', os.path.basename(p))
+        if m and start <= datetime.date.fromisoformat(m.group(1)) <= TODAY:
+            days.setdefault(m.group(1), 0)
+    return days
+
+
+XSNAP = os.path.join(INBOX, 'agents', 'weekly', 'x_lines.json')
+
+
+def x_growth():
+    """x_accounts.txt の行数を週ごとに記録し、前回からの増えた数を返す(足した日が書いていないため)。
+    返す値: (今の行数, 前回の行数 または None, 前回の日付 または None)。記録は足すだけ。"""
+    try:
+        n = sum(1 for ln in open(os.path.join(INBOX, 'x_accounts.txt'), encoding='utf-8') if ln.strip() and not ln.lstrip().startswith('#'))
+    except OSError:
+        return None, None, None
+    try:
+        snap = json.load(open(XSNAP, encoding='utf-8'))
+    except Exception:
+        snap = {}
+    prev = [(d, v) for d, v in sorted(snap.items()) if d < TODAY.isoformat()]
+    return n, (prev[-1][1] if prev else None), (prev[-1][0] if prev else None)
+
+
+def x_save(n):
+    try:
+        snap = json.load(open(XSNAP, encoding='utf-8'))
+    except Exception:
+        snap = {}
+    snap.setdefault(TODAY.isoformat(), n)  # 足すだけ。同じ日は書き換えない
+    os.makedirs(os.path.dirname(XSNAP), exist_ok=True)
+    json.dump(snap, open(XSNAP, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
 
 
 # 動く予定の日(曜日 0=月)。週あたりの予定回数の目安に使う
 SCHEDULE = {'jinzai': 7, 'okane': 2, 'fund': 1, 'kaiji': 7, 'media': 7, 'x': 7, 'gemini': 7, 'world': 2,
-            'deep': 1, 'fun': 7, 'hiring': 3, 'jp_alliance': 7, 'jp_hr': 7, 'jp_funding': 7, 'datacenter': 3}
+            'deep': 2, 'fun': 7, 'hiring': 3, 'jp_alliance': 7, 'jp_hr': 3, 'jp_funding': 7, 'datacenter': 3}
 
 
 def judge(row):
@@ -155,6 +213,20 @@ def build(days):
             'by_day': {d: sum(v) for d, v in sorted(pd.items())},
         }
         row['advice'], row['why'] = judge(row)
+        if aid == 'x':
+            n, prev, pday = x_growth()
+            if n is None:
+                row['advice'], row['why'] = '要確認', 'inbox/x_accounts.txt が読めない'
+            elif prev is None:
+                row['advice'], row['why'] = 'そのまま', f'数え方を直した初回(x_accounts.txt は日付がなく、行数 {n} を基準にした。来週から増えた数を出す)'
+            else:
+                g = n - prev
+                days = max(1, (TODAY - datetime.date.fromisoformat(pday)).days)
+                row['items7'], row['items'] = g, g
+                row['runs7'] = row['runs'] = min(7, days) if g > 0 else 0
+                row['advice'], row['why'] = ('そのまま', f'{pday} から {g} 件増(合計 {n} 行)') if g > 0 else ('要確認', f'{pday} から増えていない(合計 {n} 行)')
+        if aid == 'gemini' and row['runs7'] and not row['items7']:
+            row['advice'], row['why'] = 'そのまま', '検索つきの呼び出しが断られ中で、WebSearchの調べに切り替え中(候補0件の日が続く。数え方は inbox/gemini/ の記録から)'
         if aid == 'media':
             s7 = sum(v for d, v in seen.items() if datetime.date.fromisoformat(d) >= cut7)
             row['why'] += f'(候補の数は動画・音声の手がかりから出た移籍・お金だけ。見た新着は直近7日で {s7} 本)'
@@ -229,6 +301,9 @@ def main():
     open(os.path.join(INBOX, 'agents', 'weekly', f"{res['today']}.md"), 'w', encoding='utf-8').write(md)
     open(os.path.join(ROOT, 'site', 'agents', 'weekly.json'), 'w', encoding='utf-8').write(json.dumps(res, ensure_ascii=False, indent=1))
     open(os.path.join(ROOT, 'site', 'agents', 'weekly.html'), 'w', encoding='utf-8').write(to_html(res))
+    xn = x_growth()[0]
+    if xn is not None:
+        x_save(xn)
     print(md)
     # 重要度ランキングの週1回の再計算と画面用データの書き出し(新しい定期作業は増やさず、この週次の中で動かす。2026/12/23追加)
     import subprocess
