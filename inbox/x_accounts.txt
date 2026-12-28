@@ -545,3 +545,12 @@
 @ANRI_VC | vc,money | 日本のシードVC ANRI公式。ファンド組成
 @Anrit | vc,money | ANRI代表 佐俣アンリ氏本人
 @yohei_sawayama | vc,money | Coral Capital創業パートナー本人
+
+# --- 自動で追加 (2026-12-29) --- x_check.py は中身を返さず、WebSearchでXの公式プロフィールと投稿を確認
+@8VC__ | vc,money | 米VC 8VC公式。Fund 7
+@reflection_ai | money,deep | オープンAIのReflection AI公式
+@basetenco | money,deep | AI推論基盤Baseten公式
+@modal_labs | money,deep | AI実行基盤Modal公式
+@LightmatterCo | money,deep | 光半導体Lightmatter公式
+@AyarLabs | money,deep | 光I/OチップAyar Labs公式
+@dMatrix_AI | money,deep | 推論チップd-Matrix公式
