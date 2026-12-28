@@ -3,7 +3,7 @@
   python3 scripts/pending_list.py            署名待ちの行を、検索語つきで出す
   python3 scripts/pending_list.py --terms    会社ごとの固定の検索語(docs/daily_search_terms.txt)
   python3 scripts/pending_list.py --stale    最後の動きが7日以上前・最終確認が3日以上前の行を出す(watchdog.py が使う)
-  python3 scripts/pending_list.py --touch 名前の一部 [--moved 日付]   その行だけ確認日(と動き日)を書き換える
+  python3 scripts/pending_list.py --touch 名前の一部 [--moved 日付] [--all]   その行だけ(--all で同じ名前の行をすべて)確認日(と動き日)を書き換える
   python3 scripts/pending_list.py --log 会社キー --hit|--miss --note 一言 / --stats   検索語の当たり外れの記録(足すだけ)
   python3 scripts/pending_list.py --draft --co キー,キー --date YYYY-MM-DD --text 一文 --src '媒体名(日付)|URL' [--src ...]
       確定の UPDATES 1件分を出す。出典が公式1つ、または別の媒体2つ以上のときだけ"""
@@ -45,7 +45,7 @@ def unchecked(today=None, days=3):
     return [(n, c, _age(c, today)) for n, c, m in pending() if _age(c, today) >= days]
 
 
-def touch(part, moved=None):
+def touch(part, moved=None, allow_many=False):
     """名前に part を含む行だけ、最終確認を今日に(moved があれば最後の動きも)。ほかの行は触らない"""
     today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()
     txt = open(DOC, encoding='utf-8').read()
@@ -58,8 +58,8 @@ def touch(part, moved=None):
             if moved:
                 l = re.sub(r'最後の動き \d{4}-\d{2}-\d{2}', '最後の動き ' + moved, l)
             lines[i], hit = l, hit + 1
-    if hit != 1:
-        sys.exit('断り: 「%s」に合う行が %d 件です(1件だけに合う言葉を指定してください)' % (part, hit))
+    if hit < 1 or (hit > 1 and not allow_many):
+        sys.exit('断り: 「%s」に合う行が %d 件です(1件だけに合う言葉か --all を指定してください)' % (part, hit))
     open(DOC, 'w', encoding='utf-8').write(head + sep + '\n'.join(lines) + sep2 + tail)
     print('更新:', part, '確認', today, ('動き ' + moved) if moved else '')
 
@@ -109,7 +109,7 @@ if __name__ == '__main__':
     ap.add_argument('--terms', action='store_true'); ap.add_argument('--stale', action='store_true')
     ap.add_argument('--draft', action='store_true'); ap.add_argument('--co', default=''); ap.add_argument('--date', default='')
     ap.add_argument('--text', default=''); ap.add_argument('--src', action='append', default=[])
-    ap.add_argument('--confirm', default=''); ap.add_argument('--touch', default=''); ap.add_argument('--moved', default=''); ap.add_argument('--log', default='')
+    ap.add_argument('--confirm', default=''); ap.add_argument('--touch', default=''); ap.add_argument('--all', action='store_true'); ap.add_argument('--moved', default=''); ap.add_argument('--log', default='')
     ap.add_argument('--hit', action='store_true'); ap.add_argument('--miss', action='store_true'); ap.add_argument('--note', default=''); ap.add_argument('--stats', action='store_true')
     a = ap.parse_args()
     if a.terms:
@@ -117,7 +117,7 @@ if __name__ == '__main__':
             if l.strip() and not l.startswith('#'):
                 print(l.strip())
     elif a.touch:
-        touch(a.touch, a.moved or None)
+        touch(a.touch, a.moved or None, a.all)
     elif a.log:
         log(a.log, a.hit and not a.miss, a.note)
     elif a.stats:
