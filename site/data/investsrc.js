@@ -140,6 +140,10 @@ const INVSRC_DS={
  im_038d2f64:['Mudita Venture Partners発表(ACCESS Newswire、2026/12/3)','https://finance.yahoo.com/technology/ai/articles/mudita-venture-partners-closes-120-164900322.html','o'],
  im_4211cfaa:['Cogito Capital公式(2026/12/17)','https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/','o'],
  im_amp_anth:['Dealroom(2026/4、AMPの1.3B調達の記事。本文に「AMPはAnthropicの2026年2月の300億ドルのラウンドに3億ドルを出資済み」と記載。記事の本文を開いて確認。Anthropic公式の発表ではない)','https://app.dealroom.co/news/note/anj-midha-s-amp-raises-1-3b-to-build-a-shared-power-grid-for-ai-compute','r'],
+ ms_infl:['Bloomberg(2024/3/21、Yahoo Finance掲載。MicrosoftがInflection AIに6.5億ドルを支払う。主にAIモデルのライセンス料6.2億ドルと、採用に関する権利放棄料約3,000万ドル。株式の取得ではない。記事の本文を開いて確認)','https://finance.yahoo.com/news/microsoft-pay-inflection-ai-650-210933932.html','r'],
+ ub_riv:['Rivian公式発表(2026/3/19、Uberが2031年までに最大12.5億ドルをRivianに出資。自動運転の達成条件つき。署名後に初回3億ドル。記事の本文を開いて確認)','https://rivian.com/newsroom/article/uber-and-rivian-partner-to-deploy-up-to-50000-fully-autonomous-robotaxis','o'],
+ sb_ww:['WeWork・SoftBank共同発表(2019/10/22、新規の融資50億ドルと最大30億ドルの株式公開買付け。本文を開いて確認)','https://www.nasdaq.com/press-release/wework-announces-significant-funding-from-softbank-group-2019-10-22','o'],
+ db_mos:['Databricks公式発表(2023/6/26、MosaicMLの買収で最終合意。取引額は約13億ドル。本文を開いて確認)','https://www.databricks.com/company/newsroom/press-releases/databricks-signs-definitive-agreement-acquire-mosaicml-leading-generative-ai-platform','o'],
  /*MONEY_DS_END*/
  iv_cogc:['Cognition公式ブログ(2025/9/8、4億ドル超・評価額102億ドル。Founders Fundが主導。Lux Capitalと8VCは前の回を共同で主導したと記載)','https://cognition.ai/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents','o'],
  iv_cogd:['Cognition公式ブログ(2026/5/27、10億ドル超・評価額260億ドル。Lux Capital・General Catalyst・8VCが主導)','https://www.cognition.ai/blog/series-d','o'],
@@ -564,6 +568,10 @@ const INVSRC=[
  ['Erste Asset Management','Cogito Capital Partners',['im_4211cfaa'],'ファンド総額1.8億ユーロ(約2億ドル、最終クローズ) 2026/12/17','2026/12/28'],
  ['PZU','Cogito Capital Partners',['im_4211cfaa'],'ファンド総額1.8億ユーロ(約2億ドル、最終クローズ) 2026/12/17','2026/12/28'],
  ['AMP','Anthropic',['im_amp_anth'],'3億ドル(約300億ドルのラウンドの一部・報道ベース) 2026/02','2026/12/28'],
+ ['Microsoft','Inflection AI',['ms_infl'],'6.5億ドル(モデルのライセンス料約6.2億ドル+権利放棄料約3,000万ドル・報道ベース・株式取得ではない) 2024/03','2026/12/28'],
+ ['Uber / Uber Eats','Rivian',['ub_riv'],'最大12.5億ドル(2031年まで、自動運転の達成条件つき。初回3億ドル) 2026/03','2026/12/28'],
+ ['ソフトバンクグループ','WeWork',['sb_ww'],'新規の融資50億ドル+最大30億ドルの株式公開買付け 2019/10','2026/12/28'],
+ ['Databricks','MosaicML',['db_mos'],'買収(約13億ドル・留保報酬を含む。最終合意の発表) 2023/06','2026/12/28'],
  /*MONEY_SRC_END*/
  /* 2026/11/29 Anthropic上場前後の株主(424B4で確認)。Class Nは議決権なし */
  ['Google','Anthropic',['v_ant424'],'上場と同時の私募で約100億ドル(120,481,927株・Class N)。上場後はClass Nの31.5%(1,774,959,745株)・資本全体の13.4%(議決権なし)。2026年3月の契約で最大200億ドルの追加枠があり、今回の100億ドル分を引いて残り100億ドル','2026/11/29'],
