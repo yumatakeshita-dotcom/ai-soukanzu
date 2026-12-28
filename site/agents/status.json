@@ -1,32 +1,32 @@
 {
- "date": "2026-12-27",
- "at": "2026-12-27 18:01",
+ "date": "2026-12-28",
+ "at": "2026-12-28 10:31",
  "tz": "日本時間",
  "agents": {
   "daily": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "LAST_CHECK = 2026-12-25(今日は 2026-12-27)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "LAST_CHECK = 2026-12-28"
   },
   "merge": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "BUILT = 2026-12-25(今日は 2026-12-27。9:13の取り込みの記録が無い)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "BUILT = 2026-12-28"
   },
   "gemini": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "inbox/gemini/ にも呼び出しの記録にも今日の分が無い"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "inbox/gemini/ か Geminiを呼んだ記録あり"
   },
   "people": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "引き抜き調査(inbox/moves/2026-12-27.json か inbox/moves/2026-12-27-websearch.json か inbox/moves/2026-12-27-backfill.json が無い)(動かなかったか、まだ push されていない)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "引き抜き調査"
   },
   "money": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "お金の流れ調査"
   },
   "fund": {
    "state": "off",
@@ -34,14 +34,14 @@
    "detail": "曜日の予定に入っていない"
   },
   "disclosure": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "決算資料・適時開示(IR)(inbox/ir/*2026-12-27*.json が無い)(動かなかったか、まだ push されていない)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "決算資料・適時開示(IR)"
   },
   "media": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "YouTube確認(inbox/youtube/2026-12-27.json が無い)(動かなかったか、まだ push されていない)"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "YouTube確認"
   },
   "world": {
    "state": "off",
@@ -54,39 +54,39 @@
    "detail": "曜日の予定に入っていない"
   },
   "fun": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "おもしろ情報(inbox/fun/2026-12-27.json が無い)(動かなかったか、まだ push されていない)"
-  },
-  "verify": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "確かめ直し(inbox/verify/2026-12-27* が無い)(動かなかったか、まだ push されていない)"
-  },
-  "weekly": {
-   "state": "off",
-   "label": "今日は予定なし",
-   "detail": "曜日の予定に入っていない"
-  },
-  "watch": {
    "state": "ok",
    "label": "動いた",
-   "detail": "見張り役の記録"
+   "detail": "おもしろ情報"
   },
-  "quality": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "品質チェック(inbox/quality/2026-12-27*.json が無い)(動かなかったか、まだ push されていない)"
-  },
-  "hiring": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "採用・求人(inbox/moves/*2026-12-27*hiring*.json が無い)(動かなかったか、まだ push されていない)"
-  },
-  "jp_alliance": {
+  "verify": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
+  },
+  "weekly": {
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "週のまとめ(9:37の予定)"
+  },
+  "watch": {
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "見張り役の記録(10:31の予定)"
+  },
+  "quality": {
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "品質チェック(9:05の予定)"
+  },
+  "hiring": {
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
+  },
+  "jp_alliance": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の提携"
   },
   "jp_hr": {
    "state": "off",
@@ -94,29 +94,29 @@
    "detail": "曜日の予定に入っていない"
   },
   "jp_funding": {
+   "state": "ok",
+   "label": "動いた",
+   "detail": "日本の資金調達"
+  },
+  "datacenter": {
    "state": "off",
    "label": "今日は予定なし",
    "detail": "曜日の予定に入っていない"
   },
-  "datacenter": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "データセンター・電力(inbox/money/*2026-12-27*-dc*.json が無い)(動かなかったか、まだ push されていない)"
-  },
   "column": {
-   "state": "wait",
-   "label": "まだ時刻前",
-   "detail": "解説まとめ(20:00の予定)"
+   "state": "off",
+   "label": "今日は予定なし",
+   "detail": "曜日の予定に入っていない"
   },
   "x": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "inbox/x_accounts.txt の最後の commit は 2026-12-25"
+   "state": "ok",
+   "label": "動いた",
+   "detail": "inbox/x_accounts.txt を今日 commit した"
   },
   "xlearn": {
-   "state": "ng",
-   "label": "記録なし",
-   "detail": "inbox/xlearn/items.json の最後の commit は 2026-12-25"
+   "state": "wait",
+   "label": "まだ時刻前",
+   "detail": "9:19の予定"
   },
   "publish": {
    "state": "na",
