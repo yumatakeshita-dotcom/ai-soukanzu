@@ -36685,7 +36685,7 @@ function colossusHtml(){
 // ===== 調査で見つかったつながり(data/finds.js の FINDLINKS) 2026年11月18日に追加 =====
 // 毎朝の調査タスク(引き抜き・お金の流れ・LP/VC・深堀り)の候補のうち、出典つきのものを各社の図に足す。
 // 名前を会社の一覧(COMPANIES・ALIAS)と照らし、その会社の図にだけ人物・会社と線を足す。既存の人物・線はそのまま(重なる線は足さない)
-let FIDX=null;
+let FIDX=null,FIDX2=null;
 function fnorm(s){return String(s||'').toLowerCase().normalize('NFKC').replace(/[\s・,、.()()'’"“”\-]/g,'')}
 function findIndex(){
   if(FIDX)return FIDX;FIDX={};
@@ -36695,11 +36695,14 @@ function findIndex(){
   plain.forEach(k=>{names(k);put(k,k)});
   Object.entries(ALIAS).forEach(([a,k])=>{if(RAW[k])put(a,k)});
   ['us_','st_','un_','jp_','vc_','aq_'].forEach(p=>ks.filter(k=>k.startsWith(p)).forEach(names));
+  /* 2026/12/28: 2文字の社名(丸紅など)は、社名がまるごと一致するときだけ結びつける(3文字未満は部分一致させない) */
+  FIDX2={};ks.forEach(k=>{const x=fnorm((COMPANIES[k]||{}).name);if(x.length===2&&/^[\u3040-\u30ff\u4e00-\u9fff]{2}$/.test(x)&&!(x in FIDX)&&!(x in FIDX2))FIDX2[x]=k});
   return FIDX;
 }
 const EN_CO={gdm:'Google DeepMind',xai:'xAI',cursor:'Anysphere',softbank:'SoftBank Group',rakuten:'Rakuten',mercari:'Mercari',ly:'LY Corporation',pfn:'Preferred Networks'};
 function fres(s){
   if(!s)return null;const I=findIndex();
+  {const x2=fnorm(String(s).replace(/[((][^))]*[))]/g,' ').trim());if(x2.length===2&&FIDX2[x2])return FIDX2[x2]}
   for(const part of String(s).replace(/[((][^))]*[))]/g,' ').split(/\s*[\/／]\s*/)){
     const w=part.trim().split(/\s+/).filter(Boolean);
     // 後ろを落としてよいのは、日本語の説明(「SK hynix 開発総括」)か、投資部門の言い方(「Samsung Next」「AMD Ventures」)だけ。「Together Fund」を Together AI にしない
@@ -40377,7 +40380,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-28 21:30';
+const BUILT='2026-12-28 21:43';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;

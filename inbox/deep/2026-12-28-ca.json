@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-28",
+ "kind": "deep",
+ "note": "カナダ系上場の署名者",
+ "items": [
+  {
+   "company_en": "Canadian Natural Resources",
+   "company_key": "us_CNQ",
+   "what": "40-Fの署名欄の役員",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Scott G. Stauth",
+     "role": "President(SEC 40-F 2026-03-26 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Canadian Natural Resources 40-F 2026-03-26(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1017413/000101741326000018/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Canadian Natural Resources 40-F 2026-03-26(SEC)",
+     "https://www.sec.gov/Archives/edgar/data/1017413/000101741326000018/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "Agnico Eagle Mines",
+   "company_key": "us_AEM",
+   "what": "40-Fの署名欄の役員",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Jamie Porter",
+     "role": "Executive Vice-President, Finance and Chief Financial Officer(SEC 40-F 2026-03-19 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Agnico Eagle Mines 40-F 2026-03-19(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/2809/000110465926032153/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Agnico Eagle Mines 40-F 2026-03-19(SEC)",
+     "https://www.sec.gov/Archives/edgar/data/2809/000110465926032153/"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
