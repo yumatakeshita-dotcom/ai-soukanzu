@@ -708,7 +708,7 @@
         "適時開示(TDnet)",
         "各社のニュースリリース・PR TIMES"
       ],
-      "when": "月・水・金 8:14(2026/12/28に週3回へ。火・金の古い予約 trig_01LTqTRRZkWax8LXtNwcSn3h も残っている)",
+      "when": "月・水・金 8:14(2026/12/28に週3回へ。火・金の古い予約 trig_01LTqTRRZkWax8LXtNwcSn3h は同日に一時停止)",
       "outputs": [
         "inbox/moves/日付-jp-hr.json"
       ],
@@ -718,10 +718,10 @@
           "name": "【日本の人事係】日本の上場企業の役員人事(AI担当) 火・金 v2",
           "id": "trig_01LTqTRRZkWax8LXtNwcSn3h",
           "cron": "火・金 8:14",
-          "on": true
+          "on": false
         },
         {
-          "name": "【日本の人事係】日本の上場企業の役員人事(AI担当・TDnet一覧つき) v2(2026/12/28に毎日→月・水・金)",
+          "name": "【日本の人事係】日本の上場企業の役員人事(AI担当・TDnet一覧つき) v2 月・水・金(2026/12/28に毎日から変更。見る期間は過去7日)",
           "id": "trig_01TVnq6zXWZza3pAPVyBuw1y",
           "cron": "月・水・金 8:14",
           "on": true
