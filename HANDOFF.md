@@ -85,3 +85,8 @@
 ## 2026/12/12 追加(PR #180)
 - OracleとPalantirの取締役13人を委任状で追加(orcl_dir・pltr_dir)。Synopsys–Oracleの線のChizen氏の肩書きを訂正(筆頭ではなくガバナンス委員長)。
 - 取締役が未入力の会社は残り約107社(MRK・UNH・HD・BAC・GE・PM・INTC・MS…の順)。委任状は data.sec.gov の submissions から取り直す(/tmpは消える)。
+
+## 2026-12-29 引き抜き調査(moves)
+- 終わったこと: inbox/moves/2026-12-29.json・-2.json(AI安全の団体への移籍6件+裏取り4件)、backfill.txt は2023-04まで。メニュー「AI安全の団体へ移った人」を追加(site/data/safetyorg.js、index.html に配線)。
+- 次: さかのぼり2023-03、McCoy・Chughtai の2媒体目、METR・Encode の独立した図。
+- 注意: safetyorg.js は共有リンクのアーティファクトにも公開が必要(毎朝の公開は index.html だけ)。
