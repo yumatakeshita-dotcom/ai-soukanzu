@@ -19,3 +19,9 @@
 - 結果: 約130社を調べ、149行・68の委任状を足した。Nvidia・Microsoftは委任状の表では確かめられたが、地図に Vanguard・BlackRock の線が無いため足していない(線を足すなら別の作業)。Vanguardの名義は表の書き方のまま残す(例: 「Vanguard Capital Management LLC」)。
 - 出資の一覧の画面に、表示の切り替え「すべて / 出典あり / 公式・開示だけ」を足した(`site/data/invest.js` の `invFlt`。今までの表示は「すべて」)。
 - 口座番号つきの名義(「STATE STREET BANK AND TRUST COMPANY 505103」など)は、名前の頭10字が表のどの行にあっても、そのすぐあとに同じ比率があれば合う、と照らし直した(`holders_check2.py`)。127本のうち49本が合った。残りは `inbox/holders/mismatch2.md`。
+
+## 2026/12/28 仕上げ(米国の大株主)
+- `scripts/us_holders.py` の読み取りを改良: 株数と%のあいだの脚注「(2)」、「8.8 %」の空白・見えない文字を許す。Apple・Amazon・Applied Materials・Lam・TIなどが読めるようになり、78行・出典37を追加(足すだけ)。読めないままのもの: Alphabet(A/B種の表)、Palantir・Oracle(Vanguardの記載なし)、Meta(Vanguardは2026/1の再編で0と記載。足さない)。
+- 図に線がなかったAI・半導体の主要企業に、委任状の表で確かめた大株主の線を足した(`index.html` の `HOLDNEW` / `applyHoldNew`): NVIDIA←Vanguard・BlackRock、Microsoft←Vanguard・BlackRock。出典と%は investsrc.js の行が名前で合って付く。ほかの会社(eBay・EOG・Gen Digital・NextEra)は主要AI・半導体ではないので足していない。足すときは `HOLDNEW` に [会社キー, 名前] を足すだけ。
+- 出資の一覧の切り替えをリンクで共有できる: `#invest/all|src|off/会社名`(例 `#invest/off/Nvidia`)。
+- 読み込み時間(同じ条件・前後5回ずつ交互、読み込み完了の中央値): 前 9.9秒 → 後 9.0秒(この環境は動きが重く、ばらつきあり。遅くなっていない)。

@@ -41,7 +41,7 @@ def holders(t, filed):
     """株主名のあとに「株数(カンマ区切り)→比率%」が続く表の行だけを読む。比率が4.9%未満・日付が合わないものは足さない。"""
     out = {}
     for k, pat in HOLD.items():
-        for m in re.finditer(r'(?:The )?(' + pat + r'[A-Za-z ,\.]{0,40})[^%]{0,420}?\b\d{1,3}(?:,\d{3}){2,}[^\d%]{0,14}(\d{1,2}(?:\.\d+)?)\s*%', t):
+        for m in re.finditer(r'(?:The )?(' + pat + r'[A-Za-z ,\.]{0,40})[^%]{0,420}?\b\d{1,3}(?:,\d{3}){2,}(?:\(\d{1,2}\)|[^\d%]){0,40}?(\d{1,2}(?:\.\d+)?)[\s\u200b\u00a0]*%', t):
             p = float(m.group(2))
             if p < 4.9: continue
             back = t[max(0, m.start() - 900): m.start()]

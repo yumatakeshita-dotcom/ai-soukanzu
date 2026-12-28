@@ -51,6 +51,8 @@ function showInvest(q){
   document.getElementById('title').textContent='出資の一覧';document.title='出資の一覧';
   document.getElementById('note').textContent='';
   const G=cmBuild();
+  /* 2026/12/28: 切り替えと選んだ会社をリンクで共有できる。形は #invest/all|src|off/会社名(省くと今までどおり) */
+  if(typeof q!=='string'||!q){const hp=(location.hash||'').slice(1).split('/');if(hp[0]==='invest'&&hp.length>1){if(['all','src','off'].includes(hp[1]))invFlt=hp[1];if(hp[2]){try{const nmq=decodeURIComponent(hp.slice(2).join('/')),i=cmPick(nmq);if(i>=0)invSel=i}catch(x){}}}}
   if(typeof q==='string'&&q){const i=cmPick(q);invSel=i}
   FEEDEL.innerHTML=`<style>
   .inv-f{position:relative;max-width:560px;display:grid;gap:4px}.inv-f label{font-size:12px;color:var(--muted)}
@@ -77,6 +79,7 @@ function showInvest(q){
   <div id="invout"></div>`;
   const out=document.getElementById('invout');
   function render(){
+    try{const nmh=invSel>=0?G.nodes[invSel].n:'';history.replaceState(null,'',(invFlt==='all'&&!nmh)?'#invest':'#invest/'+invFlt+(nmh?'/'+encodeURIComponent(nmh):''))}catch(x){}
     const {inc,out:o2}=invEdges();
     if(invSel<0){const t=invTop();
       out.innerHTML=`<div class="inv-cols"><section><h3>出資先が多い企業・人</h3><p>相関図に出資の線が多い順(上位30)。名前を押すと中身が見られます。</p><ul class="inv-top">${t.inv.map(x=>`<li><button type="button" data-ii="${x.i}">${cmEsc(G.nodes[x.i].n)}</button><small>${x.c}先</small></li>`).join('')}</ul></section><section><h3>出資を受けている数が多い会社</h3><p>出資者が多い順(上位30)。</p><ul class="inv-top">${t.to.map(x=>`<li><button type="button" data-ii="${x.i}">${cmEsc(G.nodes[x.i].n)}</button><small>${x.c}者</small></li>`).join('')}</ul></section></div>`;return}

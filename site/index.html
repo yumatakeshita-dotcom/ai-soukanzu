@@ -38059,6 +38059,19 @@ const BOARDLINKS=[
  ["us_SPCX","st_boring","link","取締役が共通(アントニオ・グラシアス)",2026,"アントニオ・グラシアスさん(Antonio Gracias)は、SpaceX 社外取締役(2010年〜)、The Boring Company 取締役(2026年5月〜)です。(2026/12/7、SpaceXの目論見書(2026/6/12)に記載。The Boring Company側の書類は未確認)",["spcx_424b4"]],
  ["us_GOOGL","us_CRM","link","取締役が共通(ロビン・ワシントン)",2026,"ロビン・ワシントンさん(Robin Washington)は、Alphabet 取締役、Salesforce 社長兼最高執行・財務責任者です。(2026/12/7、Alphabetの委任状(2026/4/24)とSalesforceの委任状(2026/4/16)でも確認)",["goog_proxy","crm_proxy"]]
 ];
+/* 大株主の新しい線(2026/12/28)。米国の委任状の表で確かめた5%超の大株主のうち、図に線がなかった主要企業(AI・半導体)だけに足す。足すだけ・既存の線があれば足さない。出典と%は investsrc.js の行が名前で合って付く */
+const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock']];
+function applyHoldNew(c,d){
+  const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
+  const ids=new Set(d.N.map(n=>n.id));
+  HOLDNEW.forEach(([co,h])=>{
+    if(c!==co)return;
+    let n=d.N.find(x=>nmz(x.name)===nmz(h)||nmz(x.name).startsWith(nmz(h)));
+    if(!n){const id='hn_'+nmz(h);if(ids.has(id))return;ids.add(id);n={id,name:h,kind:'o',from:2026,desc:'世界最大級の運用会社。上場企業の大株主として、委任状説明書の表に名前が出ます。',role:'大株主(運用会社)'};d.N.push(n)}
+    if(d.E.some(e=>e.k==='invest'&&e.a===n.id&&e.b===d.center))return;
+    d.E.push({a:n.id,b:d.center,k:'invest',label:'大株主',since:2026,d:'委任状説明書(SEC)の大株主の表に載っている運用会社。比率は出典のとおり。',src:[],bl:1})
+  });
+}
 function applyBoard(c,d){
   const ids=new Set(d.N.map(n=>n.id));
   BOARDLINKS.forEach(([A,B,k,label,y,desc,src])=>{
@@ -38091,7 +38104,7 @@ BIGLINKS.push(
  ['msft','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']]
 );
 /*POWER_END*/
-Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);d.N.forEach(n=>{
+Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);d.N.forEach(n=>{
   if(JA[n.name])n.name=JA[n.name];
   const k=d.EN[n.id];if(!k)return;
   if(!d.PH[n.id]){const p=GL.ph[k]||(OUT[k]&&OUT[k].img)||(PHX[k]&&PHX[k].i);if(p)d.PH[n.id]=p}
@@ -41204,7 +41217,7 @@ async function relExtract(items){
 
 const h0=location.hash.slice(1);
 navSync();
-if(!h0||h0==='home')showHome();else if(h0==='rank')showRank(1);else if(h0==='rel')showRel();else if(h0==='money')showMoney();else if(h0==='move')showMove();else if(h0==='finds')showFinds();else if(h0==='common')showCommon();else if(h0==='invest')showInvest();else if(h0==='vcpeople')showVcPeople();else if(h0==='outfit')showOutfit();else if(h0==='fun')showFun();else if(h0==='interview')showInterviews();else if(h0==='musk')showMuskCommon();else if(h0==='rankjp')showRankJp('l',1);else build(COMPANIES[h0]?h0:'openai');
+if(!h0||h0==='home')showHome();else if(h0==='rank')showRank(1);else if(h0==='rel')showRel();else if(h0==='money')showMoney();else if(h0==='move')showMove();else if(h0==='finds')showFinds();else if(h0==='common')showCommon();else if(h0==='invest'||h0.indexOf('invest/')===0)showInvest();else if(h0==='vcpeople')showVcPeople();else if(h0==='outfit')showOutfit();else if(h0==='fun')showFun();else if(h0==='interview')showInterviews();else if(h0==='musk')showMuskCommon();else if(h0==='rankjp')showRankJp('l',1);else build(COMPANIES[h0]?h0:'openai');
 
 if(!SHOW_RESEARCH){document.querySelectorAll('#topsel option[value="agents"]').forEach(o=>o.remove());document.querySelectorAll('#topnav button[data-h="agents"]').forEach(b=>b.remove())}
 /* 2026/12/19: 最初の表示のあとでニュース見出しを読み込み、ホームが開いたままなら注目ニュースを出す */
