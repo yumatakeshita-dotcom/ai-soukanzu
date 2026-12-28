@@ -37467,6 +37467,7 @@ const EDGE_NOTES=[
  ['Salesforce','Demandware','買収','(2026/12/20、Salesforceの公式プレスリリース(2016/6/1)で「約28億ドル(取得した現金を除く)」を確認)','v_crmdw'],
  ['Verizon','Yahoo','買収','(2026/12/20、VerizonとYahooの共同ニュースリリース(SEC提出、2016/7/25)で「約48.3億ドルの現金」を確認)','v_vzyh'],
  ['Samsung','Harman','買収','(2026/12/20、Samsungの公式発表(2016/11/14)で「1株112ドル・株式価値約80億ドル」を確認)','v_samhar'],
+ ['ソフトバンク','Arm','支配株主','(2026/12/28、Armの20-F(SEC、2026/5/26提出)の主要株主の表で、SoftBank Group Corp.が922,733,999株・約86%(2026/5/21時点)と確認)','arm_20f_fy26'],
  ['Meta','Manus','買収','【その後】2026年8月、中国当局の命令を受けてMetaはManusの買収を解消した(2026/11/23、Meta 四半期報告書で確認)。','v_metamanus'],
 ];
 function applyEdgeNotes(c,d){
@@ -38073,7 +38074,7 @@ const BOARDLINKS=[
  ["us_GOOGL","us_CRM","link","取締役が共通(ロビン・ワシントン)",2026,"ロビン・ワシントンさん(Robin Washington)は、Alphabet 取締役、Salesforce 社長兼最高執行・財務責任者です。(2026/12/7、Alphabetの委任状(2026/4/24)とSalesforceの委任状(2026/4/16)でも確認)",["goog_proxy","crm_proxy"]]
 ];
 /* 大株主の新しい線(2026/12/28)。米国の委任状の表で確かめた5%超の大株主のうち、図に線がなかった主要企業(AI・半導体)だけに足す。足すだけ・既存の線があれば足さない。出典と%は investsrc.js の行が名前で合って付く */
-const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock']];
+const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock'],['asml','BlackRock'],['asml','Capital Research and Management Company'],['skhynix','National Pension Service'],['skhynix','BlackRock']];
 function applyHoldNew(c,d){
   const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
   const ids=new Set(d.N.map(n=>n.id));
