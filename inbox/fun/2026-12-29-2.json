@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-29",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "book",
+   "p": "ジェンスン・ファン(NVIDIA)",
+   "en": "Jensen Huang",
+   "y": "2026",
+   "cf": "s",
+   "chk": "o",
+   "asof": "2026/12/29",
+   "src": [
+    [
+     "The Ezra Klein Show「Jensen Huang vs. the A.I. Doomers」文字起こし(2026/9/23)",
+     "https://podscripts.co/podcasts/the-ezra-klein-show/jensen-huang-vs-the-ai-doomers"
+    ]
+   ],
+   "link": "nvidia",
+   "t": "自分にいちばん影響した本は、計算機アーキテクチャの教科書(ヘネシー&パターソン)",
+   "note": "2026年9月のポッドキャスト「The Ezra Klein Show」で、おすすめの本を3冊聞かれ、最初に「大きな影響を受けた本は、ヘネシーとパターソンの『Computer Architecture: A Quantitative Approach』」と答えた。コンピューターの設計という抽象的な考え方を、手を動かせる工学にまで落とした最初の本だったから、と話している。文字起こしは第三者サイト(Podscripts)で確認。",
+   "works": [
+    [
+     "Computer Architecture: A Quantitative Approach",
+     "John L. Hennessy・David A. Patterson"
+    ]
+   ]
+  },
+  {
+   "cat": "book",
+   "p": "ジェンスン・ファン(NVIDIA)",
+   "en": "Jensen Huang",
+   "y": "2026",
+   "cf": "s",
+   "chk": "o",
+   "asof": "2026/12/29",
+   "src": [
+    [
+     "The Ezra Klein Show「Jensen Huang vs. the A.I. Doomers」文字起こし(2026/9/23)",
+     "https://podscripts.co/podcasts/the-ezra-klein-show/jensen-huang-vs-the-ai-doomers"
+    ]
+   ],
+   "link": "nvidia",
+   "t": "もう1冊は、マーケティングの古典『ポジショニング』(ライズ&トラウト)",
+   "note": "同じポッドキャストで3冊目に、アル・ライズとジャック・トラウトの『Positioning』を挙げた。マーケティングというより「人が世界や商品をどう見るか」「商品をどう見せるか」の戦略の本で、とても分かりやすいと話している。文字起こしは第三者サイト(Podscripts)で確認。",
+   "works": [
+    [
+     "Positioning: The Battle for Your Mind",
+     "Al Ries・Jack Trout"
+    ]
+   ]
+  }
+ ],
+ "notes": "火=book(2回目の追加)。ファンの本人発言(Ezra Klein Show、2026/9/23)から2件。『イノベーションのジレンマ』は11/29に入れ済みのため外した。Geminiは使わずWebSearchのみ。リサ・スーは既存と重ならない新しい本の出典が見つからず0件。"
+}
