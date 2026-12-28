@@ -809,3 +809,7 @@
 {"at": "2026-12-28T12:23:26+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 723, "out": 54}
 {"at": "2026-12-28T12:24:25+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 220, "out": 6}
 {"at": "2026-12-28T12:29:14+00:00", "model": "gemini-2.5-flash", "result": "ok", "in": 159, "out": 6}
+{"at": "2026-12-28T22:22:42+00:00", "model": "gemini-2.5-flash", "result": "429", "in": null, "out": null, "grounded": true}
+{"at": "2026-12-28T22:22:42+00:00", "model": "gemini-flash-latest", "result": "429", "in": null, "out": null, "grounded": true}
+{"at": "2026-12-28T22:22:42+00:00", "model": "gemini-3.5-flash", "result": "429", "in": null, "out": null, "grounded": true}
+{"at": "2026-12-28T22:22:42+00:00", "model": "gemini-3.1-pro-preview", "result": "429", "in": null, "out": null, "grounded": true}

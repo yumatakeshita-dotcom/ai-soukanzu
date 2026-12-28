@@ -1840,6 +1840,69 @@
     }
    ],
    "added": "2026-12-28"
+  },
+  {
+   "id": "web-組3",
+   "kind": "検索",
+   "theme": "AI買収(12月)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-29",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-29",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-29-websearch.json",
+     "note": "Replit→Cline",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "web-組6",
+   "kind": "検索",
+   "theme": "世界の大型調達(12月)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-29",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-29",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-29-websearch.json",
+     "note": "Valkai",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-29"
+  },
+  {
+   "id": "web-組8",
+   "kind": "検索",
+   "theme": "計算資源の契約(12月)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-29",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "新規ギガワット級見つからず",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-29"
   }
  ],
  "built": "2026-11-21"

@@ -44,3 +44,4 @@
 - 組4: Dalpha(韓国、470億ウォン)をHansbiz本文で確認し足した(報道ベース) → 一部済み。台湾は具体案件を拾えず・未(2026/12/28)。
 - 組5: Blume Ventures Fund V(2,400クロール・ルピー)をDeepTech India本文で確認し足した(報道ベース)。Mudita($120M)・Cogito(€180M)・Untethered等は集計サイトのみで未(2026/12/28)。
 - 組9〜13(失敗談・社名の由来・愛読書・朝の習慣・愛用品): 人ごとの調べ物のため今日は検索せず → 未(2026/12/28)。
+- 2026/12/29: 組3: Replit→Cline(Startup Fortune本文で確認・価格は報道ベース)を足した。Cognition→Zellic・SAP→Pigment(交渉中)・Datmos→TrueHorizonは集計サイトのみで未 → 一部済み。組6: Valkai(TechCrunch本文)を足した。Cyera 10億ドル・ClickHouse・Exa・Cognition 30億ドルは集計のみで未 → 一部済み。組8: ギガワット級の新規契約は見つからず(Nscale 460MWは12/23報道の集計のみ)→ 検索で拾えず・未(2026/12/29)。組1(retry)は枠切れで0件(残り55件)。
