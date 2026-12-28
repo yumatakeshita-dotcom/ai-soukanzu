@@ -123,6 +123,54 @@ def usage_by_date():
     return u
 
 
+def grounded_429_by_date():
+    # 検索つき(grounded)の呼び出しが断られた(429)回数。無料枠切れの目印。読むだけ
+    import collections
+    g = collections.Counter()
+    try:
+        for l in open(os.path.join(GDIR, 'usage.jsonl'), encoding='utf-8'):
+            try:
+                d = json.loads(l)
+                if d.get('grounded') and d.get('result') == '429':
+                    g[d['at'][:10]] += 1
+            except Exception:
+                pass
+    except Exception:
+        pass
+    return g
+
+
+def passed_count(day):
+    # その日の inbox/money・moves の「-gemini.json」にある合格件数(ファイルの件数)
+    n = 0
+    for sub in ('money', 'moves'):
+        for f in glob.glob(os.path.join(ROOT, 'inbox', sub, day + '-gemini*.json')):
+            try:
+                n += len((json.load(open(f, encoding='utf-8')) or {}).get('items') or [])
+            except Exception:
+                pass
+    return n
+
+
+def daily_html():
+    import datetime
+    u = usage_by_date()
+    g = grounded_429_by_date()
+    today = datetime.date.today()
+    rows = ''
+    for i in range(14):
+        k = (today - datetime.timedelta(days=i)).isoformat()
+        c = u.get(k) or {}
+        if g.get(k):
+            st = f'<span class="ng">無料枠切れ(検索つきの呼び出しを{g[k]}回断られた)</span>'
+        elif c.get('ok'):
+            st = f'<span class="ok">動いた(成功{c["ok"]}回)</span>'
+        else:
+            st = '<span class="m">記録なし</span>'
+        rows += f'<li><b>{k}</b> {st} / 合格 {passed_count(k)}件</li>'
+    return '<details open><summary>日ごとの様子(最近14日・今日の合格件数つき)</summary><ul>' + rows + '</ul></details>'
+
+
 def active_dates():
     # 検索の言葉の記録はなくても、調査をした記録がある日(Geminiの呼び出し成功、または inbox の各調査のその日のファイル)
     ds = set()
@@ -148,6 +196,7 @@ def gap_rows(rs):
     d0 = datetime.date.fromisoformat(ds[0])
     d1 = max(datetime.date.today(), datetime.date.fromisoformat(ds[-1]))
     u = usage_by_date()
+    G = grounded_429_by_date()
     act = active_dates()
     out = []
     d = d0
@@ -156,7 +205,7 @@ def gap_rows(rs):
         if k not in ds:
             c = u.get(k) or {}
             if k in act:
-                why = '調査あり(検索の言葉の記録なし)' + (f"・Gemini呼び出し成功{c['ok']}回" if c.get('ok') else '')
+                why = '調査あり(検索の言葉の記録なし)' + (f"・Gemini呼び出し成功{c['ok']}回" if c.get('ok') else '') + (f"・検索つきを{G[k]}回断られた(無料枠切れ)" if G.get(k) else '')
             elif False:
                 why = ''
             elif c.get('429'):
@@ -221,7 +270,7 @@ def summary_html(rs):
     g = ''.join(f'<li><b>{esc(k)}</b> {esc(w) if w.startswith('調査あり') else '調査の記録なし(' + esc(w) + ')'}</li>' for k, w in gaps[-20:]) or '<li class="m">なし</li>'
     qh = ''.join(f'<li>{esc(a)}:{b}回</li>' for a, b in q) or '<li class="m">なし</li>'
     ch = ''.join(f'<li>{esc(a)}:{b}件</li>' for a, b in c) or '<li class="m">なし</li>'
-    return ('<details><summary>検索の言葉の記録がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
+    return (daily_html() + '<details><summary>検索の言葉の記録がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
             '<details><summary>よく調べられた会社(検索の言葉の頭の単語・上位15)</summary><ul>' + qh + '</ul></details>'
             '<details><summary>候補によく出た会社(上位15)</summary><ul>' + ch + '</ul></details>' + month_html(rs))
 
