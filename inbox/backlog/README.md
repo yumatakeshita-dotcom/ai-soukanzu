@@ -2,7 +2,7 @@
 
 更新: 2026-12-28
 
-checked 728 / done 97 / unverified 40
+checked 731 / done 98 / unverified 36
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -36,16 +36,12 @@ checked 728 / done 97 / unverified 40
 - 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: Apple-Intelは予備合意の報道(WSJ 5/8)・正式発表なし。DeepSeekは0B超の調達報道だが出資者が報道で割れる。12/27
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: 2026-12-28 再確認: 2026/4のSeries E延長(.16億・評価額3億)はFortune系の報道のみで公式発表なし。入れない
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
-- 2026-03-10 AI + a16z「Replit's CEO on Vibe Coding, Wealth Building, and What Most People Get」: 売上2.5億ドルは説明文のみで他の報道と食い違い(TechCrunchは1.5億ドル)
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-09 TBPN「a16z’s $15B Raise, Tim Cook Exit Rumors, Meta Goes Nuclear | Ben Horow」: a16zの5B調達(2026/1/9)は確認できたがファンド組成で出資元が特定できず形に合わない
 - 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: 2026-12-28 再確認: GCはSeries F($1,830億、ICONIQ主導)の出資者に名前があるが、金額・「$600億時」の出資は確認できず
-- 2025-09-18 20VC「20VC: Opendoor's CEO on The Greatest Turnaround in Tech | OpenAI and O」: Replit調達額の検索確認をしていない・動きが特定できず
 - 2025-09-02 Masters of Scale「Grab’s rise from rideshare to superapp in Asia, with Anthony Tan」: 日付が古い紹介回で、具体的な動きが特定できない
 - 2025-08-19 TBPN「Chamath Is Back With New SPAC, AI Scrutiny, China’s Moon Push | Pete D」: 具体的な辞任・取引が説明文から特定できない
 - 2025-08-14 20VC「20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir 」: 2026-12-28 再確認: Perplexityの$200M・評価額$200億は報道のみで成立の公式確認なし。Chrome入札は不成立
 - 2025-07-31 20VC「20VC: Benchmark Loses Another Partner | Elad Gil Raises a Monster $1.5」: 2026-12-28 再確認: Elad Gilの新ファンドは$15億目標→$30億目標と報道で割れ、最終クローズの確認なし(第3号は約$11億)
-- 2025-07-23 TBPN「Apple Goes Full Throttle on F1, Meme Stocks Make a Comeback, Amazon's 」: Vanta Series D .5億は説明文のみ。今回は確認せず
 - 2025-07-22 TBPN「OpenAI's New CEO of Applications Shares Optimistic Memo, Stargate Hits」: Musk側近のxAI 20億調達は説明文の1行のみで、日付・出資者が確かめられず
 - 2025-07-12 Big Technology Podcast「OpenAI’s Windsurf Crash, Grok’s Wild Week, Replace Tim Cook? — With Aa」: 出典URLなし。Windsurf取引は別に既出の可能性
-- 2025-07-11 Latent Space「Personalized AI Language Education — with Andrew Hsu, Speak」: Speak の出資の金額・日付を今回確かめきれず
