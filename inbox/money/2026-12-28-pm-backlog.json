@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-28",
+ "kind": "money",
+ "notes": "過去分の手がかり(inbox/backlog)を1件ずつ確かめた分(午後の回)。",
+ "items": [
+  {
+   "from": "Blackstone・Khosla Ventures・Sequoia Capital ほか",
+   "to": "Factory",
+   "kind": "出資",
+   "amount": "$2億(評価額 $50億)",
+   "date": "2026-09-15",
+   "note": "AIコーディングエージェントのFactoryが、会社の発表で$2億の調達・評価額$50億を公表(累計$4億超)。Dow Jonesなど複数の報道も一致。直前の評価額は報道で$15億(2026/4)と$17億(2025/12)に割れる。20VCの手がかりから確認。",
+   "quote": "",
+   "video": "",
+   "src": [
+    ["Factory 公式発表(2026/09/15)", "https://factory.com/news/5-billion-valuation"],
+    ["AI Business Review(2026/09/20)", "https://www.aibusinessreview.org/2026/09/20/factory-ai-coding-agent-5b-valuation/"]
+   ],
+   "confidence": "公式",
+   "via": "backlog"
+  }
+ ]
+}

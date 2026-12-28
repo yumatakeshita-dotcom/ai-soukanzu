@@ -2,7 +2,7 @@
 
 更新: 2026-12-28
 
-checked 726 / done 95 / unverified 44
+checked 728 / done 96 / unverified 41
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -23,7 +23,6 @@ checked 726 / done 95 / unverified 44
 - 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
 - 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 2026-12-28 再確認: 「豪HEO」で検索しても該当の報道なし。複数話題のまとめ回で特定できず
 - 2026-09-25 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-28 再確認: OpenAI評価額1.2兆ドルは2026/9のFT・Reuters系の初期協議報道のみ。成立・規模・主導者なし(直近の確定は2026/3の$1,220億調達・評価額$8,520億)
-- 2026-09-24 20VC「20VC: Meta's Muse Hits No. 1. ChatGPT Finally Has a Rival | Menlo Soun」: 話題が多く具体的な1件に絞れない。Factory評価額$50億・Crusoeは別途確認が必要
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-28 再確認: OpenAI評価額1.2兆ドルは2026/9のFT・Reuters系の初期協議報道のみ。成立・規模・主導者なし(直近の確定は2026/3の$1,220億調達・評価額$8,520億)
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: 2026-12-28 再確認: Anthropic×Decartの買収中止はBloomberg系の複数報道で確認(協議の撤回で成立した取引ではないため入れない)。Index×Townは報道なし(ポッドキャストのみ)
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
@@ -34,7 +33,6 @@ checked 726 / done 95 / unverified 44
 - 2026-07-16 20VC「20VC: Apple Sues OpenAI | Zuckerberg Back on X and Challenging Codex a」: Calacanis退任は動画の題名のみで、本人・会社の確認や報道が見つからない
 - 2026-07-02 TBPN「SpaceX Phone, U.S. Stake in OpenAI, Jersey Mike's IPO | Andrew Collins」: 米国のOpenAI出資の具体(金額・相手)を今回確かめきれず
 - 2026-06-18 20VC「20VC: SpaceX Soars to $2.7TRN | Anthropic's Fable Banned by US Governm」: 未来日付の主張(Fable禁止等)を独立報道で確かめられていない
-- 2026-06-04 20VC「20VC: Anthropic Files to Go Public | Token Budgeting Panic Hits Corpor」: Cognition B調達は未確認
 - 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: Apple-Intelは予備合意の報道(WSJ 5/8)・正式発表なし。DeepSeekは0B超の調達報道だが出資者が報道で割れる。12/27
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: 2026-12-28 再確認: 2026/4のSeries E延長(.16億・評価額3億)はFortune系の報道のみで公式発表なし。入れない
 - 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
@@ -47,8 +45,7 @@ checked 726 / done 95 / unverified 44
 - 2025-09-02 Masters of Scale「Grab’s rise from rideshare to superapp in Asia, with Anthony Tan」: 日付が古い紹介回で、具体的な動きが特定できない
 - 2025-08-19 TBPN「Chamath Is Back With New SPAC, AI Scrutiny, China’s Moon Push | Pete D」: 具体的な辞任・取引が説明文から特定できない
 - 2025-08-14 20VC「20VC: GPT5: Sam Altman's Masterplan or a Gift To Anthropic | Palantir 」: 2026-12-28 再確認: Perplexityの$200M・評価額$200億は報道のみで成立の公式確認なし。Chrome入札は不成立
-- 2025-07-31 20VC「20VC: Benchmark Loses Another Partner | Elad Gil Raises a Monster $1.5」: Elad Gilのファンド最終額が報道で食い違い($1.5B目標→約$3B目標)。確定せず
-- 2025-07-24 20VC「20VC: Lovable Raises at $2BN & Hits $100M ARR | Is Cursor Worth $28BN 」: Lovable B調達の公式確認まで至らず(本回では未検索)
+- 2025-07-31 20VC「20VC: Benchmark Loses Another Partner | Elad Gil Raises a Monster $1.5」: 2026-12-28 再確認: Elad Gilの新ファンドは$15億目標→$30億目標と報道で割れ、最終クローズの確認なし(第3号は約$11億)
 - 2025-07-23 TBPN「Apple Goes Full Throttle on F1, Meme Stocks Make a Comeback, Amazon's 」: Vanta Series D .5億は説明文のみ。今回は確認せず
 - 2025-07-22 TBPN「OpenAI's New CEO of Applications Shares Optimistic Memo, Stargate Hits」: Musk側近のxAI 20億調達は説明文の1行のみで、日付・出資者が確かめられず
 - 2025-07-12 Big Technology Podcast「OpenAI’s Windsurf Crash, Grok’s Wild Week, Replace Tim Cook? — With Aa」: 出典URLなし。Windsurf取引は別に既出の可能性
