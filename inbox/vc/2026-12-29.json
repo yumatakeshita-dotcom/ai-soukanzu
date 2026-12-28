@@ -1,4 +1,50 @@
-{"date":"2026-12-29","kind":"vc","items":[
-{"lp":"RDIF(研究開発イノベーション基金)、SIDBI(主な出資者)","fund":"Blume Ventures Fund V","gp":"Blume Ventures","size":"2,600万ドル(約2,400クロール・ルピー、最終クローズ。報道ベース)","startup":"","date":"2026-12-20","note":"インドの初期VCが第5号ファンドを最終クローズ。25社超が出資し、うち2者のみ名前が出ている","src":[["Fund Momentum(2026-12-20)","https://fundmomentum.vc/blog/blume-ventures-fund-v-260-million-final-close-2026"],["YourStory(2026-12)","https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"]],"confidence":"報道","check":"Fund Momentumは本文確認。YourStoryは開けず本文未確認。クローズ日は記事に無く、記事日付を使用"},
-{"lp":"","fund":"Accel Leaders Fund V と サイドカー","gp":"Accel","size":"合計50億ドル(Leaders Fund V 40億ドル+サイドカー6.5億ドル。報道ベース)","startup":"","date":"2026-04-15","note":"AI後期案件20〜25件に1件約2億ドルを投資する計画。LPの名前は報道に出ていない","src":[["The Next Web(2026-04-15、Bloomberg報道を引用)","https://thenextweb.com/news/accel-5-billion-fund-ai-anthropic-cursor-venture-capital"]],"confidence":"報道","backfill":true,"check":"本文確認済み。LP名は記載なし"}
-],"notes":"過去7日(12/22〜12/29)の新規ファンド組成は検索で見つからず。直近はBlume(12/20)。さかのぼり=2026-04(Accel 1件)。他の4月案件(Mighty Capital 9,100万ドル等)は集約サイトのみで本文未確認のため見送り。Xの対象アカウント(vc含む)約30件。記事からたどって確かめた投稿は0件(今回は x_from_news.py を使わず)。"}
+{
+ "date": "2026-12-29",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "",
+   "fund": "Blume Ventures Fund V",
+   "gp": "Blume Ventures",
+   "size": "最終クローズ2,600万ドルではなく約2.6億ドル(約2,400クロール・ルピー。ファンド全体。報道ベース)",
+   "startup": "",
+   "date": "2026-12-20",
+   "note": "インドの初期VCが第5号ファンドを最終クローズ(2025年10月に1.75億ドルで初回クローズ、目標2.5〜2.75億ドル)。出資者名は保留",
+   "src": [
+    [
+     "Fund Momentum(2026-12-20)",
+     "https://fundmomentum.vc/blog/blume-ventures-fund-v-260-million-final-close-2026"
+    ],
+    [
+     "YourStory(2026-12)",
+     "https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"
+    ],
+    [
+     "Blume Ventures 初回クローズ(2025-10)",
+     "https://blume.vc/commentaries/we-closed-175-million-of-our-fund-v-target-of-250-275-million-for-the-final-close"
+    ]
+   ],
+   "confidence": "報道",
+   "check": "Fund Momentumのみが最終クローズと出資者(RDIF・SIDBI)を報じる。RDIFが正式にどの組織か確認できず、SIDBIも今回の第5号での出資を他の報道で確認できなかったため、出資者は保留(lpを空に)。額は初回1.75億ドル・目標2.5〜2.75億ドルと整合"
+  },
+  {
+   "lp": "",
+   "fund": "Accel Leaders Fund V と サイドカー",
+   "gp": "Accel",
+   "size": "合計50億ドル(Leaders Fund V 40億ドル+サイドカー6.5億ドル。報道ベース)",
+   "startup": "",
+   "date": "2026-04-15",
+   "note": "AI後期案件20〜25件に1件約2億ドルを投資する計画。LPの名前は報道に出ていない",
+   "src": [
+    [
+     "The Next Web(2026-04-15、Bloomberg報道を引用)",
+     "https://thenextweb.com/news/accel-5-billion-fund-ai-anthropic-cursor-venture-capital"
+    ]
+   ],
+   "confidence": "報道",
+   "backfill": true,
+   "check": "本文確認済み。LP名は記載なし"
+  }
+ ],
+ "notes": "過去7日(12/22〜12/29)の新規ファンド組成は検索で見つからず。直近はBlume(12/20)。さかのぼり=2026-04(Accel 1件)。他の4月案件(Mighty Capital 9,100万ドル等)は集約サイトのみで本文未確認のため見送り。Xの対象アカウント(vc含む)約30件。記事からたどって確かめた投稿は0件(今回は x_from_news.py を使わず)。 【12/29訂正】Blumeの額は2.6億ドル(最初の「2,600万ドル」は誤記)。出資者RDIF・SIDBIは確認できず保留。"
+}
