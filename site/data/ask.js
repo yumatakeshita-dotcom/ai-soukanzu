@@ -475,7 +475,7 @@
     if(!ents.length)return null;
     return {ents,intent:INTENTS.indexOf(j.intent)>=0?j.intent:'summary'};
   }
-  window.__askTest={trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs,
+  window.__askTest={cfRatio,trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs,
     /* 向きの確認(試験用): 除いた線の数、除かずに残った「名義が出資先」「VCとの逆向きの組」の数 */
     revCheck:()=>{index();const inv=G.edges.filter(e=>isInvRaw(e)),key={};inv.forEach(e=>{key[e.a+'>'+e.b]=1});const hs=e=>!!(e.src&&e.src.length);
       const keep=inv.filter(e=>!e.rv&&!hs(e));
@@ -485,7 +485,11 @@
   const EXEN=['Which companies does Elon Musk invest in?','Who are the shareholders of OpenAI?','Which companies invest in Anthropic?','Where does NVIDIA invest?','Sam Altman connections','Who moved from OpenAI to Anthropic?'];
   const LG=()=>String(window.LANG||'ja');
   /* 答えの終わりに出す、時点の説明(2026/12/29追加): サイトの更新日(LAST_CHECK)と、各行の「時点」(その出資・数字が確かめられた日)は別のもの */
-  function asofNote(){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>`}
+  /* 答えの行のうち、公式・開示で確かめたものの割合(2026/12/29追加)。出た行の確かさの印を数えるだけ(足し算の説明つき) */
+  function cfRatio(html){try{const d=document.createElement('div');d.innerHTML=html||'';const li=[...d.querySelectorAll('li')].filter(x=>x.querySelector('.ask-nm'));if(!li.length)return '';
+    const off=li.filter(x=>x.querySelector('i.cf-o,i.cf-f')).length,rep=li.filter(x=>x.querySelector('i.cf-r,i.cf-s,i.cf-e')).length;
+    return `<p class="ask-note ask-ratio">この答えの${li.length}行のうち、公式・開示で確かめたものは${off}行(${Math.round(off*100/li.length)}%)、報道・本人・推定は${rep}行、印がない行は${li.length-off-rep}行です。</p>`}catch(e){return ''}}
+  function asofNote(html){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `${cfRatio(html)}<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>`}
   function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${(LG()==='ja'?EX:EXEN).map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
 
 
@@ -510,7 +514,7 @@
    '印がない会社を勝手に外したり当てはめたりはしていません。国・業種の印は、ユニコーン・YC・日本の上場企業など一部の一覧と、公式ページ・開示で本社を確かめた会社(hq.js)にだけあります。':'Companies without marks are neither dropped nor matched by guess. Country / industry marks exist only for some lists (unicorns, YC, Japanese listed companies) and companies whose headquarters were confirmed from official pages or filings.',
    '国・業種の印がある会社だけを対象にしています。印がない会社は、上の数のとおり含まれていません(推測で当てはめていません)。':'Only companies with country / industry marks are covered. Companies without marks are not included, as counted above (nothing is guessed).',
    '出資先:':'Invests in:','出資元:':'Invested by:','うまく答えられませんでした。名前を変えて聞いてみてください。':'Could not answer. Try a different name.','AIで質問を読み取っています…':'AI is reading the question…'};
-  const ARX=[[/^データの時点: 相関図の記録は(.*)時点\(サイトの最終確認日\)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。$/,m=>'Data as of: the map’s records are as of '+m[1]+' (the site’s last check). The “as of” on each row is the date that holding or figure was confirmed, which is separate from the site update date.'],[/^(\d+)件$/,m=>m[1]+' items'],[/^(\d{4})年〜$/,m=>m[1]+'–'],[/^\((会社|人|団体・会社)・つながり(\d+)本\)$/,m=>'('+({'会社':'company','人':'person','団体・会社':'organization'})[m[1]]+' · '+m[2]+' links)'],[/^ほか(\d+)件.*$/,m=>m[1]+' more (see all in “Investments”)'],
+  const ARX=[[/^この答えの(\d+)行のうち、公式・開示で確かめたものは(\d+)行\((\d+)%\)、報道・本人・推定は(\d+)行、印がない行は(\d+)行です。$/,m=>'Of the '+m[1]+' rows in this answer, '+m[2]+' ('+m[3]+'%) are confirmed by official sources or filings, '+m[4]+' rest on news reports, the person’s own statements or estimates, and '+m[5]+' carry no mark.'],[/^データの時点: 相関図の記録は(.*)時点\(サイトの最終確認日\)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。$/,m=>'Data as of: the map’s records are as of '+m[1]+' (the site’s last check). The “as of” on each row is the date that holding or figure was confirmed, which is separate from the site update date.'],[/^(\d+)件$/,m=>m[1]+' items'],[/^(\d{4})年〜$/,m=>m[1]+'–'],[/^\((会社|人|団体・会社)・つながり(\d+)本\)$/,m=>'('+({'会社':'company','人':'person','団体・会社':'organization'})[m[1]]+' · '+m[2]+' links)'],[/^ほか(\d+)件.*$/,m=>m[1]+' more (see all in “Investments”)'],
    [/^「(.+)」は「(.+)」として探しました。違うときは正式な名前で聞いてください。$/,m=>'Searched “'+m[1]+'” as “'+m[2]+'”. If wrong, ask with the official name.'],[/^質問の中に、相関図にある会社・人の名前が見つかりませんでした。.*$/,()=>'No company or person from the map was found in the question. Include a name (e.g. OpenAI, Elon Musk, NVIDIA).'],
    [/^(.+) の出資(本人ではなく会社の出資)$/,m=>m[1]+' — company investments (not the person’s own)'],[/^(.+) と (.+) のつながり$/,m=>m[1]+' and '+m[2]+' — links'],[/^2つのあいだの直接の線は、データに載っていません。$/,()=>'No direct line between the two is in the data.'],
    [/^(.+)が出資している先は、データに載っていません。$/,m=>m[1]+' has no investments in the data.'],[/^(.+) → (.+) へ移った人$/,m=>'Moved from '+m[1]+' to '+m[2]],[/^(\d{4})年・(.+)$/,m=>m[1]+' · '+m[2]]];
@@ -604,12 +608,12 @@
       const ad=document.createElement('div');log.appendChild(ad);
       let res;
       try{res=answer(q)}catch(e){ad.innerHTML='<p>うまく答えられませんでした。名前を変えて聞いてみてください。</p>';console.error(e);busy=false;return}
-      ad.innerHTML=res.html+(res.ok?asofNote():'');trAsk(ad);log.scrollTop=qd.offsetTop-log.offsetTop-4;inp.value='';
+      ad.innerHTML=res.html+(res.ok?asofNote(res.html):'');trAsk(ad);log.scrollTop=qd.offsetTop-log.offsetTop-4;inp.value='';
       /* 名前や種類が読み取れなかった・種類を言っていない質問は、AIに読み取りを頼んでもう一度検索する */
       if((res.noent||res.summary)&&q.length>=6&&useAI()){
         const st=document.createElement('p');st.className='ask-note';st.textContent='AIで質問を読み取っています…';ad.prepend(st);
         const p=await aiParse(q);st.remove();
-        if(p&&(res.noent||p.intent!=='summary')){try{const r2=answer(q,p);ad.innerHTML=`<p class="ask-note">AIが質問を「${esc(p.ents.map(e=>e.name).join('・'))}」について読み取りました。答えの中身はデータの検索結果です。</p>`+r2.html+asofNote();res=r2;trAsk(ad)}catch(e){console.error(e)}}
+        if(p&&(res.noent||p.intent!=='summary')){try{const r2=answer(q,p);ad.innerHTML=`<p class="ask-note">AIが質問を「${esc(p.ents.map(e=>e.name).join('・'))}」について読み取りました。答えの中身はデータの検索結果です。</p>`+r2.html+asofNote(r2.html);res=r2;trAsk(ad)}catch(e){console.error(e)}}
       }
       busy=false}
     box.querySelector('#ask-form').addEventListener('submit',ev=>{ev.preventDefault();ask(inp.value)});
