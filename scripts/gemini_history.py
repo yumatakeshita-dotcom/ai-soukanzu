@@ -162,13 +162,36 @@ def daily_html():
         k = (today - datetime.timedelta(days=i)).isoformat()
         c = u.get(k) or {}
         if g.get(k):
-            st = f'<span class="ng">無料枠切れ(検索つきの呼び出しを{g[k]}回断られた)</span>'
+            st = f'<span class="ng">無料枠切れ(検索つきの呼び出しを{g[k]}回断られた)</span> <span class="m">→ この日はウェブ検索で代わりに調べる日(Geminiは検索の言葉づくりだけ)</span>'
         elif c.get('ok'):
             st = f'<span class="ok">動いた(成功{c["ok"]}回)</span>'
         else:
             st = '<span class="m">記録なし</span>'
         rows += f'<li><b>{k}</b> {st} / 合格 {passed_count(k)}件</li>'
     return '<details open><summary>日ごとの様子(最近14日・今日の合格件数つき)</summary><ul>' + rows + '</ul></details>'
+
+
+def weekly_refused_html():
+    # 週ごと(月曜はじまり・最近8週)の「検索つきを断られた回数」を横棒で。読むだけ
+    import datetime, collections
+    g = grounded_429_by_date()
+    w = collections.Counter()
+    for k, n in g.items():
+        try:
+            d = datetime.date.fromisoformat(k)
+        except Exception:
+            continue
+        w[d - datetime.timedelta(days=d.weekday())] += n
+    if not w:
+        return ''
+    mon = datetime.date.today() - datetime.timedelta(days=datetime.date.today().weekday())
+    mx = max(w.values())
+    rows = ''
+    for i in range(7, -1, -1):
+        d = mon - datetime.timedelta(weeks=i)
+        n = w.get(d, 0)
+        rows += f'<li><b>{d.isoformat()}の週</b> <span style="display:inline-block;height:.8em;width:{int(n*100/mx)}px;background:currentColor;opacity:.5"></span> {n}回</li>'
+    return '<details><summary>検索つきを断られた回数(週ごと・最近8週)</summary><ul>' + rows + '</ul></details>'
 
 
 def active_dates():
@@ -270,7 +293,7 @@ def summary_html(rs):
     g = ''.join(f'<li><b>{esc(k)}</b> {esc(w) if w.startswith('調査あり') else '調査の記録なし(' + esc(w) + ')'}</li>' for k, w in gaps[-20:]) or '<li class="m">なし</li>'
     qh = ''.join(f'<li>{esc(a)}:{b}回</li>' for a, b in q) or '<li class="m">なし</li>'
     ch = ''.join(f'<li>{esc(a)}:{b}件</li>' for a, b in c) or '<li class="m">なし</li>'
-    return (daily_html() + '<details><summary>検索の言葉の記録がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
+    return (daily_html() + weekly_refused_html() + '<details><summary>検索の言葉の記録がない日(最近20日分)</summary><ul>' + g + '</ul></details>'
             '<details><summary>よく調べられた会社(検索の言葉の頭の単語・上位15)</summary><ul>' + qh + '</ul></details>'
             '<details><summary>候補によく出た会社(上位15)</summary><ul>' + ch + '</ul></details>' + month_html(rs))
 
