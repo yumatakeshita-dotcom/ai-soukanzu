@@ -36248,6 +36248,15 @@ DATA.wistron=mk('wistron','Wistron(緯創)',[
  {a:'wistron',b:'wiwynn',k:'owns',label:'Wiwynnの筆頭株主 35.46%',since:2012,d:'Wistronの年次報告書(2026/3/31時点)で、Wiwynnの6,589万5,129株(35.46%)を持つ。役員の間接保有4.69%を足すと40.15%。Wiwynnの年次報告書の大株主の表でも1位。(2026/12/29、両社の年次報告書で確認)',src:['ws_ar25','wy_ar25']}
 ],{EN:{simonlin:'Simon Lin',jefflin:'Jeff Lin'},WEB:{wistron:'https://www.wistron.com'},WIKI:{wistron:'https://en.wikipedia.org/wiki/Wistron'}});
 
+DATA.jp_8053=mk('jp_8053','住友商事',[
+ {id:'jp_8053',name:'住友商事',kind:'c',from:1919,desc:'五大商社の一つ(証券コード 8053、プライム)。2026年3月期は収益7兆3,373億円、親会社の所有者に帰属する当期利益6,003億円(前期比+6.8%)。2026年9月の中間では中間利益3,479億円(前年同期比+15.5%)で、通期の見通しを6,300億円から6,700億円に上げました。2026年7月1日に1株を4株に分ける株式分割をしています。(2026/12/29、決算短信・半期報告書で確認)'},
+ {id:'hyodo',name:'兵頭誠之',kind:'p',from:2024,role:'取締役会長',desc:'2024年4月から取締役会長(Chairman of the Board of Directors)。それまでは社長兼CEO。会社の経営陣のページと略歴で確認。',src:['sc_off','sc_hyodo']},
+ {id:'ueno',name:'上野真吾',kind:'p',from:2024,role:'代表取締役 社長執行役員 CEO',desc:'2024年4月から社長兼CEO。それまでは米州総支配人などを務めた。会社の経営陣のページと略歴で確認。',src:['sc_off','sc_ueno']},
+ {id:'nambu',name:'南部智一',kind:'p',from:2024,role:'取締役 副会長',desc:'取締役、副会長(Director, Vice Chairman)。会社の経営陣のページで確認(英語表記は Toshikazu Nambu)。',src:['sc_off']},
+ {id:'brk',name:'Berkshire Hathaway',kind:'i',from:2020,role:'株主 9.7%(2025/12/31)',desc:'【時点】Berkshire Hathawayの2025年の年次報告書(2025/12/31現在)の表では、住友商事の株式を発行済み株数の9.7%(取得額 $1,907百万・時価 $4,022百万)。保有者の名義は書類に書かれていません。2020年8月に5大商社への投資(それぞれ5%超)を発表。大株主の表(半期報告書、2026/9/30現在)の上位には名前が出ていません(名義の違いによるものとみられますが、確認はできていません)。',src:['bk_ar25','sc_hk26']},
+ {id:'sumilife',name:'住友生命保険相互会社',kind:'i',from:2000,role:'株主 2.67%(2026/9/30)',desc:'【時点】住友商事の半期報告書の大株主の表(2026/9/30現在)で、住友生命保険 126,029千株(2.67%)。信託銀行・カストディ・海外名義を除いた中での最上位です。(2026年7月の1株→4株の株式分割後の株数)',src:['sc_hk26']}
+],[],{EN:{hyodo:'Masayuki Hyodo',ueno:'Shingo Ueno',nambu:'Toshikazu Nambu'},WEB:{jp_8053:'https://www.sumitomocorp.com'},WIKI:{jp_8053:'https://en.wikipedia.org/wiki/Sumitomo_Corporation'}});
+
 DATA.wiwynn=mk('wiwynn','Wiwynn(緯穎)',[
  {id:'wiwynn',name:'Wiwynn(緯穎科技)',kind:'c',from:2012,desc:'台湾のクラウド・AIサーバーの設計・製造の会社(台湾証券取引所 6669)。Wistronのグループ会社で、取締役会にWistronの代表が入っています。大手クラウド会社向けのAIサーバーが主力です。2026年11月の月次売上は1,716億台湾ドルで、前年の同じ月より77.1%増。会社の備考欄の理由は「主に顧客の需要が強いため」(原文の訳)。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
  {id:'ehong',name:'エミリー・ホン',kind:'p',from:2024,role:'会長兼CSO',desc:'会長(Chairperson)兼最高戦略責任者(CSO)。2026年の株主総会の議事録で、議長として確認。',src:['wy_agm26']},
@@ -36418,6 +36427,7 @@ Object.assign(COMPANIES,{
  foxconn:{name:'Foxconn(鴻海)',min:1974,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
  quanta:{name:'Quanta Computer(廣達)',min:1988,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
  mediatek:{name:'MediaTek(聯發科)',min:1997,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
+ jp_8053:{name:'住友商事',min:1919,sub:1,note:'2026年12月29日に追加。経営陣・決算は会社の公式資料(経営陣のページ、決算短信、半期報告書)、Berkshireの持ち分は同社の年次報告書で確認。報道だけのものは載せていません。'},
  wistron:{name:'Wistron(緯創)',min:2001,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
  wiwynn:{name:'Wiwynn(緯穎)',min:2012,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
  ase:{name:'ASE(日月光投控)',min:2018,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
@@ -38132,6 +38142,7 @@ Object.assign(DS,{cp_cn:['キヤノン 有価証券報告書(2026/3/25提出)と
 Object.assign(DS,{bk_13f26:['Berkshire Hathaway 13F-HR(2026/11/16提出、2026/9/30現在の保有株)','https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/60471.xml','f']});
 Object.assign(DS,{bk_ar25:['Berkshire Hathaway 2025年の年次報告書(株主への手紙、2025/12/31現在の日本の5商社への投資の表)','https://www.berkshirehathaway.com/2025ar/2025ar.pdf','f']});
 Object.assign(DS,{ase_20f24:['ASE Technology Holding 20-F(2024年度、2025/3/27提出)Item 7 大株主の表','https://www.sec.gov/Archives/edgar/data/1122411/000119312525064603/d889608d20f.htm','f']});
+Object.assign(DS,{sc_off:['住友商事 経営陣(取締役・執行役員)のページ','https://www.sumitomocorp.com/en/jp/about/company/officer','o'],sc_ueno:['住友商事 上野真吾社長の略歴(2024年4月に社長就任)','https://www.sumitomocorp.com/en/us/about/company/officer/43','o'],sc_hyodo:['住友商事 兵頭誠之会長の略歴(2024年4月に会長就任)','https://www.sumitomocorp.com/en/us/about/company/officer/03','o'],sc_tan26:['住友商事 2026年3月期 決算短信(2026/5/1)','https://www.sumitomocorp.com/-/media/Files/hq/ir/report/summary/2025/2603Tanshin.pdf?sc_lang=ja','f'],sc_hk26:['住友商事 半期報告書(2026年4〜9月、2026/11/6提出。大株主の状況は2026/9/30現在)','https://www.sumitomocorp.com/-/media/Files/hq/ir/report/yuho/2026/202609hankihoukoku.pdf?sc_lang=ja','f']});
 Object.assign(DS,{
  sx_g_musk:['SpaceX 大量保有報告書 Schedule 13G(イーロン・マスク、SEC、2026/8/13提出、2026/6/30現在)','https://www.sec.gov/Archives/edgar/data/1181412/000110465926095936/xslSCHEDULE_13G_X02/primary_doc.xml','f'],
  sx_g_goog:['SpaceX 大量保有報告書 Schedule 13G(Google LLC、SEC、2026/8/14提出、2026/6/30現在)','https://www.sec.gov/Archives/edgar/data/1181412/000119312526352289/xslSCHEDULE_13G_X02/primary_doc.xml','f'],
