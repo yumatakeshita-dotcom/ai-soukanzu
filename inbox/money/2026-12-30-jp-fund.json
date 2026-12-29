@@ -1,6 +1,97 @@
 {
  "date": "2026-12-30",
  "kind": "money",
- "items": [],
- "notes": "過去7日を検索。H2Corporation(12/25 シリーズA 23億円)は検索結果で金額・ラウンドが食い違い(別報道はプレシリーズA拡張・金額非公表)かつ既存データにあるため外した。Mujinは既存。Plaudは日本企業でないため対象外。新規の確かな日本AI調達は見つからず。 【追記】H2Corporation公式(https://www.h2corporation.co.jp/post/series-a-announcement 本文を開いて確認)に、2026/12/25 シリーズA 総額23億円(約1,500万ドル)、共同リードBrick & Mortar VenturesとNEA、主要参加Coral Capital、ほかSpiral Capital・ジャフコ グループ・MetaProp・Ground Up Ventures・Boost Capital・One Capital。サイトの記載(23億円・シリーズA)は公式と一致、直す必要なし。食い違い報道(プレシリーズA拡張・金額非公表)は2025/12の前回ラウンドの記事だった。"
+ "items": [
+  {
+   "from": "Spiral Capital",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "シリーズA総額23億円の一部(個別の金額は非公表)",
+   "date": "2026-12-25",
+   "note": "シリーズA(総額23億円)に参加。会社の公式発表の本文で確認。",
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ジャフコ グループ",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "シリーズA総額23億円の一部(個別の金額は非公表)",
+   "date": "2026-12-25",
+   "note": "シリーズA(総額23億円)に参加。会社の公式発表の本文で確認。",
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "MetaProp",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "シリーズA総額23億円の一部(個別の金額は非公表)",
+   "date": "2026-12-25",
+   "note": "シリーズA(総額23億円)に参加。会社の公式発表の本文で確認。",
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Ground Up Ventures",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "シリーズA総額23億円の一部(個別の金額は非公表)",
+   "date": "2026-12-25",
+   "note": "シリーズA(総額23億円)に参加。会社の公式発表の本文で確認。",
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Boost Capital",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "シリーズA総額23億円の一部(個別の金額は非公表)",
+   "date": "2026-12-25",
+   "note": "シリーズA(総額23億円)に参加。会社の公式発表の本文で確認。",
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "One Capital",
+   "to": "H2Corporation",
+   "kind": "出資",
+   "amount": "シリーズA総額23億円の一部(個別の金額は非公表)",
+   "date": "2026-12-25",
+   "note": "シリーズA(総額23億円)に参加。会社の公式発表の本文で確認。",
+   "src": [
+    [
+     "H2Corporation公式(2026/12/25)",
+     "https://www.h2corporation.co.jp/post/series-a-announcement"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "過去7日を検索。H2Corporation(12/25 シリーズA 23億円)は検索結果で金額・ラウンドが食い違い(別報道はプレシリーズA拡張・金額非公表)かつ既存データにあるため外した。Mujinは既存。Plaudは日本企業でないため対象外。新規の確かな日本AI調達は見つからず。 【追記】H2Corporation公式(https://www.h2corporation.co.jp/post/series-a-announcement 本文を開いて確認)に、2026/12/25 シリーズA 総額23億円(約1,500万ドル)、共同リードBrick & Mortar VenturesとNEA、主要参加Coral Capital、ほかSpiral Capital・ジャフコ グループ・MetaProp・Ground Up Ventures・Boost Capital・One Capital。サイトの記載(23億円・シリーズA)は公式と一致、直す必要なし。食い違い報道(プレシリーズA拡張・金額非公表)は2025/12の前回ラウンドの記事だった。 参加投資家6社を公式発表の本文で確認して items に足した。"
 }
