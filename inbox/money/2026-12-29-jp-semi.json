@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-29",
+ "kind": "money",
+ "items": [
+  {
+   "from": "ルネサスエレクトロニクス",
+   "to": "Transphorm",
+   "kind": "買収",
+   "amount": "",
+   "date": "2024-06-20",
+   "note": "GaN(窒化ガリウム)半導体のTransphorm(米Nasdaq上場)の買収を完了",
+   "src": [
+    [
+     "Renesas 公式発表(2024/6/20)",
+     "https://www.renesas.com/en/about/newsroom/renesas-completes-acquisition-transphorm"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ルネサスエレクトロニクス",
+   "to": "Altium",
+   "kind": "買収",
+   "amount": "約91億豪ドル(株式価値)",
+   "date": "2024-07-31",
+   "note": "電子回路設計ソフトのAltium(豪)を1株68.50豪ドル、株式価値約91億豪ドルで買収完了(完全子会社化)",
+   "src": [
+    [
+     "Altium 公式発表(2024/8/1)",
+     "http://altium.com/company/newsroom/press-releases/renesas-completes-acquisition-altium"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ルネサスエレクトロニクス",
+   "to": "Panthronics",
+   "kind": "買収",
+   "amount": "",
+   "date": "2023-06-02",
+   "note": "NFC無線のファブレス半導体Panthronics(オーストリア)の買収を完了",
+   "src": [
+    [
+     "Renesas 公式発表(2023/6/2)",
+     "https://renesas.com/us/en/about/press-room/renesas-completes-acquisition-panthronics"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ルネサスエレクトロニクス",
+   "to": "Celeno Communications",
+   "kind": "買収",
+   "amount": "約3.15億ドル(支払いは段階的)",
+   "date": "2021-12-20",
+   "note": "Wi-Fiチップのイスラエル企業Celenoの買収を完了(完全子会社化)",
+   "src": [
+    [
+     "Renesas 公式発表(2021/12/21)",
+     "http://renesas.com/en/about/newsroom/renesas-completes-acquisition-celeno"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "アドバンテスト",
+   "to": "Shin Puu Technology",
+   "kind": "買収",
+   "amount": "",
+   "date": "2023-04-28",
+   "note": "半導体テスト関連の台湾企業Shin Puu Technologyの買収を完了",
+   "src": [
+    [
+     "Advantest 公式発表(2023/4/28)",
+     "https://www.advantest.com/en/news/2023/20230428.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "アドバンテスト",
+   "to": "Salland Engineering",
+   "kind": "買収",
+   "amount": "",
+   "date": "2024-04-02",
+   "note": "ATE向け組み込み測定システムのオランダ企業Sallandの全株式を取得(完全子会社化)",
+   "src": [
+    [
+     "Advantest 有価証券報告書(第84期)",
+     "https://www.advantest.com/document/en/investors/ir-library/report/IR_SecuritiesandBusinessReport_84th_en.pdf"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "アドバンテスト",
+   "to": "Technoprobe",
+   "kind": "出資",
+   "amount": "2.5%",
+   "date": "2025-01-09",
+   "note": "Technoprobeの発行済株式の2.5%を、支配株主のT-Plusから市場外で取得(少数出資・戦略提携)",
+   "src": [
+    [
+     "Advantest 公式発表(2025/1/9)",
+     "https://www.advantest.com/en/news/2025/20250109.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "アドバンテスト",
+   "to": "FormFactor",
+   "kind": "出資",
+   "amount": "",
+   "date": "2025-01-09",
+   "note": "FormFactorの株式を直接取得(少数出資・戦略提携。取得額は非公開)",
+   "src": [
+    [
+     "Advantest 公式発表(2025/1/9)",
+     "https://www.advantest.com/en/news/2025/20250109.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "日本の半導体企業(ルネサス・アドバンテスト)の買収・出資。各社の公式発表を開いて確認。東京エレクトロン・キオクシア・PFNの出資先は、公式の発表で確かめられたものが今回見つからなかったため足していない。"
+}
