@@ -53,6 +53,7 @@ const CASES=[
  ['Preferred Roboticsの株主は?',{has:['アマノ']}],
  ['Flyleに出資している企業は?',{has:['Flyle','ALL STAR SAAS FUND']}],
  ['Black AIの株主は?',{has:['インキュベイトファンド']}],
+ ['日本のAI企業を直近の調達が新しい順に教えて',{has:['直近の出資の日付が新しい順','直近の出資の記録: 2026']}],
  ['LINEヤフーの株主は?',{has:['A Holdings','62.3%']}],
  ['ABEJAの大株主を教えて',{has:['ABEJA','SOMPO Light Vortex']}],
   ['PKSHA Technologyの大株主は?',{has:['PKSHA','LUCE Capital']}],
