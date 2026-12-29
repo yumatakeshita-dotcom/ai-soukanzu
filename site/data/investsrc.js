@@ -55,6 +55,8 @@ y_an_a:['Anthropic 公式発表(2021/5/28、シリーズA 1.24億ドル。ヤー
  y_oa_stat:['OpenAI 公式発表(2025/9/2、Statsigの買収に合意。Statsig公式ブログの追記: 2026/5/5にAmplitudeがStatsigを買収、チームはOpenAIに残る)','https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig','o'],
  y_oa_harv:['OpenAI Startup Fund 公式(2022/12/1、最初の4件の投資にHarvey AIを発表)','http://www.openai.fund/news/introducing-our-first-investments','o'],
  y_nv_runai:['NVIDIA 公式ブログ(2024/4/24、Run:aiの買収契約を発表)・Reuters(2024/12/30、買収の完了)','https://blogs.nvidia.com/blog/runai','o'],
+ y_rc_a2:['RevComm 公式発表(2020/10/5、シリーズAセカンドクローズ7億円。Sony Innovation Fund by IGV・DNX Venturesなど10社が新たに株主に加わった)','https://www.revcomm.com/ja/news/pressrelease/20201005/','o'],
+ y_rc_gb:['Global Brain 公式発表(2026/7/21、RevCommにリード投資家として出資)','https://globalbrains.com/en/posts/invested-in-revcomm-2','o'],
  y_nv_cw:['CoreWeave 公式発表(2023/4/20、シリーズB 2.21億ドル。Magnetar主導でNVIDIAも参加)','https://www.businesswire.com/news/home/20230418006139/en/CoreWeave-Raises-%24221M-Series-B-to-Expand-Specialized-Cloud-Infrastructure-Powering-the-Generative-AI-and-Large-Language-Model-Boom','o'],
  y_nv_fig:['Figure 公式発表(2024/2/29、シリーズB 6.75億ドル。Microsoft・OpenAI Startup Fund・NVIDIAなどが出資)','https://www.prnewswire.com/news-releases/figure-raises-675m-at-2-6b-valuation-and-signs-collaboration-agreement-with-openai-302074897.html','o'],
  y_nv_refl:['TechCrunch(2025/10/12、2025年10月のReflection AIの20億ドルの調達でNVIDIAが主な出資者の一つ)','https://techcrunch.com/2025/10/12/nvidias-ai-empire-a-look-at-its-top-startup-investments','r'],
@@ -3180,4 +3182,7 @@ const INVSRC=[
  ['NVIDIA','CoreWeave',['y_nv_cw'],'2023年4月20日のシリーズBに参加(公式)','2026/12/29','','2023'],
  ['NVIDIA','Figure AI',['y_nv_fig'],'2024年2月29日のシリーズBに参加(公式)','2026/12/29','','2024'],
  ['NVIDIA','Reflection AI',['y_nv_refl'],'2025年10月の20億ドルの調達で主な出資者の一つ(報道ベース)','2026/12/29','','2025'],
+ ['ソニー・イノベーションファンド','RevComm',['y_rc_a2'],'2020年10月のシリーズAセカンドクローズで新たに株主に(公式発表では Sony Innovation Fund by IGV。2024年7月の調達にも既存株主として参加)','2026/12/29','','2020'],
+ ['dnxcapital','RevComm',['y_rc_a2'],'2020年10月のシリーズAセカンドクローズで新たに株主に(公式発表の表記は DNX Ventures)','2026/12/29','','2020'],
+ ['グローバル・ブレイン','RevComm',['y_rc_gb'],'2026年7月のシリーズBでリード投資家(Global Brain公式。運営するSMBC－GBグロース1号経由)','2026/12/29','','2026'],
 ];
