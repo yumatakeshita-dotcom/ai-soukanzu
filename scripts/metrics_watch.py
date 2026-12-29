@@ -65,7 +65,11 @@ def run(U=None):
     first = not os.path.exists(HIST)
     hist = json.load(open(HIST, encoding='utf-8')) if not first else {}
     lines, newhist = [], dict(hist)
+    # 2026/12/29: 外国の会社(20-F・円や元建て)は単位が混ざるので契約残・設備投資の差分には入れない
+    SKIP = {'937966', '1973239', '1577552', '1329099'}
     for cik, key, name in sw.COMPANIES:
+        if cik in SKIP:
+            continue
         try:
             fs = facts_of(sw, cik, U)
         except Exception:
