@@ -1840,6 +1840,111 @@
     }
    ],
    "added": "2026-12-28"
+  },
+  {
+   "id": "web-組3",
+   "kind": "検索",
+   "theme": "AI買収・新設",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-30",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-30-websearch.json",
+     "note": "WebSearch2026-12-30",
+     "items": 2
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組2",
+   "kind": "検索",
+   "theme": "日本のAI資金調達・提携",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "WebSearch2026-12-30",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組4",
+   "kind": "検索",
+   "theme": "アジアAI調達",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "WebSearch2026-12-30",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組5",
+   "kind": "検索",
+   "theme": "VC・ファンド大型案件",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "WebSearch2026-12-30",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組7",
+   "kind": "検索",
+   "theme": "経営陣・研究者の移籍",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "WebSearch2026-12-30",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-30"
   }
  ],
  "built": "2026-11-21"
