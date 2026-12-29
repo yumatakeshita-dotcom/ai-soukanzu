@@ -1,6 +1,79 @@
-{"date":"2026-12-30","kind":"world","items":[
-{"type":"更新","country":"台湾","title":"公司登記基本資料(応用一)は2026/12/16更新","detail":"応用二は一括CSVなし(統一編号で照会のみ)。月次の設立清冊は2026年8月分まで掲載。","url":"https://data.gov.tw/dataset/22197","license":"政府資料開放(出典表示)","src":[["政府資料開放平臺 公司登記基本資料-応用一(2026-12-16)","https://data.gov.tw/dataset/22197"],["政府資料開放平臺 公司登記基本資料-応用二","https://data.gov.tw/dataset/13861"]],"confidence":"公式"},
-{"type":"新しい国","country":"フィリピン","title":"SECの公式一括ダウンロードは確認できず","detail":"公式は統計ページのExcelのみ。会社単位の一覧は第三者のHugging Face版(CSV、約35万社)。","url":"https://huggingface.co/datasets/TheCompanyAtlas/philippines-sec-companies","license":"第三者の再配布。ライセンスは要確認","src":[["Philippines SEC Company Registration Statistics","https://www.sec.gov.ph/registered-firms-individuals-and-statistics/company-registration-statistics/"],["Hugging Face TheCompanyAtlas","https://huggingface.co/datasets/TheCompanyAtlas/philippines-sec-companies"]],"confidence":"報道"},
-{"type":"新しい国","country":"韓国","title":"全法人の一括一覧は公共データポータルで未確認","detail":"金融委員会の企業基本情報(15043184)は照会API。全件CSVは各ページで要確認。","url":"https://www.data.go.kr/data/15034604/openapi.do","license":"公共データ(出典表示。要確認)","src":[["公共データポータル 金融監督院 企業概況","https://www.data.go.kr/data/15034604/openapi.do"]],"confidence":"報道"},
-{"type":"注目企業","country":"オーストラリア","title":"General Inference(シドニー)が760万豪ドルのシード調達","detail":"2026年12月7日発表、Blackbird主導。小規模のため相関図の追加は見送り候補。","url":"https://www.startupdaily.net/","license":"","src":[["Startup Daily (2026-12)","https://www.startupdaily.net/"],["Forbes Australia 2026年の大型調達","https://www.forbes.com.au/news/entrepreneurs/the-biggest-startup-raises-of-2026/"]],"confidence":"報道"}
-],"notes":"ABN Bulk Extractのdata.gov.auページは403で今回読めず(更新日未確認)。台湾・フィリピン・韓国は検索結果ベース。"}
+{
+ "date": "2026-12-30",
+ "kind": "world",
+ "items": [
+  {
+   "type": "更新",
+   "country": "台湾",
+   "title": "公司登記基本資料(応用一)は2026/12/16更新",
+   "detail": "応用二は一括CSVなし(統一編号で照会のみ)。月次の設立清冊は2026年8月分まで掲載。",
+   "url": "https://data.gov.tw/dataset/22197",
+   "license": "政府資料開放(出典表示)",
+   "src": [
+    [
+     "政府資料開放平臺 公司登記基本資料-応用一(2026-12-16)",
+     "https://data.gov.tw/dataset/22197"
+    ],
+    [
+     "政府資料開放平臺 公司登記基本資料-応用二",
+     "https://data.gov.tw/dataset/13861"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "type": "新しい国",
+   "country": "フィリピン",
+   "title": "SECの公式一括ダウンロードは確認できず",
+   "detail": "公式は統計ページのExcelのみ。会社単位の一覧は第三者のHugging Face版(CSV、約35万社)。",
+   "url": "https://huggingface.co/datasets/TheCompanyAtlas/philippines-sec-companies",
+   "license": "第三者の再配布。ライセンスは要確認",
+   "src": [
+    [
+     "Philippines SEC Company Registration Statistics",
+     "https://www.sec.gov.ph/registered-firms-individuals-and-statistics/company-registration-statistics/"
+    ],
+    [
+     "Hugging Face TheCompanyAtlas",
+     "https://huggingface.co/datasets/TheCompanyAtlas/philippines-sec-companies"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "type": "新しい国",
+   "country": "韓国",
+   "title": "全法人の一括一覧は公共データポータルで未確認",
+   "detail": "金融委員会の企業基本情報(15043184)は照会API。全件CSVは各ページで要確認。",
+   "url": "https://www.data.go.kr/data/15034604/openapi.do",
+   "license": "公共データ(出典表示。要確認)",
+   "src": [
+    [
+     "公共データポータル 金融監督院 企業概況",
+     "https://www.data.go.kr/data/15034604/openapi.do"
+    ]
+   ],
+   "confidence": "報道"
+  },
+  {
+   "type": "注目企業",
+   "country": "オーストラリア",
+   "title": "General Inference(シドニー)が760万豪ドルのシード調達",
+   "detail": "2026年12月7日発表、Blackbird主導。小規模のため相関図の追加は見送り候補。",
+   "url": "https://www.startupdaily.net/",
+   "license": "",
+   "src": [
+    [
+     "Startup Daily (2026-12)",
+     "https://www.startupdaily.net/"
+    ],
+    [
+     "Forbes Australia 2026年の大型調達",
+     "https://www.forbes.com.au/news/entrepreneurs/the-biggest-startup-raises-of-2026/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "ABN Bulk Extractのdata.gov.auページは403で今回読めず(更新日未確認)。台湾・フィリピン・韓国は検索結果ベース。 追跡: フィリピンHF版はCC BY 4.0・356,319社・基準日の記載なし(第三者のスナップショット、SEC公式ではない)。韓国15043184は日次更新のAPIで全件取得の可否・1日上限は記載なし(利用許諾範囲制限なし・無料)。"
+}
