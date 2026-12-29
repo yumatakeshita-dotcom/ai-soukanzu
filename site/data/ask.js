@@ -199,6 +199,15 @@
   /* ---- 質問の種類 ---- */
   function intentOf(q){
     const has=re=>re.test(q);
+    if(!/[぀-ヿ㐀-鿿]/.test(q)&&/[A-Za-z]{3,}/.test(q)){   /* 英語の質問(画面を英語などにしたとき) */
+      if(/shareholder|investors? (in|of)|who (invests?|invested|funds?|funded|owns?|backs?|backed)|backed by|funded by|owned by|stakeholders?|cap table|(major|top) holders?/i.test(q))return 'in_invest';
+      if(/stake|holding|ownership|% of|percent/i.test(q))return 'holding';
+      if(/invest|where does .* (put|hold)|acquir|bought|owns?\b/i.test(q))return 'out_invest';
+      if(/moved|move from|left|joined|poach|hired|departed|from .* to /i.test(q))return 'move';
+      if(/ceo|founder|executive|board|director|members?|team|staff|employees/i.test(q))return 'member';
+      if(/deal|partner|contract|supplier|customer|cloud|compute|gpu|chips?\b/i.test(q))return 'deal';
+      if(/sue|lawsuit|conflict|rival|dispute/i.test(q))return 'conflict';
+      return 'summary'}
     if(has(/株主|出資者|投資家|出資を受|投資を受|誰が(出資|投資)|出資されて|出資している(企業|会社|人)は|どこから出資|出資元|大株主/))return 'in_invest';
     if(has(/持ち分|持分|持株|持ち株|保有比率/))return 'holding';   /* 人なら本人の持ち分(out)、会社なら株主(in)に、名前が分かってから決める */
     if(has(/出資|投資|買収|保有|持って|持つ|株/))return 'out_invest';
@@ -432,9 +441,45 @@
     if(!ents.length)return null;
     return {ents,intent:INTENTS.indexOf(j.intent)>=0?j.intent:'summary'};
   }
-  window.__askTest={answer,aiParse,findEntities,index,intentOf,attrOf,attrs};
+  window.__askTest={trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs};
 
-  function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${EX.map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
+  const EXEN=['Which companies does Elon Musk invest in?','Who are the shareholders of OpenAI?','Which companies invest in Anthropic?','Where does NVIDIA invest?','Sam Altman connections','Who moved from OpenAI to Anthropic?'];
+  const LG=()=>String(window.LANG||'ja');
+  function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${(LG()==='ja'?EX:EXEN).map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
+
+
+  /* ---- 画面を日本語以外にしたときの、固定の文言(質問欄の中だけ。人名・社名・出典・データの説明文は原文のまま) ---- */
+  const AEN={'💬 質問する':'💬 Ask','質問する':'Ask','相関図に質問する':'Ask the map','閉じる':'Close','聞く':'Ask','質問欄':'Question box','質問':'Question','例:':'e.g.',
+   '相関図のデータだけから答えます。載っていないことは「載っていません」と答えます(AIの記憶では補いません)。':"Answers come only from the map's data. If something is not in the data, it says so (no guessing from AI memory).",
+   '事実は相関図のデータから出しています。AIは質問の読み取りだけで、答えの文章は書きません。「過去」は説明が過去・売却などの線です。':'Facts come from the map data. AI only reads the question and never writes the answer. “Past” marks lines described as past / sold, etc.',
+   '例: イーロン・マスクが投資している企業':'e.g. Who invests in OpenAI?',
+   '今の持ち分(公式・開示で確かめたもの)':'Current holdings (confirmed by official sources / filings)','本人の今の持ち分(公式・開示で確かめたもの)':"The person's current holdings (confirmed by official sources / filings)",
+   '公式発表・開示書類(SECの大量保有報告書、株主の表など)で確かめた持ち分です。時点は各行にあります。':'Holdings confirmed by official announcements and filings (SEC large-holder reports, shareholder tables, etc.). The date is on each row.',
+   '今も持っているかは未確認':'Not confirmed whether still held','本人が今も持っているかは未確認':'Not confirmed whether the person still holds',
+   '出典が報道だけ、または出典がない線です。過去にあったことは分かっても、今も持っているかは確かめられていません。':'Press-only or unsourced lines. A past holding may be known, but whether it is still held is not confirmed.',
+   '過去(買収・売却などで終わったとみられるもの)':'Past (appear to have ended by acquisition, sale, etc.)','本人の過去(買収・売却などで終わったとみられるもの)':"The person's past holdings (appear to have ended)",
+   '説明に、買収・売却・過去の持ち分などの記載があるものです。今は持っていないとみられます。':'The description mentions an acquisition, sale or past holding. Probably not held now.',
+   '最近の動き':'Recent activity','本体の「毎日の更新記録」にあるものです(新しい順)。':"From the site's daily update log (newest first).",
+   '本体の「毎日の更新記録」とニュースの見出しにあるものです(新しい順)。氏名が入っている記事・見出しだけを出しています(姓だけの場合は、同じ姓の別の人が図にいなくて、所属先の会社名も同じ見出しにあるものだけ。別の人を混ぜないため)。見出しは報道ベースです。':"From the site's daily update log and news headlines (newest first). Only items that contain the person's name (surname-only matches are used only when no other person with that surname is on the map and the person's company is in the same headline, so different people are not mixed up). Headlines are press-based.",
+   '時点の記載なし':'No date','出典の記録なし':'No source on record','確かさの記録なし':'No confidence mark on record','出典:':'Source:','時点の記載':'Dated in text',
+   '保有・買収':'Held / acquired','出資':'Investment','買収':'Acquisition','在籍':'Members','移籍':'Moves','つながり':'Links','対立':'Conflict','取引':'Deals','取引・提携':'Deals & partnerships','出身':'Origin','共通の相手':'Common counterparties','と':'and','のつながり':' — links',
+   '日付':'Date','株数':'Shares','割合':'Share','種類':'Type','記載なし':'n/a','今':'Now','時点':'As of','過去':'Past','今の持ち分':'Current holding','過去の持ち分の記載1件':'1 past holding noted','本人':'Self','公式':'Official','開示':'Filing','報道':'Press',
+   '「出資の一覧」で全部見る':'See all in “Investments”','相関図を開く':'Open the map','「2社の共通のつながり」で詳しく見る':'See details in “Common ground of two companies”',
+   '印がない会社を見る':'Show companies without marks','条件に当てはまる会社への出資者':'Investors in companies matching the condition','条件に当てはまる会社の出資先':'Investments by companies matching the condition','(データにある国・業種の印で絞っています)':'(filtered by the country / industry marks in the data)',
+   '印がない会社を勝手に外したり当てはめたりはしていません。国・業種の印は、ユニコーン・YC・日本の上場企業など一部の一覧と、公式ページ・開示で本社を確かめた会社(hq.js)にだけあります。':'Companies without marks are neither dropped nor matched by guess. Country / industry marks exist only for some lists (unicorns, YC, Japanese listed companies) and companies whose headquarters were confirmed from official pages or filings.',
+   '国・業種の印がある会社だけを対象にしています。印がない会社は、上の数のとおり含まれていません(推測で当てはめていません)。':'Only companies with country / industry marks are covered. Companies without marks are not included, as counted above (nothing is guessed).',
+   '出資先:':'Invests in:','出資元:':'Invested by:','うまく答えられませんでした。名前を変えて聞いてみてください。':'Could not answer. Try a different name.','AIで質問を読み取っています…':'AI is reading the question…'};
+  const ARX=[[/^(\d+)件$/,m=>m[1]+' items'],[/^(\d{4})年〜$/,m=>m[1]+'–'],[/^\((会社|人|団体・会社)・つながり(\d+)本\)$/,m=>'('+({'会社':'company','人':'person','団体・会社':'organization'})[m[1]]+' · '+m[2]+' links)'],[/^ほか(\d+)件.*$/,m=>m[1]+' more (see all in “Investments”)'],
+   [/^「(.+)」は「(.+)」として探しました。違うときは正式な名前で聞いてください。$/,m=>'Searched “'+m[1]+'” as “'+m[2]+'”. If wrong, ask with the official name.'],[/^質問の中に、相関図にある会社・人の名前が見つかりませんでした。.*$/,()=>'No company or person from the map was found in the question. Include a name (e.g. OpenAI, Elon Musk, NVIDIA).'],
+   [/^(.+) の出資(本人ではなく会社の出資)$/,m=>m[1]+' — company investments (not the person’s own)'],[/^(.+) と (.+) のつながり$/,m=>m[1]+' and '+m[2]+' — links'],[/^2つのあいだの直接の線は、データに載っていません。$/,()=>'No direct line between the two is in the data.'],
+   [/^(.+)が出資している先は、データに載っていません。$/,m=>m[1]+' has no investments in the data.'],[/^(.+) → (.+) へ移った人$/,m=>'Moved from '+m[1]+' to '+m[2]],[/^(\d{4})年・(.+)$/,m=>m[1]+' · '+m[2]]];
+  function trAsk(root){
+    if(LG()==='ja'||!root)return;
+    const t1=v=>{const k=v.replace(/\s+/g,' ').trim();if(!k||!/[぀-ヿ㐀-鿿]/.test(k))return null;if(Object.prototype.hasOwnProperty.call(AEN,k))return AEN[k];for(const [re,f] of ARX){if(!f)continue;const m=re.exec(k);if(m)return f(m)}return null};
+    const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;const L=[];while(n=w.nextNode())L.push(n);
+    L.forEach(n=>{const v=n.nodeValue;const r=t1(v);if(r!=null){const lead=(v.match(/^\s*/)||[''])[0],trail=(v.match(/\s*$/)||[''])[0];n.nodeValue=lead+r+trail}});
+    root.querySelectorAll&&root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(e=>['placeholder','aria-label','title'].forEach(a=>{const v=e.getAttribute(a);if(v){const r=t1(v);if(r!=null)e.setAttribute(a,r)}}));
+    if(root.getAttribute)['placeholder','aria-label','title'].forEach(a=>{const v=root.getAttribute(a);if(v){const r=t1(v);if(r!=null)root.setAttribute(a,r)}})}
 
   /* ---- 画面 ---- */
   const css=`#ask-fab{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:max(14px,env(safe-area-inset-bottom,0px));z-index:9000;font:inherit;font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;border:2px solid var(--rule);background:var(--vm);color:var(--vm-ink);cursor:pointer;box-shadow:0 3px 0 var(--rule)}
@@ -470,13 +515,14 @@
 <form id="ask-form"><input id="ask-in" type="text" placeholder="例: イーロン・マスクが投資している企業" autocomplete="off" aria-label="質問"><button id="ask-go" type="submit">聞く</button></form>
 <div class="ask-foot">事実は相関図のデータから出しています。AIは質問の読み取りだけで、答えの文章は書きません。「過去」は説明が過去・売却などの線です。</div>`;
     document.body.appendChild(fab);document.body.appendChild(box);
+    if(LG()!=='ja'){trAsk(fab);trAsk(box)}
     const log=box.querySelector('#ask-log'),inp=box.querySelector('#ask-in');
     /* 会社の相関図を開いているときは、その会社について聞くボタンを出す */
     function ctxName(){try{if(typeof MAINEL!=='undefined'&&!MAINEL.hidden&&typeof comp!=='undefined'&&COMPANIES[comp])return COMPANIES[comp].name}catch(e){}return ''}
     function ctxChips(){const old=log.querySelector('.ask-ctx');if(old)old.remove();const n=ctxName();if(!n)return;
       const d=document.createElement('div');d.className='ask-ctx';
-      d.innerHTML=`<p class="ask-note">いま開いている会社: <b>${esc(n)}</b></p><div class="ask-ex">${[n+'の株主は?',n+'が出資している先',n+'の取締役・経営陣',n+'の大株主の推移'].map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
-      log.prepend(d);inp.placeholder='例: '+n+'の株主は?'}
+      d.innerHTML=`<p class="ask-note">${LG()==='ja'?'いま開いている会社:':'Currently open company:'} <b>${esc(n)}</b></p><div class="ask-ex">${(LG()==='ja'?[n+'の株主は?',n+'が出資している先',n+'の取締役・経営陣',n+'の大株主の推移']:['Who are the shareholders of '+n+'?','Where does '+n+' invest?',n+' executives and board',n+' shareholders over time']).map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
+      log.prepend(d);inp.placeholder=LG()==='ja'?'例: '+n+'の株主は?':'e.g. Who are the shareholders of '+n+'?'}
     const open=v=>{box.hidden=!v;fab.setAttribute('aria-expanded',String(v));if(v){ctxChips();setTimeout(()=>inp.focus(),0)}};
     fab.addEventListener('click',()=>open(box.hidden));
     box.querySelector('#ask-x').addEventListener('click',()=>{open(false);fab.focus()});
@@ -486,7 +532,7 @@
       const ad=document.createElement('div');log.appendChild(ad);
       let res;
       try{res=answer(q)}catch(e){ad.innerHTML='<p>うまく答えられませんでした。名前を変えて聞いてみてください。</p>';console.error(e);busy=false;return}
-      ad.innerHTML=res.html;log.scrollTop=qd.offsetTop-log.offsetTop-4;inp.value='';
+      ad.innerHTML=res.html;trAsk(ad);log.scrollTop=qd.offsetTop-log.offsetTop-4;inp.value='';
       /* 名前や種類が読み取れなかった・種類を言っていない質問は、AIに読み取りを頼んでもう一度検索する */
       if((res.noent||res.summary)&&q.length>=6&&useAI()){
         const st=document.createElement('p');st.className='ask-note';st.textContent='AIで質問を読み取っています…';ad.prepend(st);

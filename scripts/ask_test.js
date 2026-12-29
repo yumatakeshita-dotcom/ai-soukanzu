@@ -130,7 +130,7 @@ function invariants(html){
 (async()=>{const LIVE=process.env.ASK_URL;const srv=LIVE?{close(){}}:await start(8124);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});
  const pg=await b.newPage({viewport:{width:1280,height:900}});const perr=[];pg.on('pageerror',e=>perr.push(e.message));
  await pg.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await pg.waitForTimeout(5000);
- let bad=0,hard=0;
+ let bad=0,hard=0;const failed=[];
  if(!(await pg.evaluate(()=>!!(window.__askTest&&window.__askTest.answer)))){console.log('NG  質問欄が読み込まれていません(index.html の <script src="data/ask.js"> が消えていないか確認)');await b.close();srv.close();process.exit(1)}
  for(const [q,ex] of CASES){
   const r=await pg.evaluate(async([q,inv])=>{const a=await window.__askTest.answer(q);const d=document.createElement('div');d.innerHTML=a.html;
@@ -142,7 +142,7 @@ function invariants(html){
   if(ex.none&&!r.noent)why.push('名前が見つからない答えになっていない');
   if(!ex.none&&r.noent)why.push('名前が見つからない答えになっている');
   r.errs.slice(0,5).forEach(e=>why.push(e));
-  if(why.length){bad++;if(why.length!==soft.length)hard++}
+  if(why.length){bad++;failed.push(q);if(why.length!==soft.length)hard++}
   console.log((why.length?'NG  ':'OK  ')+q+(why.length?'\n      '+why.join('\n      '):''));
  }
  /* 試験そのものの確認: わざと間違った答えを作って、決まりごとが見つけられるか */
@@ -151,5 +151,21 @@ function invariants(html){
    f('<h4>今の持ち分(公式・開示で確かめたもの)</h4><ul><li><span class="ask-nm">B社</span> 報道<small class="ask-src ask-none">出典の記録なし</small></li></ul>').length,
    f('<h4>過去(買収・売却などで終わったとみられるもの)</h4><ul><li><span class="ask-nm">C社</span> 持ち分あり</li></ul>').length]},[invariants.toString().replace(/^function invariants/,'function')]);
  if(!(selfErr[0]>0&&selfErr[1]>0&&selfErr[2]>0)){bad++;hard++;console.log('NG  試験の自己確認: 間違った答えを見つけられていない '+selfErr.join(','))}else console.log('OK  試験の自己確認(間違った答えを見つけられる)');
+ /* 英語などの表示(2026/12/29): 固定の文言が英語になり、英語の質問に答え、横にはみ出さない */
+ for(const w of [1280,390]){const ep=await b.newPage({viewport:{width:w,height:800},locale:'en-US'});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
+  await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);
+  const why=[];
+  try{await ep.click('#ask-fab');await ep.waitForTimeout(300);
+   const ui=await ep.evaluate(()=>({fab:document.getElementById('ask-fab').textContent,hd:document.querySelector('#ask-box header b').textContent,ph:document.getElementById('ask-in').placeholder}));
+   if(!/Ask/.test(ui.fab)||/[぀-ヿ㐀-鿿]/.test(ui.fab+ui.hd+ui.ph))why.push('画面の固定の文言が英語になっていない: '+JSON.stringify(ui));
+   for(const q of ['Who are the shareholders of OpenAI?','Which companies does Elon Musk invest in?']){await ep.fill('#ask-in',q);await ep.press('#ask-in','Enter');await ep.waitForTimeout(2000);
+    const r=await ep.evaluate(()=>{const t=document.getElementById('ask-log').lastElementChild.innerText;const bx=document.getElementById('ask-box');return {t:t.replace(/\s+/g,' ').slice(0,200),wide:document.documentElement.scrollWidth>innerWidth+1||bx.scrollWidth>bx.clientWidth+2}});
+    if(!/Current holdings|holdings/.test(r.t))why.push('英語の質問「'+q+'」に持ち分の答えが出ていない: '+r.t.slice(0,80));
+    if(/^[^A-Za-z]*質問の中に/.test(r.t)||/見つかりませんでした/.test(r.t))why.push('英語の質問で名前が見つからない答えになっている');
+    if(r.wide)why.push('英語表示で横にはみ出している('+w+'px)')}
+  }catch(e){why.push('英語表示の操作に失敗: '+e.message.slice(0,80))}
+  if(ee.length)why.push('エラー: '+ee.join(' / '));
+  if(why.length){bad++;hard++}console.log((why.length?'NG  ':'OK  ')+`英語表示(${w}px)`+(why.length?'\n      '+why.join('\n      '):''));await ep.close()}
  if(perr.length){bad++;hard++;console.log('NG  ページのエラー: '+perr.join(' / '))}
- await b.close();srv.close();console.log(bad?`\n質問欄の試験: ${bad}件の問題があります`:`\n質問欄の試験: ${CASES.length}問すべて問題ありません`);if(bad&&!hard)console.log('(期待した名前・言葉のずれだけです。毎朝データが増えて答えが変わっただけの可能性があります。決まりごと(今と過去・出典)の違反はありません。内容を見て、問題なければ cases を更新)');process.exit(hard?1:(bad?2:0))})();
+ await b.close();srv.close();console.log(bad?`\n質問欄の試験: ${bad}件の問題があります`:`\n質問欄の試験: ${CASES.length}問すべて問題ありません`);if(process.env.ASK_SNAPSHOT){try{const fs=require('fs'),path=require('path');const f=process.env.ASK_SNAPSHOT;fs.mkdirSync(path.dirname(f),{recursive:true});let prev={};try{prev=JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){}fs.writeFileSync(f,JSON.stringify({prev_failed:prev.failed||[],failed,total:CASES.length},null,1))}catch(e){}}
+if(bad&&!hard)console.log('(期待した名前・言葉のずれだけです。毎朝データが増えて答えが変わっただけの可能性があります。決まりごと(今と過去・出典)の違反はありません。内容を見て、問題なければ cases を更新)');process.exit(hard?1:(bad?2:0))})();
