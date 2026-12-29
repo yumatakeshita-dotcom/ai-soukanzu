@@ -65,6 +65,36 @@
     ]
    ],
    "confidence": "公式"
+  },
+  {
+   "from": "株式会社うるる",
+   "to": "Lightblue",
+   "kind": "出資",
+   "amount": "うるる・清水建設を引受先とする総額約1.5億円(第三者割当増資)",
+   "date": "2022-04-21",
+   "note": "Lightblue Technology(現Lightblue)の第三者割当増資。Lightblue公式発表",
+   "src": [
+    [
+     "Lightblue公式お知らせ(2022/4/21)",
+     "https://www.lightblue-tech.com/news/wp11988/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "清水建設",
+   "to": "Lightblue",
+   "kind": "出資",
+   "amount": "うるる・清水建設を引受先とする総額約1.5億円(第三者割当増資)",
+   "date": "2022-04-21",
+   "note": "Lightblue Technology(現Lightblue)の第三者割当増資。Lightblue公式発表",
+   "src": [
+    [
+     "Lightblue公式お知らせ(2022/4/21)",
+     "https://www.lightblue-tech.com/news/wp11988/"
+    ]
+   ],
+   "confidence": "公式"
   }
  ],
  "notes": "日本のAI企業の出資。いずれも会社自身の公式発表で確認(2026/12/29)。 SB Intuitions(ソフトバンク株式会社100%)は、通信のソフトバンク株式会社の点を分けたうえで足した(2026/12/29)。"

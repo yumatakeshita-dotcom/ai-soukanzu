@@ -2016,6 +2016,40 @@ N.forEach(n=>{
 
 return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"sbintuitions"};
 },
+elyza:()=>{
+const N = [{"id": "elyza", "name": "ELYZA", "kind": "c", "from": 2018, "desc": "大規模言語モデルの開発・導入支援をする日本の会社。2018年9月設立、東京都文京区本郷(公式サイトの会社概要)。KDDIが連結子会社にしています(KDDI公式発表)。", "role": ""}, {"id": "soneoka", "name": "曽根岡 侑也", "kind": "p", "from": 2018, "desc": "公式サイトの会社概要に記載。", "role": "代表取締役CEO"}, {"id": "miyazaki", "name": "宮崎 秀樹", "kind": "p", "from": 2018, "desc": "公式サイトの会社概要に記載。", "role": "取締役CFO"}, {"id": "kakiuchi", "name": "垣内 弘太", "kind": "p", "from": 2018, "desc": "公式サイトの会社概要に記載。", "role": "取締役CTO"}, {"id": "wada", "name": "和田 真弥", "kind": "p", "from": 2018, "desc": "公式サイトの会社概要に記載。", "role": "取締役(非常勤)"}, {"id": "fujii", "name": "藤井 彰人", "kind": "p", "from": 2018, "desc": "公式サイトの会社概要に記載。", "role": "取締役(非常勤)"}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"elyza": "https://elyza.ai/about"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'elyza',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'elyza',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"elyza"};
+},
+lightblue:()=>{
+const N = [{"id": "lightblue", "name": "Lightblue", "kind": "c", "from": 2018, "desc": "AIで人の動き・行動を読み取る技術などを提供する日本の会社。2018年1月に創業、東京都千代田区(公式サイトの会社概要)。2022年4月にうるる・清水建設を引受先とする約1.5億円の第三者割当増資(公式発表)。", "role": ""}, {"id": "sonoda", "name": "園田 亜斗夢", "kind": "p", "from": 2018, "desc": "東京大学大学院で博士(工学)。在学中の2018年に創業(公式サイトのメッセージ)。", "role": "代表取締役 / 創業者", "founder": 1}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"lightblue": "https://lightblue-tech.com/company"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'lightblue',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'lightblue',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"lightblue"};
+},
 kotoba:()=>{
 const N = [{"id": "kotoba", "name": "Kotoba Technologies", "kind": "c", "from": 2023, "desc": "リアルタイム音声AIモデルと同時通訳技術を開発する会社。米国法人は2023年7月、日本法人は2023年10月に設立(公式サイト)。", "role": ""}, {"id": "kojima", "name": "ノリユキ・コジマ", "kind": "p", "from": 2023, "desc": "共同創業者でCEO(Noriyuki Kojima)。公式サイトに記載。", "role": "CEO / 共同創業者", "founder": 1}, {"id": "kasai", "name": "ジュンゴ・カサイ", "kind": "p", "from": 2023, "desc": "共同創業者でCTO(Jungo Kasai)。公式サイトに記載。", "role": "CTO / 共同創業者", "founder": 1}, {"id": "boost", "name": "Boost Capital", "kind": "i", "from": 2025, "desc": "2025年8月のシードを主導したと報じられています。", "role": "主導出資者"}];
 const PH={};
@@ -35928,6 +35962,8 @@ const COMPANIES={
   abeja:{name:'ABEJA',min:2012,sub:1,note:'役員は公式サイトの役員一覧に基づきます。大株主は別の作業で足すため、ここでは載せていません。'},
   exawizards:{name:'エクサウィザーズ',min:2016,sub:1,note:'役員は公式サイトの会社概要に基づきます。大株主は別の作業で足すため、ここでは載せていません。'},
   sbintuitions:{name:'SB Intuitions',min:2023,sub:1,note:'役員と株主(ソフトバンク株式会社100%)は公式サイトの会社情報に基づきます。'},
+  elyza:{name:'ELYZA',min:2018,sub:1,note:'役員は公式サイトの会社概要に基づきます。出資者はKDDIの公式発表で確かめた分だけです。'},
+  lightblue:{name:'Lightblue',min:2018,sub:1,note:'役員と出資者は公式サイト・公式発表に基づきます。'},
   stockmark:{name:'ストックマーク',min:2016,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。役員は公式サイトの会社概要に基づきます。'},
   karakuri:{name:'カラクリ',min:2016,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。役員は公式サイトの会社概要に基づきます。'},
   kotoba:{name:'Kotoba Technologies',min:2023,sub:1,note:'創業者の役職は公式サイトに基づきます。日本語の氏名表記は確認できていないため、カタカナで書いています。'},
@@ -41338,7 +41374,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-29 19:01';
+const BUILT='2026-12-30 03:32';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;

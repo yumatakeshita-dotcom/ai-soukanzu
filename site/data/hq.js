@@ -179,6 +179,7 @@ const HQ=[
 ["ABEJA","日本","https://abejainc.com/ja/company/","公式サイト(本社: 東京都港区三田。AIの導入・活用支援。東証グロース上場)",["AI"]],
 ["エクサウィザーズ","日本","https://exawizards.com/company/","公式サイト(本社: 東京都港区芝浦。AIを使ったサービス開発)",["AI"]],
 ["SB Intuitions","日本","https://www.sbintuitions.co.jp/company","公式サイト(本社: 東京都港区海岸。国産の基盤モデルの研究開発)",["AI"]],
+["Lightblue","日本","https://lightblue-tech.com/company","公式サイト(本社: 東京都千代田区神田駿河台。人の動き・行動を読み取るAIと日本語LLM)",["AI"]],
 ["Kotoba Technologies","","https://site.kotoba.tech/ja/company","公式サイト(音声AIの基盤モデル。本社は米国サンフランシスコ、日本は運営拠点で、国は一つに決められないため国の印なし)",["AI"]],
 ["Regeneron", "米国", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000872589&type=10-K", "SEC提出会社情報(事業所の所在地: TARRYTOWN, NY。設立州: NY)。業種(SECの分類 SIC 2834: Pharmaceutical Preparations)",["ヘルスケア"]],
 ["Cloudflare", "米国", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477333&type=10-K", "SEC提出会社情報(事業所の所在地: SAN FRANCISCO, CA。設立州: DE)。業種(SECの分類 SIC 7372: Services-Prepackaged Software)",["通信・IT"]],
