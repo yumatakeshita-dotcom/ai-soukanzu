@@ -44,3 +44,11 @@
 - 組4: Dalpha(韓国、470億ウォン)をHansbiz本文で確認し足した(報道ベース) → 一部済み。台湾は具体案件を拾えず・未(2026/12/28)。
 - 組5: Blume Ventures Fund V(2,400クロール・ルピー)をDeepTech India本文で確認し足した(報道ベース)。Mudita($120M)・Cogito(€180M)・Untethered等は集計サイトのみで未(2026/12/28)。
 - 組9〜13(失敗談・社名の由来・愛読書・朝の習慣・愛用品): 人ごとの調べ物のため今日は検索せず → 未(2026/12/28)。
+
+## 2026/12/30 追記(WebSearch extended・足すだけ。Geminiはこの朝も枠切れで0件、残り57件)
+- 組3: Okta→Permiso(The Inference本文、報道ベース)、Replit→Cline(Cline公式の本文)を足した → 一部済み(inbox/money/2026-12-30-websearch.json)。Cognition→Zellicは集計サイトのみで未。
+- 組2: 取り込み済みのPoliPoli・Channel等以外は集計・X投稿のみ → 検索で拾えず・未(2026/12/30)。
+- 組4: Simplismart・Soket AI・Magic等は集計サイトのみ → 検索で拾えず・未(2026/12/30)。
+- 組5: Salience Capital・Kaszek等は集計サイトのみ → 検索で拾えず・未(2026/12/30)。
+- 組7: 12月の確かな幹部移籍は拾えず → 検索で拾えず・未(2026/12/30)。
+- 2026/12/30(2回目): 組3: Cognition→ZellicをTechCrunch本文で確認し足した → 済み(inbox/money/2026-12-30-websearch-2.json)。組4: Soket AI(TechCrunch本文)を足した。Simplismartは12月分なし(10/27)、Sarvamは12月の件が資料間で食い違い → 未。組5: Salience Capital $80M超(HedgeCo本文)を足した。Kaszek・Mudita・Cogito等は集計サイトのみ → 未。組2: 12月の日本の調達は集計・X投稿のみで、新しく公式で確かめられたものなし → 検索で拾えず・未(2026/12/30)。
