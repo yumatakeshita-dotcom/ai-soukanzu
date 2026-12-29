@@ -63,7 +63,7 @@ function cmFind(q){const G=cmBuild();q=String(q||'').trim().toLowerCase();if(!q)
   const L=G.list,ex=L.filter(x=>x.l===q),st=L.filter(x=>x.l!==q&&x.l.startsWith(q)),inc=L.filter(x=>!x.l.startsWith(q)&&x.l.includes(q));
   const co=x=>G.nodes[x.i].t==='p'?0:1;   /* 同じくらいなら会社を先に */
   const s=(a,b)=>co(b)-co(a)||b.deg-a.deg;
-  return ex.sort(s).concat(st.sort(s),inc.sort(s)).slice(0,12)}
+  return ex.sort((a,b)=>b.deg-a.deg||s(a,b)).concat(st.sort(s),inc.sort(s)).slice(0,12)}
 function cmPick(v){const f=cmFind(v);return f.length?f[0].i:-1}
 
 /* 線1本を文にする(向きは a→b) */

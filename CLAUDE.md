@@ -189,3 +189,4 @@ docs/                 移行メモなど
 - 「本人だけ/会社の出資だけ」の注記は英語・中国語・韓国語の表示にも対応(2026/12/29。`ask.js` の AEN/ATR に足した)
 - 「本人だけ/会社の出資だけ」の注記はスペイン語・フランス語・ドイツ語にも対応(2026/12/29)
 - 出資の一覧の「出資者: すべて/個人だけ/会社・ファンドだけ」(2026/12/29): `invest.js` の `invWho`。合成した図の点には個人の区別がないので、名前の形(カタカナ名・漢字2〜4字・英字2〜3語で、会社の言葉を含まないもの)から目安で分ける(`invIsPerson`)。「出資している」の欄だけに効く。質問欄の答えの終わりに、その答えの行のうち公式・開示で確かめた割合を1行で出す(`ask.js` の `cfRatio`。出た行の確かさの印を数えるだけ)。**`data/invest.js` `data/ask.js` を共有リンクにも公開する**。画面の見本は /mnt/project-files/screens/
+- 出資の一覧の仕上げ(2026/12/29): 個人の判定は、人物カード(PERSONAL)・人の点の名前に一致すれば確実に個人、それ以外は名前の形の目安(`invPersonSet`/`invIsPerson`)。人を選ぶと「出資している先」に「本人の出資だけ/経営する会社の出資も見る」の切り替えが出る(`invCo`・`invCoHtml`。会社の出資は本人の出資と分けて出す)。名前がぴったり同じ点が2つあるときは線の多い方を選ぶ(`common.js` の `cmFind`)。2026/12/29に共有リンクへ `data/ask.js` `data/hq.js` `data/revlines.js` `data/common.js` `data/invest.js` `data/investsrc.js` を公開(ask.js・hq.js・revlines.js は共有リンクに無かった。以後は artifact_publish_plan.py で差分を出す)。画面の見本は /mnt/project-files/screens/
