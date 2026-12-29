@@ -174,6 +174,8 @@ const HQ=[
 ["ルネサスエレクトロニクス","日本","https://www.renesas.com/ja/about/profile/global","公式の拠点一覧(本社: 東京都江東区豊洲3-2-24)",["半導体"]],
 ["Preferred Networks", "日本", "https://www.preferred.jp/ja/company/", "公式の企業情報(所在地: 東京都千代田区大手町1-6-1。大規模言語モデルPLaMoなどAIの研究開発。確かめた日 2026/12/29)",["AI"]],
 ["TURING", "日本", "https://tur.ing/about/", "公式の会社情報(本社所在地: 東京都大田区平和島6丁目1-1。事業内容: 完全自動運転システムの開発。確かめた日 2026/12/29)",["AI"]],
+["ストックマーク","日本","https://stockmark.co.jp/","公式サイト(企業向けの生成AI・自然言語処理の会社。日本の会社として整理)",["AI"]],
+["カラクリ","日本","https://about.karakuri.ai/","公式サイト(AIチャットボット・生成AIの会社。日本の会社として整理)",["AI"]],
 ["Kotoba Technologies","","https://site.kotoba.tech/ja/company","公式サイト(音声AIの基盤モデル。本社は米国サンフランシスコ、日本は運営拠点で、国は一つに決められないため国の印なし)",["AI"]],
 ["Regeneron", "米国", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000872589&type=10-K", "SEC提出会社情報(事業所の所在地: TARRYTOWN, NY。設立州: NY)。業種(SECの分類 SIC 2834: Pharmaceutical Preparations)",["ヘルスケア"]],
 ["Cloudflare", "米国", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001477333&type=10-K", "SEC提出会社情報(事業所の所在地: SAN FRANCISCO, CA。設立州: DE)。業種(SECの分類 SIC 7372: Services-Prepackaged Software)",["通信・IT"]],
