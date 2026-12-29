@@ -263,12 +263,12 @@
           cos.forEach((e,j)=>{let o=G.adj[j].map(([k,ei])=>G.edges[ei]).filter(x=>isInv(x)&&x.a===j);if(FLT.length)o=fltApply(o.map(x=>({x,name:G.nodes[x.b].n,node:G.nodes[x.b]}))).map(y=>y.x);if(!o.length)return;any=true;
             h+=section(`${G.nodes[j].n} の出資(本人ではなく会社の出資)`,o,new Set([j]),`${esc(A.name)}の関わる会社(線の説明: ${esc(e.l||'在籍')})です。本人の出資とは分けています。`,true)});
         }
-        if(none&&!any)h+=FLT.length?`<p>条件に当てはまる出資先は、データに載っていません。</p>`:`<p>${esc(A.name)}が出資している先は、データに載っていません。</p>`;
+        if(none&&!any)h+=FLT.length?`<p>条件に当てはまると確かめられた出資先は、データにありません。印がない会社は、当てはまるかどうか分かりません(上の「印がない会社を見る」)。</p>`:`<p>${esc(A.name)}が出資している先は、データに載っていません。</p>`;
       }
       if(wantIn){
         const st=staged(inL,holdersOf(A),set,'of','');
         h+=st.html;
-        if(!st.n)h+=FLT.length?`<p>条件に当てはまる出資者は、データに載っていません。</p>`:`<p>${esc(A.name)}への出資者は、データに載っていません。</p>`;
+        if(!st.n)h+=FLT.length?`<p>条件に当てはまると確かめられた出資者は、データにありません。印がない会社は、当てはまるかどうか分かりません(上の「印がない会社を見る」)。</p>`:`<p>${esc(A.name)}への出資者は、データに載っていません。</p>`;
       }
       if(FLT.length)h=h.replace(/(<p class="ask-who">.*?<\/p>)/,'$1'+fltNote().replace(/\$/g,'$$$$'));
       const un=FLT_UNSUP(q);if(un)h+=`<p class="ask-note">「${esc(un)}」のような業種の印は、全社分のデータがないので、条件には使っていません(上の一覧は業種で絞っていません)。</p>`;
