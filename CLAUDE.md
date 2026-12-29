@@ -127,6 +127,8 @@ docs/                 移行メモなど
 - 人物の経歴の薄さ(2026/11/24追加): `python3 scripts/person_thin.py` が、説明文・経歴が薄い人物を知名度の高い順に `inbox/people_thin/` に書く(読むだけ)。確かめた経歴は `inbox/people_thin/fills/日付-x.json` に書き、`python3 scripts/person_fill.py` で各図に足す(足すだけ・何度動かしても同じ。`site/index.html` の `/*PF_DS_START*/` の間に出典が入る)。宿題リスト(`research_queue.py build`)にも上位10人が入る。くわしくは `docs/people_thin.md`
 
 - 質問欄(右下「質問する」、2026/12/29追加): `site/data/ask.js`。答えの事実は相関図のデータ(`cmBuild()`の線+大株主の表 `htCollect()`)だけから(AIの記憶では答えない)。データに無いことは「載っていません」。出資は本人と会社を分け、出典・確かさの印・「過去」の印つき。AIの部分は `tools/cloudflare/ask/worker.mjs`(Workers: kigyo-ask、無料枠のみ・質問の読み取りだけ・1人1時間12回/全体1日300回・上限や失敗のときは検索だけに戻る・質問の文は保存しない)。置き直し: `python3 tools/cloudflare/ask/deploy_worker.py`。くわしくは `docs/ask_ai.md`。index.html の `<script src="data/ask.js">`(muskcommon.js の次の行)が毎朝の更新で消えたら戻す。足した・変えたときは共有リンクにも公開する
+  - 2026/12/29追加: 国・業種の印は `site/data/hq.js`(足すだけ。米国=SECの提出会社情報と業種分類SIC、日本の上場=東証の33業種区分、そのほか各社の公式ページ。形は [名前, 国, 出典URL, ひとこと, [タグ]])。人物の「最近の動き」は更新記録+ニュース見出し(氏名が入るものだけ。姓だけは同じ姓の別人が図にいないときだけ)。
+  - **自動試験 `npm run ask-test`(96問。今と過去の分け方・出典の決まりごと・自己確認つき)。`npm run check` の最後にも動く。質問欄を直したら必ず通す。データを足して答えが変わったら `scripts/ask_test.js` の cases に足す(消さない)。毎朝は見張り役(`watchdog.py`)の中で自動で動く(新しい定期タスクは作らない)。終了コード 2=期待した言葉のずれだけ(データが増えて変わっただけのことがある。「注意」)、1=今と過去・出典の決まりごと違反や別人の取り違え(「問題」)。公開サイトに対して動かすなら `ASK_URL=公開URL node scripts/ask_test.js`(規則だけの答えなので、AIの1日300回の枠は使わない)**
 
 ## 守ること
 - 事実を足すときは、公式発表か信頼できる報道で確かめ、出典のURLを必ず付ける。うわさは入れない
