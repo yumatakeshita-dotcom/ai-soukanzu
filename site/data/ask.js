@@ -9,7 +9,7 @@
   const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const nz=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）'’"“”「」\-_]/g,'');
   /* よく使う呼び名(足すだけ) */
-  const ALIAS={'マスク':'イーロン・マスク','イーロンマスク':'イーロン・マスク','elon':'Elon Musk','musk':'Elon Musk','アルトマン':'サム・アルトマン','フアン':'ジェンスン・フアン','ジェンスンフアン':'ジェンスン・フアン','ジェンスンファン':'ジェンスン・フアン','ジェンスン':'ジェンスン・フアン','孫正義':'孫正義','ソフバン':'ソフトバンクグループ','エヌビディア':'NVIDIA','オープンai':'OpenAI','オープンエーアイ':'OpenAI','アンソロピック':'Anthropic','グーグル':'Google','マイクロソフト':'Microsoft','アマゾン':'Amazon','テスラ':'Tesla','アップル':'Apple','アリババ':'Alibaba','ティール':'ピーター・ティール','ザッカーバーグ':'マーク・ザッカーバーグ','ベゾス':'ジェフ・ベゾス','イーロン':'イーロン・マスク','ムラティ':'ミラ・ムラティ','メタ':'Meta','スペースx':'SpaceX','エックスエーアイ':'xAI'};
+  const ALIAS={'PFN':'Preferred Networks','ピーエフエヌ':'Preferred Networks','マスク':'イーロン・マスク','イーロンマスク':'イーロン・マスク','elon':'Elon Musk','musk':'Elon Musk','アルトマン':'サム・アルトマン','フアン':'ジェンスン・フアン','ジェンスンフアン':'ジェンスン・フアン','ジェンスンファン':'ジェンスン・フアン','ジェンスン':'ジェンスン・フアン','孫正義':'孫正義','ソフバン':'ソフトバンクグループ','エヌビディア':'NVIDIA','オープンai':'OpenAI','オープンエーアイ':'OpenAI','アンソロピック':'Anthropic','グーグル':'Google','マイクロソフト':'Microsoft','アマゾン':'Amazon','テスラ':'Tesla','アップル':'Apple','アリババ':'Alibaba','ティール':'ピーター・ティール','ザッカーバーグ':'マーク・ザッカーバーグ','ベゾス':'ジェフ・ベゾス','イーロン':'イーロン・マスク','ムラティ':'ミラ・ムラティ','メタ':'Meta','スペースx':'SpaceX','エックスエーアイ':'xAI'};
   const EX=['イーロン・マスクが投資している企業を教えて','OpenAIの株主は誰?','Anthropicに出資している企業は?','NVIDIAが出資している先','サム・アルトマンの取引・つながり','OpenAIからAnthropicへ移った人は?'];
   let G=null,IDX=null,busy=false,FACTS=[],NOFACT=false;
   const ASK_API='https://kigyo-ask.yuma-takeshita.workers.dev/ask';
