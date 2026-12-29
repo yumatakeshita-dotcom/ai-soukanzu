@@ -11,7 +11,7 @@ let invFlt='all'; /* 表示の絞り込み(2026/12/28追加): all=すべて(今�
 const INV_HOLDKEY=/^(yh_|us_\d|samsung_dart|tencent_ar|zhipu_ar|tsmc_20f|skh_|asml_20f|arm_20f|nv_dart|kk_dart|hm_dart|xm_ar|lv_ar|um_20f|bd_20f|hh_sh|ba_20f|sb_sr|sb_ir)/;
 /* 個人か(2026/12/29): 合成した図の点には「個人」の区別がないので、名前の形から目安で分ける。点の種類が「人」なら個人。
    会社の言葉(Capital・Ventures・Fund・Holdings・株式会社・銀行・財団など)を含めば会社。残りで「カタカナ名(・つき)」「漢字2〜4字」「英字2〜3語」の形なら個人とみなす。出典のある判定ではない */
-const INV_CORP=/capital|ventures?|partners|fund|holdings?|group|trust|bank|inc\b|corp|llc|ltd|plc|\bco\b|company|foundation|invest|equity|labs?|technolog|systems|management|advisors?|asset|insurance|securities|bridge|\bsa\b|\bag\b|gmbh|national|pension|sovereign|university|ファンド|キャピタル|ベンチャー|ホールディング|グループ|株式会社|銀行|信託|財団|証券|保険|投資|基金|大学|機構|生命|商事|電機|電気|自動車|パートナーズ|カンパニー|\(.*(ファンド|旧).*\)/i;
+const INV_CORP=/capital|ventures?|partners|fund|holdings?|group|trust|bank|inc\b|corp|llc|ltd|plc|\bco\b|company|foundation|invest|equity|labs?|technolog|systems|management|advisors?|asset|insurance|securities|bridge|\bsa\b|\bag\b|gmbh|national|pension|sovereign|university|global|catalyst|horowitz|andreessen|lake|point|innovation|collective|baillie|gifford|rowe|templeton|pioneering|club|india|europe|brook|mantle|pershing|square|target|nazca|mountain|layer|clinic|endowment|state farm|warburg|telekom|materia|prima|van eck|harris|portfolio|vanguard|didi|electronics|electric|entertainment|interactive|life|heavy|devices|micro|kleiner|expeditions|alternatives|sachs|goldman|silver|third|general|tiger|sequoia|financial|initiative|queensland|australia|government|ministry|tech|first|market|hunt|news|viki|bundle|park|commons|mobility|health|enterprise|value|limited|nominees|hill|グローバル|バイオ|サイエンシズ|インベストメンツ|カタリスト|ホロウィッツ|パーキンス|テクノロジ|エンターテインメント|インタラクティ|インテラクティ|スタジオ|サービス|ブラザーズ|ラボラトリー|サイエンス|サイエンティフィック|インベストメント|コーポレーション|ネットワーク|リーグ|センター|ジェネラル|エレクトリック|ウォーター|リテイリング|ラウンド|ブレイン|コンピューティング|ピクチャーズ|デバイセズ|ハサウェイ|エンド|インドネシア|クイーンズランド|ヘルス|ファースト|ツー|キャリード|ケイ・エス|ティ・ティ|ファンド|キャピタル|インターナショナル|ゴールドマン|サックス|ソニー|トヨタ|鉄道|倉庫|産業|交通|水|県|市|政府|大臣|社$|ベンチャー|ホールディング|グループ|株式会社|銀行|信託|財団|証券|保険|投資|基金|大学|機構|生命|商事|電機|電気|自動車|パートナーズ|カンパニー|\(.*(ファンド|旧).*\)/i;
 /* 人物カード(PERSONAL)・人として載っている点の名前に一致すれば確実に個人(2026/12/29)。表記は日本語・英語どちらでも */
 const invNm=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　.,・()（）]/g,'');
 let INV_PSET=null;
@@ -22,7 +22,7 @@ function invPersonSet(){if(INV_PSET)return INV_PSET;const S=new Set(),add=x=>{if
 function invIsPerson(e){const n=CG.nodes[e.a];if(n.t==='p')return true;if(n.t!=='i')return false;const s=String(n.n||'').trim();if(!s)return false;
   try{if(invPersonSet().has(invNm(s)))return true}catch(x){}
   if(INV_CORP.test(s))return false;
-  return /^[ァ-ヶー]{1,12}(・[ァ-ヶー]{1,12}){1,3}$/.test(s)||/^[一-鿿]{2,4}$/.test(s)||/^[A-Z][a-z.'-]+( [A-Z]\.?)?( [A-Z][a-z.'-]+){1,2}$/.test(s)}
+  return s.length>=6&&/^[ァ-ヶー]{1,12}(・[ァ-ヶー]{1,12}){1,3}$/.test(s)||/^[A-Z][a-z.'-]+( [A-Z]\.?)?( [A-Z][a-z.'-]+){1,2}$/.test(s)}
 function invIsHold(e){return e.label==='大株主'||(e.src||[]).some(k=>INV_HOLDKEY.test(k))}
 function invKeep(e){if(invFlt==='all')return true;if(invFlt==='hold')return invIsHold(e);if(invFlt==='src')return !!(e.src&&e.src.length);const c=invCfName(e);return c==='o'||c==='f'||c==='公式'||c==='開示'}
 function invCfName(e){if(!e.src||typeof DS==='undefined')return '';let best='';e.src.forEach(k=>{const c=DS[k]?dsCf(k):'';if(c&&(CFRANK[c]||0)>(CFRANK[best]||0))best=c});return best}
