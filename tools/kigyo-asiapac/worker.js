@@ -2476,7 +2476,7 @@ function createApp(opts = {}) {
     if (cc === "TW") {
       const o = await twOv(), v = o && o.ids[id];
       if (v) {
-        if (v[3] === "x") { if (row) row.kind = "\u6700\u65B0\u306E\u516C\u5F0F\u30C7\u30FC\u30BF\u306B\u898B\u3064\u304B\u308A\u307E\u305B\u3093(\u9589\u9396\u306E\u53EF\u80FD\u6027\u30FB" + (o.v || "") + "\u6642\u70B9)"; }
+        if (v[3] === "x") { if (row) row.kind = (v[4] ? "\u516C\u5F0F\u306E\u767B\u8A18\u72B6\u614B: " + v[4] + "(\u73FE\u5728\u306F\u6D3B\u52D5\u4E2D\u3067\u306F\u3042\u308A\u307E\u305B\u3093\u30FB" + (o.v || "") + "\u6642\u70B9)" : "\u6700\u65B0\u306E\u516C\u5F0F\u30C7\u30FC\u30BF\u306B\u898B\u3064\u304B\u308A\u307E\u305B\u3093(\u9589\u9396\u306E\u53EF\u80FD\u6027\u30FB" + (o.v || "") + "\u6642\u70B9)"); }
         else return { cc, id, name: v[0], kind: row ? row.kind : "", city: v[1], post: row ? row.post : "", since: v[2], sic: row ? row.sic : "", old: row && row.name !== v[0] ? row.name : "" };
       }
     }
