@@ -12,8 +12,8 @@ function htCollect(){
     if(!d||!d.E)return;
     const nm={};d.N.forEach(n=>nm[n.id]=n);
     d.E.forEach(e=>{
-      if(e.k!=='invest'&&e.k!=='invest2')return;
       const t=String(e.d||'');if(t.indexOf('【')<0)return;
+      if(e.k!=='invest'&&e.k!=='invest2'&&!(/【(時点|過去の持ち分)/.test(t)&&/%/.test(t)))return;
       const holder=nm[e.a],tgt=nm[e.b];if(!holder||!tgt||e.b!==d.center)return;
       const parts=t.split('【');
       const segs=[];
@@ -24,7 +24,7 @@ function htCollect(){
         const head=p.slice(0,i),body=p.slice(i+1).trim();
         segs.push({k:/^過去の持ち分/.test(head)?'過去':'時点',t:(/^過去の持ち分。/.test(head)?head.replace(/^過去の持ち分。?/,'')+' ':'')+body});
       });
-      (by[k]=by[k]||{key:k,name:COMPANIES[k].name,rows:[]}).rows.push({holder:holder.name,label:e.label||'',src:(e.src||[]).slice(),segs});
+      (by[k]=by[k]||{key:k,name:COMPANIES[k].name,en:((d.EN||{})[d.center])||'',rows:[]}).rows.push({holder:holder.name,en:((d.EN||{})[e.a])||'',label:e.label||'',src:(e.src||[]).slice(),segs});
     });
   });
   htCache=Object.values(by).sort((a,b)=>b.rows.length-a.rows.length);
@@ -93,26 +93,35 @@ function htRenderCmp(){
   return `<div class="htbar">${htSortSel()} ${wsel}</div><p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 /* 日本語名と英語名のどちらでも探せるように、同じものの呼び名をまとめる(足すだけ) */
-const HT_ALS=[['トヨタ','toyota'],['京セラ','kyocera'],['東芝','toshiba'],['ソフトバンク','softbank','孫正義','masayoshison'],['バンガード','vanguard'],['ブラックロック','blackrock'],['柳井','yanai','ファーストリテイリング','fastretailing','ユニクロ','uniqlo'],['ニトリ','nitori','似鳥'],['キーエンス','keyence','滝崎'],['ニデック','nidec','永守','nagamori'],['オービック','obic','野田'],['デンソー','denso'],['kddi'],['ルネサス','renesas'],['キオクシア','kioxia'],['サムスン','samsung'],['エヌビディア','nvidia','ジェンスン','フアン','huang'],['ペイジ','page','larrypage'],['ブリン','brin','sergeybrin'],['鴻海','foxconn','郭台銘','terrygou'],['マスク','musk','elonmusk'],['ベゾス','bezos'],['アルファベット','alphabet','グーグル','google'],['アップル','apple'],['マイクロソフト','microsoft'],['アマゾン','amazon'],['メタ','meta','ザッカーバーグ','zuckerberg'],['テスラ','tesla'],['インテル','intel'],['米国政府','usgovernment','governmentoftheunitedstates'],['ベイン','bain','bcpe'],['ゴールドマン','goldman'],['日本生命','nipponlife'],['tsmc','台積電','台湾積体電路'],['skhynix','skハイニック','skスクエア','sksquare'],['国民年金','nationalpension','nps'],['アリババ','alibaba'],['テンセント','tencent'],['asml'],['ブロードコム','broadcom'],['micron','マイクロン'],['amd'],['oracle','オラクル'],['dell','デル']];
+const HT_ALS=[['ロシュ','roche'],['アラムコ','aramco'],['伊藤忠','itochu'],['野村','nomura'],['出光','idemitsu'],['ジェイソンチャン','jasonchang','jasoncschang','張虔生'],['ヤナイ','yanai','柳井'],['ベゾス','bezos','ジェフベゾス'],['滝崎','takizaki','takemitsutakizaki'],['musk','マスク','キンバルマスク','イーロンマスク'],['トヨタ','toyota'],['京セラ','kyocera'],['東芝','toshiba'],['ソフトバンク','softbank'],['孫正義','masayoshison'],['バンガード','vanguard'],['ブラックロック','blackrock'],['ファーストリテイリング','fastretailing','ユニクロ','uniqlo'],['ニトリ','nitori'],['似鳥'],['キーエンス','keyence','滝崎'],['ニデック','nidec'],['永守','nagamori'],['オービック','obic'],['野田'],['デンソー','denso'],['kddi'],['ルネサス','renesas'],['キオクシア','kioxia'],['サムスン','samsung'],['エヌビディア','nvidia'],['ジェンスン','フアン','huang','jensen'],['ペイジ','page','larrypage'],['ブリン','brin','sergeybrin'],['鴻海','foxconn'],['郭台銘','terrygou'],['マスク','musk','elonmusk'],['ベゾス','bezos'],['アルファベット','alphabet','グーグル','google'],['アップル','apple'],['マイクロソフト','microsoft'],['アマゾン','amazon'],['メタ','meta'],['ザッカーバーグ','zuckerberg'],['テスラ','tesla'],['インテル','intel'],['米国政府','usgovernment','governmentoftheunitedstates'],['ベイン','bain','bcpe'],['ゴールドマン','goldman'],['日本生命','nipponlife'],['tsmc','台積電','台湾積体電路'],['skhynix','skハイニックス'],['skスクエア','sksquare'],['国民年金','nationalpension','nps'],['アリババ','alibaba'],['テンセント','tencent'],['asml'],['ブロードコム','broadcom'],['micron','マイクロン'],['amd'],['oracle','オラクル'],['dell','デル']];
+/* 図にある日本語名と英語名の組(人物・会社)から、呼び名の組を自動で作る。手書きの組(HT_ALS)に足して使う */
+function htAutoAls(){
+  if(htAutoAls.c)return htAutoAls.c;
+  const g=[],seen=new Set();
+  htCollect().forEach(c=>{
+    if(c.en&&c.en!==c.name&&!seen.has('c'+c.key)){seen.add('c'+c.key);g.push([c.name,c.en])}
+    c.rows.forEach(r=>{if(r.en&&r.en!==r.holder&&!seen.has(r.holder+'|'+r.en)){seen.add(r.holder+'|'+r.en);g.push([r.holder,r.en])}})});
+  return htAutoAls.c=g;
+}
 const htN=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）\-_]/g,'');
-function htTerms(q){const n=htN(q);if(!n)return[];const t=new Set([n]);HT_ALS.forEach(g=>{const gn=g.map(htN);if(gn.some(w=>w.length>=2&&(w.includes(n)||(n.length>=2&&n.includes(w)))))gn.forEach(w=>t.add(w))});return[...t]}
+function htTerms(q){const n=htN(q);if(!n)return[];const t=new Set([n]);HT_ALS.concat(htAutoAls()).forEach(g=>{const gn=g.map(htN);if(gn.some(w=>w.length>=2&&((n.length>=3&&w.includes(n))||(n.length>=2&&n.includes(w)))))gn.forEach(w=>t.add(w))});return[...t]}
 function htSearchHtml(q){
   const esc=kkEsc,terms=htTerms(q);if(!terms.length)return '';
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
   const cm={};htCmp().forEach(r=>{cm[r.key+'|'+r.holder]=r});
   const hh=[],cc=[];
   htCollect().forEach(c=>c.rows.forEach(r=>{
-    const hH=htN(r.holder),hC=htN(c.name+' '+c.key);
+    const hH=htN(r.holder+' '+(r.en||'')),hC=htN(c.name+' '+(c.en||'')+' '+c.key);
     if(terms.some(t=>hH.includes(t)))hh.push([c,r]);else if(terms.some(t=>hC.includes(t)))cc.push([c,r])}));
   if(!hh.length&&!cc.length)return `<p>「${esc(q)}」に合う行はまだありません(日本語名・英語名どちらでも探せます)。</p>`;
   const full=([c,r])=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="時点・割合">${r.segs.map(x=>`<div class="ht-s">${badge(x.k)} ${esc(x.t)}</div>`).join('')}</td></tr>`;
   const T=(rows)=>`<table class="ht"><thead><tr><th>会社</th><th>株主</th><th>時点・割合</th></tr></thead><tbody>${rows.map(full).join('')}</tbody></table>`;
   let out=`<p class="note">「${esc(q)}」の検索結果です(日本語名・英語名どちらでも探せます)。</p>`;
   if(hh.length){
-    const now=hh.filter(([c,r])=>r.segs.some(x=>x.k==='今')),past=hh.filter(([c,r])=>!r.segs.some(x=>x.k==='今'));
+    const isNow=r=>r.segs.some(x=>x.k==='今')||!r.segs.some(x=>x.k==='過去');const now=hh.filter(([c,r])=>isNow(r)),past=hh.filter(([c,r])=>!isNow(r));
     const nm=[...new Set(now.map(([c])=>c.key))].length;
     now.sort((x,y)=>((cm[y[0].key+'|'+y[1].holder]||{}).pct||0)-((cm[x[0].key+'|'+x[1].holder]||{}).pct||0));
-    out+=`<h3 class="ht-h">今の大株主として載っている会社: ${nm}社</h3>`+(now.length?`<table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${now.map(([c,r])=>{const m=cm[c.key+'|'+r.holder];return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="今の割合">${m?'<b>'+m.pct+'%</b>':'<span class="meta">出典を見る</span>'}</td><td data-l="時点">${m&&m.asof?esc(m.asof)+'現在':'<span class="meta">表の日付は出典を見る'+(m&&m.chk?'(確認日 '+esc(m.chk)+')':'')+'</span>'}</td><td data-l="推移">${r.segs.length>1?'推移 '+(r.segs.length-1)+'件':''}</td></tr>`}).join('')}</tbody></table><p class="note">割合は各社の最新の開示の数字で、時点が会社ごとに違います。</p>`:'<p>なし</p>');
+    out+=`<h3 class="ht-h">今の大株主として載っている会社: ${nm}社</h3>`+(now.length?`<table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${now.map(([c,r])=>{const m=cm[c.key+'|'+r.holder];return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="今の割合">${m?'<b>'+m.pct+'%</b>':'<span class="meta">—</span>'}</td><td data-l="時点">${m?(m.asof?esc(m.asof)+'現在':'<span class="meta">表の日付は出典を見る'+(m.chk?'(確認日 '+esc(m.chk)+')':'')+'</span>'):'<span class="meta">'+esc(((r.segs.find(x=>x.k==='時点')||r.segs[0]||{}).t||'').slice(0,80))+'…</span>'}</td><td data-l="推移">${r.segs.length>1?'推移 '+(r.segs.length-1)+'件':''}</td></tr>`}).join('')}</tbody></table><p class="note">割合は各社の最新の開示の数字で、時点が会社ごとに違います。</p>`:'<p>なし</p>');
     if(past.length)out+=`<h3 class="ht-h">今は大株主として載っていない(過去の持ち分だけ): ${past.length}件</h3><p class="note">下の行は、いつの時点の持ち分かを書いてあります。今の大株主の数には入れていません。</p>`+T(past);
   }
   if(cc.length)out+=`<h3 class="ht-h">会社名が合った行: ${cc.length}件</h3>`+T(cc);
