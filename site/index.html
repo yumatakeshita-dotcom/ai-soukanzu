@@ -36205,6 +36205,7 @@ DATA.foxconn=mk('foxconn','Foxconn(鴻海 / Hon Hai)',[
  {id:'liuyw',name:'リュウ・ヤンウェイ(劉揚偉)',kind:'p',from:2019,role:'会長',desc:'会長(Chairman)。2026年5月23日付の会社統治報告書の役員欄で確認。',src:['fx_gov']},
  {id:'sharp',name:'シャープ',kind:'o',from:2016,role:'関連会社(合計34.12%)',desc:'2016年に鴻海が買収した日本の電機メーカー。鴻海の2025年の年次報告書で、鴻海の持ち分22.32%に、子会社などの保有11.80%を足して合計34.12%(2026/9/30のシャープの発表でも、鴻海22.32%とFoxconn (Far East) 11.81%が上位)。(2026/12/29、両社の公式資料で確認)',src:['hh_ar25','sharp_ir']},
  {id:'foxtron',name:'Foxtron Vehicle Technologies',kind:'o',from:2025,role:'関連会社(合計46.00%)',desc:'鴻海の電気自動車の会社。年次報告書で、鴻海の持ち分45.37%に役員などの保有0.63%を足して合計46.00%。(2026/12/29、鴻海の2025年の年次報告書で確認)',src:['hh_ar25']},
+ {id:'gouty',name:'郭台銘(テリー・ゴウ / Terry Gou)',kind:'i',from:1974,role:'創業者・筆頭株主 12.40%',desc:'鴻海の創業者。会社が公表する主要株主の一覧(2026/3/31)で1,739,698,518株・12.40%の筆頭株主。次は労働年金基金の1.77%で、5%を超えるのは郭氏のみ。(2026/12/29、鴻海の公式資料で確認)',src:['hh_sh26']},
  {id:'ennoconn',name:'Ennoconn',kind:'o',from:2025,role:'関連会社(合計25.21%)',desc:'産業用コンピューターの会社。鴻海の持ち分0.35%に、役員などの保有24.86%を足して合計25.21%。(2026/12/29、鴻海の2025年の年次報告書で確認)',src:['hh_ar25']}
 ],[
  {a:'foxconn',b:'openai',k:'deal',label:'AI機器を共同設計(拘束力なし)',since:2025,d:'2025年11月20〜21日に両社が発表。ラックの共同設計、米国の供給網づくり、ケーブル・ネットワーク・冷却・電源など部品の米国生産が柱。この最初の合意には購入の約束や金額の義務はなく、OpenAIは早期に評価でき、購入の選択権を持つ。(2026/12/29、OpenAIと Foxconn の発表で確認)',src:['fx_oai','fx_oaif']},
@@ -36325,7 +36326,9 @@ DATA.hanmi=mk('hanmi','Hanmi Semiconductor',[
  {id:'kimjy',name:'キム・ジョンヨン',kind:'p',from:2020,role:'副社長・CFO',desc:'副社長(財務責任者)。'},
  {id:'kwakfam',name:'クァク・ドンシン氏と家族',kind:'i',from:2025,role:'最大株主グループ 55.70%',desc:'最大株主と特殊関係人の合計が53,089,817株(55.70%、2025年12月31日時点)。',src:['hm_dart25']},
  {id:'nps_hm',name:'National Pension Service',kind:'i',from:2025,role:'5.71%',desc:'5,438,995株(5.71%、2025年12月31日時点)。',src:['hm_dart25']}
-],[],{EN:{kwak:'Kwak Dong-shin'},WEB:{hanmi:'https://www.hanmisemi.com'},WIKI:{}});
+],[
+ {a:'hanmi',b:'skhynix',k:'deal',label:'HBM用TCボンダーを供給',since:2017,d:'2026年6月8日、HanmiがDARTで開示した単一販売・供給契約で、SK hynixにHBM4製造用の装置「TC BONDER 4.5 GRIFFIN」を442億ウォン(VAT別)で供給。前年の連結売上の7.66%にあたり、納期は2026年9月2日まで。事業報告書(2026/3/12)にも、この装置は2017年にSK hynixと共同開発して供給していると書かれ、主要な顧客にSK hynixが挙がる(個別の売上割合は顧客名なし)。(2026/12/29、DARTの開示で確認)',src:['hm_sup26','hm_dart25']}
+],{EN:{kwak:'Kwak Dong-shin'},WEB:{hanmi:'https://www.hanmisemi.com'},WIKI:{}});
 
 DATA.umc=mk('umc','UMC',[
  {id:'umc',name:'UMC',kind:'c',from:1980,desc:'台湾の半導体の受託製造会社(ファウンドリ)。米国にもADRを上場しており、2026年4月30日提出の20-Fで、役員と主要株主を確認。'},
@@ -36335,6 +36338,13 @@ DATA.umc=mk('umc','UMC',[
  {id:'cathayetf',name:'Cathay Sustainability High Dividend ETF',kind:'i',from:2024,role:'4.31%',desc:'542,128,000株(4.31%、2026年3月29日時点。前年は2.91%)。',src:['um_20f25']},
  {id:'hsunchieh',name:'Hsun Chieh Investment',kind:'i',from:2024,role:'3.51%',desc:'441,371,000株(3.51%)。Hsun Chieh Investmentの36.49%はUMC自身が持つ(2026年3月31日時点)。',src:['um_20f25']}
 ],[],{EN:{hung:'Stan Hung',jwang:'Jason Wang'},WEB:{umc:'https://www.umc.com'},WIKI:{}});
+
+DATA.baidu=mk('baidu','Baidu',[
+ {id:'baidu',name:'Baidu',kind:'c',from:2000,desc:'中国の検索大手(米ナスダックと香港取引所に上場)。AIモデル「ERNIE」なども手がけます。2025年12月期のForm 20-F(SEC、2026/3/17提出)で、経営者と株主を確認。AI企業との取引関係は、公式の資料で確かめたものだけを線にします。'},
+ {id:'rli',name:'ロビン・リー(李彦宏)',kind:'p',from:2000,role:'共同創業者・会長兼CEO',desc:'共同創業者で、会長兼CEO(20-Fの役員紹介)。個人の分とHandsome Rewardを通した分を合わせて、株式の18.6%・議決権の59.9%(2026年1月31日時点)。',src:['bd_20f25']},
+ {id:'handsome',name:'Handsome Reward Limited',kind:'i',from:2000,role:'株式16.5%・議決権59.2%',desc:'ロビン・リー氏が全額を持つ英領ヴァージン諸島の会社。クラスA 10,019,376株とクラスB 439,200,000株で、株式の16.5%、議決権の59.2%(2026年1月31日時点、20-Fの主要株主の表)。',src:['bd_20f25']},
+ {id:'blackrock_bd',name:'BlackRock, Inc.',kind:'i',from:2026,role:'株式4.7%・議決権1.6%',desc:'128,640,168株(クラスA)。20-Fの主要株主の表に載るが5%には届かない(2026年1月31日時点)。',src:['bd_20f25']}
+],[],{EN:{rli:'Robin Li'},WEB:{baidu:'https://www.baidu.com'},WIKI:{baidu:'https://en.wikipedia.org/wiki/Baidu'}});
 
 DATA.minimax=mk('minimax','MiniMax',[
  {id:'minimax',name:'MiniMax',kind:'c',from:2021,desc:'上海のAIスタートアップ(2021年創業)。文章・音声・動画のAIモデルと、対話アプリTalkieなどを作ります。2026年1月9日に香港証券取引所に上場し、46億香港ドルを調達。初日に株価が約2倍になりました。'},
@@ -36389,11 +36399,12 @@ Object.assign(COMPANIES,{
  lenovo:{name:'Lenovo',min:1984,note:'2026年12月29日に追加。香港取引所の2025/26年度の年次報告書(2026/6/26)で確認。47.04%は、議決権の合意をした複数の株主の合算で、1社の持分ではありません。'},
  naver:{name:'NAVER',min:1999,note:'2026年12月29日に追加。韓国DARTの事業報告書(2026/3/13)で確認。BlackRockの6.12%は2025年1月10日の届け出に基づく古い数字です。'},
  kakao:{name:'Kakao',min:1995,note:'2026年12月29日に追加。韓国DARTの事業報告書(2026/3/18)で確認。'},
+ baidu:{name:'Baidu',min:2000,note:'2026年12月29日に追加。米SECのForm 20-F(2026/3/17)で、経営者と株主を確認。AIとの関係の線はまだ足していません。'},
  hanmi:{name:'Hanmi Semiconductor',min:1980,note:'2026年12月29日に追加。韓国DARTの事業報告書(2026/3/12)で確認。取引先との関係は、公式の資料で確かめたものだけを線にします。'},
  umc:{name:'UMC',min:1980,note:'2026年12月29日に追加。米国SECの20-F(2026/4/30)で確認。主要株主は上場投資信託(ETF)が中心で、支配株主はいません。'}
 });
 })();
-Object.assign(ALIAS,Object.fromEntries(Object.entries({oklo:'oklo',terrapower:'terrapower',kairos:'kairos',xenergy:'xenergy',cfs:'cfs',talen:'talen',tensorwave:'tensorwave',sbenergy:'sbenergy',iren:'iren',applieddigital:'applieddigital',alibaba:'alibaba',tencent:'tencent',huawei:'huawei',minimax:'minimax',smic:'smic',xiaomi:'xiaomi',lenovo:'lenovo',naver:'naver',kakao:'kakao',hanmi:'hanmi',umc:'umc',foxconn:'foxconn',quanta:'quanta',mediatek:'mediatek',wistron:'wistron',wiwynn:'wiwynn',ase:'ase',deltaelec:'deltaelec',inventec:'inventec',amazon:'us_AMZN',google:'us_GOOGL',coreweave:'st_coreweave',apple:'us_AAPL',amd:'us_AMD'}).filter(([k,v])=>COMPANIES[v]&&!ALIAS[k])));
+Object.assign(ALIAS,Object.fromEntries(Object.entries({oklo:'oklo',terrapower:'terrapower',kairos:'kairos',xenergy:'xenergy',cfs:'cfs',talen:'talen',tensorwave:'tensorwave',sbenergy:'sbenergy',iren:'iren',applieddigital:'applieddigital',alibaba:'alibaba',tencent:'tencent',huawei:'huawei',minimax:'minimax',smic:'smic',xiaomi:'xiaomi',lenovo:'lenovo',naver:'naver',kakao:'kakao',hanmi:'hanmi',umc:'umc',baidu:'baidu',foxconn:'foxconn',quanta:'quanta',mediatek:'mediatek',wistron:'wistron',wiwynn:'wiwynn',ase:'ase',deltaelec:'deltaelec',inventec:'inventec',amazon:'us_AMZN',google:'us_GOOGL',coreweave:'st_coreweave',apple:'us_AAPL',amd:'us_AMD'}).filter(([k,v])=>COMPANIES[v]&&!ALIAS[k])));
 // 上で足した会社の線を、相手の会社の図にも出す(例: Metaの図 → Oklo・TerraPower)
 function applyBack(c,d){
   const ids=new Set(d.N.map(n=>n.id));
@@ -36632,6 +36643,9 @@ Object.assign(DS,{
  cn_h200:["Tom's Hardware(2026/8/21)",'https://www.tomshardware.com/pc-components/gpus/china-approves-first-nvidia-h200-deliveries-to-bytedance-and-tencent-under-case-by-case-import-licenses'],
  cn_nvstop:['TechCrunch(2026/11/17)','https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/'],
  cn_yao:['Bloomberg(2025/12/17)','https://www.bloomberg.com/news/articles/2025-12-17/tencent-appoints-former-openai-researcher-its-chief-ai-scientist'],
+ hh_sh26:['鴻海(Hon Hai)主要株主名簿 2026/3/31(会社の公式資料)','https://www.honhai.com/s3/upload/202605/global/%E4%B8%BB%E8%A6%81%E8%82%A1%E6%9D%B1%E5%90%8D%E5%96%AE(EN)2026_20260518_0217.pdf','f'],
+ hm_sup26:['Hanmi Semiconductor 単一販売・供給契約の開示(DART、2026/6/8)','https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260608800436','f'],
+ bd_20f25:['Baidu Form 20-F(2025年12月期、SEC、2026/3/17提出)。Item 6.E 株主の欄(2026/1/31現在)','https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm','f'],
  sm_ar25:['SMIC 2025年 年次報告書(HKEX、2026/4/8)。主要株主・経営陣・子会社・重要な取引','https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040801181.pdf','f'],
  xm_ar25:['Xiaomi Annual Report 2025(香港取引所、2026/4/28提出)。取締役会・主要株主の欄','https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800526.pdf','f'],
  lv_ar26:['Lenovo 2025/26 Annual Report(香港取引所、2026/6/26提出)。Substantial shareholders の欄(2026/3/31現在)','https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0626/2026062600475.pdf','f'],
@@ -38931,7 +38945,7 @@ function renderPersonPanel(){
  ['半導体',['tsmc','jasm','asml','samsung','skhynix','us_AMD','us_AVGO','us_MU','us_INTC','jp_8035','jp_6857','smic','mediatek','foxconn','quanta','wistron','wiwynn','ase','deltaelec','inventec','hanmi','umc'].filter(k=>COMPANIES[k])],
  ['電力・データセンター',['st_coreweave','st_crusoe','st_lambda','tensorwave','sbenergy','iren','applieddigital','us_EQIX','us_NEE','us_CEG','talen','oklo','terrapower','kairos','xenergy','cfs','st_helion'].filter(k=>COMPANIES[k])],
  ['中国のAI企業',['st_deepseek','st_moonshot','st_zhipu','minimax','alibaba','tencent','st_bytedance','huawei'].filter(k=>COMPANIES[k])],
- ['アジアの上場企業',['xiaomi','lenovo','naver','kakao','hanmi','umc'].filter(k=>COMPANIES[k])],
+ ['アジアの上場企業',['xiaomi','lenovo','naver','kakao','hanmi','umc','baidu'].filter(k=>COMPANIES[k])],
  ['日本の企業',['sakana','softbank','pfn','pksha','rakuten','ly','mercari','boost']],
  ['注目スタートアップ',STARTUPS.map(s=>s.key)],
  ['世界のスタートアップ',['__uni__','__sec__','__news__']],
