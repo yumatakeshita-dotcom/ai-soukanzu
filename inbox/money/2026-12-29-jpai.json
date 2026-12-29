@@ -200,6 +200,141 @@
     ]
    ],
    "confidence": "公式"
+  },
+  {
+   "from": "Deep30投資事業有限責任組合",
+   "to": "SparkPlus",
+   "kind": "出資",
+   "amount": "第三者割当増資(2025年2月実施。金額は発表に記載なし)",
+   "date": "2025-04-28",
+   "note": "SparkPlus公式発表。Deep30は深層学習に特化したVC(代表 川上登福)",
+   "src": [
+    [
+     "SparkPlus公式プレスリリース(2025/4/28)",
+     "https://prtimes.jp/main/html/rd/p/000000011.000139489.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "日本ディープラーニング協会",
+   "to": "NeurestX",
+   "kind": "出資",
+   "amount": "第三者割当増資(2026年11月12日付。金額は発表に記載なし)",
+   "date": "2026-12-23",
+   "note": "NeurestX公式発表。JDLAの「DCON Startup応援1億円基金」を通じた出資",
+   "src": [
+    [
+     "NeurestX公式プレスリリース(2026/12/23)",
+     "https://prtimes.jp/main/html/rd/p/000000002.000182696.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "グローバル・ブレイン7号8号F投資事業有限責任組合",
+   "to": "カサナレ",
+   "kind": "出資",
+   "amount": "シリーズA ファーストクローズ(金額は発表に記載なし)",
+   "date": "2026-12-03",
+   "note": "カサナレ公式発表",
+   "src": [
+    [
+     "カサナレ公式プレスリリース(2026/12/3)",
+     "https://prtimes.com/main/html/rd/p/000000117.000114769.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "KDDI Open Innovation Fund V",
+   "to": "カサナレ",
+   "kind": "出資",
+   "amount": "シリーズA ファーストクローズ(金額は発表に記載なし)",
+   "date": "2026-12-03",
+   "note": "カサナレ公式発表",
+   "src": [
+    [
+     "カサナレ公式プレスリリース(2026/12/3)",
+     "https://prtimes.com/main/html/rd/p/000000117.000114769.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Amazon",
+   "to": "Upstage",
+   "kind": "出資",
+   "amount": "シリーズBブリッジ 4,500万ドル(約66億円。Amazon・AMDを含む投資家)",
+   "date": "2025-08-20",
+   "note": "Upstage公式発表",
+   "src": [
+    [
+     "Upstage公式プレスリリース(2025/8/20)",
+     "https://prtimes.jp/main/html/rd/p/000000005.000159603.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "AMD",
+   "to": "Upstage",
+   "kind": "出資",
+   "amount": "シリーズBブリッジ 4,500万ドル(約66億円。Amazon・AMDを含む投資家)",
+   "date": "2025-08-20",
+   "note": "Upstage公式発表",
+   "src": [
+    [
+     "Upstage公式プレスリリース(2025/8/20)",
+     "https://prtimes.jp/main/html/rd/p/000000005.000159603.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ダイキン工業",
+   "to": "ABEJA",
+   "kind": "出資",
+   "amount": "約3億円(シリーズC 総額約42億5,000万円の一部)",
+   "date": "2018-06-29",
+   "note": "ABEJA公式発表",
+   "src": [
+    [
+     "ABEJA公式ニュース(2018/6/29 ダイキン工業)",
+     "https://www.abejainc.com/news/20180629/3"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "トプコン",
+   "to": "ABEJA",
+   "kind": "出資",
+   "amount": "第三者割当増資(シリーズC 総額約42億5,000万円の一部。金額は発表に記載なし)",
+   "date": "2018-06-29",
+   "note": "ABEJA公式発表(資本提携契約は2018年6月19日)",
+   "src": [
+    [
+     "ABEJA公式ニュース(2018/6/29 トプコン)",
+     "https://www.abejainc.com/news/20180629/2"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三井住友フィナンシャルグループ",
+   "to": "エクサウィザーズ",
+   "kind": "出資",
+   "amount": "第三者割当増資 53億9,575万円(9,550,000株、議決権比率10.00%。払込期日2026年4月16日)",
+   "date": "2026-03-31",
+   "note": "エクサウィザーズ公式発表(資本業務提携)",
+   "src": [
+    [
+     "エクサウィザーズ公式リリース(2026/3/31)",
+     "https://exawizards.com/archives/31731/"
+    ]
+   ],
+   "confidence": "公式"
   }
  ],
  "notes": "日本のAI企業の出資。いずれも会社自身の公式発表で確認(2026/12/29)。 SB Intuitions(ソフトバンク株式会社100%)は、通信のソフトバンク株式会社の点を分けたうえで足した(2026/12/29)。"
