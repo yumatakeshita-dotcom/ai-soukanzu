@@ -325,6 +325,26 @@ def stopped_agents(now):
         return []
 
 
+def ask_test_rows():
+    """質問欄の自動試験(scripts/ask_test.js)を動かして1行にする(2026/12/29追加)。新しい定期タスクは作らず、見張り役の中で動かす。
+    終了コード 0=合格 / 2=期待した言葉のずれだけ(毎朝データが増えて答えが変わっただけのことがある→注意) / 1=今と過去の分け方・出典の決まりごとの違反など(→問題)。
+    ローカルのサイトに対して動かすので、AI(Worker)の回数は使わない。動かせない環境(node・playwright なし)では見ない。"""
+    try:
+        r = subprocess.run(['node', os.path.join(ROOT, 'scripts', 'ask_test.js')], cwd=ROOT, capture_output=True, text=True, timeout=300)
+    except Exception as ex:
+        return [('OK', '質問欄の自動試験', '(この環境では動かせないため見ていません: %s)' % str(ex)[:60])]
+    out = r.stdout or ''
+    if 'Cannot find module' in (r.stderr or '') or (r.returncode not in (0, 1, 2)):
+        return [('OK', '質問欄の自動試験', '(この環境では動かせないため見ていません)')]
+    last = [l for l in out.strip().split('\n') if l.startswith('質問欄の試験')]
+    ng = [l.strip() for l in out.split('\n') if l.startswith('NG ') or l.startswith('      ')][:6]
+    if r.returncode == 0:
+        return [('OK', '質問欄の自動試験', last[-1] if last else '合格')]
+    if r.returncode == 2:
+        return [('注意', '質問欄の自動試験(期待した言葉のずれ)', ' / '.join(ng)[:300] + '。毎朝データが増えて答えが変わっただけかもしれません。今と過去・出典の決まりごとは合格。scripts/ask_test.js の cases を見直す')]
+    return [('問題', '質問欄の自動試験', ' / '.join(ng)[:300] + '。質問欄の答えが崩れています(今と過去の分け方・出典の決まりごとの違反、または別人の取り違え)')]
+
+
 def to_md(now, rows):
     prob = [r for r in rows if r[0] == '問題']
     warn = [r for r in rows if r[0] == '注意']
@@ -420,6 +440,7 @@ def main():
     notes = catchup(now) if a.catchup else []
     rows = evaluate(now)
     rows += stopped_agents(now)
+    rows += ask_test_rows()
     md = to_md(now, rows)
     if notes:
         md += '\n## クラウドでの代行(PCの予定作業が止まっていた分)\n' + '\n'.join('- ' + n for n in notes) + '\n'

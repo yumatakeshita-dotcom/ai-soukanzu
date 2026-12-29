@@ -200,6 +200,7 @@
   function intentOf(q){
     const has=re=>re.test(q);
     if(has(/株主|出資者|投資家|出資を受|投資を受|誰が(出資|投資)|出資されて|出資している(企業|会社|人)は|どこから出資|出資元|大株主/))return 'in_invest';
+    if(has(/持ち分|持分|持株|持ち株|保有比率/))return 'holding';   /* 人なら本人の持ち分(out)、会社なら株主(in)に、名前が分かってから決める */
     if(has(/出資|投資|買収|保有|持って|持つ|株/))return 'out_invest';
     if(has(/つながり|関係は|関係を|全部|すべて/))return 'summary';
     if(has(/移籍|転職|引き抜|出身|元[^気]|移った|辞め|退社/))return 'move';
@@ -289,13 +290,14 @@
     index();FACTS=[];BADGEINV=false;opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
     /* 「三菱UFJ銀行」の「銀行」のように、業種の言葉が会社名の一部のときは、業種の条件にしない(名前を優先) */
     let keepRaw=false;if(FLT.some(x=>x.t==='ind')){const raw=findEntities(q);const rm=x=>x.t==='ind'&&raw.some(e=>new RegExp(INDRE[x.v][0]+'|'+INDRE[x.v][1]).test(e.name+' '+(e.en||'')));if(FLT.some(rm)){FLT=FLT.filter(x=>!rm(x));keepRaw=true}}
-    let ents=opt.ents||findEntities(!keepRaw&&FLT.length?stripFilterWords(q):q);const intent=opt.intent||intentOf(q);let fz='';
+    let ents=opt.ents||findEntities(!keepRaw&&FLT.length?stripFilterWords(q):q);let intent=opt.intent||intentOf(q);let fz='';
     if(ents.length===1&&!opt.ents&&!FLT.length){   /* 片方だけ見つかったとき、残りの言葉から略称(「ソフトバンク」など)をもう1つ探す */
       let rest=q.normalize('NFKC');[ents[0].name,ents[0].en,ents[0].key].filter(Boolean).forEach(x=>{rest=rest.split(x).join('　')});
       const f2=fuzzyEntities(rest).filter(e=>e.node!==ents[0].node);if(f2.length&&/と|&|・|vs|VS|の関係|のつながり|共通/.test(q)){ents=[ents[0],f2[0]].sort((a,b)=>q.indexOf(a.via||a.name)-q.indexOf(b.via||b.name));fz=`<p class="ask-note">「${esc(f2[0].via)}」は「${esc(f2[0].name)}」として探しました。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
     if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
+    if(intent==='holding')intent=ents[0].node.t==='p'?'out_invest':'in_invest';
     const wantIn=intent==='in_invest',wantOut=intent==='out_invest',wantMove=intent==='move',wantMem=intent==='member',wantDeal=intent==='deal',wantFight=intent==='conflict';
     const A=ents[0],B=ents[1];
     const head=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;

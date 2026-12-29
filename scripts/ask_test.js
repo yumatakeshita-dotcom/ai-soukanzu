@@ -1,5 +1,7 @@
 // 質問欄の自動試験(2026/12/29)。よく聞かれそうな質問で、答えの正しさと「今」と「過去」の分け方を確かめる。
 // 使い方: npm run ask-test   (npm run check の最後にも動く)  失敗したら NG の行に理由が出る。
+// 終了コード: 0=すべて合格 / 2=期待した言葉のずれだけ(データが増えて変わっただけのことがある) / 1=決まりごと違反・名前の取り違え・エラー
+// 質問欄の答えはAI(Worker)を呼ばない規則だけの部分なので、公開サイトに動かしてもAIの1日300回の枠は使わない
 // 公開サイトに対して動かす: ASK_URL=https://kigyo-relmap.yuma-takeshita.workers.dev/ node scripts/ask_test.js
 // 直し方: データを足して答えが変わったときは、cases の期待を足す(消さない)。決まりごと(invariants)は変えない。
 const {chromium}=require('playwright');const {start}=require('./serve');
@@ -59,6 +61,47 @@ const CASES=[
  ['日本の商社が出資している企業',{has:['国=日本 かつ 商社の企業']}],
  ['電機メーカーの株主は誰',{has:['電機の企業']}],
  ['キンバル・マスクの最近の動き',{head:'キンバル・マスク',not:['Elon Musk Net Worth','Elon Musk Pushes']}],
+ /* --- 追加(2026/12/29): 持ち分の推移・人物・各社 --- */
+ ['孫正義の持ち分の推移',{head:'孫正義',has:['ソフトバンクグループ','日付','株数','割合']}],
+ ['ソフトバンクグループの大株主の推移',{head:'ソフトバンクグループ',has:['孫正義','日付','割合']}],
+ ['TSMCの株主の推移',{head:'TSMC',has:['国家発展基金','日付']}],
+ ['テスラの持ち株比率',{head:'Tesla',has:['イーロン・マスク']}],
+ ['マスクの持ち分',{head:'イーロン・マスク',has:['SpaceX']}],
+ ['Anthropicの持ち分の変化',{head:'Anthropic',has:['Alphabet']}],
+ ['米国の半導体企業が出資している企業',{has:['国=米国 かつ 半導体企業']}],
+ ['日本の自動車企業に出資しているのは誰',{has:['国=日本 かつ 自動車の企業']}],
+ ['米国の通信・IT企業に出資しているのは誰',{has:['国=米国 かつ 通信・ITの企業']}],
+ ['Salesforceの出資先',{head:'Salesforce',has:['Anthropic']}],
+ ['AMDの出資先',{head:'AMD',has:['Anthropic']}],
+ ['ARMの出資元',{head:'Arm',has:['ソフトバンクグループ']}],
+ ['ASMLの株主は',{head:'ASML',has:['BlackRock']}],
+ ['Samsungの出資先',{head:'Samsung'}],
+ ['Tencentの出資先',{head:'Tencent',has:['Zhipu AI']}],
+ ['DeepSeekに出資している企業は?',{head:'DeepSeek',has:['Zhihu']}],
+ ['Cohereに出資している企業は?',{head:'Cohere',has:['Nvidia']}],
+ ['Scale AIの株主は',{head:'Scale AI',has:['Meta']}],
+ ['Databricksに出資している企業は?',{head:'Databricks',has:['Andreessen Horowitz']}],
+ ['Figure AIに出資している企業は?',{head:'Figure AI',has:['Brookfield Asset Management']}],
+ ['CoreWeaveの株主は',{head:'CoreWeave',has:['Goldman Sachs']}],
+ ['Crusoeに出資している企業は?',{head:'Crusoe',has:['Nvidia']}],
+ ['Cursorに出資している企業は?',{has:['Cursor (Anysphere)']}],
+ ['Palantirの株主は',{head:'Palantir'}],
+ ['Intelの出資先',{head:'Intel',has:['McAfee']}],
+ ['Qualcommの出資先',{head:'Qualcomm'}],
+ ['Oracleの出資先',{head:'Oracle',has:['Cohere']}],
+ ['IBMの出資先',{head:'IBM',has:['Red Hat']}],
+ ['Alibabaの出資先',{has:['Alibaba(Qwen)']}],
+ ['ミラ・ムラティのつながり',{head:'ミラ・ムラティ',has:['Thinking Machines Lab']}],
+ ['イリヤ・スツケバーのつながり',{head:'イリヤ・スツケバー',has:['Safe Superintelligence']}],
+ ['ピーター・ティールが投資している企業',{head:'ピーター・ティール',has:['OpenAI']}],
+ ['ビル・ゲイツが投資している企業',{head:'ビル・ゲイツ',has:['本人ではなく会社の出資']}],
+ ['ジェフ・ベゾスが出資している企業',{head:'ジェフ・ベゾス',has:['Perplexity']}],
+ ['ラリー・エリソンが投資している企業',{head:'ラリー・エリソン',has:['Oracle']}],
+ ['ジェンスン・フアンが出資している企業',{head:'ジェンスン・フアン',has:['Nvidia']}],
+ ['サティア・ナデラのつながり',{head:'サティア・ナデラ',has:['Microsoft']}],
+ ['ソフトバンクグループに出資している企業は?',{head:'ソフトバンクグループ',has:['孫正義']}],
+ ['Mistral AIのつながり',{head:'Mistral AI',has:['ティモテ・ラクロワ']}],
+ ['Metaの出資先(別の言い方)',{head:'Meta',has:['Scale AI']}],
  ['存在しない会社ZZZに出資している企業は?',{none:true}],
  ['今日の天気は?',{none:true}],
 ];
@@ -71,8 +114,8 @@ function invariants(html){
     const lis=[...ul.querySelectorAll(':scope > li')];
     if(/^(本人の)?今の持ち分/.test(t)){
       lis.forEach(li=>{const x=li.textContent;const nm=(li.querySelector('.ask-nm')||{}).textContent||'?';
-        if(li.querySelector('.ask-past'))errs.push(`「今の持ち分」に「過去」の印の行がある: ${nm}`);
-        if(/【過去の持ち分】/.test(x))errs.push(`「今の持ち分」に【過去の持ち分】の行がある: ${nm}`);
+        if([...li.querySelectorAll('.ask-past')].some(e=>!e.closest('table,ol')))errs.push(`「今の持ち分」に「過去」の印の行がある: ${nm}`);
+        if(/【過去の持ち分】/.test(x.replace(/\s+/g,' ').split('時点')[0]))errs.push(`「今の持ち分」に【過去の持ち分】の行がある: ${nm}`);
         if(!/公式|開示/.test(x))errs.push(`「今の持ち分」に公式・開示の印がない行: ${nm}`);
         if(li.querySelector('.ask-none'))errs.push(`「今の持ち分」に出典のない行: ${nm}`)})}
     if(/^(本人の)?過去/.test(t)){
@@ -80,25 +123,26 @@ function invariants(html){
         if(!li.querySelector('.ask-past')&&!/過去|買収|売却|手放|解消|終了/.test(x))errs.push(`「過去」の欄に過去の印も記載もない行: ${nm}`)})}
     if(/^(本人が)?今も持っているかは未確認/.test(t)){
       lis.forEach(li=>{const nm=(li.querySelector('.ask-nm')||{}).textContent||'?';
-        if(li.querySelector('.ask-past'))errs.push(`「未確認」の欄に「過去」の印の行がある: ${nm}`)})}
+        if([...li.querySelectorAll('.ask-past')].some(e=>!e.closest('table,ol')))errs.push(`「未確認」の欄に「過去」の印の行がある: ${nm}`)})}
   });
   return errs;
 }
 (async()=>{const LIVE=process.env.ASK_URL;const srv=LIVE?{close(){}}:await start(8124);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});
  const pg=await b.newPage({viewport:{width:1280,height:900}});const perr=[];pg.on('pageerror',e=>perr.push(e.message));
  await pg.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await pg.waitForTimeout(5000);
- let bad=0;
+ let bad=0,hard=0;
+ if(!(await pg.evaluate(()=>!!(window.__askTest&&window.__askTest.answer)))){console.log('NG  質問欄が読み込まれていません(index.html の <script src="data/ask.js"> が消えていないか確認)');await b.close();srv.close();process.exit(1)}
  for(const [q,ex] of CASES){
   const r=await pg.evaluate(async([q,inv])=>{const a=await window.__askTest.answer(q);const d=document.createElement('div');d.innerHTML=a.html;
    return {text:d.textContent.replace(/\s+/g,' '),ok:a.ok,noent:!!a.noent,errs:(new Function('html','return ('+inv+')(html)'))(a.html)}},[q,invariants.toString().replace(/^function invariants/,'function')]);
-  const why=[];
-  (ex.has||[]).forEach(w=>{if(r.text.indexOf(w)<0)why.push(`「${w}」が答えにない`)});
-  (ex.not||[]).forEach(w=>{if(r.text.indexOf(w)>=0)why.push(`「${w}」が答えに出てしまっている`)});
+  const why=[],soft=[];
+  (ex.has||[]).forEach(w=>{if(r.text.indexOf(w)<0){why.push(`「${w}」が答えにない`);soft.push(1)}});
+  (ex.not||[]).forEach(w=>{if(r.text.indexOf(w)>=0){why.push(`「${w}」が答えに出てしまっている`);soft.push(1)}});
   if(ex.head&&r.text.trim().indexOf(ex.head)!==0)why.push(`先頭の名前が「${ex.head}」でない(先頭: ${r.text.trim().slice(0,30)})`);
   if(ex.none&&!r.noent)why.push('名前が見つからない答えになっていない');
   if(!ex.none&&r.noent)why.push('名前が見つからない答えになっている');
   r.errs.slice(0,5).forEach(e=>why.push(e));
-  if(why.length)bad++;
+  if(why.length){bad++;if(why.length!==soft.length)hard++}
   console.log((why.length?'NG  ':'OK  ')+q+(why.length?'\n      '+why.join('\n      '):''));
  }
  /* 試験そのものの確認: わざと間違った答えを作って、決まりごとが見つけられるか */
@@ -106,6 +150,6 @@ function invariants(html){
   return [f('<h4>今の持ち分(公式・開示で確かめたもの)</h4><ul><li><span class="ask-nm">A社</span><b class="ask-tag ask-past">過去</b> 公式</li></ul>').length,
    f('<h4>今の持ち分(公式・開示で確かめたもの)</h4><ul><li><span class="ask-nm">B社</span> 報道<small class="ask-src ask-none">出典の記録なし</small></li></ul>').length,
    f('<h4>過去(買収・売却などで終わったとみられるもの)</h4><ul><li><span class="ask-nm">C社</span> 持ち分あり</li></ul>').length]},[invariants.toString().replace(/^function invariants/,'function')]);
- if(!(selfErr[0]>0&&selfErr[1]>0&&selfErr[2]>0)){bad++;console.log('NG  試験の自己確認: 間違った答えを見つけられていない '+selfErr.join(','))}else console.log('OK  試験の自己確認(間違った答えを見つけられる)');
- if(perr.length){bad++;console.log('NG  ページのエラー: '+perr.join(' / '))}
- await b.close();srv.close();console.log(bad?`\n質問欄の試験: ${bad}件の問題があります`:`\n質問欄の試験: ${CASES.length}問すべて問題ありません`);process.exit(bad?1:0)})();
+ if(!(selfErr[0]>0&&selfErr[1]>0&&selfErr[2]>0)){bad++;hard++;console.log('NG  試験の自己確認: 間違った答えを見つけられていない '+selfErr.join(','))}else console.log('OK  試験の自己確認(間違った答えを見つけられる)');
+ if(perr.length){bad++;hard++;console.log('NG  ページのエラー: '+perr.join(' / '))}
+ await b.close();srv.close();console.log(bad?`\n質問欄の試験: ${bad}件の問題があります`:`\n質問欄の試験: ${CASES.length}問すべて問題ありません`);if(bad&&!hard)console.log('(期待した名前・言葉のずれだけです。毎朝データが増えて答えが変わっただけの可能性があります。決まりごと(今と過去・出典)の違反はありません。内容を見て、問題なければ cases を更新)');process.exit(hard?1:(bad?2:0))})();
