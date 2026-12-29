@@ -36344,6 +36344,12 @@ DATA.umc=mk('umc','UMC',[
  {id:'hsunchieh',name:'Hsun Chieh Investment',kind:'i',from:2024,role:'3.51%',desc:'441,371,000株(3.51%)。Hsun Chieh Investmentの36.49%はUMC自身が持つ(2026年3月31日時点)。',src:['um_20f25']}
 ],[],{EN:{hung:'Stan Hung',jwang:'Jason Wang'},WEB:{umc:'https://www.umc.com'},WIKI:{}});
 
+DATA.renesas=mk('renesas','ルネサスエレクトロニクス',[
+ {id:'renesas',name:'ルネサスエレクトロニクス',kind:'c',from:2010,desc:'東京証券取引所に上場している車載・産業向け半導体(マイコンなど)の会社(銘柄コード6723)。2002年設立、2010年に事業を開始。ここでは大株主の移り変わりを、有価証券報告書などの公式資料で確かめた分だけ、時点つきで載せています(相関図のほかの線はまだありません)。'},
+ {id:'incj',name:'INCJ(旧・産業革新機構)',kind:'i',from:2013,role:'【過去の持ち分】2023年11月に0%',desc:'【過去の持ち分。今は株主ではありません】Renesasの公式発表(2023/2/9)の表: 旧INCJが2017/6/19に1,152,917,000株(69.15%)、2017/6/27 50.10%(売出し)、2018/5/8 33.40%、INCJが2021/6/16 22.65%、2021/7/2 20.30%、2022/6/29 11.49%(自社株の公開買付けに応じて売却)。有価証券報告書の大株主の表では、2022/12/31現在 223,531,575株(12.43%)、2023/6/30現在 183,812,775株(議決権の10.41%)。2023年8月に一部を売って主要株主でなくなり、2023/11/13時点で議決権の7.38%、2023/11/14にINCJが残りを売り終えて0%と発表(INCJの発表)。',src:['rn_incj23','rn_yh22','rn_yh23','rn_ar23']},
+ {id:'denso_rn',name:'デンソー',kind:'i',from:2013,role:'8.52%(2022/12)→8.61%(2023/12)→一部売却(2024/5)',desc:'有価証券報告書の大株主の表で、2022/12/31現在 153,143,625株(8.52%)、2023/12/31現在 同じ株数(8.61%。自己株式の増加で割合が変わる)。2024年5月20日に、保有株の一部78,127,800株(発行済株式の4.4%)を売ると発表し、5月23日に受け渡し予定。残りは「保有の合理性を継続して検討」し、事業上の協業は続けると説明(デンソーの発表)。売却後の持ち分は、公式の資料でまだ確かめていません。',src:['rn_yh22','rn_ar23','rn_denso24']}
+],[],{EN:{},WEB:{renesas:'https://www.renesas.com'},WIKI:{}});
+
 DATA.baidu=mk('baidu','Baidu',[
  {id:'baidu',name:'Baidu',kind:'c',from:2000,desc:'中国の検索大手(米ナスダックと香港取引所に上場)。AIモデル「ERNIE」なども手がけます。2025年12月期のForm 20-F(SEC、2026/3/17提出)で、経営者と株主を確認。AI企業との取引関係は、公式の資料で確かめたものだけを線にします。'},
  {id:'rli',name:'ロビン・リー(李彦宏)',kind:'p',from:2000,role:'共同創業者・会長兼CEO',desc:'共同創業者で、会長兼CEO(20-Fの役員紹介)。個人の分とHandsome Rewardを通した分を合わせて、株式の18.6%・議決権の59.9%(2026年1月31日時点)。',src:['bd_20f25']},
@@ -36409,10 +36415,11 @@ Object.assign(COMPANIES,{
  kakao:{name:'Kakao',min:1995,note:'2026年12月29日に追加。韓国DARTの事業報告書(2026/3/18)で確認。'},
  baidu:{name:'Baidu',min:2000,note:'2026年12月29日に追加。米SECのForm 20-F(2026/3/17)で、経営者と株主を確認。AIとの関係の線はまだ足していません。'},
  hanmi:{name:'Hanmi Semiconductor',min:1980,note:'2026年12月29日に追加。韓国DARTの事業報告書(2026/3/12)で確認。取引先との関係は、公式の資料で確かめたものだけを線にします。'},
+ renesas:{name:'ルネサスエレクトロニクス',min:2010,note:'2026年12月29日に追加。大株主の移り変わり(INCJの売却、デンソーの一部売却)を、有価証券報告書・各社の公式発表で確認した分だけ時点つきで載せています。'},
  umc:{name:'UMC',min:1980,note:'2026年12月29日に追加。米国SECの20-F(2026/4/30)で確認。主要株主は上場投資信託(ETF)が中心で、支配株主はいません。'}
 });
 })();
-Object.assign(ALIAS,Object.fromEntries(Object.entries({oklo:'oklo',terrapower:'terrapower',kairos:'kairos',xenergy:'xenergy',cfs:'cfs',talen:'talen',tensorwave:'tensorwave',sbenergy:'sbenergy',iren:'iren',applieddigital:'applieddigital',alibaba:'alibaba',tencent:'tencent',huawei:'huawei',minimax:'minimax',smic:'smic',xiaomi:'xiaomi',lenovo:'lenovo',naver:'naver',kakao:'kakao',hanmi:'hanmi',umc:'umc',baidu:'baidu',foxconn:'foxconn',quanta:'quanta',mediatek:'mediatek',wistron:'wistron',wiwynn:'wiwynn',ase:'ase',deltaelec:'deltaelec',inventec:'inventec',amazon:'us_AMZN',google:'us_GOOGL',coreweave:'st_coreweave',apple:'us_AAPL',amd:'us_AMD'}).filter(([k,v])=>COMPANIES[v]&&!ALIAS[k])));
+Object.assign(ALIAS,Object.fromEntries(Object.entries({oklo:'oklo',terrapower:'terrapower',kairos:'kairos',xenergy:'xenergy',cfs:'cfs',talen:'talen',tensorwave:'tensorwave',sbenergy:'sbenergy',iren:'iren',applieddigital:'applieddigital',alibaba:'alibaba',tencent:'tencent',huawei:'huawei',minimax:'minimax',smic:'smic',xiaomi:'xiaomi',lenovo:'lenovo',naver:'naver',kakao:'kakao',hanmi:'hanmi',umc:'umc',renesas:'renesas',baidu:'baidu',foxconn:'foxconn',quanta:'quanta',mediatek:'mediatek',wistron:'wistron',wiwynn:'wiwynn',ase:'ase',deltaelec:'deltaelec',inventec:'inventec',amazon:'us_AMZN',google:'us_GOOGL',coreweave:'st_coreweave',apple:'us_AAPL',amd:'us_AMD'}).filter(([k,v])=>COMPANIES[v]&&!ALIAS[k])));
 // 上で足した会社の線を、相手の会社の図にも出す(例: Metaの図 → Oklo・TerraPower)
 function applyBack(c,d){
   const ids=new Set(d.N.map(n=>n.id));
@@ -38093,6 +38100,11 @@ EDGE_NOTES.push(
 );
 /* 2026/12/29: 米国・台湾の大株主の推移(時点つき)。足すだけ */
 Object.assign(DS,{
+ rn_incj23:['INCJ プレスリリース(2023/11/14)。ルネサス株の保有を7.38%から0%に','https://www.incj.co.jp/english/newsroom/upload/docs/E_PressRelease_INCJ_Renesas_20231114.pdf','o'],
+ rn_yh22:['ルネサスエレクトロニクス 有価証券報告書(EDINET、2023/3/30提出、2022年12月31日現在の大株主)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100QIEF.pdf','f'],
+ rn_yh23:['ルネサスエレクトロニクス 有価証券届出書(EDINET、2023/11/14提出、2023年6月30日現在の大株主・INCJの一部売却の記載)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100S8VM.pdf','f'],
+ rn_ar23:['ルネサスエレクトロニクス 第22期有価証券報告書(2024/3/27、2023年12月31日現在の大株主)','https://www.renesas.com/ja/document/rep/annual-securities-report-2023-0','f'],
+ rn_denso24:['デンソー 開示(2024/5/20)。ルネサス株の一部売却(78,127,800株・4.4%)','https://www2.jpx.co.jp/disc/69020/140120240520501241.pdf','f'],
  ts_20f20:['TSMC Form 20-F(SEC、2021年提出。2021年2月28日現在の主要株主の表。BlackRockは載っていない)','http://www.sec.gov/Archives/edgar/data/0001046179/000119312521118512/d94821d20f.htm','f'],
  ts_20f21:['TSMC Form 20-F(SEC、2022/4/14提出。2022年2月28日現在の主要株主の表)','https://www.sec.gov/Archives/edgar/data/1046179/000119312522104891/d204786d20f.htm','f'],
  ts_20f23:['TSMC Form 20-F(SEC、2024/4/18提出。2024年2月29日現在の主要株主の表)','https://www.sec.gov/Archives/edgar/data/1046179/000119312524099840/d592628d20f.htm','f'],
@@ -39016,7 +39028,7 @@ function renderPersonPanel(){
  ['新興・関連企業',['tml','ssi','mistral','perplexity','cohere','scale','databricks','hf']],
  ['プロダクト・SaaS企業',['twitter','notion','figma','stripe','canva','cursor','slack']],
  ['モビリティ・デリバリー',['uber','doordash','waymo','newmo','go','demaecan']],
- ['半導体',['tsmc','jasm','asml','samsung','skhynix','us_AMD','us_AVGO','us_MU','us_INTC','jp_8035','jp_6857','smic','mediatek','foxconn','quanta','wistron','wiwynn','ase','deltaelec','inventec','hanmi','umc'].filter(k=>COMPANIES[k])],
+ ['半導体',['tsmc','jasm','asml','samsung','skhynix','us_AMD','us_AVGO','us_MU','us_INTC','jp_8035','jp_6857','smic','mediatek','foxconn','quanta','wistron','wiwynn','ase','deltaelec','inventec','hanmi','umc','renesas'].filter(k=>COMPANIES[k])],
  ['電力・データセンター',['st_coreweave','st_crusoe','st_lambda','tensorwave','sbenergy','iren','applieddigital','us_EQIX','us_NEE','us_CEG','talen','oklo','terrapower','kairos','xenergy','cfs','st_helion'].filter(k=>COMPANIES[k])],
  ['中国のAI企業',['st_deepseek','st_moonshot','st_zhipu','minimax','alibaba','tencent','st_bytedance','huawei'].filter(k=>COMPANIES[k])],
  ['アジアの上場企業',['xiaomi','lenovo','naver','kakao','hanmi','umc','baidu'].filter(k=>COMPANIES[k])],
