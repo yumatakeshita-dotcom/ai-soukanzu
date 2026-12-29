@@ -36226,7 +36226,8 @@ DATA.mediatek=mk('mediatek','MediaTek(聯發科)',[
  {id:'mktsai',name:'ミンカイ・ツァイ(蔡明介)',kind:'p',from:1997,role:'会長',desc:'会長(Chairman)。2026年の株主総会の招集資料で確認。',src:['mt_agm26']},
  {id:'ricktsai',name:'リック・ツァイ(蔡力行)',kind:'p',from:2018,role:'CEO',desc:'CEO(最高経営責任者)。2026年の株主総会の招集資料で確認。',src:['mt_agm26']}
 ],[
- {a:'mediatek',b:'nvidia',k:'deal',label:'GB10チップを共同設計',since:2025,d:'MediaTekの発表(2025年10月14日)。NVIDIAのAIパソコン「DGX Spark」に使うGB10 Grace Blackwell Superchipを、NVIDIAと組んで設計。20コアのArm CPUなどを担当し、10月15日に販売が始まった。(2026/12/29、MediaTekの発表で確認)',src:['mt_gb10']}
+ {a:'mediatek',b:'nvidia',k:'deal',label:'GB10チップを共同設計',since:2025,d:'MediaTekの発表(2025年10月14日)。NVIDIAのAIパソコン「DGX Spark」に使うGB10 Grace Blackwell Superchipを、NVIDIAと組んで設計。20コアのArm CPUなどを担当し、10月15日に販売が始まった。(2026/12/29、MediaTekの発表で確認)',src:['mt_gb10']},
+ {a:'mktsai',b:'mediatek',k:'invest',label:'株式2.61%(2026/1/8)',since:2026,d:'MediaTekの年次報告書(2025年)の上位10株主の表で2位。41,798,248株、2.61%。同じ表の4位(2.45%)は、会長の配偶者の保有分(役員の表の「配偶者・未成年の保有」と同じ株数)。1位はシンガポール政府の2.77%、3位は新労働退職基金の2.57%で、2%を超える大株主はいずれも小口。(2026/12/29確認)',src:['mt_ar25']}
 ],{EN:{mktsai:'Ming-Kai Tsai',ricktsai:'Rick Tsai'},WEB:{mediatek:'https://www.mediatek.com'},WIKI:{mediatek:'https://en.wikipedia.org/wiki/MediaTek'}});
 
 DATA.wistron=mk('wistron','Wistron(緯創)',[
@@ -36260,16 +36261,25 @@ DATA.ase=mk('ase','ASE(日月光投控)',[
 
 DATA.deltaelec=mk('deltaelec','Delta Electronics(台達電)',[
  {id:'deltaelec',name:'Delta Electronics(台達電子)',kind:'c',from:1971,desc:'台湾の電源装置・冷却装置の大手(台湾証券取引所 2308)。AIデータセンター向けの電源(800V直流)と冷却が伸びています。2026年11月の月次売上は720億台湾ドルで、前年の同じ月より42.4%増。会社の備考欄は空欄のため理由は「説明なし」。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
- {id:'pcheng',name:'ピン・チェン(鄭平)',kind:'p',from:2012,role:'会長兼CEO',desc:'会長(2024年から)兼CEO(2012年から)。会社の経営陣のページで確認。',src:['dl_exec']}
+ {id:'pcheng',name:'ピン・チェン(鄭平)',kind:'p',from:2012,role:'会長兼CEO',desc:'会長(2024年から)兼CEO(2012年から)。会社の経営陣のページで確認。',src:['dl_exec']},
+ {id:'deico',name:'DEICO International',kind:'i',from:2026,role:'筆頭株主 10.30%(2026/3/30)',desc:'Deltaの年次報告書(2025年)の上位10株主の表で1位。267,556,280株、10.30%。(2026/12/29確認)',src:['dl_ar25']},
+ {id:'deltron',name:'DELTRON Holding',kind:'i',from:2026,role:'株主 8.40%(2026/3/30)',desc:'Deltaの年次報告書(2025年)の上位10株主の表で2位。218,211,168株、8.40%。(2026/12/29確認)',src:['dl_ar25']},
+ {id:'bcheng',name:'ブルース・チェン(Chung-Hua Cheng)',kind:'i',from:2026,role:'株主 3.15%(2026/3/30)',desc:'Deltaの年次報告書(2025年)の上位10株主の表で4位。81,878,039株、3.15%。(2026/12/29確認)',src:['dl_ar25']},
+ {id:'deltath',name:'Delta Electronics (Thailand)',kind:'o',from:2026,role:'子会社 合計63.08%',desc:'タイで上場する子会社。Deltaの年次報告書(2025年)で、Delta本体が5.54%、子会社などが57.54%を持ち、合計63.08%。2026年1月7日の取締役会で、この会社の株の売却が議題として承認されたと同じ報告書に載る(相手や数量は書かれていない)ので、割合は変わる可能性がある。(2026/12/29確認)',src:['dl_ar25']}
 ],[
- {a:'deltaelec',b:'nvidia',k:'deal',label:'AI工場の電源・冷却を共同開発',since:2025,d:'Deltaの発表(2025年3月20日、NVIDIA GTC 2025)。新しいHVDCサーバー電源を「NVIDIAとの協力で設計」したと説明し、CEOは「その多くが次世代GPU向けにNVIDIAと設計した」と述べた。2024年6月のNVIDIAの発表でも、AI工場の部品の供給会社として名前が載り、ピン・チェンCEOがBlackwell向けの製品をコメント。(2026/12/29、両社の発表で確認)',src:['dl_gtc25','nv_comp24']}
+ {a:'deltaelec',b:'nvidia',k:'deal',label:'AI工場の電源・冷却を共同開発',since:2025,d:'Deltaの発表(2025年3月20日、NVIDIA GTC 2025)。新しいHVDCサーバー電源を「NVIDIAとの協力で設計」したと説明し、CEOは「その多くが次世代GPU向けにNVIDIAと設計した」と述べた。2024年6月のNVIDIAの発表でも、AI工場の部品の供給会社として名前が載り、ピン・チェンCEOがBlackwell向けの製品をコメント。(2026/12/29、両社の発表で確認)',src:['dl_gtc25','nv_comp24']},
+ {a:'deltaelec',b:'deltath',k:'owns',label:'合計63.08%',since:2026,d:'Deltaの年次報告書(2025年)の「持ち株を持つ会社」の表による。直接5.54%+子会社などの間接57.54%。(2026/12/29確認)',src:['dl_ar25']},
+ {a:'pcheng',b:'deltaelec',k:'invest',label:'株式2.14%(2026/3/30)',since:2026,d:'Deltaの年次報告書(2025年)の上位10株主の表で6位。55,640,093株、2.14%。(2026/12/29確認)',src:['dl_ar25']}
 ],{EN:{pcheng:'Ping Cheng'},WEB:{deltaelec:'https://www.deltaww.com'},WIKI:{deltaelec:'https://en.wikipedia.org/wiki/Delta_Electronics'}});
 
 DATA.inventec=mk('inventec','Inventec(英業達)',[
  {id:'inventec',name:'Inventec(英業達)',kind:'c',from:1975,desc:'台湾のノートPC・サーバーの受託製造の大手(台湾証券取引所 2356)。AIサーバーにも力を入れています。2026年11月の月次売上は851億台湾ドルで、前年の同じ月より63.2%増。会社の備考欄の理由は「顧客の需要が増え、前年の同じ時期より伸びたため」(原文の訳)。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
- {id:'yehlc',name:'イェー・リーチェン(Yeh Li-Cheng)',kind:'p',from:2026,role:'会長',desc:'会長(Chairman)。2026年の株主総会の議事録で、議長として確認。',src:['iv_agm26']}
+ {id:'yehlc',name:'イェー・リーチェン(Yeh Li-Cheng)',kind:'p',from:2026,role:'会長',desc:'会長(Chairman)。2026年の株主総会の議事録で、議長として確認。',src:['iv_agm26']},
+ {id:'yehki',name:'イェー・クオイー(Yeh Kuo-I)',kind:'i',from:2026,role:'筆頭株主 4.92%(2026/3/29)',desc:'Inventecの年次報告書(2025年)の上位10株主の表で1位。176,361,330株、4.92%(配偶者・未成年の分は別に1.93%)。取締役で、会長のイェー・リーチェン氏の父。(2026/12/29確認)',src:['iv_ar25']},
+ {id:'fulltime',name:'Fulltime Investment',kind:'i',from:2026,role:'株主 3.53%(2026/3/29)',desc:'Inventecの年次報告書(2025年)の上位10株主の表で6位。126,781,074株、3.53%。上位10株主の関係の表で、この会社の会長はイェー・リーチェン氏(Inventecの会長)と書かれている。(2026/12/29確認)',src:['iv_ar25']}
 ],[
- {a:'inventec',b:'nvidia',k:'deal',label:'NVIDIA MGXのAIサーバー',since:2024,d:'2024年6月2日のNVIDIAの発表で、AIシステムを納める会社の一つとして名前が載り、社長のジャック・ツァイ氏が「NVIDIA MGXのラック型のしくみで、顧客のAIの性能を引き上げる」とコメント。(2026/12/29、NVIDIAの発表で確認)',src:['nv_comp24']}
+ {a:'inventec',b:'nvidia',k:'deal',label:'NVIDIA MGXのAIサーバー',since:2024,d:'2024年6月2日のNVIDIAの発表で、AIシステムを納める会社の一つとして名前が載り、社長のジャック・ツァイ氏が「NVIDIA MGXのラック型のしくみで、顧客のAIの性能を引き上げる」とコメント。(2026/12/29、NVIDIAの発表で確認)',src:['nv_comp24']},
+ {a:'yehlc',b:'inventec',k:'invest',label:'株式3.27%(2026/3/29)',since:2026,d:'Inventecの年次報告書(2025年)の役員の表で、会長の持ち株は117,412,472株、3.27%(別に配偶者・未成年の分0.01%)。(2026/12/29確認)',src:['iv_ar25']}
 ],{EN:{yehlc:'Yeh Li-Cheng'},WEB:{inventec:'https://www.inventec.com'},WIKI:{inventec:'https://en.wikipedia.org/wiki/Inventec'}});
 
 DATA.minimax=mk('minimax','MiniMax',[
@@ -36586,6 +36596,9 @@ Object.assign(DS,{
  sharp_ir:['シャープ 株主の構成(2026/9/30時点。主要な株主)','https://global.sharp/corporate/ir/stock_bond/stockholder/','o'],
  wy_ar25:['Wiwynn 2025年 年次報告書(大株主・Wistronの持ち株比率)','https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2026_Annual_Report_EN.pdf','o'],
  ws_ar25:['Wistron 2025年 年次報告書(再投資の会社の持ち株比率。2026/3/31時点)','https://www.wistron.com/file/9ecdf53a-9c8a-4df8-aeed-7568724eb956/2025_WistronAnnualReport_EN.pdf','o'],
+ dl_ar25:['Delta Electronics 2025年 年次報告書(大株主・持ち株を持つ会社。2026/3/30時点)','https://filecenter.deltaww.com/IR/download/annual_report/2025annual.pdf','o'],
+ mt_ar25:['MediaTek 2025年 年次報告書(大株主の上位10。2026/1/8時点)','https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Annual%20Reports/2025-English-Annual-Report.pdf','o'],
+ iv_ar25:['Inventec 2025年 年次報告書(上位10株主の関係。2026/3/29時点)','https://www.inventec.com/inventec-uploads/upload/202605/investor_2026051911135105.pdf','o'],
  qt_board:['Quanta Computer 取締役会の構成(独立取締役 Wan Wan Lin)','https://www.quantatw.com/Quanta/english/corporategovernance/composition_and_responsibilities.aspx','o'],
  iv_agm26:['Inventec 2026年 株主総会の議事録(議長・取締役の欄)','https://www.inventec.com/inventec-uploads/upload/202606/investor_2026061013390905.pdf','f'],
  cn_910c:['Notebookcheck / TechInsights(2025/10/3)','https://www.notebookcheck.net/TSMC-die-and-Samsung-memory-confirmed-in-Huawei-910C-set-to-replace-Nvidia-AI-chips.1130790.0.html'],
