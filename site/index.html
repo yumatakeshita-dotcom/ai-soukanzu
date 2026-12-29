@@ -2050,6 +2050,23 @@ N.forEach(n=>{
 
 return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"lightblue"};
 },
+layerx:()=>{
+const N = [{"id": "layerx", "name": "LayerX", "kind": "c", "from": 2018, "desc": "AI SaaS(バクラク)、Fintech、AI・LLM事業を手がける日本のAIスタートアップ。2018年8月設立、東京都中央区(LayerX公式発表の会社概要)。2025年9月にシリーズBで総額150億円を調達(TCVが主導。LayerX公式発表)。", "role": ""}, {"id": "fukushima", "name": "福島 良典", "kind": "p", "from": 2018, "desc": "代表取締役CEO(LayerX公式発表の会社概要に記載)。", "role": "代表取締役CEO"}, {"id": "matsumoto", "name": "松本 勇気", "kind": "p", "from": 2018, "desc": "代表取締役CTO(LayerX公式発表の会社概要に記載)。", "role": "代表取締役CTO"}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"layerx": "https://layerx.co.jp/"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'layerx',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'layerx',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"layerx"};
+},
 kotoba:()=>{
 const N = [{"id": "kotoba", "name": "Kotoba Technologies", "kind": "c", "from": 2023, "desc": "リアルタイム音声AIモデルと同時通訳技術を開発する会社。米国法人は2023年7月、日本法人は2023年10月に設立(公式サイト)。", "role": ""}, {"id": "kojima", "name": "ノリユキ・コジマ", "kind": "p", "from": 2023, "desc": "共同創業者でCEO(Noriyuki Kojima)。公式サイトに記載。", "role": "CEO / 共同創業者", "founder": 1}, {"id": "kasai", "name": "ジュンゴ・カサイ", "kind": "p", "from": 2023, "desc": "共同創業者でCTO(Jungo Kasai)。公式サイトに記載。", "role": "CTO / 共同創業者", "founder": 1}, {"id": "boost", "name": "Boost Capital", "kind": "i", "from": 2025, "desc": "2025年8月のシードを主導したと報じられています。", "role": "主導出資者"}];
 const PH={};
@@ -35964,6 +35981,7 @@ const COMPANIES={
   sbintuitions:{name:'SB Intuitions',min:2023,sub:1,note:'役員と株主(ソフトバンク株式会社100%)は公式サイトの会社情報に基づきます。'},
   elyza:{name:'ELYZA',min:2018,sub:1,note:'役員は公式サイトの会社概要に基づきます。出資者はKDDIの公式発表で確かめた分だけです。'},
   lightblue:{name:'Lightblue',min:2018,sub:1,note:'役員と出資者は公式サイト・公式発表に基づきます。'},
+  layerx:{name:'LayerX',min:2018,sub:1,note:'役員と出資者は、LayerXの公式発表(2025/9/2)に基づきます。'},
   stockmark:{name:'ストックマーク',min:2016,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。役員は公式サイトの会社概要に基づきます。'},
   karakuri:{name:'カラクリ',min:2016,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。役員は公式サイトの会社概要に基づきます。'},
   kotoba:{name:'Kotoba Technologies',min:2023,sub:1,note:'創業者の役職は公式サイトに基づきます。日本語の氏名表記は確認できていないため、カタカナで書いています。'},
@@ -41374,7 +41392,7 @@ qEl.addEventListener('keydown',ev=>{
 window.addEventListener('keydown',ev=>{if(ev.key==='/'&&document.activeElement!==qEl&&!/INPUT|TEXTAREA/.test((document.activeElement||{}).tagName||'')){ev.preventDefault();qEl.focus()}});
 
 /* ===== スタートページ: 入口を6つに絞った、いちばんシンプルな画面(2026/11/22: 入口は上のメニューと同じ5グループ) ===== */
-const BUILT='2026-12-30 03:32';
+const BUILT='2026-12-30 03:45';
 function showHome(){
   stop();leavePerson();
   MAINEL.hidden=true;controls.hidden=true;trailbar.hidden=true;document.getElementById('subbar').hidden=true;RANKEL.hidden=true;PROFEL.hidden=true;UNIEL.hidden=true;FEEDEL.hidden=false;
