@@ -1,21 +1,17 @@
-"""台湾の差(ov.json)を D1「kigyo-tw」に1行で入れる。足すだけ(表 f の path='/ov.json' を置き換えるのはこの1行だけ)。
-使い方: python3 tools/kigyo-asiapac/load_tw_overlay.py ov.json [--create]   (--create: D1 が無ければ作る)
-D1 の書き込みは1回あたり1行。無料枠(1日10万行)にほぼ影響しない。大きさは ov.json ぐらい(数百KB)。
-入れたあとに worker 側(TWDB の接続)を足すには deploy_worker.py を使うが、置き直しの前後に predeploy_check.py before / after を必ず動かす。"""
+"""台湾の差(ov.json)を、既存のD1「kigyo-fr2」の新しい表 f_tw に1行で入れる(既存の表には触らない。新しいD1は10個の上限で作れないため)。
+使い方: python3 tools/kigyo-asiapac/load_tw_overlay.py ov.json
+書き込みは「表を作る」「/ov.json の1行を置き換える」の2つだけ。D1の1日の書き込み上限(10万行)にほぼ影響しない。大きさは ov.json ぐらい。
+元に戻す(重ねを外す)ときは、表 f_tw の /ov.json の行を空のJSON('{}')に置き換えるだけ(台湾のファイルは無傷)。"""
 import json, sys, urllib.request
 A = "b7b515e722cbecf8000c746711d00a41"
 CF = f"https://api.cloudflare.com/client/v4/accounts/{A}/d1/database"
 H = {"Authorization": "Bearer x", "Content-Type": "application/json", "User-Agent": "kigyo-tw/1.0"}
 def call(url, body=None):
     return json.load(urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode() if body is not None else None, H, "POST" if body is not None else "GET"), timeout=120))
-path = sys.argv[1]
-ov = open(path, encoding="utf-8").read()
-json.loads(ov)  # 形の確認
+ov = open(sys.argv[1], encoding="utf-8").read()
+json.loads(ov)
 dbs = {d["name"]: d["uuid"] for d in call(CF + "?per_page=50")["result"]}
-if "kigyo-tw" not in dbs:
-    if "--create" not in sys.argv: sys.exit("kigyo-tw がありません(--create で作る)")
-    dbs["kigyo-tw"] = call(CF, {"name": "kigyo-tw"})["result"]["uuid"]
-q = f"{CF}/{dbs['kigyo-tw']}/query"
-call(q, {"sql": "CREATE TABLE IF NOT EXISTS f (path TEXT PRIMARY KEY, data TEXT)"})
-r = call(q, {"sql": "INSERT OR REPLACE INTO f (path, data) VALUES ('/ov.json', ?)", "params": [ov]})
-print(r["success"], "uuid", dbs["kigyo-tw"], "bytes", len(ov.encode()))
+q = f"{CF}/{dbs['kigyo-fr2']}/query"
+call(q, {"sql": "CREATE TABLE IF NOT EXISTS f_tw (path TEXT PRIMARY KEY, data TEXT)"})
+r = call(q, {"sql": "INSERT OR REPLACE INTO f_tw (path, data) VALUES ('/ov.json', ?)", "params": [ov]})
+print(r["success"], "bytes", len(ov.encode()))

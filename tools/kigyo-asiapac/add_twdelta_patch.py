@@ -1,8 +1,8 @@
-"""2026-12-29 台湾の「差分(重ね書き)」を worker.js に足す。D1 は kigyo-tw(まだ無ければ何も起きない=今のまま動く)。
+"""2026-12-29 台湾の「差分(重ね書き)」を worker.js に足す。D1 は既存の kigyo-fr2 に新しい表 f_tw を足して使う(表が無ければ何も起きない=今のまま動く)。
 - 台湾の今のファイル(82万社)は消さず、その上に「増えた・変わった・見つからなくなった」だけを重ねる
-- 重ねる中身は D1 の表 f の path='/ov.json' 1行(JSON): {"v":"版","ids":{"統一編号":[名前,所在地,設立日,印]}}  印 n=増えた c=変わった x=最新の公式データに見つからない
+- 重ねる中身は D1 の表 f_tw の path='/ov.json' 1行(JSON): {"v":"版","ids":{"統一編号":[名前,所在地,設立日,印]}}  印 n=増えた c=変わった x=最新の公式データに見つからない
 - 検索: 変わった・見つからない会社の古い行は出さず、増えた・変わった会社を前に出す。詳細ページ: 変わった会社は新しい所在地、見つからない会社は消さずに注意書きつきで残す
-- env.TWDB が無い・表が無い・読めないときは、重ねずに今のまま(安全側)
+- env.FRDB2(既存のD1の空き。新しいD1は10個の上限で作れない)の表 f_tw が無い・読めないときは、重ねずに今のまま(安全側)
 add_cy_patch.py などのあとに当てる。何度当てても同じ(2回目は何もしない)。"""
 import os
 p = os.path.join(os.path.dirname(__file__), "worker.js")
@@ -52,7 +52,7 @@ rep('''    return { rows: out };
   }, "search");''')
 # 4) D1 からの読み出し(fetch の中)
 rep('''    return createApp({ getAsset, getSgAsset,''',
-'''    const getTwOv = async () => !env.TWDB ? null : await cachedGet("ov:TW", 600, async () => await env.TWDB.prepare("SELECT data FROM f WHERE path = '/ov.json'").first("data").catch(() => void 0));
+'''    const getTwOv = async () => !env.FRDB2 ? null : await cachedGet("ov:TW", 600, async () => await env.FRDB2.prepare("SELECT data FROM f_tw WHERE path = '/ov.json'").first("data").catch(() => void 0));
     return createApp({ getTwOv, getAsset, getSgAsset,''')
 open(p, "w").write(js)
 print("ok")

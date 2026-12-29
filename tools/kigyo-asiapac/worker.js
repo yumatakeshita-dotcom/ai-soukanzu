@@ -2650,7 +2650,7 @@ var worker_default = {
     const getIeAsset = mk((path) => [env.FIDB, path], "IE", "f_ie", "ver_ie");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    const getTwOv = async () => !env.TWDB ? null : await cachedGet("ov:TW", 600, async () => await env.TWDB.prepare("SELECT data FROM f WHERE path = '/ov.json'").first("data").catch(() => void 0));
+    const getTwOv = async () => !env.FRDB2 ? null : await cachedGet("ov:TW", 600, async () => await env.FRDB2.prepare("SELECT data FROM f_tw WHERE path = '/ov.json'").first("data").catch(() => void 0));
     return createApp({ getTwOv, getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, getSkAsset, getCaAsset, getArAsset, getCyAsset, saveReport }).fetch(request, env, ctx);
   }
 };
