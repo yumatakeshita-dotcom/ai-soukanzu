@@ -3,7 +3,7 @@
    営業先への「入り口」を探すための画面。データは本体の相関図(DATA)をその場でまとめるので、毎日の更新がそのまま反映される。
    本体(index.html)からは showCommon(a,b) と commonBtn()/wireCommon() を呼ぶだけ。 */
 let CG=null,commonA='',commonB='',commonPas=false;
-const CM_ALIAS={'o:yコンビネータ':'o:ycombinator','o:yコンビネーター':'o:ycombinator','o:softbank':'o:ソフトバンクグループ','o:ソフトバンク':'o:ソフトバンクグループ','o:googlebrain':'o:googledeepmind','o:エヌビディア':'o:nvidia','o:オープンai':'o:openai','o:マイクロソフト':'o:microsoft','o:アマゾン':'o:amazon','o:メタ':'o:meta','o:アンソロピック':'o:anthropic','o:google':'o:alphabet','o:spacex旧xai':'o:spacex',
+const CM_ALIAS={'o:ソフトバンク株式会社通信':'o:softbankcorp','o:yコンビネータ':'o:ycombinator','o:yコンビネーター':'o:ycombinator','o:softbank':'o:ソフトバンクグループ','o:ソフトバンク':'o:ソフトバンクグループ','o:googlebrain':'o:googledeepmind','o:エヌビディア':'o:nvidia','o:オープンai':'o:openai','o:マイクロソフト':'o:microsoft','o:アマゾン':'o:amazon','o:メタ':'o:meta','o:アンソロピック':'o:anthropic','o:google':'o:alphabet','o:spacex旧xai':'o:spacex',
  /* 2026/11/18追加: 同じ会社なのに図によって名前の書き方が違い、別の点になっていたもの */
  'o:sony':'o:ソニー','o:キオクシア':'o:キオクシアホールディングス','o:amazoncom':'o:amazon','o:オラクル':'o:oracle','o:alibaba':'o:alibabaqwen','o:アリババ':'o:alibabaqwen','o:micron':'o:microntechnology','o:dell':'o:delltechnologies','o:sbi':'o:sbiホールディングス','o:ソフトバンクグループ投資事業':'o:ソフトバンクグループ','o:セールスフォース':'o:salesforce','o:hitachi':'o:日立製作所','o:nec':'o:日本電気','o:googlegemini':'o:googledeepmind'};
 /* 株を持っているだけの信託銀行・大手運用会社。ほとんどの上場企業の株主なので、最初は「共通点」から外す */
