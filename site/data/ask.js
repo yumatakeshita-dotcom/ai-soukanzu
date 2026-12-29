@@ -203,13 +203,14 @@
 
   /* 名前のない質問(「日本のAI企業に出資しているのは誰」など): 国・AIの印がある会社だけを対象に、出資の線を並べる。印がない会社の数も出す */
   function namelessAnswer(q,intent){
+    const isInvN=e=>isInv(e)||e.k==='owns';
     const toward=!/が(?:出資|投資)(?:して|し)(?:いる|た)(?:企業|会社|先)|(?:出資|投資)している(?:企業|会社|先)/.test(q)||/(?:に|へ)(?:出資|投資)|株主|出資者|投資家|誰が|誰/.test(q);
     FLTSTAT={ok:0,no:0,unk:[]};const tgt=new Set(),seen=new Set();
     const HA=holdAll(),holdNames=new Set();HA.forEach(c=>{holdNames.add(nz(c.name));if(c.en)holdNames.add(nz(c.en))});
     const seenJ=new Map();
-    G.nodes.forEach((n,i)=>{if(n.t==='p'||n.t==='i')return;if(!(G.adj[i]&&G.adj[i].some(([k,ei])=>isInv(G.edges[ei])))&&!holdNames.has(nz(n.n)))return;
+    G.nodes.forEach((n,i)=>{if(n.t==='p'||n.t==='i')return;if(!(G.adj[i]&&G.adj[i].some(([k,ei])=>isInvN(G.edges[ei])))&&!holdNames.has(nz(n.n)))return;
       const j=fltJudge(FLT,n.n,n);seenJ.set(nz(n.n),j);if(j==='ok'){FLTSTAT.ok++;tgt.add(i)}else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
-    const E=[];G.edges.forEach(e=>{if(!isInv(e))return;const t=toward?e.b:e.a;if(tgt.has(t))E.push(e)});
+    const E=[];G.edges.forEach(e=>{if(!isInvN(e))return;const t=toward?e.b:e.a;if(tgt.has(t))E.push(e)});
     /* 大株主の表: 表の会社が条件に当てはまるもの(名前で照らす) */
     const H=[];
     if(!toward)HA.forEach(c=>c.rows.forEach(r=>{if(fltJudge(FLT,r.holder,null)==='ok')H.push({c,r})}));
@@ -238,12 +239,22 @@
 
   /* 最近の動き: 本体の「毎日の更新記録(UPDATES)」から、その会社の分を新しい順に。日付・出典・確かさの印つき(記録にあるものだけ) */
   function recentHtml(A){
-    try{if(typeof UPDATES==='undefined')return '';const code=A.node.code;if(!code)return '';
-      const L=UPDATES.filter(u=>u.co&&u.co.indexOf(code)>=0).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5);
+    try{if(typeof UPDATES==='undefined')return '';let L,pnote='';
+      if(A.node.t==='p'){
+        /* 人物: 同じ名前の別人が混ざらないよう、(1)図の中でその名前の人物が1人だけ (2)記事の文に氏名がそのまま入っている (3)その人の所属先の会社の記事、の3つがそろったものだけ */
+        const nm=String(A.node.n||'');const en=String(A.node.en||'');
+        if(G.nodes.filter(x=>x.t==='p'&&(x.n===nm||(en&&x.en===en))).length!==1)return '';
+        const names=[nm].concat(en&&/\s/.test(en)?[en]:[]).filter(x=>x.length>=3);if(!names.length)return '';
+        const codes=new Set();(A.node.r||[]).forEach(r=>{const c=G.nodes.find(x=>x.t==='c'&&x.n===r[0]);if(c&&c.code)codes.add(c.code)});
+        if(!codes.size)return '';
+        L=UPDATES.filter(u=>u.co&&u.co.some(c=>codes.has(c))&&names.some(x=>String(u.t).indexOf(x)>=0)).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5);
+        pnote='この人の名前が文に書いてあり、所属先の会社の記事であるものだけを出しています(同じ名前の別の人の記事を混ぜないため)。';
+      }else{const code=A.node.code;if(!code)return '';
+        L=UPDATES.filter(u=>u.co&&u.co.indexOf(code)>=0).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5)}
       if(!L.length)return '';
       FACTS.push({h:'最近の動き'});
       const cfOfU=u=>{const m={o:'公式',f:'開示',s:'本人',r:'報道',e:'推定'};if(u.cf)return u.cf;const t=u.src&&u.src[2];return t?(m[t]||t):''};
-      return `<h4>最近の動き<span>${L.length}件</span></h4><p class="ask-note">本体の「毎日の更新記録」にあるものです(新しい順)。</p><ul>${L.map(u=>{const cf=cfOfU(u);FACTS.push({n:A.name,t:`${u.d}・${String(u.t).slice(0,60)}`});
+      return `<h4>最近の動き<span>${L.length}件</span></h4><p class="ask-note">本体の「毎日の更新記録」にあるものです(新しい順)。${pnote}</p><ul>${L.map(u=>{const cf=cfOfU(u);FACTS.push({n:A.name,t:`${u.d}・${String(u.t).slice(0,60)}`});
         const sr=u.src&&u.src[1]?`<small class="ask-src">出典: <a href="${esc(u.src[1])}" target="_blank" rel="noopener">${esc(u.src[0]||'出典')}</a></small>`:'<small class="ask-src">出典の記録なし</small>';
         return `<li><small>${esc(u.d)}</small> ${cf?`<b class="ask-tag ask-hist">${esc(cf)}</b> `:'<b class="ask-tag ask-past">確かさの記録なし</b> '}${esc(u.t)}${sr}</li>`}).join('')}</ul>`}catch(e){return ''}}
 
