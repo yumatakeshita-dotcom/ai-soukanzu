@@ -40,3 +40,8 @@
 - 2026/12/29: 日本の出典なしの残り(11社・78行)を最新の前の報告書で照合し直したが、新しく一致したものは0。口座番号つきの外国の信託銀行(STATE STREET 505xxx など)や信託口の一部は、有報の表にその名前で載っていないため。確かめられないものは足さず、`inbox/holders/mismatch2.md` に記録のまま。6月・12月の再照合で新しい報告書が出たら再実行する。
 - 2026/12/29: 韓国・香港の上場企業の確認。相関図にある韓国・香港上場でまだ線がないのは Zhipu AI・MiniMax だけ(Naver・Kakao・Xiaomi・現代などは図に会社の点がない)。Zhipu(香港取引所 Annual Report 2025)で Meituan 3.86%・Ant Group 3.61% を公式の出典として足した。Zhipuの Alibaba・Xiaomi の線は5%の表になく、確かめられないので出典なしのまま。MiniMax は Alibaba 17.06%(A種株に対する割合)・miHoYo 6.89% で、すでに出典つきの線があり、割合の基準が違うので足していない。
 - 出資の一覧に「大株主だけ」の絞り込みを足した(`#invest/hold/会社名`)。6月の第3火曜に日本の大株主を照合し直す予約を1回だけ入れた(新しい定期タスクではない)。
+
+## 2026/12/29 韓国・台湾・香港の上場企業の図(6社)
+- 追加: Xiaomi・Lenovo(香港取引所の年次報告書)、NAVER・Kakao・Hanmi Semiconductor(DARTの事業報告書)、UMC(SECの20-F)。`index.html` の `DATA.xiaomi` から `DATA.umc`(`mk()`)、`COMPANIES`・`ALIAS`、DSの `xm_ar25 lv_ar26 nv_dart25 kk_dart25 hm_dart25 um_20f25`。ホームに「アジアの上場企業」の組を足した。
+- 会社の名前は「NAVER」「Xiaomi」のように記号なしにする(出資の一覧は名前で他の図の同じ会社を1つにまとめるため。「NAVER(ネイバー)」だと別の会社になる)。
+- 足せなかったもの: MediaTek・Hon Hai(Foxconn)・ASE は、台湾の公開情報観測所(MOPS)や公式サイトの年次報告書を開けず、5%以上の株主を確かめられなかった。AI企業との取引関係(Hanmi→SK hynixなど)は、公式の資料で本文を確かめるまで線にしていない。

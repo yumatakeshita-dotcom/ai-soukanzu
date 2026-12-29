@@ -6,7 +6,7 @@
 let invSel=-1;
 let invFlt='all'; /* 表示の絞り込み(2026/12/28追加): all=すべて(今までの表示) / src=出典のあるもの / off=公式・開示で確かめたものだけ */
 /* 2026/12/29: hold=大株主の線だけ(会社の開示資料の株主の表で確かめたもの。出典の名前で見分ける) */
-const INV_HOLDKEY=/^(yh_|us_\d|samsung_dart|tencent_ar|tsmc_20f|skh_|asml_20f|arm_20f)/;
+const INV_HOLDKEY=/^(yh_|us_\d|samsung_dart|tencent_ar|zhipu_ar|tsmc_20f|skh_|asml_20f|arm_20f|nv_dart|kk_dart|hm_dart|xm_ar|lv_ar|um_20f)/;
 function invIsHold(e){return e.label==='大株主'||(e.src||[]).some(k=>INV_HOLDKEY.test(k))}
 function invKeep(e){if(invFlt==='all')return true;if(invFlt==='hold')return invIsHold(e);if(invFlt==='src')return !!(e.src&&e.src.length);const c=invCfName(e);return c==='o'||c==='f'||c==='公式'||c==='開示'}
 function invCfName(e){if(!e.src||typeof DS==='undefined')return '';let best='';e.src.forEach(k=>{const c=DS[k]?dsCf(k):'';if(c&&(CFRANK[c]||0)>(CFRANK[best]||0))best=c});return best}
