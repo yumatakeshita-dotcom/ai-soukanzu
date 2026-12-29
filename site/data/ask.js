@@ -236,6 +236,17 @@
     return {html:h,ok:true,facts:FACTS.slice(0)};
   }
 
+  /* 最近の動き: 本体の「毎日の更新記録(UPDATES)」から、その会社の分を新しい順に。日付・出典・確かさの印つき(記録にあるものだけ) */
+  function recentHtml(A){
+    try{if(typeof UPDATES==='undefined')return '';const code=A.node.code;if(!code)return '';
+      const L=UPDATES.filter(u=>u.co&&u.co.indexOf(code)>=0).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5);
+      if(!L.length)return '';
+      FACTS.push({h:'最近の動き'});
+      const cfOfU=u=>{const m={o:'公式',f:'開示',s:'本人',r:'報道',e:'推定'};if(u.cf)return u.cf;const t=u.src&&u.src[2];return t?(m[t]||t):''};
+      return `<h4>最近の動き<span>${L.length}件</span></h4><p class="ask-note">本体の「毎日の更新記録」にあるものです(新しい順)。</p><ul>${L.map(u=>{const cf=cfOfU(u);FACTS.push({n:A.name,t:`${u.d}・${String(u.t).slice(0,60)}`});
+        const sr=u.src&&u.src[1]?`<small class="ask-src">出典: <a href="${esc(u.src[1])}" target="_blank" rel="noopener">${esc(u.src[0]||'出典')}</a></small>`:'<small class="ask-src">出典の記録なし</small>';
+        return `<li><small>${esc(u.d)}</small> ${cf?`<b class="ask-tag ask-hist">${esc(cf)}</b> `:'<b class="ask-tag ask-past">確かさの記録なし</b> '}${esc(u.t)}${sr}</li>`}).join('')}</ul>`}catch(e){return ''}}
+
   /* ---- 答えを作る(opt: AIが読み取った名前の並びと種類) ---- */
   function answer(q,opt){
     index();FACTS=[];opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
@@ -319,6 +330,7 @@
       }
       if(FLT.length)h=h.replace(/(<p class="ask-who">.*?<\/p>)/,'$1'+fltNote().replace(/\$/g,'$$$$'));
       const un=FLT_UNSUP(q);if(un)h+=`<p class="ask-note">「${esc(un)}」のような業種の印は、全社分のデータがないので、条件には使っていません(上の一覧は業種で絞っていません)。</p>`;
+      if(!FLT.length)h+=recentHtml(A);
       h+=`<p class="ask-more">${toolLink('「出資の一覧」で全部見る','invest:'+A.name)} ${A.node.code?toolLink('相関図を開く','co:'+A.node.code):''}</p>`;
       return {html:h,ok:true,facts:FACTS.slice(0)};
     }
@@ -343,6 +355,7 @@
       g.forEach((l,k)=>{h+=section(k,l.slice(0,6),set)+(l.length>6?`<p class="ask-note">${esc(k)}はほか${l.length-6}件。「${esc(A.name)}の${esc(k)}」と聞くと全部出ます。</p>`:'')});
       if(!g.size)h+='<p>線がデータに載っていません。</p>';
     }
+    h+=recentHtml(A);
     h+=`<p class="ask-more">${A.node.code?toolLink('相関図を開く','co:'+A.node.code):''}</p>`;
     return {html:h,ok:true,facts:FACTS.slice(0),summary:intent==='summary'};
   }
