@@ -1,0 +1,739 @@
+{
+ "date": "2026-12-30",
+ "summary": "過去動画の取得: 30/30チャンネル、新しく83本",
+ "checked": [
+  {
+   "name": "AI at Meta",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Colin and Samir",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Cheeky Pint",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Y Combinator",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "20VC with Harry Stebbings",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "TBPN",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "All-In Podcast",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "a16z",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Sequoia Capital",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lenny's Podcast",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Dwarkesh Patel",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "No Priors",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Lex Fridman",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Latent Space",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "OpenAI",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Anthropic",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Google DeepMind",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NVIDIA",
+   "ok": true,
+   "new": 1
+  },
+  {
+   "name": "Microsoft Research",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "CNBC Television",
+   "ok": true,
+   "new": 34
+  },
+  {
+   "name": "Stripe",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "NewsPicks",
+   "ok": true,
+   "new": 7
+  },
+  {
+   "name": "ReHacQ-リハック-",
+   "ok": true,
+   "new": 2
+  },
+  {
+   "name": "PIVOT",
+   "ok": true,
+   "new": 11
+  },
+  {
+   "name": "テレ東BIZ",
+   "ok": true,
+   "new": 11
+  },
+  {
+   "name": "日本経済新聞",
+   "ok": true,
+   "new": 8
+  },
+  {
+   "name": "ソフトバンクグループ",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Andrej Karpathy",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Garry Tan",
+   "ok": true,
+   "new": 0
+  },
+  {
+   "name": "Reid Hoffman",
+   "ok": true,
+   "new": 0
+  }
+ ],
+ "videos": [
+  {
+   "id": "EeaX-g7Vlp0",
+   "title": "Why Mark is the best CEO for Meta",
+   "age": "3h ago",
+   "channel": "Cheeky Pint",
+   "url": "https://www.youtube.com/watch?v=EeaX-g7Vlp0"
+  },
+  {
+   "id": "I0FtrWmzwQg",
+   "title": "3 Founder Journeys From Taipei To Silicon Valley",
+   "age": "7h ago",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg"
+  },
+  {
+   "id": "JDBywWfE3N8",
+   "title": "Why Adobe, Canva and Figma Should Fear 2027",
+   "age": "7h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=JDBywWfE3N8"
+  },
+  {
+   "id": "NXya3sy8dsE",
+   "title": "OpenAI Must IPO in 2027",
+   "age": "16h ago",
+   "channel": "20VC with Harry Stebbings",
+   "url": "https://www.youtube.com/watch?v=NXya3sy8dsE"
+  },
+  {
+   "id": "9YXjJXn0hYs",
+   "title": "Hugging Face CEO: AI Companies Are Not Being Honest About Cyberattacks",
+   "age": "3h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=9YXjJXn0hYs"
+  },
+  {
+   "id": "OIAnJF1IrNU",
+   "title": "Hugging Face CEO: AI Companies Are Virtue Signaling About AI Safety",
+   "age": "23h ago",
+   "channel": "All-In Podcast",
+   "url": "https://www.youtube.com/watch?v=OIAnJF1IrNU"
+  },
+  {
+   "id": "MDm1dJibiTQ",
+   "title": "The Problem With 996 Hustle Culture",
+   "age": "9h ago",
+   "channel": "Lenny's Podcast",
+   "url": "https://www.youtube.com/watch?v=MDm1dJibiTQ"
+  },
+  {
+   "id": "RG5qK3J2fzs",
+   "title": "Why would we want robots to take our jobs? - Sergey Levine",
+   "age": "21h ago",
+   "channel": "Dwarkesh Patel",
+   "url": "https://www.youtube.com/watch?v=RG5qK3J2fzs"
+  },
+  {
+   "id": "Qsw8ZwEOick",
+   "title": "How to Build Voice Agents That Feel Human — Pipecat Creator Kwindla Hultman Kramer",
+   "age": "25 min ago",
+   "channel": "Latent Space",
+   "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick"
+  },
+  {
+   "id": "sdt2k-hHrSE",
+   "title": "10 questions with someone who sees Earth a little differently. 🛰️",
+   "age": "2h ago",
+   "channel": "NVIDIA",
+   "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE"
+  },
+  {
+   "id": "ublVybAvpZg",
+   "title": "Market Close: Stocks Fall, Bond Yields Rise, House Democrats Call Tech Leaders to Testify",
+   "age": "42 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ublVybAvpZg"
+  },
+  {
+   "id": "GKxzaomtkMc",
+   "title": "Bernstein's Roosevelt Bowman on maintaining exposure to AI trade in medicine, manufacturing",
+   "age": "55 min ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=GKxzaomtkMc"
+  },
+  {
+   "id": "JDysY9lqb2g",
+   "title": "Sweetgreen CEO on 2026 rebound: We've focused on investing in people, menu innovation",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=JDysY9lqb2g"
+  },
+  {
+   "id": "owtLIY-QrGk",
+   "title": "Business is booming in this year-around Christmas town",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=owtLIY-QrGk"
+  },
+  {
+   "id": "AXkr9LGFxQ8",
+   "title": "The cost of the AI buildout",
+   "age": "2h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=AXkr9LGFxQ8"
+  },
+  {
+   "id": "ysPFHEt0cxU",
+   "title": "Blackstone's real estate co-chief on investing in 'real experiences'",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=ysPFHEt0cxU"
+  },
+  {
+   "id": "nv1ZQM8STXo",
+   "title": "Raymond James CIO: Tech earnings in 2027 should remain strong",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=nv1ZQM8STXo"
+  },
+  {
+   "id": "Oi175mVP_f8",
+   "title": "Goldman Sachs calls capex spending the number one tech theme for 2027",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Oi175mVP_f8"
+  },
+  {
+   "id": "MsWhUSJ75EE",
+   "title": "Blackstone's David Levine on experiential real estate",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=MsWhUSJ75EE"
+  },
+  {
+   "id": "viScxHKX2iQ",
+   "title": "Needham’s John Todaro: Data center operators need to raise significant capital in early 2027",
+   "age": "3h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=viScxHKX2iQ"
+  },
+  {
+   "id": "exHBXkJ_0jM",
+   "title": "Lawmakers demand answers about U.S. strikes on Cuba",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=exHBXkJ_0jM"
+  },
+  {
+   "id": "mLgPO3lC3yY",
+   "title": "Squawk Pod: Strikes, distractions, & China’s leverage - 12/29/26 | Audio Only",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=mLgPO3lC3yY"
+  },
+  {
+   "id": "5r81JYUoLKk",
+   "title": "The Investment Committee debates portfolio positioning in 2027",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=5r81JYUoLKk"
+  },
+  {
+   "id": "D7cBA-C6AfY",
+   "title": "Market Midday: Stocks Lower, Tech Leaders Called to Washington, Home Prices Rise",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=D7cBA-C6AfY"
+  },
+  {
+   "id": "6l4vd9RiuXc",
+   "title": "Big Tech signals more AI spending",
+   "age": "4h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=6l4vd9RiuXc"
+  },
+  {
+   "id": "VuRMVisuoQQ",
+   "title": "U.S. strike on Cuba is a 'dangerous distraction,' says Sen. Coons",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=VuRMVisuoQQ"
+  },
+  {
+   "id": "6zMMwQf0sDM",
+   "title": "Google says attacker stole code of two Gemini AI models",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=6zMMwQf0sDM"
+  },
+  {
+   "id": "P3I1L1ESgCI",
+   "title": "HBO's 'Harry Potter' premiere sets record",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=P3I1L1ESgCI"
+  },
+  {
+   "id": "EA-dmB1vkAY",
+   "title": "Warren Pies says the Fed will sacrifice markets to support its credibility in 2027",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=EA-dmB1vkAY"
+  },
+  {
+   "id": "IkfbbVolbw4",
+   "title": "Lawmakers demand answers about U.S. strikes on Cuba",
+   "age": "5h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=IkfbbVolbw4"
+  },
+  {
+   "id": "CGOEKRXRh8E",
+   "title": "Elon Musk pushes back on report that SpaceX gets preferential treatment from Nvidia",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=CGOEKRXRh8E"
+  },
+  {
+   "id": "PFsWvlAyOpU",
+   "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=PFsWvlAyOpU"
+  },
+  {
+   "id": "JPDeQrc8RP0",
+   "title": "President Trump describes Cuba strikes as 'phase one'",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=JPDeQrc8RP0"
+  },
+  {
+   "id": "U251-N_GdOI",
+   "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=U251-N_GdOI"
+  },
+  {
+   "id": "YayBi4vg59E",
+   "title": "Cybersecurity PEs are starting to be 'quite scary': SYZ Bank CIO",
+   "age": "6h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=YayBi4vg59E"
+  },
+  {
+   "id": "JNprXBJEE-k",
+   "title": "Putin says Russian missile entered Finnish airspace after technical malfunction",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=JNprXBJEE-k"
+  },
+  {
+   "id": "bPAm80c_nGs",
+   "title": "U.S. strikes on Cuba in a bid to 'change the topic': Eurasia Group",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=bPAm80c_nGs"
+  },
+  {
+   "id": "sT-gMTN0L6w",
+   "title": "Market Open: Stocks Flat, Federal Reserve Minutes Loom, China’s Cuba Reaction in Focus",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=sT-gMTN0L6w"
+  },
+  {
+   "id": "Q4bdRClMIHk",
+   "title": "Fed independence not in question, but 'overreaction' might be: Winthrop CIO",
+   "age": "7h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=Q4bdRClMIHk"
+  },
+  {
+   "id": "VasdvLj41iM",
+   "title": "U.S. strike on Cuba is a 'dangerous distraction,' says Sen. Coons",
+   "age": "8h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=VasdvLj41iM"
+  },
+  {
+   "id": "cl4Uvb_U4DQ",
+   "title": "AI labs like Anthropic chasing a $100 trillion prize: ARK's Brett Winton",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=cl4Uvb_U4DQ"
+  },
+  {
+   "id": "IUfOwgtFnqc",
+   "title": "Expect a hawkish Fed in first half of 2027, says Baird's Mayfield",
+   "age": "9h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=IUfOwgtFnqc"
+  },
+  {
+   "id": "3W2am-ZZl9c",
+   "title": "Cruise Spending Soars",
+   "age": "14h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=3W2am-ZZl9c"
+  },
+  {
+   "id": "U_A77q9C064",
+   "title": "Mad Money: Cramer Shares His Framework For Investing 12/28/26 - Audio Only",
+   "age": "22h ago",
+   "channel": "CNBC Television",
+   "url": "https://www.youtube.com/watch?v=U_A77q9C064"
+  },
+  {
+   "id": "u9xt6oXL47Q",
+   "title": "[Hideto Tomabechi x Kohei Saito] Will Humans Be Kept by AI? #KoheiSaito #HidetoTomabechi #AI #CRU...",
+   "age": "22 min ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=u9xt6oXL47Q"
+  },
+  {
+   "id": "ACiENjPLAAs",
+   "title": "[Some Down Over 50%] Why US SaaS Stocks Aren't Recovering #ClaudeCode #Anthropic #muse #SaaS",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=ACiENjPLAAs"
+  },
+  {
+   "id": "lKgdRMNpopo",
+   "title": "【#1】 \"High-specs but can't find love\": In the end, is it personal victory or love? What path will...",
+   "age": "10h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=lKgdRMNpopo"
+  },
+  {
+   "id": "o3aguL7BAqs",
+   "title": "【柔らかいご飯で土下座】お客様からのお叱りを原点に、牛角の店長から社長へ。800店舗超の「うまさ」をどう磨く？【NewsPicks／永田ラッパ／小池真一郎／経営／外食／焼肉／1on1 DEEP】",
+   "age": "11h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=o3aguL7BAqs"
+  },
+  {
+   "id": "qiOUawg5s_g",
+   "title": "\"I Feel Sorry for the People of Fukuoka\": What Sets Those Who Cling to Power Apart from Those Who...",
+   "age": "12h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=qiOUawg5s_g"
+  },
+  {
+   "id": "P-O-oW2lT2Q",
+   "title": "[Yoichi Ochiai x Hayato Sumino] The current position of a pianist #HayatoSumino #Cateen #Pianist ...",
+   "age": "13h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=P-O-oW2lT2Q"
+  },
+  {
+   "id": "rTvErIDgymg",
+   "title": "261218 8116 1",
+   "age": "19h ago",
+   "channel": "NewsPicks",
+   "url": "https://www.youtube.com/watch?v=rTvErIDgymg"
+  },
+  {
+   "id": "TCf1IScD5l4",
+   "title": "[ReHacQ vs Ippei Mizuhara] Ippei will tell all someday... The \"monologue\" he wants to write befor...",
+   "age": "10h ago",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=TCf1IScD5l4"
+  },
+  {
+   "id": "YixYO3jhY0Y",
+   "title": "[Yoshizumi Ishihara vs. Kei Tanaka] What He Learned in the Ishihara Pro Crew, 40 Years in TV, and...",
+   "age": "",
+   "channel": "ReHacQ-リハック-",
+   "url": "https://www.youtube.com/watch?v=YixYO3jhY0Y"
+  },
+  {
+   "id": "B7ctniCFLUY",
+   "title": "【財務プロが分析：ソフトバンクGは大丈夫か？】プロでも難解／利益は瞬間風速／なぜ赤字？／資金調達の2人の天才／OpenAIは上場できるか／SBエナジーの実態／OpenAIとArmの株が同時に急落したら",
+   "age": "22 min ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=B7ctniCFLUY"
+  },
+  {
+   "id": "QKOIDlUGK2c",
+   "title": "【木野内栄治×今井翔太】日本株は1月から上がる／年始が底に／2027年日経平均8万9000円へ／キューバ情勢の影響は限定的／AI・半導体相場が復活へ／トヨタ株上昇か？【マーケット超分析】",
+   "age": "11h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=QKOIDlUGK2c"
+  },
+  {
+   "id": "TT8c1jnPUts",
+   "title": "【健康新常識】炭酸水が脳の疲れを減らす / 感情を抑えてフェアプレイ促進 #pivot #森本慎太郎 #林佑香",
+   "age": "13h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=TT8c1jnPUts"
+  },
+  {
+   "id": "1lQcU6QnLyM",
+   "title": "【速報解説】キューバ断交も軍事報復はしない？譲れない「体制維持」と経済譲歩の行方／トランプ政権の真の狙いは経済権益か／石油遮断で停電・断水…限界の国民生活／米キューバ交渉の今後を専門家が速報解説",
+   "age": "13h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=1lQcU6QnLyM"
+  },
+  {
+   "id": "gYre1DVm6xg",
+   "title": "県外企業が瀬戸内市に拠点を置く理由",
+   "age": "14h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=gYre1DVm6xg"
+  },
+  {
+   "id": "kHzuKHZzG6s",
+   "title": "【人事データが経営につながらない理由】jinjerが挑む「人事のERP」とは？／事業計画から採用･生産性までを一気通貫でつなぐ",
+   "age": "15h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=kHzuKHZzG6s"
+  },
+  {
+   "id": "WABdawg_NOs",
+   "title": "【AI電話対応ここまで進化】面倒な客を演じてAIに電話してみた / AI vs 面倒な客 / なぜ日本の電話AIは難しいのか / 曖昧な質問・無茶ぶりどう対応 /AIコールセンター",
+   "age": "17h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=WABdawg_NOs"
+  },
+  {
+   "id": "zhxJEJFu4oo",
+   "title": "【2027超予測 欧州政治】注目の選挙イヤー／なぜ欧州は右傾化するのか？／独AfD初の州首相／仏大統領選の行方／メローニ政権の連立崩壊危機／EU崩壊リスク／EU復興基金返済の罠／ポーランド政治のねじれ",
+   "age": "19h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=zhxJEJFu4oo"
+  },
+  {
+   "id": "-XuaAC8NWP0",
+   "title": "【2027年超予測：日本車の勝ち筋。米国インドで勝ち、中立地で中国に勝つ】デンソー危機／トヨタ構造改革車／ホンダ四竈社長は最終手段／日産のファミリー戦略／日本標準を創る／AI・ロボの勝ち筋／次世代工場",
+   "age": "20h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=-XuaAC8NWP0"
+  },
+  {
+   "id": "uJoxwpHwlGc",
+   "title": "【SVリーグ初の海外開幕戦に密着】バレーボールで世界最高峰を狙う　　初の海外開幕戦をタイで開催／日本のバレーボールリーグがアジア、世界に挑む理由／開催に向けた運営スタッフ、選手たちの思い",
+   "age": "21h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=uJoxwpHwlGc"
+  },
+  {
+   "id": "xdIkzhHmQhk",
+   "title": "【箱根駅伝】原晋監督退任は聞いてた!?／総合優勝は復路がカギ？／早稲田の花田監督の性格から見る区間エントリー／國學院・中央の本気。青学より上？／青山学院の6区で消える3分差【2027超予測】",
+   "age": "22h ago",
+   "channel": "PIVOT",
+   "url": "https://www.youtube.com/watch?v=xdIkzhHmQhk"
+  },
+  {
+   "id": "H7VOv3nNHYc",
+   "title": "\"What if the AI boom collapses?\" Gillian Tett's 2027 forecast",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=H7VOv3nNHYc"
+  },
+  {
+   "id": "xJe2ZDLjP2U",
+   "title": "\"Will World War III Happen?\" FT's Star Columnist Martin Wolf’s 2027 Forecast",
+   "age": "7h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=xJe2ZDLjP2U"
+  },
+  {
+   "id": "9wKn4de2etI",
+   "title": "Humanoid Robots and Physical AI: The Opportunity for Japanese Companies #ScienceNews #Tech #Physi...",
+   "age": "10h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=9wKn4de2etI"
+  },
+  {
+   "id": "iz6v2WgKVDY",
+   "title": "[Masaru Sato x Akira Ikegami] What Will Become of Evolving Generative AI? Masaru Sato on \"How Jap...",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=iz6v2WgKVDY"
+  },
+  {
+   "id": "cWwCHtuyjNE",
+   "title": "Nidec's Miscalculation Continues: Why Did the Charismatic CEO Cross the Line? [Gaia no Yoake] [20...",
+   "age": "11h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=cWwCHtuyjNE"
+  },
+  {
+   "id": "_pgV0vnhfzM",
+   "title": "12 Million Yen in Annual Profits! Asking a 92-Year-Old Active Investor About the Strategy for Rea...",
+   "age": "12h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=_pgV0vnhfzM"
+  },
+  {
+   "id": "rkyl240R3Wk",
+   "title": "Market Outlook for 2027! What’s Next for Interest Rates and Exchange Rates?",
+   "age": "13h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=rkyl240R3Wk"
+  },
+  {
+   "id": "zM9BCztiPpc",
+   "title": "Price Time Travel: Extended Edition [From 6-Sen Ramen to the 1,000-Yen Barrier... A History of th...",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=zM9BCztiPpc"
+  },
+  {
+   "id": "UUgoKm-OJk8",
+   "title": "Trump: \"A Direct Threat to Our Homeland\" & Experts: \"Attacks May Benefit the Cuban Government\"",
+   "age": "16h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=UUgoKm-OJk8"
+  },
+  {
+   "id": "77hVzcoiIC0",
+   "title": "[Born in 1994] A look at what graduates of Chuo University Affiliated High School are up to now! ...",
+   "age": "19h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=77hVzcoiIC0"
+  },
+  {
+   "id": "-keoetOJlVk",
+   "title": "A Fragrant Connection: Weaving People and Community Together",
+   "age": "21h ago",
+   "channel": "テレ東BIZ",
+   "url": "https://www.youtube.com/watch?v=-keoetOJlVk"
+  },
+  {
+   "id": "fw7VvDeKgWY",
+   "title": "【北朝鮮IT技術者が帯広にリモート開発拠点】 #Shorts",
+   "age": "6 min ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=fw7VvDeKgWY"
+  },
+  {
+   "id": "845AkMZW_-o",
+   "title": "【2026年バズった動画】うるう秒を2027年に廃止 #Shorts",
+   "age": "11h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=845AkMZW_-o"
+  },
+  {
+   "id": "foQw_3XVm-w",
+   "title": "【2026年バズった動画】Googleが蚊の駆除計画 #Shorts",
+   "age": "14h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=foQw_3XVm-w"
+  },
+  {
+   "id": "k9Tew-WyYCs",
+   "title": "【26年トレンドに「ミントコア」「ドパガキ」など】 #Shorts",
+   "age": "17h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=k9Tew-WyYCs"
+  },
+  {
+   "id": "9uhhIT9bh8g",
+   "title": "【米軍キューバ攻撃】トランプ大統領が記者会見　「ミサイル計画を排除するため」",
+   "age": "19h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=9uhhIT9bh8g"
+  },
+  {
+   "id": "wQWbVDJ33X8",
+   "title": "【超AIは人間に脅威か】ガンダムの生みの親、富野由悠季監督 #Shorts",
+   "age": "20h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=wQWbVDJ33X8"
+  },
+  {
+   "id": "t1-yF4eqbuw",
+   "title": "【米軍キューバ攻撃】トランプ大統領が記者会見　「ミサイルの計画を排除するため」  #shorts",
+   "age": "21h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=t1-yF4eqbuw"
+  },
+  {
+   "id": "kr_XGEok648",
+   "title": "【佳子さま32歳に】 #Shorts",
+   "age": "23h ago",
+   "channel": "日本経済新聞",
+   "url": "https://www.youtube.com/watch?v=kr_XGEok648"
+  }
+ ]
+}
