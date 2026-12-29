@@ -16,6 +16,7 @@ AI企業・半導体企業の人・出資・取引・移籍のつながりを見
 - **このリポジトリ(main)が正本。** 毎朝6:43(日本時間)にこのプロジェクトの定期タスク「AI企業の相関図 毎日更新(プロジェクト版)」がニュースを調べて `site/index.html` を更新し、main に push して、共有リンクのアーティファクトにも公開する
 - そのため、**作業を始める前に必ず `git pull`** で最新を取り込む。終わったら commit して push する
 - **作業の始め方(2026/12/23追加)**: 最初に `git fetch origin main` をして、**origin/main の最新から作業を始める**(手元の main が古い・浅いクローンで食い違うことがある。`git pull` が「unrelated histories」「divergent」で止まったら、手元の main を直そうとせず `git checkout -B work origin/main` で最新から作り直す。古い分は `git branch backup-… main` で残すだけで、消さない)。今日の分だけを足して `git push origin work:main`。既読リスト・記録ファイル(`inbox/` のログ、`*_seen*`、`metrics_history.json` など)は、最新の版を読んでから足す形にし、古い版で上書きしない。履歴の書き換え・force push・ブランチの削除はしない
+- 作業の始めの共通の道具(2026/12/29追加): `sh scripts/git_sync.sh`。手元だけの変更をバックアップのブランチ・stash に残して、origin/main の最新から `work` を作り直す。どの定期作業でも最初に使える
 - アーティファクトを直接直してはいけない(翌朝に上書きされる)。直すのはこのリポジトリ
 - ビジネス化の検討、隙間のビジネス案、足りないものの一覧は `docs/business_notes.md` にある
 
