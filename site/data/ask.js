@@ -132,10 +132,12 @@
      国: 世界のユニコーン(UNI)・YC(YCS)・世界の会社(WORLD)・日本の上場(JPCO のうち jp_ の会社)・日本のスタートアップ(JPSU のうち日本の住所があるもの)。AI: ユニコーンの業種・AIスタートアップ(AIWD・STARTUPS)。
      「半導体」「ヘルスケア」などの業種は、全社分の印がないので条件には使わない。 */
   const CN={'United States':'米国','USA':'米国','China':'中国','Japan':'日本','India':'インド','United Kingdom':'英国','France':'フランス','Germany':'ドイツ','South Korea':'韓国','Israel':'イスラエル','Singapore':'シンガポール','Canada':'カナダ','Taiwan':'台湾','Hong Kong':'香港','Australia':'オーストラリア','Brazil':'ブラジル','Sweden':'スウェーデン','Switzerland':'スイス','Netherlands':'オランダ','Finland':'フィンランド','Ireland':'アイルランド','Indonesia':'インドネシア','Spain':'スペイン'};
+  const IND=['金融','ヘルスケア','エネルギー'];
+  const INDRE={'金融':'金融|銀行|保険|証券','ヘルスケア':'ヘルスケア|医薬|製薬|医療','エネルギー':'エネルギー|石油|電力'};
   let ATTR=null;
   function attrs(){
     if(ATTR)return ATTR;const m=new Map();
-    const get=n=>{const k=nz(n);if(!k)return null;if(!m.has(k))m.set(k,{c:new Set(),ci:false,ai:false,aik:false,semi:false});return m.get(k)};
+    const get=n=>{const k=nz(n);if(!k)return null;if(!m.has(k))m.set(k,{c:new Set(),ci:false,ai:false,aik:false,semi:false,ind:new Set()});return m.get(k)};
     const cn=c=>CN[c]||c;
     try{(typeof UNI!=='undefined'?UNI:[]).forEach(u=>{[u.n,u.w].forEach(n=>{const a=get(n);if(!a)return;(u.c||[]).forEach(c=>{if(CN[c]||/^[A-Za-z ]+$/.test(c))a.c.add(cn(c))});if(u.i){a.aik=true;if(/artificial intelligence/i.test(u.i))a.ai=true}})})}catch(e){}
     try{(typeof YCS!=='undefined'?YCS:[]).forEach(y=>{const a=get(y[0]);if(a&&y[2]&&y[2]!=='Remote')a.c.add(cn(y[2]))})}catch(e){}
@@ -143,10 +145,10 @@
     try{(typeof JPCO!=='undefined'?JPCO:[]).forEach(j=>{if(/^jp_/.test(String(j.key))){const a=get(j.name);if(a)a.c.add('日本')}})}catch(e){}
     try{(typeof JPSU!=='undefined'?JPSU:[]).forEach(j=>{if(j.hq&&/[〒都道府県市区町村]/.test(j.hq)){const a=get(j.n);if(a)a.c.add('日本')}})}catch(e){}
     try{[(typeof AIWD!=='undefined'?AIWD:[]),(typeof STARTUPS!=='undefined'?STARTUPS:[])].forEach(L=>L.forEach(x=>{const a=get(x.name);if(a){a.ai=true;a.aik=true}}))}catch(e){}
-    try{(typeof HQ!=='undefined'?HQ:[]).forEach(h=>{const a=get(h[0]);if(!a)return;if(h[1])a.c.add(h[1]);(h[4]||[]).forEach(t=>{if(t==='AI'){a.ai=true;a.aik=true}if(t==='半導体')a.semi=true})})}catch(e){}
+    try{(typeof HQ!=='undefined'?HQ:[]).forEach(h=>{const a=get(h[0]);if(!a)return;if(h[1])a.c.add(h[1]);(h[4]||[]).forEach(t=>{if(t==='AI'){a.ai=true;a.aik=true}if(t==='半導体')a.semi=true;if(IND.indexOf(t)>=0)a.ind.add(t)})})}catch(e){}
     return ATTR=m;
   }
-  const attrOf=(name,idsOrNode)=>{const m=attrs(),a=m.get(nz(name));let r=a?{c:new Set(a.c),ai:a.ai,aik:a.aik,semi:a.semi}:{c:new Set(),ai:false,aik:false,semi:false};
+  const attrOf=(name,idsOrNode)=>{const m=attrs(),a=m.get(nz(name));let r=a?{c:new Set(a.c),ai:a.ai,aik:a.aik,semi:a.semi,ind:new Set(a.ind)}:{c:new Set(),ai:false,aik:false,semi:false,ind:new Set()};
     const code=idsOrNode&&idsOrNode.code;if(code&&/^jp_/.test(code))r.c.add('日本');return r};
   /* 質問の条件(国・AI)。"以外" "除く" がつくとその条件を逆にする */
   const CWORDS=[['オランダ','オランダ'],['日本','日本|国内|ジャパン'],['米国','米国|アメリカ|米企業|米国内'],['中国','中国|チャイナ'],['インド','インド'],['英国','英国|イギリス|UK'],['フランス','フランス'],['ドイツ','ドイツ'],['韓国','韓国'],['イスラエル','イスラエル'],['シンガポール','シンガポール'],['カナダ','カナダ'],['台湾','台湾']];
@@ -154,6 +156,7 @@
   function stripFilterWords(q){let T=q.normalize('NFKC');
     CWORDS.forEach(([c,re])=>{T=T.replace(new RegExp('(?:'+re+')(?:企業|会社|系|発)?(?:以外|を除く|を除いた|じゃない|ではない|の)?','g'),'　')});
     T=T.replace(/半導体(?:企業|会社|メーカー|関連|系)?(?:以外|を除く)?/g,'　');
+    IND.forEach(v=>{T=T.replace(new RegExp('(?:'+INDRE[v]+')(?:企業|会社|機関|メーカー|関連|系)?(?:以外|を除く)?','g'),'　')});
     return T.replace(/(?:AI|人工知能)(?:企業|会社|スタートアップ|系|関連)(?:だけ|のみ)?(?:以外|を除く)?/g,'　')}
   function parseFilter(q){
     const f=[];const T=q.normalize('NFKC');
@@ -163,20 +166,22 @@
     const ai=T.match(/(?:AI|エーアイ|人工知能)(?:企業|会社|スタートアップ|系|関連)?(?:だけ|のみ)?(以外|を除く|じゃない|ではない)?/);
     if(ai&&/(AI|人工知能)(企業|会社|スタートアップ|系|関連)/.test(T))f.push({t:'ai',neg:!!ai[1]});
     const sm=T.match(/半導体(?:企業|会社|メーカー|関連|系)?(以外|を除く)?/);if(sm)f.push({t:'semi',neg:!!sm[1]});
+    IND.forEach(v=>{const m=T.match(new RegExp('(?:'+INDRE[v]+')(?:企業|会社|機関|メーカー|関連|系)(以外|を除く)?'));if(m)f.push({t:'ind',v,neg:!!m[1]})});
     return f;
   }
-  const FLT_UNSUP=q=>(q.match(/ヘルスケア|医療|金融|フィンテック|ロボット|自動車|エネルギー|ゲーム/)||[])[0]||'';
+  const FLT_UNSUP=q=>(q.match(/フィンテック|ロボット|自動車|ゲーム/)||[])[0]||'';
   /* 1件を判定: 'ok'=当てはまる / 'no'=印があり当てはまらない / 'unk'=印がない */
   function fltJudge(f,name,node){
     const a=attrOf(name,node);let unk=false,bad=false;
     f.forEach(x=>{
       if(x.t==='c'){if(!a.c.size){unk=true;return}const has=a.c.has(x.v);if(x.neg?has:!has)bad=true}
+      else if(x.t==='ind'){if(a.ind.has(x.v)){if(x.neg)bad=true}else unk=true}
       else if(x.t==='semi'){if(a.semi){if(x.neg)bad=true}else unk=true}
       else{ if(a.ai){if(x.neg)bad=true}else if(a.aik){if(!x.neg)bad=true}else unk=true}});
     return bad?'no':(unk?'unk':'ok');
   }
   let FLT=[],FLTSTAT=null;
-  const fltLabel=f=>f.map(x=>x.t==='c'?`国=${x.neg?'「'+x.v+'」以外':x.v}`:x.t==='semi'?`${x.neg?'半導体企業以外':'半導体企業'}`:`${x.neg?'AI企業以外':'AI企業'}`).join(' かつ ');
+  const fltLabel=f=>f.map(x=>x.t==='c'?`国=${x.neg?'「'+x.v+'」以外':x.v}`:x.t==='semi'?`${x.neg?'半導体企業以外':'半導体企業'}`:x.t==='ind'?`${x.v}${x.neg?'以外':'の企業'}`:`${x.neg?'AI企業以外':'AI企業'}`).join(' かつ ');
   /* 条件で絞る(絞らない質問は何もしない)。items: [{name,node,v}] → 当てはまるものだけ返し、集計を FLTSTAT に足す */
   function fltApply(items){
     if(!FLT.length)return items;
