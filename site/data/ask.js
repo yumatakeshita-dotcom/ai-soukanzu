@@ -146,7 +146,7 @@
     try{(typeof HQ!=='undefined'?HQ:[]).forEach(h=>{const a=get(h[0]);if(!a)return;if(h[1])a.c.add(h[1]);(h[4]||[]).forEach(t=>{if(t==='AI'){a.ai=true;a.aik=true}if(t==='半導体')a.semi=true})})}catch(e){}
     return ATTR=m;
   }
-  const attrOf=(name,idsOrNode)=>{const m=attrs(),a=m.get(nz(name));let r=a?{c:new Set(a.c),ai:a.ai,aik:a.aik}:{c:new Set(),ai:false,aik:false};
+  const attrOf=(name,idsOrNode)=>{const m=attrs(),a=m.get(nz(name));let r=a?{c:new Set(a.c),ai:a.ai,aik:a.aik,semi:a.semi}:{c:new Set(),ai:false,aik:false,semi:false};
     const code=idsOrNode&&idsOrNode.code;if(code&&/^jp_/.test(code))r.c.add('日本');return r};
   /* 質問の条件(国・AI)。"以外" "除く" がつくとその条件を逆にする */
   const CWORDS=[['日本','日本|国内|ジャパン'],['米国','米国|アメリカ|米企業|米国内'],['中国','中国|チャイナ'],['インド','インド'],['英国','英国|イギリス|UK'],['フランス','フランス'],['ドイツ','ドイツ'],['韓国','韓国'],['イスラエル','イスラエル'],['シンガポール','シンガポール'],['カナダ','カナダ'],['台湾','台湾']];
@@ -204,17 +204,35 @@
   /* 名前のない質問(「日本のAI企業に出資しているのは誰」など): 国・AIの印がある会社だけを対象に、出資の線を並べる。印がない会社の数も出す */
   function namelessAnswer(q,intent){
     const toward=!/が(?:出資|投資)(?:して|し)(?:いる|た)(?:企業|会社|先)|(?:出資|投資)している(?:企業|会社|先)/.test(q)||/(?:に|へ)(?:出資|投資)|株主|出資者|投資家|誰が|誰/.test(q);
-    FLTSTAT={ok:0,no:0,unk:[]};const tgt=new Set();
-    G.nodes.forEach((n,i)=>{if(n.t==='p'||n.t==='i')return;if(!G.adj[i]||!G.adj[i].some(([k,ei])=>isInv(G.edges[ei])))return;
-      const j=fltJudge(FLT,n.n,n);if(j==='ok'){FLTSTAT.ok++;tgt.add(i)}else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
+    FLTSTAT={ok:0,no:0,unk:[]};const tgt=new Set(),seen=new Set();
+    const HA=holdAll(),holdNames=new Set();HA.forEach(c=>{holdNames.add(nz(c.name));if(c.en)holdNames.add(nz(c.en))});
+    const seenJ=new Map();
+    G.nodes.forEach((n,i)=>{if(n.t==='p'||n.t==='i')return;if(!(G.adj[i]&&G.adj[i].some(([k,ei])=>isInv(G.edges[ei])))&&!holdNames.has(nz(n.n)))return;
+      const j=fltJudge(FLT,n.n,n);seenJ.set(nz(n.n),j);if(j==='ok'){FLTSTAT.ok++;tgt.add(i)}else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
     const E=[];G.edges.forEach(e=>{if(!isInv(e))return;const t=toward?e.b:e.a;if(tgt.has(t))E.push(e)});
-    FACTS.push({h:'条件に当てはまる会社の出資'});
-    E.sort((x,y)=>(isPast(x)?1:0)-(isPast(y)?1:0)||G.adj[toward?y.b:y.a].length-G.adj[toward?x.b:x.a].length);
-    let h=`<p class="ask-who"><b>${toward?'条件に当てはまる会社への出資者':'条件に当てはまる会社の出資先'}</b> <small>(印のある会社${tgt.size}社・出資の線${E.length}本)</small></p>`+fltNote();
-    if(!E.length)return {html:h+'<p>条件に当てはまると確かめられた出資は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
-    h+=`<ul>${E.slice(0,30).map(e=>{const a=toward?e.b:e.a,anchor=new Set([a]);return row(e,anchor).replace('<li>',`<li><small>${toward?'出資先':'出資元'}: <b>${esc(G.nodes[a].n)}</b> ←→ </small>`)}).join('')}</ul>`;
-    if(E.length>30)h+=`<p class="ask-note">ほか${E.length-30}本。会社の名前を入れて聞くと、その会社の分が全部出ます。</p>`;
-    h+=`<p class="ask-note">国・AIの印がある会社だけを対象にしています。印がない会社は、上の「印がない会社の数」のとおり、含まれていません(推測で当てはめていません)。</p>`;
+    /* 大株主の表: 表の会社が条件に当てはまるもの(名前で照らす) */
+    const H=[];
+    if(!toward)HA.forEach(c=>c.rows.forEach(r=>{if(fltJudge(FLT,r.holder,null)==='ok')H.push({c,r})}));
+    else HA.forEach(c=>{let j=seenJ.get(nz(c.name));if(j===undefined&&c.en)j=seenJ.get(nz(c.en));if(j===undefined){j=fltJudge(FLT,c.name,null);if(j==='ok'){FLTSTAT.ok++}else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(c.name)}
+      if(j==='ok')c.rows.forEach(r=>H.push({c,r}))});
+    const hn=new Set(H.map(x=>nz(x.c.name)+'|'+nz(x.r.holder)));
+    const E2=E.filter(e=>!hn.has(nz(G.nodes[e.b].n)+'|'+nz(G.nodes[e.a].n)));
+    const hmode=toward?'of':'by';
+    const sure=c=>c==='公式'||c==='開示'||c==='o'||c==='f';
+    const cfOf=src=>{let best='';const rk={'公式':5,'o':5,'開示':4,'f':4,'本人':3,'s':3,'報道':2,'r':2,'推定':1,'e':1};(src||[]).forEach(k=>{try{if(typeof DS!=='undefined'&&DS[k]){const c=dsCf(k);if((rk[c]||0)>(rk[best]||0))best=c}}catch(x){}});return best};
+    const T={A:[],B:[],C:[]};
+    E2.forEach(e=>T[isPast(e)?'C':(sure(cfOf(e.src))?'A':'B')].push({e}));
+    H.forEach(x=>{const S=segsOf(x.r);T[(S.length&&S.every(y=>y.k==='過去'))?'C':(sure(cfOf(x.r.src))?'A':'B')].push({h:x})});
+    const total=E2.length+H.length;
+    FACTS.push({h:'条件に当てはまる会社の出資・大株主'});
+    const titles={A:'今の持ち分(公式・開示で確かめたもの)',B:'今も持っているかは未確認',C:'過去(買収・売却などで終わったとみられるもの)'};
+    let h=`<p class="ask-who"><b>${toward?'条件に当てはまる会社への出資者':'条件に当てはまる会社の出資先'}</b> <small>(印のある会社${FLTSTAT.ok}社・出資の線${E2.length}本・大株主の表${H.length}行)</small></p>`+fltNote();
+    if(!total)return {html:h+'<p>条件に当てはまると確かめられた出資・大株主は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
+    ['A','B','C'].forEach(k=>{const L=T[k];if(!L.length)return;FACTS.push({h:titles[k]});
+      h+=`<h4>${titles[k]}<span>${L.length}件</span></h4><ul>${L.slice(0,20).map(x=>{
+        if(x.e){const a=toward?x.e.b:x.e.a;return row(x.e,new Set([a])).replace('<li>',`<li><small>${toward?'出資先':'出資元'}: <b>${esc(G.nodes[a].n)}</b> ←→ </small>`)}
+        return holdLi(x.h,hmode).replace('<li>',toward?`<li><small>${esc(HOLD_NAME[x.h.c.key]||x.h.c.name)} の大株主: </small>`:`<li><small>${esc(x.h.r.holder)} が大株主になっている会社: </small>`)}).join('')}</ul>${L.length>20?`<p class="ask-note">ほか${L.length-20}件。会社の名前を入れて聞くと全部出ます。</p>`:''}`});
+    h+=`<p class="ask-note">国・業種の印がある会社だけを対象にしています。印がない会社は、上の数のとおり含まれていません(推測で当てはめていません)。</p>`;
     return {html:h,ok:true,facts:FACTS.slice(0)};
   }
 
