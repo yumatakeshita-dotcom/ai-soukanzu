@@ -339,8 +339,17 @@ def ask_test_rows():
         return [('OK', '質問欄の自動試験', '(この環境では動かせないため見ていません)')]
     last = [l for l in out.strip().split('\n') if l.startswith('質問欄の試験')]
     ng = [l.strip() for l in out.split('\n') if l.startswith('NG ') or l.startswith('      ')][:6]
+    nd = [l for l in out.split('\n') if l.startswith('時点の記載なしの行')]
+    nd_txt = (' / ' + nd[-1]) if nd else ''
+    if nd:  # 前回との差も出す(増えたら知らせるだけ。2026/12/29追加)
+        try:
+            sj2 = json.load(open(snap, encoding='utf-8'))
+            if sj2.get('prev_nodate_sum') is not None:
+                nd_txt += '(前回 %s行)' % sj2['prev_nodate_sum']
+        except Exception:
+            pass
     if r.returncode == 0:
-        return [('OK', '質問欄の自動試験', last[-1] if last else '合格')]
+        return [('OK', '質問欄の自動試験', (last[-1] if last else '合格') + nd_txt)]
     diff = ''
     try:  # 前回の記録と比べて、新しくずれた質問と、前回から続くものを分ける(2026/12/29追加)
         sj = json.load(open(snap, encoding='utf-8'))
