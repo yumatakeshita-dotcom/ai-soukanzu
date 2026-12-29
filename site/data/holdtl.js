@@ -85,6 +85,29 @@ function htRenderChg(){
   const rows=L.map(r=>`<tr><td data-l="会社">${esc(r.co)}</td><td data-l="株主"><b>${esc(r.h)}</b></td><td data-l="前">${fm(r.a)}<br><span class="meta">${esc(r.ad)}</span></td><td data-l="今">${fm(r.b)}<br><span class="meta">${esc(r.bd)}</span></td><td data-l="株数の増減"><b style="color:var(${r.p>=0?'--active':'--deal'})">${r.p>=0?'+':''}${r.p.toFixed(1)}%</b></td><td data-l="ひとこと">${esc(r.n)}</td></tr>`).join('');
   return `<p class="note"><b>株数そのものが増えた・減った行だけ</b>を、変化が大きい順に並べています。株数が同じで割合だけ動いた行(会社の発行済み株式数が変わっただけ)と、Vanguardのように名義が組み替わった行は、売買ではないので入れていません。前と今の両方の時点で株数が公式資料にあるものだけです。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>前</th><th>今</th><th>株数の増減</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
+/* 「載った・消えた」。種類: a=名義の組み替え(売却ではない) b=表の基準(5%以上など)を下回った・載らなくなっただけ(売ったとは限らない) c=株数が減った(売却など。両方の株数が公式資料にある) d=新しく載った */
+const HT_NE_K={a:['名義の組み替え','var(--deal)','売って減ったのではありません'],b:['表に載らなくなっただけ','var(--deal)','売ったとは限りません(5%以上などの表の基準を下回った、または名義が変わったため)'],c:['株数が減った','var(--active)','株数そのものが減っています(売却など。理由は資料にあるものだけ書く)'],d:['新しく載った','var(--active)','']};
+const HT_NE=[
+ ['a','Nvidia','Vanguard','2025年5月の委任状 8.36%、2025/12/31の13G/Aで9.32%','2026/3/26の13G/Aで、2026/3/13時点は0%と報告(社内再編のため)。2026年の委任状の表の名義は Vanguard Capital Management 7.31%','2026/1/12のVanguardの社内再編。保有が別の名義に分かれて報告されるようになった。'],
+ ['a','Microsoft','Vanguard','2025年10月の委任状 The Vanguard Group 664,882,153株(8.95%)','2026年の委任状の名義は Vanguard Capital Management LLC 7.48%','名義が変わっただけ。'],
+ ['a','Meta','Vanguard','2025年4月の委任状 A種 186,347,527株(8.5%)','2026年4月の委任状の表には載らず(2026/3/27の13G/Aで2026/3/13時点は0%)。Vanguard Capital Management が別に A種163,839,861株(7.49%、2026/3/31時点、4/30の届け出)','2026/1/12の社内再編で別の名義に分かれた。'],
+ ['a','Tesla','Vanguard','2025年9月の委任状 The Vanguard Group 229,805,491株(6.9%)','2026年10月の委任状(2026/9/30現在)は Vanguard Capital Management 5.3%','名義が変わった。'],
+ ['a','Micron Technology','Vanguard','2025年11月の委任状 The Vanguard Group 94,984,500株(8.4%)','2026年の委任状は Vanguard Capital Management 84,297,629株(7.4%、2026/3/31時点)','名義が変わった。株数の差は、他の部門の分が別に報告されている可能性があるが、表からはわからない。'],
+ ['a','Super Micro Computer','The Vanguard Group','2025年4月の委任状 61,946,070株(10.4%)、2026年3月 68,848,777株(11.5%)','2026年8月の書類では Vanguard Capital Management 5.8%・Vanguard Portfolio Management 5.0%に分かれた','名義が2つに分かれた。'],
+ ['b','Alphabet','Vanguard','2025年4月の委任状 A種 493,782,758株(8.5%)','2026年4月の委任状の5%超の表には載らず','表に載らなくなった理由は表からはわからない(名義の組み替えか、基準を下回ったか)。'],
+ ['b','Tesla','BlackRock','2025年9月の委任状 188,797,465株(5.7%)','2026年4月の10-K/Aは同じ株数で5.0%、2026年10月の委任状の5%以上の表には載らず','株数が同じで割合が5%に下がっただけ。売ったのではない。'],
+ ['b','TSMC','BlackRock','2022年2月末 1,317,566,696株(5.08%)、2024年2月末 1,320,767,102株(5.09%)','2026年2月末の20-Fの5%以上の表には載らず','5%以上の表の基準を下回った(または載らなくなった)。売ったかどうかは表からはわからない。'],
+ ['c','ルネサス','INCJ','2017/6/19 1,152,917,000株(69.15%)','2023/11/14 0株','売出しなどで全株を手放した(会社の公式発表)。'],
+ ['c','出光興産','日章興産','2025/3/31 127,593,280株(10.39%)','2026/3/31 109,520,390株(8.97%)','株数が約14%減。有価証券報告書に「主要株主ではなくなった」と記載。'],
+ ['c','キオクシア','東芝','2025/3/31 164,489,000株(30.50%)','2026/3/31 96,050,140株(17.59%)','株数が約42%減(有価証券報告書の大株主の表)。'],
+ ['d','Intel','米国政府','2025/8/22の発表で433,323,000株を取得する合意(当時の発行済み株式の9.9%相当)','2026年3月の委任状の5%以上の表で8.4%','Intelが新しく株を出して米国政府が取得した(取得の時期と仕組みは、会社の公式発表・10-Kで確認)。']
+];
+function htRenderNe(){
+  const esc=kkEsc,K=HT_NE_K;
+  const leg=Object.keys(K).map(k=>`<div class="ht-s"><span class="ht-b" style="border-color:${K[k][1]};color:${K[k][1]}">${K[k][0]}</span> ${K[k][2]?esc(K[k][2]):'株主の表に初めて載った'}</div>`).join('');
+  const rows=HT_NE.map(r=>`<tr><td data-l="会社">${esc(r[1])}</td><td data-l="株主"><b>${esc(r[2])}</b></td><td data-l="種類"><span class="ht-b" style="border-color:${K[r[0]][1]};color:${K[r[0]][1]}">${K[r[0]][0]}</span></td><td data-l="前">${esc(r[3])}</td><td data-l="今">${esc(r[4])}</td><td data-l="ひとこと">${esc(r[5])}</td></tr>`).join('');
+  return `<p class="note"><b>「表から消えた」は「売った」ではありません。</b>理由を4つに分けて書いています。</p>${leg}<table class="ht ht-ne"><thead><tr><th>会社</th><th>株主</th><th>種類</th><th>前</th><th>今</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
 function htRenderCmp(){
   if(htSort==='chg')return `<div class="htbar">${htSortSel()}</div>`+htRenderChg();
   const esc=kkEsc;let L=htCmp();
@@ -152,7 +175,7 @@ function htRender(){
   const mbtn=(m,lb)=>`<button type="button" data-hm="${m}" aria-pressed="${htMode===m}">${lb}</button>`;
   FEEDEL.innerHTML=`<style>
 .ht{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}.ht th,.ht td{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
-.ht th:nth-child(1){width:16%}.ht th:nth-child(3){width:30%}.ht-h{margin:16px 0 6px;font-size:15px}.ht-s{margin:0 0 6px}
+.ht-ne{table-layout:auto}.ht-ne th:nth-child(n){width:auto}.ht th:nth-child(1){width:16%}.ht th:nth-child(3){width:30%}.ht-h{margin:16px 0 6px;font-size:15px}.ht-s{margin:0 0 6px}
 .ht-b{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;border:1px solid var(--line);white-space:nowrap}
 .ht-now{background:var(--active);color:var(--bg);border-color:var(--active)}.ht-past{background:var(--deal);color:var(--bg);border-color:var(--deal)}.ht-pt{background:none}
 .ht-src a{display:inline-block;margin-bottom:3px}.htbar{margin:6px 0 10px}.htm button{margin-right:6px}.htm button[aria-pressed="true"]{background:var(--fg);color:var(--bg)}.htbar select{max-width:100%}
@@ -161,8 +184,8 @@ function htRender(){
 <p class="note">会社ごとに、大株主の持ち分の移り変わりを表にしました。「今の持ち分」は最新の開示、「過去の持ち分」は今は載っていない分、「時点」は年ごとの数字の比べです。どれも公式の資料で確かめたものだけで、出典も付けています。株数が同じで割合だけ変わっているときは、分母(発行済み株式数)の違いです。</p>
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
-<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htRenderCmp()}</div>`;
+<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htMode==='ne'?htRenderNe():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
