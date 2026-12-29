@@ -174,6 +174,12 @@ def main():
         import twm_hist
     except Exception as e:
         print('台湾の月次の履歴は今回は作れませんでした:', e)
+    # 大株主の「確認待ち」(委任状・年次報告書・大量保有報告書の新着。2026/12/29追加)。失敗しても止めない
+    try:
+        import holders_watch
+        holders_watch.main(U)
+    except Exception as e:
+        print('株主の確認待ちは今回は見られませんでした:', e)
     # 売上ペースの新しい公式発表の候補(2026/12/24追加)。失敗しても開示ウォッチは止めない
     try:
         import runrate_watch

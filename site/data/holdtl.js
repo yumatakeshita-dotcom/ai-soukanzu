@@ -106,7 +106,9 @@ function htRenderNe(){
   const esc=kkEsc,K=HT_NE_K;
   const leg=Object.keys(K).map(k=>`<div class="ht-s"><span class="ht-b" style="border-color:${K[k][1]};color:${K[k][1]}">${K[k][0]}</span> ${K[k][2]?esc(K[k][2]):'株主の表に初めて載った'}</div>`).join('');
   const rows=HT_NE.map(r=>`<tr><td data-l="会社">${esc(r[1])}</td><td data-l="株主"><b>${esc(r[2])}</b></td><td data-l="種類"><span class="ht-b" style="border-color:${K[r[0]][1]};color:${K[r[0]][1]}">${K[r[0]][0]}</span></td><td data-l="前">${esc(r[3])}</td><td data-l="今">${esc(r[4])}</td><td data-l="ひとこと">${esc(r[5])}</td></tr>`).join('');
-  return `<p class="note"><b>「表から消えた」は「売った」ではありません。</b>理由を4つに分けて書いています。</p>${leg}<table class="ht ht-ne"><thead><tr><th>会社</th><th>株主</th><th>種類</th><th>前</th><th>今</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>`;
+  const pe=(typeof HOLDPEND!=='undefined'?HOLDPEND:[]);
+  const pend=pe.length?`<h3 class="ht-h">確認待ち(新しく出た書類。まだ表には入れていません)</h3><p class="note">毎週の開示ウォッチが見つけた委任状・年次報告書・大量保有報告書です。書類を開いて株主の表を公式資料で確かめてから、上の表に足します。</p><table class="ht"><thead><tr><th>会社</th><th>書類</th><th>提出日</th><th>状態</th></tr></thead><tbody>${pe.map(r=>`<tr><td data-l="会社">${esc(r.co)}</td><td data-l="書類"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.what)}</a></td><td data-l="提出日">${esc(r.d)}</td><td data-l="状態">${esc(r.status)}</td></tr>`).join('')}</tbody></table>`:'';
+  return `<p class="note"><b>「表から消えた」は「売った」ではありません。</b>理由を4つに分けて書いています。</p>${leg}<table class="ht ht-ne"><thead><tr><th>会社</th><th>株主</th><th>種類</th><th>前</th><th>今</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>${pend}`;
 }
 function htRenderCmp(){
   if(htSort==='chg')return `<div class="htbar">${htSortSel()}</div>`+htRenderChg();
