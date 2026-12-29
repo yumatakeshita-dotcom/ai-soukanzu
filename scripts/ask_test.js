@@ -1,5 +1,6 @@
 // 質問欄の自動試験(2026/12/29)。よく聞かれそうな質問で、答えの正しさと「今」と「過去」の分け方を確かめる。
 // 使い方: npm run ask-test   (npm run check の最後にも動く)  失敗したら NG の行に理由が出る。
+// 公開サイトに対して動かす: ASK_URL=https://kigyo-relmap.yuma-takeshita.workers.dev/ node scripts/ask_test.js
 // 直し方: データを足して答えが変わったときは、cases の期待を足す(消さない)。決まりごと(invariants)は変えない。
 const {chromium}=require('playwright');const {start}=require('./serve');
 /* [質問, {has:[含む言葉], not:[含まない言葉], head:先頭の名前, none:true(名前が見つからない答え)}] */
@@ -83,9 +84,9 @@ function invariants(html){
   });
   return errs;
 }
-(async()=>{const srv=await start(8124);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});
+(async()=>{const LIVE=process.env.ASK_URL;const srv=LIVE?{close(){}}:await start(8124);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});
  const pg=await b.newPage({viewport:{width:1280,height:900}});const perr=[];pg.on('pageerror',e=>perr.push(e.message));
- await pg.goto('http://localhost:8124/',{waitUntil:'load',timeout:120000});await pg.waitForTimeout(5000);
+ await pg.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await pg.waitForTimeout(5000);
  let bad=0;
  for(const [q,ex] of CASES){
   const r=await pg.evaluate(async([q,inv])=>{const a=await window.__askTest.answer(q);const d=document.createElement('div');d.innerHTML=a.html;
