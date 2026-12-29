@@ -371,6 +371,20 @@ def publish_rows():
         return [('OK', '共有リンクへの出し忘れ', '(確認できませんでした: %s)' % str(ex)[:60])]
 
 
+def delist_rows():
+    """上場廃止の照合(2026/12/30追加)。日本取引所グループの上場廃止銘柄一覧(公式)と相関図の日本の会社を、会社名と証券コードの両方で照らす。読むだけ。
+    新しい該当があれば「注意」(公式の発表を開いて確かめてから ask.js の DELISTED と delist_check.py の KNOWN に足す)。読めないときはOK扱い"""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        import delist_check as dc
+        h = dc.check()
+        if not h:
+            return [('OK', '上場廃止の照合', '新しい該当はありません(公式の一覧と、会社名・証券コードの両方が合うもの)')]
+        return [('注意', '上場廃止の照合', '%d件: %s。公式の発表を開いて確かめてから、印を足してください' % (len(h), ' / '.join('%s %s(%s)' % (x[0], x[1], x[2]) for x in h[:5])))]
+    except Exception as ex:
+        return [('OK', '上場廃止の照合', '(読めませんでした: %s)' % str(ex)[:60])]
+
+
 def revlines_rows():
     """向きが逆の疑いの線の一覧(site/data/revlines.js)を毎朝作り直し、変わったかを1行にする(2026/12/29追加)。新しい定期タスクは作らない。
     scripts/rev_export.js(自動で作るファイルなので、書き換えてよい。元の相関図のデータは変えない)。変わったら共有リンクにも公開が必要(注意で知らせる)。
@@ -532,6 +546,7 @@ def main():
     rows += stopped_agents(now)
     rows += hold_rows()
     rows += revlines_rows()
+    rows += delist_rows()
     rows += publish_rows()
     rows += ask_test_rows()
     md = to_md(now, rows)
