@@ -185,8 +185,10 @@ function htOutAuto(){
       const off=cfs.filter(x=>['o','f','s','公式','開示','本人'].includes(x.c));
       if(!off.length)return;
       const dd=String(e.d||'');
-      const pm=/報道/.test(dd)?null:dd.match(/(?:約|最大)?\d+(?:\.\d+)?%/);
-      rows.push({co:k,name:tgt.name,pct:pm?pm[0]:'割合は公表なし',label:/報道/.test(e.label||'')?'出資':(e.label||'出資'),since:e.since,d:String(e.d||'').replace(/^\(\d{4}\/\d+\/\d+、出典で確認:\s*/,'(').slice(0,200),src:off.map(x=>x.k)});
+      const ptd=dd.indexOf('【時点】'),tail=ptd>=0?dd.slice(ptd):'';
+      const base=/報道/.test(dd)?(tail&&!/報道/.test(tail)?tail:''):dd;  /* 報道の言葉が混ざる説明からは出さない。【時点】以降が公式の記載だけならそこから出す */
+      const pm=base?base.match(/(?:約|最大)?\d+(?:\.\d+)?%/):null;
+      rows.push({co:k,name:tgt.name,pct:pm?pm[0]+(/Class|クラス|A種|B種|議決権/.test(base)?'(種類・議決権の割合の記載を含む。説明を見てください)':''):'割合は公表なし',label:/報道/.test(e.label||'')?'出資':(e.label||'出資'),since:e.since,d:String(e.d||'').replace(/^\(\d{4}\/\d+\/\d+、出典で確認:\s*/,'(').slice(0,200),src:off.map(x=>x.k)});
     });
   });
   return rows;
