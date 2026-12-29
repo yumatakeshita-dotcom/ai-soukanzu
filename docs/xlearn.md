@@ -17,3 +17,4 @@
   - Moonshot(Kimi)は、Hugging Face の https://huggingface.co/moonshotai を毎回開き、新しいモデルのページ(発表日・内容が書いてあるもの)があるかを見る。無ければ載せない(集計サイトだけの Kimi は載せない)。
   - Geminiが使えない日の検索語の例: `new AI model release 日付`、`<会社名> new model official announcement 日付`、`<会社名> huggingface new model 日付`。出てきた集計サイトは手がかりだけにし、公式ページを自分で開いて確かめたものだけ載せる。
   - Xの本人投稿での確かめ: ログインなしでは `x_check.py @名前`(プロフィール一覧)は読めず、投稿の埋め込みしか確かめられない。投稿のURLが分かっている場合だけ `python3 scripts/x_check.py 投稿URL` を使う。URLが分からなければ使わない。
+- 2026/12/29: `scan` が Hugging Face の公式API(models?author=、12組織・1組織4秒あけ)も見る。429で読めない組織は `inbox/xlearn/scan_failed.log` に記録するだけ(無理に回避しない)。sources.txt に Anthropic のdocs、DeepMind、Cognition、Mistral docs を足した(読めなければ同じログに記録)。scan の候補は発表日と内容を、HFのモデルカード・公式ページを開いて確かめてから載せる。

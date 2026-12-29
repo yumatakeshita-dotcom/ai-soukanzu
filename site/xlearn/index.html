@@ -20,7 +20,7 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/27 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/29 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
@@ -42,6 +42,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>Tencentが、誰でも重みをダウンロードできる形(オープンウェイト)で出した大きめのAIモデルです。全体は2200億ですが、実際に動くのは1回あたり120億分だけなので、大きさのわりに軽く動かせる作りです(モデルカードの説明)。写真などの画像を読み込めて、文脈は約100万トークンまで扱えます。前のHy4 flashより、資料づくり・文書・表計算、ウェブの画面を組み立てる作業、パソコン操作が強くなったとあります。OSWorld 2.1の74.9%はTencent自身の測定値(公式の自社発表)で、第三者の確認はまだ見ていません。ライセンスは「Tencent Hy License」(Apache 2.0などではない独自のもの)で、商用利用の前に条文の確認が必要です。INT4(軽量版)も同時に公開されています。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>Hugging Faceの「tencent/Hy4.1-flash」のページを開き、モデルカードのQuickstart(Transformers)の例を使う</li><li>自分のサーバーで動かす場合は、モデルカードにあるvLLMまたはSGLangの手順でサーバーを立て、OpenAI互換のAPIとして呼び出す</li><li>軽く試すなら、軽量版「Hy4.1-flash-INT4」を使う</li></ol><p class="note">手順は公式モデルカードの目次・見出しで確かめたもの。実際に動かしてはいません。モデルを動かすには大きなGPUが必要と思われますが、必要な台数はまだ確認していません(未確認)。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://huggingface.co/tencent/Hy4.1-flash" rel="noopener" target="_blank">Hugging Face モデルカード(Tencent公式)</a><a href="https://huggingface.co/tencent/Hy4.1-flash-INT4" rel="noopener" target="_blank">Hugging Face 軽量版(INT4)</a></div>
+</article>
+<article class="card" data-co="NVIDIA">
+<div class="meta"><span class="co">NVIDIA</span><span class="kind">新モデル</span><span>2026-12-22</span><span class="cf cf-公式">公式</span></div>
+<h2>NVIDIAが小型モデル Dory2.0(40億パラメータ)を公開。同じ部分を繰り返し通して考える回数を、使うときに変えられる</h2><p class="en">NVIDIA-Nemotron-Labs-Dory2.0-4B (looped language model, Hugging Face model card)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Hugging Faceのモデルカード(NVIDIA公式)より:「Dory2.0は、NVIDIAが開発した40億パラメータの『ループ型』言語モデルです。ゲート付きデルタ積(GDP)と注意機構を組み合わせた構造で、『Elastic Latent Recurrence』という方法で学習されています。共有ブロックの層を繰り返し通すことで、パラメータを増やさずに1語あたりの計算量を増やします。ループの回数は推論時に変えられ、1つのモデルでさまざまな計算予算に対応できます。」リリース日は2026年12月22日、ライセンスは OpenMDW-1.1、英語のみ、文脈は最大256Kトークンと書かれています。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>小さなモデルを大きなモデルに近い精度で動かすための仕組みです。1回のループから4回のループにすると、公式の数字で AIME25(数学の試験問題)が74.8から94.6、SWE-bench Verified(コード修正)が47.1から65.5に上がるとされています。ループを増やすと、答えを出すのに書き出す文字数が減る場合があり、2ループでは多くのテストで『1問を解くコスト』が1ループより下がるとも書かれています。これらはNVIDIA自身の測定で、第三者の検証は未確認です。形式は BF16・NVFP4・GGUF が出ています(モデルカードの記載)。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Face の nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16(ほか NVFP4・GGUF)から重みを入手できる。ゲートなしで公開されている(Hugging Faceの表示)</li><li>ループ回数は1〜4を、リクエストごとに選べる(モデルカード)。実際の使い方のコードはモデルカードとNVIDIAの解説ページを参照</li></ol><p class="note">手元で動かすにはモデルを扱える開発環境が必要です。モデルカードには『Best For: 小さな容量での汎用の推論』とあります。NVIDIAのニュースとしての公式発表の有無は未確認です(研究ブログとモデルカードのみ確認)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16" rel="noopener" target="_blank">Hugging Face モデルカード(NVIDIA)</a><a href="https://research.nvidia.com/labs/nemotron/dory2.0/" rel="noopener" target="_blank">NVIDIA Research 解説ブログ</a></div>
 </article>
 <article class="card" data-co="Anthropic">
 <div class="meta"><span class="co">Anthropic</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>

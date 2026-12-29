@@ -59,6 +59,26 @@ def find(days, n):
     json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('候補', len(data.get('items', [])), '件 →', path)
 
+HF_ORGS = ['moonshotai', 'deepseek-ai', 'Qwen', 'mistralai', 'meta-llama', 'google', 'microsoft', 'nvidia', 'tencent', 'zai-org', 'openai', 'ibm-granite']
+
+def hf_scan(seen, known, first, new, fail):
+    # Hugging Faceの公式API(models?author=)で、各社の新しいモデルを見る。1社1回・待ちを入れて回数の決まりの範囲で使う(2026/12/29追加)
+    import time
+    for org in HF_ORGS:
+        url = f'https://huggingface.co/api/models?author={org}&sort=createdAt&direction=-1&limit=8'
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; relmap-checker)'})
+            rows = json.load(urllib.request.urlopen(req, timeout=25))
+        except Exception as e:
+            fail.append(['HF-API ' + org, url, str(e)[:60]]); time.sleep(2); continue
+        for r in rows:
+            href = 'https://huggingface.co/' + r['id']
+            if href in seen: continue
+            seen.add(href)
+            if not first and href not in known:
+                new.append({'company': 'HF:' + org, 'url': href, 'text': (r['id'] + ' (作成 ' + str(r.get('createdAt', ''))[:10] + ')')[:200]})
+        time.sleep(4)
+
 def scan():
     # 公式ニュースの一覧ページを開き、まだ見ていない記事を inbox/xlearn/new-日付.json に足す(見た記事は seen.txt)
     seen_p = os.path.join(D, 'seen.txt')
@@ -88,7 +108,12 @@ def scan():
             seen.add(href)
             if not first and href not in known: new.append({'company': co, 'url': href, 'text': txt[:200]})
     open(seen_p, 'w', encoding='utf-8').write('\n'.join(sorted(seen)) + '\n')
+    hf_scan(seen, known, first, new, fail)
+    open(seen_p, 'w', encoding='utf-8').write('\n'.join(sorted(seen)) + '\n')
     today = datetime.datetime.now(JST).strftime('%Y-%m-%d')
+    if fail:
+        with open(os.path.join(D, 'scan_failed.log'), 'a', encoding='utf-8') as f:
+            for c, u, e in fail: f.write(f'{today}\t{c}\t{u}\t{e}\n')
     if new:
         path = os.path.join(D, f'new-{today}.json'); k = 2
         while os.path.exists(path): path = os.path.join(D, f'new-{today}-{k}.json'); k += 1
