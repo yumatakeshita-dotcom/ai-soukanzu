@@ -5,6 +5,8 @@
    どれも、出典のページを実際に開いて、その出資が書いてあることを確かめたものだけ。
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
+ mk_tc11:['TechCrunch(2011/3/28、Stripe初の約200万ドルのラウンドにPayPal創業者のピーター・ティールとイーロン・マスクが参加と報道。9/30の続報でCollisonがラウンドの実施を認めた)','https://techcrunch.com/2011/09/30/sequoia-backed-stripe-launches-to-disrupt-the-online-payments-industry-with-a-developer-friendly-platform','r'],
+ mk_wired15:['WIRED(2015/6/22、DeepMindの初期の出資者にピーター・ティール・イーロン・マスク・ヤーン・タリンらと書く)','https://www.wired.com/story/deepmind','r'],
  sb_sr22:['ソフトバンクグループ 有価証券報告書(第43期、2023年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2022_01_ja.pdf','f'],
  sb_sr24:['ソフトバンクグループ 有価証券報告書(第45期、2025年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2024_01_ja.pdf','f'],
  sb_sr25:['ソフトバンクグループ 有価証券報告書(第46期、2026年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2025_01_ja.pdf','f'],
@@ -2895,4 +2897,6 @@ const INVSRC=[
  /* 2026/12/29 ソフトバンクグループの筆頭株主・孫正義氏の持ち株比率(時点つき。過去の行は「過去」と書く) */
  ['孫正義','ソフトバンクグループ',['sb_ir26','sb_sr25','sb_sr24','sb_sr22'],'最新 32.67%(2026年9月末現在)。時点の推移: 29.16%(2023年3月31日)→29.68%(2025年3月31日)→32.73%(2026年3月31日)→32.67%(2026年9月末)。【過去の数字は今の持ち分ではありません】株数は株式分割の前後で単純には比べられないので、比率で見る','2026/12/29'],
  ['孫正義','SoftBank Group',['sb_ir26','sb_sr25','sb_sr24','sb_sr22'],'最新 32.67%(2026年9月末現在)。時点の推移: 29.16%(2023年3月31日)→29.68%(2025年3月31日)→32.73%(2026年3月31日)→32.67%(2026年9月末)。【過去の数字は今の持ち分ではありません】株数は株式分割の前後で単純には比べられないので、比率で見る','2026/12/29'],
+ ['イーロン・マスク','Stripe',['mk_tc11'],'2011年3月の約200万ドルの初期ラウンドに参加と報道(金額・持ち分は未確認。報道ベース)','2026/12/29'],
+ ['イーロン・マスク','Google DeepMind',['mk_wired15'],'2011年ごろ、買収(2014年)前のDeepMindの初期の出資者と報道(金額・持ち分は未確認。報道ベース)','2026/12/29'],
 ];
