@@ -16,9 +16,25 @@
   const useAI=()=>{try{return location.hostname==='kigyo-relmap.yuma-takeshita.workers.dev'||localStorage.getItem('askapi')==='1'}catch(e){return false}};
   const kindOf=n=>n.t==='p'?'人':(n.code?'会社':'団体・会社');
 
+  /* ---- 向きが逆の疑いのある出資の線(2026/12/29追加)。元のデータは書き換えず、線に rv(理由の番号)を付けて、出資先・出資者の一覧から除く。除いた線は答えの終わりに理由つきで出す ---- */
+  const REV_WHY={N:'相手は株主名簿の名義(信託口・カストディなど)で、出資先ではなく株主側の記載の可能性があります',R2:'逆の向きに出典つきの線があり、この向きには出典がありません',R3:'逆の向きの線もあり、相手が出資者(VC)の側とみられます',R4:'相手が出資者(VC)の側とみられ、この向きには出典がありません'};
+  const REV_NOM=/(信託口|カストディ|Custody Bank|Master Trust|Trust & Banking|Nominee|ノミニー|Securities Co\.? ?Ltd)/i;
+  const REV_VC=/(Founders Fund|Ventures?\b|Venture Capital|Capital\b|\bFund\b|ファンド|キャピタル|Partners\b|Equity|Accel$|Sequoia|Lightspeed|Andreessen|Y Combinator)/i;
+  function markRev(G){
+    const inv=G.edges.filter(e=>e.k==='invest'||e.k==='invest2'),key={};
+    inv.forEach(e=>{(key[e.a+'>'+e.b]=key[e.a+'>'+e.b]||[]).push(e)});
+    const hs=e=>!!(e.src&&e.src.length);
+    inv.forEach(e=>{if(hs(e))return;const A=G.nodes[e.a],B=G.nodes[e.b],rev=key[e.b+'>'+e.a]||[];let w='';
+      if(REV_NOM.test(B.n))w='N';
+      else if(rev.some(hs))w='R2';
+      else if(rev.length&&REV_VC.test(B.n)&&!REV_VC.test(A.n))w='R3';
+      else if(!rev.length&&A.t==='c'&&B.t!=='p'&&REV_VC.test(B.n)&&!REV_VC.test(A.n)&&nz(B.n).indexOf(nz(A.n).slice(0,4))<0&&(G.adj[e.b]||[]).some(([j,ei])=>{const x=G.edges[ei];return x.a===e.b&&(x.k==='invest'||x.k==='invest2')}))w='R4';
+      if(w)e.rv=w});
+  }
   function index(){
     if(IDX)return IDX;G=cmBuild();
     try{if(typeof invApplySrc==='function')invApplySrc(G)}catch(e){}
+    try{markRev(G)}catch(e){}
     const m=new Map();   /* 名前(そろえたもの) → 点の番号の一覧 */
     const put=(k,i)=>{if(!k||k.length<2)return;if(!m.has(k))m.set(k,[]);const a=m.get(k);if(a.indexOf(i)<0)a.push(i)};
     G.nodes.forEach((n,i)=>{if(n.t==='f'||n.t==='i'&&!n.n)return;put(nz(n.n),i);if(n.en)put(nz(n.en),i)});
@@ -58,7 +74,8 @@
   const idset=ent=>new Set(ent.ids);
   function edgesOf(ent){const set=idset(ent),seen=new Set(),out=[];
     ent.ids.forEach(i=>G.adj[i].forEach(([j,ei])=>{if(seen.has(ei))return;seen.add(ei);out.push(G.edges[ei])}));return out}
-  const isInv=e=>e.k==='invest'||e.k==='invest2';
+  const isInvRaw=e=>e.k==='invest'||e.k==='invest2';
+  const isInv=e=>isInvRaw(e)&&!e.rv;
   const txt=e=>[e.l,e.ed,e.d].filter(Boolean).join(' ');
   /* 「過去」= 説明の先頭(今の説明の部分)が過去・売却などのとき。今の持ち分と過去の推移が両方書いてあるものは「過去」にしない */
   const core=e=>txt(e).trim().replace(/^[\(（][^)）]{0,40}出典で確認[:：]?\s*/,'');   /* 先頭の「(2026/12/29、出典で確認: 」を除く */
@@ -337,7 +354,7 @@
     /* 2つの名前: 直接の線と共通の相手 */
     if(B){
       const sa=idset(A),sb=idset(B);
-      const direct=edgesOf(A).filter(e=>sb.has(e.a)||sb.has(e.b));
+      const direct=edgesOf(A).filter(e=>(sb.has(e.a)||sb.has(e.b))&&!e.rv);
       h+=`<p class="ask-who"><b>${esc(A.name)}</b> と <b>${esc(B.name)}</b> のつながり</p>`;
       h+=direct.length?`<ul>${direct.map(e=>{FACTS.push({n:typeof cmSentence==='function'?cmSentence(e):'',t:'直接の線'});return `<li>${typeof cmSentence==='function'?esc(cmSentence(e)):''}${isPast(e)?' <b class="ask-tag ask-past">過去</b>':''}${e.y?` <small>${esc(String(e.y).slice(0,4))}年〜</small>`:''}${e.d||e.ed?`<small class="ask-memo">${esc(e.d||e.ed)}</small>`:''}${srcHtml(e)}</li>`}).join('')}</ul>`:`<p>2つのあいだの直接の線は、データに載っていません。</p>`;
       /* 一方が他方の大株主として載っているとき */
@@ -404,6 +421,9 @@
         h+=st.html;
         if(!st.n)h+=FLT.length?`<p>条件に当てはまると確かめられた出資者は、データにありません。印がない会社は、当てはまるかどうか分かりません(上の「印がない会社を見る」)。</p>`:`<p>${esc(A.name)}への出資者は、データに載っていません。</p>`;
       }
+      {const sus=all.filter(e=>isInvRaw(e)&&e.rv&&(wantOut?set.has(e.a):set.has(e.b)));
+       if(sus.length){FACTS.push({h:'向きが逆の可能性があるため除いた行'});
+        h+=`<h4>向きが逆の可能性があるため除いた行<span>${sus.length}件</span></h4><p class="ask-note">出典がなく、向きが逆(相手が出資者・株主の側)かもしれない線です。答えの一覧には入れていません。元のデータは消していません。</p><ul>${sus.map(e=>{const nm=G.nodes[wantOut?e.b:e.a].n;FACTS.push({n:nm,t:'除いた行・'+REV_WHY[e.rv]});return `<li><span class="ask-nm">${esc(nm)}</span> <small>${esc(REV_WHY[e.rv])}</small></li>`}).join('')}</ul>`}}
       if(FLT.length)h=h.replace(/(<p class="ask-who">.*?<\/p>)/,'$1'+fltNote().replace(/\$/g,'$$$$'));
       const un=FLT_UNSUP(q);if(un)h+=`<p class="ask-note">「${esc(un)}」のような業種の印は、全社分のデータがないので、条件には使っていません(上の一覧は業種で絞っていません)。</p>`;
       if(!FLT.length)h+=recentHtml(A);
@@ -464,7 +484,12 @@
     if(!ents.length)return null;
     return {ents,intent:INTENTS.indexOf(j.intent)>=0?j.intent:'summary'};
   }
-  window.__askTest={trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs};
+  window.__askTest={trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs,
+    /* 向きの確認(試験用): 除いた線の数、除かずに残った「名義が出資先」「VCとの逆向きの組」の数 */
+    revCheck:()=>{index();const inv=G.edges.filter(e=>isInvRaw(e)),key={};inv.forEach(e=>{key[e.a+'>'+e.b]=1});const hs=e=>!!(e.src&&e.src.length);
+      const keep=inv.filter(e=>!e.rv&&!hs(e));
+      return {rv:inv.filter(e=>e.rv).length,nomLeft:keep.filter(e=>REV_NOM.test(G.nodes[e.b].n)).map(e=>G.nodes[e.a].n+'→'+G.nodes[e.b].n),
+        mutLeft:keep.filter(e=>key[e.b+'>'+e.a]&&(REV_VC.test(G.nodes[e.a].n)!==REV_VC.test(G.nodes[e.b].n))&&REV_VC.test(G.nodes[e.a].n)===false).map(e=>G.nodes[e.a].n+'→'+G.nodes[e.b].n)}}};
 
   const EXEN=['Which companies does Elon Musk invest in?','Who are the shareholders of OpenAI?','Which companies invest in Anthropic?','Where does NVIDIA invest?','Sam Altman connections','Who moved from OpenAI to Anthropic?'];
   const LG=()=>String(window.LANG||'ja');
@@ -486,7 +511,7 @@
    '説明に、買収・売却・過去の持ち分などの記載があるものです。今は持っていないとみられます。':'The description mentions an acquisition, sale or past holding. Probably not held now.',
    '最近の動き':'Recent activity','本体の「毎日の更新記録」にあるものです(新しい順)。':"From the site's daily update log (newest first).",
    '本体の「毎日の更新記録」とニュースの見出しにあるものです(新しい順)。氏名が入っている記事・見出しだけを出しています(姓だけの場合は、同じ姓の別の人が図にいなくて、所属先の会社名も同じ見出しにあるものだけ。別の人を混ぜないため)。見出しは報道ベースです。':"From the site's daily update log and news headlines (newest first). Only items that contain the person's name (surname-only matches are used only when no other person with that surname is on the map and the person's company is in the same headline, so different people are not mixed up). Headlines are press-based.",
-   '時点の記載なし':'No date','(出典に年の記載なし)':'(source gives no year)','(出典を確かめ中)':'(source being checked)','出典の記録なし':'No source on record','確かさの記録なし':'No confidence mark on record','出典:':'Source:','時点の記載':'Dated in text',
+   '時点の記載なし':'No date','(出典に年の記載なし)':'(source gives no year)','向きが逆の可能性があるため除いた行':'Rows left out because the direction may be reversed','出典がなく、向きが逆(相手が出資者・株主の側)かもしれない線です。答えの一覧には入れていません。元のデータは消していません。':'These lines have no source and may point the wrong way (the other party may be the investor or shareholder). They are left out of the list above. The original data is not deleted.','相手は株主名簿の名義(信託口・カストディなど)で、出資先ではなく株主側の記載の可能性があります':'The other party is a shareholder-register nominee (trust or custody account), so this may be on the shareholder side, not an investee','逆の向きに出典つきの線があり、この向きには出典がありません':'A sourced line exists in the opposite direction; this direction has no source','逆の向きの線もあり、相手が出資者(VC)の側とみられます':'A line also exists in the opposite direction; the other party looks like the investor (VC)','相手が出資者(VC)の側とみられ、この向きには出典がありません':'The other party looks like the investor (VC) and this direction has no source','(出典を確かめ中)':'(source being checked)','出典の記録なし':'No source on record','確かさの記録なし':'No confidence mark on record','出典:':'Source:','時点の記載':'Dated in text',
    '保有・買収':'Held / acquired','出資':'Investment','買収':'Acquisition','在籍':'Members','移籍':'Moves','つながり':'Links','対立':'Conflict','取引':'Deals','取引・提携':'Deals & partnerships','出身':'Origin','共通の相手':'Common counterparties','と':'and','のつながり':' — links',
    '日付':'Date','株数':'Shares','割合':'Share','種類':'Type','記載なし':'n/a','今':'Now','時点':'As of','過去':'Past','今の持ち分':'Current holding','過去の持ち分の記載1件':'1 past holding noted','本人':'Self','公式':'Official','開示':'Filing','報道':'Press',
    '「出資の一覧」で全部見る':'See all in “Investments”','相関図を開く':'Open the map','「2社の共通のつながり」で詳しく見る':'See details in “Common ground of two companies”',
