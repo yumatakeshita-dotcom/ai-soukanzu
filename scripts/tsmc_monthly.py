@@ -41,13 +41,34 @@ def oku(n):  # 百万台湾ドル -> 億
     return f'{round(n / 100):,}億台湾ドル'
 
 
+TWSE = 'https://openapi.twse.com.tw/v1/opendata/t187ap05_L'
+
+
+def twse_note(ua):
+    """台湾証券取引所のオープンデータ(上場会社の月次売上)にある、TSMC自身の「備考」(理由)。最新の月だけ載る"""
+    try:
+        d = json.loads(get(TWSE, 'Mozilla/5.0'))
+    except Exception:
+        return None
+    for r in d:
+        if r.get('公司代號') == '2330':
+            ym = r['資料年月']  # 例 11511 = 民国115年11月
+            note = (r.get('備註') or '').strip()
+            return dict(ym=f"{int(ym[:-2]) + 1911}-{ym[-2:]}", note='' if note in ('-', '') else note)
+    return None
+
+
 def row(d, url):
     sgn = lambda x: ('+' if x >= 0 else '-') + f'{abs(x):.1f}%'
     tail = ''
     if d.get('ytd'):
         tail = f"1月からの合計は{round(d['ytd'] * 10):,}億台湾ドルで、前年同期比{sgn(d['ytd_yoy'])}。"
+    if d.get('twse_note'):
+        why = f"会社の説明(台湾証券取引所の月次売上の備考欄、原文): 「{d['twse_note']}」" + (f"(先端の製造技術の製品の需要が増えたため、の意)" if d['twse_note'] == '因先進製程產品需求增加所致。' else '')
+    else:
+        why = f"説明なし({d['year']}年{d['month']}月の月次報告は数字のみで、理由の記載なし)"
     return (f"  ['【月次】{d['year']}年{d['month']}月の売上','{oku(d['cur'])}','{oku(d['last_year'])}','{sgn(d['yoy'])}',"
-            f"'説明なし({d['year']}年{d['month']}月の月次報告は数字のみで、理由の記載なし)。前月比は{sgn(d['mom'])}。{tail}'],\n", url)
+            f"'{why}。前月比は{sgn(d['mom'])}。{tail}'],\n", url)
 
 
 def main(ua=None):
@@ -71,6 +92,11 @@ def main(ua=None):
             continue
         d.update(filed=sub['filingDate'][i], url=url)
         hist.append(d); have.add(d['ym']); added.append(d)
+    tn = twse_note(ua)
+    if tn and tn['note']:
+        for d in hist:
+            if d['ym'] == tn['ym'] and d.get('twse_note') != tn['note']:
+                d['twse_note'] = tn['note']; added.append(d)
     if not added:
         print('TSMC月次: 新しい月なし'); return
     hist.sort(key=lambda x: x['ym'])
@@ -84,7 +110,11 @@ def main(ua=None):
     rows = lines[1:]
     for d in hist:  # 履歴の全月を、まだ無い分だけ足す
         label = f"【月次】{d['year']}年{d['month']}月の売上"
-        if any(label in r for r in rows):
+        have_r = [r for r in rows if label in r]
+        if have_r:
+            if d.get('twse_note') and '台湾証券取引所の月次売上の備考欄' not in have_r[0]:
+                rows[rows.index(have_r[0])] = row(d, d['url'])[0].rstrip('\n')  # 理由が分かったので同じ月の行を書き直す
+                print('理由を足した:', label)
             continue
         rows.append(row(d, d['url'])[0].rstrip('\n'))
         print('足した:', label)
@@ -98,6 +128,9 @@ def main(ua=None):
     SRC = "['TSMC 月次の売上報告(SEC 6-K、各月の提出分)','https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1046179&type=6-K','f']"
     a = s.index(' tsmc:{p:')
     e = s.index(']]},', a)
+    if any(x.get('twse_note') for x in hist) and 'openapi.twse.com.tw' not in s[a:e + 4]:
+        s = s[:e + 1] + ",['台湾証券取引所 上場会社の月次売上(オープンデータ。備考欄は会社が提出)','https://openapi.twse.com.tw/v1/opendata/t187ap05_L','f']" + s[e + 1:]
+        e = s.index(']]},', a)
     if 'TSMC 月次の売上報告' not in s[a:e + 4]:
         s = s[:e + 1] + ',' + SRC + s[e + 1:]
     open(EARN, 'w', encoding='utf-8').write(s)
