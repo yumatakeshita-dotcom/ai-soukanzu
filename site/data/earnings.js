@@ -4729,6 +4729,27 @@ const EARN={
 };
 const EARN_CF={f:'開示',o:'公式',r:'報道'};
 function earnPending(){let n=0,c=0,t=0;for(const k in EARN){const r=EARN[k].rows||[];t+=r.length;const m=r.filter(x=>String(x[4]).indexOf('理由は未確認')===0).length;n+=m;if(m)c++;}return{rows:n,cos:c,total:t,all:Object.keys(EARN).length};}
+// 月次の売上の棒グラフ(2026/12/29追加。「【月次】○年○月の売上」の行が3つ以上ある会社だけ。数字は行の文字から読む)
+function earnMonthChart(E){
+  const pts=[];
+  (E.rows||[]).forEach(r=>{const m=/^【月次】(\d+)年(\d+)月の売上/.exec(r[0]);if(!m)return;
+    const n=x=>parseFloat(String(x||'').replace(/,/g,''));
+    const v=n(r[1]),py=n(r[2]);if(isFinite(v))pts.push({y:+m[1],m:+m[2],v:v,py:py,g:r[3]});});
+  if(pts.length<3)return '';
+  pts.sort((a,b)=>a.y*100+a.m-(b.y*100+b.m));
+  const unit=(E.rows.find(r=>/^【月次】/.test(r[0]))[1].match(/億.*$/)||['億'])[0];
+  const W=360,H=170,L=8,T=22,B=26,n=pts.length,bw=(W-L*2)/n;
+  const mx=Math.max.apply(null,pts.map(p=>Math.max(p.v,p.py||0)));
+  const y=v=>T+(H-T-B)*(1-v/mx);
+  let g='';
+  pts.forEach((p,i)=>{const x=L+i*bw+bw*.18,w=bw*.64;
+    g+=`<rect x="${x.toFixed(1)}" y="${y(p.v).toFixed(1)}" width="${w.toFixed(1)}" height="${(H-B-y(p.v)).toFixed(1)}" fill="var(--invest)" rx="2"/>`;
+    if(isFinite(p.py))g+=`<line x1="${(x-2).toFixed(1)}" x2="${(x+w+2).toFixed(1)}" y1="${y(p.py).toFixed(1)}" y2="${y(p.py).toFixed(1)}" stroke="var(--left)" stroke-width="2"/>`;
+    g+=`<text x="${(x+w/2).toFixed(1)}" y="${(y(p.v)-4).toFixed(1)}" font-size="8.5" text-anchor="middle" fill="currentColor">${Math.round(p.v).toLocaleString()}</text>`;
+    g+=`<text x="${(x+w/2).toFixed(1)}" y="${H-12}" font-size="9" text-anchor="middle" fill="currentColor">${p.m}月</text>`;
+    if(i===0||p.m===1)g+=`<text x="${(x+w/2).toFixed(1)}" y="${H-1}" font-size="8.5" text-anchor="middle" fill="currentColor" opacity=".7">${p.y}</text>`;});
+  return `<div style="margin:8px 0"><div class="meta" style="font-size:12px">月次の売上の推移(${pts[0].y}年${pts[0].m}月〜${pts[n-1].y}年${pts[n-1].m}月。単位: ${unit}。棒=その月、橙の線=前年の同じ月)</div><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="月次の売上の推移" style="max-width:520px;color:inherit"><title>月次の売上の推移</title>${g}</svg></div>`;
+}
 function earnHtml(key){
   const E=EARN[key||comp];if(!E)return '';
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -4738,5 +4759,5 @@ function earnHtml(key){
   const pn=earnPending();const mine=E.rows.filter(x=>String(x[4]).indexOf('理由は未確認')===0).length;
   const pnote='<p class="meta" style="font-size:12px">'+(mine?'この会社は、会社資料の理由をまだ読めていない項目が'+mine+'件あります(「理由は未確認」と表示)。':'この会社の項目は、会社資料で理由を確認済みです(資料に理由の文がなければ「説明なし」)。')+' 全体では、'+pn.all+'社のうち'+pn.cos+'社・'+pn.rows+'項目が「理由は未確認」です。</p>';
   const vn=E.v?`<p class="meta" style="font-size:12px">確認の状況: ${V[E.v]}</p>`:'';
-  return `<details style="margin-top:14px" open><summary style="cursor:pointer;font-weight:bold;font-size:14px">売上・利益の増減と理由(${esc(E.p)})</summary><p style="font-size:13px">会社の決算資料に書いてある理由を載せています。書いていないものは「説明なし」としています。${EARN_ASOF}時点。</p><ul class="rel">${rows}</ul>${vn}${pnote}<p class="meta" style="font-size:12px">出典: ${src}</p></details>`;
+  return `<details style="margin-top:14px" open><summary style="cursor:pointer;font-weight:bold;font-size:14px">売上・利益の増減と理由(${esc(E.p)})</summary><p style="font-size:13px">会社の決算資料に書いてある理由を載せています。書いていないものは「説明なし」としています。${EARN_ASOF}時点。</p>${earnMonthChart(E)}<ul class="rel">${rows}</ul>${vn}${pnote}<p class="meta" style="font-size:12px">出典: ${src}</p></details>`;
 }
