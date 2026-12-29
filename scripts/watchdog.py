@@ -343,6 +343,26 @@ def hold_rows():
         return [('OK', '取り込みの確認待ち', '(読めませんでした: %s)' % str(ex)[:60])]
 
 
+def revlines_rows():
+    """向きが逆の疑いの線の一覧(site/data/revlines.js)を毎朝作り直し、変わったかを1行にする(2026/12/29追加)。新しい定期タスクは作らない。
+    scripts/rev_export.js(自動で作るファイルなので、書き換えてよい。元の相関図のデータは変えない)。変わったら共有リンクにも公開が必要(注意で知らせる)。
+    動かせない環境(node・playwright なし)では見ない。"""
+    try:
+        path = os.path.join(ROOT, 'site', 'data', 'revlines.js')
+        before = open(path, encoding='utf-8').read() if os.path.exists(path) else ''
+        r = subprocess.run(['node', os.path.join(ROOT, 'scripts', 'rev_export.js')], cwd=ROOT, capture_output=True, text=True, timeout=240)
+        if r.returncode != 0:
+            return [('OK', '向きが逆の疑いの線の一覧', '(作り直せませんでした: %s)' % (r.stderr or r.stdout)[-80:].strip())]
+        after = open(path, encoding='utf-8').read()
+        m = re.search(r'向きが逆の疑いの線: (\d+)', r.stdout)
+        n = m.group(1) if m else '?'
+        if before == after:
+            return [('OK', '向きが逆の疑いの線の一覧', '%s本。前回から変わっていません(revlines.js は最新)' % n)]
+        return [('注意', '向きが逆の疑いの線の一覧', '%s本。データが変わったので revlines.js を作り直しました。共有リンクにも data/revlines.js を公開してください(本体の注記が古いままになります)' % n)]
+    except Exception as ex:
+        return [('OK', '向きが逆の疑いの線の一覧', '(確認できませんでした: %s)' % str(ex)[:60])]
+
+
 def ask_test_rows():
     """質問欄の自動試験(scripts/ask_test.js)を動かして1行にする(2026/12/29追加)。新しい定期タスクは作らず、見張り役の中で動かす。
     終了コード 0=合格 / 2=期待した言葉のずれだけ(毎朝データが増えて答えが変わっただけのことがある→注意) / 1=今と過去の分け方・出典の決まりごとの違反など(→問題)。
@@ -483,6 +503,7 @@ def main():
     rows = evaluate(now)
     rows += stopped_agents(now)
     rows += hold_rows()
+    rows += revlines_rows()
     rows += ask_test_rows()
     md = to_md(now, rows)
     if notes:
