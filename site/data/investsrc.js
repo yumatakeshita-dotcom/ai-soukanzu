@@ -5,6 +5,10 @@
    どれも、出典のページを実際に開いて、その出資が書いてあることを確かめたものだけ。
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
+ sb_sr22:['ソフトバンクグループ 有価証券報告書(第43期、2023年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2022_01_ja.pdf','f'],
+ sb_sr24:['ソフトバンクグループ 有価証券報告書(第45期、2025年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2024_01_ja.pdf','f'],
+ sb_sr25:['ソフトバンクグループ 有価証券報告書(第46期、2026年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2025_01_ja.pdf','f'],
+ sb_ir26:['ソフトバンクグループ IR「大株主の状況」(2026年9月末現在)','https://group.softbank/ir/stock/ownership','o'],
  v_mujd:['Mujin公式プレスリリース(2025/12/2、シリーズD 第1クローズ$2.33億)','https://mujin-corp.com/press-releases/mujin-raises-233-million-accelerate-global-growth-mujinos-future-intelligent-automation/','o'],
  dg_zpipo:['Zhipu(Knowledge Atlas Technology)香港上場の目論見書(HKEX、2025/12/30。株主・出資者の章)','https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf','f'],
  dg_aliabr:['Alibaba 2026年3月期 年次報告書(SEC提出、2026/5/20付。MoonshotAIへ約8億ドルを出資し約36%を保有)','https://www.sec.gov/Archives/edgar/data/1577552/000119312526274928/d133513dex991.pdf','f'],
@@ -2888,4 +2892,7 @@ const INVSRC=[
  ['Lightspeed','Sierra',['v_sierf'],'シリーズF 17.5億ドル・評価額300億ドルに主導(Sierra公式ブログ、2026/11/23)','2026/12/27','17.5億ドル・評価額300億ドル'],
  ['Greenoaks','Sierra',['v_sierf'],'シリーズF 17.5億ドル・評価額300億ドルに主導(Sierra公式ブログ、2026/11/23)','2026/12/27','17.5億ドル・評価額300億ドル'],
  ['Benchmark','Sierra',['v_sierf'],'シリーズF 17.5億ドル・評価額300億ドルに参加(Sierra公式ブログ、2026/11/23)','2026/12/27','17.5億ドル・評価額300億ドル'],
+ /* 2026/12/29 ソフトバンクグループの筆頭株主・孫正義氏の持ち株比率(時点つき。過去の行は「過去」と書く) */
+ ['孫正義','ソフトバンクグループ',['sb_ir26','sb_sr25','sb_sr24','sb_sr22'],'最新 32.67%(2026年9月末現在)。時点の推移: 29.16%(2023年3月31日)→29.68%(2025年3月31日)→32.73%(2026年3月31日)→32.67%(2026年9月末)。【過去の数字は今の持ち分ではありません】株数は株式分割の前後で単純には比べられないので、比率で見る','2026/12/29'],
+ ['孫正義','SoftBank Group',['sb_ir26','sb_sr25','sb_sr24','sb_sr22'],'最新 32.67%(2026年9月末現在)。時点の推移: 29.16%(2023年3月31日)→29.68%(2025年3月31日)→32.73%(2026年3月31日)→32.67%(2026年9月末)。【過去の数字は今の持ち分ではありません】株数は株式分割の前後で単純には比べられないので、比率で見る','2026/12/29'],
 ];

@@ -38052,6 +38052,25 @@ Object.assign(DS,{
  bk_fig:['Figure AI公式発表(2025/9/17)','https://www.figure.ai/news/figure-announces-strategic-partnership-with-brookfield','o'],
  bk_goog:['Brookfield公式発表(2025/7/15。Googleと水力の枠組み契約)','https://bam.brookfield.com/press-releases/brookfield-and-google-sign-hydro-framework-agreement-deliver-3000-mw-homegrown','o']
 });
+/* 2026/12/29: 取引の線(公式発表で確認)と、Armへの出資の過去の持ち分(時点つき)。足すだけ */
+Object.assign(DS,{
+ bl_skhtsmc:['SK hynix公式発表: TSMCとHBM4の開発・パッケージで覚書(MOU)を締結(2024/4/19)','https://news.skhynix.com/en/sk-hynix-partners-with-tsmc-to-strengthen-hbm-technological-leadership','o'],
+ bl_samamd:['AMD公式発表: SamsungとAMDがAI向けメモリで協力を拡大、覚書(MOU)を締結(2026/3/18)','http://amd.com/en/newsroom/press-releases/2026-3-18-samsung-and-amd-expand-strategic-collaboratio.html','o'],
+ arm_h16:['SoftBank Group公式発表: ARM買収の完了(2016/9/5)。ARMの発行株式のすべてをSBGと完全子会社が保有','https://group.softbank/en/news/press/20160905','o'],
+ arm_h17:['SoftBank Group公式発表: Vision Fundの初回クローズ(2017/5/22)。ARM株の約24.99%を現物出資、SBGの持ち分は約75.01%','https://group.softbank/en/news/press/20170522','o'],
+ arm_h23:['SoftBank Group公式発表: Armの上場に伴う売却の条件(2023/9/13)。保有100%から90.6%へ','https://group.softbank/en/news/press/20230914','o'],
+ arm_h25:['Arm 年次報告書(SEC、2025/5/28提出)。2025/5/20時点でSoftBank Groupが約87.1%','https://www.sec.gov/Archives/edgar/data/1973239/000197323925000016/arm-20250331.htm','f']
+});
+EDGE_NOTES.push(
+ ['ソフトバンク','Arm','支配株主','【過去の持ち分】2016年9月5日: ARMの全株をSBGと完全子会社が保有(買収完了、約240億ポンド)。','arm_h16'],
+ ['ソフトバンク','Arm','支配株主','【過去の持ち分】2017年5月: 約24.99%をVision Fundに現物出資し、SBGの持ち分は約75.01%(議決権の支配は引き続き100%と発表)。','arm_h17'],
+ ['ソフトバンク','Arm','支配株主','【過去の持ち分】2023年9月14日のナスダック上場で、SBGは9,550万株を売り、保有は100%から90.6%に(上場時の見込み。SBG発表)。','arm_h23'],
+ ['ソフトバンク','Arm','支配株主','【過去の持ち分】2025年5月20日時点で約87.1%(Armの年次報告書)。2026年5月21日時点の約86%は上の確認のとおり。','arm_h25']
+);
+BIGLINKS.push(
+ ['skhynix','tsmc','deal','HBM4の開発・パッケージで協力(MOU)',2024,'2024年4月19日、SK hynixが発表。TSMCと覚書(MOU)を結び、2026年に量産予定のHBM4で、HBMの一番下の「ベースダイ」にTSMCの先端ロジック工程を使い、TSMCのCoWoS(パッケージ技術)との組み合わせも最適化する。共通の顧客への対応でも協力する。金額の発表はなし。(2026/12/29、SK hynixの公式発表で確認。両社の図に同じ線がないことも確認)',['bl_skhtsmc']],
+ ['samsung','us_AMD','deal','HBM3E供給・AI向けメモリでMOU',2026,'2026年3月18日、SamsungとAMDが覚書(MOU)を締結。次世代のAI向けメモリと計算で協力を広げ、Samsungの受託製造(ファウンドリ)をAMDの次世代製品に使う可能性も話し合う。AMDの発表で、SamsungはAMD Instinct MI350X・MI355XのHBM3Eの主な供給元と書かれている。金額・数量は非公表。(2026/12/29、AMDの公式発表で確認。両社の図に同じ線がないことも確認。AMDのページは自動の取得を断られたので、検索結果の本文で確認)',['bl_samamd']]
+);
 /*BOARD2_START*/
 // ===== 取締役の兼任・その2(2026/12/7追加)。Chevron・Costcoの委任状で確かめたもの =====
 Object.assign(DS,{bd_sbux:DS.bd_sbux||['Starbucks 公式発表(2025/6)','https://about.starbucks.com/press/2025/starbucks-elects-dambisa-moyo-and-marissa-mayer-to-its-board-of-directors/','o']});
@@ -38309,7 +38328,7 @@ const BOARDLINKS=[
  ["us_GOOGL","us_CRM","link","取締役が共通(ロビン・ワシントン)",2026,"ロビン・ワシントンさん(Robin Washington)は、Alphabet 取締役、Salesforce 社長兼最高執行・財務責任者です。(2026/12/7、Alphabetの委任状(2026/4/24)とSalesforceの委任状(2026/4/16)でも確認)",["goog_proxy","crm_proxy"]]
 ];
 /* 大株主の新しい線(2026/12/28)。米国の委任状の表で確かめた5%超の大株主のうち、図に線がなかった主要企業(AI・半導体)だけに足す。足すだけ・既存の線があれば足さない。出典と%は investsrc.js の行が名前で合って付く */
-const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock'],['asml','BlackRock'],['asml','Capital Research and Management Company'],['skhynix','National Pension Service'],['skhynix','BlackRock'],['samsung','Samsung Life Insurance'],['samsung','National Pension Service'],['samsung','Samsung C&T'],['tencent','Prosus N.V.'],['tencent','Advance Data Services Limited']];
+const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock'],['asml','BlackRock'],['asml','Capital Research and Management Company'],['skhynix','National Pension Service'],['skhynix','BlackRock'],['samsung','Samsung Life Insurance'],['samsung','National Pension Service'],['samsung','Samsung C&T'],['tencent','Prosus N.V.'],['tencent','Advance Data Services Limited'],['softbank','孫正義']];
 function applyHoldNew(c,d){
   const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
   const ids=new Set(d.N.map(n=>n.id));
