@@ -167,6 +167,24 @@ function invariants(html){
   else console.log('OK  逆向きの疑いの線は、本体の相関図・出資の一覧にも注記が付いている('+sc.n+'本)');
   if(rc.c.mutLeft.length)console.log('注意 逆向きの組が残っている(出資者の名前に見えるものが出資先側): '+rc.c.mutLeft.slice(0,5).join('、'));
  }catch(e){bad++;console.log('NG  株主と出資先の向きの確認がエラー: '+String(e.message).slice(0,100))}
+ /* 国別・業種別・2社の答えにも向きの確認(2026/12/29追加): 「出資している企業」の本体の部分に、株主名義や向きが逆の疑いの相手が出ていないか */
+ try{const dc=await pg.evaluate(()=>{const G=cmBuild();try{invApplySrc(G)}catch(e){}cmMarkRev(G);const rv=G.edges.filter(e=>e.rv);
+   const nomRe=/Master Trust|Custody Bank|Nomura Securities Co|Trust & Banking|信託口/;
+   const mainOf=r=>{const d=document.createElement('div');d.innerHTML=r.html;const cut=[...d.querySelectorAll('h4')].find(h=>/向きが逆の可能性/.test(h.textContent));let m=r.html;if(cut){const i=r.html.indexOf(cut.outerHTML);if(i>0)m=r.html.slice(0,i)}
+    const t=document.createElement('div');t.innerHTML=m;return [...t.querySelectorAll('.ask-nm')].map(x=>x.textContent)};
+   const qs=['日本の半導体企業が出資している企業','日本の商社が出資している企業','日本の金融企業が出資している企業','米国のIT企業が出資している企業','ソフトバンクグループの出資先','ソフトバンクグループとThe Master Trust Bank of Japanのつながり'];
+   const bad=[];qs.forEach(q=>{let r;try{r=window.__askTest.answer(q)}catch(e){bad.push(q+': エラー');return}const nm=mainOf(r);
+     const isTwo=/つながり/.test(q);
+     nm.forEach(n=>{if(!isTwo&&nomRe.test(n))bad.push(q+' → 名義 '+n)});
+     if(!isTwo){rv.forEach(e=>{const tn=G.nodes[e.b].n,sn=G.nodes[e.a].n;if(nm.includes(tn)&&nm.includes(sn)&&(/出資している企業|出資先/.test(q)))bad.push(q+' → 向き逆の疑い '+sn+'→'+tn)})}});
+   /* 2社の直接の線に、向きが逆の疑いの線が「直接のつながり」として出ていないか */
+   const two=window.__askTest.answer('ソフトバンクグループとThe Master Trust Bank of Japanのつながり');const dd=document.createElement('div');dd.innerHTML=two.html;
+   const twoTxt=dd.textContent;
+   return {bad,twoHasHolder:/The Master Trust Bank of Japan が ソフトバンクグループ に出資/.test(twoTxt.replace(/\s+/g,' ')),n:qs.length}});
+  if(dc.bad.length){bad++;hard++;console.log('NG  国別・業種別の答えに名義や向きが逆の疑いの相手が残っている: '+dc.bad.slice(0,5).join(' / '))}
+  else console.log('OK  国別・業種別・2社の答えに、名義・向きが逆の疑いの相手が出ていない('+dc.n+'問)');
+  if(!dc.twoHasHolder)console.log('注意 「ソフトバンクグループとMaster Trust」の答えに株主の行(Master Trust→SBG)が出ていません。大株主の表を確認してください');
+ }catch(e){bad++;console.log('NG  国別・業種別の向きの確認がエラー: '+String(e.message).slice(0,100))}
  /* 英語などの表示(2026/12/29): 固定の文言が英語になり、英語の質問に答え、横にはみ出さない */
  for(const w of [1280,390]){const ep=await b.newPage({viewport:{width:w,height:800},locale:'en-US'});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
   await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);
