@@ -36127,7 +36127,8 @@ DATA.alibaba=mk('alibaba','Alibaba(Qwen)',[
  {id:'wu',name:'エディ・ウー(呉泳銘)',kind:'p',from:1999,founder:1,role:'CEO',desc:'2023年9月からCEO。AIとクラウドに「攻めの投資」をすると表明。',src:['cn_ali380']},
  {id:'hui',name:'ホイ・ビンユアン',kind:'p',from:2020,to:2026,role:'元Qwenの技術者',desc:'Qwenの開発の中心の技術者。2026年にMetaへ移ったと報じられています。',src:['cn_hui']},
  {id:'zhouhao',name:'ジョウ・ハオ',kind:'p',from:2026,role:'Qwenアプリの技術責任者',desc:'Google DeepMindから2026年にアリババへ移ったと報じられています。',src:['cn_zhou']},
- {id:'qwen',name:'Qwen(通義千問)',kind:'o',from:2023,role:'AIモデル',desc:'アリババのAIモデル。重みを公開したモデルが多く、世界の開発者に使われています。'}
+ {id:'qwen',name:'Qwen(通義千問)',kind:'o',from:2023,role:'AIモデル',desc:'アリババのAIモデル。重みを公開したモデルが多く、世界の開発者に使われています。'},
+ {id:'sbg_ba',name:'SoftBank Group',kind:'i',from:2000,role:'過去の持ち分 24.9%(2020/7)→13.9%(2023/7)',desc:'【過去の持ち分。今の持ち分ではありません】アリババの20-F(SEC)の「5%以上の株主」の表で、2020年7月2日24.9%、2021年7月22日24.8%、2022年7月15日23.9%、2023年7月12日13.9%。2022年8月、ソフトバンクグループは先渡し契約の現物決済で持ち分が約14.6%に下がると発表(23.7%から)。2026年5月18日の最新の20-Fでは、5%以上の株主として載っていません。(2026/12/29、各年の20-Fで確認)',src:['ba_20f20','ba_20f21','ba_20f22','ba_20f23','ba_20f26']}
 ],[
  {a:'alibaba',b:'qwen',k:'owns',label:'開発'},
  {a:'apple',b:'alibaba',k:'deal',label:'中国のiPhoneのAI',since:2025,d:'2025年2月、ツァイ会長が、中国で売るiPhoneのAI機能でAppleと組むと認めました。',src:['cn_aliapple']},
@@ -36309,7 +36310,9 @@ DATA.naver=mk('naver','NAVER',[
  {id:'choisy',name:'チェ・スヨン(崔秀妍)',kind:'p',from:2019,role:'代表取締役',desc:'代表取締役(2019年11月から)。'},
  {id:'nps_nv',name:'National Pension Service',kind:'i',from:2025,role:'9.25%',desc:'14,502,670株(9.25%、2025年12月31日時点)。',src:['nv_dart25']},
  {id:'br_nv',name:'BlackRock Fund Advisors',kind:'i',from:2025,role:'6.12%',desc:'9,592,734株(6.12%)。2025年1月10日の大量保有報告書に基づく。',src:['nv_dart25']}
-],[],{EN:{leehj:'Lee Hae-jin',choisy:'Choi Soo-yeon'},WEB:{naver:'https://www.navercorp.com'},WIKI:{}});
+],[
+ {a:'naver',b:'nvidia',k:'deal',label:'NVIDIA GPU 6万枚超の計画・物理AIで協力',since:2025,d:'2025年10月30〜31日、NVIDIAの発表で、NAVER Cloudが6万枚超のNVIDIA GPUを導入する計画。NAVER側の発表では、NAVER CloudとNVIDIAが物理AIのプラットフォームを共同で作る覚書(MOU)を結んだ。購入金額は公表されていない。(2026/12/29、NVIDIAとNAVERの発表で確認)',src:['nv_nvda25','nv_nvda25b']}
+],{EN:{leehj:'Lee Hae-jin',choisy:'Choi Soo-yeon'},WEB:{naver:'https://www.navercorp.com'},WIKI:{}});
 
 DATA.kakao=mk('kakao','Kakao',[
  {id:'kakao',name:'Kakao',kind:'c',from:1995,desc:'韓国取引所に上場しているメッセンジャー・ネットの会社。2026年3月18日提出の事業報告書(DART)で、役員と5%以上の株主を確認。'},
@@ -36318,7 +36321,9 @@ DATA.kakao=mk('kakao','Kakao',[
  {id:'kcube',name:'K-Cube Holdings',kind:'i',from:2025,role:'10.45%',desc:'46,253,222株(10.45%)。最大株主の特殊関係人(事業報告書の分類)。',src:['kk_dart25']},
  {id:'nps_kk',name:'National Pension Service',kind:'i',from:2025,role:'6.59%',desc:'29,149,956株(6.59%、2025年12月31日時点)。',src:['kk_dart25']},
  {id:'maximo',name:'MAXIMO PTE. LTD.',kind:'i',from:2025,role:'5.97%',desc:'26,396,880株(5.97%)。事業報告書の5%以上の株主の表に載る。',src:['kk_dart25']}
-],[],{EN:{kimbs:'Kim Beom-su',jungsa:'Jung Shin-a'},WEB:{kakao:'https://www.kakaocorp.com'},WIKI:{}});
+],[
+ {a:'kakao',b:'openai',k:'deal',label:'ChatGPT for Kakao を共同開発',since:2025,d:'2025年2月4日にKakaoとOpenAIが戦略的な協力を発表(Kanana の AI エージェントにOpenAIのモデルを使う、など)。2025年10月28日にKakaoがKakaoTalkの中で使える「ChatGPT for Kakao」を公開。Kakaoの発表では、両社の密な協力で開発したもの。金額・出資の話はなし。(2026/12/29、Kakaoの発表とOpenAIのヘルプページで確認)',src:['kk_oai25','kk_oai25b']}
+],{EN:{kimbs:'Kim Beom-su',jungsa:'Jung Shin-a'},WEB:{kakao:'https://www.kakaocorp.com'},WIKI:{}});
 
 DATA.hanmi=mk('hanmi','Hanmi Semiconductor',[
  {id:'hanmi',name:'Hanmi Semiconductor',kind:'c',from:1980,desc:'韓国取引所に上場している半導体の製造装置の会社(銘柄コード042700)。2026年3月12日提出の事業報告書(DART)で、役員と5%以上の株主を確認。SK hynixなどメモリ会社に装置を売る会社として相関図に出ます(取引の中身は開示の別資料で確認するまで線にしていません)。'},
@@ -36344,7 +36349,10 @@ DATA.baidu=mk('baidu','Baidu',[
  {id:'rli',name:'ロビン・リー(李彦宏)',kind:'p',from:2000,role:'共同創業者・会長兼CEO',desc:'共同創業者で、会長兼CEO(20-Fの役員紹介)。個人の分とHandsome Rewardを通した分を合わせて、株式の18.6%・議決権の59.9%(2026年1月31日時点)。',src:['bd_20f25']},
  {id:'handsome',name:'Handsome Reward Limited',kind:'i',from:2000,role:'株式16.5%・議決権59.2%',desc:'ロビン・リー氏が全額を持つ英領ヴァージン諸島の会社。クラスA 10,019,376株とクラスB 439,200,000株で、株式の16.5%、議決権の59.2%(2026年1月31日時点、20-Fの主要株主の表)。',src:['bd_20f25']},
  {id:'blackrock_bd',name:'BlackRock, Inc.',kind:'i',from:2026,role:'株式4.7%・議決権1.6%',desc:'128,640,168株(クラスA)。20-Fの主要株主の表に載るが5%には届かない(2026年1月31日時点)。',src:['bd_20f25']}
-],[],{EN:{rli:'Robin Li'},WEB:{baidu:'https://www.baidu.com'},WIKI:{baidu:'https://en.wikipedia.org/wiki/Baidu'}});
+],[
+ {a:'baidu',b:'uber',k:'deal',label:'Apollo Goの自動運転車をUberで配車',since:2025,d:'2025年7月15日にBaiduとUberが発表した複数年の戦略的提携。米国と中国本土を除く複数の市場で、数千台のApollo Goの無人車をUberのアプリで提供。2026年2月10日にはドバイでの開始を発表。金額は非公表。(2026/12/29、Uberの発表とBaiduの決算発表で確認)',src:['bd_uber25']},
+ {a:'baidu',b:'vc_lyft',k:'deal',label:'Apollo Goを欧州のLyftで展開',since:2025,d:'2025年8月4日にBaiduとLyftが発表。Lyftがドイツと英国から、2026年に(規制の承認を前提に)Apollo Goの無人車を導入し、その後欧州で数千台に増やす計画。金額は非公表。(2026/12/29、Lyftの発表とBaiduの決算発表で確認)',src:['bd_lyft25']}
+],{EN:{rli:'Robin Li'},WEB:{baidu:'https://www.baidu.com'},WIKI:{baidu:'https://en.wikipedia.org/wiki/Baidu'}});
 
 DATA.minimax=mk('minimax','MiniMax',[
  {id:'minimax',name:'MiniMax',kind:'c',from:2021,desc:'上海のAIスタートアップ(2021年創業)。文章・音声・動画のAIモデルと、対話アプリTalkieなどを作ります。2026年1月9日に香港証券取引所に上場し、46億香港ドルを調達。初日に株価が約2倍になりました。'},
@@ -36646,6 +36654,17 @@ Object.assign(DS,{
  hh_sh26:['鴻海(Hon Hai)主要株主名簿 2026/3/31(会社の公式資料)','https://www.honhai.com/s3/upload/202605/global/%E4%B8%BB%E8%A6%81%E8%82%A1%E6%9D%B1%E5%90%8D%E5%96%AE(EN)2026_20260518_0217.pdf','f'],
  hm_sup26:['Hanmi Semiconductor 単一販売・供給契約の開示(DART、2026/6/8)','https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260608800436','f'],
  bd_20f25:['Baidu Form 20-F(2025年12月期、SEC、2026/3/17提出)。Item 6.E 株主の欄(2026/1/31現在)','https://www.sec.gov/Archives/edgar/data/1329099/000119312526109289/d38065d20f.htm','f'],
+ ba_20f20:['Alibaba Form 20-F(2020年3月期、SEC、2020/7/9提出)。5%以上の株主の表(2020/7/2現在)','https://www.sec.gov/Archives/edgar/data/1577552/000110465920082409/baba-20200331x20f.htm','f'],
+ ba_20f21:['Alibaba 2021年度 年次報告書(SEC、2021/7/27)。5%以上の株主の表(2021/7/22現在)','https://www.sec.gov/Archives/edgar/data/1577552/000110465921096324/a21-17183_36k.pdf','f'],
+ ba_20f22:['Alibaba Form 20-F(2022年3月期、SEC、2022/7/26提出)。5%以上の株主の表(2022/7/15現在)','https://www.sec.gov/Archives/edgar/data/1577552/000110465922082622/baba-20220331x20f.htm','f'],
+ ba_20f23:['Alibaba Form 20-F(2023年3月期、SEC、2023/7/21提出)。5%以上の株主の表(2023/7/12現在)','https://www.sec.gov/Archives/edgar/data/1577552/000095017023033752/baba-20230331.htm','f'],
+ ba_20f26:['Alibaba Form 20-F(2026年3月期、SEC、2026/5/20提出)。5%以上の株主の表(2026/5/18現在、SoftBankは載っていない)','https://sec.gov/Archives/edgar/data/0001577552/000119312526231755/baba-20260331.htm','f'],
+ kk_oai25:['Kakaoの発表: KakaoとOpenAIが戦略的な協力(2025/2/4)','https://www.kakaocorp.com/page/detail/11451','o'],
+ kk_oai25b:['Kakaoの発表: ChatGPT for Kakao を公開(2025/10/28)','https://www.kakaocorp.com/page/detail/11794?lang=ENG','o'],
+ nv_nvda25:['NVIDIA Newsroom: 韓国政府と企業がAI基盤を構築、NAVER Cloudは6万枚超(2025/10/30)','https://nvidianews.nvidia.com/news/south-korea-ai-infrastructure','o'],
+ nv_nvda25b:['NAVERの発表: NAVER CloudとNVIDIAが物理AIのMOU(2025/10/31)','https://www.navercorp.com/en/media/pressReleasesDetail?seq=33521','o'],
+ bd_uber25:['Uberの発表: BaiduとUberが自動運転車の展開で提携(2025/7/15)','https://investor.uber.com/news-events/news/press-release-details/2025/Baidu-and-Uber-Join-Forces-to-Accelerate-Autonomous-Vehicle-Deployment-2025-OfJR8lmv7m/default.aspx','o'],
+ bd_lyft25:['Lyftの発表: Baiduと提携し欧州で自動運転の配車(2025/8/4)','https://investor.lyft.com/news-events/press-releases/detail/95/lyft-partners-with-baidu-to-deploy-autonomous-rides-across-europe','o'],
  sm_ar25:['SMIC 2025年 年次報告書(HKEX、2026/4/8)。主要株主・経営陣・子会社・重要な取引','https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040801181.pdf','f'],
  xm_ar25:['Xiaomi Annual Report 2025(香港取引所、2026/4/28提出)。取締役会・主要株主の欄','https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0428/2026042800526.pdf','f'],
  lv_ar26:['Lenovo 2025/26 Annual Report(香港取引所、2026/6/26提出)。Substantial shareholders の欄(2026/3/31現在)','https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0626/2026062600475.pdf','f'],
