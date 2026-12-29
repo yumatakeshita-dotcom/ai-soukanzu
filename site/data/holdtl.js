@@ -1,7 +1,7 @@
 // 大株主の推移(メニュー「大株主の推移」、2026/12/29追加)。
 // データは持たず、開いたときに各社の図の出資の線(説明に【過去の持ち分】【時点】の記載があるもの)を集め、
 // 会社ごとに「株主の名前・今の持ち分か過去の持ち分か・時点と割合・出典」を表にする。足すときは図の線の説明に足すだけ(EDGE_NOTES など)。
-let htSel='',htMode='co';
+let htSel='',htMode='co',htWin='';
 let htCache=null;
 const HT_BOILER=/会社の開示資料の大株主の表に載っている株主。比率は出典のとおり。/g;
 function htCollect(){
@@ -51,10 +51,19 @@ function showHoldTl(q){
   if(typeof q==='string')htSel=q;else{const hp=(location.hash||'').slice(1).split('/');if(hp[0]==='hold'&&hp[1]){try{htSel=decodeURIComponent(hp.slice(1).join('/'))}catch(e){}}}
   htRender();
 }
+const HT_VG='<p class="note" style="border-left:3px solid var(--deal);padding-left:8px"><b>Vanguardの名義が変わっているところ:</b> 「表から消えた」「0%」と書いてある Vanguard は、売って減ったのではありません。2026年1月12日の社内再編で、保有分が Vanguard Capital Management など別の名義に分かれて報告されるようになったためです(<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm" target="_blank" rel="noopener">Metaの2026年の委任状</a>の説明)。名義が変わったあとの割合は、別の行を見てください。</p>';
+function htAsofDate(t){if(!t)return null;let m;
+  if(m=t.match(/(\d{4})\/(\d{1,2})\/(\d{1,2})/))return new Date(+m[1],m[2]-1,+m[3]);
+  if(m=t.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/))return new Date(+m[1],m[2]-1,+m[3]);
+  if(m=t.match(/(\d{2})\/(\d{2})\/(\d{4})/))return new Date(+m[3],m[1]-1,+m[2]);
+  const d=new Date(t);return isNaN(d)?null:d}
 function htRenderCmp(){
-  const esc=kkEsc,L=htCmp();
+  const esc=kkEsc;let L=htCmp();
+  const all=L.length;
+  if(htWin){const lim=htWin==='any'?null:new Date(htWin);L=L.filter(r=>{const d=htAsofDate(r.asof);return d&&(!lim||d>=lim)})}
   const rows=L.map(r=>`<tr><td data-l="会社">${esc(r.co)}</td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="今の割合"><b>${r.pct}%</b></td><td data-l="時点">${r.asof?esc(r.asof)+'現在':'<span class="meta">表の日付は出典を見る'+(r.chk?'(確認日 '+esc(r.chk)+')':'')+'</span>'}</td><td data-l="推移">${r.n>0?'<a href="#hold/'+encodeURIComponent(r.key)+'" data-hc="'+esc(r.key)+'">推移 '+r.n+'件</a>':''}</td></tr>`).join('');
-  return `<p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
+  const wsel=`<label>基準日で絞る <select id="htwin" aria-label="基準日で絞る"><option value="">すべて(${all}行)</option><option value="any"${htWin==='any'?' selected':''}>表の日付がわかるものだけ</option><option value="2026-01-01"${htWin==='2026-01-01'?' selected':''}>2026年1月以降の基準日だけ</option><option value="2026-07-01"${htWin==='2026-07-01'?' selected':''}>2026年7月以降の基準日だけ</option></select></label> <span class="meta">${L.length}行</span>`;
+  return `<div class="htbar">${wsel}</div><p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
@@ -74,9 +83,11 @@ function htRender(){
 @media(max-width:640px){.ht,.ht thead,.ht tbody,.ht tr,.ht td{display:block;width:100%}.ht thead{display:none}.ht tr{border-top:1px solid var(--line);padding:6px 0}.ht td{border:0;padding:3px 0}.ht td::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute,var(--fg));opacity:.7}}
 </style>
 <p class="note">会社ごとに、大株主の持ち分の移り変わりを表にしました。「今の持ち分」は最新の開示、「過去の持ち分」は今は載っていない分、「時点」は年ごとの数字の比べです。どれも公式の資料で確かめたものだけで、出典も付けています。株数が同じで割合だけ変わっているときは、分母(発行済み株式数)の違いです。</p>
+${HT_VG}
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
 ${htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htRenderCmp()}`;
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
+  const hw=document.getElementById('htwin');if(hw)hw.addEventListener('change',e=>{htWin=e.target.value;htRender()});
   FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htSel=a.dataset.hc;htMode='co';htRender()}));
   const hs=document.getElementById('htsel');if(hs)hs.addEventListener('change',e=>{htSel=e.target.value;try{history.replaceState(null,'','#hold'+(htSel?'/'+encodeURIComponent(htSel):''))}catch(x){}htRender()});
 }
