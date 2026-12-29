@@ -325,6 +325,24 @@ def stopped_agents(now):
         return []
 
 
+def hold_rows():
+    """取り込みの「確認待ち」(出典なし・日付なし・日付の書式や未来)の件数を1行にする(2026/12/29追加)。読むだけ。
+    inbox/quality/hold-今日.json(merge_inbox.py が書く)を数える。0件ならOK、あれば「注意」で理由の内訳を出す(取り込みは止まらない)"""
+    try:
+        jst = datetime.timezone(datetime.timedelta(hours=9))
+        today = datetime.datetime.now(jst).strftime('%Y-%m-%d')
+        jp = os.path.join(ROOT, 'inbox', 'quality', 'hold-%s.json' % today)
+        if not os.path.exists(jp):
+            return [('OK', '取り込みの確認待ち', '今日は0件(出典・日付がない候補はありません)')]
+        rows = json.load(open(jp, encoding='utf-8'))
+        nodate = sum(1 for r in rows if '時点(date)が無い' in str(r.get('reason', '')))
+        nosrc = sum(1 for r in rows if '出典(src)' in str(r.get('reason', '')))
+        other = len(rows) - nodate - nosrc
+        return [('注意', '取り込みの確認待ち', '今日は%d件(出典なし%d・日付なし%d・日付の書式か未来%d)。理由は inbox/quality/hold-%s.md。日付か出典を足せば次の回で自動で入ります(取り込みは止まっていません)' % (len(rows), nosrc, nodate, other, today))]
+    except Exception as ex:
+        return [('OK', '取り込みの確認待ち', '(読めませんでした: %s)' % str(ex)[:60])]
+
+
 def ask_test_rows():
     """質問欄の自動試験(scripts/ask_test.js)を動かして1行にする(2026/12/29追加)。新しい定期タスクは作らず、見張り役の中で動かす。
     終了コード 0=合格 / 2=期待した言葉のずれだけ(毎朝データが増えて答えが変わっただけのことがある→注意) / 1=今と過去の分け方・出典の決まりごとの違反など(→問題)。
@@ -464,6 +482,7 @@ def main():
     notes = catchup(now) if a.catchup else []
     rows = evaluate(now)
     rows += stopped_agents(now)
+    rows += hold_rows()
     rows += ask_test_rows()
     md = to_md(now, rows)
     if notes:
