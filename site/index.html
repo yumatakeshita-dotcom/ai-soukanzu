@@ -38112,6 +38112,22 @@ Object.assign(DS,{
  nv_v13g25:['The Vanguard Group 大量保有報告書 13G/A(SEC、NVIDIA、2025年12月31日現在 9.32%)','https://www.sec.gov/Archives/edgar/data/102909/000010290926000226/primary_doc.xml','f'],
  nv_v13g26:['The Vanguard Group 大量保有報告書 13G/A(SEC、NVIDIA、2026年3月13日現在 0%)','https://www.sec.gov/Archives/edgar/data/102909/000010290926000426/primary_doc.xml','f']
 });
+Object.assign(DS,{
+ ms_p24:['Microsoft 委任状 DEF 14A(SEC、2024/10/24)。5%超の株主の表(2024年9月30日現在)','https://www.sec.gov/Archives/edgar/data/789019/000119312524242883/d858775ddef14a.htm','f'],
+ ms_p25:['Microsoft 委任状 DEF 14A(SEC、2025/10/21)。5%超の株主の表','https://www.sec.gov/Archives/edgar/data/789019/000119312525245150/d908201ddef14a.htm','f'],
+ ap_p25:['Apple 委任状 DEF 14A(SEC、2025/1/10)。5%超の株主の表','https://www.sec.gov/Archives/edgar/data/320193/000130817925000008/aapl4359751-def14a.htm','f'],
+ gg_p25:['Alphabet 委任状 DEF 14A(SEC、2025/4/24)。5%超の株主の表(2025年4月8日現在)','http://sec.gov/Archives/edgar/data/1652044/000130817925000511/goog012701-def14a.htm','f'],
+ gg_p26:['Alphabet 委任状 DEF 14A(SEC、2026/4/24)。5%超の株主の表','https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm','f']
+});
+EDGE_NOTES.push(
+ ['SKスクエア','SK hynix','','【時点】SK hynixの6-K(2026/11/16提出、2026年9月30日現在)の最大株主の表で、SKスクエアの株数は期初も期末も146,100,000株で変わらず、割合は期初20.07%→期末20.00%。(株数が同じなので、割合の違いは発行済み株式数の増減による)','hy_6k26'],
+ ['Vanguard','Microsoft','大株主','【過去の持ち分】2024年10月の委任状(2024/9/30現在)と2025年10月の委任状では、The Vanguard Group, Inc. 664,882,153株(8.95%)。最新の2026年の委任状の名義は Vanguard Capital Management LLC(7.48%)に変わっている。','ms_p24'],
+ ['BlackRock','Microsoft','大株主','【時点】BlackRock, Inc. 540,020,228株(7.30%)は、2024年10月の委任状(2024/9/30現在)と2025年10月の委任状で同じ数字。','ms_p25'],
+ ['Vanguard','Apple','','【過去の持ち分】2025年1月の委任状では The Vanguard Group 1,317,966,471株(8.76%)。2026年1月の委任状(1,415,826,462株・9.63%)に増えた。','ap_p25'],
+ ['BlackRock','Apple','','【時点】BlackRock, Inc. 1,043,713,019株は、2025年1月の委任状では6.94%、2026年1月の委任状では7.10%。株数は同じで、割合の違いは分母(発行済み株式数)の違い。','ap_p25'],
+ ['Vanguard','Alphabet','','【過去の持ち分】2025年4月の委任状(2025/4/8現在)では The Vanguard Group がA種株式 493,782,758株(8.5%、議決権の3.4%)。2026年4月の委任状の5%超の表には載っていない。','gg_p25'],
+ ['BlackRock','Alphabet','','【時点】BlackRock, Inc.のA種株式は、2025年の委任状では415,076,460株(7.1%、議決権2.9%)、2026年の委任状では356,934,964株(6.1%、議決権2.5%)。','gg_p26']
+);
 EDGE_NOTES.push(
  ['国家発展基金','TSMC','%','【時点の推移】1,653,709,980株・6.38%は、20-Fの主要株主の表で2021年2月末・2022年2月末・2024年2月末・2026年2月末のどれも同じ株数・割合。','tsmc_20f_2025'],
  ['Vanguard','Nvidia','大株主','【過去の持ち分】2025年5月12日の委任状の表では The Vanguard Group 8.36%(2,045,049,380株。2023年12月29日時点の届け出に基づく)。','nv_proxy25'],
