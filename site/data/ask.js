@@ -360,6 +360,8 @@
     const A=ents[0],B=ents[1];
     const head=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;
     let h=fz;
+    /* 「ソフトバンク」「ソフトバンク株式会社」はソフトバンクグループとして探す。通信会社の方は別の点なので、どちらの答えか分かるように一言足す */
+    if(/ソフトバンク/.test(q.normalize('NFKC'))&&!/グループ|通信|softbank group/i.test(q.normalize('NFKC'))&&/ソフトバンクグループ/.test(A.name||'')&&!B)h+=`<p class="ask-note">これは親会社の「ソフトバンクグループ」の答えです。通信会社の「ソフトバンク株式会社」の答えは、「ソフトバンク株式会社(通信)」と聞くと出ます。</p>`;
     /* 2つの名前: 直接の線と共通の相手 */
     if(B){
       const sa=idset(A),sb=idset(B);
