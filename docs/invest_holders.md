@@ -128,3 +128,8 @@
 - Baidu(2024年12月期の20-F、2025/1/31現在): Handsome Reward クラスA 13,274,944株+クラスB 439,200,000株(16.4%・議決権58.9%)→2026年はクラスA 10,019,376株(16.5%・59.2%)。
 - Xiaomi(2024年の年次報告書、2024/12/31現在): Smart Mobile A種 4,068,513,104株(90.06%)・B種 1,834,199,862株(8.91%)、Apex Star B種 1,706,450,785株・A種 448,997,030株。2025年末との差はA種→B種の転換と読める(株数の差が一致)。
 - Keyence ノルウェー政府: 有価証券報告書(2026/3/20)3,635千株(1.49%)→半期報告書(2026/9/20)3,909千株(1.61%)。EDINETのPDFはpdftotextでは日本語が読めないが、pypdfでは読める(holders_check.py と同じ)。
+
+## 続き21(2026/12/29)
+- 確認待ち27件を書類の本文で確かめて処理。委任状3件(Microsoft・Oracle・Tesla)と大量保有報告書の13G系のうち、SpaceX・Tesla・CoreWeave・Meta・TSMCの図にあるものは本体の表に反映(出典は各書類。SpaceX=Musk 48.4%・Google 7.2%・グラシアス 6.5%→5.5%・Founders Fund II 2.0%→1.4%、CoreWeave=共同創業者3人・Jane Street 6.2%・Goldman 4.3%・CW Opportunity 4.4%、Tesla=BlackRock 4.96%・Musk 19.9%、Meta=FMR 4.4%、TSMC=BlackRock 5.1%)。
+- Nvidia→Nebius 9.3%(2026/7/13)、Amazon→X-Energy 22.9%(2026/6/30)・Agility Robotics 8.5%(2026/11/4)、Alibaba→ZTO Express 6.1%(2026/9/21)→2.9%(2026/11/24)は、保有している側が追跡中の会社。相手の会社の図がないため本体には未反映(書類で確認済みの記録だけ holdpend.js に残した)。
+- 「5%を下回った」は売却とは限らないと各行に書いた(BlackRock→Tesla、FMR→Meta)。
