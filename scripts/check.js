@@ -20,6 +20,8 @@ const seo=spawnSync('python3',[require('path').join(__dirname,'seo.py'),'--check
 console.log((seo.status===0?'OK  ':'NG  ')+'共有カード用 meta(seo.py --check)'+(seo.status===0?'':'\n'+seo.stdout+'→ python3 scripts/seo.py で直せます'));
 const ws=spawnSync('python3',[require('path').join(__dirname,'watchdog.py'),'--check-status'],{encoding:'utf8'});
 console.log((ws.status===0?'OK  ':'NG  ')+'見張りの表示(watchstatus.js)が最新の記録と合っているか'+(ws.status===0?'':'\n'+ws.stdout));
+let atBad=0;const at=spawnSync('node',[require('path').join(__dirname,'ask_test.js')],{encoding:'utf8',env:process.env});
+console.log((at.status===0?'OK  ':'NG  ')+'質問欄の試験(ask_test.js)'+(at.status===0?'':(atBad=1,'\n')+at.stdout.split('\n').filter(l=>!/^OK/.test(l)).join('\n')));
 (async()=>{const srv=await start(8123);const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM,args:['--no-sandbox']}:{});let bad=(seo.status===0?0:1)+(ws.status===0?0:1);
  for(const [p,act] of PAGES){for(const w of [1280,390]){const pg=await b.newPage({viewport:{width:w,height:900}});const errs=[];
   pg.on('pageerror',e=>errs.push(e.message));
@@ -28,4 +30,4 @@ console.log((ws.status===0?'OK  ':'NG  ')+'見張りの表示(watchstatus.js)が
   const wide=await pg.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1);
   const ok=!errs.length&&!wide;if(!ok)bad++;
   console.log((ok?'OK  ':'NG  ')+p+' ('+w+'px)'+(errs.length?' エラー: '+errs.join(' / '):'')+(wide?' 横にはみ出しあり':''));await pg.close()}}
- await b.close();srv.close();console.log(bad?`\n${bad}件の問題があります`:'\nすべて問題ありません');process.exit(bad?1:0)})();
+ await b.close();srv.close();bad+=atBad;console.log(bad?`\n${bad}件の問題があります`:'\nすべて問題ありません');process.exit(bad?1:0)})();
