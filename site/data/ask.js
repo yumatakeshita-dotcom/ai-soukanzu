@@ -9,7 +9,7 @@
   const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const nz=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）'’"“”「」\-_]/g,'');
   /* よく使う呼び名(足すだけ) */
-  const ALIAS={'PFN':'Preferred Networks','ピーエフエヌ':'Preferred Networks','マスク':'イーロン・マスク','イーロンマスク':'イーロン・マスク','elon':'Elon Musk','musk':'Elon Musk','アルトマン':'サム・アルトマン','フアン':'ジェンスン・フアン','ジェンスンフアン':'ジェンスン・フアン','ジェンスンファン':'ジェンスン・フアン','ジェンスン':'ジェンスン・フアン','孫正義':'孫正義','ソフバン':'ソフトバンクグループ','エヌビディア':'NVIDIA','オープンai':'OpenAI','オープンエーアイ':'OpenAI','アンソロピック':'Anthropic','グーグル':'Google','マイクロソフト':'Microsoft','アマゾン':'Amazon','テスラ':'Tesla','アップル':'Apple','アリババ':'Alibaba','ティール':'ピーター・ティール','ザッカーバーグ':'マーク・ザッカーバーグ','ベゾス':'ジェフ・ベゾス','イーロン':'イーロン・マスク','ムラティ':'ミラ・ムラティ','メタ':'Meta','スペースx':'SpaceX','エックスエーアイ':'xAI'};
+  const ALIAS={'サムスン':'Samsung','サムスン電子':'Samsung','PFN':'Preferred Networks','ピーエフエヌ':'Preferred Networks','マスク':'イーロン・マスク','イーロンマスク':'イーロン・マスク','elon':'Elon Musk','musk':'Elon Musk','アルトマン':'サム・アルトマン','フアン':'ジェンスン・フアン','ジェンスンフアン':'ジェンスン・フアン','ジェンスンファン':'ジェンスン・フアン','ジェンスン':'ジェンスン・フアン','孫正義':'孫正義','ソフバン':'ソフトバンクグループ','エヌビディア':'NVIDIA','オープンai':'OpenAI','オープンエーアイ':'OpenAI','アンソロピック':'Anthropic','グーグル':'Google','マイクロソフト':'Microsoft','アマゾン':'Amazon','テスラ':'Tesla','アップル':'Apple','アリババ':'Alibaba','ティール':'ピーター・ティール','ザッカーバーグ':'マーク・ザッカーバーグ','ベゾス':'ジェフ・ベゾス','イーロン':'イーロン・マスク','ムラティ':'ミラ・ムラティ','メタ':'Meta','スペースx':'SpaceX','エックスエーアイ':'xAI'};
   const EX=['イーロン・マスクが投資している企業を教えて','OpenAIの株主は誰?','Anthropicに出資している企業は?','NVIDIAが出資している先','サム・アルトマンの取引・つながり','OpenAIからAnthropicへ移った人は?'];
   let G=null,IDX=null,busy=false,FACTS=[],NOFACT=false;
   const ASK_API='https://kigyo-ask.yuma-takeshita.workers.dev/ask';
@@ -133,8 +133,10 @@
      国: 世界のユニコーン(UNI)・YC(YCS)・世界の会社(WORLD)・日本の上場(JPCO のうち jp_ の会社)・日本のスタートアップ(JPSU のうち日本の住所があるもの)。AI: ユニコーンの業種・AIスタートアップ(AIWD・STARTUPS)。
      「半導体」「ヘルスケア」などの業種は、全社分の印がないので条件には使わない。 */
   const CN={'United States':'米国','USA':'米国','China':'中国','Japan':'日本','India':'インド','United Kingdom':'英国','France':'フランス','Germany':'ドイツ','South Korea':'韓国','Israel':'イスラエル','Singapore':'シンガポール','Canada':'カナダ','Taiwan':'台湾','Hong Kong':'香港','Australia':'オーストラリア','Brazil':'ブラジル','Sweden':'スウェーデン','Switzerland':'スイス','Netherlands':'オランダ','Finland':'フィンランド','Ireland':'アイルランド','Indonesia':'インドネシア','Spain':'スペイン'};
-  const IND=['金融','ヘルスケア','エネルギー'];
-  const INDRE={'金融':'金融|銀行|保険|証券','ヘルスケア':'ヘルスケア|医薬|製薬|医療','エネルギー':'エネルギー|石油|電力'};
+  const IND=['金融','ヘルスケア','エネルギー','自動車','通信・IT','小売','商社','不動産','電機','機械'];
+  /* [名前だけで当てる言葉, 「〜企業」「〜会社」などが付いたときだけ当てる言葉] */
+  const INDRE={'金融':['銀行|保険|証券','金融'],'ヘルスケア':['ヘルスケア|製薬|医薬','医療'],'エネルギー':['エネルギー|石油|電力','ガス会社'],'自動車':['自動車','車'],'通信・IT':['通信会社|通信企業','情報通信|IT|通信'],'小売':['小売','流通'],'商社':['商社|卸売','総合商社'],'不動産':['不動産','デベロッパー'],'電機':['電機|電気機器','家電'],'機械':['機械メーカー|重工','機械']};
+  const indRe=v=>'(?:'+INDRE[v][0]+')(?:企業|会社|機関|メーカー|関連|系|業)?|(?:'+INDRE[v][1]+')(?:企業|会社|機関|メーカー|関連|系|業)';
   let ATTR=null;
   function attrs(){
     if(ATTR)return ATTR;const m=new Map();
@@ -157,7 +159,7 @@
   function stripFilterWords(q){let T=q.normalize('NFKC');
     CWORDS.forEach(([c,re])=>{T=T.replace(new RegExp('(?:'+re+')(?:企業|会社|系|発)?(?:以外|を除く|を除いた|じゃない|ではない|の)?','g'),'　')});
     T=T.replace(/半導体(?:企業|会社|メーカー|関連|系)?(?:以外|を除く)?/g,'　');
-    IND.forEach(v=>{T=T.replace(new RegExp('(?:'+INDRE[v]+')(?:企業|会社|機関|メーカー|関連|系)?(?:以外|を除く)?','g'),'　')});
+    IND.forEach(v=>{T=T.replace(new RegExp('(?:'+indRe(v)+')(?:以外|を除く)?','g'),'　')});
     return T.replace(/(?:AI|人工知能)(?:企業|会社|スタートアップ|系|関連)(?:だけ|のみ)?(?:以外|を除く)?/g,'　')}
   function parseFilter(q){
     const f=[];const T=q.normalize('NFKC');
@@ -167,10 +169,10 @@
     const ai=T.match(/(?:AI|エーアイ|人工知能)(?:企業|会社|スタートアップ|系|関連)?(?:だけ|のみ)?(以外|を除く|じゃない|ではない)?/);
     if(ai&&/(AI|人工知能)(企業|会社|スタートアップ|系|関連)/.test(T))f.push({t:'ai',neg:!!ai[1]});
     const sm=T.match(/半導体(?:企業|会社|メーカー|関連|系)?(以外|を除く)?/);if(sm)f.push({t:'semi',neg:!!sm[1]});
-    IND.forEach(v=>{const m=T.match(new RegExp('(?:'+INDRE[v]+')(?:企業|会社|機関|メーカー|関連|系)(以外|を除く)?'));if(m)f.push({t:'ind',v,neg:!!m[1]})});
+    IND.forEach(v=>{const m=T.match(new RegExp('(?:'+indRe(v)+')(以外|を除く)?'));if(m)f.push({t:'ind',v,neg:!!m[m.length-1]})});
     return f;
   }
-  const FLT_UNSUP=q=>(q.match(/フィンテック|ロボット|自動車|ゲーム/)||[])[0]||'';
+  const FLT_UNSUP=q=>(q.match(/フィンテック|ロボット|ゲーム/)||[])[0]||'';
   /* 1件を判定: 'ok'=当てはまる / 'no'=印があり当てはまらない / 'unk'=印がない */
   function fltJudge(f,name,node){
     const a=attrOf(name,node);let unk=false,bad=false;
@@ -256,12 +258,23 @@
         L=UPDATES.filter(u=>u.co&&u.co.some(c=>codes.has(c))&&names.some(x=>String(u.t).indexOf(x)>=0));
         /* ニュースの見出し(RELNEWS・GNEWS): 氏名(フルネーム)が見出しにそのまま入っているものだけ。姓だけの一致は使わない(キンバル・マスク、ジャック・アルトマンなど別人を混ぜないため)。つながりの少ない人は、所属先の会社名も見出しに入っているものだけ */
         const known=(A.node&&G.adj[G.nodes.indexOf(A.node)]||[]).length>=8;const cnames=(A.node.r||[]).map(r=>String(r[0])).filter(x=>x.length>=2);
-        const hit=t=>names.some(x=>t.indexOf(x)>=0)&&(known||cnames.some(c=>t.indexOf(c)>=0));
+        const full=names.concat(nm.indexOf('・')>0?[nm.replace(/・/g,'')]:[]);
+        const sur=[nm.indexOf('・')>0?nm.split('・').pop():'',/\s/.test(en)?en.split(/\s+/).pop():''].filter(x=>x.length>=3&&!(/^[A-Za-z]+$/.test(x)&&x.length<4));
+        /* 同じ姓の別の人(キンバル・マスク、ジャック・アルトマンなど)の氏名が見出しにあれば使わない */
+        const others=G.nodes.filter(x=>x.t==='p'&&x!==A.node&&sur.some(z=>String(x.n).slice(-z.length)===z||(x.en&&String(x.en).slice(-z.length)===z))).map(x=>[String(x.n),String(x.en||'')]).reduce((a,b)=>a.concat(b),[]).filter(x=>x.length>=3);
+        const cn3=cnames.filter(c=>c.length>=3);
+        const hit=t=>{const tl=t.toLowerCase();
+          if(full.some(x=>t.indexOf(x)>=0||tl.indexOf(x.toLowerCase())>=0)&&(known||cnames.some(c=>t.indexOf(c)>=0)))return true;
+          /* 姓だけ(「アルトマン氏」「Altman」など): 所属先の会社名も同じ見出しにあり、別の人の氏名がないときだけ */
+          return others.length===0&&sur.some(z=>tl.indexOf(z.toLowerCase())>=0)&&cn3.some(c=>tl.indexOf(c.toLowerCase())>=0)}
         const NW=[];try{if(typeof RELNEWS!=='undefined')RELNEWS.forEach(x=>{if(x&&x.t&&hit(x.t))NW.push({d:x.d,t:x.t,src:[x.s||'ニュース',x.u],cf:'報道',news:1})})}catch(e){}
         try{if(typeof GNEWS!=='undefined')Object.keys(GNEWS).forEach(k=>(GNEWS[k]||[]).forEach(x=>{if(x&&x[1]&&hit(x[1]))NW.push({d:x[0],t:x[1],src:[x[3]||'ニュース',x[2]],cf:'報道',news:1})}))}catch(e){}
-        const seenT=new Set(),seenU=new Set();
-        L=L.concat(NW).sort((a,b)=>String(b.d).localeCompare(String(a.d))).filter(u=>{const k=String(u.t).slice(0,30);const uu=u.src&&u.src[1];if(seenT.has(k)||(uu&&seenU.has(uu)))return false;seenT.add(k);if(uu)seenU.add(uu);return true}).slice(0,5);
-        pnote='氏名がそのまま入っている記事・見出しだけを出しています(姓だけの一致は使わず、同じ名前の別の人を混ぜないため)。見出しは報道ベースです。';
+        /* 更新記録(公式・開示などの確かめ済み)を先に最大3件、残りをニュースの見出しで埋める */
+        const byD=(a,b)=>String(b.d).localeCompare(String(a.d));L.sort(byD);L=L.slice(0,3);NW.sort(byD);
+        const U=L.slice(),seenT=new Set(),seenU=new Set();U.forEach(u=>{seenT.add(String(u.t).slice(0,30));if(u.src&&u.src[1])seenU.add(u.src[1])});
+        const NN=NW.filter(u=>{const k=String(u.t).slice(0,30);const uu=u.src&&u.src[1];if(seenT.has(k)||(uu&&seenU.has(uu)))return false;seenT.add(k);if(uu)seenU.add(uu);return true}).slice(0,5-U.length);
+        L=U.concat(NN).sort(byD);
+        pnote='氏名が入っている記事・見出しだけを出しています(姓だけの場合は、同じ姓の別の人が図にいなくて、所属先の会社名も同じ見出しにあるものだけ。別の人を混ぜないため)。見出しは報道ベースです。';
       }else{const code=A.node.code;if(!code)return '';
         L=UPDATES.filter(u=>u.co&&u.co.indexOf(code)>=0).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5)}
       if(!L.length)return '';
@@ -274,7 +287,12 @@
   /* ---- 答えを作る(opt: AIが読み取った名前の並びと種類) ---- */
   function answer(q,opt){
     index();FACTS=[];BADGEINV=false;opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
-    let ents=opt.ents||findEntities(parseFilter(q).length?stripFilterWords(q):q);const intent=opt.intent||intentOf(q);let fz='';
+    /* 「三菱UFJ銀行」の「銀行」のように、業種の言葉が会社名の一部のときは、業種の条件にしない(名前を優先) */
+    let keepRaw=false;if(FLT.some(x=>x.t==='ind')){const raw=findEntities(q);const rm=x=>x.t==='ind'&&raw.some(e=>new RegExp(INDRE[x.v][0]+'|'+INDRE[x.v][1]).test(e.name+' '+(e.en||'')));if(FLT.some(rm)){FLT=FLT.filter(x=>!rm(x));keepRaw=true}}
+    let ents=opt.ents||findEntities(!keepRaw&&FLT.length?stripFilterWords(q):q);const intent=opt.intent||intentOf(q);let fz='';
+    if(ents.length===1&&!opt.ents&&!FLT.length){   /* 片方だけ見つかったとき、残りの言葉から略称(「ソフトバンク」など)をもう1つ探す */
+      let rest=q.normalize('NFKC');[ents[0].name,ents[0].en,ents[0].key].filter(Boolean).forEach(x=>{rest=rest.split(x).join('　')});
+      const f2=fuzzyEntities(rest).filter(e=>e.node!==ents[0].node);if(f2.length&&/と|&|・|vs|VS|の関係|のつながり|共通/.test(q)){ents=[ents[0],f2[0]].sort((a,b)=>q.indexOf(a.via||a.name)-q.indexOf(b.via||b.name));fz=`<p class="ask-note">「${esc(f2[0].via)}」は「${esc(f2[0].name)}」として探しました。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
     if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
