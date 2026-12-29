@@ -1932,7 +1932,7 @@ N.forEach(n=>{
 return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"ivry"};
 },
 stockmark:()=>{
-const N = [{"id": "stockmark", "name": "ストックマーク", "kind": "c", "from": 2022, "desc": "企業向けの生成AI(大規模言語モデル)を作る日本の会社。出資者は、会社の公式発表で確かめたものだけを調査タスクがつないでいます。", "role": ""}];
+const N = [{"id": "stockmark", "name": "ストックマーク", "kind": "c", "from": 2016, "desc": "企業向けの生成AI(大規模言語モデル)を作る日本の会社。2016年11月15日設立、東京都港区南青山(公式サイトの会社概要)。出資者は、会社の公式発表で確かめたものだけを調査タスクがつないでいます。", "role": ""}, {"id": "hayashi", "name": "林 達", "kind": "p", "from": 2016, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "代表取締役CEO"}, {"id": "arima", "name": "有馬 幸介", "kind": "p", "from": 2016, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "取締役CTO"}];
 const PH={};
 const WIKI={};
 const EN={};
@@ -1949,7 +1949,7 @@ N.forEach(n=>{
 return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"stockmark"};
 },
 karakuri:()=>{
-const N = [{"id": "karakuri", "name": "カラクリ", "kind": "c", "from": 2018, "desc": "AIチャットボットや生成AIを提供する日本の会社(KARAKURI)。出資者は、会社の公式発表で確かめたものだけを調査タスクがつないでいます。", "role": ""}];
+const N = [{"id": "karakuri", "name": "カラクリ", "kind": "c", "from": 2016, "desc": "AIチャットボット・生成AIを提供する日本の会社(KARAKURI)。2016年10月3日設立、東京都中央区築地(公式サイトの会社概要)。出資者は、会社の公式発表で確かめたものだけを調査タスクがつないでいます。", "role": ""}, {"id": "oda", "name": "小田 志門", "kind": "p", "from": 2017, "desc": "2017年10月にCEOに就任(公式サイトのMembers欄)。", "role": "代表取締役 CEO"}, {"id": "nakayama", "name": "中山 智文", "kind": "p", "from": 2016, "desc": "東京大学大学院の在学中に他のメンバーと共にカラクリを創業(公式サイトのMembers欄)。2023年10月よりCPO専任。", "role": "取締役 CPO / 共同創業者", "founder": 1}, {"id": "inoue", "name": "井上 彰", "kind": "p", "from": 2025, "desc": "2025年12月にCFOに就任(公式サイトのMembers欄)。", "role": "取締役 CFO"}];
 const PH={};
 const WIKI={};
 const EN={};
@@ -1964,6 +1964,57 @@ N.forEach(n=>{
 });
 
 return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"karakuri"};
+},
+abeja:()=>{
+const N = [{"id": "abeja", "name": "ABEJA", "kind": "c", "from": 2012, "desc": "AIの導入・活用を支援する日本の会社。2012年9月10日設立、東京都港区(公式サイトの会社概要)。東証グロース市場の上場会社。", "role": ""}, {"id": "okada", "name": "岡田 陽介", "kind": "p", "from": 2012, "desc": "2012年9月にABEJAを起業(公式サイトの役員一覧)。", "role": "代表取締役CEO / 創業者", "founder": 1}, {"id": "tonoki", "name": "外木 直樹", "kind": "p", "from": 2013, "desc": "2013年にABEJAへ参画。2026年11月より現職(公式サイトの役員一覧)。", "role": "代表取締役COO"}, {"id": "asano", "name": "麻野 耕司", "kind": "p", "from": 2024, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}, {"id": "miya", "name": "宮 淳", "kind": "p", "from": 2024, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}, {"id": "shimizuk", "name": "清水 季子", "kind": "p", "from": 2026, "desc": "2026年11月にABEJA取締役に就任(公式サイトの役員一覧)。", "role": "社外取締役"}, {"id": "miyagawa", "name": "宮川 眞喜雄", "kind": "p", "from": 2024, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}];
+const PH={};
+const WIKI={};
+const EN={"okada": "Yosuke Okada"};
+const X={};
+const WEB={"abeja": "https://abejainc.com/ja/company/"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'abeja',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'abeja',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"abeja"};
+},
+exawizards:()=>{
+const N = [{"id": "exawizards", "name": "エクサウィザーズ", "kind": "c", "from": 2016, "desc": "AIを使ったサービス開発で産業革新と社会課題の解決を目指す日本の会社。2016年2月設立、東京都港区(公式サイトの会社概要)。", "role": ""}, {"id": "haruta", "name": "春田 真", "kind": "p", "from": 2016, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "代表取締役社長CEO"}, {"id": "oue", "name": "大植 択真", "kind": "p", "from": 2016, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "常務取締役COO"}, {"id": "sakane", "name": "坂根 裕", "kind": "p", "from": 2016, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "取締役CTO"}, {"id": "munakata", "name": "宗像 直子", "kind": "p", "from": 2020, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}, {"id": "satoh", "name": "佐藤 学", "kind": "p", "from": 2020, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}, {"id": "sugita", "name": "杉田 浩章", "kind": "p", "from": 2020, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}, {"id": "watanabe", "name": "渡辺 雅之", "kind": "p", "from": 2020, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "社外取締役"}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"exawizards": "https://exawizards.com/company/"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'exawizards',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'exawizards',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"exawizards"};
+},
+sbintuitions:()=>{
+const N = [{"id": "sbintuitions", "name": "SB Intuitions", "kind": "c", "from": 2023, "desc": "日本語に強い国産の基盤モデルを研究開発する会社。2023年3月27日設立(2023年8月1日に社名変更)、東京都港区。株主はソフトバンク株式会社が100%(公式サイトの会社情報)。", "role": ""}, {"id": "ijiri", "name": "井尻 善久", "kind": "p", "from": 2026, "desc": "2026年2月に代表取締役社長兼CEOに就任(公式サイトの役員一覧)。", "role": "代表取締役社長 兼 CEO"}, {"id": "orihara", "name": "折原 大樹", "kind": "p", "from": 2023, "desc": "2025年4月から取締役兼CIO(公式サイトの役員一覧)。", "role": "取締役 兼 CIO"}, {"id": "tsuda", "name": "津田 夏樹", "kind": "p", "from": 2023, "desc": "公式サイトの会社概要・役員一覧に記載。", "role": "取締役 兼 CFO"}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"sbintuitions": "https://www.sbintuitions.co.jp/company"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'sbintuitions',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'sbintuitions',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"sbintuitions"};
 },
 kotoba:()=>{
 const N = [{"id": "kotoba", "name": "Kotoba Technologies", "kind": "c", "from": 2023, "desc": "リアルタイム音声AIモデルと同時通訳技術を開発する会社。米国法人は2023年7月、日本法人は2023年10月に設立(公式サイト)。", "role": ""}, {"id": "kojima", "name": "ノリユキ・コジマ", "kind": "p", "from": 2023, "desc": "共同創業者でCEO(Noriyuki Kojima)。公式サイトに記載。", "role": "CEO / 共同創業者", "founder": 1}, {"id": "kasai", "name": "ジュンゴ・カサイ", "kind": "p", "from": 2023, "desc": "共同創業者でCTO(Jungo Kasai)。公式サイトに記載。", "role": "CTO / 共同創業者", "founder": 1}, {"id": "boost", "name": "Boost Capital", "kind": "i", "from": 2025, "desc": "2025年8月のシードを主導したと報じられています。", "role": "主導出資者"}];
@@ -35874,8 +35925,11 @@ const COMPANIES={
   probots:{name:'Preferred Robotics',min:2021,sub:1,note:'礒部達氏が代表取締役CEOとして、2021年と2026年の資料に記載されています。他の役員は確認できていません。'},
   ernie:{name:'アーニーMLG',min:2024,sub:1,note:'代表者は2024年12月の開示に基づきます。現在の役員は確認できていません。'},
   ivry:{name:'IVRy',min:2019,sub:1,note:'代表は公式サイトの会社・メンバーのページに基づきます。役職者の就任時期は確認できていません。Boost Capitalの出資(2025年11月)は報道に基づきます。'},
-  stockmark:{name:'ストックマーク',min:2022,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。経営陣は未確認のため載せていません。'},
-  karakuri:{name:'カラクリ',min:2018,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。経営陣は未確認のため載せていません。'},
+  abeja:{name:'ABEJA',min:2012,sub:1,note:'役員は公式サイトの役員一覧に基づきます。大株主は別の作業で足すため、ここでは載せていません。'},
+  exawizards:{name:'エクサウィザーズ',min:2016,sub:1,note:'役員は公式サイトの会社概要に基づきます。大株主は別の作業で足すため、ここでは載せていません。'},
+  sbintuitions:{name:'SB Intuitions',min:2023,sub:1,note:'役員と株主(ソフトバンク株式会社100%)は公式サイトの会社情報に基づきます。'},
+  stockmark:{name:'ストックマーク',min:2016,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。役員は公式サイトの会社概要に基づきます。'},
+  karakuri:{name:'カラクリ',min:2016,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。役員は公式サイトの会社概要に基づきます。'},
   kotoba:{name:'Kotoba Technologies',min:2023,sub:1,note:'創業者の役職は公式サイトに基づきます。日本語の氏名表記は確認できていないため、カタカナで書いています。'},
   solafune:{name:'Solafune',min:2020,sub:1,note:'代表は公式サイトのフッターの記載に基づきます。日本語の氏名表記は確認できていません。'},
   terass:{name:'TERASS',min:2019,sub:1,note:'取締役は公式の会社概要ページに基づきます(就任時期は確認できていません)。'},
