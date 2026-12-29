@@ -70,6 +70,7 @@ const HT_SHR=[
  ['Alphabet','セルゲイ・ブリン',362766628,'2025年4月の委任状(B種)',358939978,'2026年4月の委任状(B種)','創業者。理由は委任状の表からはわからない。'],
  ['Dell','マイケル・デル(C種)',36335779,'2025年5月の委任状',18840608,'2026年5月の委任状','創業者。A種は同じ246,834,081株。理由は委任状の表からはわからない。'],
  ['Meta','マーク・ザッカーバーグ(B種)',342606985,'2025年4月の委任状',341215148,'2026年11月の情報書面','創業者・CEO。'],
+ ['出光興産','日章興産',127593280,'2025/3/31',109520390,'2026/3/31','有価証券報告書で「主要株主ではなくなった」と注記。'],
  ['Samsung','National Pension Service',433041739,'2024年末',460135840,'2025年末','5%以上の株主の表。'],
  ['Samsung','Samsung Life Insurance',513535800,'2024年末(特別勘定を含む)',null,'2025年末は割合8.59%のみ(株数は確認できず)',''],
  ['Foxconn','郭台銘',1742198518,'2024/4/2',1739698518,'2026/3/31','2026/3/5に250万株を配偶者に贈与。'],
@@ -98,10 +99,24 @@ function htTerms(q){const n=htN(q);if(!n)return[];const t=new Set([n]);HT_ALS.fo
 function htSearchHtml(q){
   const esc=kkEsc,terms=htTerms(q);if(!terms.length)return '';
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
-  const out=[];
-  htCollect().forEach(c=>c.rows.forEach(r=>{const hay=htN(c.name+' '+r.holder+' '+c.key);if(terms.some(t=>hay.includes(t)))out.push([c,r])}));
-  if(!out.length)return `<p>「${esc(q)}」に合う行はまだありません(日本語名・英語名どちらでも探せます)。</p>`;
-  return `<p class="note">「${esc(q)}」に合う ${out.length} 行(日本語名・英語名どちらでも探せます)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>時点・割合</th></tr></thead><tbody>`+out.map(([c,r])=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="時点・割合">${r.segs.map(x=>`<div class="ht-s">${badge(x.k)} ${esc(x.t)}</div>`).join('')}</td></tr>`).join('')+'</tbody></table>';
+  const cm={};htCmp().forEach(r=>{cm[r.key+'|'+r.holder]=r});
+  const hh=[],cc=[];
+  htCollect().forEach(c=>c.rows.forEach(r=>{
+    const hH=htN(r.holder),hC=htN(c.name+' '+c.key);
+    if(terms.some(t=>hH.includes(t)))hh.push([c,r]);else if(terms.some(t=>hC.includes(t)))cc.push([c,r])}));
+  if(!hh.length&&!cc.length)return `<p>「${esc(q)}」に合う行はまだありません(日本語名・英語名どちらでも探せます)。</p>`;
+  const full=([c,r])=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="時点・割合">${r.segs.map(x=>`<div class="ht-s">${badge(x.k)} ${esc(x.t)}</div>`).join('')}</td></tr>`;
+  const T=(rows)=>`<table class="ht"><thead><tr><th>会社</th><th>株主</th><th>時点・割合</th></tr></thead><tbody>${rows.map(full).join('')}</tbody></table>`;
+  let out=`<p class="note">「${esc(q)}」の検索結果です(日本語名・英語名どちらでも探せます)。</p>`;
+  if(hh.length){
+    const now=hh.filter(([c,r])=>r.segs.some(x=>x.k==='今')),past=hh.filter(([c,r])=>!r.segs.some(x=>x.k==='今'));
+    const nm=[...new Set(now.map(([c])=>c.key))].length;
+    now.sort((x,y)=>((cm[y[0].key+'|'+y[1].holder]||{}).pct||0)-((cm[x[0].key+'|'+x[1].holder]||{}).pct||0));
+    out+=`<h3 class="ht-h">今の大株主として載っている会社: ${nm}社</h3>`+(now.length?`<table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${now.map(([c,r])=>{const m=cm[c.key+'|'+r.holder];return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="今の割合">${m?'<b>'+m.pct+'%</b>':'<span class="meta">出典を見る</span>'}</td><td data-l="時点">${m&&m.asof?esc(m.asof)+'現在':'<span class="meta">表の日付は出典を見る'+(m&&m.chk?'(確認日 '+esc(m.chk)+')':'')+'</span>'}</td><td data-l="推移">${r.segs.length>1?'推移 '+(r.segs.length-1)+'件':''}</td></tr>`}).join('')}</tbody></table><p class="note">割合は各社の最新の開示の数字で、時点が会社ごとに違います。</p>`:'<p>なし</p>');
+    if(past.length)out+=`<h3 class="ht-h">今は大株主として載っていない(過去の持ち分だけ): ${past.length}件</h3><p class="note">下の行は、いつの時点の持ち分かを書いてあります。今の大株主の数には入れていません。</p>`+T(past);
+  }
+  if(cc.length)out+=`<h3 class="ht-h">会社名が合った行: ${cc.length}件</h3>`+T(cc);
+  return out;
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
