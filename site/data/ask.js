@@ -45,8 +45,9 @@
   const isInv=e=>e.k==='invest'||e.k==='invest2';
   const txt=e=>[e.l,e.ed,e.d].filter(Boolean).join(' ');
   /* 「過去」= 説明の先頭(今の説明の部分)が過去・売却などのとき。今の持ち分と過去の推移が両方書いてあるものは「過去」にしない */
-  const headOf=e=>txt(e).split('【')[0];
-  const isPast=e=>{const t=txt(e).trim();return /^【過去の持ち分/.test(t)||/売却した|売却済|手放し|退出|撤退|清算|退任|解消|終了した/.test(headOf(e))};
+  const core=e=>txt(e).trim().replace(/^[\(（][^)）]{0,40}出典で確認[:：]?\s*/,'');   /* 先頭の「(2026/12/29、出典で確認: 」を除く */
+  const headOf=e=>core(e).split('【')[0];
+  const isPast=e=>{const t=core(e);return /^【過去の持ち分/.test(t)||/売却した|売却済|手放し|退出|撤退|清算|退任|解消|終了した/.test(headOf(e))};
   const hasHist=e=>!isPast(e)&&/【過去の持ち分/.test(txt(e));
   const clip=(t,n)=>t.length>n?t.slice(0,n)+'…':t;
   const other=(e,set)=>set.has(e.a)?e.b:e.a;
@@ -60,7 +61,8 @@
   /* 1行(線1本) */
   function row(e,set,mode){
     const j=other(e,set),yr=e.y?`${esc(String(e.y).slice(0,4))}年〜`:'時点の記載なし';
-    const past=isPast(e)?'<b class="ask-tag ask-past">過去</b>':(hasHist(e)?'<b class="ask-tag ask-hist">過去の持ち分の記載あり</b>':'');
+    const own=e.k==='owns'?'<b class="ask-tag ask-hist">保有・買収</b>':'';
+    const past=own+(isPast(e)?'<b class="ask-tag ask-past">過去</b>':(hasHist(e)?'<b class="ask-tag ask-hist">過去の持ち分の記載あり</b>':''));
     const memo=[e.l,clip(e.ed||e.d||'',260)].filter(Boolean).map(esc).join(' / ');
     if(!NOFACT)FACTS.push({n:G.nodes[j].n,t:`${isPast(e)?'過去・':''}${e.y?String(e.y).slice(0,4)+'年〜':'時点の記載なし'}${e.l?'・'+clip(e.l,40):''}・${e.src&&e.src.length?'出典あり':'出典の記録なし'}`});
     return `<li>${past}<span class="ask-nm">${link(j)}</span> <small>${yr}</small>${memo?`<small class="ask-memo">${memo}</small>`:''}${srcHtml(e)}</li>`;
@@ -77,22 +79,28 @@
   /* ---- 大株主の表(data/holdtl.js の htCollect。開示書類の株主の表から。線の「出資」とは別に持っている) ---- */
   function holdAll(){try{return typeof htCollect==='function'?htCollect():[]}catch(e){return[]}}
   const entKeys=ent=>{const k=new Set();ent.ids.forEach(i=>{k.add(nz(G.nodes[i].n));if(G.nodes[i].en)k.add(nz(G.nodes[i].en))});k.add(ent.key);return k};
-  const segText=r=>{const cur=r.segs.find(x=>x.k==='今'),pt=r.segs.find(x=>x.k==='時点'),pa=r.segs.filter(x=>x.k==='過去');
-    const t=(cur||pt||r.segs[0]||{}).t||'';return {t:t.length>230?t.slice(0,230)+'…':t,past:pa.length,kind:cur?'今':'時点'}};
+  /* 先頭の「(2026/12/29、出典で確認: 」だけの「今」の段は空として扱う */
+  const segsOf=r=>r.segs.filter(x=>!(x.k==='今'&&/^[\(（][^)）]{0,40}出典で確認[:：]?\s*$/.test(x.t.trim())));
+  const segText=r=>{const S=segsOf(r),cur=S.find(x=>x.k==='今'),pt=S.find(x=>x.k==='時点'),pa=S.filter(x=>x.k==='過去');
+    const t=(cur||pt||pa[0]||S[0]||{}).t||'';return {t:t.length>230?t.slice(0,230)+'…':t,past:pa.length,kind:cur?'今':'時点'}};
   const holdSrc=r=>srcHtml({src:r.src});
   /* 人・会社が「大株主として載っている会社」 */
   function holdingsBy(ent){const ks=entKeys(ent),out=[];
     holdAll().forEach(c=>c.rows.forEach(r=>{if(ks.has(nz(r.holder))||(r.en&&ks.has(nz(r.en))))out.push({c,r})}));return out}
   /* 会社の大株主(表にある株主) */
-  function holdersOf(ent){const ks=entKeys(ent),out=[];
-    holdAll().forEach(c=>{if(ks.has(nz(c.name))||(c.en&&ks.has(nz(c.en))))c.rows.forEach(r=>out.push({c,r}))});return out}
+  /* 大株主の表は、SpaceXについては「xAI」の図(SpaceX・xAI・X・Cursorを含む)に入っている。同じ会社として扱う */
+  const HOLD_SYN={us_SPCX:['xai'],spacex:['xai'],xai:['xai']};
+  const HOLD_NAME={xai:'SpaceX(xAI・X・Cursorを含む)'};
+  function holdersOf(ent){const ks=entKeys(ent),out=[],syn=HOLD_SYN[ent.node.code]||[];
+    holdAll().forEach(c=>{if(ks.has(nz(c.name))||(c.en&&ks.has(nz(c.en)))||syn.indexOf(c.key)>=0)c.rows.forEach(r=>out.push({c,r}))});return out}
+  function holdLi({c,r},mode){const x=segText(r);
+    const nm=mode==='by'?`<a href="#${esc(c.key)}" data-co="${esc(c.key)}">${esc(HOLD_NAME[c.key]||c.name)}</a>`:esc(r.holder);
+    FACTS.push({n:mode==='by'?c.name:r.holder,t:`${x.t.replace(/\s+/g,' ').slice(0,90)}・${r.src&&r.src.length?'出典あり':'出典の記録なし'}`});
+    return `<li><span class="ask-nm">${nm}</span> <small>${x.kind==='今'?'今の持ち分':'時点の記載'}</small>${x.past?` <b class="ask-tag ask-hist">過去の持ち分の記載${x.past}件</b>`:''}<small class="ask-memo">${esc(x.t)}</small>${holdSrc(r)}</li>`}
   function holdRows(list,mode){
     if(!list.length)return '';
     FACTS.push({h:mode==='by'?'大株主として載っている会社(開示書類)':'大株主の表にある株主(開示書類)'});
-    return `<ul>${list.slice(0,20).map(({c,r})=>{const x=segText(r);
-      const nm=mode==='by'?`<a href="#${esc(c.key)}" data-co="${esc(c.key)}">${esc(c.name)}</a>`:esc(r.holder);
-      FACTS.push({n:mode==='by'?c.name:r.holder,t:`${x.t.replace(/\s+/g,' ').slice(0,90)}・${r.src&&r.src.length?'出典あり':'出典の記録なし'}`});
-      return `<li><span class="ask-nm">${nm}</span> <small>${x.kind==='今'?'今の持ち分':'時点の記載'}</small>${x.past?` <b class="ask-tag ask-past">過去の持ち分の記載${x.past}件</b>`:''}<small class="ask-memo">${esc(x.t)}</small>${holdSrc(r)}</li>`}).join('')}</ul>`}
+    return `<ul>${list.slice(0,20).map(x=>holdLi(x,mode)).join('')}</ul>`}
 
   /* ---- 質問の種類 ---- */
   function intentOf(q){
@@ -145,15 +153,32 @@
     const set=idset(A),all=edgesOf(A),person=A.node.t==='p'||A.node.t==='i';
     h+=head(A);
     if(wantOut||wantIn){
-      /* 出資: 本人・会社を分ける。向きは出資する側→される側 */
-      const outL=all.filter(e=>isInv(e)&&set.has(e.a)),inL=all.filter(e=>isInv(e)&&set.has(e.b));
-      const own=all.filter(e=>e.k==='owns'&&set.has(e.a));
+      /* 出資: 本人・会社を分ける。向きは出資する側→される側。並びは「今の持ち分(公式・開示で確かめたもの) → 今も持っているかは未確認 → 過去」 */
+      const outL=all.filter(e=>(isInv(e)||e.k==='owns')&&set.has(e.a)),inL=all.filter(e=>isInv(e)&&set.has(e.b));
+      const sureCf=c=>c==='公式'||c==='開示'||c==='o'||c==='f';
+      const edgeCf=e=>{let best='';const rk={'公式':5,'o':5,'開示':4,'f':4,'本人':3,'s':3,'報道':2,'r':2,'推定':1,'e':1};(e.src||[]).forEach(k=>{try{if(typeof DS!=='undefined'&&DS[k]){const c=dsCf(k);if((rk[c]||0)>(rk[best]||0))best=c}}catch(x){}});return best};
+      const holdCf=r=>edgeCf({src:r.src});
+      const clsE=e=>isPast(e)?'C':(sureCf(edgeCf(e))?'A':'B');
+      const clsH=r=>{const S=segsOf(r);if(S.length&&S.every(x=>x.k==='過去'))return 'C';return sureCf(holdCf(r))?'A':'B'};
+      const staged=(edges,holds,eset,hmode,who)=>{
+        const hn=new Set(holds.map(x=>nz(hmode==='by'?x.c.name:x.r.holder)));
+        const E=edges.filter(e=>!hn.has(nz(G.nodes[other(e,eset)].n)));
+        const T={A:[],B:[],C:[]};
+        E.forEach(e=>T[clsE(e)].push({e}));holds.forEach(x=>T[clsH(x.r)].push({h:x}));
+        const titles={A:`${who?'本人の':''}今の持ち分(公式・開示で確かめたもの)`,B:`${who?'本人が':''}今も持っているかは未確認`,C:`${who?'本人の':''}過去(買収・売却などで終わったとみられるもの)`};
+        const notes={A:'公式発表・開示書類(SECの大量保有報告書、株主の表など)で確かめた持ち分です。時点は各行にあります。',B:'出典が報道だけ、または出典がない線です。過去にあったことは分かっても、今も持っているかは確かめられていません。',C:'説明に、買収・売却・過去の持ち分などの記載があるものです。今は持っていないとみられます。'};
+        let o='';
+        ['A','B','C'].forEach(k=>{const L=T[k];if(!L.length)return;
+          FACTS.push({h:titles[k]});
+          const li=L.slice(0,25).map(x=>x.e?row(x.e,eset):holdLi(x.h,hmode)).join('');
+          o+=`<h4>${esc(titles[k])}<span>${L.length}件</span></h4><p class="ask-note">${notes[k]}</p><ul>${li}</ul>${L.length>25?`<p class="ask-note">ほか${L.length-25}件(「出資の一覧」で全部見られます)</p>`:''}`});
+        return {html:o,n:E.length+holds.length};
+      };
+      let any=false,none=true;
       if(wantOut){
-        h+=section(person?'本人が出資している先':'出資している先',outL,set);
-        h+=section(person?'本人が保有・買収した会社':'保有・買収している会社',own,set,'「保有」「買収」の線です(出資とは別の種類の線)。');
         const hb=holdingsBy(A);
-        if(hb.length)h+=`<h4>${person?'本人が大株主として載っている会社':'大株主として載っている会社'}<span>${hb.length}件</span></h4><p class="ask-note">開示書類(SECの大量保有報告書・株主の表など)にある持ち分です。会社の出資の線とは別に持っているデータです。</p>${holdRows(hb,'by')}`;
-        let any=false;
+        const st=staged(outL,hb,set,'by',person);
+        h+=st.html;if(st.n)none=false;
         if(person){
           /* 本人が創業・経営している会社の出資(本人の出資ではない) */
           const cos=new Map();
@@ -161,13 +186,12 @@
           cos.forEach((e,j)=>{const o=G.adj[j].map(([k,ei])=>G.edges[ei]).filter(x=>isInv(x)&&x.a===j);if(!o.length)return;any=true;
             h+=section(`${G.nodes[j].n} の出資(本人ではなく会社の出資)`,o,new Set([j]),`${esc(A.name)}の関わる会社(線の説明: ${esc(e.l||'在籍')})です。本人の出資とは分けています。`,true)});
         }
-        if(!outL.length&&!own.length&&!hb.length&&!any)h+=`<p>${esc(A.name)}が出資している先は、データに載っていません。</p>`;
+        if(none&&!any)h+=`<p>${esc(A.name)}が出資している先は、データに載っていません。</p>`;
       }
       if(wantIn){
-        const hh=holdersOf(A).filter(x=>!inL.some(e=>nz(G.nodes[other(e,set)].n)===nz(x.r.holder)));
-        h+=section('出資している企業・人(株主)',inL,set);
-        if(hh.length)h+=`<h4>大株主の表にある株主<span>${hh.length}件</span></h4><p class="ask-note">開示書類にある持ち分です。上の線と同じ株主は省いています。</p>${holdRows(hh,'of')}`;
-        if(!inL.length&&!hh.length)h+=`<p>${esc(A.name)}への出資者は、データに載っていません。</p>`;
+        const st=staged(inL,holdersOf(A),set,'of','');
+        h+=st.html;
+        if(!st.n)h+=`<p>${esc(A.name)}への出資者は、データに載っていません。</p>`;
       }
       h+=`<p class="ask-more">${toolLink('「出資の一覧」で全部見る','invest:'+A.name)} ${A.node.code?toolLink('相関図を開く','co:'+A.node.code):''}</p>`;
       return {html:h,ok:true,facts:FACTS.slice(0)};
