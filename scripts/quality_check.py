@@ -88,7 +88,7 @@ def check(today, url_limit, budget=0):
                     rows.append(('注意', f, title, f'出典URLが開けなかった({str(e)[:50]})。クラウドの許可外のこともある: {u[:80]}'))
         d = parse_date(it.get('date'))
         if it.get('date') in (None, ''):
-            rows.append(('注意', f, title, '日付が無い'))
+            rows.append(('注意', f, title, '日付が無い(各項目に "date":"YYYY-MM-DD" を入れる。深堀りは出典にある主な発表日)'))
         elif d is None:
             rows.append(('問題', f, title, f'日付の書式が YYYY-MM-DD でない: {it.get("date")}'))
         else:

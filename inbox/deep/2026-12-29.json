@@ -146,7 +146,8 @@
      "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
     ]
    ],
-   "confidence": "公式"
+   "confidence": "公式",
+   "date": "2026-12-15"
   },
   {
    "company_en": "Catena Labs",
@@ -252,7 +253,8 @@
      "https://catena.com/blog/banking-governance-platform-for-ai-agents-open"
     ]
    ],
-   "confidence": "公式"
+   "confidence": "公式",
+   "date": "2026-12-17"
   },
   {
    "company_en": "Arcee AI",
@@ -349,8 +351,9 @@
      "https://fortune.com/2026/09/16/arcee-ai-trained-four-models-for-20-million-now-its-worth-1-billion"
     ]
    ],
-   "confidence": "公式"
+   "confidence": "公式",
+   "date": "2026-09-16"
   }
  ],
- "notes": "選んだ会社: Goodfire・Catena Labs・Arcee AI。requests.txtは無し。本文を開いて確認済み: Goodfire公式、Catena公式(ブログ・About)、Arcee公式(Series B・2025年の戦略ラウンド)、Fortune(Arcee 2026-09-16、Catena 2026-12-17)。TechCrunch・Battery Ventures・The Block・FinTech Futuresなどは検索抜粋のみ。訂正: Fortune(12/17)はCatenaが米通貨監督庁(OCC)から信託銀行免許の予備的な条件付き承認を受けたと報じた(まだ営業開始前)。Arcee Series Bの金額は非公表で、Fortuneは関係者の話として1.5億ドル以上、評価額は「プレマネーで10億ドル」と書く(会社は「10億ドル超」)。Xの対象アカウントは約19件、記事から確かめた投稿は0件。"
+ "notes": "選んだ会社: Goodfire・Catena Labs・Arcee AI。requests.txtは無し。本文を開いて確認済み: Goodfire公式、Catena公式(ブログ・About)、Arcee公式(Series B・2025年の戦略ラウンド)、Fortune(Arcee 2026-09-16、Catena 2026-12-17)。TechCrunch・Battery Ventures・The Block・FinTech Futuresなどは検索抜粋のみ。訂正: Fortune(12/17)はCatenaが米通貨監督庁(OCC)から信託銀行免許の予備的な条件付き承認を受けたと報じた(まだ営業開始前)。Arcee Series Bの金額は非公表で、Fortuneは関係者の話として1.5億ドル以上、評価額は「プレマネーで10億ドル」と書く(会社は「10億ドル超」)。Xの対象アカウントは約19件、記事から確かめた投稿は0件。 各項目のdateは、出典にある主な発表日(Goodfire=Series C発表、Catena=Fortune CFO記事、Arcee=Series B発表、Skild=Series C発表、Legora=Series E発表)。"
 }
