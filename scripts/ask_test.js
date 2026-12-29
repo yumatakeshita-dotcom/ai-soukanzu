@@ -166,6 +166,12 @@ function invariants(html){
   }catch(e){why.push('英語表示の操作に失敗: '+e.message.slice(0,80))}
   if(ee.length)why.push('エラー: '+ee.join(' / '));
   if(why.length){bad++;hard++}console.log((why.length?'NG  ':'OK  ')+`英語表示(${w}px)`+(why.length?'\n      '+why.join('\n      '):''));await ep.close()}
+ for(const [loc,fabT,asofRe] of [['zh-CN','💬 提问',/数据时点/],['ko-KR','💬 질문',/데이터 시점/],['ja-JP','💬 質問する',/データの時点: 相関図の記録は\d{4}-\d\d-\d\d時点/]]){const ep=await b.newPage({viewport:{width:390,height:800},locale:loc});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
+  await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);const why=[];
+  try{await ep.click('#ask-fab');await ep.fill('#ask-in','Which companies does Elon Musk invest in?');await ep.press('#ask-in','Enter');await ep.waitForTimeout(2000);
+   const r=await ep.evaluate(()=>({fab:document.getElementById('ask-fab').textContent,t:document.getElementById('ask-log').lastElementChild.innerText,wide:document.documentElement.scrollWidth>innerWidth+1||document.getElementById('ask-box').scrollWidth>document.getElementById('ask-box').clientWidth+2}));
+   if(r.fab!==fabT)why.push('ボタンの文言: '+r.fab);if(!asofRe.test(r.t))why.push('答えに「データの時点」の説明が出ていない');if(r.wide)why.push('横にはみ出している')}catch(e){why.push('操作に失敗: '+e.message.slice(0,80))}
+  if(ee.length)why.push('エラー: '+ee.join(' / '));if(why.length){bad++;hard++}console.log((why.length?'NG  ':'OK  ')+`表示言語 ${loc}(390px)`+(why.length?'\n      '+why.join('\n      '):''));await ep.close()}
  if(perr.length){bad++;hard++;console.log('NG  ページのエラー: '+perr.join(' / '))}
  await b.close();srv.close();console.log(bad?`\n質問欄の試験: ${bad}件の問題があります`:`\n質問欄の試験: ${CASES.length}問すべて問題ありません`);if(process.env.ASK_SNAPSHOT){try{const fs=require('fs'),path=require('path');const f=process.env.ASK_SNAPSHOT;fs.mkdirSync(path.dirname(f),{recursive:true});let prev={};try{prev=JSON.parse(fs.readFileSync(f,'utf8'))}catch(e){}fs.writeFileSync(f,JSON.stringify({prev_failed:prev.failed||[],failed,total:CASES.length},null,1))}catch(e){}}
 if(bad&&!hard)console.log('(期待した名前・言葉のずれだけです。毎朝データが増えて答えが変わっただけの可能性があります。決まりごと(今と過去・出典)の違反はありません。内容を見て、問題なければ cases を更新)');process.exit(hard?1:(bad?2:0))})();
