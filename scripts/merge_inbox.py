@@ -161,7 +161,7 @@ def main():
                 if not isinstance(it, dict):
                     continue
                 srcs = src_list(it)
-                why = quality_hold.hold_reason(it, today_d)
+                why = quality_hold.hold_reason(it, today_d, file_date=d.get('date'), need_date=True)
                 if why:
                     held.append({'kind': kind, 'file': os.path.relpath(f, ROOT).replace(os.sep, '/'),
                                  'title': title_of(kind, it)[:80], 'reason': why, 'key': key_of(kind, it)})

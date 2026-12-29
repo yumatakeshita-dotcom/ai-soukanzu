@@ -5,7 +5,10 @@
    どれも、出典のページを実際に開いて、その出資が書いてあることを確かめたものだけ。
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
- y_an_a:['Anthropic 公式発表(2021/5/28、シリーズA 1.24億ドル。ヤーン・タリンが主導、ジェームズ・マクルーブ・ダスティン・モスコビッツ・エリック・シュミットらが参加)','https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems','o'],
+ y_an_c:['Anthropic 公式発表(2023/5/23、シリーズC 4.5億ドル。Spark Capitalが主導、Google・Salesforce Ventures・Sound Ventures・Zoom Venturesが参加)','https://www.anthropic.com/news/anthropic-series-c','o'],
+y_an_menlo:['Menlo Ventures 公式(2025/3/3。「最初の出資は2023年5月のシリーズC」と本文に記載)','https://menlovc.com/perspective/tripling-down-on-anthropic-why-were-excited-to-continue-investing-in-the-leader-in-the-future-of-ai','o'],
+y_an_lsvp:['Lightspeed 公式(2025/3/3。「シリーズD(2024年初め)にも出資」と本文に記載)','http://lsvp.com/stories/lightspeed-announces-lead-investment-in-anthropics-3-5b-series-e-financing','o'],
+y_an_a:['Anthropic 公式発表(2021/5/28、シリーズA 1.24億ドル。ヤーン・タリンが主導、ジェームズ・マクルーブ・ダスティン・モスコビッツ・エリック・シュミットらが参加)','https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems','o'],
  y_an_b:['Anthropic 公式発表(2022/4/29、シリーズB 5.8億ドル。FTXのCEOサム・バンクマン-フリードが主導)','http://anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai','o'],
  y_oa_15:['OpenAI 公式発表「Introducing OpenAI」(2015/12/11、リード・ホフマン・ピーター・ティール・YC Researchなどが活動を支える資金の提供者。合計10億ドルを約束)','https://www.openai.com/index/introducing-openai','o'],
  y_oa_io:['OpenAI 公式「A letter from Sam & Jony」(2025/5/21、io Productsのチームと合流。2025/7/9にio Products, Inc.が正式にOpenAIと統合)','https://openai.com/sam-and-jony','o'],
@@ -3062,7 +3065,12 @@ const INVSRC=[
  ['孫正義','Kavak',['y_sb_kavak'],'ソフトバンクグループとして。2021年9月、7億ドルのシリーズEに参加(報道ベース)。孫氏個人の出資ではない','2026/12/29','','2021'],
  ['孫正義','Oyo',['y_sb_open'],'ソフトバンクグループとして。2018年9月、10億ドルの調達をVision Fundが主導(報道ベース)。孫氏個人の出資ではない','2026/12/29','','2018'],
  ['孫正義','OYO Rooms',['y_sb_open'],'ソフトバンクグループとして。2018年9月、10億ドルの調達をVision Fundが主導(報道ベース)。孫氏個人の出資ではない','2026/12/29','','2018'],
- ['ヤーン・タリン','Anthropic',['y_an_a'],'2021年5月28日のシリーズAを主導(公式)','2026/12/29','','2021'],
+ ['Spark Capital','Anthropic',['y_an_c'],'2023年5月23日のシリーズCを主導(公式)','2026/12/29','','2023'],
+['Menlo Ventures','Anthropic',['y_an_menlo'],'最初の出資は2023年5月のシリーズC(Menlo自身の記載)','2026/12/29','','2023'],
+['Lightspeed','Anthropic',['y_an_lsvp'],'2024年初めのシリーズDに出資(Lightspeed自身の記載)。2025年のシリーズEは主導','2026/12/29','','2024'],
+['GIC','Anthropic',['im_5a8e51f7'],'2026年2月のシリーズGで新規の投資家として主導(公式)','2026/12/29','','2026'],
+['Coatue','Anthropic',['im_5a8e51f7'],'2026年2月のシリーズGで新規の投資家として主導(公式)','2026/12/29','','2026'],
+['ヤーン・タリン','Anthropic',['y_an_a'],'2021年5月28日のシリーズAを主導(公式)','2026/12/29','','2021'],
  ['ダスティン・モスコビッツ','Anthropic',['y_an_a'],'2021年5月28日のシリーズAに参加(公式)','2026/12/29','','2021'],
  ['エリック・シュミット','Anthropic',['y_an_a'],'2021年5月28日のシリーズAに参加(公式)','2026/12/29','','2021'],
  ['FTX','Anthropic',['y_an_b'],'2022年4月29日のシリーズBをFTXのCEO(サム・バンクマン-フリード)が主導(公式)','2026/12/29','','2022'],
