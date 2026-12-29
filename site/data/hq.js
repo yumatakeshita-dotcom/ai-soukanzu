@@ -162,6 +162,15 @@ const HQ=[
 ["Khosla Ventures", "米国", "https://www.khoslaventures.com/contact", "公式サイト(2128 Sand Hill Road, Menlo Park, CA)"],
 ["Sequoia Capital", "米国", "https://www.sequoiacp.com/about", "公式サイト(本社: カリフォルニア州メンロパーク)"],
 ["Sequoia", "米国", "https://www.sequoiacp.com/about", "公式サイト(本社: カリフォルニア州メンロパーク)"],
-["Founders Fund", "米国", "https://reports.adviserinfo.sec.gov/reports/ADV/155462/PDF/155462.pdf", "SEC提出のForm ADV(主たる事務所: サンフランシスコ)"]
+["Founders Fund", "米国", "https://reports.adviserinfo.sec.gov/reports/ADV/155462/PDF/155462.pdf", "SEC提出のForm ADV(主たる事務所: サンフランシスコ)"],
+["Sakana AI","日本","https://sakana.ai/company-info","公式の会社情報(本社: 東京都港区麻布台。フロンティアAIの研究開発会社)",["AI"]],
+["PKSHA Technology","日本","http://www.pkshatech.com/company/about","会社概要(所在地: 東京都文京区本郷。自然言語処理・機械学習などのAIアルゴリズムを開発・提供)",["AI"]],
+["ELYZA","","https://elyza.ai/about","公式サイト(大規模言語モデルの開発・導入支援。本社の所在地はこの回では未確認のため国の印なし)",["AI"]],
+["東京エレクトロン","日本","http://www.tel.co.jp/about/summary","会社概要(本社: 東京都港区赤坂。主要事業: 半導体製造装置)",["半導体"]],
+["キオクシアホールディングス","日本","https://www.kioxia-holdings.com/content/dam/kioxia-hd/shared/about/asset/kioxia-holdings-corporate-profile-j.pdf","会社案内(本社: 東京都港区芝浦。フラッシュメモリ・SSD)",["半導体"]],
+["アドバンテスト","日本","https://www.advantest.com/ja/investors/individual-investors/faq","公式FAQ(事業: 半導体試験装置)。国は半期報告書で日本に所在する株式会社と確認",["半導体"]],
+["レーザーテック","日本","https://www.lasertec.co.jp/company/profile","会社概要(横浜市港北区新横浜。事業: 半導体関連装置ほか)",["半導体"]],
+["ＳＣＲＥＥＮホールディングス","","https://www.screen.co.jp/overview","公式サイト(世界シェアNo.1の半導体洗浄装置など。半導体製造装置事業)",["半導体"]],
+["ルネサスエレクトロニクス","","https://www.renesas.com/ja/about/profile","公式の会社概要(組み込み半導体のソリューション提供。国の印は未確認のためなし)",["半導体"]]
 ];
 const HQ_DATE='2026/12/29';
