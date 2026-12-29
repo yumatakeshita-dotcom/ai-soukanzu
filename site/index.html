@@ -1931,6 +1931,40 @@ N.forEach(n=>{
 
 return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"ivry"};
 },
+stockmark:()=>{
+const N = [{"id": "stockmark", "name": "ストックマーク", "kind": "c", "from": 2022, "desc": "企業向けの生成AI(大規模言語モデル)を作る日本の会社。出資者は、会社の公式発表で確かめたものだけを調査タスクがつないでいます。", "role": ""}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"stockmark": "https://stockmark.co.jp/"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'stockmark',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'stockmark',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"stockmark"};
+},
+karakuri:()=>{
+const N = [{"id": "karakuri", "name": "カラクリ", "kind": "c", "from": 2018, "desc": "AIチャットボットや生成AIを提供する日本の会社(KARAKURI)。出資者は、会社の公式発表で確かめたものだけを調査タスクがつないでいます。", "role": ""}];
+const PH={};
+const WIKI={};
+const EN={};
+const X={};
+const WEB={"karakuri": "https://about.karakuri.ai/"};
+const CAREER={};
+const LINKS={};
+const E = [];
+N.forEach(n=>{
+  if(n.kind==='p') E.push({a:n.id,b:'karakuri',k:'member'});
+  if(n.kind==='i') E.push({a:n.id,b:'karakuri',k:'invest'});
+});
+
+return {N,PH,WIKI,EN,X,WEB,CAREER,LINKS,E,center:"karakuri"};
+},
 kotoba:()=>{
 const N = [{"id": "kotoba", "name": "Kotoba Technologies", "kind": "c", "from": 2023, "desc": "リアルタイム音声AIモデルと同時通訳技術を開発する会社。米国法人は2023年7月、日本法人は2023年10月に設立(公式サイト)。", "role": ""}, {"id": "kojima", "name": "ノリユキ・コジマ", "kind": "p", "from": 2023, "desc": "共同創業者でCEO(Noriyuki Kojima)。公式サイトに記載。", "role": "CEO / 共同創業者", "founder": 1}, {"id": "kasai", "name": "ジュンゴ・カサイ", "kind": "p", "from": 2023, "desc": "共同創業者でCTO(Jungo Kasai)。公式サイトに記載。", "role": "CTO / 共同創業者", "founder": 1}, {"id": "boost", "name": "Boost Capital", "kind": "i", "from": 2025, "desc": "2025年8月のシードを主導したと報じられています。", "role": "主導出資者"}];
 const PH={};
@@ -35840,6 +35874,8 @@ const COMPANIES={
   probots:{name:'Preferred Robotics',min:2021,sub:1,note:'礒部達氏が代表取締役CEOとして、2021年と2026年の資料に記載されています。他の役員は確認できていません。'},
   ernie:{name:'アーニーMLG',min:2024,sub:1,note:'代表者は2024年12月の開示に基づきます。現在の役員は確認できていません。'},
   ivry:{name:'IVRy',min:2019,sub:1,note:'代表は公式サイトの会社・メンバーのページに基づきます。役職者の就任時期は確認できていません。Boost Capitalの出資(2025年11月)は報道に基づきます。'},
+  stockmark:{name:'ストックマーク',min:2022,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。経営陣は未確認のため載せていません。'},
+  karakuri:{name:'カラクリ',min:2018,sub:1,note:'出資者は会社の公式発表(プレスリリース)で確かめたものだけです。経営陣は未確認のため載せていません。'},
   kotoba:{name:'Kotoba Technologies',min:2023,sub:1,note:'創業者の役職は公式サイトに基づきます。日本語の氏名表記は確認できていないため、カタカナで書いています。'},
   solafune:{name:'Solafune',min:2020,sub:1,note:'代表は公式サイトのフッターの記載に基づきます。日本語の氏名表記は確認できていません。'},
   terass:{name:'TERASS',min:2019,sub:1,note:'取締役は公式の会社概要ページに基づきます(就任時期は確認できていません)。'},

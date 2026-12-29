@@ -40,8 +40,10 @@ function cmBuild(){
   for(const c of Object.keys(DATA)){if(!COMPANIES[c])continue;let d;try{d=DATA[c]()}catch(e){continue}
     const m={};
     d.N.forEach(n=>{const isC=n.id===d.center;const nm=isC?COMPANIES[c].name:n.name;const en=d.EN&&d.EN[n.id];
-      const k=n.kind==='p'&&en?'p:'+en:(n.kind==='p'?'p:':'o:')+norm(nm);
-      m[n.id]=add(k,nm,isC?'c':n.kind,isC?c:null);
+      /* 2026/12/29: 通信のソフトバンク株式会社(sbcorp)の図の中心は、親のソフトバンクグループと別の点にする(以前は別名の対応で同じ点にまとまり、取締役や出資先がソフトバンクグループのものに見えていた)。ほかの図の「ソフトバンク」の書き方は今までどおりソフトバンクグループ */
+      const isSbc=isC&&c==='sbcorp';
+      const k=isSbc?'o:softbankcorp':n.kind==='p'&&en?'p:'+en:(n.kind==='p'?'p:':'o:')+norm(nm);
+      m[n.id]=add(k,isSbc?'ソフトバンク株式会社(通信)':nm,isC?'c':n.kind,isC?c:null);
       const o=nodes[m[n.id]];if(n.kind==='p'&&en&&!o.en)o.en=en;
       if(n.kind==='p'&&n.role)(o.r=o.r||[]).push([COMPANIES[c].name,n.role])});
     /* 同じ線が両方の会社の図にあるときは1本にまとめ、説明や出典があるほうを残す */
