@@ -157,6 +157,12 @@ def main():
         metrics_watch.run(U)
     except Exception as e:
         print('数字の差分は今回は見られませんでした:', e)
+    # TSMCの月次売上(6-K)を決算欄に足す(2026/12/29追加。足すだけ・前の月は残す)。失敗しても止めない
+    try:
+        import tsmc_monthly
+        tsmc_monthly.main(U)
+    except Exception as e:
+        print('TSMC月次は今回は見られませんでした:', e)
     # 売上ペースの新しい公式発表の候補(2026/12/24追加)。失敗しても開示ウォッチは止めない
     try:
         import runrate_watch
