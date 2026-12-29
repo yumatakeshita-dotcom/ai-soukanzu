@@ -191,6 +191,11 @@ function invariants(html){
  try{const rr=await pg.evaluate(()=>{const r=window.__askTest.answer('NVIDIAの株主は');const t=window.__askTest.cfRatio(r.html);const m=t.match(/(\d+)行のうち、公式・開示で確かめたものは(\d+)行\((\d+)%\)、報道・本人・推定は(\d+)行、印がない行は(\d+)行/);return m?m.slice(1).map(Number):null});
   if(!rr||rr[1]+rr[3]+rr[4]!==rr[0]){bad++;hard++;console.log('NG  答えの終わりの公式・開示の割合: 足し算が合わない '+JSON.stringify(rr))}else console.log('OK  答えの終わりの公式・開示の割合('+rr[0]+'行中'+rr[1]+'行が公式・開示)')
  }catch(e){bad++;console.log('NG  割合の確認がエラー: '+String(e.message).slice(0,100))}
+ /* 出資の一覧: 人を選んだとき、経営する会社の出資が本人の出資と分けて出る・個人の判定(2026/12/29追加) */
+ try{const iv=await pg.evaluate(()=>{const G=cmBuild(),{out}=invEdges();const mi=cmPick('イーロン・マスク');const h=invCoHtml(G,out,mi);
+   const oi=cmPick('OpenAI'),ppl=invEdges().inc[oi].filter(e=>invIsPerson(e)).map(e=>G.nodes[e.a].n);return {co:/SpaceX/.test(h)&&/本人ではなく会社の出資/.test(h),isP:G.nodes[mi].t==='p',ppl}});
+  if(!iv.co||!iv.isP||iv.ppl.length<2||iv.ppl.some(x=>/Combinator|Capital|Ventures/.test(x))){bad++;hard++;console.log('NG  出資の一覧の本人/会社の切り替え '+JSON.stringify(iv))}else console.log('OK  出資の一覧の本人/会社の切り替え・個人の判定(OpenAIの個人 '+iv.ppl.length+'人)')
+ }catch(e){bad++;console.log('NG  出資の一覧の確認がエラー: '+String(e.message).slice(0,100))}
  /* 英語などの表示(2026/12/29): 固定の文言が英語になり、英語の質問に答え、横にはみ出さない */
  for(const w of [1280,390]){const ep=await b.newPage({viewport:{width:w,height:800},locale:'en-US'});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
   await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);

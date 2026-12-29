@@ -4,6 +4,7 @@
    毎日の更新・調査の新着がそのまま反映される。出資の線(invest・invest2)だけを使う。
    本体(index.html)からは showInvest(名前) を呼ぶだけ。 */
 let invSel=-1;
+let invCo=false; /* 2026/12/29: 人を選んだとき、経営する会社の出資(本人の出資ではない)も下に分けて出す */
 let invWho='all'; /* 2026/12/29: 出資している側の種類 all=すべて / p=個人だけ / c=会社・ファンドなどだけ(「出資している」の欄だけに効く) */
 let invFlt='all'; /* 表示の絞り込み(2026/12/28追加): all=すべて(今までの表示) / src=出典のあるもの / off=公式・開示で確かめたものだけ */
 /* 2026/12/29: hold=大株主の線だけ(会社の開示資料の株主の表で確かめたもの。出典の名前で見分ける) */
@@ -11,7 +12,16 @@ const INV_HOLDKEY=/^(yh_|us_\d|samsung_dart|tencent_ar|zhipu_ar|tsmc_20f|skh_|as
 /* 個人か(2026/12/29): 合成した図の点には「個人」の区別がないので、名前の形から目安で分ける。点の種類が「人」なら個人。
    会社の言葉(Capital・Ventures・Fund・Holdings・株式会社・銀行・財団など)を含めば会社。残りで「カタカナ名(・つき)」「漢字2〜4字」「英字2〜3語」の形なら個人とみなす。出典のある判定ではない */
 const INV_CORP=/capital|ventures?|partners|fund|holdings?|group|trust|bank|inc\b|corp|llc|ltd|plc|\bco\b|company|foundation|invest|equity|labs?|technolog|systems|management|advisors?|asset|insurance|securities|bridge|\bsa\b|\bag\b|gmbh|national|pension|sovereign|university|ファンド|キャピタル|ベンチャー|ホールディング|グループ|株式会社|銀行|信託|財団|証券|保険|投資|基金|大学|機構|生命|商事|電機|電気|自動車|パートナーズ|カンパニー|\(.*(ファンド|旧).*\)/i;
-function invIsPerson(e){const n=CG.nodes[e.a];if(n.t==='p')return true;if(n.t!=='i')return false;const s=String(n.n||'').trim();if(!s||INV_CORP.test(s))return false;
+/* 人物カード(PERSONAL)・人として載っている点の名前に一致すれば確実に個人(2026/12/29)。表記は日本語・英語どちらでも */
+const invNm=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　.,・()（）]/g,'');
+let INV_PSET=null;
+function invPersonSet(){if(INV_PSET)return INV_PSET;const S=new Set(),add=x=>{if(x)S.add(invNm(x))};
+  try{CG.nodes.forEach(n=>{if(n.t==='p'){add(n.n);add(n.en)}})}catch(e){}
+  try{if(typeof PERSONAL!=='undefined')Object.keys(PERSONAL).forEach(k=>{add(k);})}catch(e){}
+  return INV_PSET=S}
+function invIsPerson(e){const n=CG.nodes[e.a];if(n.t==='p')return true;if(n.t!=='i')return false;const s=String(n.n||'').trim();if(!s)return false;
+  try{if(invPersonSet().has(invNm(s)))return true}catch(x){}
+  if(INV_CORP.test(s))return false;
   return /^[ァ-ヶー]{1,12}(・[ァ-ヶー]{1,12}){1,3}$/.test(s)||/^[一-鿿]{2,4}$/.test(s)||/^[A-Z][a-z.'-]+( [A-Z]\.?)?( [A-Z][a-z.'-]+){1,2}$/.test(s)}
 function invIsHold(e){return e.label==='大株主'||(e.src||[]).some(k=>INV_HOLDKEY.test(k))}
 function invKeep(e){if(invFlt==='all')return true;if(invFlt==='hold')return invIsHold(e);if(invFlt==='src')return !!(e.src&&e.src.length);const c=invCfName(e);return c==='o'||c==='f'||c==='公式'||c==='開示'}
@@ -29,6 +39,12 @@ function invApplySrc(G){
       if(r[6]&&!e.y)e.y=String(r[6]);   /* 2026/12/29: 出典で確かめた年(7番目)を「時点」に。すでに年がある線は変えない */
       if(!e.ed&&r[3])e.ed=r[3]+(r[4]?'('+r[4]+'、出典で確認)':'')}))});
 }
+/* 人が創業・経営している会社の出資(本人の出資ではない)を、会社ごとに分けて出す(2026/12/29) */
+function invCoHtml(G,o2,pi){const cos=new Map();
+  (G.adj[pi]||[]).forEach(([j,ei])=>{const e=G.edges[ei];if(!(e.k==='member'||e.k==='link'))return;if(!/CEO|創業|会長|社長|共同創業/.test(e.l||''))return;const n=G.nodes[j];if(n&&n.t!=='p')cos.set(j,e)});
+  let h='';cos.forEach((e,j)=>{const L=(o2[j]||[]).filter(invKeep);if(!L.length)return;
+    h+=`<h4 style="margin:14px 0 4px;font-size:14px">${cmName(j)} の出資(本人ではなく会社の出資)<span class="cm-k"> ${L.length}件</span></h4><p class="meta" style="margin:0 0 4px">${cmEsc(G.nodes[pi].n)}の関わる会社(線の説明: ${cmEsc(e.l||'在籍')})です。本人の出資とは分けています。</p><ul class="cm-l">${invRows(L,x=>x.b)}</ul>`});
+  return h||'<p class="meta">経営する会社の出資の線は、相関図にありません。</p>'}
 function invEdges(){
   const G=cmBuild();
   if(G._inv)return G._inv;
@@ -101,7 +117,7 @@ function showInvest(q){
     const n=G.nodes[invSel],a0=inc[invSel],b0=o2[invSel],a=a0.filter(invKeep).filter(e=>invWho==='all'||(invWho==='p')===invIsPerson(e)),b=b0.filter(invKeep),cnt=(x,y)=>invFlt==='all'?`${x.length}件`:`${x.length}件(全${y.length}件のうち)`;
     out.innerHTML=`<h2 style="font-size:18px;margin:18px 0 0">${cmName(invSel)} <span class="cm-k">${cmTypeLabel(invSel)}</span></h2><p class="meta" style="margin:2px 0 0">出資している先 ${b.length}件 ・ 出資を受けている ${a.length}件${n.code?` ・ <a href="#" data-cmgo="${cmEsc(n.code)}">この会社の相関図を開く</a>`:''}</p>
     <div class="inv-cols"><section><h3>${cmEsc(n.n)} に出資している</h3><p>${cnt(a,a0)}${invWho==='all'?'':(invWho==='p'?'(個人だけ。名前の形から分けた目安です。会社・ファンドは省いています)':'(会社・ファンドなどだけ。個人は省いています)')}</p>${a.length?`<ul class="cm-l">${invRows(a,e=>e.a)}</ul>`:(a0.length?'<p class="meta">この絞り込みに合う線がありません。「すべて」にもどすと見られます。</p>':'<p class="meta">相関図に出資の線がありません。</p>')}</section>
-    <section><h3>${cmEsc(n.n)} が出資している先</h3><p>${cnt(b,b0)}</p>${b.length?`<ul class="cm-l">${invRows(b,e=>e.b)}</ul>`:'<p class="meta">相関図に出資の線がありません。</p>'}</section></div>
+    <section><h3>${cmEsc(n.n)} が出資している先</h3>${n.t==='p'?`<div class="inv-flt" id="invco" role="group" aria-label="本人か会社か"><button type="button" data-co="0" aria-pressed="${!invCo}">本人の出資だけ</button><button type="button" data-co="1" aria-pressed="${invCo}">経営する会社の出資も見る</button></div>`:''}<p>${cnt(b,b0)}</p>${b.length?`<ul class="cm-l">${invRows(b,e=>e.b)}</ul>`:'<p class="meta">相関図に出資の線がありません。</p>'}${n.t==='p'&&invCo?invCoHtml(G,o2,invSel):''}</section></div>
     <p class="note" style="margin-top:16px"><button type="button" class="cm-more" id="invback">← 一覧にもどる</button></p>`;
   }
   render();
@@ -114,6 +130,7 @@ function showInvest(q){
   document.getElementById('invwho').addEventListener('click',ev=>{const b=ev.target.closest('button[data-who]');if(!b)return;invWho=b.dataset.who;document.querySelectorAll('#invwho button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.who===invWho)));render()});
   document.querySelector('.inv-flt:not(#invwho)').addEventListener('click',ev=>{const b=ev.target.closest('button[data-flt]');if(!b)return;invFlt=b.dataset.flt;document.querySelectorAll('.inv-flt:not(#invwho) button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.flt===invFlt)));render()});
   out.addEventListener('click',ev=>{
+    const co=ev.target.closest('button[data-co]');if(co){invCo=co.dataset.co==='1';render();return}
     const a=ev.target.closest('a[data-cmgo]');if(a){ev.preventDefault();build(a.dataset.cmgo);return}
     const bt=ev.target.closest('button[data-ii]');if(bt){invSel=Number(bt.dataset.ii);input.value=G.nodes[invSel].n;render();window.scrollTo(0,0);return}
     if(ev.target.id==='invback'){invSel=-1;input.value='';render()}});
