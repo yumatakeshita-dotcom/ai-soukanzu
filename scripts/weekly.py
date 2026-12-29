@@ -299,6 +299,19 @@ def runrate_new(start, end):
     return sorted(out, key=lambda r: r['d'], reverse=True)
 
 
+def holdsales(start, end):
+    """大量保有報告書の本文に売却と書いてあった動き(2026/12/29追加)。site/data/holdpend.js の sale がある行のうち、提出日が今週のもの。
+    書いていないものは出さない(確認待ちのまま)。無い週は空(欄ごと出さない)"""
+    p = os.path.join(ROOT, 'site', 'data', 'holdpend.js')
+    if not os.path.exists(p):
+        return []
+    try:
+        rows = json.loads(re.search(r'HOLDPEND=(\[.*\]);', open(p, encoding='utf-8').read(), re.S).group(1))
+    except Exception:
+        return []
+    return [{'d': r['d'], 'draft': r.get('draft', ''), 'sale': r['sale'], 'url': r['url']} for r in rows if r.get('sale') and start <= r['d'] <= end]
+
+
 def build_issue(date, start, end):
     sec, found, edges = collect(start, end)
     lead_path = os.path.join(LEAD, date + '.md')
@@ -309,7 +322,7 @@ def build_issue(date, start, end):
     from collections import Counter
     return {
         'no': no, 'date': date, 'start': start, 'end': end, 'lead': lead, 'feature': feature,
-        'rank': rank_changes(), 'runrate': runrate_new(start, end), 'sections': sec, 'found': found, 'news': top_news(start, end),
+        'rank': rank_changes(), 'runrate': runrate_new(start, end), 'holdsale': holdsales(start, end), 'sections': sec, 'found': found, 'news': top_news(start, end),
         'counts': {k: len(v) for k, v in sec.items()} | {'found': len(found), 'edges': len(edges)},
         'edge_kinds': dict(Counter(r['k'] for r in edges)),
         'made': datetime.datetime.now(JST).strftime('%Y-%m-%d %H:%M'),
@@ -361,6 +374,11 @@ def to_md(iss):
         out += ['## 売上ペースの新しい公式発表', '_会社が公式発表で出した「年換算の売上ペース」です。決算で確定した売上ではなく、会社ごとに数字の意味と発表日が違うため、そのまま大小を比べないでください。_', '']
         for r in iss['runrate']:
             out += [f'- **{r["name"]}** {r["num"]}(数字の意味: {r["what"]}・{jdate(r["d"])}発表){" " + r["cmp"] if r["cmp"] else ""}', f'  {r["note"]}', '  出典: ' + ' / '.join(f'[{a}]({b})' for a, b in r['src'])]
+        out += ['']
+    if iss.get('holdsale'):
+        out += ['## 大株主の売却(書類に売却と明記)', '_大量保有報告書の本文に売却したと書いてあるものだけです。5%を下回っただけの動きは入れていません。_', '']
+        for r in iss['holdsale']:
+            out += [f'- {r["draft"]}。書類の記載: {r["sale"][:160]} ([書類]({r["url"]}))']
         out += ['']
     for k, name, desc in SECTIONS:
         rows = iss['sections'][k]
@@ -460,6 +478,10 @@ def issue_html(iss, open_=True):
                      + ''.join(f'<a href="{e(b)}" target="_blank" rel="noopener">{e(a)}</a>' for a, b in r['src']) + '</li>' for r in iss['runrate'])
         body.append(f'<section class="sec found"><h3>売上ペースの新しい公式発表<small>{len(iss["runrate"])}件</small></h3>'
                     f'<p class="desc">会社が公式発表で出した「年換算の売上ペース」です。決算で確定した売上ではなく、会社ごとに数字の意味と発表日が違うため、そのまま大小を比べないでください。</p><ul class="items">{li}</ul></section>')
+    if iss.get('holdsale'):
+        li = ''.join(f'<li>{e(r["draft"])}。書類の記載: {e(r["sale"][:160])} <a href="{e(r["url"])}" target="_blank" rel="noopener">書類</a></li>' for r in iss['holdsale'])
+        body.append(f'<section class="sec found"><h3>大株主の売却(書類に売却と明記)<small>{len(iss["holdsale"])}件</small></h3>'
+                    f'<p class="desc">大量保有報告書の本文に売却したと書いてあるものだけです。5%を下回っただけの動きは入れていません。</p><ul class="items">{li}</ul></section>')
     if iss.get('news'):
         items = ''.join(f'<li><a href="{e(r["u"])}" target="_blank" rel="noopener">{e(r["t"])}</a> <small>{e(r["d"])} {e(r["s"])}</small></li>' for r in iss['news'])
         body.append(f'<section class="sec news"><h3>今週の注目ニュース<small>{len(iss["news"])}件</small></h3>'

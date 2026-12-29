@@ -169,11 +169,11 @@ function htSearchText(q,hh,cc,cm){
   return L.join('\n');
 }
 /* この会社が、ほかの会社に持っている株(大量保有報告書で確認。相手の会社の図がないもの。HOLDOUT は index.html) */
-const HT_OUTCO=['msft','nvidia','us_AMZN','us_GOOGL','meta','us_ORCL'];
+let HT_OUTK=null;
 /* 図にすでにある出資の線(持つ側が上の会社)から、公式・開示・本人の出典がある線だけを時点つきで並べる。割合は、公式の出典がある線に書いてあるときだけ出し、なければ「割合は公表なし」。報道だけの線は入れない */
 function htOutAuto(){
   const rows=[];
-  HT_OUTCO.forEach(k=>{
+  Object.keys(COMPANIES).forEach(k=>{
     if(htSel&&htSel!==k)return;
     let d;try{d=DATA[k]()}catch(e){return}
     if(!d||!d.E)return;
@@ -195,15 +195,16 @@ function htOutHtml(){
   const esc=kkEsc,rows=(typeof HOLDOUT!=='undefined'?HOLDOUT:[]).filter(r=>!htSel||r[0]===htSel);
   const auto=htOutAuto();
   if(!rows.length&&!auto.length)return '';
-  return '<h3 class="ht-h">この会社が、ほかの会社に持っている株</h3><p class="note">相手の会社の図がないため、ここだけに載せています。書類(大量保有報告書)の時点つきです。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・時点・割合</th><th>出典</th></tr></thead><tbody>'+rows.map(r=>{
+  return (!rows.length?'':'<h3 class="ht-h">この会社が、ほかの会社に持っている株</h3><p class="note">相手の会社の図がないため、ここだけに載せています。書類(大量保有報告書)の時点つきです。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・時点・割合</th><th>出典</th></tr></thead><tbody>'+rows.map(r=>{
     const src=r[4].filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
     const nm=(typeof COMPANIES!=='undefined'&&COMPANIES[r[0]])?COMPANIES[r[0]].name:r[0];
-    return `<tr><td data-l="持っている会社"><b>${esc(nm)}</b></td><td data-l="相手・時点・割合"><b>${esc(r[1])}</b> ${esc(r[2])}<div class="ht-s">${esc(r[3])}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')+'</tbody></table>'+(auto.length?`<h3 class="ht-h">図にある出資の線(公式・開示・本人の出典があるもの)</h3><p class="note">割合は、公式の出典がある線に書いてあるときだけ出しています。出ていないものは「割合は公表なし」です(報道の数字は並べていません)。未上場の会社への出資は、この欄が主になります。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・割合・時点</th><th>出典</th></tr></thead><tbody>${auto.map(r=>{const src=r.src.map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');const nm0=(COMPANIES[r.co]||{}).name||r.co;return `<tr><td data-l="持っている会社"><b>${esc(nm0)}</b></td><td data-l="相手・割合・時点"><b>${esc(r.name)}</b> ${esc(r.pct)}${r.since?' ('+esc(r.since)+'年から)':''}<div class="ht-s">${esc(r.label)}。${esc(r.d)}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')}</tbody></table>`:'');
+    return `<tr><td data-l="持っている会社"><b>${esc(nm)}</b></td><td data-l="相手・時点・割合"><b>${esc(r[1])}</b> ${esc(r[2])}<div class="ht-s">${esc(r[3])}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')+'</tbody></table>')+(auto.length?`<details${htSel?' open':''}><summary class="ht-h"><b>図にある出資の線(公式・開示・本人の出典があるもの。${auto.length}件)</b></summary><p class="note">割合は、公式の出典がある線に書いてあるときだけ出しています。出ていないものは「割合は公表なし」です(報道の数字は並べていません)。未上場の会社への出資は、この欄が主になります。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・割合・時点</th><th>出典</th></tr></thead><tbody>${auto.map(r=>{const src=r.src.map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');const nm0=(COMPANIES[r.co]||{}).name||r.co;return `<tr><td data-l="持っている会社"><b>${esc(nm0)}</b></td><td data-l="相手・割合・時点"><b>${esc(r.name)}</b> ${esc(r.pct)}${r.since?' ('+esc(r.since)+'年から)':''}<div class="ht-s">${esc(r.label)}。${esc(r.d)}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')}</tbody></table></details>`:'');
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
   const list=L.filter(c=>!htSel||c.key===htSel);
-  const opts='<option value="">すべての会社('+L.length+'社)</option>'+L.map(c=>`<option value="${esc(c.key)}"${c.key===htSel?' selected':''}>${esc(c.name)}(${c.rows.length})</option>`).join('');
+  const _hs=htSel;htSel='';const _ao=htOutAuto();htSel=_hs;const _ex={};_ao.forEach(r=>{if(!L.some(c=>c.key===r.co))_ex[r.co]=(_ex[r.co]||0)+1});
+  const opts='<option value="">すべての会社('+L.length+'社)</option>'+L.map(c=>`<option value="${esc(c.key)}"${c.key===htSel?' selected':''}>${esc(c.name)}(${c.rows.length})</option>`).join('')+Object.keys(_ex).map(k=>`<option value="${esc(k)}"${k===htSel?' selected':''}>${esc((COMPANIES[k]||{}).name||k)}(持っている株 ${_ex[k]})</option>`).join('');
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
   const tbl=c=>`<h3 class="ht-h">${esc(c.name)}</h3><table class="ht"><thead><tr><th>株主</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>`+c.rows.map(r=>{
     const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');
@@ -221,7 +222,7 @@ function htRender(){
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||'<p>まだありません</p>')+htOutHtml()):htMode==='ne'?htRenderNe():htRenderCmp()}</div>`;
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
