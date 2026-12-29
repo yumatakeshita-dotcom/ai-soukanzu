@@ -5,7 +5,10 @@
    本体(index.html)からは showInvest(名前) を呼ぶだけ。 */
 let invSel=-1;
 let invFlt='all'; /* 表示の絞り込み(2026/12/28追加): all=すべて(今までの表示) / src=出典のあるもの / off=公式・開示で確かめたものだけ */
-function invKeep(e){if(invFlt==='all')return true;if(invFlt==='src')return !!(e.src&&e.src.length);const c=invCfName(e);return c==='o'||c==='f'||c==='公式'||c==='開示'}
+/* 2026/12/29: hold=大株主の線だけ(会社の開示資料の株主の表で確かめたもの。出典の名前で見分ける) */
+const INV_HOLDKEY=/^(yh_|us_\d|samsung_dart|tencent_ar|tsmc_20f|skh_|asml_20f|arm_20f)/;
+function invIsHold(e){return e.label==='大株主'||(e.src||[]).some(k=>INV_HOLDKEY.test(k))}
+function invKeep(e){if(invFlt==='all')return true;if(invFlt==='hold')return invIsHold(e);if(invFlt==='src')return !!(e.src&&e.src.length);const c=invCfName(e);return c==='o'||c==='f'||c==='公式'||c==='開示'}
 function invCfName(e){if(!e.src||typeof DS==='undefined')return '';let best='';e.src.forEach(k=>{const c=DS[k]?dsCf(k):'';if(c&&(CFRANK[c]||0)>(CFRANK[best]||0))best=c});return best}
 /* data/investsrc.js の出典を、名前が合う出資の線に足す(足すだけ。すでにある出典・説明は消さない。2026/11/21) */
 function invApplySrc(G){
@@ -52,7 +55,7 @@ function showInvest(q){
   document.getElementById('note').textContent='';
   const G=cmBuild();
   /* 2026/12/28: 切り替えと選んだ会社をリンクで共有できる。形は #invest/all|src|off/会社名(省くと今までどおり) */
-  if(typeof q!=='string'||!q){const hp=(location.hash||'').slice(1).split('/');if(hp[0]==='invest'&&hp.length>1){if(['all','src','off'].includes(hp[1]))invFlt=hp[1];if(hp[2]){try{const nmq=decodeURIComponent(hp.slice(2).join('/')),i=cmPick(nmq);if(i>=0)invSel=i}catch(x){}}}}
+  if(typeof q!=='string'||!q){const hp=(location.hash||'').slice(1).split('/');if(hp[0]==='invest'&&hp.length>1){if(['all','src','off','hold'].includes(hp[1]))invFlt=hp[1];if(hp[2]){try{const nmq=decodeURIComponent(hp.slice(2).join('/')),i=cmPick(nmq);if(i>=0)invSel=i}catch(x){}}}}
   if(typeof q==='string'&&q){const i=cmPick(q);invSel=i}
   FEEDEL.innerHTML=`<style>
   .inv-f{position:relative;max-width:560px;display:grid;gap:4px}.inv-f label{font-size:12px;color:var(--muted)}
@@ -75,7 +78,7 @@ function showInvest(q){
   <p class="meta" style="margin:0 0 12px;max-width:72ch">会社(人でも選べます)を選ぶと、<b>その会社に出資している企業・人</b>と、<b>その会社が出資している先</b>を並べます。相関図にある出資の線から、開いたときにまとめています(網羅ではありません)。印は線の出典から自動で決まります。出典が付いていない線は「出典の記録なし」と出します。</p>
   <div class="inv-f"><label for="invq">会社・人の名前</label><input id="invq" type="search" placeholder="例: OpenAI、ソフトバンクグループ、Nvidia" autocomplete="off" value="${invSel>=0?cmEsc(G.nodes[invSel].n):''}"><ul class="inv-sug" id="invsug" hidden></ul></div>
   <div class="inv-flt" role="group" aria-label="出典で絞る"><span>表示:</span>
-    <button type="button" data-flt="all" aria-pressed="${invFlt==='all'}">すべて</button><button type="button" data-flt="src" aria-pressed="${invFlt==='src'}">出典あり</button><button type="button" data-flt="off" aria-pressed="${invFlt==='off'}">公式・開示だけ</button></div>
+    <button type="button" data-flt="all" aria-pressed="${invFlt==='all'}">すべて</button><button type="button" data-flt="src" aria-pressed="${invFlt==='src'}">出典あり</button><button type="button" data-flt="off" aria-pressed="${invFlt==='off'}">公式・開示だけ</button><button type="button" data-flt="hold" aria-pressed="${invFlt==='hold'}">大株主だけ</button></div>
   <div id="invout"></div>`;
   const out=document.getElementById('invout');
   function render(){
