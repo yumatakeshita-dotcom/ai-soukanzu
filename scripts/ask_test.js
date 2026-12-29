@@ -49,6 +49,8 @@ const CASES=[
  ['Mujinに出資している企業は?',{has:['Mujin','NTT','カタール投資庁','デンソー']}],
  ['TURINGに出資している企業は?',{has:['TURING','三菱商事']}],
  ['Telexistenceの株主は?',{has:['Airbus']}],
+ ['Solafuneに出資している企業は?',{has:['Solafune','Globis']}],
+ ['Preferred Roboticsの株主は?',{has:['アマノ']}],
  ['LINEヤフーの株主は?',{has:['A Holdings','62.3%']}],
  ['ABEJAの大株主を教えて',{has:['ABEJA','SOMPO Light Vortex']}],
   ['PKSHA Technologyの大株主は?',{has:['PKSHA','LUCE Capital']}],
