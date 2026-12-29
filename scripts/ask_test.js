@@ -151,6 +151,14 @@ function invariants(html){
    f('<h4>今の持ち分(公式・開示で確かめたもの)</h4><ul><li><span class="ask-nm">B社</span> 報道<small class="ask-src ask-none">出典の記録なし</small></li></ul>').length,
    f('<h4>過去(買収・売却などで終わったとみられるもの)</h4><ul><li><span class="ask-nm">C社</span> 持ち分あり</li></ul>').length]},[invariants.toString().replace(/^function invariants/,'function')]);
  if(!(selfErr[0]>0&&selfErr[1]>0&&selfErr[2]>0)){bad++;hard++;console.log('NG  試験の自己確認: 間違った答えを見つけられていない '+selfErr.join(','))}else console.log('OK  試験の自己確認(間違った答えを見つけられる)');
+ /* 株主と出資先の向き(2026/12/29追加): 名義(信託口・カストディ)や出資者(VC)が「出資先」に出ていないか。除いた線は理由つきで別に出る */
+ try{const rc=await pg.evaluate(()=>{const c=window.__askTest.revCheck();const r=window.__askTest.answer('ソフトバンクグループの出資先');const d=document.createElement('div');d.innerHTML=r.html;
+   const hs=[...d.querySelectorAll('h4')];const cut=hs.find(h=>/向きが逆の可能性/.test(h.textContent));let before=r.html,after='';if(cut){const i=r.html.indexOf(cut.outerHTML);before=r.html.slice(0,i);after=r.html.slice(i)}
+   return {c,inMain:/Master Trust/.test(before),inCut:/Master Trust/.test(after)}});
+  if(rc.c.nomLeft.length||rc.inMain||!rc.inCut||rc.c.rv<1){bad++;hard++;console.log('NG  株主と出資先の向き: 名義が出資先に残っている='+JSON.stringify(rc.c.nomLeft)+' 出資先の一覧にMaster Trust='+rc.inMain+' 除いた行にMaster Trust='+rc.inCut+' 除いた線='+rc.c.rv)}
+  else console.log('OK  株主と出資先の向き(向きが逆の疑いで除いた線 '+rc.c.rv+'本。名義が出資先に残っていない)');
+  if(rc.c.mutLeft.length)console.log('注意 逆向きの組が残っている(出資者の名前に見えるものが出資先側): '+rc.c.mutLeft.slice(0,5).join('、'));
+ }catch(e){bad++;console.log('NG  株主と出資先の向きの確認がエラー: '+String(e.message).slice(0,100))}
  /* 英語などの表示(2026/12/29): 固定の文言が英語になり、英語の質問に答え、横にはみ出さない */
  for(const w of [1280,390]){const ep=await b.newPage({viewport:{width:w,height:800},locale:'en-US'});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
   await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);
