@@ -448,6 +448,8 @@
 
   const EXEN=['Which companies does Elon Musk invest in?','Who are the shareholders of OpenAI?','Which companies invest in Anthropic?','Where does NVIDIA invest?','Sam Altman connections','Who moved from OpenAI to Anthropic?'];
   const LG=()=>String(window.LANG||'ja');
+  /* 答えの終わりに出す、時点の説明(2026/12/29追加): サイトの更新日(LAST_CHECK)と、各行の「時点」(その出資・数字が確かめられた日)は別のもの */
+  function asofNote(){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>`}
   function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${(LG()==='ja'?EX:EXEN).map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
 
 
@@ -472,13 +474,41 @@
    '印がない会社を勝手に外したり当てはめたりはしていません。国・業種の印は、ユニコーン・YC・日本の上場企業など一部の一覧と、公式ページ・開示で本社を確かめた会社(hq.js)にだけあります。':'Companies without marks are neither dropped nor matched by guess. Country / industry marks exist only for some lists (unicorns, YC, Japanese listed companies) and companies whose headquarters were confirmed from official pages or filings.',
    '国・業種の印がある会社だけを対象にしています。印がない会社は、上の数のとおり含まれていません(推測で当てはめていません)。':'Only companies with country / industry marks are covered. Companies without marks are not included, as counted above (nothing is guessed).',
    '出資先:':'Invests in:','出資元:':'Invested by:','うまく答えられませんでした。名前を変えて聞いてみてください。':'Could not answer. Try a different name.','AIで質問を読み取っています…':'AI is reading the question…'};
-  const ARX=[[/^(\d+)件$/,m=>m[1]+' items'],[/^(\d{4})年〜$/,m=>m[1]+'–'],[/^\((会社|人|団体・会社)・つながり(\d+)本\)$/,m=>'('+({'会社':'company','人':'person','団体・会社':'organization'})[m[1]]+' · '+m[2]+' links)'],[/^ほか(\d+)件.*$/,m=>m[1]+' more (see all in “Investments”)'],
+  const ARX=[[/^データの時点: 相関図の記録は(.*)時点\(サイトの最終確認日\)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。$/,m=>'Data as of: the map’s records are as of '+m[1]+' (the site’s last check). The “as of” on each row is the date that holding or figure was confirmed, which is separate from the site update date.'],[/^(\d+)件$/,m=>m[1]+' items'],[/^(\d{4})年〜$/,m=>m[1]+'–'],[/^\((会社|人|団体・会社)・つながり(\d+)本\)$/,m=>'('+({'会社':'company','人':'person','団体・会社':'organization'})[m[1]]+' · '+m[2]+' links)'],[/^ほか(\d+)件.*$/,m=>m[1]+' more (see all in “Investments”)'],
    [/^「(.+)」は「(.+)」として探しました。違うときは正式な名前で聞いてください。$/,m=>'Searched “'+m[1]+'” as “'+m[2]+'”. If wrong, ask with the official name.'],[/^質問の中に、相関図にある会社・人の名前が見つかりませんでした。.*$/,()=>'No company or person from the map was found in the question. Include a name (e.g. OpenAI, Elon Musk, NVIDIA).'],
    [/^(.+) の出資(本人ではなく会社の出資)$/,m=>m[1]+' — company investments (not the person’s own)'],[/^(.+) と (.+) のつながり$/,m=>m[1]+' and '+m[2]+' — links'],[/^2つのあいだの直接の線は、データに載っていません。$/,()=>'No direct line between the two is in the data.'],
    [/^(.+)が出資している先は、データに載っていません。$/,m=>m[1]+' has no investments in the data.'],[/^(.+) → (.+) へ移った人$/,m=>'Moved from '+m[1]+' to '+m[2]],[/^(\d{4})年・(.+)$/,m=>m[1]+' · '+m[2]]];
+
+  /* 中国語・韓国語の固定の文言(質問欄の中だけ。ここに無い文言は英語で出す。人名・社名・出典・データの説明文は原文のまま。2026/12/29追加) */
+  const ATR={
+   zh:{'💬 質問する':'💬 提问','質問する':'提问','相関図に質問する':'向关系图提问','閉じる':'关闭','聞く':'提问','質問欄':'提问栏','質問':'问题','例:':'例:',
+    '相関図のデータだけから答えます。載っていないことは「載っていません」と答えます(AIの記憶では補いません)。':'只根据关系图的数据回答。数据里没有的内容会回答“未收录”(不会用AI的记忆来补充)。',
+    '事実は相関図のデータから出しています。AIは質問の読み取りだけで、答えの文章は書きません。「過去」は説明が過去・売却などの線です。':'事实来自关系图的数据。AI只负责理解问题,不撰写答案。“过去”表示说明中为已结束、已出售等的连线。',
+    '例: イーロン・マスクが投資している企業':'例如:谁投资了OpenAI?',
+    '今の持ち分(公式・開示で確かめたもの)':'目前持股(经官方发布/披露文件确认)','本人の今の持ち分(公式・開示で確かめたもの)':'本人目前持股(经官方发布/披露文件确认)',
+    '今も持っているかは未確認':'是否仍持有未确认','本人が今も持っているかは未確認':'本人是否仍持有未确认',
+    '過去(買収・売却などで終わったとみられるもの)':'过去(似已因收购、出售等结束)','本人の過去(買収・売却などで終わったとみられるもの)':'本人过去(似已结束)',
+    '最近の動き':'近期动态','時点の記載なし':'无时点记载','出典の記録なし':'无来源记录','確かさの記録なし':'无可信度标记','出典:':'来源:','時点の記載':'文中的时点',
+    '保有・買収':'持有/收购','出資':'投资','買収':'收购','在籍':'成员','移籍':'人员流动','つながり':'关联','対立':'对立','取引':'交易','取引・提携':'交易与合作','出身':'出身','共通の相手':'共同对象',
+    '日付':'日期','株数':'股数','割合':'比例','種類':'类型','記載なし':'无记载','今':'现在','時点':'时点','過去':'过去','今の持ち分':'目前持股','本人':'本人','公式':'官方','開示':'披露','報道':'报道',
+    '出資先:':'投资对象:','出資元:':'投资方:','うまく答えられませんでした。名前を変えて聞いてみてください。':'未能回答。请换个名称再问。','AIで質問を読み取っています…':'AI正在理解问题…',
+    '「出資の一覧」で全部見る':'在“投资一览”中查看全部','相関図を開く':'打开关系图'},
+   ko:{'💬 質問する':'💬 질문','質問する':'질문','相関図に質問する':'상관도에 질문하기','閉じる':'닫기','聞く':'질문','質問欄':'질문창','質問':'질문','例:':'예:',
+    '相関図のデータだけから答えます。載っていないことは「載っていません」と答えます(AIの記憶では補いません)。':'상관도의 데이터만으로 답합니다. 데이터에 없는 내용은 “실려 있지 않습니다”라고 답합니다(AI의 기억으로 채우지 않습니다).',
+    '事実は相関図のデータから出しています。AIは質問の読み取りだけで、答えの文章は書きません。「過去」は説明が過去・売却などの線です。':'사실은 상관도의 데이터에서 가져옵니다. AI는 질문을 읽기만 하고 답변 문장은 쓰지 않습니다. “과거”는 설명이 과거·매각 등인 선입니다.',
+    '例: イーロン・マスクが投資している企業':'예: OpenAI에 투자한 곳은?',
+    '今の持ち分(公式・開示で確かめたもの)':'현재 지분(공식 발표·공시로 확인)','本人の今の持ち分(公式・開示で確かめたもの)':'본인의 현재 지분(공식 발표·공시로 확인)',
+    '今も持っているかは未確認':'현재도 보유 중인지 미확인','本人が今も持っているかは未確認':'본인이 현재도 보유 중인지 미확인',
+    '過去(買収・売却などで終わったとみられるもの)':'과거(인수·매각 등으로 끝난 것으로 보임)','本人の過去(買収・売却などで終わったとみられるもの)':'본인의 과거(끝난 것으로 보임)',
+    '最近の動き':'최근 동향','時点の記載なし':'시점 기재 없음','出典の記録なし':'출처 기록 없음','確かさの記録なし':'신뢰도 표시 없음','出典:':'출처:','時点の記載':'본문의 시점',
+    '保有・買収':'보유·인수','出資':'투자','買収':'인수','在籍':'구성원','移籍':'이직','つながり':'연결','対立':'대립','取引':'거래','取引・提携':'거래·제휴','出身':'출신','共通の相手':'공통 상대',
+    '日付':'날짜','株数':'주식 수','割合':'비율','種類':'종류','記載なし':'기재 없음','今':'현재','時点':'시점','過去':'과거','今の持ち分':'현재 지분','本人':'본인','公式':'공식','開示':'공시','報道':'보도',
+    '出資先:':'투자처:','出資元:':'투자자:','うまく答えられませんでした。名前を変えて聞いてみてください。':'답하지 못했습니다. 이름을 바꿔 다시 물어보세요.','AIで質問を読み取っています…':'AI가 질문을 읽고 있습니다…',
+    '「出資の一覧」で全部見る':'“투자 목록”에서 전체 보기','相関図を開く':'상관도 열기'}};
+  const ASOF={zh:d=>'数据时点:关系图的记录截至'+d+'(网站最后确认日)。各行的“时点”是该投资/数字被确认的日期,与网站更新日不同。',ko:d=>'데이터 시점: 상관도의 기록은 '+d+' 기준(사이트의 마지막 확인일)입니다. 각 행의 “시점”은 해당 투자·수치가 확인된 날로, 사이트 갱신일과는 별개입니다.'};
   function trAsk(root){
     if(LG()==='ja'||!root)return;
-    const t1=v=>{const k=v.replace(/\s+/g,' ').trim();if(!k||!/[぀-ヿ㐀-鿿]/.test(k))return null;if(Object.prototype.hasOwnProperty.call(AEN,k))return AEN[k];for(const [re,f] of ARX){if(!f)continue;const m=re.exec(k);if(m)return f(m)}return null};
+    const t1=v=>{const k=v.replace(/\s+/g,' ').trim();if(!k||!/[぀-ヿ㐀-鿿]/.test(k))return null;const Z=ATR[LG()];if(Z&&Object.prototype.hasOwnProperty.call(Z,k))return Z[k];{const m0=/^データの時点: 相関図の記録は(.*)時点\(/.exec(k);if(m0&&ASOF[LG()])return ASOF[LG()](m0[1])}if(Object.prototype.hasOwnProperty.call(AEN,k))return AEN[k];for(const [re,f] of ARX){if(!f)continue;const m=re.exec(k);if(m)return f(m)}return null};
     const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;const L=[];while(n=w.nextNode())L.push(n);
     L.forEach(n=>{const v=n.nodeValue;const r=t1(v);if(r!=null){const lead=(v.match(/^\s*/)||[''])[0],trail=(v.match(/\s*$/)||[''])[0];n.nodeValue=lead+r+trail}});
     root.querySelectorAll&&root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(e=>['placeholder','aria-label','title'].forEach(a=>{const v=e.getAttribute(a);if(v){const r=t1(v);if(r!=null)e.setAttribute(a,r)}}));
@@ -535,12 +565,12 @@
       const ad=document.createElement('div');log.appendChild(ad);
       let res;
       try{res=answer(q)}catch(e){ad.innerHTML='<p>うまく答えられませんでした。名前を変えて聞いてみてください。</p>';console.error(e);busy=false;return}
-      ad.innerHTML=res.html;trAsk(ad);log.scrollTop=qd.offsetTop-log.offsetTop-4;inp.value='';
+      ad.innerHTML=res.html+(res.ok?asofNote():'');trAsk(ad);log.scrollTop=qd.offsetTop-log.offsetTop-4;inp.value='';
       /* 名前や種類が読み取れなかった・種類を言っていない質問は、AIに読み取りを頼んでもう一度検索する */
       if((res.noent||res.summary)&&q.length>=6&&useAI()){
         const st=document.createElement('p');st.className='ask-note';st.textContent='AIで質問を読み取っています…';ad.prepend(st);
         const p=await aiParse(q);st.remove();
-        if(p&&(res.noent||p.intent!=='summary')){try{const r2=answer(q,p);ad.innerHTML=`<p class="ask-note">AIが質問を「${esc(p.ents.map(e=>e.name).join('・'))}」について読み取りました。答えの中身はデータの検索結果です。</p>`+r2.html;res=r2}catch(e){console.error(e)}}
+        if(p&&(res.noent||p.intent!=='summary')){try{const r2=answer(q,p);ad.innerHTML=`<p class="ask-note">AIが質問を「${esc(p.ents.map(e=>e.name).join('・'))}」について読み取りました。答えの中身はデータの検索結果です。</p>`+r2.html+asofNote();res=r2;trAsk(ad)}catch(e){console.error(e)}}
       }
       busy=false}
     box.querySelector('#ask-form').addEventListener('submit',ev=>{ev.preventDefault();ask(inp.value)});
