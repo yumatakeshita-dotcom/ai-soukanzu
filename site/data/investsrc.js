@@ -57,6 +57,7 @@ y_an_a:['Anthropic 公式発表(2021/5/28、シリーズA 1.24億ドル。ヤー
  y_nv_runai:['NVIDIA 公式ブログ(2024/4/24、Run:aiの買収契約を発表)・Reuters(2024/12/30、買収の完了)','https://blogs.nvidia.com/blog/runai','o'],
  y_rc_a2:['RevComm 公式発表(2020/10/5、シリーズAセカンドクローズ7億円。Sony Innovation Fund by IGV・DNX Venturesなど10社が新たに株主に加わった)','https://www.revcomm.com/ja/news/pressrelease/20201005/','o'],
  y_rc_gb:['Global Brain 公式発表(2026/7/21、RevCommにリード投資家として出資)','https://globalbrains.com/en/posts/invested-in-revcomm-2','o'],
+ y_pk_toyota:['PKSHA Technology 有価証券報告書(EDINET、2026/12/21提出。大株主の状況 2026/9/30現在、トヨタ自動車 766,600株・2.49%)','https://disclosure2.edinet-fsa.go.jp/WZEK0040.aspx?S100ZPIH','f'],
  y_nv_cw:['CoreWeave 公式発表(2023/4/20、シリーズB 2.21億ドル。Magnetar主導でNVIDIAも参加)','https://www.businesswire.com/news/home/20230418006139/en/CoreWeave-Raises-%24221M-Series-B-to-Expand-Specialized-Cloud-Infrastructure-Powering-the-Generative-AI-and-Large-Language-Model-Boom','o'],
  y_nv_fig:['Figure 公式発表(2024/2/29、シリーズB 6.75億ドル。Microsoft・OpenAI Startup Fund・NVIDIAなどが出資)','https://www.prnewswire.com/news-releases/figure-raises-675m-at-2-6b-valuation-and-signs-collaboration-agreement-with-openai-302074897.html','o'],
  y_nv_refl:['TechCrunch(2025/10/12、2025年10月のReflection AIの20億ドルの調達でNVIDIAが主な出資者の一つ)','https://techcrunch.com/2025/10/12/nvidias-ai-empire-a-look-at-its-top-startup-investments','r'],
@@ -3185,4 +3186,5 @@ const INVSRC=[
  ['ソニー・イノベーションファンド','RevComm',['y_rc_a2'],'2020年10月のシリーズAセカンドクローズで新たに株主に(公式発表では Sony Innovation Fund by IGV。2024年7月の調達にも既存株主として参加)','2026/12/29','','2020'],
  ['dnxcapital','RevComm',['y_rc_a2'],'2020年10月のシリーズAセカンドクローズで新たに株主に(公式発表の表記は DNX Ventures)','2026/12/29','','2020'],
  ['グローバル・ブレイン','RevComm',['y_rc_gb'],'2026年7月のシリーズBでリード投資家(Global Brain公式。運営するSMBC－GBグロース1号経由)','2026/12/29','','2026'],
+ ['トヨタ自動車','PKSHA Technology',['y_pk_toyota'],'2026/9/30現在、大株主の表に766,600株(2.49%)(有価証券報告書。最初の出資年は未確認)','2026/12/30','',''],
 ];

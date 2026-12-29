@@ -36,6 +36,7 @@ const CASES=[
  ['アドバンテストの出資先',{has:['Technoprobe','FormFactor']}],
  ['キオクシアの出資先',{has:['EmotionX','Nanya Technology']}],
  ['PKSHA Technologyに出資している企業は?',{has:['上野山']}],
+ ['トヨタ自動車が出資している企業は?',{has:['今の持ち分(公式・開示で確かめたもの)','PKSHA','豊田通商','デンソー']}],
  ['LINEヤフーの株主は?',{has:['A Holdings','62.3%']}],
  ['ABEJAの大株主を教えて',{has:['ABEJA','SOMPO Light Vortex']}],
   ['PKSHA Technologyの大株主は?',{has:['PKSHA','LUCE Capital']}],
