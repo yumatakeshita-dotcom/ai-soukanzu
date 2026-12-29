@@ -37725,7 +37725,7 @@ function applyInvSrc(c,d){
   /* 2026/12/28: 行が千を超えたので、行を「出資する側|される側」の名前で先に引けるようにした(結果は同じ。毎回すべての行を数え直さない) */
   if(!window._invIdx){const m=new Map();INVSRC.forEach(r=>{const k=nm(r[0])+'\u0001'+nm(r[1]);if(!m.has(k))m.set(k,[]);m.get(k).push(r)});window._invIdx=m}
   const idx=window._invIdx;
-  d.E.forEach(e=>{if(e.k!=='invest'&&e.k!=='invest2')return;const A=by[e.a],B=by[e.b];if(!A||!B)return;
+  d.E.forEach(e=>{if(e.k!=='invest'&&e.k!=='invest2'&&e.k!=='owns')return;const A=by[e.a],B=by[e.b];if(!A||!B)return;
     (idx.get(nm(A.name)+'\u0001'+nm(B.name))||[]).forEach(([a,b,keys,note,dt,ov,yy])=>{
       if(yy&&!e.since)e.since=String(yy);   /* 2026/12/29: 出典で確かめた年を線の「時点」に(すでに年がある線は変えない) */
       (keys||[]).forEach(key=>{if(DS[key]&&!(e.src||[]).includes(key)){e.src=(e.src||[]).concat([key]);if(e.cf&&(dsCf(key)==='o'||dsCf(key)==='f'))e.cf=''}});
@@ -38742,7 +38742,7 @@ BIGLINKS.push(
  ['msft','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']]
 );
 /*POWER_END*/
-Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);applyHoldOut(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);d.N.forEach(n=>{
+Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);applyHoldOut(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);applyInvSrc(c,d);d.N.forEach(n=>{
   if(JA[n.name])n.name=JA[n.name];
   const k=d.EN[n.id];if(!k)return;
   if(!d.PH[n.id]){const p=GL.ph[k]||(OUT[k]&&OUT[k].img)||(PHX[k]&&PHX[k].i);if(p)d.PH[n.id]=p}

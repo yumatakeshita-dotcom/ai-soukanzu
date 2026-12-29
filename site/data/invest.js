@@ -20,6 +20,7 @@ function invApplySrc(G){
   INVSRC.forEach(r=>{const A=by.get(nm(r[0]))||[],B=by.get(nm(r[1]))||[];
     A.forEach(a=>B.forEach(b=>{const e=ix.get(a+'|'+b);if(!e)return;
       e.src=(e.src||[]).slice();(r[2]||[]).forEach(k=>{if(e.src.indexOf(k)<0)e.src.push(k)});
+      if(r[6]&&!e.y)e.y=String(r[6]);   /* 2026/12/29: 出典で確かめた年(7番目)を「時点」に。すでに年がある線は変えない */
       if(!e.ed&&r[3])e.ed=r[3]+(r[4]?'('+r[4]+'、出典で確認)':'')}))});
 }
 function invEdges(){
