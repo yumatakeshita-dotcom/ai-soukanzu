@@ -194,6 +194,17 @@ const HQ=[
 ["Enbridge", "カナダ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000895728&type=40-F", "SEC提出会社情報(事業所の所在地: CALGARY。設立: カナダ)"],
 ["Agnico Eagle Mines", "カナダ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000002809&type=40-F", "SEC提出会社情報(事業所の所在地: TORONTO。設立: カナダ)"],
 ["Canadian Natural Resources", "カナダ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001017413&type=40-F", "SEC提出会社情報(事業所の所在地: CALGARY。設立: カナダ)"],
-["Shopify", "カナダ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594805&type=40-F", "SEC提出会社情報(事業所の所在地: OTTAWA。設立: カナダ)"]
+["Shopify", "カナダ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001594805&type=40-F", "SEC提出会社情報(事業所の所在地: OTTAWA。設立: カナダ)"],
+["TSMC", "台湾", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001046179&type=20-F", "SEC提出会社情報(事業所の所在地: 新竹)"],
+["ASML", "オランダ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000937966&type=20-F", "SEC提出会社情報(事業所の所在地: フェルドホーフェン、オランダ)"],
+["Baidu", "中国", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001329099&type=20-F", "SEC提出会社情報(事業所の所在地: 北京。設立: ケイマン諸島)"],
+["Arm", "英国", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973239&type=20-F", "SEC提出会社情報(事業所の所在地: ケンブリッジ、英国)"],
+["SAP SE", "ドイツ", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001000184&type=20-F", "SEC提出会社情報(事業所の所在地: ヴァルドルフ、ドイツ)"],
+["Samsung", "韓国", "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_Half_Interim_Report.pdf", "半期報告書(本社: 京畿道水原市)"],
+["SK hynix", "韓国", "http://skhynix.com/company/UI-FR-CP02", "公式サイト(本社: 京畿道利川市)"],
+["Tencent", "中国", "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf", "年次報告書(グループ本社: 深圳。登記上の事務所はケイマン諸島)"],
+["NAVER", "韓国", "https://www.navercorp.com/en/company/about", "公式サイト(本社: 京畿道城南市)"],
+["Kakao", "韓国", "https://www.kakaocorp.com/ir/wayToCome?lang=en", "公式IR(本社: 済州特別自治道済州市)"],
+["Xiaomi", "中国", "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf", "年次報告書(本社: 北京。登記上の事務所はケイマン諸島)"]
 ];
 const HQ_DATE='2026/12/29';
