@@ -292,13 +292,16 @@
       if(j==='ok'){FLTSTAT.ok++;let inv=new Set(),sure=new Set();
         (G.adj[i]||[]).forEach(([k,ei])=>{const e=G.edges[ei];if(e.b!==i||!(e.k==='invest'||e.k==='invest2')||e.rv)return;const a=G.nodes[e.a].n;inv.add(a);
           if((e.src||[]).some(x=>{try{return typeof DS!=='undefined'&&DS[x]&&rk(dsCf(x))}catch(z){return false}}))sure.add(a)});
-        const a=attrOf(n.n,n);rows.push({n,i,inv:inv.size,sure:sure.size,c:[...a.c].join('・')})}
+        /* 2026/12/30: 出資の線の説明(ed・l)に日付(2026-12-22 など)が書いてあるものの中で一番新しい日。書いてあるものだけ(推測しない) */
+        let lat='';(G.adj[i]||[]).forEach(([k,ei])=>{const e=G.edges[ei];if(e.b!==i||!(e.k==='invest'||e.k==='invest2')||e.rv)return;[...String((e.ed||'')+' '+(e.l||'')).matchAll(/(20\d\d)-(\d\d)-(\d\d)/g)].forEach(m=>{const d=m[1]+'-'+m[2]+'-'+m[3];if(d>lat)lat=d})});
+        const a=attrOf(n.n,n);rows.push({n,i,inv:inv.size,sure:sure.size,lat,c:[...a.c].join('・')})}
       else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
-    rows.sort((x,y)=>y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
+    const byNew=/直近|最近|新しい順|新着|いつ/.test(q.normalize('NFKC'));
+    rows.sort((x,y)=>(byNew?String(y.lat).localeCompare(String(x.lat)):0)||y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
     FACTS.push({h:'条件に当てはまる会社の一覧'});
-    let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。出資者の多い順)</small></p>`+fltNote();
+    let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。${byNew?'直近の出資の日付が新しい順(日付の記載がある会社が先)':'出資者の多い順'})</small></p>`+fltNote();
     if(!rows.length)return {html:h+'<p>条件に当てはまると確かめられた会社は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
-    h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small></li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
+    h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small>${r.lat?` <small>直近の出資の記録: ${r.lat}</small>`:''}</li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
     h+=`<p class="ask-note">国・業種・AIの印がある会社だけを対象にしています(上の数のとおり、印がない会社は含まれていません。推測で当てはめていません)。出資者の数は、相関図にある出資の線から数えたもので、記録がまだ少ない会社は少なく出ます。</p>`;
     return {html:h,ok:true,facts:FACTS.slice(0)};
   }
@@ -519,14 +522,19 @@
   function cfRatio(html){try{const d=document.createElement('div');d.innerHTML=html||'';const li=[...d.querySelectorAll('li')].filter(x=>x.querySelector('.ask-nm'));if(!li.length)return '';
     const off=li.filter(x=>x.querySelector('i.cf-o,i.cf-f')).length,rep=li.filter(x=>x.querySelector('i.cf-r,i.cf-s,i.cf-e')).length;
     return `<p class="ask-note ask-ratio">この答えの${li.length}行のうち、公式・開示で確かめたものは${off}行(${Math.round(off*100/li.length)}%)、報道・本人・推定は${rep}行、印がない行は${li.length-off-rep}行です。</p>`}catch(e){return ''}}
-  function asofNote(html){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `${cfRatio(html)}<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>${latestChk(html)}`}
+  function asofNote(html){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `${cfRatio(html)}<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>${latestChk(html)}${recentNote()}`}
   /* 2026/12/30: この答えの行のうち、出典で確かめた日が一番新しいものを一言で出す(行に「(日付、出典で確認」と書いてあるものだけ) */
+  /* 2026/12/30: 直近で足した内容を一言で出す(手で足すだけ。古いものは消さず、新しい1件を先頭に足す) */
+  const RECENT=[{d:'2026/12/30',ja:'日本のAI・ロボット企業(Mujin・TURING・Telexistence・Flyle・JAPAN AI・Black AIなど)の出資と役員',tr:{en:'investments and executives of Japanese AI and robotics companies (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI and others)',zh:'日本AI与机器人企业(Mujin、TURING、Telexistence、Flyle、JAPAN AI、Black AI等)的出资与高管',ko:'일본 AI·로봇 기업(Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI 등)의 출자와 임원',es:'inversiones y directivos de empresas japonesas de IA y robótica (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI y otras)',fr:'investissements et dirigeants d\'entreprises japonaises d\'IA et de robotique (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI, etc.)',de:'Beteiligungen und Führungskräfte japanischer KI- und Robotikfirmen (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI u. a.)'}}];
+  const RECT={ja:r=>`最近足した内容: ${r.d} ${r.ja}。`,en:r=>`Recently added: ${r.d} ${r.tr.en}.`,zh:r=>`最近新增:${r.d} ${r.tr.zh}。`,ko:r=>`최근 추가: ${r.d} ${r.tr.ko}.`,es:r=>`Añadido recientemente: ${r.d} ${r.tr.es}.`,fr:r=>`Ajouté récemment : ${r.d} ${r.tr.fr}.`,de:r=>`Kürzlich ergänzt: ${r.d} ${r.tr.de}.`};
+  function recentNote(){const r=RECENT[0];return r?`<p class="ask-note ask-recent">${RECT.ja(r)}</p>`:''}
   function latestChk(html){const ds=[...String(html).matchAll(/(\d{4}\/\d{2}\/\d{2})、出典で確認/g)].map(m=>m[1]).sort();if(!ds.length)return '';
     return `<p class="ask-note ask-asof2">この答えの行で、出典を確かめた日が一番新しいのは${ds[ds.length-1]}です(${ds.length}行)。</p>`}
   const LCT={en:(d,n)=>`In this answer, the most recent date a source was checked is ${d} (${n} rows).`,zh:(d,n)=>`本回答中最近一次核对出处的日期是${d}(共${n}行)。`,ko:(d,n)=>`이 답에서 출처를 확인한 가장 최근 날짜는 ${d}입니다(${n}행).`,es:(d,n)=>`En esta respuesta, la fecha más reciente en que se verificó una fuente es ${d} (${n} filas).`,fr:(d,n)=>`Dans cette réponse, la date de vérification de source la plus récente est le ${d} (${n} lignes).`,de:(d,n)=>`In dieser Antwort ist ${d} das jüngste Datum, an dem eine Quelle geprüft wurde (${n} Zeilen).`};
   /* 上場廃止・ソフトバンクの一言・確認日の一言を、表示の言語に直す(試験は日本語のまま) */
   function noteTr(k){const lg=LG();if(lg==='ja')return null;
     let m=/^この答えの行で、出典を確かめた日が一番新しいのは(\d{4}\/\d{2}\/\d{2})です\((\d+)行\)。$/.exec(k);if(m&&LCT[lg])return LCT[lg](m[1],m[2]);
+    {const r=RECENT[0];if(r&&k===RECT.ja(r)&&RECT[lg])return RECT[lg](r)}
     if(NOTE_SB&&k===NOTE_SB.ja&&NOTE_SB[lg])return NOTE_SB[lg];
     if(NOTE_DL&&k.startsWith(NOTE_DLH.ja)){const body=k.slice(NOTE_DLH.ja.length);const d=NOTE_DL.find(x=>x[4].ja+NOTE_DLS.ja===body);if(d&&d[4][lg])return NOTE_DLH[lg]+d[4][lg]+NOTE_DLS[lg]}
     return null}
