@@ -389,6 +389,12 @@ def status_js(now, rows):
     st = {'t': f'{now:%Y-%m-%d %H:%M}', 'level': 'r' if prob else ('y' if warn else 'g'),
           'p': len(prob), 'w': len(warn), 'ok': sum(r[0] == 'OK' for r in rows),
           'items': [[r[0], r[1], r[2][:120]] for r in prob + warn][:8]}
+    # 質問欄の自動試験は、全体の色とは別に、専用の1行(注意=期待した言葉のずれ・問題=決まりごと違反)でも出す(2026/12/29追加)
+    ak = next((r for r in rows if r[1].startswith('質問欄の自動試験')), None)
+    if ak:
+        m = re.search(r'(\d+)問', ak[2])
+        st['ask'] = {'s': {'OK': 'g', '注意': 'y', '問題': 'r'}.get(ak[0], 'g'), 'n': int(m.group(1)) if m else 0, 'm': ak[2][:160],
+                     'skip': ('見ていません' in ak[2])}
     return '// 見張り役の最新の結果(scripts/watchdog.py が書く。手で直さない)。level: g=順調 y=注意 r=問題\nconst WATCH_STATUS=' + json.dumps(st, ensure_ascii=False) + ';\n'
 
 

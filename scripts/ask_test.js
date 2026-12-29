@@ -158,9 +158,9 @@ function invariants(html){
   try{await ep.click('#ask-fab');await ep.waitForTimeout(300);
    const ui=await ep.evaluate(()=>({fab:document.getElementById('ask-fab').textContent,hd:document.querySelector('#ask-box header b').textContent,ph:document.getElementById('ask-in').placeholder}));
    if(!/Ask/.test(ui.fab)||/[぀-ヿ㐀-鿿]/.test(ui.fab+ui.hd+ui.ph))why.push('画面の固定の文言が英語になっていない: '+JSON.stringify(ui));
-   for(const q of ['Who are the shareholders of OpenAI?','Which companies does Elon Musk invest in?']){await ep.fill('#ask-in',q);await ep.press('#ask-in','Enter');await ep.waitForTimeout(2000);
+   for(const q of ['Who are the shareholders of OpenAI?','Which companies does Elon Musk invest in?','Who sold their stake in OpenAI?','Which companies has SoftBank invested in?','Who left OpenAI?']){await ep.fill('#ask-in',q);await ep.press('#ask-in','Enter');await ep.waitForTimeout(2000);
     const r=await ep.evaluate(()=>{const t=document.getElementById('ask-log').lastElementChild.innerText;const bx=document.getElementById('ask-box');return {t:t.replace(/\s+/g,' ').slice(0,200),wide:document.documentElement.scrollWidth>innerWidth+1||bx.scrollWidth>bx.clientWidth+2}});
-    if(!/Current holdings|holdings/.test(r.t))why.push('英語の質問「'+q+'」に持ち分の答えが出ていない: '+r.t.slice(0,80));
+    if(!/who left/i.test(q)&&!/Current holdings|holdings|Past|Sold|sold|No /.test(r.t))why.push('英語の質問「'+q+'」に持ち分の答えが出ていない: '+r.t.slice(0,80));
     if(/^[^A-Za-z]*質問の中に/.test(r.t)||/見つかりませんでした/.test(r.t))why.push('英語の質問で名前が見つからない答えになっている');
     if(r.wide)why.push('英語表示で横にはみ出している('+w+'px)')}
   }catch(e){why.push('英語表示の操作に失敗: '+e.message.slice(0,80))}

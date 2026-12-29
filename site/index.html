@@ -36548,6 +36548,10 @@ document.addEventListener('DOMContentLoaded',()=>{try{
   const lab=old?'更新が止まっています':({g:'毎朝の作業は順調',y:'注意あり',r:'問題あり'}[S.level]||'');
   const esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   e.innerHTML=`<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${col};margin-right:6px;vertical-align:baseline" aria-hidden="true"></span><b style="color:${col}">見張り: ${lab}</b> <span style="color:var(--muted)">(問題${S.p}・注意${S.w}・順調${S.ok} / ${esc(S.t)}の確認)</span>`+(S.items&&S.items.length?`<details style="margin-top:3px"><summary style="cursor:pointer;color:var(--muted)">くわしく</summary><ul style="margin:4px 0 0;padding-left:18px">${S.items.map(i=>`<li><b style="color:${i[0]==='問題'?'var(--conflict)':'var(--deal)'}">${esc(i[0])}</b> ${esc(i[1])}: ${esc(i[2])}</li>`).join('')}</ul></details>`:'');
+  /* 質問欄の自動試験(2026/12/29追加): 全体の色とは別に、緑=合格・黄=注意(期待した言葉のずれ。データが増えて変わっただけのことがある)・赤=問題(今と過去・出典の決まりごと違反や別人の取り違え)で1行出す */
+  if(S.ask&&!S.ask.skip){const A=S.ask,c2=({g:'var(--active)',y:'var(--deal)',r:'var(--conflict)'})[A.s]||'var(--muted)';
+    const l2=({g:'合格',y:'注意(答えの言葉のずれ・内容の確認待ち)',r:'問題(答えが崩れています)'})[A.s]||'';
+    e.innerHTML+=`<div style="margin-top:3px;font-size:12px"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${c2};margin-right:6px" aria-hidden="true"></span><b style="color:${c2}">質問欄の試験: ${l2}</b>${A.n?` <span style="color:var(--muted)">(${A.n}問)</span>`:''}${A.s!=='g'?`<div style="color:var(--muted)">${esc(A.m)}</div>`:''}</div>`}
   e.hidden=false;
 }catch(_){}});
 function updatesHtml(c){
