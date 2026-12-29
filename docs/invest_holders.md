@@ -194,3 +194,9 @@
 - 大株主が未入りだった米国の上場会社を、委任状(DEF 14A)の5%以上の表から足した: Coca-Cola(Berkshire 9.29%・Vanguard・BlackRock)、Johnson & Johnson(Vanguard 10.1%・BlackRock 7.7%・State Street 5.5%)、Chevron(Vanguard・State Street・BlackRock・Berkshire 6.70%)、JPMorgan(Vanguard 9.86%・BlackRock 7.15%)、Walmart(Walton Enterprises 44.11%・Walton Family Holdings Trust 6.44%)。各行に基準日(委任状が引いた13Gの日付を含む)を書いた。KOのVanguard・BlackRock、JNJのBlackRock・State Streetは委任状が2024年の13Gを引いたままなので、その旨を行に書いた。
 - 未着手(表が自動で読めなかった・数字が古い): Eli Lilly・Cisco・Salesforce(DEF 14Aの表の抽出が空)、P&G(委任状の表が2023年末の13G)。次回は本文を開いて読む。
 - 数え直し: htCollect の行の持ち主は `key` 。行が無い会社の判定は rows.filter(r=>r.key===キー) で数える。
+
+## 続き35 (2026/12/29)
+- 米国: Eli Lilly(Lilly Endowment 9.8%・Vanguard 8.6%・BlackRock 6.8%・PNC 5.4%)、Cisco(BlackRock 8.9%・Vanguard 7.2%・State Street 5.0%)、Salesforce(Vanguard 10.2%・BlackRock 8.9%・State Street 6.0%)、P&G(Vanguard・BlackRock。委任状が2023年末の届け出を引用、行に明記)を委任状から足した。
+- 日本(有報の大株主、信託・カストディ・海外名義は外す): ホンダ(明治安田3.55%・日本生命1.50%)、日本郵政(財務大臣38.05%・社員持株会3.32%)、オリックス(ノルウェー政府1.16%)、荏原(いちごトラスト5.20%・日本生命1.12%)、MUFG(ノルウェー政府1.36%・日本生命1.26%)、ソニー(ノルウェー政府1.92%)、東京海上(明治安田1.43%・東海日動従業員持株会1.48%)、りそな(第一生命3.32%・日本生命2.40%)。
+- 既存の節点(名前が同じ)がある会社は HOLDNEW が重複と見なして足さない。その場合は EDGE_NOTES(株主名の一部・会社名の一部)で足す。
+- 残り(行が無い日本の会社、線の多い順): 味の素・大和証券グループ・かんぽ生命・エーザイ・IHI・三菱地所 ほか。
