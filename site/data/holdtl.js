@@ -1,7 +1,7 @@
 // 大株主の推移(メニュー「大株主の推移」、2026/12/29追加)。
 // データは持たず、開いたときに各社の図の出資の線(説明に【過去の持ち分】【時点】の記載があるもの)を集め、
 // 会社ごとに「株主の名前・今の持ち分か過去の持ち分か・時点と割合・出典」を表にする。足すときは図の線の説明に足すだけ(EDGE_NOTES など)。
-let htSel='',htMode='co',htWin='';
+let htSel='',htMode='co',htWin='',htSort='';
 let htCache=null;
 const HT_BOILER=/会社の開示資料の大株主の表に載っている株主。比率は出典のとおり。/g;
 function htCollect(){
@@ -57,13 +57,37 @@ function htAsofDate(t){if(!t)return null;let m;
   if(m=t.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/))return new Date(+m[1],m[2]-1,+m[3]);
   if(m=t.match(/(\d{2})\/(\d{2})\/(\d{4})/))return new Date(+m[3],m[1]-1,+m[2]);
   const d=new Date(t);return isNaN(d)?null:d}
+/* 株数が両方の時点でわかり、違うものだけ(名義の組み替え・割合だけの動きは入れない)。[会社名の一部,株主,前の株数,前の時点,今の株数,今の時点,ひとこと] */
+const HT_SHR=[
+ ['キオクシア','東芝',164489000,'2025/3/31',96050140,'2026/3/31','有価証券報告書の大株主の表(千株単位→株)。'],
+ ['キオクシア','BCPE Pangea Cayman, L.P.',118751000,'2025/3/31',7545100,'2026/3/31','Bain系の4つの会社の合計は51.11%→21.87%。'],
+ ['キオクシア','BCPE Pangea Cayman 1A, L.P.',48489000,'2025/3/31',26789780,'2026/3/31',''],
+ ['キオクシア','BCPE Pangea Cayman 1B, L.P.',30998000,'2025/3/31',7698220,'2026/3/31',''],
+ ['Alphabet','BlackRock',415076460,'2025年4月の委任状',356934964,'2026年4月の委任状','A種株式。'],
+ ['Apple','Vanguard',1317966471,'2025年1月の委任状',1415826462,'2026年1月の委任状',''],
+ ['Intel','Vanguard',385750808,'2024/12/31現在(2025年3月の委任状)',404520480,'2026年3月の委任状',''],
+ ['Nvidia','ジェンスン・フアン',922922938,'2025年5月の委任状',870604104,'2026年5月の委任状','創業者・CEO。理由は委任状の表からはわからない。'],
+ ['Alphabet','セルゲイ・ブリン',362766628,'2025年4月の委任状(B種)',358939978,'2026年4月の委任状(B種)','創業者。理由は委任状の表からはわからない。'],
+ ['Samsung','National Pension Service',433041739,'2024年末',460135840,'2025年末','5%以上の株主の表。'],
+ ['Samsung','Samsung Life Insurance',513535800,'2024年末(特別勘定を含む)',null,'2025年末は割合8.59%のみ(株数は確認できず)',''],
+ ['Foxconn','郭台銘',1742198518,'2024/4/2',1739698518,'2026/3/31','2026/3/5に250万株を配偶者に贈与。'],
+ ['ルネサス','INCJ',1152917000,'2017/6/19',0,'2023/11/14','売出しなどで全株を手放した。']
+];
+function htSortSel(){return `<label>並べ方 <select id="htsort" aria-label="並べ方"><option value="">割合の大きい順</option><option value="chg"${htSort==='chg'?' selected':''}>株数が増えた・減った大きい順</option></select></label>`}
+function htRenderChg(){
+  const esc=kkEsc,fm=n=>n==null?'—':n.toLocaleString('ja-JP')+'株';
+  const L=HT_SHR.filter(r=>r[4]!=null).map(r=>({co:r[0],h:r[1],a:r[2],ad:r[3],b:r[4],bd:r[5],n:r[6],p:(r[4]-r[2])/r[2]*100})).sort((x,y)=>Math.abs(y.p)-Math.abs(x.p));
+  const rows=L.map(r=>`<tr><td data-l="会社">${esc(r.co)}</td><td data-l="株主"><b>${esc(r.h)}</b></td><td data-l="前">${fm(r.a)}<br><span class="meta">${esc(r.ad)}</span></td><td data-l="今">${fm(r.b)}<br><span class="meta">${esc(r.bd)}</span></td><td data-l="株数の増減"><b style="color:var(${r.p>=0?'--active':'--deal'})">${r.p>=0?'+':''}${r.p.toFixed(1)}%</b></td><td data-l="ひとこと">${esc(r.n)}</td></tr>`).join('');
+  return `<p class="note"><b>株数そのものが増えた・減った行だけ</b>を、変化が大きい順に並べています。株数が同じで割合だけ動いた行(会社の発行済み株式数が変わっただけ)と、Vanguardのように名義が組み替わった行は、売買ではないので入れていません。前と今の両方の時点で株数が公式資料にあるものだけです。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>前</th><th>今</th><th>株数の増減</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>`;
+}
 function htRenderCmp(){
+  if(htSort==='chg')return `<div class="htbar">${htSortSel()}</div>`+htRenderChg();
   const esc=kkEsc;let L=htCmp();
   const all=L.length;
   if(htWin){const lim=htWin==='any'?null:new Date(htWin);L=L.filter(r=>{const d=htAsofDate(r.asof);return d&&(!lim||d>=lim)})}
   const rows=L.map(r=>`<tr><td data-l="会社">${esc(r.co)}</td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="今の割合"><b>${r.pct}%</b></td><td data-l="時点">${r.asof?esc(r.asof)+'現在':'<span class="meta">表の日付は出典を見る'+(r.chk?'(確認日 '+esc(r.chk)+')':'')+'</span>'}</td><td data-l="推移">${r.n>0?'<a href="#hold/'+encodeURIComponent(r.key)+'" data-hc="'+esc(r.key)+'">推移 '+r.n+'件</a>':''}</td></tr>`).join('');
   const wsel=`<label>基準日で絞る <select id="htwin" aria-label="基準日で絞る"><option value="">すべて(${all}行)</option><option value="any"${htWin==='any'?' selected':''}>表の日付がわかるものだけ</option><option value="2026-01-01"${htWin==='2026-01-01'?' selected':''}>2026年1月以降の基準日だけ</option><option value="2026-07-01"${htWin==='2026-07-01'?' selected':''}>2026年7月以降の基準日だけ</option></select></label> <span class="meta">${L.length}行</span>`;
-  return `<div class="htbar">${wsel}</div><p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return `<div class="htbar">${htSortSel()} ${wsel}</div><p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
@@ -87,6 +111,7 @@ ${HT_VG}
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
 ${htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htRenderCmp()}`;
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
+  const hs2=document.getElementById('htsort');if(hs2)hs2.addEventListener('change',e=>{htSort=e.target.value;htRender()});
   const hw=document.getElementById('htwin');if(hw)hw.addEventListener('change',e=>{htWin=e.target.value;htRender()});
   FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htSel=a.dataset.hc;htMode='co';htRender()}));
   const hs=document.getElementById('htsel');if(hs)hs.addEventListener('change',e=>{htSel=e.target.value;try{history.replaceState(null,'','#hold'+(htSel?'/'+encodeURIComponent(htSel):''))}catch(x){}htRender()});
