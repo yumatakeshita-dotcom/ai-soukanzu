@@ -39,7 +39,7 @@ def parse13(url, U):
         import html as _h
         x = S.get(url, U)
     except Exception:
-        return ''
+        return ('', '')
     x = _h.unescape(re.sub(r'<[^>]+>', ' ', x)); x = re.sub(r'\s+', ' ', x)
     nm = re.search(r'Names? of Reporting Persons?[^A-Za-z]{0,6}(.{3,60}?) 2 ', x, re.I)
     iss = re.search(r'Name of Issuer[^A-Za-z]{0,10}(.{3,70}?) (?:\(b\)|Item|Address)', x, re.I)
@@ -47,9 +47,13 @@ def parse13(url, U):
     pc = re.search(r'represented by amount in row \(?\d+\)?[^0-9]{0,30}([0-9]+\.?[0-9]*)', x, re.I)
     i = re.search(r'Date of Event', x, re.I)
     dt = re.findall(r'\b\d{2}/\d{2}/\d{4}\b', x[max(0, (i.start() if i else 0) - 120):(i.start() if i else 0) + 250])
+    sale = ''
+    m2 = re.search(r'(?:effected sales? of|were sold|have sold|has sold|sold an aggregate)[^§]{0,360}', x, re.I)
+    if m2 and re.search(r'Rule 144|broker|open market|sold', m2.group(0), re.I):
+        sale = m2.group(0)[:300]
     if not (nm and iss and sh and pc):
-        return ''
-    return f"保有者 {nm.group(1)} / 発行会社 {iss.group(1)} / {sh.group(1)}株 / {pc.group(1)}% / 基準日 {dt[0] if dt else '不明'}"
+        return ('', sale)
+    return (f"保有者 {nm.group(1)} / 発行会社 {iss.group(1)} / {sh.group(1)}株 / {pc.group(1)}% / 基準日 {dt[0] if dt else '不明'}", sale)
 
 def load():
     if not os.path.exists(OUT): return []
@@ -82,10 +86,17 @@ def main(U=None, days=21):
                 if dr:
                     row['draft'] = dr  # 下書き(未確認)。本体の表・図には入れない
             if 'SCHEDULE' in form:
-                dr = parse13(url, U)
+                dr, sale = parse13(url, U)
                 if dr:
                     row['draft'] = dr  # 下書き(未確認)
+                if sale:
+                    row['sale'] = sale  # 書類に売却と書いてあるもの(これだけ「株数が減った」に自動で出す)
             new.append(row)
+    for r in rows:  # 以前の行にも、下書きと売却の印がなければ足す(足すだけ)
+        if 'SCHEDULE' in r['form'] and 'draft' not in r:
+            dr, sale = parse13(r['url'], U)
+            if dr: r['draft'] = dr
+            if sale: r['sale'] = sale
     rows = new + rows
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('/* 大株主の確認待ち(scripts/holders_watch.py が足す。消さない・手で直さない。確かめたら status を 確認済み に) */\nconst HOLDPEND=' + json.dumps(rows, ensure_ascii=False, indent=0) + ';\n')

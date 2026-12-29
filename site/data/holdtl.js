@@ -107,8 +107,10 @@ function htRenderNe(){
   const leg=Object.keys(K).map(k=>`<div class="ht-s"><span class="ht-b" style="border-color:${K[k][1]};color:${K[k][1]}">${K[k][0]}</span> ${K[k][2]?esc(K[k][2]):'株主の表に初めて載った'}</div>`).join('');
   const rows=HT_NE.map(r=>`<tr><td data-l="会社">${esc(r[1])}</td><td data-l="株主"><b>${esc(r[2])}</b></td><td data-l="種類"><span class="ht-b" style="border-color:${K[r[0]][1]};color:${K[r[0]][1]}">${K[r[0]][0]}</span></td><td data-l="前">${esc(r[3])}</td><td data-l="今">${esc(r[4])}</td><td data-l="ひとこと">${esc(r[5])}</td></tr>`).join('');
   const pe=(typeof HOLDPEND!=='undefined'?HOLDPEND:[]);
+  const sl=pe.filter(r=>r.sale);
+  const salesH=sl.length?`<h3 class="ht-h">書類に「売却」と明記された動き(自動で拾ったもの)</h3><p class="note">大量保有報告書の本文に売却したと書いてあるものだけを、自動で入れています。書いていないものは入れず、下の確認待ちに置いています。</p><table class="ht ht-ne"><thead><tr><th>書類</th><th>保有者・発行会社・株数</th><th>書類に書いてある売却</th></tr></thead><tbody>${sl.map(r=>`<tr><td data-l="書類"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.what)}</a><br>${esc(r.d)}提出</td><td data-l="保有者・発行会社・株数">${esc(r.draft||'')}</td><td data-l="売却">${esc(r.sale)}</td></tr>`).join('')}</tbody></table>`:'';
   const pend=pe.length?`<h3 class="ht-h">確認待ち(新しく出た書類。まだ表には入れていません)</h3><p class="note">毎週の開示ウォッチが見つけた委任状・年次報告書・大量保有報告書です。書類を開いて株主の表を公式資料で確かめてから、上の表に足します。</p><table class="ht"><thead><tr><th>会社</th><th>書類</th><th>提出日</th><th>状態</th></tr></thead><tbody>${pe.map(r=>`<tr><td data-l="会社">${esc(r.co)}</td><td data-l="書類"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.what)}</a></td><td data-l="提出日">${esc(r.d)}</td><td data-l="状態">${esc(r.status)}${r.draft?`<details><summary>下書き(未確認)</summary><div class="note">書類の文字を機械で切り出したもの。<b>確かめるまで本体の表・図には入れていません。</b><br>${esc(r.draft)}</div></details>`:''}</td></tr>`).join('')}</tbody></table>`:'';
-  return `<p class="note"><b>「表から消えた」は「売った」ではありません。</b>理由を4つに分けて書いています。</p>${leg}<table class="ht ht-ne"><thead><tr><th>会社</th><th>株主</th><th>種類</th><th>前</th><th>今</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>${pend}`;
+  return `<p class="note"><b>「表から消えた」は「売った」ではありません。</b>理由を4つに分けて書いています。</p>${leg}<table class="ht ht-ne"><thead><tr><th>会社</th><th>株主</th><th>種類</th><th>前</th><th>今</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>${salesH}${pend}`;
 }
 function htRenderCmp(){
   if(htSort==='chg')return `<div class="htbar">${htSortSel()}</div>`+htRenderChg();
@@ -167,14 +169,36 @@ function htSearchText(q,hh,cc,cm){
   return L.join('\n');
 }
 /* この会社が、ほかの会社に持っている株(大量保有報告書で確認。相手の会社の図がないもの。HOLDOUT は index.html) */
+const HT_OUTCO=['msft','nvidia','us_AMZN','us_GOOGL','meta','us_ORCL'];
+/* 図にすでにある出資の線(持つ側が上の会社)から、公式・開示・本人の出典がある線だけを時点つきで並べる。割合は、公式の出典がある線に書いてあるときだけ出し、なければ「割合は公表なし」。報道だけの線は入れない */
+function htOutAuto(){
+  const rows=[];
+  HT_OUTCO.forEach(k=>{
+    if(htSel&&htSel!==k)return;
+    let d;try{d=DATA[k]()}catch(e){return}
+    if(!d||!d.E)return;
+    const nm={};d.N.forEach(n=>nm[n.id]=n);
+    d.E.forEach(e=>{
+      if(e.a!==d.center||(e.k!=='invest'&&e.k!=='invest2')||e.ho||e.bl&&/【時点】/.test(e.d||''))return;
+      const tgt=nm[e.b];if(!tgt)return;
+      const cfs=(e.src||[]).filter(x=>typeof DS!=='undefined'&&DS[x]).map(x=>({k:x,c:dsCf(x)}));
+      const off=cfs.filter(x=>['o','f','s','公式','開示','本人'].includes(x.c));
+      if(!off.length)return;
+      const dd=String(e.d||'');
+      const pm=/報道/.test(dd)?null:dd.match(/(?:約|最大)?\d+(?:\.\d+)?%/);
+      rows.push({co:k,name:tgt.name,pct:pm?pm[0]:'割合は公表なし',label:/報道/.test(e.label||'')?'出資':(e.label||'出資'),since:e.since,d:String(e.d||'').replace(/^\(\d{4}\/\d+\/\d+、出典で確認:\s*/,'(').slice(0,200),src:off.map(x=>x.k)});
+    });
+  });
+  return rows;
+}
 function htOutHtml(){
-  if(typeof HOLDOUT==='undefined')return '';
-  const esc=kkEsc,rows=HOLDOUT.filter(r=>!htSel||r[0]===htSel);
-  if(!rows.length)return '';
+  const esc=kkEsc,rows=(typeof HOLDOUT!=='undefined'?HOLDOUT:[]).filter(r=>!htSel||r[0]===htSel);
+  const auto=htOutAuto();
+  if(!rows.length&&!auto.length)return '';
   return '<h3 class="ht-h">この会社が、ほかの会社に持っている株</h3><p class="note">相手の会社の図がないため、ここだけに載せています。書類(大量保有報告書)の時点つきです。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・時点・割合</th><th>出典</th></tr></thead><tbody>'+rows.map(r=>{
     const src=r[4].filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
     const nm=(typeof COMPANIES!=='undefined'&&COMPANIES[r[0]])?COMPANIES[r[0]].name:r[0];
-    return `<tr><td data-l="持っている会社"><b>${esc(nm)}</b></td><td data-l="相手・時点・割合"><b>${esc(r[1])}</b> ${esc(r[2])}<div class="ht-s">${esc(r[3])}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')+'</tbody></table>';
+    return `<tr><td data-l="持っている会社"><b>${esc(nm)}</b></td><td data-l="相手・時点・割合"><b>${esc(r[1])}</b> ${esc(r[2])}<div class="ht-s">${esc(r[3])}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')+'</tbody></table>'+(auto.length?`<h3 class="ht-h">図にある出資の線(公式・開示・本人の出典があるもの)</h3><p class="note">割合は、公式の出典がある線に書いてあるときだけ出しています。出ていないものは「割合は公表なし」です(報道の数字は並べていません)。未上場の会社への出資は、この欄が主になります。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・割合・時点</th><th>出典</th></tr></thead><tbody>${auto.map(r=>{const src=r.src.map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');const nm0=(COMPANIES[r.co]||{}).name||r.co;return `<tr><td data-l="持っている会社"><b>${esc(nm0)}</b></td><td data-l="相手・割合・時点"><b>${esc(r.name)}</b> ${esc(r.pct)}${r.since?' ('+esc(r.since)+'年から)':''}<div class="ht-s">${esc(r.label)}。${esc(r.d)}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')}</tbody></table>`:'');
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
