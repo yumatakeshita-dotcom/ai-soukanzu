@@ -1,0 +1,907 @@
+{
+ "date": "2026-12-30",
+ "kind": "money",
+ "items": [
+  {
+   "from": "SBIインベストメント株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズC 総額123億円(第三者割当増資)",
+   "date": "2023-09-05",
+   "note": "Mujinのシリーズ(SBIインベストメントがリード)。Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2023/9/5)",
+     "https://www.mujin.co.jp/news/7798"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Pegasus Tech Ventures",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズC 総額123億円(第三者割当増資)",
+   "date": "2023-09-05",
+   "note": "Mujinのシリーズ(SBIインベストメントがリード)。Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2023/9/5)",
+     "https://www.mujin.co.jp/news/7798"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "アクセンチュア株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズC 総額123億円(第三者割当増資)",
+   "date": "2023-09-05",
+   "note": "Mujinのシリーズ(SBIインベストメントがリード)。Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2023/9/5)",
+     "https://www.mujin.co.jp/news/7798"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "7-Industries Holdings B.V.",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズC 総額123億円(第三者割当増資)",
+   "date": "2023-09-05",
+   "note": "Mujinのシリーズ(SBIインベストメントがリード)。Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2023/9/5)",
+     "https://www.mujin.co.jp/news/7798"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "NTT株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズD(第1回の締め)株式209億円(NTTグループ・カタール投資庁が共同リード)",
+   "date": "2025-12-02",
+   "note": "Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2025/12/2)",
+     "https://www.mujin.co.jp/news/10444"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "NTTドコモビジネス株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズD(第1回の締め)株式209億円(NTTグループ・カタール投資庁が共同リード)",
+   "date": "2025-12-02",
+   "note": "Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2025/12/2)",
+     "https://www.mujin.co.jp/news/10444"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "カタール投資庁",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズD(第1回の締め)株式209億円(NTTグループ・カタール投資庁が共同リード)",
+   "date": "2025-12-02",
+   "note": "Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2025/12/2)",
+     "https://www.mujin.co.jp/news/10444"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三菱HCキャピタルリアルティ株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズD(第1回の締め)株式209億円(NTTグループ・カタール投資庁が共同リード)",
+   "date": "2025-12-02",
+   "note": "Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2025/12/2)",
+     "https://www.mujin.co.jp/news/10444"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Salesforce Ventures",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズD(第1回の締め)株式209億円(NTTグループ・カタール投資庁が共同リード)",
+   "date": "2025-12-02",
+   "note": "Mujin公式発表",
+   "src": [
+    [
+     "Mujin公式発表(2025/12/2)",
+     "https://www.mujin.co.jp/news/10444"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社デンソー",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ヒューリック株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "みずほキャピタル株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社アルテミスベンチャーズ",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "TGC Square Pte. Ltd.",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "東京センチュリー株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三井住友信託銀行株式会社",
+   "to": "Mujin",
+   "kind": "出資",
+   "amount": "シリーズDエクステンション 株式112億円(別にデット156億円)",
+   "date": "2026-12-22",
+   "note": "Mujin公式発表。TGC SquareはSK Squareの海外投資法人、三井住友信託銀行はGP: 三井住友トラスト・インベストメント経由。融資の金融機関は入れていない",
+   "src": [
+    [
+     "Mujin公式発表(2026/12/22)",
+     "https://mujin.co.jp/news/11736"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Airbus Ventures",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "KDDI Open Innovation Fund",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "東京大学協創プラットフォーム株式会社",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社ディープコア",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社モノフル",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "国立研究開発法人科学技術振興機構",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社JTB",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "前田建設工業株式会社",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "みずほキャピタル株式会社",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA(金額は非開示)",
+   "date": "2018-11-28",
+   "note": "Telexistenceのシリーズ(Airbus Venturesがリード)。Telexistence公式発表。三菱UFJ銀行の融資は入れていない",
+   "src": [
+    [
+     "Telexistence公式発表(2018/11/28)",
+     "https://prtimes.jp/main/html/rd/p/000000006.000027631.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社モノフル",
+   "to": "Telexistence",
+   "kind": "出資",
+   "amount": "シリーズA2 約22億円(既存投資家)",
+   "date": "2021-06-15",
+   "note": "既存投資家(モノフル・Airbus Ventures・KDDI Open Innovation Fund・DEEPCORE・東大IPC)に加え新規投資家(非公開)。Telexistence公式発表",
+   "src": [
+    [
+     "Telexistence公式発表(2021/6/15)",
+     "https://tx-inc.com/ja/blog/2021/06/15/11116"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "JICベンチャー・グロース・インベストメンツ",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "グローバル・ブレイン株式会社",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ANRI",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Canon Marketing Japan MIRAI Fund",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ちばぎんキャピタル",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "大日本印刷",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社デンソー",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ENEOSホールディングス",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "GMOインターネットグループ株式会社",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "日揮みらいファンド",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "マーキュリアインベストメント",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三菱HCキャピタル",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三菱UFJキャピタル",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三井不動産 &イノベーションファンド",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "みずほキャピタル",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "未来創造キャピタル",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ソニーフィナンシャルベンチャーズ",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Spiral Capital",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "東急不動産ホールディングス",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ウイング・キャピタル・パートナーズ",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ヤンマーベンチャーズ",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ゼンリンフューチャーパートナーズ",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Z Venture Capital",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズA 1st Close 株式97.7億円(JIC VGI・グローバル・ブレインが共同リード)",
+   "date": "2025-11-17",
+   "note": "TURING公式発表。シンジケートローンの金融機関は入れていない",
+   "src": [
+    [
+     "TURING公式発表(2025/11/17)",
+     "https://tur.ing/news/20251117"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "AMD Ventures",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "BIPROGY株式会社",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "DataDirect Networks, Inc.",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "GMOインターネット株式会社",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "三菱商事株式会社",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "株式会社三菱UFJ銀行",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "Super Micro Computer, Inc.",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "東京エレクトロン デバイス株式会社",
+   "to": "TURING",
+   "kind": "出資",
+   "amount": "シリーズAエクステンション 株式68.2億円(別に三菱UFJ銀行の融資58.0億円)",
+   "date": "2026-07-06",
+   "note": "TURING公式発表",
+   "src": [
+    [
+     "TURING公式発表(2026/7/6)",
+     "https://tur.ing/news/20260706"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ゴールドマン・サックス",
+   "to": "Rapyuta Robotics",
+   "kind": "出資",
+   "amount": "シリーズC 64億1500万円(ゴールドマン・サックスがリード)",
+   "date": "2022-04-20",
+   "note": "Rapyuta Robotics公式発表。ほかの引受先は発表に名前なし",
+   "src": [
+    [
+     "ラピュタロボティクス公式発表(2022/4/20)",
+     "https://www.rapyuta-robotics.com/ja/2022/04/20/series-c-jp"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "東銀リース株式会社",
+   "to": "Rapyuta Robotics",
+   "kind": "出資",
+   "amount": "出資(金額は発表に記載なし)",
+   "date": "2024-03-29",
+   "note": "ラピュタロボティクス公式発表",
+   "src": [
+    [
+     "ラピュタロボティクス公式発表(2024/3/29)",
+     "https://www.rapyuta-robotics.com/ja/2024/03/29/bot-lease"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "ひろぎんキャピタルパートナーズ株式会社(HiCAP5号投資事業有限責任組合)",
+   "to": "Rapyuta Robotics",
+   "kind": "出資",
+   "amount": "出資(金額は発表に記載なし)",
+   "date": "2025-06-04",
+   "note": "ひろぎんキャピタルパートナーズの発表(出資する側の公式発表)",
+   "src": [
+    [
+     "ひろぎんキャピタルパートナーズ発表(2025/6/4)",
+     "https://www.hicap.co.jp/news/__icsFiles/afieldfile/2025/05/22/RapyutaRobotics.pdf"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "日本の未上場AI・ロボット企業の出資。いずれも会社自身(またはひろぎんは出資した側)の公式発表で確認(2026/12/30)。融資(銀行・デットファンド)は入れていない。"
+}

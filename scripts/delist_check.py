@@ -38,6 +38,29 @@ def check():
         if code in KNOWN or code not in codes: continue
         if n(c[1]) in names: hit.append((c[0], c[1], code, c[4]))
     return hit
+US_FORMS = {'25', '25-NSE', '15-12B', '15-12G', '15F-12B', '15F-12G'}
+def us_check(days=400):
+    """米国(SECの公式の届け出)。sec_watch.py の見る会社(COMPANIES)の最近の提出書類に、上場廃止の届け出(Form 25・25-NSE)や登録の廃止(Form 15)が出ていないか。
+    SEC_UA(名前とメール)が無いときは見ない。新しい該当を [(日付, 会社, 書類)] で返す"""
+    import json, datetime
+    ua = os.environ.get('SEC_UA', '').strip()
+    p = os.path.join(ROOT, 'inbox', 'disclosures', 'ua.txt')
+    if not ua and os.path.exists(p): ua = open(p, encoding='utf-8').read().strip()
+    if not ua or '@' not in ua: return None
+    sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+    import sec_watch
+    since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+    out = []
+    for cik, key, name in sec_watch.COMPANIES:
+        try:
+            r = json.loads(sec_watch.get('https://data.sec.gov/submissions/CIK%010d.json' % int(cik), ua))['filings']['recent']
+        except Exception:
+            continue
+        for i in range(len(r['form'])):
+            if r['form'][i] in US_FORMS and r['filingDate'][i] >= since and (cik, r['accessionNumber'][i]) not in KNOWN_US:
+                out.append((r['filingDate'][i], name, r['form'][i]))
+    return out
+KNOWN_US = set()  # 確かめて印を付けた・問題ないと分かった (CIK, 受付番号)
 if __name__ == '__main__':
     h = check()
     print('新しく見つかった上場廃止(会社名と証券コードの両方が合うもの): %d件' % len(h))
