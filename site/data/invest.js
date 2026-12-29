@@ -28,6 +28,7 @@ function invEdges(){
   if(G._inv)return G._inv;
   const inc=G.nodes.map(()=>[]),out=G.nodes.map(()=>[]);
   invApplySrc(G);
+  try{cmMarkRev(G)}catch(x){}
   G.edges.forEach(e=>{if(e.k!=='invest'&&e.k!=='invest2')return;out[e.a].push(e);inc[e.b].push(e)});
   return G._inv={inc,out};
 }
@@ -41,7 +42,8 @@ function invYear(e){return Number(String(e.y||'').slice(0,4))||0}
 function invRows(list,otherOf){
   const rows=list.slice().sort((x,y)=>invYear(y)-invYear(x)||(y.l?1:0)-(x.l?1:0));
   return rows.map(e=>{const i=otherOf(e);
-    return `<li><span style="display:block">${cmName(i)} <span class="cm-k">${cmTypeLabel(i)}</span>${e.l?` <b class="inv-l">${cmEsc(e.l)}</b>`:''}${e.y?` <span class="cm-y">${cmEsc(e.y)}年〜</span>`:''} ${invCf(e)}</span>${e.ed?`<small class="cm-d">${cmEsc(e.ed)}</small>`:''}${e.src&&e.src.length?cmSrc(e):'<small class="cm-src">出典の記録なし(相関図の線のみ)</small>'}</li>`}).join('');
+    const rv=e.rv?`<small class="inv-rv">⚠ 向きが逆の可能性があります: ${cmEsc(CM_REV_WHY[e.rv])}(元の線は残しています)</small>`:'';
+    return `<li${e.rv?' class="inv-rvli"':''}><span style="display:block">${cmName(i)} <span class="cm-k">${cmTypeLabel(i)}</span>${e.l?` <b class="inv-l">${cmEsc(e.l)}</b>`:''}${e.y?` <span class="cm-y">${cmEsc(e.y)}年〜</span>`:''} ${invCf(e)}</span>${rv}${e.ed?`<small class="cm-d">${cmEsc(e.ed)}</small>`:''}${e.src&&e.src.length?cmSrc(e):'<small class="cm-src">出典の記録なし(相関図の線のみ)</small>'}</li>`}).join('');
 }
 function invTop(){
   const G=cmBuild(),{inc,out}=invEdges();
@@ -67,6 +69,7 @@ function showInvest(q){
   .inv-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:16px}
   .inv-cols>section{min-width:0}.inv-cols h3{margin:0 0 4px;font-size:15px}.inv-cols>section>p{margin:0 0 8px;font-size:13px;color:var(--muted)}
   .inv-l{color:var(--invest)}
+  .inv-rvli{opacity:.8}.inv-rv{display:block;color:var(--muted);font-size:12px;text-decoration:underline dotted;text-underline-offset:2px}
   .inv-flt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0;font-size:13px;color:var(--muted)}
   .inv-flt button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}
   .inv-flt button[aria-pressed="true"]{background:var(--active);border-color:var(--active);color:var(--bg)}

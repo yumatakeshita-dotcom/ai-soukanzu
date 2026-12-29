@@ -638,6 +638,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/export.js"></script>
 <script src="data/muskcommon.js"></script>
 <script src="data/hq.js"></script>
+<script src="data/revlines.js"></script>
 <script src="data/ask.js"></script>
 <script src="data/fun.js"></script>
 <script src="data/earnings.js"></script>
@@ -38157,6 +38158,8 @@ Object.assign(DS,{yp_2802:['味の素 有価証券報告書(2026/6提出)、大�
 Object.assign(DS,{yq_8309:['三井住友トラストグループ 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YBGM.pdf','f'],yq_6305:['日立建機 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIBR.pdf','f'],yq_9020:['東日本旅客鉄道 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YC7N.pdf','f'],yq_9503:['関西電力 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YFXZ.pdf','f'],yq_1925:['大和ハウス工業 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YAZ5.pdf','f'],yq_1812:['鹿島建設 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YGGI.pdf','f'],yq_9531:['東京瓦斯 有価証券報告書(2026/6提出)、大株主の状況(2026/3/31現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YH8W.pdf','f']});
 Object.assign(DS,{
  sx_g_musk:['SpaceX 大量保有報告書 Schedule 13G(イーロン・マスク、SEC、2026/8/13提出、2026/6/30現在)','https://www.sec.gov/Archives/edgar/data/1181412/000110465926095936/xslSCHEDULE_13G_X02/primary_doc.xml','f'],
+ sbg_h26:['ソフトバンクグループ 半期報告書(EDINET、2026/11/11提出。大株主の状況 2026/9/30現在)','https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100ZE31.pdf','f'],
+ sbg_ir_own:['ソフトバンクグループ 公式IR「株式の状況」(大株主の状況 2026年9月末現在)','https://group.softbank/ir/stock/ownership','o'],
  sx_g_goog:['SpaceX 大量保有報告書 Schedule 13G(Google LLC、SEC、2026/8/14提出、2026/6/30現在)','https://www.sec.gov/Archives/edgar/data/1181412/000119312526352289/xslSCHEDULE_13G_X02/primary_doc.xml','f'],
  sx_g_grac1:['SpaceX 大量保有報告書 Schedule 13G(アントニオ・グラシアス、SEC、2026/8/11提出、2026/6/30現在)','https://www.sec.gov/Archives/edgar/data/1181412/000121390026087780/xslSCHEDULE_13G_X02/primary_doc.xml','f'],
  sx_g_grac2:['SpaceX 大量保有報告書 Schedule 13G/A(アントニオ・グラシアス、SEC、2026/11/16提出、2026/9/30現在)','https://www.sec.gov/Archives/edgar/data/1181412/000121390026120715/xslSCHEDULE_13G_X02/primary_doc.xml','f'],
@@ -38697,7 +38700,9 @@ const BOARDLINKS=[
  ["us_GOOGL","us_CRM","link","取締役が共通(ロビン・ワシントン)",2026,"ロビン・ワシントンさん(Robin Washington)は、Alphabet 取締役、Salesforce 社長兼最高執行・財務責任者です。(2026/12/7、Alphabetの委任状(2026/4/24)とSalesforceの委任状(2026/4/16)でも確認)",["goog_proxy","crm_proxy"]]
 ];
 /* 大株主の新しい線(2026/12/28)。米国の委任状の表で確かめた5%超の大株主のうち、図に線がなかった主要企業(AI・半導体)だけに足す。足すだけ・既存の線があれば足さない。出典と%は investsrc.js の行が名前で合って付く */
-const HOLDNEW=[['xai','Google LLC','株式7.2%(2026/6/30)','【時点】(2026/12/29、出典で確認: Googleの大量保有報告書(Schedule 13G)で、2026/6/30現在 551,189,500株(7.2%)。SpaceXのクラス表示は書類のとおり)',['sx_g_goog'],2026],
+const HOLDNEW=[['softbank','The Master Trust Bank of Japan','株式16.29%(2026/9/30、信託口)','(2026/12/29、出典で確認: ソフトバンクグループの半期報告書の大株主の表で、2026/9/30現在 928,652千株(16.29%)。「信託業務に係るもの」と書かれた名義で、実質の持ち主は別。出資先ではなく株主の側)【時点】2026/3/31現在は 939,260千株(16.48%)(株主総会の招集通知)',['sbg_h26','sbg_ir_own'],2026],
+ ['softbank','Custody Bank of Japan','株式6.31%(2026/9/30、信託口)','(2026/12/29、出典で確認: ソフトバンクグループの半期報告書の大株主の表で、2026/9/30現在 359,549千株(6.31%)。「信託業務に係るもの」と書かれた名義で、実質の持ち主は別。出資先ではなく株主の側)【時点】2026/3/31現在は 374,848千株(6.58%)(株主総会の招集通知)',['sbg_h26','sbg_ir_own'],2026],
+ ['xai','Google LLC','株式7.2%(2026/6/30)','【時点】(2026/12/29、出典で確認: Googleの大量保有報告書(Schedule 13G)で、2026/6/30現在 551,189,500株(7.2%)。SpaceXのクラス表示は書類のとおり)',['sx_g_goog'],2026],
  ['xai','アントニオ・グラシアス','株式5.5%(2026/9/30)','(2026/12/29、出典で確認: 大量保有報告書(13G)で、2026/6/30現在 503,414,530株(6.5%))【時点】2026/9/30現在は 457,614,684株(5.5%)に減っています(45,799,846株減。理由は書類に書かれていません)。',['sx_g_grac1','sx_g_grac2'],2026],
  ['xai','The Founders Fund II','株式1.4%(2026/9/30)','(2026/12/29、出典で確認: 大量保有報告書(13G)で、2026/6/30現在 155,393,350株(2.0%))【時点】2026/9/30現在は 112,706,798株(1.4%)に減っています(理由は書類に書かれていません)。',['sx_g_ff1','sx_g_ff2'],2026],
  ['st_coreweave','Michael Intrator','株式10.1%(2026/6/30)','【時点】(2026/12/29、出典で確認: CoreWeaveの共同創業者。大量保有報告書(13G/A)で、2026/6/30現在 50,981,160株(10.1%))',['cw_g_int'],2026],
@@ -38734,6 +38739,18 @@ const HOLDNEW=[['xai','Google LLC','株式7.2%(2026/6/30)','【時点】(2026/12
 ['us_GOOGL','ラリー・ペイジ','創業者。B種株式 46.5%・議決権27.4%(2026年4月の委任状)','(2026/12/29、出典で確認: B種株式 389,051,160株(46.5%)、議決権27.4%(2026年4月の委任状の表))【時点】2025年4月の委任状でも同じ389,051,160株で、B種の45.5%・議決権27.1%(株数が同じなので、割合の違いはB種株式の総数の違い)。',['gg_p25','goog_proxy'],2026],
 ['us_GOOGL','セルゲイ・ブリン','創業者。B種株式 42.9%・議決権25.3%(2026年4月の委任状)','(2026/12/29、出典で確認: B種株式 358,939,978株(42.9%)とA種37,469株、議決権25.3%(2026年4月の委任状の表))【時点】2025年4月の委任状ではB種株式 362,766,628株(42.4%)、議決権25.2%。B種の株数は3,826,650株(約1.1%)減っています(理由は委任状の表からはわかりません)。',['gg_p25','goog_proxy'],2026],
 ['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock'],['asml','BlackRock'],['asml','Capital Research and Management Company'],['skhynix','National Pension Service'],['skhynix','BlackRock'],['samsung','Samsung Life Insurance'],['samsung','National Pension Service'],['samsung','Samsung C&T'],['tencent','Prosus N.V.'],['tencent','Advance Data Services Limited'],['softbank','孫正義'],['tsmc','BlackRock','過去の5%超 5.08%(2022/2)・5.09%(2024/2)','【過去の持ち分。今は5%以上の株主として載っていません】TSMCのForm 20-Fの5%以上の株主の表で、BlackRock, Inc.が2022年2月28日現在 1,317,566,696株(5.08%)、2024年2月29日現在 1,320,767,102株(5.09%)。2021年2月末の表には載っておらず、最新の2025年12月期の20-F(2026年2月28日現在)にも載っていません。(2026/12/29、各年の20-Fで確認)',['ts_20f21','ts_20f23','ts_20f20','tsmc_20f_2025'],2022]];
+/* 向きが逆の疑いのある出資の線に、説明の終わりに注記を足す(2026/12/29追加。線は消さない・向きも変えない)。
+   対象の一覧は data/revlines.js(scripts/rev_export.js が、質問欄・出資の一覧と同じ決まり cmMarkRev で作る)。出典を足した線には付けない */
+let REVMAP=null;
+function applyRevNote(c,d){
+  if(typeof REVLINES==='undefined'||typeof CM_REV_WHY==='undefined')return;
+  if(!REVMAP){REVMAP=new Map();REVLINES.forEach(r=>REVMAP.set(r[0]+'>'+r[1],r[2]))}
+  const K=n=>{const k='o:'+String(n||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'').replace(/(inc|corp|corporation|株式会社|holdings|group|グループ)$/,'');return (typeof CM_ALIAS!=='undefined'&&CM_ALIAS[k])||k};
+  const nm={};d.N.forEach(n=>{nm[n.id]=n.id===d.center&&COMPANIES[c]?COMPANIES[c].name:n.name});
+  d.E.forEach(e=>{if(e.k!=='invest'&&e.k!=='invest2')return;if(e.src&&e.src.length)return;
+    const w=REVMAP.get(K(nm[e.a])+'>'+K(nm[e.b]));if(!w||(e.d||'').indexOf('向きの確認')>=0)return;
+    e.d=(e.d||'')+'(向きの確認: '+CM_REV_WHY[w]+'。元の線は残しています)'});
+}
 function applyHoldNew(c,d){
   const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
   const ids=new Set(d.N.map(n=>n.id));
@@ -38801,7 +38818,7 @@ Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegac
   if(!d.X[n.id]&&GL.x[k])d.X[n.id]=GL.x[k];
   if(!d.X[n.id]&&XI[k])d.X[n.id]=XI[k].h;
   if(!d.LINKS[n.id]&&GL.links[k])d.LINKS[n.id]=GL.links[k];
-  if(!d.CAREER[n.id]&&GL.career[k])d.CAREER[n.id]=GL.career[k]});return d}});
+  if(!d.CAREER[n.id]&&GL.career[k])d.CAREER[n.id]=GL.career[k]});if(typeof applyRevNote==='function')applyRevNote(c,d);return d}});
 let N,E,PH,WIKI,EN,X,WEB,CAREER,LINKS,byId,CENTER,comp;
 const li=n=>`https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(EN[n.id]||n.name)}`;
 const xs=n=>`https://x.com/search?q=${encodeURIComponent(EN[n.id]||n.name)}&f=user`;

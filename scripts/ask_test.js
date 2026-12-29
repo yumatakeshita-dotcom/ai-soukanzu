@@ -157,6 +157,14 @@ function invariants(html){
    return {c,inMain:/Master Trust/.test(before),inCut:/Master Trust/.test(after)}});
   if(rc.c.nomLeft.length||rc.inMain||!rc.inCut||rc.c.rv<1){bad++;hard++;console.log('NG  株主と出資先の向き: 名義が出資先に残っている='+JSON.stringify(rc.c.nomLeft)+' 出資先の一覧にMaster Trust='+rc.inMain+' 除いた行にMaster Trust='+rc.inCut+' 除いた線='+rc.c.rv)}
   else console.log('OK  株主と出資先の向き(向きが逆の疑いで除いた線 '+rc.c.rv+'本。名義が出資先に残っていない)');
+  /* ほかの画面(本体の相関図の注記・出資の一覧)でも、逆向きの疑いの線に注記が付いているか。一覧(revlines.js)が古いときは注意 */
+  const sc=await pg.evaluate(()=>{const G=cmBuild();const rv=G.edges.filter(e=>e.rv);
+   const noNote=rv.filter(e=>String(e.ed||'').indexOf('向きの確認')<0).map(e=>G.nodes[e.a].n+'→'+G.nodes[e.b].n);
+   let listOk=true;try{const x=invEdges();const e=rv[0];const h=invRows([e],i=>i===e.a?e.b:e.a);listOk=/向きが逆の可能性|向きの確認/.test(h)}catch(er){listOk=false}
+   return {n:rv.length,revlines:(typeof REVLINES!=='undefined'?REVLINES.length:-1),noNote,listOk}});
+  if(!sc.listOk){bad++;hard++;console.log('NG  出資の一覧に逆向きの疑いの注記が出ていない')}
+  if(sc.noNote.length||sc.revlines!==sc.n){bad++;console.log('注意 本体の相関図の注記が足りません(一覧 revlines.js '+sc.revlines+'本 / 今の判定 '+sc.n+'本。注記なし: '+sc.noNote.slice(0,4).join('、')+')。node scripts/rev_export.js で作り直してください')}
+  else console.log('OK  逆向きの疑いの線は、本体の相関図・出資の一覧にも注記が付いている('+sc.n+'本)');
   if(rc.c.mutLeft.length)console.log('注意 逆向きの組が残っている(出資者の名前に見えるものが出資先側): '+rc.c.mutLeft.slice(0,5).join('、'));
  }catch(e){bad++;console.log('NG  株主と出資先の向きの確認がエラー: '+String(e.message).slice(0,100))}
  /* 英語などの表示(2026/12/29): 固定の文言が英語になり、英語の質問に答え、横にはみ出さない */
