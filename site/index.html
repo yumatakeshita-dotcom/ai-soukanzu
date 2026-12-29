@@ -620,6 +620,7 @@ h3.sub{font-size:12.5px;color:var(--muted);margin:16px 0 0;font-weight:500;lette
 <script src="data/common.js"></script>
 <script src="data/flowrank.js"></script>
 <script src="data/safetyorg.js"></script>
+<script src="data/twmhist.js"></script>
 <script src="data/twmonthly.js"></script>
 <script src="data/rankdata.js"></script>
 <script src="data/rankpage.js"></script>
@@ -36235,9 +36236,9 @@ DATA.ase=mk('ase','ASE(日月光投控)',[
  {id:'ase',name:'ASE Technology Holding(日月光投控)',kind:'c',from:2018,desc:'半導体の後工程(パッケージ・テスト)の世界最大手(台湾証券取引所 3711、NYSE: ASX)。2018年に持ち株会社を設立。2026年11月の月次売上は950億台湾ドルで、前年の同じ月より61.6%増。会社の備考欄の理由は「売上が伸び続けている。主に市場の需要が供給をはるかに上回り、生産能力がフル稼働を続けているため」(原文の訳)。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
  {id:'jcchang',name:'ジェイソン・チャン(張虔生)',kind:'p',from:2018,founder:1,role:'会長',desc:'会長(Chairman)。2025年度の年次報告書(20-F、SEC提出)の役員表で確認。',src:['ase_20f']},
  {id:'tienwu',name:'ティエン・ウー(吳田玉)',kind:'p',from:2018,role:'取締役・COO',desc:'取締役で最高執行責任者(COO)。20-Fの役員表で確認。',src:['ase_20f']},
- {id:'spil',name:'SPIL(矽品精密工業)',kind:'o',from:2018,role:'子会社',desc:'ASEグループの後工程の会社。20-Fの役員表に、SPILの会長兼社長が載る。',src:['ase_20f']}
+ {id:'spil',name:'SPIL(矽品精密工業)',kind:'o',from:2018,role:'子会社',desc:'ASEグループの後工程の会社。20-Fの子会社の一覧で持ち株100%の完全子会社。役員表にSPILの会長兼社長が載る。',src:['ase_20f']}
 ],[
- {a:'ase',b:'spil',k:'owns',label:'グループ会社',since:2018,d:'ASEの20-F(2025年度)の役員表に、SPILの会長兼社長が載っている。(2026/12/29確認。持ち株の割合は未確認)',src:['ase_20f']},
+ {a:'ase',b:'spil',k:'owns',label:'完全子会社(持ち株100%)',since:2018,d:'ASEの20-F(2025年度、2026/4/1提出)の子会社の一覧で、SPILは持ち株100%(議決権も100%)。2018年4月30日の株式交換で、ASEとSPILは持ち株会社ASEHの完全子会社になった。役員表にもSPILの会長兼社長が載る。(2026/12/29、20-Fの本文で確認)',src:['ase_20f']},
  {a:'nvidia',b:'spil',k:'deal',label:'アリゾナでのパッケージ・テスト',since:2025,d:'2025年4月14日のNVIDIAの発表に「NVIDIAは、アリゾナでのパッケージとテストの工程でAmkorとSPILと組む」とある。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx']}
 ],{EN:{jcchang:'Jason C.S. Chang',tienwu:'Tien Wu'},WEB:{ase:'https://www.aseglobal.com'},WIKI:{ase:'https://en.wikipedia.org/wiki/ASE_Group'}});
 
@@ -38037,6 +38038,7 @@ Object.assign(DS,{
  bd_cvx:["Chevron 2026年 委任状説明書(2026/1/27にThomas W. Hortonを取締役に選任と記載)","https://www.chevron.com/-/media/shared-media/documents/chevron-proxy-statement-2026.pdf","f"]
 });
 const BOARDLINKS=[
+["inventec","quanta","link","取締役が共通(リン・ワンワン)",2026,"リン・ワンワンさん(Lin Wan-Wan)は、Inventec 独立取締役(2026年の議事録の現任の取締役の欄)、Quanta Computer 独立取締役です。(2026/12/29、Inventecの2026年株主総会の議事録に、Quantaの独立取締役も務めると記載。Quanta側の書類は未確認)",["iv_agm26"]],
  ["jp_1802","jp_1928","link","取締役が共通(黒田由貴子)",2026,"黒田由貴子さんは、大林組の取締役であり、積水ハウスの社外取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],
  ["jp_1802","jp_9602","link","取締役が共通(折井雅子)",2026,"折井雅子さんは、大林組の取締役であり、東宝の取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],
  ["jp_1803","jp_2768","link","取締役が共通(定塚由美子)",2026,"定塚由美子さんは、清水建設の取締役であり、双日の社外取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],

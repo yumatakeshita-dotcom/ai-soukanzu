@@ -169,6 +169,11 @@ def main():
         twse_monthly.main()
     except Exception as e:
         print('台湾の月次売上は今回は見られませんでした:', e)
+    # 台湾の月次売上の履歴(site/data/twmhist.js。2026/12/29追加)
+    try:
+        import twm_hist
+    except Exception as e:
+        print('台湾の月次の履歴は今回は作れませんでした:', e)
     # 売上ペースの新しい公式発表の候補(2026/12/24追加)。失敗しても開示ウォッチは止めない
     try:
         import runrate_watch
