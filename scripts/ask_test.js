@@ -166,7 +166,11 @@ function invariants(html){
   }catch(e){why.push('英語表示の操作に失敗: '+e.message.slice(0,80))}
   if(ee.length)why.push('エラー: '+ee.join(' / '));
   if(why.length){bad++;hard++}console.log((why.length?'NG  ':'OK  ')+`英語表示(${w}px)`+(why.length?'\n      '+why.join('\n      '):''));await ep.close()}
- for(const [loc,fabT,asofRe] of [['zh-CN','💬 提问',/数据时点/],['ko-KR','💬 질문',/데이터 시점/],['ja-JP','💬 質問する',/データの時点: 相関図の記録は\d{4}-\d\d-\d\d時点/]]){const ep=await b.newPage({viewport:{width:390,height:800},locale:loc});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
+ {const ep=await b.newPage({viewport:{width:390,height:800},locale:'zh-CN'});await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);
+  const rr=await ep.evaluate(()=>{const t=window.__askTest;return [['马斯克投资了哪些公司?','out_invest','イーロン・マスク'],['OpenAI에 투자한 곳은?','in_invest','OpenAI'],['谁投资了OpenAI?','in_invest','OpenAI'],['엔비디아의 주주는?','in_invest','NVIDIA'],['软银持有的股份','holding','ソフトバンク']].map(([q,i,n])=>{const e=t.findEntities(q);return {q,i:t.intentOf(q),okI:t.intentOf(q)===i,names:(e||[]).map?(e.map(x=>x.name||x.n)):[],n}})});
+  const w=[];for(const x of rr){if(!x.okI)w.push('中国語・韓国語の質問の種類: '+x.q+' → '+x.i);if(!x.names.some(m=>String(m).toLowerCase().includes(x.n.toLowerCase())))w.push('名前を読み取れない: '+x.q+' → '+JSON.stringify(x.names))}
+  if(w.length){bad++}console.log((w.length?'NG  ':'OK  ')+'中国語・韓国語の質問の読み取り'+(w.length?'\n      '+w.join('\n      '):''));await ep.close()}
+ for(const [loc,fabT,asofRe] of [['es-ES','💬 Preguntar',/Fecha de los datos/],['fr-FR','💬 Demander',/Date des données/],['de-DE','💬 Fragen',/Datenstand/],['zh-CN','💬 提问',/数据时点/],['ko-KR','💬 질문',/데이터 시점/],['ja-JP','💬 質問する',/データの時点: 相関図の記録は\d{4}-\d\d-\d\d時点/]]){const ep=await b.newPage({viewport:{width:390,height:800},locale:loc});const ee=[];ep.on('pageerror',e=>ee.push(e.message));
   await ep.goto(LIVE||'http://localhost:8124/',{waitUntil:'load',timeout:120000});await ep.waitForTimeout(4000);const why=[];
   try{await ep.click('#ask-fab');await ep.fill('#ask-in','Which companies does Elon Musk invest in?');await ep.press('#ask-in','Enter');await ep.waitForTimeout(2000);
    const r=await ep.evaluate(()=>({fab:document.getElementById('ask-fab').textContent,t:document.getElementById('ask-log').lastElementChild.innerText,wide:document.documentElement.scrollWidth>innerWidth+1||document.getElementById('ask-box').scrollWidth>document.getElementById('ask-box').clientWidth+2}));

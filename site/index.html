@@ -37726,7 +37726,8 @@ function applyInvSrc(c,d){
   if(!window._invIdx){const m=new Map();INVSRC.forEach(r=>{const k=nm(r[0])+'\u0001'+nm(r[1]);if(!m.has(k))m.set(k,[]);m.get(k).push(r)});window._invIdx=m}
   const idx=window._invIdx;
   d.E.forEach(e=>{if(e.k!=='invest'&&e.k!=='invest2')return;const A=by[e.a],B=by[e.b];if(!A||!B)return;
-    (idx.get(nm(A.name)+'\u0001'+nm(B.name))||[]).forEach(([a,b,keys,note,dt,ov])=>{
+    (idx.get(nm(A.name)+'\u0001'+nm(B.name))||[]).forEach(([a,b,keys,note,dt,ov,yy])=>{
+      if(yy&&!e.since)e.since=String(yy);   /* 2026/12/29: 出典で確かめた年を線の「時点」に(すでに年がある線は変えない) */
       (keys||[]).forEach(key=>{if(DS[key]&&!(e.src||[]).includes(key)){e.src=(e.src||[]).concat([key]);if(e.cf&&(dsCf(key)==='o'||dsCf(key)==='f'))e.cf=''}});
       /* 公式の数字が報道と違うとき(2026/12/27): 6番目に公式の表示を書くと、線の表示を公式にし、元の値は説明文に残す(消さない) */
       if(ov&&e.label&&!(e.d||'').includes('当初の報道:')){const old=e.label;e.label=ov;e.d=`【公式発表で確認(${dt||''})】${note}。当初の報道: ${old}。以下は当初の説明。`+(e.d||'')}

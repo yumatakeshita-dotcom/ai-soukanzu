@@ -5,6 +5,12 @@
    どれも、出典のページを実際に開いて、その出資が書いてあることを確かめたものだけ。
    名前が相関図の点と合わない行は何も起きない(壊れない)。 */
 const INVSRC_DS={
+ // 2026/12/29 時点(年)を足した出典(質問欄の「時点の記載なし」を減らすため。出典のページで確かめたものだけ)
+ yr_intc_nv:['Intel 8-K(2025/9/18提出。2025/9/15にNVIDIAと株式購入契約。NVIDIAが約50億ドル分のIntel普通株を1株23.28ドルで取得)','https://www.sec.gov/Archives/edgar/data/50863/000005086325000155/intc-20250915.htm','f'],
+ yr_intc_sb:['ソフトバンクグループ・Intel 共同発表(2025/8/19、Intel普通株への20億ドルの出資契約)','https://group.softbank/en/news/press/20250819','o'],
+ yr_uber_sb:['Reuters(2018/1/19、ソフトバンク主導の投資家グループがUberとの取引を完了。ソフトバンクが最大の株主に)','https://www.reuters.com/article/technology/softbank-is-now-ubers-largest-shareholder-as-deal-closes-idUSKBN1F72WL','r'],
+ yr_hf_nv:['Reuters(2023/8/24、Hugging Faceが2.35億ドルの資金調達。Salesforce・Google・Nvidiaなどが参加)','https://www.reuters.com/technology/ai-startup-hugging-face-valued-45-bln-latest-round-funding-2023-08-24','r'],
+ yr_oa_24:['Reuters(2024/10/2、OpenAIが66億ドルを調達。Thrive Capital・Khosla Ventures・Microsoft・Nvidiaが中心、Altimeter・Fidelity・SoftBank・MGXも参加)','https://www.reuters.com/technology/artificial-intelligence/openai-closes-66-billion-funding-haul-valuation-157-billion-with-investment-2024-10-02','r'],
  mk_tc11:['TechCrunch(2011/3/28、Stripe初の約200万ドルのラウンドにPayPal創業者のピーター・ティールとイーロン・マスクが参加と報道。9/30の続報でCollisonがラウンドの実施を認めた)','https://techcrunch.com/2011/09/30/sequoia-backed-stripe-launches-to-disrupt-the-online-payments-industry-with-a-developer-friendly-platform','r'],
  mk_wired15:['WIRED(2015/6/22、DeepMindの初期の出資者にピーター・ティール・イーロン・マスク・ヤーン・タリンらと書く)','https://www.wired.com/story/deepmind','r'],
  sb_sr22:['ソフトバンクグループ 有価証券報告書(第43期、2023年3月31日現在。大株主の状況)','https://group.softbank/system/files/pdf/ir/financials/security_reports/securities_report_q4fy2022_01_ja.pdf','f'],
@@ -2899,4 +2905,19 @@ const INVSRC=[
  ['孫正義','SoftBank Group',['sb_ir26','sb_sr25','sb_sr24','sb_sr22'],'最新 32.67%(2026年9月末現在)。時点の推移: 29.16%(2023年3月31日)→29.68%(2025年3月31日)→32.73%(2026年3月31日)→32.67%(2026年9月末)。【過去の数字は今の持ち分ではありません】株数は株式分割の前後で単純には比べられないので、比率で見る','2026/12/29'],
  ['イーロン・マスク','Stripe',['mk_tc11'],'2011年3月の約200万ドルの初期ラウンドに参加と報道(金額・持ち分は未確認。報道ベース)','2026/12/29'],
  ['イーロン・マスク','Google DeepMind',['mk_wired15'],'【過去の持ち分】2011年ごろ、DeepMindの初期の出資者と報道(WIRED)。DeepMindは2014年にGoogleが買収しており、この出資は買収で終わったとみられる(買収時の扱いは未確認。金額・持ち分も未確認。報道ベース)','2026/12/29'],
+ // 2026/12/29 時点(年)つき: 7番目が年(線の「時点」になる。すでに年がある線は変えない)
+ ['NVIDIA','Intel',['yr_intc_nv'],'2025年9月18日に発表(契約は9月15日)。NVIDIAが約50億ドル分のIntel普通株を取得(開示)','2026/12/29','','2025'],
+ ['ソフトバンクグループ','Intel',['yr_intc_sb'],'2025年8月19日に発表。Intel普通株への20億ドルの出資(公式)。9/26に20億ドルの株式発行を完了(Intel 8-K)','2026/12/29','','2025'],
+ ['SoftBank Group','Intel',['yr_intc_sb'],'2025年8月19日に発表。Intel普通株への20億ドルの出資(公式)','2026/12/29','','2025'],
+ ['孫正義','Intel',['yr_intc_sb'],'ソフトバンクグループとして2025年8月19日にIntelへ20億ドルを出資(公式)。孫氏個人の出資ではない','2026/12/29','','2025'],
+ ['ソフトバンクグループ','Uber / Uber Eats',['yr_uber_sb'],'2018年1月18日に取引が完了(ソフトバンク主導の投資家グループ。報道ベース)','2026/12/29','','2018'],
+ ['SoftBank Group','Uber / Uber Eats',['yr_uber_sb'],'2018年1月18日に取引が完了(報道ベース)','2026/12/29','','2018'],
+ ['孫正義','Uber / Uber Eats',['yr_uber_sb'],'ソフトバンクグループとして2018年1月に取引が完了(報道ベース)。孫氏個人の出資ではない','2026/12/29','','2018'],
+ ['NVIDIA','Hugging Face',['yr_hf_nv'],'2023年8月24日発表のシリーズDに参加(報道ベース)','2026/12/29','','2023'],
+ ['Thrive Capital','OpenAI',['yr_oa_24'],'2024年10月2日の66億ドルの調達で中心の出資者と報道(報道ベース)','2026/12/29','','2024'],
+ ['Khosla Ventures','OpenAI',['yr_oa_24'],'2024年10月2日の66億ドルの調達で中心の出資者と報道(報道ベース)','2026/12/29','','2024'],
+ ['MGX','OpenAI',['yr_oa_24'],'2024年10月2日の66億ドルの調達に参加と報道(報道ベース)','2026/12/29','','2024'],
+ ['Nvidia','Databricks',['iv_dbi'],'シリーズIで新規に出資(2023年9月。公式発表で確認)','2026/12/29','','2023'],
+ ['MGX','Databricks',['iv_dbj'],'シリーズJで新規に出資(2024年12月。公式発表で確認)','2026/12/29','','2024'],
+ ['Microsoft','Inflection AI',['ms_infl'],'2024年3月に約6.5億ドルを支払い(主にモデルのライセンス料。報道ベース。株式取得ではない)','2026/12/29','','2024'],
 ];
