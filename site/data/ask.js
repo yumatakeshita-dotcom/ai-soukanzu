@@ -82,7 +82,7 @@
     const past=own+(isPast(e)?'<b class="ask-tag ask-past">過去</b>':(hasHist(e)?'<b class="ask-tag ask-hist">過去の持ち分の記載あり</b>':''));
     const memo=[e.l,HIST?(e.ed||e.d||''):clip(e.ed||e.d||'',260)].filter(Boolean).map(esc).join(' / ');
     if(!NOFACT)FACTS.push({n:G.nodes[j].n,t:`${isPast(e)?'過去・':''}${e.y?String(e.y).slice(0,4)+'年〜':'時点の記載なし'}${e.l?'・'+clip(e.l,40):''}・${e.src&&e.src.length?'出典あり':'出典の記録なし'}`});
-    return `<li>${past}<span class="ask-nm">${link(j)}</span> <small>${yr}</small>${memo?`<small class="ask-memo">${memo}</small>`:''}${srcHtml(e)}</li>`;
+    return `<li>${past}<span class="ask-nm">${link(j)}</span> <small${e.y?'':' class="ask-nodate"'}>${yr}</small>${memo?`<small class="ask-memo">${memo}</small>`:''}${srcHtml(e)}</li>`;
   }
   function section(title,list,set,note,nofact){NOFACT=!!nofact;try{return section0(title,list,set,note)}finally{NOFACT=false}}
   function section0(title,list,set,note){
@@ -548,7 +548,7 @@
 #ask-log .q{margin:10px 0 6px;font-weight:700;color:var(--invest)}
 #ask-log h4{margin:12px 0 4px;font-size:13px}#ask-log h4 span{margin-left:8px;font-weight:400;color:var(--muted);font-size:12px}
 #ask-log ul{margin:0 0 6px;padding:0;list-style:none}#ask-log li{padding:6px 0;border-bottom:1px solid var(--line)}
-#ask-log small{color:var(--muted)}.ask-memo,.ask-src{display:block}.ask-src a,#ask-log li a{color:var(--invest)}
+#ask-log small{color:var(--muted)}#ask-log small.ask-nodate{opacity:.75;text-decoration:underline dotted;text-underline-offset:2px}.ask-memo,.ask-src{display:block}.ask-src a,#ask-log li a{color:var(--invest)}
 .ask-none{color:var(--muted);font-style:italic}.ask-note{margin:2px 0 6px;color:var(--muted);font-size:12px}
 .ask-hist{border-color:var(--muted);color:var(--muted)}.ask-tag{display:inline-block;font-size:11px;padding:0 6px;border-radius:6px;margin-right:6px;border:1px solid var(--left);color:var(--left)}
 .ask-ex{display:flex;flex-direction:column;gap:6px;align-items:flex-start}.ask-ex button,.ask-lnk{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:8px;padding:4px 10px;cursor:pointer;text-align:left}

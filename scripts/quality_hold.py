@@ -51,12 +51,16 @@ def is_planned(it, today=None):
     return it.get('confidence') in ('公式', '開示') and has_src(it) and (d - today).days <= PLAN_DAYS
 
 
-def hold_reason(it, today=None):
-    """保留にする理由(日本語の短い文)。問題がなければ None"""
+def hold_reason(it, today=None, file_date=None, need_date=False):
+    """保留にする理由(日本語の短い文)。問題がなければ None
+    need_date=True(取り込み merge_inbox.py だけが指定。2026/12/29追加): 項目にもファイルにも日付(時点)が無ければ「確認待ち」に置く。
+    出典か日付を足せば次の回で自動で入る(元のファイルは消さない・書き換えない)"""
     today = today or today_jst()
     if not has_src(it):
         return '出典(src)が無い、またはURLが http で始まらない'
     raw = it.get('date')
+    if need_date and raw in (None, '') and file_date in (None, ''):
+        return '時点(date)が無い(項目にもファイルにも日付が無いので、確認待ち)'
     if raw not in (None, ''):
         d = parse_date(raw)
         if d is None:
