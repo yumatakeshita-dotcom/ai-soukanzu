@@ -343,6 +343,26 @@ def hold_rows():
         return [('OK', '取り込みの確認待ち', '(読めませんでした: %s)' % str(ex)[:60])]
 
 
+def publish_rows():
+    """共有リンクへの出し忘れの確認(2026/12/29追加)。新しい定期タスクは作らず、見張り役の中で動かす。読むだけ。
+    index.html が読み込む data/*.js と index.html が、最後に出した記録(inbox/publish/published.json)と同じかを見る。
+    記録に無い(新しいファイル)・中身が違うものがあれば「注意」。出したあとは scripts/publish_record.py --record … か --record-from list.json で記録を足す。"""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        import publish_record as pr
+        miss, diff = pr.check()
+        if not miss and not diff:
+            return [('OK', '共有リンクへの出し忘れ', '本体と読み込むデータは、最後に出した記録と同じです')]
+        parts = []
+        if miss:
+            parts.append('記録なし(新しいファイルか未記録)%d件: %s' % (len(miss), '、'.join(miss[:6])))
+        if diff:
+            parts.append('中身が違う(出し直し)%d件: %s' % (len(diff), '、'.join(diff[:6])))
+        return [('注意', '共有リンクへの出し忘れ', ' / '.join(parts) + '。artifact_publish_plan.py で差分を出して公開し、publish_record.py で記録してください')]
+    except Exception as ex:
+        return [('OK', '共有リンクへの出し忘れ', '(確認できませんでした: %s)' % str(ex)[:60])]
+
+
 def revlines_rows():
     """向きが逆の疑いの線の一覧(site/data/revlines.js)を毎朝作り直し、変わったかを1行にする(2026/12/29追加)。新しい定期タスクは作らない。
     scripts/rev_export.js(自動で作るファイルなので、書き換えてよい。元の相関図のデータは変えない)。変わったら共有リンクにも公開が必要(注意で知らせる)。
@@ -504,6 +524,7 @@ def main():
     rows += stopped_agents(now)
     rows += hold_rows()
     rows += revlines_rows()
+    rows += publish_rows()
     rows += ask_test_rows()
     md = to_md(now, rows)
     if notes:
