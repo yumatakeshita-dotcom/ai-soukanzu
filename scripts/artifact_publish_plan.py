@@ -23,3 +23,4 @@ for dp, _, fs in os.walk(root):
 out.sort(key=lambda x: x['as'])
 print(json.dumps(out, ensure_ascii=False, indent=1))
 print(f'# {len(out)} 件', file=sys.stderr)
+print('# 公開のあとに list_files の結果を保存して: python3 scripts/publish_record.py --confirm その.json (実際に出せたファイルだけ記録に足されます)', file=sys.stderr)
