@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-29",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Preferred Networks",
+   "to": "GMO Preferred Security",
+   "kind": "出資",
+   "amount": "49.0%",
+   "date": "2026-03-02",
+   "note": "GMOインターネットグループ・GMO Cybersecurity by Ierae とのセキュリティ分野の合弁会社(2026/3/27設立予定)。PFNが49.0%、GMOインターネットグループ25.5%、GMO Cybersecurity by Ierae 25.5%",
+   "src": [
+    [
+     "PFN 公式発表(2026/3/6)",
+     "https://www.preferred.jp/en/news/702"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "GMO Internet Group",
+   "to": "Preferred Networks",
+   "kind": "出資",
+   "amount": "",
+   "date": "2026-03-06",
+   "note": "資本業務提携に合わせ、GMOインターネットグループがPFNへ出資(PFNの半導体事業の支援。金額は発表に記載なし)",
+   "src": [
+    [
+     "PFN 公式発表(2026/3/6)",
+     "https://www.preferred.jp/en/news/702"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "SBIホールディングス",
+   "to": "Preferred Networks",
+   "kind": "出資",
+   "amount": "",
+   "date": "2024-12-23",
+   "note": "SBIホールディングス・SBIインベストメントが、PFNの190億円の資金調達(ファーストクローズ)のリードインベスターとして出資",
+   "src": [
+    [
+     "SBIホールディングス 公式発表(2024/12/23)",
+     "https://www.sbigroup.co.jp/news/2024/1223_15132.html"
+    ],
+    [
+     "PFN 公式発表(2024/12/23)",
+     "https://www.preferred.jp/ja/news/pr20241223"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "日本政策投資銀行",
+   "to": "Preferred Networks",
+   "kind": "出資",
+   "amount": "",
+   "date": "2024-12-23",
+   "note": "DBJが特定投資業務を通じてPFNへ出資(AI向け先端半導体の開発強化を支援)",
+   "src": [
+    [
+     "DBJ 公式発表(2024/12/23)",
+     "https://www.dbj.jp/topics/dbj_news/2024/html/20241223_205085.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "キオクシアホールディングス",
+   "to": "EmotionX",
+   "kind": "出資",
+   "amount": "",
+   "date": "2026-03-16",
+   "note": "カーブアウト元のキオクシア(事業会社)がEmotionXへの出資を実行(設立時の枠組みに基づく。金額は非開示)",
+   "src": [
+    [
+     "EmotionX 公式発表(2026/3/16)",
+     "https://prtimes.jp/main/html/rd/p/000000005.000167734.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "from": "キオクシアホールディングス",
+   "to": "Nanya Technology",
+   "kind": "出資",
+   "amount": "7,000万株(1株223.9台湾ドル)",
+   "date": "2026-03-25",
+   "note": "キオクシアが、南亜科技(Nanya)の第三者割当で普通株式7,000万株を1株223.9台湾ドルで引受(先端メモリの設備投資に充当)",
+   "src": [
+    [
+     "Nanya Technology 公式IR(2026/3/25)",
+     "https://www.nanya.com/en/IR/16?IRId=12094"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "PFN・キオクシアの出資。公式発表で確認。東京エレクトロンは公式資料で確かめられた出資先が見つからず未追加。キオクシアの東芝情報機器フィリピンのSSD事業の取得(2026/12/18合意、完了は2027年11月予定)は未完了のため足していない。"
+}
