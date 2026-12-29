@@ -171,6 +171,7 @@ const HQ=[
 ["アドバンテスト","日本","https://www.advantest.com/ja/investors/individual-investors/faq","公式FAQ(事業: 半導体試験装置)。国は半期報告書で日本に所在する株式会社と確認",["半導体"]],
 ["レーザーテック","日本","https://www.lasertec.co.jp/company/profile","会社概要(横浜市港北区新横浜。事業: 半導体関連装置ほか)",["半導体"]],
 ["ＳＣＲＥＥＮホールディングス","","https://www.screen.co.jp/overview","公式サイト(世界シェアNo.1の半導体洗浄装置など。半導体製造装置事業)",["半導体"]],
-["ルネサスエレクトロニクス","","https://www.renesas.com/ja/about/profile","公式の会社概要(組み込み半導体のソリューション提供。国の印は未確認のためなし)",["半導体"]]
+["ルネサスエレクトロニクス","","https://www.renesas.com/ja/about/profile","公式の会社概要(組み込み半導体のソリューション提供。国の印は未確認のためなし)",["半導体"]],
+["Kotoba Technologies","","https://site.kotoba.tech/ja/company","公式サイト(音声AIの基盤モデル。本社は米国サンフランシスコ、日本は運営拠点で、国は一つに決められないため国の印なし)",["AI"]]
 ];
 const HQ_DATE='2026/12/29';
