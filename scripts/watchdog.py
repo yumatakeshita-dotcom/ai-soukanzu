@@ -378,6 +378,12 @@ def delist_rows():
         sys.path.insert(0, os.path.join(ROOT, 'scripts'))
         import delist_check as dc
         h = dc.check()
+        try:
+            u = dc.us_check()
+        except Exception:
+            u = None
+        if u:
+            return [('注意', '上場廃止の照合', '米国(SEC): %s。公式の書類を開いて確かめてから印を足してください' % ' / '.join('%s %s %s' % x for x in u[:5]))]
         if not h:
             return [('OK', '上場廃止の照合', '新しい該当はありません(公式の一覧と、会社名・証券コードの両方が合うもの)')]
         return [('注意', '上場廃止の照合', '%d件: %s。公式の発表を開いて確かめてから、印を足してください' % (len(h), ' / '.join('%s %s(%s)' % (x[0], x[1], x[2]) for x in h[:5])))]
