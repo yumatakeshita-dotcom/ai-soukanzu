@@ -1,7 +1,7 @@
 // 大株主の推移(メニュー「大株主の推移」、2026/12/29追加)。
 // データは持たず、開いたときに各社の図の出資の線(説明に【過去の持ち分】【時点】の記載があるもの)を集め、
 // 会社ごとに「株主の名前・今の持ち分か過去の持ち分か・時点と割合・出典」を表にする。足すときは図の線の説明に足すだけ(EDGE_NOTES など)。
-let htSel='',htMode='co',htWin='',htSort='';
+let htSel='',htMode='co',htWin='',htSort='',htQ='';
 let htCache=null;
 const HT_BOILER=/会社の開示資料の大株主の表に載っている株主。比率は出典のとおり。/g;
 function htCollect(){
@@ -68,6 +68,8 @@ const HT_SHR=[
  ['Intel','Vanguard',385750808,'2024/12/31現在(2025年3月の委任状)',404520480,'2026年3月の委任状',''],
  ['Nvidia','ジェンスン・フアン',922922938,'2025年5月の委任状',870604104,'2026年5月の委任状','創業者・CEO。理由は委任状の表からはわからない。'],
  ['Alphabet','セルゲイ・ブリン',362766628,'2025年4月の委任状(B種)',358939978,'2026年4月の委任状(B種)','創業者。理由は委任状の表からはわからない。'],
+ ['Dell','マイケル・デル(C種)',36335779,'2025年5月の委任状',18840608,'2026年5月の委任状','創業者。A種は同じ246,834,081株。理由は委任状の表からはわからない。'],
+ ['Meta','マーク・ザッカーバーグ(B種)',342606985,'2025年4月の委任状',341215148,'2026年11月の情報書面','創業者・CEO。'],
  ['Samsung','National Pension Service',433041739,'2024年末',460135840,'2025年末','5%以上の株主の表。'],
  ['Samsung','Samsung Life Insurance',513535800,'2024年末(特別勘定を含む)',null,'2025年末は割合8.59%のみ(株数は確認できず)',''],
  ['Foxconn','郭台銘',1742198518,'2024/4/2',1739698518,'2026/3/31','2026/3/5に250万株を配偶者に贈与。'],
@@ -89,6 +91,18 @@ function htRenderCmp(){
   const wsel=`<label>基準日で絞る <select id="htwin" aria-label="基準日で絞る"><option value="">すべて(${all}行)</option><option value="any"${htWin==='any'?' selected':''}>表の日付がわかるものだけ</option><option value="2026-01-01"${htWin==='2026-01-01'?' selected':''}>2026年1月以降の基準日だけ</option><option value="2026-07-01"${htWin==='2026-07-01'?' selected':''}>2026年7月以降の基準日だけ</option></select></label> <span class="meta">${L.length}行</span>`;
   return `<div class="htbar">${htSortSel()} ${wsel}</div><p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
+/* 日本語名と英語名のどちらでも探せるように、同じものの呼び名をまとめる(足すだけ) */
+const HT_ALS=[['トヨタ','toyota'],['京セラ','kyocera'],['東芝','toshiba'],['ソフトバンク','softbank','孫正義','masayoshison'],['バンガード','vanguard'],['ブラックロック','blackrock'],['柳井','yanai','ファーストリテイリング','fastretailing','ユニクロ','uniqlo'],['ニトリ','nitori','似鳥'],['キーエンス','keyence','滝崎'],['ニデック','nidec','永守','nagamori'],['オービック','obic','野田'],['デンソー','denso'],['kddi'],['ルネサス','renesas'],['キオクシア','kioxia'],['サムスン','samsung'],['エヌビディア','nvidia','ジェンスン','フアン','huang'],['ペイジ','page','larrypage'],['ブリン','brin','sergeybrin'],['鴻海','foxconn','郭台銘','terrygou'],['マスク','musk','elonmusk'],['ベゾス','bezos'],['アルファベット','alphabet','グーグル','google'],['アップル','apple'],['マイクロソフト','microsoft'],['アマゾン','amazon'],['メタ','meta','ザッカーバーグ','zuckerberg'],['テスラ','tesla'],['インテル','intel'],['米国政府','usgovernment','governmentoftheunitedstates'],['ベイン','bain','bcpe'],['ゴールドマン','goldman'],['日本生命','nipponlife'],['tsmc','台積電','台湾積体電路'],['skhynix','skハイニック','skスクエア','sksquare'],['国民年金','nationalpension','nps'],['アリババ','alibaba'],['テンセント','tencent'],['asml'],['ブロードコム','broadcom'],['micron','マイクロン'],['amd'],['oracle','オラクル'],['dell','デル']];
+const htN=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）\-_]/g,'');
+function htTerms(q){const n=htN(q);if(!n)return[];const t=new Set([n]);HT_ALS.forEach(g=>{const gn=g.map(htN);if(gn.some(w=>w.length>=2&&(w.includes(n)||(n.length>=2&&n.includes(w)))))gn.forEach(w=>t.add(w))});return[...t]}
+function htSearchHtml(q){
+  const esc=kkEsc,terms=htTerms(q);if(!terms.length)return '';
+  const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
+  const out=[];
+  htCollect().forEach(c=>c.rows.forEach(r=>{const hay=htN(c.name+' '+r.holder+' '+c.key);if(terms.some(t=>hay.includes(t)))out.push([c,r])}));
+  if(!out.length)return `<p>「${esc(q)}」に合う行はまだありません(日本語名・英語名どちらでも探せます)。</p>`;
+  return `<p class="note">「${esc(q)}」に合う ${out.length} 行(日本語名・英語名どちらでも探せます)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>時点・割合</th></tr></thead><tbody>`+out.map(([c,r])=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="時点・割合">${r.segs.map(x=>`<div class="ht-s">${badge(x.k)} ${esc(x.t)}</div>`).join('')}</td></tr>`).join('')+'</tbody></table>';
+}
 function htRender(){
   const esc=kkEsc,L=htCollect();
   const list=L.filter(c=>!htSel||c.key===htSel);
@@ -108,8 +122,11 @@ function htRender(){
 </style>
 <p class="note">会社ごとに、大株主の持ち分の移り変わりを表にしました。「今の持ち分」は最新の開示、「過去の持ち分」は今は載っていない分、「時点」は年ごとの数字の比べです。どれも公式の資料で確かめたものだけで、出典も付けています。株数が同じで割合だけ変わっているときは、分母(発行済み株式数)の違いです。</p>
 ${HT_VG}
+<div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-${htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htRenderCmp()}`;
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htRenderCmp()}</div>`;
+  const hq=document.getElementById('htq');if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else bindHc()});
+  function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
   const hs2=document.getElementById('htsort');if(hs2)hs2.addEventListener('change',e=>{htSort=e.target.value;htRender()});
   const hw=document.getElementById('htwin');if(hw)hw.addEventListener('change',e=>{htWin=e.target.value;htRender()});
