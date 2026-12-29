@@ -33,7 +33,7 @@ SCHEDULE = [
     ('お金の流れ調査(money)', (7, 52), (0, 1, 3, 4), 'inbox/money', ''),
     ('LP・VC調査(vc)', (7, 48), (1, 4), 'inbox/vc', ''),
     ('世界企業調査(world)', (7, 30), (2,), 'inbox/world', ''),
-    ('深堀り調査(deep)', (7, 41), (4,), 'inbox/deep', ''),
+    ('深堀り調査(deep)', (7, 41), (1, 4), 'inbox/deep', ''),
     ('薄いところ調査(moves _thin)', (7, 38), (5,), 'inbox/moves', '_thin'),
     ('YouTube確認(youtube)', (7, 26), None, 'inbox/youtube', ''),
     ('ポッドキャスト確認(podcasts)', (7, 26), None, 'inbox/podcasts', ''),
@@ -41,7 +41,7 @@ SCHEDULE = [
     # 2026/11/21追加: 新しい6係(0件でもファイルを作る決まり)。ファイル名の目印で、ほかの係のファイルと区別する
     ('採用・求人係(hiring)', (8, 5), (1, 4), 'inbox/moves', '-hiring', '2026-11-22'),
     ('日本の提携係(jp)', (8, 11), (0, 2, 4), 'inbox/money', '-jp.json', '2026-11-22'),
-    ('日本の人事係(jp-hr)', (8, 14), (1, 4), 'inbox/moves', '-jp-hr', '2026-11-22'),
+    ('日本の人事係(jp-hr)', (8, 14), (0, 2, 4), 'inbox/moves', '-jp-hr', '2026-11-22'),
     ('日本の資金調達係(jp-fund)', (8, 17), (0, 2, 4), 'inbox/money', '-jp-fund', '2026-11-22'),
     ('データセンター・電力係(dc)', (8, 20), (2, 5), 'inbox/money', '-dc', '2026-11-22'),
     ('解説・まとめ係(column)', (20, 0), (6,), 'newsletter/column', '', '2026-11-22'),
@@ -252,7 +252,14 @@ def evaluate(now):
         import pending_list
         st = pending_list.stale(now.date())
         if st:
-            rows.append(('注意', '署名待ちが長く動いていない', '、'.join('%s(動き %s日前)' % (n, a) for n, d, a in st[:4]) + '。出典を開いて状況を確かめる'))
+            # 2026/12/29: 「動きがない(確認済み)」と「確認していない」を分けて出す
+            chk = {n: pending_list._age(c, now.date()) for n, c, m in pending_list.pending()}
+            done = [(n, a) for n, d, a in st if chk.get(n, 99) < 3]
+            notyet = [(n, a) for n, d, a in st if chk.get(n, 99) >= 3]
+            if done:
+                rows.append(('OK', '署名待ち(動きなし・確認済み)', '、'.join('%s(動き %s日前・確認 %s日前)' % (n, a, chk[n]) for n, a in done[:4])))
+            if notyet:
+                rows.append(('注意', '署名待ちが長く動かず、確認もしていない', '、'.join('%s(動き %s日前)' % (n, a) for n, a in notyet[:4]) + '。出典を開いて状況を確かめる'))
         uc = pending_list.unchecked(now.date())
         if uc:
             rows.append(('注意', '署名待ちの確認が止まっている', '、'.join('%s(確認 %s日前)' % (n, a) for n, d, a in uc[:4]) + '。毎日更新で調べて【最終確認】を書き換える'))
