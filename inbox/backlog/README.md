@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-28
+更新: 2026-12-29
 
-checked 731 / done 98 / unverified 36
+checked 732 / done 98 / unverified 36
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -10,7 +10,7 @@ checked 731 / done 98 / unverified 36
 ## 確かめられなかったもの(理由つき)
 
 - 2026-12-23 NewsPicks Daily Briefing「【12月24日】AI時代「周回遅れ」のトヨタが反撃の狼煙 ほか」: 2026-12-28 再確認: 日産×トヨタのエンジン提携交渉は日経(12/23)を時事・共同・中日が報道。初期の交渉段階で成立なし。トヨタは資本提携を検討していないとの報道もあり、協議段階のまま
-- 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: Nvidia CEO退任の見立てで事実の動きではない
+- 2026-12-07 PIVOT「【ファンCEO、再び退任危機か？】NVIDIA問題の本質／ナイーブな回答／地政学に無知／弁護士に責任転嫁／決算遅れとSEC調査／最強弁護士が」: 2026-12-29 再確認: 調査・10-Q遅延は公式開示(SEC)で事実だが、題名の『退任危機』は見立てで動きではない
 - 2026-12-07 CNBC Television「Nvidia reportedly hires recruiter to find firm's first-ever chief comp」: 人名なし(最高コンプライアンス責任者の採用探し・報道のみ)
 - 2026-12-03 テレ東BIZ「フアンCEO公聴会前に書面公開 副社長「女性スパイがエヌビディア入社を希望」」: 入社希望の話は報道の確認が1件のみ・動きではない
 - 2026-12-01 NewsPicks Daily Briefing「【12月2日】エヌビディアが黙殺 「半導体密輸」の舞台裏 他」: 2026-12-28 再確認: 三木谷氏『全自動の家』出資は検索で報道なし(別の調達記事のみ)
@@ -35,7 +35,7 @@ checked 731 / done 98 / unverified 36
 - 2026-06-18 20VC「20VC: SpaceX Soars to $2.7TRN | Anthropic's Fable Banned by US Governm」: 未来日付の主張(Fable禁止等)を独立報道で確かめられていない
 - 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: Apple-Intelは予備合意の報道(WSJ 5/8)・正式発表なし。DeepSeekは0B超の調達報道だが出資者が報道で割れる。12/27
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: 2026-12-28 再確認: 2026/4のSeries E延長(.16億・評価額3億)はFortune系の報道のみで公式発表なし。入れない
-- 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: Anthropic $50BN調達は検索でSeries G($300億)と食い違い。別件は確認できず
+- 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: 2026-12-29 再確認: Anthropic $500億調達は2026/5時点で協議段階の報道のみ(約$9000億評価)。成立の公式発表・報道なし
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-09 TBPN「a16z’s $15B Raise, Tim Cook Exit Rumors, Meta Goes Nuclear | Ben Horow」: a16zの5B調達(2026/1/9)は確認できたがファンド組成で出資元が特定できず形に合わない
 - 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: 2026-12-28 再確認: GCはSeries F($1,830億、ICONIQ主導)の出資者に名前があるが、金額・「$600億時」の出資は確認できず
