@@ -352,7 +352,15 @@ def publish_rows():
         import publish_record as pr
         miss, diff = pr.check()
         if not miss and not diff:
+            try:
+                os.remove(os.path.join(ROOT, 'inbox', 'publish', 'pending.txt'))
+            except Exception:
+                pass
             return [('OK', '共有リンクへの出し忘れ', '本体と読み込むデータは、最後に出した記録と同じです')]
+        try:   # 出す対象の全部を inbox/publish/pending.txt に書く(上書き。出し終えて記録が付けば次の回で消える)
+            open(os.path.join(ROOT, 'inbox', 'publish', 'pending.txt'), 'w', encoding='utf-8').write('\n'.join(['# 共有リンクに出す対象(見張り役が毎朝書く。出したあと publish_record.py --confirm)'] + ['記録なし: ' + x for x in miss] + ['中身が違う: ' + x for x in diff]) + '\n')
+        except Exception:
+            pass
         parts = []
         if miss:
             parts.append('記録なし(新しいファイルか未記録)%d件: %s' % (len(miss), '、'.join(miss[:6])))
