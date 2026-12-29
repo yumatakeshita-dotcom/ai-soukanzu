@@ -26,7 +26,11 @@ def pick():
             data = json.load(open(p, encoding='utf-8'))
         except Exception:
             continue
+        if not isinstance(data, list):
+            continue
         for x in data:
+            if not isinstance(x, dict):
+                continue
             if x.get('form') in FORMS or ITEMS & set(x.get('items', [])):
                 rows[x['acc']] = x
     return sorted(rows.values(), key=lambda x: x['d'], reverse=True)
