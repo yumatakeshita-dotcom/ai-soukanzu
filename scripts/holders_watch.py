@@ -19,6 +19,20 @@ HF = {'DEF 14A': '委任状説明書(5%以上・役員の株主の表)', '10-K':
       '20-F': '年次報告書(20-F)', 'SC 13G': '大量保有報告書(13G)', 'SC 13G/A': '大量保有報告書(13G訂正)',
       'SC 13D': '大量保有報告書(13D)', 'SC 13D/A': '大量保有報告書(13D訂正)'}
 
+def draft_of(url, U):
+    """委任状から「5%以上の株主」の表の周りの文字を切り出す(下書き・未確認。本体の表には入れない)"""
+    try:
+        t = S.text_of(S.get(url, U))
+    except Exception as e:
+        return ''
+    t = re.sub(r'\s+', ' ', t)
+    best = ''
+    for m in re.finditer(r'(more than 5%|5% or more|greater than 5%|beneficial owner[s]? of more than|Principal Stockholders|Security Ownership of Certain Beneficial Owners)', t, re.I):
+        seg = t[m.start():m.start() + 900]
+        if len(re.findall(r'\d{1,3}(?:,\d{3}){2,}', seg)) >= 2:
+            best = seg; break
+    return best
+
 def load():
     if not os.path.exists(OUT): return []
     t = open(OUT, encoding='utf-8').read()
@@ -44,7 +58,12 @@ def main(U=None, days=21):
             url = f'https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace("-", "")}/' + r['primaryDocument'][i]
             if url in seen: continue
             seen.add(url)
-            new.append({'co': name, 'key': key, 'form': form, 'd': date, 'what': HF.get(form, '大量保有報告書'), 'url': url, 'status': '確認待ち'})
+            row = {'co': name, 'key': key, 'form': form, 'd': date, 'what': HF.get(form, '大量保有報告書'), 'url': url, 'status': '確認待ち'}
+            if form == 'DEF 14A':
+                dr = draft_of(url, U)
+                if dr:
+                    row['draft'] = dr  # 下書き(未確認)。本体の表・図には入れない
+            new.append(row)
     rows = new + rows
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('/* 大株主の確認待ち(scripts/holders_watch.py が足す。消さない・手で直さない。確かめたら status を 確認済み に) */\nconst HOLDPEND=' + json.dumps(rows, ensure_ascii=False, indent=0) + ';\n')
