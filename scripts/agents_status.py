@@ -36,7 +36,7 @@ FILES = {
     'quality': [dict(f='inbox/quality/{d}*.json', hm=(9, 5), since=NEW6, t='品質チェック')],
     'hiring': [dict(f='inbox/moves/*{d}*hiring*.json', days=(6, 1, 4), hm=(8, 5), since=NEW6, t='採用・求人')],
     'jp_alliance': [dict(f='inbox/money/{d}-jp.json', days=(0, 2, 4), hm=(8, 11), since=NEW6, t='日本の提携')],
-    'jp_hr': [dict(f='inbox/moves/{d}-jp-hr.json', days=(1, 4), hm=(8, 14), since=NEW6, t='日本の人事')],
+    'jp_hr': [dict(f='inbox/moves/{d}-jp-hr.json', days=(0, 2, 4), hm=(8, 14), since=NEW6, t='日本の人事')],
     'jp_funding': [dict(f='inbox/money/{d}-jp-fund.json', days=(0, 2, 4), hm=(8, 17), since=NEW6, t='日本の資金調達')],
     'datacenter': [dict(f='inbox/money/*{d}*-dc*.json', days=(6, 2, 5), hm=(8, 20), since=NEW6, t='データセンター・電力')],
     'column': [dict(f='newsletter/column/{d}.md', days=(6,), hm=(20, 0), since=NEW6, t='解説まとめ')],
