@@ -282,6 +282,25 @@
     return {html:h,ok:true,facts:FACTS.slice(0)};
   }
 
+  /* 2026/12/29: 「日本のAI企業の一覧」のように、出資の言葉がなく国・業種・AIの印だけで会社を聞かれたとき。印のある会社を、出資者の数(公式・開示で確かめた数も)の多い順に並べる。印がない会社は含めない(推測しない) */
+  function listAnswer(q){
+    FLTSTAT={ok:0,no:0,unk:[]};const rk=c=>c==='公式'||c==='開示'||c==='o'||c==='f';
+    const rows=[];
+    G.nodes.forEach((n,i)=>{if(n.t==='p'||n.t==='i')return;const j=fltJudge(FLT,n.n,n);
+      if(j==='ok'){FLTSTAT.ok++;let inv=new Set(),sure=new Set();
+        (G.adj[i]||[]).forEach(([k,ei])=>{const e=G.edges[ei];if(e.b!==i||!(e.k==='invest'||e.k==='invest2')||e.rv)return;const a=G.nodes[e.a].n;inv.add(a);
+          if((e.src||[]).some(x=>{try{return typeof DS!=='undefined'&&DS[x]&&rk(dsCf(x))}catch(z){return false}}))sure.add(a)});
+        const a=attrOf(n.n,n);rows.push({n,i,inv:inv.size,sure:sure.size,c:[...a.c].join('・')})}
+      else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
+    rows.sort((x,y)=>y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
+    FACTS.push({h:'条件に当てはまる会社の一覧'});
+    let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。出資者の多い順)</small></p>`+fltNote();
+    if(!rows.length)return {html:h+'<p>条件に当てはまると確かめられた会社は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
+    h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small></li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
+    h+=`<p class="ask-note">国・業種・AIの印がある会社だけを対象にしています(上の数のとおり、印がない会社は含まれていません。推測で当てはめていません)。出資者の数は、相関図にある出資の線から数えたもので、記録がまだ少ない会社は少なく出ます。</p>`;
+    return {html:h,ok:true,facts:FACTS.slice(0)};
+  }
+
   /* 最近の動き: 本体の「毎日の更新記録(UPDATES)」から、その会社の分を新しい順に。日付・出典・確かさの印つき(記録にあるものだけ) */
   function recentHtml(A){
     try{if(typeof UPDATES==='undefined')return '';let L,pnote='';
@@ -332,6 +351,7 @@
       const f2=fuzzyEntities(rest).filter(e=>e.node!==ents[0].node);if(f2.length&&/と|&|・|vs|VS|の関係|のつながり|共通/.test(q)){ents=[ents[0],f2[0]].sort((a,b)=>q.indexOf(a.via||a.name)-q.indexOf(b.via||b.name));fz=`<p class="ask-note">「${esc(f2[0].via)}」は「${esc(f2[0].name)}」として探しました。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
+    if(!ents.length&&!opt.ents&&FLT.length&&/一覧|リスト|どんな|どこ|どれ|教えて|ある\?|ありますか|知りたい|企業は|会社は/.test(q.normalize('NFKC')))return listAnswer(q);
     if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
     if(intent==='holding')intent=ents[0].node.t==='p'?'out_invest':'in_invest';
     const wantIn=intent==='in_invest',wantOut=intent==='out_invest',wantMove=intent==='move',wantMem=intent==='member',wantDeal=intent==='deal',wantFight=intent==='conflict';
