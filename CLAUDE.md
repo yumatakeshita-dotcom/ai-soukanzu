@@ -126,7 +126,7 @@ docs/                 移行メモなど
 - 人物の写真(自由ライセンス、2026/12/19追加): `python3 scripts/portraits.py` が Wikimedia Commons から、CC0・CC BY・CC BY-SA・パブリックドメインの写真だけを `site/portraits/` に保存し、ライセンス・撮影者・ページURLを `site/data/portraits.js`(`PORTRAITS`)に書く(何度動かしても同じ・手で直さない)。ホームの「注目ニュース」のスライドが、見出しに人物名がある記事にこの写真と出典を出す。利用制限つき・ライセンス不明・撮影者不明は使わない。**`site/data/portraits.js` と `site/portraits/` を足した・変えたときは共有リンクのアーティファクトにも公開する**
 - 人物の経歴の薄さ(2026/11/24追加): `python3 scripts/person_thin.py` が、説明文・経歴が薄い人物を知名度の高い順に `inbox/people_thin/` に書く(読むだけ)。確かめた経歴は `inbox/people_thin/fills/日付-x.json` に書き、`python3 scripts/person_fill.py` で各図に足す(足すだけ・何度動かしても同じ。`site/index.html` の `/*PF_DS_START*/` の間に出典が入る)。宿題リスト(`research_queue.py build`)にも上位10人が入る。くわしくは `docs/people_thin.md`
 
-- 質問欄(右下「質問する」、2026/12/29追加): `site/data/ask.js`。相関図のデータ(`cmBuild()`)だけから答える(AIの記憶・外部サービス・鍵は使わない)。データに無いことは「載っていません」。出資は本人と会社を分け、出典・確かさの印・「過去」の印つき。index.html の `<script src="data/ask.js">`(muskcommon.js の次の行)が毎朝の更新で消えたら戻す。足した・変えたときは共有リンクにも公開する
+- 質問欄(右下「質問する」、2026/12/29追加): `site/data/ask.js`。答えの事実は相関図のデータ(`cmBuild()`の線+大株主の表 `htCollect()`)だけから(AIの記憶では答えない)。データに無いことは「載っていません」。出資は本人と会社を分け、出典・確かさの印・「過去」の印つき。AIの部分は `tools/cloudflare/ask/worker.mjs`(Workers: kigyo-ask、無料枠のみ・質問の読み取りだけ・1人1時間12回/全体1日300回・上限や失敗のときは検索だけに戻る・質問の文は保存しない)。置き直し: `python3 tools/cloudflare/ask/deploy_worker.py`。くわしくは `docs/ask_ai.md`。index.html の `<script src="data/ask.js">`(muskcommon.js の次の行)が毎朝の更新で消えたら戻す。足した・変えたときは共有リンクにも公開する
 
 ## 守ること
 - 事実を足すときは、公式発表か信頼できる報道で確かめ、出典のURLを必ず付ける。うわさは入れない
