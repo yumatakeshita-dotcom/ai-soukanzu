@@ -88,6 +88,37 @@ try:
     except Exception: pass
 except Exception as e:
     lines.append(f"- 台湾・オーストラリアの更新日: 読めず({e})")
+# シンガポール: D1 kigyo-sg の ver 表(数行だけ読む。読み取りはほぼ0)から、取り込んだ日を読む
+try:
+    rq = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{ACC}/d1/database/b1b4af48-9eac-402d-be0e-2b91cc6d01f2/query",
+         json.dumps({"sql": "SELECT v,at FROM ver ORDER BY at DESC LIMIT 1"}).encode(),
+         {"Content-Type": "application/json", "Authorization": "Bearer x", "User-Agent": "kigyo-health/1.0"})
+    r = json.load(urllib.request.urlopen(rq, timeout=30))["result"][0]["results"][0]
+    KNOWN_DATES["シンガポール"] = (r["at"][:10], "D1 kigyo-sg の ver 表")
+    try:
+        sa = (jst.date() - datetime.date.fromisoformat(r["at"][:10])).days
+        if sa > 45: notices.append(f"シンガポールのデータが{sa}日前のまま({r['at'][:10]})。毎月20日の更新が動いたか確かめる")
+    except Exception: pass
+except Exception as e:
+    lines.append(f"- シンガポールの更新日: 読めず({e})")
+# そのほかの国: 公式の更新日が取れないので、「社数が変わったのを初めて見た日」を自動で記録する(推測ではなく観測)。
+# 記録 inbox/watchdog/kigyo_changed.json(足すだけ)。まだ変化を見ていない国は「不明」のまま。
+CH = "inbox/watchdog/kigyo_changed.json"
+try:
+    ch = json.load(open(CH, encoding="utf-8")) if os.path.exists(CH) else {}
+    if not ch:  # 初回だけ、これまでの日ごとの記録から変化した日を拾う
+        ds = sorted(hist)
+        for k in COUNTRIES:
+            for a, b in zip(ds, ds[1:]):
+                if k in hist[a] and k in hist[b] and hist[a][k] != hist[b][k]: ch[k] = {"on": b, "n": hist[b][k]}
+    for k, n in cur.items():
+        if k in ch and ch[k]["n"] != n: ch[k] = {"on": today, "n": n}
+        elif k not in ch and prev.get(k) not in (None, n): ch[k] = {"on": today, "n": n}
+    json.dump(ch, open(CH, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    for k, v in ch.items():
+        if k not in KNOWN_DATES: KNOWN_DATES[k] = (v["on"] + "(社数の変化を初めて見た日)", CH)
+except Exception as e:
+    lines.append(f"- 社数の変化日の記録: 失敗({e})")
 lines.append("- データの更新日(確かめられたものだけ): " + " / ".join(
     f"{k} {KNOWN_DATES[k][0]}" if k in KNOWN_DATES else f"{k} 不明" for k in COUNTRIES))
 for q, k in SAMPLES:
