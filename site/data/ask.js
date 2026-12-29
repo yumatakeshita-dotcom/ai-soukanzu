@@ -392,9 +392,13 @@
       let any=false,none=true;
       if(wantOut){
         const hb=holdingsBy(A);
+        const ownOnly=person&&/個人(で|として|の|が)|本人(だけ|のみ|自身|個人)|会社(の出資)?(は|を)?(除|含めず|抜き)/.test(q);   /* 「個人として」「本人だけ」: 本人の出資だけ */
+        const coOnly=person&&/(会社|法人)(として|の出資)?(だけ|のみ)|会社(の方|側)/.test(q)&&!ownOnly;   /* 「会社の出資だけ」: 経営する会社の出資だけ */
         const st=staged(outL,hb,set,'by',person);
-        h+=st.html;if(st.n)none=false;
-        if(person){
+        if(!coOnly){h+=st.html;if(st.n)none=false}
+        else h+=`<p class="ask-note">「会社の出資だけ」と聞かれたので、本人の出資は省いています(聞き直すと本人の分も見られます)。</p>`;
+        if(ownOnly)h+=`<p class="ask-note">「本人だけ」と聞かれたので、本人が経営する会社の出資は省いています(省いた分は「会社の出資だけ」と聞くと出ます)。</p>`;
+        if(person&&!ownOnly){
           /* 本人が創業・経営している会社の出資(本人の出資ではない) */
           const cos=new Map();
           all.forEach(e=>{if((e.k==='member'||e.k==='link')&&/CEO|創業|会長|社長|共同創業/.test(e.l||'')||(e.k==='link'&&/創業者/.test(e.l||''))){const j=other(e,set);const n=G.nodes[j];if(n&&n.t!=='p'&&n.code)cos.set(j,e)}});
