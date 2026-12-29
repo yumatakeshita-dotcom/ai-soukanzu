@@ -360,6 +360,9 @@
     const A=ents[0],B=ents[1];
     const head=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;
     let h=fz;
+    /* 2026/12/30: 公式の開示で上場廃止が確かめられた会社には、答えの先頭に一言(点も線も消さない)。会社名と証券コードの両方が公式の一覧と合ったものだけ足す */
+    const DELISTED=[[/^(ラクスル|raksul)$/i,'ラクスル(証券コード4384)は2026年5月29日に東京証券取引所プライム市場で上場廃止になりました(ラクスル公式IR)。大株主の表は上場していた時点のものです。'],[/^(東芝|toshiba)$/i,'東芝(証券コード6502)は2023年12月20日に東京証券取引所プライム市場・名古屋証券取引所プレミア市場で上場廃止になりました(日本取引所グループの発表・東芝公式IR)。']];
+    if(A&&A.name){const nm=String(A.name).normalize('NFKC').trim();const dl=DELISTED.find(x=>x[0].test(nm));if(dl)h+=`<p class="ask-note">【上場廃止】${dl[1]}</p>`;}
     /* 「ソフトバンク」「ソフトバンク株式会社」はソフトバンクグループとして探す。通信会社の方は別の点なので、どちらの答えか分かるように一言足す */
     if(/ソフトバンク/.test(q.normalize('NFKC'))&&!/グループ|通信|softbank group/i.test(q.normalize('NFKC'))&&/ソフトバンクグループ/.test(A.name||'')&&!B)h+=`<p class="ask-note">これは親会社の「ソフトバンクグループ」の答えです。通信会社の「ソフトバンク株式会社」の答えは、「ソフトバンク株式会社(通信)」と聞くと出ます。</p>`;
     /* 2つの名前: 直接の線と共通の相手 */
@@ -513,7 +516,9 @@
   function cfRatio(html){try{const d=document.createElement('div');d.innerHTML=html||'';const li=[...d.querySelectorAll('li')].filter(x=>x.querySelector('.ask-nm'));if(!li.length)return '';
     const off=li.filter(x=>x.querySelector('i.cf-o,i.cf-f')).length,rep=li.filter(x=>x.querySelector('i.cf-r,i.cf-s,i.cf-e')).length;
     return `<p class="ask-note ask-ratio">この答えの${li.length}行のうち、公式・開示で確かめたものは${off}行(${Math.round(off*100/li.length)}%)、報道・本人・推定は${rep}行、印がない行は${li.length-off-rep}行です。</p>`}catch(e){return ''}}
-  function asofNote(html){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `${cfRatio(html)}<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>`}
+  function asofNote(html){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `${cfRatio(html)}<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。${latestChk(html)}</p>`}
+  /* 2026/12/30: この答えの行のうち、出典で確かめた日が一番新しいものを一言で出す(行に「(日付、出典で確認」と書いてあるものだけ) */
+  function latestChk(html){const ds=[...String(html).matchAll(/(\d{4}\/\d{2}\/\d{2})、出典で確認/g)].map(m=>m[1]).sort();return ds.length?`この答えの行で、出典を確かめた日が一番新しいのは${ds[ds.length-1]}です(${ds.length}行)。`:''}
   function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${(LG()==='ja'?EX:EXEN).map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
 
 
