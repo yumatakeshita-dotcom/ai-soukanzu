@@ -1945,6 +1945,90 @@
     }
    ],
    "added": "2026-12-30"
+  },
+  {
+   "id": "web-組3-2",
+   "kind": "検索",
+   "theme": "AI買収(Cognition→Zellic)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-30",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-30-websearch-2.json",
+     "note": "WebSearch",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組4-2",
+   "kind": "検索",
+   "theme": "アジアAI調達(Soket AI)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-30",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-30-websearch-2.json",
+     "note": "WebSearch、Simplismart・Sarvamは未",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組5-2",
+   "kind": "検索",
+   "theme": "VCファンド(Salience)",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "調査済",
+   "last_researched": "2026-12-30",
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "調査済",
+     "method": "WebSearch",
+     "file": "inbox/money/2026-12-30-websearch-2.json",
+     "note": "WebSearch、Kaszek等は未",
+     "items": 1
+    }
+   ],
+   "added": "2026-12-30"
+  },
+  {
+   "id": "web-組2-2",
+   "kind": "検索",
+   "theme": "日本のAI資金調達",
+   "reason": "Geminiの検索が断られた日に、Web検索で進めた分(inbox/gemini/queue_rewritten_2026-12-23.md)",
+   "priority": 12,
+   "status": "未",
+   "last_researched": null,
+   "attempts": 1,
+   "history": [
+    {
+     "date": "2026-12-30",
+     "result": "未",
+     "method": "WebSearch",
+     "file": "",
+     "note": "WebSearch、集計のみ",
+     "items": 0
+    }
+   ],
+   "added": "2026-12-30"
   }
  ],
  "built": "2026-11-21"

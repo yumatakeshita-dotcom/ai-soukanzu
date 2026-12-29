@@ -51,3 +51,4 @@
 - 組4: Simplismart・Soket AI・Magic等は集計サイトのみ → 検索で拾えず・未(2026/12/30)。
 - 組5: Salience Capital・Kaszek等は集計サイトのみ → 検索で拾えず・未(2026/12/30)。
 - 組7: 12月の確かな幹部移籍は拾えず → 検索で拾えず・未(2026/12/30)。
+- 2026/12/30(2回目): 組3: Cognition→ZellicをTechCrunch本文で確認し足した → 済み(inbox/money/2026-12-30-websearch-2.json)。組4: Soket AI(TechCrunch本文)を足した。Simplismartは12月分なし(10/27)、Sarvamは12月の件が資料間で食い違い → 未。組5: Salience Capital $80M超(HedgeCo本文)を足した。Kaszek・Mudita・Cogito等は集計サイトのみ → 未。組2: 12月の日本の調達は集計・X投稿のみで、新しく公式で確かめられたものなし → 検索で拾えず・未(2026/12/30)。
