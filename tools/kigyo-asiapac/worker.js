@@ -2434,6 +2434,16 @@ function createApp(opts = {}) {
   const getAsset = opts.getAsset || (async () => null);
   const getSgAsset = opts.getSgAsset || (async () => null);
   const getGbAsset = opts.getGbAsset || (async () => null);
+  let twOvMemo;
+  const twOv = /* @__PURE__ */ __name(async () => {
+    if (twOvMemo !== void 0) return twOvMemo;
+    try {
+      const t = opts.getTwOv ? await opts.getTwOv() : null;
+      const o = t ? JSON.parse(t) : null;
+      twOvMemo = o && o.ids ? o : null;
+    } catch (e) { twOvMemo = null; }
+    return twOvMemo;
+  }, "twOv");
   const getNoAsset = opts.getNoAsset || (async () => null);
   const SRC = [{ get: getAsset }, { get: getSgAsset, only: "SG" }, { get: getGbAsset, only: "GB" }, { get: getNoAsset, only: "NO" }, { get: opts.getEeAsset || (async () => null), only: "EE" }, { get: opts.getFiAsset || (async () => null), only: "FI" }, { get: opts.getLvAsset || (async () => null), only: "LV" }, { get: opts.getFrAsset || (async () => null), only: "FR" }, { get: opts.getCzAsset || (async () => null), only: "CZ" }, { get: opts.getIeAsset || (async () => null), only: "IE" }, { get: opts.getUaAsset || (async () => null), only: "UA" }, { get: opts.getMdAsset || (async () => null), only: "MD" }, { get: opts.getSkAsset || (async () => null), only: "SK" }, { get: opts.getCaAsset || (async () => null), only: "CA" }, { get: opts.getArAsset || (async () => null), only: "AR" }, { get: opts.getCyAsset || (async () => null), only: "CY" }];
   const origin = /* @__PURE__ */ __name((c) => new URL(c.req.url).origin, "origin");
@@ -2462,7 +2472,15 @@ function createApp(opts = {}) {
     if (!m.nd) return null;
     const t = await getAsset(`/c/${fnv(cc + ":" + id) % m.nd}.json`);
     const r = t && JSON.parse(t).find((x) => x[0] === cc && x[1] === id);
-    return r ? { cc: r[0], id: r[1], name: r[2], kind: r[3], city: r[4], post: r[5], since: r[6], sic: r[7], old: r[8] || "" } : null;
+    const row = r ? { cc: r[0], id: r[1], name: r[2], kind: r[3], city: r[4], post: r[5], since: r[6], sic: r[7], old: r[8] || "" } : null;
+    if (cc === "TW") {
+      const o = await twOv(), v = o && o.ids[id];
+      if (v) {
+        if (v[3] === "x") { if (row) row.kind = "\u6700\u65B0\u306E\u516C\u5F0F\u30C7\u30FC\u30BF\u306B\u898B\u3064\u304B\u308A\u307E\u305B\u3093(\u9589\u9396\u306E\u53EF\u80FD\u6027\u30FB" + (o.v || "") + "\u6642\u70B9)"; }
+        else return { cc, id, name: v[0], kind: row ? row.kind : "", city: v[1], post: row ? row.post : "", since: v[2], sic: row ? row.sic : "", old: row && row.name !== v[0] ? row.name : "" };
+      }
+    }
+    return row;
   }, "shardRow");
   const search = /* @__PURE__ */ __name(async (q, cc = "") => {
     const only = cc ? SRC.filter((s) => s.only === cc || !s.only && (cc === "TW" || cc === "AU")) : SRC;
@@ -2474,7 +2492,13 @@ function createApp(opts = {}) {
       seen.add(l[i].cc + ":" + l[i].id);
       out.push(l[i]);
     }
-    return { rows: out };
+    const ov = !cc || cc === "TW" ? await twOv() : null;
+    if (!ov) return { rows: out };
+    const cq = core(q, "TW");
+    const base = out.filter((r) => !(r.cc === "TW" && ov.ids[r.id]));
+    const add = Object.entries(ov.ids).filter(([, v]) => v[3] !== "x" && core(v[0], "TW").startsWith(cq)).map(([id, v]) => ({ cc: "TW", id, name: v[0], city: v[1], old: "" }));
+    add.sort((x, y) => (core(x.name, "TW") === cq ? 0 : 1) - (core(y.name, "TW") === cq ? 0 : 1) || x.name.length - y.name.length);
+    return { rows: [...add.slice(0, 20), ...base].slice(0, 80) };
   }, "search");
   const searchOne = /* @__PURE__ */ __name(async (s, q) => {
     const getAsset = s.get;
@@ -2626,7 +2650,8 @@ var worker_default = {
     const getIeAsset = mk((path) => [env.FIDB, path], "IE", "f_ie", "ver_ie");
     const getCzAsset = mk((path) => [env.EEDB, path], "CZ", "f_cz", "ver_cz");
     const getFrAsset = mk((path) => [path.startsWith("/n/") ? env.FRDB2 : env.FRDB, path], "FR");
-    return createApp({ getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, getSkAsset, getCaAsset, getArAsset, getCyAsset, saveReport }).fetch(request, env, ctx);
+    const getTwOv = async () => !env.TWDB ? null : await cachedGet("ov:TW", 600, async () => await env.TWDB.prepare("SELECT data FROM f WHERE path = '/ov.json'").first("data").catch(() => void 0));
+    return createApp({ getTwOv, getAsset, getSgAsset, getGbAsset, getNoAsset, getEeAsset, getFiAsset, getLvAsset, getFrAsset, getCzAsset, getIeAsset, getUaAsset, getMdAsset, getSkAsset, getCaAsset, getArAsset, getCyAsset, saveReport }).fetch(request, env, ctx);
   }
 };
 export {

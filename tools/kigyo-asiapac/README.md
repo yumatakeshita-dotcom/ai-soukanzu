@@ -30,3 +30,9 @@
 - エストニア EE 373,237社(D1 `kigyo-ee`、`add_ee_patch.py`)。フィンランド FI 462,450社(D1 `kigyo-fi`、`add_fi_patch.py`)。掲載は合計 13,408,055社。
 - フィンランドは API を8並列で約30分かけて集める(`tools/kigyo-fi/fi_fetch.py`)。検索の先頭文字の細かい分けを長くするため、`build_sg.mjs` に環境変数 MAXL(既定6、フィンランドは10)を足した。
 - ひとつ前の版(英国・ノルウェーまで)に戻すには `deploy_worker.py --rollback e7e813bf-...` ではなく、`/workers/scripts/kigyo-asiapac/deployments` で版の番号を確かめてから戻す。
+
+## 2026-12-29 台湾の差(重ね書き)の仕組み(まだ公開していない・手元で動作確認済み)
+- 台湾の今のファイル(82万社)は消さず、「増えた・変わった・新しい公式データに見つからない」だけを D1「kigyo-tw」の1行(`/ov.json`)に入れて重ねる。D1 が無い・読めないときは今のまま動く。
+- 作り方: `crawl_tw.py`(経済部の公式API)→ `build_tw_overlay.py`(今のサイトの台湾の行と突き合わせ。`--complete` なしは「見つからない」を作らない)→ `load_tw_overlay.py`(D1に1行)。worker.js は `add_twdelta_patch.py` で変更済み(`env.TWDB` が無ければ何も起きない)。
+- 見本(19文字・17.7万社)の差: 増えた0.39%・なくなった0.45%・変わった0.59%(約6週間分)。
+- 置き直しの前後は必ず `predeploy_check.py before` / `after`(接続・国ごとの社数・検索の見本が減っていないか。外れたら終了コード1と戻し方を出す)。
