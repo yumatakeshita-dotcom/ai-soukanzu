@@ -101,6 +101,11 @@ def main(U=None, days=21):
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('/* 大株主の確認待ち(scripts/holders_watch.py が足す。消さない・手で直さない。確かめたら status を 確認済み に) */\nconst HOLDPEND=' + json.dumps(rows, ensure_ascii=False, indent=0) + ';\n')
     print(f'株主の確認待ち: 新着{len(new)}件(合計{len(rows)}件)')
+    try:
+        import holders_sale_inbox
+        holders_sale_inbox.main()
+    except Exception as e:
+        print('売却の取り込みは今回は動きませんでした:', e)
 
 if __name__ == '__main__':
     main()

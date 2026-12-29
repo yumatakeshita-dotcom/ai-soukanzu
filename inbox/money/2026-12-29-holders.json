@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-29",
+ "kind": "money",
+ "items": [
+  {
+   "from": "Alibaba Group Holding Limited",
+   "to": "ZTO Express (Cayman) Inc.",
+   "kind": "売却",
+   "amount": "売却後 21,941,287株(2.9%)",
+   "date": "2026-11-24",
+   "region": "米国",
+   "note": "大量保有報告書(SEC)の本文に売却と書いてあるもの。書類の記載: effected sales of 17,723,921, 1,489,042 and 5,787,037 Class A Ordinary Shares, respectively, each in the form of ADSs at a price of $19.28 per ADS, through broker transactions on the New York Stock Ex",
+   "src": [
+    [
+     "SEC 大量保有報告書(2026-11-25提出)",
+     "https://www.sec.gov/Archives/edgar/data/1577552/000110465926131769/xslSCHEDULE_13D_X02/primary_doc.xml"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "from": "Alibaba Group Holding Limited",
+   "to": "ZTO Express (Cayman) Inc.",
+   "kind": "売却",
+   "amount": "売却後 46,941,287株(6.1%)",
+   "date": "2026-09-21",
+   "region": "米国",
+   "note": "大量保有報告書(SEC)の本文に売却と書いてあるもの。書類の記載: effected sales of 23,391,178 and 1,608,822 Class A Ordinary Shares, respectively, each in the form of ADSs at a price of $20.02 per ADS, through broker transactions on the New York Stock Exchange unde",
+   "src": [
+    [
+     "SEC 大量保有報告書(2026-09-22提出)",
+     "https://www.sec.gov/Archives/edgar/data/1577552/000110465926109479/xslSCHEDULE_13D_X02/primary_doc.xml"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
