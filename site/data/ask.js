@@ -82,7 +82,7 @@
     const past=own+(isPast(e)?'<b class="ask-tag ask-past">過去</b>':(hasHist(e)?'<b class="ask-tag ask-hist">過去の持ち分の記載あり</b>':''));
     const memo=[e.l,HIST?(e.ed||e.d||''):clip(e.ed||e.d||'',260)].filter(Boolean).map(esc).join(' / ');
     if(!NOFACT)FACTS.push({n:G.nodes[j].n,t:`${isPast(e)?'過去・':''}${e.y?String(e.y).slice(0,4)+'年〜':'時点の記載なし'}${e.l?'・'+clip(e.l,40):''}・${e.src&&e.src.length?'出典あり':'出典の記録なし'}`});
-    return `<li>${past}<span class="ask-nm">${link(j)}</span> <small${e.y?'':' class="ask-nodate"'}>${yr}</small>${memo?`<small class="ask-memo">${memo}</small>`:''}${srcHtml(e)}</li>`;
+    return `<li>${past}<span class="ask-nm">${link(j)}</span> <small${e.y?'':' class="ask-nodate"'}>${yr}${e.y?'':(e.src&&e.src.length?'(出典に年の記載なし)':'(出典を確かめ中)')}</small>${memo?`<small class="ask-memo">${memo}</small>`:''}${srcHtml(e)}</li>`;
   }
   function section(title,list,set,note,nofact){NOFACT=!!nofact;try{return section0(title,list,set,note)}finally{NOFACT=false}}
   function section0(title,list,set,note){
@@ -486,7 +486,7 @@
    '説明に、買収・売却・過去の持ち分などの記載があるものです。今は持っていないとみられます。':'The description mentions an acquisition, sale or past holding. Probably not held now.',
    '最近の動き':'Recent activity','本体の「毎日の更新記録」にあるものです(新しい順)。':"From the site's daily update log (newest first).",
    '本体の「毎日の更新記録」とニュースの見出しにあるものです(新しい順)。氏名が入っている記事・見出しだけを出しています(姓だけの場合は、同じ姓の別の人が図にいなくて、所属先の会社名も同じ見出しにあるものだけ。別の人を混ぜないため)。見出しは報道ベースです。':"From the site's daily update log and news headlines (newest first). Only items that contain the person's name (surname-only matches are used only when no other person with that surname is on the map and the person's company is in the same headline, so different people are not mixed up). Headlines are press-based.",
-   '時点の記載なし':'No date','出典の記録なし':'No source on record','確かさの記録なし':'No confidence mark on record','出典:':'Source:','時点の記載':'Dated in text',
+   '時点の記載なし':'No date','(出典に年の記載なし)':'(source gives no year)','(出典を確かめ中)':'(source being checked)','出典の記録なし':'No source on record','確かさの記録なし':'No confidence mark on record','出典:':'Source:','時点の記載':'Dated in text',
    '保有・買収':'Held / acquired','出資':'Investment','買収':'Acquisition','在籍':'Members','移籍':'Moves','つながり':'Links','対立':'Conflict','取引':'Deals','取引・提携':'Deals & partnerships','出身':'Origin','共通の相手':'Common counterparties','と':'and','のつながり':' — links',
    '日付':'Date','株数':'Shares','割合':'Share','種類':'Type','記載なし':'n/a','今':'Now','時点':'As of','過去':'Past','今の持ち分':'Current holding','過去の持ち分の記載1件':'1 past holding noted','本人':'Self','公式':'Official','開示':'Filing','報道':'Press',
    '「出資の一覧」で全部見る':'See all in “Investments”','相関図を開く':'Open the map','「2社の共通のつながり」で詳しく見る':'See details in “Common ground of two companies”',
