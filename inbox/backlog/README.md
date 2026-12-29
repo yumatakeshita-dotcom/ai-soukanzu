@@ -20,7 +20,7 @@ checked 732 / done 98 / unverified 36
 - 2026-11-21 テレ東BIZ「中国軍事企業とつながりか エヌビディア問題の女性」: 報道1件・出資の相手と日付が説明文だけで未確認
 - 2026-11-12 20VC with Harry Stebbings「Sequoia Leaves London, Close Scout Program & End Evergreen Fund | NASD」: Sequoiaロンドン閉鎖は報道で確認できたが、人・出資の動きではなく相関図の線にできない
 - 2026-11-01 The a16z Show「How Bending Spoons Built a $20 Billion Compounder | Luca Ferrari」: Bending Spoonsの$200億という数字を報道で確認できない(IPO時$184億・資料で食い違い)
-- 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: Instinct 0B調達は噂段階。確認できず / 2026-12-22再確認: 初の外部調達は約$74億・評価額$520億〜$590億(ロイター、Caixinの届出)で金額・評価額が報道で食い違う。すでにinboxにDeepSeekあり
+- 2026-10-29 20VC「20VC: Anthropic Files S1 Ahead of $2TRN IPO | Instinct's Rumoured $30 」: 2026-12-29 再確認: Instinct 30B調達は噂のまま。DeepSeekの調達は金額・評価額が報道で食い違い(ロイター等の原文未確認)、すでにinboxにあり
 - 2026-09-25 10分でわかるスタートアップ・資金調達ニュース「トヨタ出資先の上場や豪HEO調達、本日の注目ニュースとは？」: 2026-12-28 再確認: 「豪HEO」で検索しても該当の報道なし。複数話題のまとめ回で特定できず
 - 2026-09-25 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-28 再確認: OpenAI評価額1.2兆ドルは2026/9のFT・Reuters系の初期協議報道のみ。成立・規模・主導者なし(直近の確定は2026/3の$1,220億調達・評価額$8,520億)
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-28 再確認: OpenAI評価額1.2兆ドルは2026/9のFT・Reuters系の初期協議報道のみ。成立・規模・主導者なし(直近の確定は2026/3の$1,220億調達・評価額$8,520億)
