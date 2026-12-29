@@ -28,14 +28,14 @@ checked 732 / done 98 / unverified 36
 - 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: 2026-12-28 再確認: 「$2兆のIPO」は確認できず。実際はS-1機密提出(2026/6/1)・評価額$9,650億(別件として既存)
 - 2026-08-12 TBPN「Kushner and Iger Buy The Lakers, Grok 4.6 Launch, NVIDIA Nemotron | Da」: レイカーズ売却は対象外、他は説明文だけでは具体的な動きが特定できない
-- 2026-07-27 TBPN「HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear」: 2026-12-24: Travis Kalanick の2026年の就任報道が見つからず
+- 2026-07-27 TBPN「HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear」: 2026-12-29 再確認: Kalanickは2026年にAtomsを創業・CEO(SF Standard 4/29)。就任・加入の動きは見つからず
 - 2026-07-23 20VC「20VC: OpenAI and Anthropic Threatened by Kimi? | Should the US Ban Chi」: 2026-12-28 再確認: Moonshot(Kimi)は2026/5にMeituan主導で評価額$200億超(Bloomberg)、7月に評価額最大$500億の協議報道。Stripe/PayPal買収の報道は見つからず。Moonshotの調達は別途の確認が必要
 - 2026-07-16 20VC「20VC: Apple Sues OpenAI | Zuckerberg Back on X and Challenging Codex a」: 2026-12-28 再確認: Calacanisの退任・辞任の報道は検索で見つからない(All-Inの共同司会は継続)
 - 2026-07-02 TBPN「SpaceX Phone, U.S. Stake in OpenAI, Jersey Mike's IPO | Andrew Collins」: 2026-12-28 再確認: 米国政府へのOpenAI 5%出資はFT(2026/7/2)報道の提案段階。成立なし・金額確定なし
 - 2026-06-18 20VC「20VC: SpaceX Soars to $2.7TRN | Anthropic's Fable Banned by US Governm」: 未来日付の主張(Fable禁止等)を独立報道で確かめられていない
-- 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: Apple-Intelは予備合意の報道(WSJ 5/8)・正式発表なし。DeepSeekは0B超の調達報道だが出資者が報道で割れる。12/27
+- 2026-05-31 TBPN「Apple-Intel Chip Deal, U.S Adds 115K Jobs, DeepSeek Eyes $50B Valuatio」: 2026-12-29 再確認: DeepSeek約$74億・評価額$50〜59億級は二次サイトの報道のみで、ロイター等の原文は本文を読めず確認できない。Apple-Intelは予備合意報道のみ
 - 2026-05-16 20VC「20VC: Lessons from Jensen Huang on "Founder Mode" | How to Know if Ope」: 2026-12-28 再確認: 2026/4のSeries E延長(.16億・評価額3億)はFortune系の報道のみで公式発表なし。入れない
-- 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: 2026-12-29 再確認: Anthropic $500億調達は2026/5時点で協議段階の報道のみ(約$9000億評価)。成立の公式発表・報道なし
+- 2026-05-07 20VC「20VC: Mag7 Earnings: Google & Amazon Win - Meta and Microsoft Falter |」: 2026-12-29 再確認: Anthropic $500億調達は協議・検討の報道のみで成立の確認なし
 - 2026-02-19 Decoder with Nilay Patel「Money no longer matters to AI's top talent」: 人材争奪の一般論で、具体的な移籍の名前が説明文にない
 - 2026-01-09 TBPN「a16z’s $15B Raise, Tim Cook Exit Rumors, Meta Goes Nuclear | Ben Horow」: a16zの5B調達(2026/1/9)は確認できたがファンド組成で出資元が特定できず形に合わない
 - 2025-09-22 20VC「20VC: General Catalyst CEO Hemant Taneja on The Future of Venture Capi」: 2026-12-28 再確認: GCはSeries F($1,830億、ICONIQ主導)の出資者に名前があるが、金額・「$600億時」の出資は確認できず
