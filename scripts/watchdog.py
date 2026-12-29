@@ -330,7 +330,8 @@ def ask_test_rows():
     終了コード 0=合格 / 2=期待した言葉のずれだけ(毎朝データが増えて答えが変わっただけのことがある→注意) / 1=今と過去の分け方・出典の決まりごとの違反など(→問題)。
     ローカルのサイトに対して動かすので、AI(Worker)の回数は使わない。動かせない環境(node・playwright なし)では見ない。"""
     try:
-        r = subprocess.run(['node', os.path.join(ROOT, 'scripts', 'ask_test.js')], cwd=ROOT, capture_output=True, text=True, timeout=300)
+        snap = os.path.join(ROOT, 'inbox', 'ask_test', 'latest.json')
+        r = subprocess.run(['node', os.path.join(ROOT, 'scripts', 'ask_test.js')], cwd=ROOT, capture_output=True, text=True, timeout=300, env=dict(os.environ, ASK_SNAPSHOT=snap))
     except Exception as ex:
         return [('OK', '質問欄の自動試験', '(この環境では動かせないため見ていません: %s)' % str(ex)[:60])]
     out = r.stdout or ''
@@ -340,9 +341,17 @@ def ask_test_rows():
     ng = [l.strip() for l in out.split('\n') if l.startswith('NG ') or l.startswith('      ')][:6]
     if r.returncode == 0:
         return [('OK', '質問欄の自動試験', last[-1] if last else '合格')]
+    diff = ''
+    try:  # 前回の記録と比べて、新しくずれた質問と、前回から続くものを分ける(2026/12/29追加)
+        sj = json.load(open(snap, encoding='utf-8'))
+        new = [q for q in sj.get('failed', []) if q not in sj.get('prev_failed', [])]
+        old = [q for q in sj.get('failed', []) if q in sj.get('prev_failed', [])]
+        diff = '【新しく: %s】【前回から続く: %s】 ' % (('、'.join(new[:4]) or 'なし'), ('、'.join(old[:4]) or 'なし'))
+    except Exception:
+        pass
     if r.returncode == 2:
-        return [('注意', '質問欄の自動試験(期待した言葉のずれ)', ' / '.join(ng)[:300] + '。毎朝データが増えて答えが変わっただけかもしれません。今と過去・出典の決まりごとは合格。scripts/ask_test.js の cases を見直す')]
-    return [('問題', '質問欄の自動試験', ' / '.join(ng)[:300] + '。質問欄の答えが崩れています(今と過去の分け方・出典の決まりごとの違反、または別人の取り違え)')]
+        return [('注意', '質問欄の自動試験(期待した言葉のずれ)', diff + ' / '.join(ng)[:300] + '。毎朝データが増えて答えが変わっただけかもしれません。今と過去・出典の決まりごとは合格。scripts/ask_test.js の cases を見直す')]
+    return [('問題', '質問欄の自動試験', diff + ' / '.join(ng)[:300] + '。質問欄の答えが崩れています(今と過去の分け方・出典の決まりごとの違反、または別人の取り違え)')]
 
 
 def to_md(now, rows):
@@ -455,7 +464,7 @@ def main():
         print('保存:', os.path.relpath(p, ROOT))
         open(os.path.join(ROOT, 'site', 'data', 'watchstatus.js'), 'w', encoding='utf-8').write(status_js(now, rows))
         print('保存: site/data/watchstatus.js')
-        saved = [os.path.relpath(p, ROOT), 'site/data/watchstatus.js']
+        saved = [os.path.relpath(p, ROOT), 'site/data/watchstatus.js', 'inbox/ask_test/latest.json']
         try:  # 調査エージェント一覧の「今朝動いたか」の色(2026/11/21追加)。失敗しても見張りは止めない
             import agents_status
             agents_status.write(now)
