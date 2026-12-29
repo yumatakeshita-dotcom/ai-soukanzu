@@ -111,7 +111,14 @@
     holdAll().forEach(c=>{if(ks.has(nz(c.name))||(c.en&&ks.has(nz(c.en)))||syn.indexOf(c.key)>=0)c.rows.forEach(r=>out.push({c,r}))});return out}
   let HIST=false;   /* 「推移」「時点ごと」と聞かれたとき: 持ち分の時点・過去の記載を全部、新しい順でなく書いてある順に出す */
   const segKind={'今':'今','時点':'時点','過去':'過去'};
-  const histHtml=r=>`<ol class="ask-hl">${segsOf(r).map(x=>`<li><b class="ask-tag ${x.k==='過去'?'ask-past':'ask-hist'}">${esc(segKind[x.k]||x.k)}</b> ${esc(x.t)}</li>`).join('')}</ol>`;
+  /* 推移の表: 書いてある段ごとに 日付・株数・割合 を抜き出す(書いていない欄は「記載なし」。推測しない) */
+  const segRow=x=>{const t=x.t||'';
+    const d=(t.match(/\d{4}(?:[\/.]\d{1,2}(?:[\/.]\d{1,2})?|年\d{1,2}月(?:\d{1,2}日)?|年)/)||[''])[0],
+      sh=(t.match(/[\d,.]+\s*(?:億|万)?\s*株/)||[''])[0],
+      pc=(t.match(/\d+(?:\.\d+)?\s*[%％]/)||[''])[0];
+    return `<tr><td>${esc(d||'記載なし')}</td><td>${esc(sh||'記載なし')}</td><td>${esc(pc||'記載なし')}</td><td><b class="ask-tag ${x.k==='過去'?'ask-past':'ask-hist'}">${esc(segKind[x.k]||x.k)}</b></td></tr>`};
+  const histTable=r=>{const S=segsOf(r);return S.length<2?'':`<table class="ask-ht"><thead><tr><th>日付</th><th>株数</th><th>割合</th><th>種類</th></tr></thead><tbody>${S.map(segRow).join('')}</tbody></table>`};
+  const histHtml=r=>histTable(r)+`<ol class="ask-hl">${segsOf(r).map(x=>`<li><b class="ask-tag ${x.k==='過去'?'ask-past':'ask-hist'}">${esc(segKind[x.k]||x.k)}</b> ${esc(x.t)}</li>`).join('')}</ol>`;
   function holdLi({c,r},mode){const x=segText(r);
     const nm=mode==='by'?`<a href="#${esc(c.key)}" data-co="${esc(c.key)}">${esc(HOLD_NAME[c.key]||c.name)}</a>`:esc(r.holder);
     FACTS.push({n:mode==='by'?c.name:r.holder,t:`${x.t.replace(/\s+/g,' ').slice(0,90)}・${r.src&&r.src.length?'出典あり':'出典の記録なし'}`});
@@ -136,6 +143,7 @@
     try{(typeof JPCO!=='undefined'?JPCO:[]).forEach(j=>{if(/^jp_/.test(String(j.key))){const a=get(j.name);if(a)a.c.add('日本')}})}catch(e){}
     try{(typeof JPSU!=='undefined'?JPSU:[]).forEach(j=>{if(j.hq&&/[〒都道府県市区町村]/.test(j.hq)){const a=get(j.n);if(a)a.c.add('日本')}})}catch(e){}
     try{[(typeof AIWD!=='undefined'?AIWD:[]),(typeof STARTUPS!=='undefined'?STARTUPS:[])].forEach(L=>L.forEach(x=>{const a=get(x.name);if(a){a.ai=true;a.aik=true}}))}catch(e){}
+    try{(typeof HQ!=='undefined'?HQ:[]).forEach(h=>{const a=get(h[0]);if(a&&h[1])a.c.add(h[1])})}catch(e){}
     return ATTR=m;
   }
   const attrOf=(name,idsOrNode)=>{const m=attrs(),a=m.get(nz(name));let r=a?{c:new Set(a.c),ai:a.ai,aik:a.aik}:{c:new Set(),ai:false,aik:false};
@@ -174,7 +182,7 @@
   }
   function fltNote(){
     if(!FLT.length)return '';const S=FLTSTAT||{ok:0,no:0,unk:[]};const u=[...new Set(S.unk)];
-    return `<div class="ask-flt"><b>条件: ${esc(fltLabel(FLT))}</b>(データにある国・業種の印で絞っています)<br>当てはまる ${S.ok}件 / 印があり当てはまらない ${S.no}件 / <b>印がないため含まれていない ${u.length}社</b>${u.length?`<details><summary>印がない会社を見る</summary><small>${esc(u.slice(0,60).join('、'))}${u.length>60?` ほか${u.length-60}社`:''}</small></details>`:''}<small class="ask-memo">印がない会社を勝手に外したり当てはめたりはしていません。国・業種の印は、ユニコーン・YC・日本の上場企業など一部の一覧にだけあります。</small></div>`;
+    return `<div class="ask-flt"><b>条件: ${esc(fltLabel(FLT))}</b>(データにある国・業種の印で絞っています)<br>当てはまる ${S.ok}件 / 印があり当てはまらない ${S.no}件 / <b>印がないため含まれていない ${u.length}社</b>${u.length?`<details><summary>印がない会社を見る</summary><small>${esc(u.slice(0,60).join('、'))}${u.length>60?` ほか${u.length-60}社`:''}</small></details>`:''}<small class="ask-memo">印がない会社を勝手に外したり当てはめたりはしていません。国・業種の印は、ユニコーン・YC・日本の上場企業など一部の一覧と、公式ページ・開示で本社を確かめた会社(hq.js)にだけあります。</small></div>`;
   }
 
   /* ---- 質問の種類 ---- */
@@ -190,11 +198,29 @@
     return 'summary';
   }
 
+  /* 名前のない質問(「日本のAI企業に出資しているのは誰」など): 国・AIの印がある会社だけを対象に、出資の線を並べる。印がない会社の数も出す */
+  function namelessAnswer(q,intent){
+    const toward=!/が(?:出資|投資)(?:して|し)(?:いる|た)(?:企業|会社|先)|(?:出資|投資)している(?:企業|会社|先)/.test(q)||/(?:に|へ)(?:出資|投資)|株主|出資者|投資家|誰が|誰/.test(q);
+    FLTSTAT={ok:0,no:0,unk:[]};const tgt=new Set();
+    G.nodes.forEach((n,i)=>{if(n.t==='p'||n.t==='i')return;if(!G.adj[i]||!G.adj[i].some(([k,ei])=>isInv(G.edges[ei])))return;
+      const j=fltJudge(FLT,n.n,n);if(j==='ok'){FLTSTAT.ok++;tgt.add(i)}else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
+    const E=[];G.edges.forEach(e=>{if(!isInv(e))return;const t=toward?e.b:e.a;if(tgt.has(t))E.push(e)});
+    FACTS.push({h:'条件に当てはまる会社の出資'});
+    E.sort((x,y)=>(isPast(x)?1:0)-(isPast(y)?1:0)||G.adj[toward?y.b:y.a].length-G.adj[toward?x.b:x.a].length);
+    let h=`<p class="ask-who"><b>${toward?'条件に当てはまる会社への出資者':'条件に当てはまる会社の出資先'}</b> <small>(印のある会社${tgt.size}社・出資の線${E.length}本)</small></p>`+fltNote();
+    if(!E.length)return {html:h+'<p>条件に当てはまると確かめられた出資は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
+    h+=`<ul>${E.slice(0,30).map(e=>{const a=toward?e.b:e.a,anchor=new Set([a]);return row(e,anchor).replace('<li>',`<li><small>${toward?'出資先':'出資元'}: <b>${esc(G.nodes[a].n)}</b> ←→ </small>`)}).join('')}</ul>`;
+    if(E.length>30)h+=`<p class="ask-note">ほか${E.length-30}本。会社の名前を入れて聞くと、その会社の分が全部出ます。</p>`;
+    h+=`<p class="ask-note">国・AIの印がある会社だけを対象にしています。印がない会社は、上の「印がない会社の数」のとおり、含まれていません(推測で当てはめていません)。</p>`;
+    return {html:h,ok:true,facts:FACTS.slice(0)};
+  }
+
   /* ---- 答えを作る(opt: AIが読み取った名前の並びと種類) ---- */
   function answer(q,opt){
     index();FACTS=[];opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
     let ents=opt.ents||findEntities(parseFilter(q).length?stripFilterWords(q):q);const intent=opt.intent||intentOf(q);let fz='';
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
+    if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
     if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
     const wantIn=intent==='in_invest',wantOut=intent==='out_invest',wantMove=intent==='move',wantMem=intent==='member',wantDeal=intent==='deal',wantFight=intent==='conflict';
     const A=ents[0],B=ents[1];
@@ -328,7 +354,7 @@
     if(!ents.length)return null;
     return {ents,intent:INTENTS.indexOf(j.intent)>=0?j.intent:'summary'};
   }
-  window.__askTest={answer,aiParse,findEntities,index,intentOf};
+  window.__askTest={answer,aiParse,findEntities,index,intentOf,attrOf,attrs};
 
   function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${EX.map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
 
@@ -353,6 +379,7 @@
 #ask-go{font:inherit;font-weight:700;border:2px solid var(--rule);background:var(--pop);color:var(--pop-ink);border-radius:8px;padding:6px 14px;cursor:pointer}
 .ask-lead{margin:6px 0 10px;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--pop);border-radius:8px;background:var(--bg)}.ask-lead small{display:block;color:var(--muted);font-size:11px}
 .ask-flt{margin:6px 0 10px;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--sun);border-radius:8px;background:var(--bg);font-size:12px}.ask-flt small{display:block;color:var(--muted)}.ask-flt summary{cursor:pointer;color:var(--invest)}
+.ask-ht{border-collapse:collapse;font-size:12px;margin:4px 0;width:100%}.ask-ht th,.ask-ht td{border:1px solid var(--line,#8884);padding:2px 6px;text-align:left}
 .ask-hl{margin:4px 0 0;padding-left:0;list-style:none;font-size:12px}.ask-hl li{padding:3px 0;border:0}
 .ask-foot{font-size:11px;color:var(--muted);padding:0 12px 8px}`;
   function mount(){
