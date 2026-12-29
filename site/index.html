@@ -38079,16 +38079,16 @@ const BOARDLINKS=[
  ["us_GOOGL","us_CRM","link","取締役が共通(ロビン・ワシントン)",2026,"ロビン・ワシントンさん(Robin Washington)は、Alphabet 取締役、Salesforce 社長兼最高執行・財務責任者です。(2026/12/7、Alphabetの委任状(2026/4/24)とSalesforceの委任状(2026/4/16)でも確認)",["goog_proxy","crm_proxy"]]
 ];
 /* 大株主の新しい線(2026/12/28)。米国の委任状の表で確かめた5%超の大株主のうち、図に線がなかった主要企業(AI・半導体)だけに足す。足すだけ・既存の線があれば足さない。出典と%は investsrc.js の行が名前で合って付く */
-const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock'],['asml','BlackRock'],['asml','Capital Research and Management Company'],['skhynix','National Pension Service'],['skhynix','BlackRock']];
+const HOLDNEW=[['nvidia','Vanguard'],['nvidia','BlackRock'],['msft','Vanguard'],['msft','BlackRock'],['asml','BlackRock'],['asml','Capital Research and Management Company'],['skhynix','National Pension Service'],['skhynix','BlackRock'],['samsung','Samsung Life Insurance'],['samsung','National Pension Service'],['samsung','Samsung C&T'],['tencent','Prosus N.V.'],['tencent','Advance Data Services Limited']];
 function applyHoldNew(c,d){
   const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
   const ids=new Set(d.N.map(n=>n.id));
   HOLDNEW.forEach(([co,h])=>{
     if(c!==co)return;
     let n=d.N.find(x=>nmz(x.name)===nmz(h)||nmz(x.name).startsWith(nmz(h)));
-    if(!n){const id='hn_'+nmz(h);if(ids.has(id))return;ids.add(id);n={id,name:h,kind:'o',from:2026,desc:'世界最大級の運用会社。上場企業の大株主として、委任状説明書の表に名前が出ます。',role:'大株主(運用会社)'};d.N.push(n)}
+    if(!n){const id='hn_'+nmz(h);if(ids.has(id))return;ids.add(id);n={id,name:h,kind:'o',from:2026,desc:'この会社の大株主。会社の開示資料(米国は委任状説明書・20-F、韓国はDART、香港は年次報告書)の株主の表に名前が出ます。',role:'大株主'};d.N.push(n)}
     if(d.E.some(e=>e.k==='invest'&&e.a===n.id&&e.b===d.center))return;
-    d.E.push({a:n.id,b:d.center,k:'invest',label:'大株主',since:2026,d:'委任状説明書(SEC)の大株主の表に載っている運用会社。比率は出典のとおり。',src:[],bl:1})
+    d.E.push({a:n.id,b:d.center,k:'invest',label:'大株主',since:2026,d:'会社の開示資料の大株主の表に載っている株主。比率は出典のとおり。',src:[],bl:1})
   });
 }
 function applyBoard(c,d){
