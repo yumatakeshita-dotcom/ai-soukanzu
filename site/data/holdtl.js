@@ -71,6 +71,8 @@ const HT_SHR=[
  ['Dell','マイケル・デル(C種)',36335779,'2025年5月の委任状',18840608,'2026年5月の委任状','創業者。A種は同じ246,834,081株。理由は委任状の表からはわからない。'],
  ['Meta','マーク・ザッカーバーグ(B種)',342606985,'2025年4月の委任状',341215148,'2026年11月の情報書面','創業者・CEO。'],
  ['出光興産','日章興産',127593280,'2025/3/31',109520390,'2026/3/31','有価証券報告書で「主要株主ではなくなった」と注記。'],
+ ['Meta','FMR LLC(A種)',134012721,'2025年4月の委任状',134555687,'2026年4月の委任状','Fidelity系。'],
+ ['Hanmi','クァク・ドンシン氏と家族',52982764,'2024/12/31(監査報告書)',53089817,'2025/12/31','割合は分母の扱いが違う可能性あり。'],
  ['Samsung','National Pension Service',433041739,'2024年末',460135840,'2025年末','5%以上の株主の表。'],
  ['Samsung','Samsung Life Insurance',513535800,'2024年末(特別勘定を含む)',null,'2025年末は割合8.59%のみ(株数は確認できず)',''],
  ['Foxconn','郭台銘',1742198518,'2024/4/2',1739698518,'2026/3/31','2026/3/5に250万株を配偶者に贈与。'],
@@ -93,7 +95,7 @@ function htRenderCmp(){
   return `<div class="htbar">${htSortSel()} ${wsel}</div><p class="note">会社どうしの比べです。割合は各社の最新の開示の数字で、<b>時点が会社ごとに違います</b>。右の「時点」を見て比べてください(分母・基準日・数え方も会社ごとに違います)。</p><table class="ht"><thead><tr><th>会社</th><th>株主</th><th>今の割合</th><th>時点</th><th>推移</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 /* 日本語名と英語名のどちらでも探せるように、同じものの呼び名をまとめる(足すだけ) */
-const HT_ALS=[['ロシュ','roche'],['アラムコ','aramco'],['伊藤忠','itochu'],['野村','nomura'],['出光','idemitsu'],['ジェイソンチャン','jasonchang','jasoncschang','張虔生'],['ヤナイ','yanai','柳井'],['ベゾス','bezos','ジェフベゾス'],['滝崎','takizaki','takemitsutakizaki'],['musk','マスク','キンバルマスク','イーロンマスク'],['トヨタ','toyota'],['京セラ','kyocera'],['東芝','toshiba'],['ソフトバンク','softbank'],['孫正義','masayoshison'],['バンガード','vanguard'],['ブラックロック','blackrock'],['ファーストリテイリング','fastretailing','ユニクロ','uniqlo'],['ニトリ','nitori'],['似鳥'],['キーエンス','keyence','滝崎'],['ニデック','nidec'],['永守','nagamori'],['オービック','obic'],['野田'],['デンソー','denso'],['kddi'],['ルネサス','renesas'],['キオクシア','kioxia'],['サムスン','samsung'],['エヌビディア','nvidia'],['ジェンスン','フアン','huang','jensen'],['ペイジ','page','larrypage'],['ブリン','brin','sergeybrin'],['鴻海','foxconn'],['郭台銘','terrygou'],['マスク','musk','elonmusk'],['ベゾス','bezos'],['アルファベット','alphabet','グーグル','google'],['アップル','apple'],['マイクロソフト','microsoft'],['アマゾン','amazon'],['メタ','meta'],['ザッカーバーグ','zuckerberg'],['テスラ','tesla'],['インテル','intel'],['米国政府','usgovernment','governmentoftheunitedstates'],['ベイン','bain','bcpe'],['ゴールドマン','goldman'],['日本生命','nipponlife'],['tsmc','台積電','台湾積体電路'],['skhynix','skハイニックス'],['skスクエア','sksquare'],['国民年金','nationalpension','nps'],['アリババ','alibaba'],['テンセント','tencent'],['asml'],['ブロードコム','broadcom'],['micron','マイクロン'],['amd'],['oracle','オラクル'],['dell','デル']];
+const HT_ALS=[['fmr','fidelity','フィデリティ'],['ロシュ','roche'],['アラムコ','aramco'],['伊藤忠','itochu'],['野村','nomura'],['出光','idemitsu'],['ジェイソンチャン','jasonchang','jasoncschang','張虔生'],['ヤナイ','yanai','柳井'],['ベゾス','bezos','ジェフベゾス'],['滝崎','takizaki','takemitsutakizaki'],['musk','マスク','キンバルマスク','イーロンマスク'],['トヨタ','toyota'],['京セラ','kyocera'],['東芝','toshiba'],['ソフトバンク','softbank'],['孫正義','masayoshison'],['バンガード','vanguard'],['ブラックロック','blackrock'],['ファーストリテイリング','fastretailing','ユニクロ','uniqlo'],['ニトリ','nitori'],['似鳥'],['キーエンス','keyence','滝崎'],['ニデック','nidec'],['永守','nagamori'],['オービック','obic'],['野田'],['デンソー','denso'],['kddi'],['ルネサス','renesas'],['キオクシア','kioxia'],['サムスン','samsung'],['エヌビディア','nvidia'],['ジェンスン','フアン','huang','jensen'],['ペイジ','page','larrypage'],['ブリン','brin','sergeybrin'],['鴻海','foxconn'],['郭台銘','terrygou'],['マスク','musk','elonmusk'],['ベゾス','bezos'],['アルファベット','alphabet','グーグル','google'],['アップル','apple'],['マイクロソフト','microsoft'],['アマゾン','amazon'],['メタ','meta'],['ザッカーバーグ','zuckerberg'],['テスラ','tesla'],['インテル','intel'],['米国政府','usgovernment','governmentoftheunitedstates'],['ベイン','bain','bcpe'],['ゴールドマン','goldman'],['日本生命','nipponlife'],['tsmc','台積電','台湾積体電路'],['skhynix','skハイニックス'],['skスクエア','sksquare'],['国民年金','nationalpension','nps'],['アリババ','alibaba'],['テンセント','tencent'],['asml'],['ブロードコム','broadcom'],['micron','マイクロン'],['amd'],['oracle','オラクル'],['dell','デル']];
 /* 図にある日本語名と英語名の組(人物・会社)から、呼び名の組を自動で作る。手書きの組(HT_ALS)に足して使う */
 function htAutoAls(){
   if(htAutoAls.c)return htAutoAls.c;
@@ -125,7 +127,19 @@ function htSearchHtml(q){
     if(past.length)out+=`<h3 class="ht-h">今は大株主として載っていない(過去の持ち分だけ): ${past.length}件</h3><p class="note">下の行は、いつの時点の持ち分かを書いてあります。今の大株主の数には入れていません。</p>`+T(past);
   }
   if(cc.length)out+=`<h3 class="ht-h">会社名が合った行: ${cc.length}件</h3>`+T(cc);
+  htLastTxt=htSearchText(q,hh,cc,cm);
+  out+=`<p><button type="button" id="htcopy">この検索結果をテキストでコピー</button> <span class="meta" id="htcopyst"></span></p>`;
   return out;
+}
+let htLastTxt='';
+function htSearchText(q,hh,cc,cm){
+  const L=['【大株主の推移】「'+q+'」の検索結果('+new Date().toLocaleDateString('ja-JP')+'時点の画面。出典は各行の元ページ)'],isNow=r=>r.segs.some(x=>x.k==='今')||!r.segs.some(x=>x.k==='過去');
+  const line=([c,r])=>{const m=cm[c.key+'|'+r.holder];return '・'+c.name+' / '+r.holder+' / '+(m?m.pct+'%'+(m.asof?'('+m.asof+'現在)':'(表の日付は出典を見る)'):'—')+' / '+r.segs.filter(x=>x.k!=='今').map(x=>x.t).join(' ')};
+  const now=hh.filter(([c,r])=>isNow(r)),past=hh.filter(([c,r])=>!isNow(r));
+  if(now.length){L.push('■ 今の大株主として載っている会社('+[...new Set(now.map(([c])=>c.key))].length+'社)');now.forEach(x=>L.push(line(x)))}
+  if(past.length){L.push('■ 今は載っていない(過去の持ち分だけ)');past.forEach(x=>L.push(line(x)))}
+  if(cc.length){L.push('■ 会社名が合った行');cc.forEach(x=>L.push(line(x)))}
+  return L.join('\n');
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
@@ -149,7 +163,7 @@ ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
 <div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htRenderCmp()}</div>`;
-  const hq=document.getElementById('htq');if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else bindHc()});
+  const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
   const hs2=document.getElementById('htsort');if(hs2)hs2.addEventListener('change',e=>{htSort=e.target.value;htRender()});
