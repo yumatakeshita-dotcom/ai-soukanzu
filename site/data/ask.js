@@ -235,6 +235,8 @@
       if(/deal|partner|contract|supplier|customer|cloud|compute|gpu|chips?\b/i.test(q))return 'deal';
       if(/sue|lawsuit|conflict|rival|dispute/i.test(q))return 'conflict';
       return 'summary'}
+    /* 「トヨタ自動車が出資している企業は?」は、トヨタの出資先(out)。「OpenAIに出資している企業は?」(in)とは「が」と「に」で分ける */
+    if(has(/(?:[^誰何]|^)が(?:出資|投資)(?:して|し)(?:いる|た)(?:企業|会社|先|人)/)&&!has(/(?:に|へ)(?:出資|投資)|誰が|何が/))return 'out_invest';
     if(has(/株主|出資者|投資家|出資を受|投資を受|誰が(出資|投資)|出資されて|出資している(企業|会社|人)は|どこから出資|出資元|大株主/))return 'in_invest';
     if(has(/持ち分|持分|持株|持ち株|保有比率/))return 'holding';   /* 人なら本人の持ち分(out)、会社なら株主(in)に、名前が分かってから決める */
     if(has(/出資|投資|買収|保有|持って|持つ|株/))return 'out_invest';
