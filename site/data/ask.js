@@ -27,7 +27,7 @@
   /* 質問の中の名前を探す。長い名前を先に取り、取った部分は消す */
   function findEntities(q){
     const I=index();let s=nz(q);const out=[];
-    Object.keys(ALIAS).forEach(a=>{const k=nz(a);if(s.indexOf(k)>=0&&!out.some(o=>o.key===nz(ALIAS[a]))){out.push({key:nz(ALIAS[a]),pos:s.indexOf(k),via:a});s=s.split(k).join('\u0000'.repeat(k.length))}});
+    Object.keys(ALIAS).forEach(a=>{const k=nz(a);if(s.indexOf(k)>=0&&!I.keys.some(x=>x.length>k.length&&x.indexOf(k)>=0&&s.indexOf(x)>=0&&x!==nz(ALIAS[a]))&&!out.some(o=>o.key===nz(ALIAS[a]))){out.push({key:nz(ALIAS[a]),pos:s.indexOf(k),via:a});s=s.split(k).join('\u0000'.repeat(k.length))}});
     for(const k of I.keys){if(k.length<3&&!/[^\x00-\x7f]/.test(k))continue;
       const p=s.indexOf(k);if(p<0)continue;
       /* 英字だけの短い名前は、単語の途中に出たものを除く */
@@ -75,9 +75,10 @@
     return s?`<small class="ask-src">${cf} 出典: ${s}</small>`:`<small class="ask-src ask-none">出典の記録なし</small>`;
   };
   /* 1行(線1本) */
+  let BADGEINV=false;
   function row(e,set,mode){
     const j=other(e,set),yr=e.y?`${esc(String(e.y).slice(0,4))}年〜`:'時点の記載なし';
-    const own=e.k==='owns'?'<b class="ask-tag ask-hist">保有・買収</b>':'';
+    const own=e.k==='owns'?'<b class="ask-tag ask-hist">保有・買収</b>':(BADGEINV&&(e.k==='invest'||e.k==='invest2')?'<b class="ask-tag ask-hist">出資</b>':'');
     const past=own+(isPast(e)?'<b class="ask-tag ask-past">過去</b>':(hasHist(e)?'<b class="ask-tag ask-hist">過去の持ち分の記載あり</b>':''));
     const memo=[e.l,HIST?(e.ed||e.d||''):clip(e.ed||e.d||'',260)].filter(Boolean).map(esc).join(' / ');
     if(!NOFACT)FACTS.push({n:G.nodes[j].n,t:`${isPast(e)?'過去・':''}${e.y?String(e.y).slice(0,4)+'年〜':'時点の記載なし'}${e.l?'・'+clip(e.l,40):''}・${e.src&&e.src.length?'出典あり':'出典の記録なし'}`});
@@ -208,7 +209,7 @@
 
   /* 名前のない質問(「日本のAI企業に出資しているのは誰」など): 国・AIの印がある会社だけを対象に、出資の線を並べる。印がない会社の数も出す */
   function namelessAnswer(q,intent){
-    const isInvN=e=>isInv(e)||e.k==='owns';
+    const isInvN=e=>isInv(e)||e.k==='owns';BADGEINV=true;
     const toward=!/が(?:出資|投資)(?:して|し)(?:いる|た)(?:企業|会社|先)|(?:出資|投資)している(?:企業|会社|先)/.test(q)||/(?:に|へ)(?:出資|投資)|株主|出資者|投資家|誰が|誰/.test(q);
     FLTSTAT={ok:0,no:0,unk:[]};const tgt=new Set(),seen=new Set();
     const HA=holdAll(),holdNames=new Set();HA.forEach(c=>{holdNames.add(nz(c.name));if(c.en)holdNames.add(nz(c.en))});
@@ -252,20 +253,27 @@
         const names=[nm].concat(en&&/\s/.test(en)?[en]:[]).filter(x=>x.length>=3);if(!names.length)return '';
         const codes=new Set();(A.node.r||[]).forEach(r=>{const c=G.nodes.find(x=>x.t==='c'&&x.n===r[0]);if(c&&c.code)codes.add(c.code)});
         if(!codes.size)return '';
-        L=UPDATES.filter(u=>u.co&&u.co.some(c=>codes.has(c))&&names.some(x=>String(u.t).indexOf(x)>=0)).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5);
-        pnote='この人の名前が文に書いてあり、所属先の会社の記事であるものだけを出しています(同じ名前の別の人の記事を混ぜないため)。';
+        L=UPDATES.filter(u=>u.co&&u.co.some(c=>codes.has(c))&&names.some(x=>String(u.t).indexOf(x)>=0));
+        /* ニュースの見出し(RELNEWS・GNEWS): 氏名(フルネーム)が見出しにそのまま入っているものだけ。姓だけの一致は使わない(キンバル・マスク、ジャック・アルトマンなど別人を混ぜないため)。つながりの少ない人は、所属先の会社名も見出しに入っているものだけ */
+        const known=(A.node&&G.adj[G.nodes.indexOf(A.node)]||[]).length>=8;const cnames=(A.node.r||[]).map(r=>String(r[0])).filter(x=>x.length>=2);
+        const hit=t=>names.some(x=>t.indexOf(x)>=0)&&(known||cnames.some(c=>t.indexOf(c)>=0));
+        const NW=[];try{if(typeof RELNEWS!=='undefined')RELNEWS.forEach(x=>{if(x&&x.t&&hit(x.t))NW.push({d:x.d,t:x.t,src:[x.s||'ニュース',x.u],cf:'報道',news:1})})}catch(e){}
+        try{if(typeof GNEWS!=='undefined')Object.keys(GNEWS).forEach(k=>(GNEWS[k]||[]).forEach(x=>{if(x&&x[1]&&hit(x[1]))NW.push({d:x[0],t:x[1],src:[x[3]||'ニュース',x[2]],cf:'報道',news:1})}))}catch(e){}
+        const seenT=new Set(),seenU=new Set();
+        L=L.concat(NW).sort((a,b)=>String(b.d).localeCompare(String(a.d))).filter(u=>{const k=String(u.t).slice(0,30);const uu=u.src&&u.src[1];if(seenT.has(k)||(uu&&seenU.has(uu)))return false;seenT.add(k);if(uu)seenU.add(uu);return true}).slice(0,5);
+        pnote='氏名がそのまま入っている記事・見出しだけを出しています(姓だけの一致は使わず、同じ名前の別の人を混ぜないため)。見出しは報道ベースです。';
       }else{const code=A.node.code;if(!code)return '';
         L=UPDATES.filter(u=>u.co&&u.co.indexOf(code)>=0).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,5)}
       if(!L.length)return '';
       FACTS.push({h:'最近の動き'});
       const cfOfU=u=>{const m={o:'公式',f:'開示',s:'本人',r:'報道',e:'推定'};if(u.cf)return u.cf;const t=u.src&&u.src[2];return t?(m[t]||t):''};
-      return `<h4>最近の動き<span>${L.length}件</span></h4><p class="ask-note">本体の「毎日の更新記録」にあるものです(新しい順)。${pnote}</p><ul>${L.map(u=>{const cf=cfOfU(u);FACTS.push({n:A.name,t:`${u.d}・${String(u.t).slice(0,60)}`});
+      return `<h4>最近の動き<span>${L.length}件</span></h4><p class="ask-note">${pnote?'本体の「毎日の更新記録」とニュースの見出しにあるものです(新しい順)。':'本体の「毎日の更新記録」にあるものです(新しい順)。'}${pnote}</p><ul>${L.map(u=>{const cf=cfOfU(u);FACTS.push({n:A.name,t:`${u.d}・${String(u.t).slice(0,60)}`});
         const sr=u.src&&u.src[1]?`<small class="ask-src">出典: <a href="${esc(u.src[1])}" target="_blank" rel="noopener">${esc(u.src[0]||'出典')}</a></small>`:'<small class="ask-src">出典の記録なし</small>';
         return `<li><small>${esc(u.d)}</small> ${cf?`<b class="ask-tag ask-hist">${esc(cf)}</b> `:'<b class="ask-tag ask-past">確かさの記録なし</b> '}${esc(u.t)}${sr}</li>`}).join('')}</ul>`}catch(e){return ''}}
 
   /* ---- 答えを作る(opt: AIが読み取った名前の並びと種類) ---- */
   function answer(q,opt){
-    index();FACTS=[];opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
+    index();FACTS=[];BADGEINV=false;opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
     let ents=opt.ents||findEntities(parseFilter(q).length?stripFilterWords(q):q);const intent=opt.intent||intentOf(q);let fz='';
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
