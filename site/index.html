@@ -35967,7 +35967,10 @@ DATA.samsung=mk('samsung',[
  {id:'samsung',name:'Samsung Electronics',kind:'c',from:1969,desc:'韓国の電機・半導体の最大手。メモリ(DRAM・HBM)で世界首位級で、受託製造(ファウンドリ)ではTSMCを追います。'},
  {id:'leejy',name:'李在鎔(イ・ジェヨン)',kind:'p',from:1991,role:'会長',desc:'2022年10月から会長。サムスン創業家の3代目。'},
  {id:'skhynix',name:'SK hynix',kind:'o',from:2012,role:'競合(メモリ)',desc:'HBMで先行するライバル。'},
- {id:'tsmc',name:'TSMC',kind:'o',from:1987,role:'競合(受託製造)',desc:'受託製造の最大のライバル。'}
+ {id:'tsmc',name:'TSMC',kind:'o',from:1987,role:'競合(受託製造)',desc:'受託製造の最大のライバル。'},
+ {id:'samlife',name:'Samsung Life Insurance(サムスン生命)',kind:'i',from:1989,role:'筆頭株主 8.6%(2025年末)',desc:'普通株の筆頭株主で、8.6%(5億832万株)。2021年4月、創業者イ・ゴンヒ氏の相続の手続きが終わって、サムスン生命が「最大株主」になったと会社が発表しました。(2026/12/29、会社の株主総会資料で確認)',src:['sec_agm26']},
+ {id:'nps',name:'韓国 国民年金公団(NPS)',kind:'i',from:1988,role:'大株主 7.8%(2025年末)',desc:'韓国政府の年金基金。普通株の2位の株主で、7.8%(4億6,014万株)。(2026/12/29、会社の株主総会資料で確認)',src:['sec_agm26']},
+ {id:'samct',name:'Samsung C&T',kind:'i',from:1963,role:'大株主 5.0%(2025年末)',desc:'サムスングループの建設・商社の会社。普通株の3位の株主で、5.0%(2億9,882万株)。(2026/12/29、会社の株主総会資料で確認)',src:['sec_agm26']}
 ],[
  {a:'skhynix',b:'samsung',k:'conflict',label:'HBMで競争'},{a:'tsmc',b:'samsung',k:'conflict',label:'受託製造で競争'},
  {a:'nvidia',b:'samsung',k:'deal',label:'HBM4・GPU5万基',since:2025,d:'2025年10月、次世代メモリHBM4の供給を協議と報道。サムスンも社内のAI工場用にNvidia GPUを5万基買うと表明。',src:['krmem']},
@@ -35981,7 +35984,7 @@ DATA.skhynix=mk('skhynix',[
  {id:'skhynix',name:'SK hynix',kind:'c',from:2012,desc:'韓国のメモリ大手。AI用の高速メモリHBMで先行し、Nvidiaの主な供給元です。2026年分のHBMはNvidia向けに売り切れたと報じられています。'},
  {id:'kwak',name:'郭魯正(クァク・ノジョン)',kind:'p',from:1994,role:'CEO',desc:'2022年からCEO。'},
  {id:'chey',name:'崔泰源(チェ・テウォン)',kind:'i',from:2012,role:'SKグループ会長',desc:'2012年にハイニックスを買収してSKグループに入れました。'},
- {id:'skgroup',name:'SKグループ(SKスクエア)',kind:'i',from:2012,role:'筆頭株主 約20%',desc:'持株会社SKスクエアを通じて約20%を持ちます。'},
+ {id:'skgroup',name:'SKグループ(SKスクエア)',kind:'i',from:2012,role:'筆頭株主 20.00%(2026/9/30)',desc:'持株会社SKスクエアを通じて持ちます。SEC提出の6-Kで、2026年9月30日時点でSK Squareが1億4,610万株(20.00%)、特別関係者を含めて1億4,613万株(20.00%)。2025年末は20.07%でした。(2026/12/29、6-Kで確認)',src:['hy_6k26']},
  {id:'kioxia',name:'キオクシア',kind:'o',from:2018,role:'出資',desc:'2018年にベインキャピタル連合の一員として出資。'},
  {id:'samsung',name:'Samsung',kind:'o',from:1969,role:'競合',desc:'メモリの最大のライバル。'}
 ],[
@@ -36592,6 +36595,8 @@ Object.assign(DS,{
  dl_gtc25:['Delta「NVIDIA GTC 2025で、AIデータセンター向けの電源・冷却を発表」(2025/3/20)','https://www.deltaww.com/en-US/news/39632','o'],
  ts_20f26:['TSMC 2025年度 年次報告書(20-F、SEC、2026/4/16)。大株主・子会社と関連会社の持ち株比率','https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm','f'],
  qt_sh25:['Quanta Computer 大株主の一覧(2025/4/15時点。公式サイト)','https://www.quantatw.com/Quanta/english/corporategovernance/shareholders.aspx','o'],
+ sec_agm26:['Samsung電子 株主総会の参考資料 2026(2025年末の大株主)','https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_SEC_AGMReferenceMaterial_02_vF.pdf','o'],
+ hy_6k26:['SK hynix 6-K(2026/9/30時点の最大株主。SEC提出)','https://www.sec.gov/Archives/edgar/data/2120882/000119312526461909/d166755d6k.htm','f'],
  hh_ar25:['鴻海 2025年 年次報告書(2026/5。再投資している会社の持ち株比率)','https://image.honhai.com/upload/202605/financy_by_year/2025_Annual_Report_20260523_7728.pdf','o'],
  sharp_ir:['シャープ 株主の構成(2026/9/30時点。主要な株主)','https://global.sharp/corporate/ir/stock_bond/stockholder/','o'],
  wy_ar25:['Wiwynn 2025年 年次報告書(大株主・Wistronの持ち株比率)','https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2026_Annual_Report_EN.pdf','o'],

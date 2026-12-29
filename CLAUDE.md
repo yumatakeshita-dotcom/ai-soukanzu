@@ -168,3 +168,4 @@ docs/                 移行メモなど
 - ニュースの元記事リンクの週1確認(2026/12/28追加): 毎日のリンク直し(9:47)の手順に、月曜だけ `python3 scripts/link_check_weekly.py` を足す(新しい定期タスクは作らない)。無作為に150件を開き、404・410の元記事を `inbox/linkcheck/日付.md` に印として書く。見出しは消さない・データは書き換えない
 
 - 止まった日の取り戻し(2026/12/28追加): 毎日更新の最後に `python3 scripts/catchup_days.py --next` を動かし、出た日を1日・最大5件だけ、出典を開いて確かめたものに限って足す。終えたら `--done 日付 --note 件数`。新しい定期タスクは作らない。`docs/catchup_days.md`
+- 韓国2社の仕上げ(2026/12/29追加): Samsung・SK hynix の2026年7〜9月の決算(増減と理由)は earnings.js に入っていた(公式発表で確認済み)。大株主を足した: Samsung=Samsung Life 8.6%・国民年金公団7.8%・Samsung C&T 5.0%(2025年末、株主総会資料)、SK hynix=SK Square 20.00%(2026/9/30、SECの6-K)。出典キーは sec_agm26・hy_6k26
