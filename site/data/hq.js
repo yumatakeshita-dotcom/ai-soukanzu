@@ -205,6 +205,10 @@ const HQ=[
 ["Tencent", "中国", "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf", "年次報告書(グループ本社: 深圳。登記上の事務所はケイマン諸島)"],
 ["NAVER", "韓国", "https://www.navercorp.com/en/company/about", "公式サイト(本社: 京畿道城南市)"],
 ["Kakao", "韓国", "https://www.kakaocorp.com/ir/wayToCome?lang=en", "公式IR(本社: 済州特別自治道済州市)"],
-["Xiaomi", "中国", "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf", "年次報告書(本社: 北京。登記上の事務所はケイマン諸島)"]
+["Xiaomi", "中国", "https://ir.mi.com/system/files-encrypted/nasdaq_kms/assets/2026/04/28/5-29-08/Xiaomi%202025%20AR_EN.pdf", "年次報告書(本社: 北京。登記上の事務所はケイマン諸島)"],
+["Accel", "米国", "https://reports.adviserinfo.sec.gov/reports/ADV/331435/PDF/331435.pdf", "SEC提出のForm ADV(主たる事務所: カリフォルニア州パロアルト)。公式サイトの連絡先ページも同じ"],
+["Thrive Capital", "米国", "https://reports.adviserinfo.sec.gov/reports/ADV/162771/PDF/162771.pdf", "SEC提出のForm ADV(主たる事務所: ニューヨーク)"],
+["Lux Capital", "米国", "http://luxcapital.com/about", "公式サイト(ニューヨーク・メンロパーク)。創業の地はニューヨーク"],
+["Vanguard", "米国", "https://reports.adviserinfo.sec.gov/reports/ADV/105958/PDF/105958.pdf", "SEC提出のForm ADV(主たる事務所: ペンシルベニア州モルバーン)"],
 ];
 const HQ_DATE='2026/12/29';
