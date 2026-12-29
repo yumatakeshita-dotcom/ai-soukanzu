@@ -12,6 +12,23 @@ const CM_KLAB={member:'在籍',invest:'出資',invest2:'出資',owns:'保有',go
 const CM_KCOL={member:'var(--active)',invest:'var(--invest)',invest2:'var(--invest)',owns:'var(--org)',govern:'var(--org)',deal:'var(--deal)',uses:'var(--uses)',from:'var(--left)',moved:'var(--left)',conflict:'var(--conflict)',link:'var(--muted)'};
 const cmEsc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
+/* ---- 向きが逆の疑いのある出資の線(2026/12/29追加。質問欄・出資の一覧・本体の相関図が同じ決まりを使う) ----
+   元のデータは書き換えない。出典のない出資の線のうち、(N)相手が株主名簿の名義(信託口・カストディなど) (R2)逆の向きに出典つきの線がある
+   (R3)逆の向きの線もあり相手がVC (R4)相手がVCで自分は出資者でない、ものに e.rv(N/R2/R3/R4)を付ける。出典つきの線は付けない */
+const CM_REV_WHY={N:'相手は株主名簿の名義(信託口・カストディなど)で、出資先ではなく株主側の記載の可能性があります',R2:'逆の向きに出典つきの線があり、この向きには出典がありません',R3:'逆の向きの線もあり、相手が出資者(VC)の側とみられます',R4:'相手が出資者(VC)の側とみられ、この向きには出典がありません'};
+const CM_REV_NOM=/(信託口|カストディ|Custody Bank|Master Trust|Trust & Banking|Nominee|ノミニー|Securities Co\.? ?Ltd)/i;
+const CM_REV_VC=/(Founders Fund|Ventures?\b|Venture Capital|Capital\b|\bFund\b|ファンド|キャピタル|Partners\b|Equity|Accel$|Sequoia|Lightspeed|Andreessen|Y Combinator)/i;
+function cmMarkRev(G){
+  const nz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s・.,()（）\-]/g,'');
+  const inv=G.edges.filter(e=>e.k==='invest'||e.k==='invest2'),key={};
+  inv.forEach(e=>{(key[e.a+'>'+e.b]=key[e.a+'>'+e.b]||[]).push(e)});
+  const hs=e=>!!(e.src&&e.src.length);
+  inv.forEach(e=>{e.rv='';if(hs(e))return;const A=G.nodes[e.a],B=G.nodes[e.b],rev=key[e.b+'>'+e.a]||[];let w='';
+    if(CM_REV_NOM.test(B.n))w='N';
+    else if(rev.some(hs))w='R2';
+    else if(rev.length&&CM_REV_VC.test(B.n)&&!CM_REV_VC.test(A.n))w='R3';
+    else if(!rev.length&&A.t==='c'&&B.t!=='p'&&CM_REV_VC.test(B.n)&&!CM_REV_VC.test(A.n)&&nz(B.n).indexOf(nz(A.n).slice(0,4))<0&&(G.adj[e.b]||[]).some(([j,ei])=>{const x=G.edges[ei];return x.a===e.b&&(x.k==='invest'||x.k==='invest2')}))w='R4';
+    if(w)e.rv=w})}
 /* 会社ごとの相関図を1つの大きな図にまとめる(同じ人・同じ会社は1つの点に) */
 function cmBuild(){
   if(CG)return CG;

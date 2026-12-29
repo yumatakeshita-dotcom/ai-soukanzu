@@ -17,20 +17,7 @@
   const kindOf=n=>n.t==='p'?'人':(n.code?'会社':'団体・会社');
 
   /* ---- 向きが逆の疑いのある出資の線(2026/12/29追加)。元のデータは書き換えず、線に rv(理由の番号)を付けて、出資先・出資者の一覧から除く。除いた線は答えの終わりに理由つきで出す ---- */
-  const REV_WHY={N:'相手は株主名簿の名義(信託口・カストディなど)で、出資先ではなく株主側の記載の可能性があります',R2:'逆の向きに出典つきの線があり、この向きには出典がありません',R3:'逆の向きの線もあり、相手が出資者(VC)の側とみられます',R4:'相手が出資者(VC)の側とみられ、この向きには出典がありません'};
-  const REV_NOM=/(信託口|カストディ|Custody Bank|Master Trust|Trust & Banking|Nominee|ノミニー|Securities Co\.? ?Ltd)/i;
-  const REV_VC=/(Founders Fund|Ventures?\b|Venture Capital|Capital\b|\bFund\b|ファンド|キャピタル|Partners\b|Equity|Accel$|Sequoia|Lightspeed|Andreessen|Y Combinator)/i;
-  function markRev(G){
-    const inv=G.edges.filter(e=>e.k==='invest'||e.k==='invest2'),key={};
-    inv.forEach(e=>{(key[e.a+'>'+e.b]=key[e.a+'>'+e.b]||[]).push(e)});
-    const hs=e=>!!(e.src&&e.src.length);
-    inv.forEach(e=>{if(hs(e))return;const A=G.nodes[e.a],B=G.nodes[e.b],rev=key[e.b+'>'+e.a]||[];let w='';
-      if(REV_NOM.test(B.n))w='N';
-      else if(rev.some(hs))w='R2';
-      else if(rev.length&&REV_VC.test(B.n)&&!REV_VC.test(A.n))w='R3';
-      else if(!rev.length&&A.t==='c'&&B.t!=='p'&&REV_VC.test(B.n)&&!REV_VC.test(A.n)&&nz(B.n).indexOf(nz(A.n).slice(0,4))<0&&(G.adj[e.b]||[]).some(([j,ei])=>{const x=G.edges[ei];return x.a===e.b&&(x.k==='invest'||x.k==='invest2')}))w='R4';
-      if(w)e.rv=w});
-  }
+  const REV_WHY=CM_REV_WHY,REV_NOM=CM_REV_NOM,REV_VC=CM_REV_VC,markRev=cmMarkRev;   /* 決まりは data/common.js(質問欄・出資の一覧・本体で共通) */
   function index(){
     if(IDX)return IDX;G=cmBuild();
     try{if(typeof invApplySrc==='function')invApplySrc(G)}catch(e){}
