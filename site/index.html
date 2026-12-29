@@ -35905,7 +35905,10 @@ DATA.tsmc=mk('tsmc',[
  {id:'chang',name:'モリス・チャン(張忠謀)',kind:'p',from:1987,to:2018,founder:1,role:'創業者',desc:'1987年にTSMCを創業。2018年に引退しました。'},
  {id:'liu',name:'マーク・リウ(劉徳音)',kind:'p',from:1993,to:2024,role:'元会長',desc:'2018年から会長。2024年6月に退任しました。'},
  {id:'wei',name:'C.C.ウェイ(魏哲家)',kind:'p',from:1998,role:'会長兼CEO',desc:'2018年からCEO、2024年6月から会長も兼ねます。2026年6月の株主総会でもAI向けの需要は強いと説明しています。'},
- {id:'ndf',name:'台湾 国家発展基金',kind:'i',from:1987,role:'大株主 約6%',desc:'台湾政府(行政院)の基金。設立時からの大株主です。'},
+ {id:'ndf',name:'台湾 国家発展基金',kind:'i',from:1987,role:'大株主 6.38%(2026/2/28)',desc:'台湾政府(行政院)の基金。設立時からの大株主です。20-F(2025年度)の大株主の表で、5%以上を持つのはこの基金だけで、6.38%(16億5,371万株)。取締役・役員全体では0.23%。(2026/12/29、20-Fで確認)',src:['ts_20f26']},
+ {id:'vis',name:'VIS(世界先進積体電路)',kind:'o',from:1994,role:'関連会社 約27.6%',desc:'1994年にTSMC・台湾の経済部などが設立した半導体の製造会社(台湾の店頭市場に上場)。2004年にDRAMをやめ、受託製造専業に。TSMCは2024年10月の増資で株を買い増し、2026年2月28日時点で約27.6%を持つ。(2026/12/29、20-Fで確認)',src:['ts_20f26']},
+ {id:'guc',name:'GUC(創意電子)',kind:'o',from:2003,role:'関連会社 約34.8%',desc:'半導体の設計サービスの会社(台湾証券取引所に上場)。TSMCは2003年1月に52.0%を取得し、2026年2月28日時点で約34.8%を持つ。(2026/12/29、20-Fで確認)',src:['ts_20f26']},
+ {id:'ssmc',name:'SSMC(シンガポール)',kind:'o',from:1999,role:'関連会社 約38.8%',desc:'Systems on Silicon Manufacturing Company。シンガポールの合弁の製造会社で、2000年12月に量産開始。TSMCは2026年2月28日時点で約38.8%を持つ。(2026/12/29、20-Fで確認)',src:['ts_20f26']},
  {id:'jasm',name:'JASM(熊本)',kind:'o',from:2021,role:'日本の子会社 約86.5%',desc:'2021年に設立した日本の製造子会社。熊本県菊陽町に第1工場(2024年末に量産開始)。2026年10月、第2工場を3nmに変える計画が経済産業省に認められ、2028年末までの生産開始をめざします。'},
  {id:'tsmcaz',name:'TSMC Arizona',kind:'o',from:2020,role:'米国の工場',desc:'米国アリゾナ州の工場。2025年3月に米国への投資を合計1,650億ドルに増やすと表明しました。'},
  {id:'esmc',name:'ESMC(ドレスデン)',kind:'o',from:2023,role:'ドイツの合弁 70%',desc:'ドイツ・ドレスデンの合弁会社。Bosch・Infineon・NXPが各10%を持ちます。'},
@@ -35918,6 +35921,9 @@ DATA.tsmc=mk('tsmc',[
  {a:'broadcom',b:'tsmc',k:'deal',label:'各社の自社チップ',since:2016,d:'Broadcomが設計するGoogleのTPUや、OpenAI・Metaの自社チップを製造。',src:['tsmcir']},
  {a:'asml',b:'tsmc',k:'deal',label:'EUV装置',since:2019,d:'最先端の工程に欠かせないEUV露光装置をASMLから買っています。',src:['asmlft']},
  {a:'tel',b:'tsmc',k:'deal',label:'製造装置',since:2021,d:'JASMを含む工場に製造装置を納めています。',src:['tsmcir']},
+ {a:'tsmc',b:'vis',k:'owns',label:'約27.6%',since:1994,d:'TSMCの20-F(2025年度)に、2026年2月28日時点で約27.6%を持つとある。(2026/12/29確認)',src:['ts_20f26']},
+ {a:'tsmc',b:'guc',k:'owns',label:'約34.8%',since:2003,d:'TSMCの20-F(2025年度)に、2026年2月28日時点で約34.8%を持つとある(2003年に52.0%を取得)。(2026/12/29確認)',src:['ts_20f26']},
+ {a:'tsmc',b:'ssmc',k:'owns',label:'約38.8%',since:1999,d:'TSMCの20-F(2025年度)に、2026年2月28日時点で約38.8%を持つとある。(2026/12/29確認)',src:['ts_20f26']},
  {a:'tsmc',b:'jasm',k:'owns',label:'約86.5%'},{a:'tsmc',b:'tsmcaz',k:'owns',label:'100%'},{a:'tsmc',b:'esmc',k:'owns',label:'70%'},
  {a:'wei',b:'chang',k:'link',label:'後継'}
 ],
@@ -36193,18 +36199,26 @@ DATA.smic=mk('smic','SMIC(中芯国際)',[
 
 DATA.foxconn=mk('foxconn','Foxconn(鴻海 / Hon Hai)',[
  {id:'foxconn',name:'Foxconn(鴻海・Hon Hai Technology Group)',kind:'c',from:1974,desc:'台湾の電子機器の受託製造の最大手(台湾証券取引所 2317)。AIサーバーの組み立ても大きく手がけます。2025年11月、OpenAIとAIデータセンター用の機器を共同で設計し、米国で作れるようにする協力を発表しました(購入の約束や金額はなし)。2026年11月の月次売上は1兆2,608億台湾ドルで、前年の同じ月より49.3%増(台湾証券取引所のオープンデータ。2026/12/29に確認)。',src:['tw_open']},
- {id:'liuyw',name:'リュウ・ヤンウェイ(劉揚偉)',kind:'p',from:2019,role:'会長',desc:'会長(Chairman)。2026年5月23日付の会社統治報告書の役員欄で確認。',src:['fx_gov']}
+ {id:'liuyw',name:'リュウ・ヤンウェイ(劉揚偉)',kind:'p',from:2019,role:'会長',desc:'会長(Chairman)。2026年5月23日付の会社統治報告書の役員欄で確認。',src:['fx_gov']},
+ {id:'sharp',name:'シャープ',kind:'o',from:2016,role:'関連会社(合計34.12%)',desc:'2016年に鴻海が買収した日本の電機メーカー。鴻海の2025年の年次報告書で、鴻海の持ち分22.32%に、子会社などの保有11.80%を足して合計34.12%(2026/9/30のシャープの発表でも、鴻海22.32%とFoxconn (Far East) 11.81%が上位)。(2026/12/29、両社の公式資料で確認)',src:['hh_ar25','sharp_ir']},
+ {id:'foxtron',name:'Foxtron Vehicle Technologies',kind:'o',from:2025,role:'関連会社(合計46.00%)',desc:'鴻海の電気自動車の会社。年次報告書で、鴻海の持ち分45.37%に役員などの保有0.63%を足して合計46.00%。(2026/12/29、鴻海の2025年の年次報告書で確認)',src:['hh_ar25']},
+ {id:'ennoconn',name:'Ennoconn',kind:'o',from:2025,role:'関連会社(合計25.21%)',desc:'産業用コンピューターの会社。鴻海の持ち分0.35%に、役員などの保有24.86%を足して合計25.21%。(2026/12/29、鴻海の2025年の年次報告書で確認)',src:['hh_ar25']}
 ],[
  {a:'foxconn',b:'openai',k:'deal',label:'AI機器を共同設計(拘束力なし)',since:2025,d:'2025年11月20〜21日に両社が発表。ラックの共同設計、米国の供給網づくり、ケーブル・ネットワーク・冷却・電源など部品の米国生産が柱。この最初の合意には購入の約束や金額の義務はなく、OpenAIは早期に評価でき、購入の選択権を持つ。(2026/12/29、OpenAIと Foxconn の発表で確認)',src:['fx_oai','fx_oaif']},
- {a:'foxconn',b:'nvidia',k:'deal',label:'ヒューストンでAIスーパーコンピューターを製造',since:2025,d:'2025年4月14日のNVIDIAの発表で、テキサス州ヒューストンでFoxconnがNVIDIAのAIスーパーコンピューターの製造工場を作り、量産は12〜15か月で立ち上がる見込みと説明。2024年6月のNVIDIAの発表では、Hon Haiの会長が「自社のサーバーに最新のBlackwellを使い、NVIDIAに重要な部品も供給している」と述べた。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx','fx_nv24']}
+ {a:'foxconn',b:'nvidia',k:'deal',label:'ヒューストンでAIスーパーコンピューターを製造',since:2025,d:'2025年4月14日のNVIDIAの発表で、テキサス州ヒューストンでFoxconnがNVIDIAのAIスーパーコンピューターの製造工場を作り、量産は12〜15か月で立ち上がる見込みと説明。2024年6月のNVIDIAの発表では、Hon Haiの会長が「自社のサーバーに最新のBlackwellを使い、NVIDIAに重要な部品も供給している」と述べた。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx','fx_nv24']},
+ {a:'foxconn',b:'sharp',k:'owns',label:'合計34.12%',since:2016,d:'鴻海の2025年の年次報告書で、Sharp Corporationの14,490万株(22.32%)を直接持ち、子会社などの保有分を足して合計34.12%。シャープの発表(2026/9/30)でも筆頭株主。(2026/12/29確認)',src:['hh_ar25','sharp_ir']},
+ {a:'foxconn',b:'foxtron',k:'owns',label:'合計46.00%',since:2025,d:'鴻海の2025年の年次報告書の再投資先の一覧による。(2026/12/29確認)',src:['hh_ar25']},
+ {a:'foxconn',b:'ennoconn',k:'owns',label:'合計25.21%(うち直接0.35%)',since:2025,d:'鴻海の2025年の年次報告書の再投資先の一覧による。直接の持ち分は0.35%で、残りは役員などの保有。(2026/12/29確認)',src:['hh_ar25']}
 ],{EN:{liuyw:'Young Liu'},WEB:{foxconn:'https://www.foxconn.com'},WIKI:{foxconn:'https://en.wikipedia.org/wiki/Foxconn'}});
 
 DATA.quanta=mk('quanta','Quanta Computer(廣達)',[
  {id:'quanta',name:'Quanta Computer(廣達電脳)',kind:'c',from:1988,desc:'台湾のノートPC・サーバーの受託製造の大手(台湾証券取引所 2382)。クラウド大手向けのAIサーバーが主力のひとつです。2026年11月の月次売上は3,702億台湾ドルで、前年の同じ月より91.9%増。会社が台湾証券取引所に出した備考欄の理由は「製品構成の変更」(原文: 產品組合變更)のみで、中身の説明はありません。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
  {id:'barrylam',name:'バリー・ラム(林百里)',kind:'p',from:1988,founder:1,role:'創業者・会長',desc:'創業者で会長。会社の経営陣のページで「Founder & Chairman」と確認。',src:['qt_exec']},
- {id:'ccleung',name:'C.C.リョン(梁次震)',kind:'p',from:2025,role:'副会長兼社長',desc:'副会長(Vice Chairman)兼社長(President)。会社の経営陣のページで確認。',src:['qt_exec']}
+ {id:'ccleung',name:'C.C.リョン(梁次震)',kind:'p',from:2025,role:'副会長兼社長',desc:'副会長(Vice Chairman)兼社長(President)。会社の経営陣のページで確認。',src:['qt_exec']},
+ {id:'cianyu',name:'Cianyu Investment(Quantaの筆頭株主)',kind:'i',from:2025,role:'筆頭株主 14.82%(2025/4/15)',desc:'Quantaの大株主の一覧(公式サイト)で1位。572,401,374株、14.82%。(2026/12/29確認)',src:['qt_sh25']}
 ],[
- {a:'quanta',b:'nvidia',k:'link',label:'NVIDIAの発表にラム会長がコメント(2024/6)',since:2024,d:'2024年6月2日のNVIDIAの発表(コンピューター業界各社とAIの工場・データセンターを作る)に、Quantaのバリー・ラム会長の「QuantaはNVIDIAとともにこの旅に加わる」というコメントが載った。ただし同じ発表のシステム納入メーカーの一覧にはQuantaの名前はない。取引の中身は公式の書類では確かめられていない。(2026/12/29、NVIDIAの発表で確認)',src:['nv_comp24']}
+ {a:'quanta',b:'nvidia',k:'link',label:'NVIDIAの発表にラム会長がコメント(2024/6)',since:2024,d:'2024年6月2日のNVIDIAの発表(コンピューター業界各社とAIの工場・データセンターを作る)に、Quantaのバリー・ラム会長の「QuantaはNVIDIAとともにこの旅に加わる」というコメントが載った。ただし同じ発表のシステム納入メーカーの一覧にはQuantaの名前はない。取引の中身は公式の書類では確かめられていない。(2026/12/29、NVIDIAの発表で確認)',src:['nv_comp24']},
+ {a:'barrylam',b:'quanta',k:'invest',label:'株式10.76%(2025/4/15)',since:2025,d:'Quantaの大株主の一覧(公式サイト)で2位。415,738,138株、10.76%。5%を超える株主はこの人とCianyu Investmentの2つ(2025年は変更なしと記載)。(2026/12/29確認)',src:['qt_sh25']}
 ],{EN:{barrylam:'Barry Lam',ccleung:'C.C. Leung'},WEB:{quanta:'https://www.quantatw.com'},WIKI:{quanta:'https://en.wikipedia.org/wiki/Quanta_Computer'}});
 
 DATA.mediatek=mk('mediatek','MediaTek(聯發科)',[
@@ -36220,7 +36234,8 @@ DATA.wistron=mk('wistron','Wistron(緯創)',[
  {id:'simonlin',name:'サイモン・リン(林憲銘)',kind:'p',from:2024,role:'会長兼CSO',desc:'会長(Chairman)兼最高戦略責任者(CSO)。役員の一覧(任期2024/5/30〜)で確認。',src:['ws_gov']},
  {id:'jefflin',name:'ジェフ・リン(Jeff Lin)',kind:'p',from:2024,role:'社長兼CEO',desc:'社長(President)兼CEO、取締役。役員の一覧(任期2024/5/30〜)で確認。',src:['ws_gov']}
 ],[
- {a:'wistron',b:'nvidia',k:'deal',label:'テキサス州でNVIDIAのAIサーバーを製造',since:2025,d:'2025年4月14日のNVIDIAの発表で、テキサス州(当時はダラスと説明)にWistronの製造工場を作る計画。2026年7月21日のNVIDIAの発表では、フォートワースの工場が開所し、GB300 Grace Blackwell Ultraを作り、今後Vera Rubinも作る。投資額は7億ドル。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx','ws_ftw']}
+ {a:'wistron',b:'nvidia',k:'deal',label:'テキサス州でNVIDIAのAIサーバーを製造',since:2025,d:'2025年4月14日のNVIDIAの発表で、テキサス州(当時はダラスと説明)にWistronの製造工場を作る計画。2026年7月21日のNVIDIAの発表では、フォートワースの工場が開所し、GB300 Grace Blackwell Ultraを作り、今後Vera Rubinも作る。投資額は7億ドル。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx','ws_ftw']},
+ {a:'wistron',b:'wiwynn',k:'owns',label:'Wiwynnの筆頭株主 35.46%',since:2012,d:'Wistronの年次報告書(2026/3/31時点)で、Wiwynnの6,589万5,129株(35.46%)を持つ。役員の間接保有4.69%を足すと40.15%。Wiwynnの年次報告書の大株主の表でも1位。(2026/12/29、両社の年次報告書で確認)',src:['ws_ar25','wy_ar25']}
 ],{EN:{simonlin:'Simon Lin',jefflin:'Jeff Lin'},WEB:{wistron:'https://www.wistron.com'},WIKI:{wistron:'https://en.wikipedia.org/wiki/Wistron'}});
 
 DATA.wiwynn=mk('wiwynn','Wiwynn(緯穎)',[
@@ -36229,7 +36244,7 @@ DATA.wiwynn=mk('wiwynn','Wiwynn(緯穎)',[
  {id:'wlin',name:'ウィリアム・リン',kind:'p',from:2024,role:'社長兼CEO',desc:'取締役で、社長(President)兼CEO。2026年の株主総会の議事録の役員欄で確認。NVIDIAの2024年6月の発表でも、社長として「GB200とMGXの液冷AIサーバーを作る」とコメント。',src:['wy_agm26','nv_comp24']}
 ],[
  {a:'wiwynn',b:'nvidia',k:'deal',label:'NVIDIAの技術でAIサーバーを製造',since:2024,d:'2024年6月2日のNVIDIAの発表で、AIシステムを納める会社の一つとして名前が載り、社長のウィリアム・リン氏が「NVIDIA Grace BlackwellとMGXの液冷AIサーバーを作る」とコメント。(2026/12/29、NVIDIAの発表で確認)',src:['nv_comp24']},
- {a:'wistron',b:'wiwynn',k:'link',label:'グループ会社(取締役にWistronの代表)',since:2012,d:'2026年の株主総会の議事録に、Wistronの取締役・役員を兼ねる取締役が複数いる。(2026/12/29、議事録で確認)',src:['wy_agm26']}
+ {a:'wistron',b:'wiwynn',k:'owns',label:'筆頭株主 35.46%(役員の分を足すと40.15%)',since:2012,d:'Wiwynnの2025年の年次報告書の大株主の表で、Wistronが1位の6,589万5,129株(35.46%)。Wistronの年次報告書(2026/3/31時点)では、Wistronの持ち分35.46%に取締役・役員の間接保有4.69%を足して40.15%。取締役会にもWistronの代表が入っている(2026年の株主総会の議事録)。(2026/12/29、両社の年次報告書で確認。前の記述「グループ会社」に持ち株の割合を足した)',src:['wy_ar25','ws_ar25','wy_agm26']}
 ],{EN:{ehong:'Emily Hong',wlin:'William Lin'},WEB:{wiwynn:'https://www.wiwynn.com'},WIKI:{wiwynn:'https://en.wikipedia.org/wiki/Wiwynn'}});
 
 DATA.ase=mk('ase','ASE(日月光投控)',[
@@ -36239,6 +36254,7 @@ DATA.ase=mk('ase','ASE(日月光投控)',[
  {id:'spil',name:'SPIL(矽品精密工業)',kind:'o',from:2018,role:'子会社',desc:'ASEグループの後工程の会社。20-Fの子会社の一覧で持ち株100%の完全子会社。役員表にSPILの会長兼社長が載る。',src:['ase_20f']}
 ],[
  {a:'ase',b:'spil',k:'owns',label:'完全子会社(持ち株100%)',since:2018,d:'ASEの20-F(2025年度、2026/4/1提出)の子会社の一覧で、SPILは持ち株100%(議決権も100%)。2018年4月30日の株式交換で、ASEとSPILは持ち株会社ASEHの完全子会社になった。役員表にもSPILの会長兼社長が載る。(2026/12/29、20-Fの本文で確認)',src:['ase_20f']},
+ {a:'jcchang',b:'ase',k:'invest',label:'実質21.35%',since:2018,d:'ASEの20-F(2025年度)の大株主の表で、5%を超えるのはジェイソン・チャン会長だけ。ASE Enterprises・Aintree・JC Holdings・Value Tower(いずれも本人と家族の保有会社・信託)と本人名義を合わせて9億5,110万株、実質21.35%(2026年3月18日時点)。(2026/12/29、20-Fで確認)',src:['ase_20f']},
  {a:'nvidia',b:'spil',k:'deal',label:'アリゾナでのパッケージ・テスト',since:2025,d:'2025年4月14日のNVIDIAの発表に「NVIDIAは、アリゾナでのパッケージとテストの工程でAmkorとSPILと組む」とある。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx']}
 ],{EN:{jcchang:'Jason C.S. Chang',tienwu:'Tien Wu'},WEB:{ase:'https://www.aseglobal.com'},WIKI:{ase:'https://en.wikipedia.org/wiki/ASE_Group'}});
 
@@ -36564,6 +36580,13 @@ Object.assign(DS,{
  ase_20f:['ASE Technology Holding 2025年度 年次報告書(20-F、SEC)。役員表','https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm','f'],
  dl_exec:['Delta Electronics 経営陣のページ(2026/12/29に確認)','https://www.deltaww.com/en-US/company/executives','o'],
  dl_gtc25:['Delta「NVIDIA GTC 2025で、AIデータセンター向けの電源・冷却を発表」(2025/3/20)','https://www.deltaww.com/en-US/news/39632','o'],
+ ts_20f26:['TSMC 2025年度 年次報告書(20-F、SEC、2026/4/16)。大株主・子会社と関連会社の持ち株比率','https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm','f'],
+ qt_sh25:['Quanta Computer 大株主の一覧(2025/4/15時点。公式サイト)','https://www.quantatw.com/Quanta/english/corporategovernance/shareholders.aspx','o'],
+ hh_ar25:['鴻海 2025年 年次報告書(2026/5。再投資している会社の持ち株比率)','https://image.honhai.com/upload/202605/financy_by_year/2025_Annual_Report_20260523_7728.pdf','o'],
+ sharp_ir:['シャープ 株主の構成(2026/9/30時点。主要な株主)','https://global.sharp/corporate/ir/stock_bond/stockholder/','o'],
+ wy_ar25:['Wiwynn 2025年 年次報告書(大株主・Wistronの持ち株比率)','https://www.wiwynn.com/hubfs/Investors/Shareholders_Services/2026_Annual_Report_EN.pdf','o'],
+ ws_ar25:['Wistron 2025年 年次報告書(再投資の会社の持ち株比率。2026/3/31時点)','https://www.wistron.com/file/9ecdf53a-9c8a-4df8-aeed-7568724eb956/2025_WistronAnnualReport_EN.pdf','o'],
+ qt_board:['Quanta Computer 取締役会の構成(独立取締役 Wan Wan Lin)','https://www.quantatw.com/Quanta/english/corporategovernance/composition_and_responsibilities.aspx','o'],
  iv_agm26:['Inventec 2026年 株主総会の議事録(議長・取締役の欄)','https://www.inventec.com/inventec-uploads/upload/202606/investor_2026061013390905.pdf','f'],
  cn_910c:['Notebookcheck / TechInsights(2025/10/3)','https://www.notebookcheck.net/TSMC-die-and-Samsung-memory-confirmed-in-Huawei-910C-set-to-replace-Nvidia-AI-chips.1130790.0.html'],
  cn_glmimg:['The Register(2026/1/15)','https://www.theregister.com/2026/01/15/zhipu_glm_image_huawei_hardware/'],
@@ -38038,7 +38061,7 @@ Object.assign(DS,{
  bd_cvx:["Chevron 2026年 委任状説明書(2026/1/27にThomas W. Hortonを取締役に選任と記載)","https://www.chevron.com/-/media/shared-media/documents/chevron-proxy-statement-2026.pdf","f"]
 });
 const BOARDLINKS=[
-["inventec","quanta","link","取締役が共通(リン・ワンワン)",2026,"リン・ワンワンさん(Lin Wan-Wan)は、Inventec 独立取締役(2026年の議事録の現任の取締役の欄)、Quanta Computer 独立取締役です。(2026/12/29、Inventecの2026年株主総会の議事録に、Quantaの独立取締役も務めると記載。Quanta側の書類は未確認)",["iv_agm26"]],
+["inventec","quanta","link","取締役が共通(リン・ワンワン)",2026,"リン・ワンワンさん(Lin Wan-Wan)は、Inventec 独立取締役(2026年の議事録の現任の取締役の欄)、Quanta Computer 独立取締役です。(2026/12/29。Inventecの2026年株主総会の議事録に、Quantaの独立取締役も務めると記載。Quantaの公式サイトの取締役の一覧にも、林琬琬(Wan Wan Lin)さんが2025年6月13日から独立取締役とあり、経歴(KPMG台湾のCEO、uPI・Pegatronの独立取締役、豊泰の取締役)がInventecの議事録の経歴と同じ。ただしInventecの議事録は英語表記のみで、名前の一致と経歴の一致で同じ人と判断した。Quantaの公式ページにはInventecの兼任はまだ載っていない)",["iv_agm26","qt_board"]],
  ["jp_1802","jp_1928","link","取締役が共通(黒田由貴子)",2026,"黒田由貴子さんは、大林組の取締役であり、積水ハウスの社外取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],
  ["jp_1802","jp_9602","link","取締役が共通(折井雅子)",2026,"折井雅子さんは、大林組の取締役であり、東宝の取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],
  ["jp_1803","jp_2768","link","取締役が共通(定塚由美子)",2026,"定塚由美子さんは、清水建設の取締役であり、双日の社外取締役でもあります。(2026年、両社の有価証券報告書「役員の状況」による。転記を自動で読み取ったもので、表記がずれている場合があります)",["bd_jp"]],

@@ -91,7 +91,8 @@ def main():
             continue
         # 新しい月を、既存の月次の行の先頭(=一番上)に足す
         lines = seg.split('\n')
-        out = [lines[0]] + [r.rstrip(',') + ',' for r in new] + lines[1:]
+        k = next((i for i, ln in enumerate(lines) if '【月次】' in ln), 1)  # 四半期の行があれば、その下(最初の月次の行の上)に足す
+        out = lines[:k] + [r.rstrip(',') + ',' for r in new] + lines[k:]
         s = s[:a] + '\n'.join(out) + s[b:]
         print('行を足した:', key, len(new))
     open(EARN, 'w', encoding='utf-8').write(s)

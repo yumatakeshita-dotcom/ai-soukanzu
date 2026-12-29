@@ -19,7 +19,7 @@ const MANUAL=[
  ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役','Stripe 社長・共同創業者・取締役','bd_msft26',null],
  // ---- 2026/12/7 追加: 時価総額12位以降も含む米国の会社。人物の他社の役職は、各社の委任状説明書(SEC DEF 14A)・目論見書の本文で確認したもの。
  // 末尾の文は確かめた範囲(片方の会社の書類だけのものは、その旨を書く)。
- ['inventec','quanta','リン・ワンワン','Lin Wan-Wan','Inventec 独立取締役(2026年の議事録の現任の取締役の欄)','Quanta Computer 独立取締役','iv_agm26',null,'Inventecの2026年株主総会の議事録に、Quantaの独立取締役も務めると記載。Quanta側の書類は未確認'],
+ ['inventec','quanta','リン・ワンワン','Lin Wan-Wan','Inventec 独立取締役(2026年の議事録の現任の取締役の欄)','Quanta Computer 独立取締役','iv_agm26',null,'Inventecの議事録とQuantaの公式サイト(2025/6/13〜独立取締役、林琬琬)で、経歴が同じ。議事録は英語表記のみで、同じ人とは名前と経歴の一致で判断'],
  ...[
   ['meta','doordash','トニー・シュー','Tony Xu','Meta 取締役(2022年〜)','DoorDash 会長(2020年〜)兼CEO','meta_proxy_dir','Metaの招集通知(2026/4/16)に記載。DoorDash側の書類は未確認'],
   ['us_TSLA','us_SPCX','アイラ・エーレンプレイス','Ira Ehrenpreis','Tesla 取締役(2007年〜)','SpaceX 社外取締役(2026年2月〜)','tsla_proxy,spcx_424b4','Teslaの委任状(2026/10/19)とSpaceXの目論見書(2026/6/12)の両方に記載'],
