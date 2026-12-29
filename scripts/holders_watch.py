@@ -33,6 +33,24 @@ def draft_of(url, U):
             best = seg; break
     return best
 
+def parse13(url, U):
+    """13G/13Dの本文から 保有者・発行会社・株数・割合・基準日 を読む(下書き・未確認)"""
+    try:
+        import html as _h
+        x = S.get(url, U)
+    except Exception:
+        return ''
+    x = _h.unescape(re.sub(r'<[^>]+>', ' ', x)); x = re.sub(r'\s+', ' ', x)
+    nm = re.search(r'Names? of Reporting Persons?[^A-Za-z]{0,6}(.{3,60}?) 2 ', x, re.I)
+    iss = re.search(r'Name of Issuer[^A-Za-z]{0,10}(.{3,70}?) (?:\(b\)|Item|Address)', x, re.I)
+    sh = re.search(r'Aggregate Amount Beneficially Owned by Each Reporting Person[^0-9]{0,20}([0-9,]{5,})', x, re.I)
+    pc = re.search(r'represented by amount in row \(?\d+\)?[^0-9]{0,30}([0-9]+\.?[0-9]*)', x, re.I)
+    i = re.search(r'Date of Event', x, re.I)
+    dt = re.findall(r'\b\d{2}/\d{2}/\d{4}\b', x[max(0, (i.start() if i else 0) - 120):(i.start() if i else 0) + 250])
+    if not (nm and iss and sh and pc):
+        return ''
+    return f"保有者 {nm.group(1)} / 発行会社 {iss.group(1)} / {sh.group(1)}株 / {pc.group(1)}% / 基準日 {dt[0] if dt else '不明'}"
+
 def load():
     if not os.path.exists(OUT): return []
     t = open(OUT, encoding='utf-8').read()
@@ -63,6 +81,10 @@ def main(U=None, days=21):
                 dr = draft_of(url, U)
                 if dr:
                     row['draft'] = dr  # 下書き(未確認)。本体の表・図には入れない
+            if 'SCHEDULE' in form:
+                dr = parse13(url, U)
+                if dr:
+                    row['draft'] = dr  # 下書き(未確認)
             new.append(row)
     rows = new + rows
     with open(OUT, 'w', encoding='utf-8') as f:

@@ -133,3 +133,8 @@
 - 確認待ち27件を書類の本文で確かめて処理。委任状3件(Microsoft・Oracle・Tesla)と大量保有報告書の13G系のうち、SpaceX・Tesla・CoreWeave・Meta・TSMCの図にあるものは本体の表に反映(出典は各書類。SpaceX=Musk 48.4%・Google 7.2%・グラシアス 6.5%→5.5%・Founders Fund II 2.0%→1.4%、CoreWeave=共同創業者3人・Jane Street 6.2%・Goldman 4.3%・CW Opportunity 4.4%、Tesla=BlackRock 4.96%・Musk 19.9%、Meta=FMR 4.4%、TSMC=BlackRock 5.1%)。
 - Nvidia→Nebius 9.3%(2026/7/13)、Amazon→X-Energy 22.9%(2026/6/30)・Agility Robotics 8.5%(2026/11/4)、Alibaba→ZTO Express 6.1%(2026/9/21)→2.9%(2026/11/24)は、保有している側が追跡中の会社。相手の会社の図がないため本体には未反映(書類で確認済みの記録だけ holdpend.js に残した)。
 - 「5%を下回った」は売却とは限らないと各行に書いた(BlackRock→Tesla、FMR→Meta)。
+
+## 続き22(2026/12/29)
+- Nebius・Agility Robotics・ZTO Expressは相関図に会社の図がない(別名でも入っていない)。X-Energyは図があり、Amazonの出資の線に13Gを足した。ほかは index.html の `HOLDOUT`(追跡中の会社が持つ株)で、持つ側の図に点を足し、「大株主の推移」の会社ごとの表の下に「この会社が、ほかの会社に持っている株」として出す(Nvidia→Nebius 9.3%、Amazon→Agility 8.5%、Alibaba→ZTO 6.1%→2.9%。Alibabaは13D/Aに売却と明記)。
+- 日本の会社の前の期との並べ: NEC(ノルウェー政府・住友生命)、JR東海(社員持株会・銀行・生命保険)を有価証券報告書(2026/3/31)と半期報告書(2026/9/30)で足した。信託銀行・カストディ・海外カストディの名義は外す方針のまま。SCREENは有報の書類が古い可能性(株数が2倍違い)があり見送り。
+- holders_watch.py: 13G/13Dは、保有者・発行会社・株数・割合・基準日を本文から読んで下書き(未確認)に添える。

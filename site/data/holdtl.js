@@ -166,6 +166,16 @@ function htSearchText(q,hh,cc,cm){
   if(cc.length){L.push('■ 会社名が合った行');cc.forEach(x=>L.push(line(x)))}
   return L.join('\n');
 }
+/* この会社が、ほかの会社に持っている株(大量保有報告書で確認。相手の会社の図がないもの。HOLDOUT は index.html) */
+function htOutHtml(){
+  if(typeof HOLDOUT==='undefined')return '';
+  const esc=kkEsc,rows=HOLDOUT.filter(r=>!htSel||r[0]===htSel);
+  if(!rows.length)return '';
+  return '<h3 class="ht-h">この会社が、ほかの会社に持っている株</h3><p class="note">相手の会社の図がないため、ここだけに載せています。書類(大量保有報告書)の時点つきです。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・時点・割合</th><th>出典</th></tr></thead><tbody>'+rows.map(r=>{
+    const src=r[4].filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
+    const nm=(typeof COMPANIES!=='undefined'&&COMPANIES[r[0]])?COMPANIES[r[0]].name:r[0];
+    return `<tr><td data-l="持っている会社"><b>${esc(nm)}</b></td><td data-l="相手・時点・割合"><b>${esc(r[1])}</b> ${esc(r[2])}<div class="ht-s">${esc(r[3])}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')+'</tbody></table>';
+}
 function htRender(){
   const esc=kkEsc,L=htCollect();
   const list=L.filter(c=>!htSel||c.key===htSel);
@@ -187,7 +197,7 @@ function htRender(){
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?(list.map(tbl).join('')||'<p>まだありません</p>'):htMode==='ne'?htRenderNe():htRenderCmp()}</div>`;
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||'<p>まだありません</p>')+htOutHtml()):htMode==='ne'?htRenderNe():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
