@@ -189,3 +189,8 @@
 - Quanta: 2025年の年次報告書(2026/3/31時点、SGX掲載の写し)で、Cianyu 572,401,374株(14.82%)・バリー・ラム 415,738,138株(10.76%)。2025/4/15時点と同じ。
 - Inventec・Wistron本体: 前の年(2024年)の年次報告書のURLが検索で見つからず見送り(Inventecは2025年版のみ、Wistronは「business report」の名前の資料で大株主の表が確認できなかった)。Deltaは別の回で2025/3と2026/3を足し済み。
 - 次: 図にある上場会社で大株主がまだ入っていない会社を、つながりの多い順に公式資料で足す。上位候補(線の数): Apple 94、Nvidia 86、Alphabet 79、Microsoft 63、Amazon 54、SoftBank 53、Eli Lilly 52、キリン44。htCollect の行の持ち主(co)の値が会社キーと違うため、「入っていない会社」の判定は、画面の選択肢(htOutAuto/htCollect の co 名)で数え直す必要がある。
+
+## 続き34 (2026/12/29)
+- 大株主が未入りだった米国の上場会社を、委任状(DEF 14A)の5%以上の表から足した: Coca-Cola(Berkshire 9.29%・Vanguard・BlackRock)、Johnson & Johnson(Vanguard 10.1%・BlackRock 7.7%・State Street 5.5%)、Chevron(Vanguard・State Street・BlackRock・Berkshire 6.70%)、JPMorgan(Vanguard 9.86%・BlackRock 7.15%)、Walmart(Walton Enterprises 44.11%・Walton Family Holdings Trust 6.44%)。各行に基準日(委任状が引いた13Gの日付を含む)を書いた。KOのVanguard・BlackRock、JNJのBlackRock・State Streetは委任状が2024年の13Gを引いたままなので、その旨を行に書いた。
+- 未着手(表が自動で読めなかった・数字が古い): Eli Lilly・Cisco・Salesforce(DEF 14Aの表の抽出が空)、P&G(委任状の表が2023年末の13G)。次回は本文を開いて読む。
+- 数え直し: htCollect の行の持ち主は `key` 。行が無い会社の判定は rows.filter(r=>r.key===キー) で数える。
