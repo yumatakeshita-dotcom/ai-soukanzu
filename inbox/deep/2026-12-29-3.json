@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-29",
+ "kind": "deep",
+ "items": [
+  {
+   "company_en": "All Purpose",
+   "company_ja": "オール・パーパス",
+   "date": "2026-12-15",
+   "founded": "2026(8月創業。WSJ報道)",
+   "hq": "米国(ニューヨーク・サンフランシスコ。WSJ報道)",
+   "what": "AIエージェントのチームを企業・官庁向けに作る研究・導入会社",
+   "people": [
+    {
+     "name": "Andrew Schoen",
+     "role": "共同創業者・CEO",
+     "prev": "NEAのパートナー(NEA内で立ち上げ。IonQを育てた)",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ],
+      [
+       "The Next Web(2026-12-15)",
+       "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+      ]
+     ]
+    },
+    {
+     "name": "Furong Huang",
+     "role": "チーフサイエンティスト",
+     "prev": "メリーランド大学の教授",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ]
+     ]
+    },
+    {
+     "name": "John Dickerson",
+     "role": "CTO",
+     "prev": "Mozilla AI元CEO・Arthur AI共同創業者",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ]
+     ]
+    },
+    {
+     "name": "Nick Weatherburn",
+     "role": "CPO",
+     "prev": "Palantir(AI製品責任者)",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ]
+     ]
+    },
+    {
+     "name": "Henry Stoke",
+     "role": "最高導入責任者",
+     "prev": "Palantir",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "NEA(主導)",
+     "round": "Series A(初出資の総額は3ラウンド合計)",
+     "amount": "合計1.8億ドル(会社発表)。評価額は10億ドル強(WSJ報道・関係者の話)",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ],
+      [
+       "WSJ(2026-12-15)",
+       "https://www.wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834"
+      ]
+     ]
+    },
+    {
+     "name": "Menlo Ventures・First Round Capital・Sequoia Capital・Galvanize・RedBird X・Juniper Ventures ほか",
+     "round": "参加",
+     "amount": "-",
+     "src": [
+      [
+       "All Purpose公式(2026-12-15)",
+       "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+      ]
+     ]
+    },
+    {
+     "name": "Noam Brown・Jonathan Frankle・Aleksander Madry・Thomas Wolf・Nikesh Arora ほか",
+     "round": "個人投資家",
+     "amount": "-",
+     "src": [
+      [
+       "The Next Web(2026-12-15、本文未確認)",
+       "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+      ]
+     ]
+    }
+   ],
+   "partners": [],
+   "note": "NEAのパートナー自身が社内で立ち上げた新会社。創業4か月で1.8億ドル調達。",
+   "src": [
+    [
+     "All Purpose公式(2026-12-15)",
+     "https://allpurpose.com/media-resources/all-purpose-launches-with-180m"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "DatologyAI",
+   "company_ja": "データロジーAI",
+   "date": "2026-12-07",
+   "founded": "2023",
+   "hq": "米カリフォルニア州(San MateoまたはRedwood City。報道で食い違い)",
+   "what": "AI学習用データを選び整えるデータ精製のソフト",
+   "people": [
+    {
+     "name": "Ari Morcos",
+     "role": "共同創業者・CEO",
+     "prev": "Meta(FAIR)・Google DeepMind",
+     "src": [
+      [
+       "DatologyAI公式",
+       "https://www.datologyai.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Bogdan Gaza",
+     "role": "共同創業者・CTO",
+     "prev": "Moonsense共同創業者、Amazon・Twitter",
+     "src": [
+      [
+       "DatologyAI公式",
+       "https://www.datologyai.com/about"
+      ]
+     ]
+    },
+    {
+     "name": "Matthew Leavitt",
+     "role": "共同創業者",
+     "prev": "MosaicML(データ研究責任者)・Meta(FAIR)",
+     "src": [
+      [
+       "DatologyAI公式",
+       "https://www.datologyai.com/about"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Bain Capital Ventures・NEA(共同主導)",
+     "round": "Series B(2026-12-07)",
+     "amount": "1億ドル・評価額10億ドル(会社発表)",
+     "src": [
+      [
+       "PR Newswire(2026-12-07)",
+       "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      ],
+      [
+       "Reuters(2026-12-07、本文未確認)",
+       "https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07"
+      ]
+     ]
+    },
+    {
+     "name": "Battery Ventures・HRT Ventures(新規)",
+     "round": "Series B",
+     "amount": "-",
+     "src": [
+      [
+       "PR Newswire(2026-12-07)",
+       "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      ]
+     ]
+    },
+    {
+     "name": "Amplify Partners・Felicis・Radical Ventures(既存)",
+     "round": "Series B",
+     "amount": "-",
+     "src": [
+      [
+       "PR Newswire(2026-12-07)",
+       "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "Thomson Reuters",
+     "what": "顧客。法務モデルThomson-1の学習データを整えた(会社発表)",
+     "src": [
+      [
+       "PR Newswire(2026-12-07)",
+       "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      ]
+     ]
+    },
+    {
+     "name": "Hudson River Trading",
+     "what": "顧客であり、HRT Venturesを通じた出資者",
+     "src": [
+      [
+       "TechRepublic(2026-12-09、本文未確認)",
+       "https://www.techrepublic.com/article/news-datologyai-series-b-ai-training-data"
+      ]
+     ]
+    },
+    {
+     "name": "Deepgram・Unconventional AI",
+     "what": "顧客(会社が公表)",
+     "src": [
+      [
+       "PR Newswire(2026-12-07)",
+       "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      ]
+     ]
+    }
+   ],
+   "note": "元Meta・DeepMindの研究者が創業。Series Bで評価額10億ドル。",
+   "src": [
+    [
+     "PR Newswire(2026-12-07)",
+     "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Bay",
+   "company_ja": "ベイ",
+   "date": "2026-11-10",
+   "founded": "2026(2月創業)",
+   "hq": "イスラエル・テルアビブ(Battery Venturesの紹介ページはニューヨーク)",
+   "what": "AIエージェントの行動を実行前に点検するセキュリティ基盤",
+   "people": [
+    {
+     "name": "Yuval Zacharia",
+     "role": "共同創業者・CEO",
+     "prev": "イスラエル軍8200部隊、Hunters(研究・AI責任者)",
+     "src": [
+      [
+       "Bay公式(2026-11-10)",
+       "https://www.bay.io/blog/bay-emerges-from-stealth-with-50m-after-fortune-100-companies-used-its-platform-to-triple-autonomous-ai-agent-use-2"
+      ],
+      [
+       "SecurityWeek(2026-11-11)",
+       "https://www.securityweek.com/bay-raises-50-million-to-control-what-enterprise-ai-agents-can-do"
+      ]
+     ]
+    },
+    {
+     "name": "Aner Morag",
+     "role": "共同創業者・CPO",
+     "prev": "Noname Security(初期社員)",
+     "src": [
+      [
+       "The Next Web(2026-11-10、本文未確認)",
+       "http://thenextweb.com/news/bay-50m-ai-agent-security-stealth-battery-ventures"
+      ]
+     ]
+    },
+    {
+     "name": "Boris Danilovich",
+     "role": "共同創業者・研究開発責任者",
+     "prev": "CrowdStrike(約90人のエンジニアを率いた)",
+     "src": [
+      [
+       "The Next Web(2026-11-10、本文未確認)",
+       "http://thenextweb.com/news/bay-50m-ai-agent-security-stealth-battery-ventures"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Battery Ventures(主導)",
+     "round": "Series A(2026-11-10)",
+     "amount": "3,700万ドル(会社発表。合計5,000万ドル)",
+     "src": [
+      [
+       "Bay公式(2026-11-10)",
+       "https://www.bay.io/blog/bay-emerges-from-stealth-with-50m-after-fortune-100-companies-used-its-platform-to-triple-autonomous-ai-agent-use-2"
+      ]
+     ]
+    },
+    {
+     "name": "Micron Ventures・M12(Microsoft)・Assaf Rappaport(Wiz CEO、個人)",
+     "round": "Series A参加",
+     "amount": "-",
+     "src": [
+      [
+       "Bay公式(2026-11-10)",
+       "https://www.bay.io/blog/bay-emerges-from-stealth-with-50m-after-fortune-100-companies-used-its-platform-to-triple-autonomous-ai-agent-use-2"
+      ]
+     ]
+    },
+    {
+     "name": "YL Ventures・Striker Venture Partners(共同主導)",
+     "round": "シード(未公表だった)",
+     "amount": "1,300万ドル",
+     "src": [
+      [
+       "Bay公式(2026-11-10)",
+       "https://www.bay.io/blog/bay-emerges-from-stealth-with-50m-after-fortune-100-companies-used-its-platform-to-triple-autonomous-ai-agent-use-2"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "Micron",
+     "what": "顧客であり出資者(Calcalist報道)",
+     "src": [
+      [
+       "Calcalist(2026-11-10、本文未確認)",
+       "https://www.calcalistech.com/ctechnews/article/bjx11v5x0gx"
+      ]
+     ]
+    }
+   ],
+   "note": "元8200部隊の3人が2026年2月に創業。創業9か月で5,000万ドル。",
+   "src": [
+    [
+     "Bay公式(2026-11-10)",
+     "https://www.bay.io/blog/bay-emerges-from-stealth-with-50m-after-fortune-100-companies-used-its-platform-to-triple-autonomous-ai-agent-use-2"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Overland AI",
+   "company_ja": "オーバーランドAI",
+   "date": "2026-12-08",
+   "founded": "2022",
+   "hq": "米ワシントン州シアトル",
+   "what": "軍用の自動運転地上車両とその自律ソフト",
+   "people": [
+    {
+     "name": "Byron Boots",
+     "role": "共同創業者・CEO",
+     "prev": "ワシントン大学教授(DARPA RACERの大学チーム責任者)",
+     "src": [
+      [
+       "GeekWire(2026-12-08、本文未確認)",
+       "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles"
+      ]
+     ]
+    },
+    {
+     "name": "Stephanie Bonk",
+     "role": "共同創業者・社長",
+     "prev": "Apple・PROS",
+     "src": [
+      [
+       "Overland AI公式",
+       "https://www.overland.ai/company"
+      ]
+     ]
+    },
+    {
+     "name": "Greg Okopal",
+     "role": "共同創業者・COO",
+     "prev": "ワシントン大学応用物理研究所",
+     "src": [
+      [
+       "Overland AI公式",
+       "https://www.overland.ai/company"
+      ]
+     ]
+    }
+   ],
+   "investors": [
+    {
+     "name": "Benchmark(主導)",
+     "round": "Series B(2026-12-08)",
+     "amount": "3.6億ドル(うち6,000万ドルは融資枠)・評価額15億ドル(会社発表)",
+     "src": [
+      [
+       "Overland AI公式(2026-12-08)",
+       "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+      ]
+     ]
+    },
+    {
+     "name": "Paradigm・NEA・Sands Capital・Manhattan Venture Partners(新規)",
+     "round": "Series B",
+     "amount": "-",
+     "src": [
+      [
+       "Overland AI公式(2026-12-08)",
+       "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+      ]
+     ]
+    },
+    {
+     "name": "8VC・Point72 Ventures・Valor・Atreides・StepStone・Ascend(既存)",
+     "round": "Series B",
+     "amount": "-",
+     "src": [
+      [
+       "Overland AI公式(2026-12-08)",
+       "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+      ]
+     ]
+    },
+    {
+     "name": "TriplePoint Capital・Erebor Bank",
+     "round": "融資枠",
+     "amount": "6,000万ドル",
+     "src": [
+      [
+       "Overland AI公式(2026-12-08)",
+       "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+      ]
+     ]
+    }
+   ],
+   "partners": [
+    {
+     "name": "米陸軍・海兵隊・特殊作戦部隊",
+     "what": "利用者(Dealroomの会社概要。陸軍研究所とは研究で連携: 陸軍公式記事)",
+     "src": [
+      [
+       "米陸軍(2026-04-29、本文未確認)",
+       "https://www.army.mil/article/291732/army_partnerships_prepare_academia_for_industry_success_in_ground_autonomy"
+      ]
+     ]
+    }
+   ],
+   "note": "UW発の軍用自律車両。12/8に3.6億ドル、評価額15億ドル。",
+   "src": [
+    [
+     "Overland AI公式(2026-12-08)",
+     "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "候補①(NEA・Battery Venturesの投資先、相関図index.htmlに無い4社。5社目のTraversal・Coramは情報が薄く見送り)。本文を開いて確認: All Purpose公式プレスリリース、DatologyAI(PR Newswire)、Bay公式ブログ、Overland AI公式ニュース。Overland公式のページでは『Benchmark主導・評価額15億ドル・NEA新規』を確認したが、3.6億ドルの総額は検索抜粋(GeekWire・Dealroom)による。『本文未確認』と書いた出典は検索抜粋のみ。DatologyAI公式ブログはJS表示で本文を取れず、PR Newswireで代用。本社は報道で食い違い(DatologyAI: San Mateo/Redwood City)。dateは各社の主な発表日。Xの投稿は0件。"
+}
