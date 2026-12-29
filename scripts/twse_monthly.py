@@ -10,7 +10,8 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 HIST = os.path.join(ROOT, 'inbox/disclosures/twse_monthly.json')
 EARN = os.path.join(ROOT, 'site/data/earnings.js')
 URL = 'https://openapi.twse.com.tw/v1/opendata/t187ap05_L'
-TARGETS = {'foxconn': ('2317', '鴻海'), 'quanta': ('2382', '廣達'), 'mediatek': ('2454', '聯發科'), 'wistron': ('3231', '緯創')}
+TARGETS = {'foxconn': ('2317', '鴻海'), 'quanta': ('2382', '廣達'), 'mediatek': ('2454', '聯發科'), 'wistron': ('3231', '緯創'),
+           'wiwynn': ('6669', '緯穎'), 'ase': ('3711', '日月光投控'), 'deltaelec': ('2308', '台達電'), 'inventec': ('2356', '英業達')}
 SRC = ['台湾証券取引所 上場会社の月次売上(オープンデータ。備考欄は会社が提出)', URL, 'f']
 
 
@@ -18,6 +19,9 @@ GLOSS = {  # 原文の備考の日本語訳(分かるものだけ。意訳しな
     '產品組合變更': '製品構成の変更',
     '主要因資料中心AI加速器ASIC營收首度大幅放量。': '主にデータセンターのAIアクセラレーター(ASIC)の売上が初めて大きく立ち上がったため',
     '主係客戶需求增加，較去年同期成長。': '顧客の需要が増え、前年の同じ時期より伸びたため',
+    '客戶需求增加，較去年同期成長': '顧客の需要が増え、前年の同じ時期より伸びたため',
+    '營收持續提升，主要係因市場需求遠超供給，產能持續滿載。': '売上が伸び続けている。主に市場の需要が供給をはるかに上回り、生産能力がフル稼働を続けているため',
+    '主要係客戶需求強勁': '主に顧客の需要が強いため',
 }
 
 
