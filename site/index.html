@@ -36189,6 +36189,38 @@ DATA.smic=mk('smic','SMIC(中芯国際)',[
  {a:'smic',b:'nsi',k:'invest',label:'14.832%(売却は取りやめ)',since:2025,d:'SMIC Holdingsが持つ14.832%。2025年11月28日にGOKEへの売却契約を終了し、持ち分は残る(年次報告書)。',src:['sm_ar25']}
 ],{EN:{liu:'Liu Xunfeng',zhao:'Zhao Haijun',liang:'Liang Mong Song'},WEB:{smic:'https://www.smics.com'},WIKI:{smic:'https://ja.wikipedia.org/wiki/中芯国際集成電路製造'}});
 
+DATA.foxconn=mk('foxconn','Foxconn(鴻海 / Hon Hai)',[
+ {id:'foxconn',name:'Foxconn(鴻海・Hon Hai Technology Group)',kind:'c',from:1974,desc:'台湾の電子機器の受託製造の最大手(台湾証券取引所 2317)。AIサーバーの組み立ても大きく手がけます。2025年11月、OpenAIとAIデータセンター用の機器を共同で設計し、米国で作れるようにする協力を発表しました(購入の約束や金額はなし)。2026年11月の月次売上は1兆2,608億台湾ドルで、前年の同じ月より49.3%増(台湾証券取引所のオープンデータ。2026/12/29に確認)。',src:['tw_open']},
+ {id:'liuyw',name:'リュウ・ヤンウェイ(劉揚偉)',kind:'p',from:2019,role:'会長',desc:'会長(Chairman)。2026年5月23日付の会社統治報告書の役員欄で確認。',src:['fx_gov']}
+],[
+ {a:'foxconn',b:'openai',k:'deal',label:'AI機器を共同設計(拘束力なし)',since:2025,d:'2025年11月20〜21日に両社が発表。ラックの共同設計、米国の供給網づくり、ケーブル・ネットワーク・冷却・電源など部品の米国生産が柱。この最初の合意には購入の約束や金額の義務はなく、OpenAIは早期に評価でき、購入の選択権を持つ。(2026/12/29、OpenAIと Foxconn の発表で確認)',src:['fx_oai','fx_oaif']},
+ {a:'foxconn',b:'nvidia',k:'deal',label:'ヒューストンでAIスーパーコンピューターを製造',since:2025,d:'2025年4月14日のNVIDIAの発表で、テキサス州ヒューストンでFoxconnがNVIDIAのAIスーパーコンピューターの製造工場を作り、量産は12〜15か月で立ち上がる見込みと説明。2024年6月のNVIDIAの発表では、Hon Haiの会長が「自社のサーバーに最新のBlackwellを使い、NVIDIAに重要な部品も供給している」と述べた。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx','fx_nv24']}
+],{EN:{liuyw:'Young Liu'},WEB:{foxconn:'https://www.foxconn.com'},WIKI:{foxconn:'https://en.wikipedia.org/wiki/Foxconn'}});
+
+DATA.quanta=mk('quanta','Quanta Computer(廣達)',[
+ {id:'quanta',name:'Quanta Computer(廣達電脳)',kind:'c',from:1988,desc:'台湾のノートPC・サーバーの受託製造の大手(台湾証券取引所 2382)。クラウド大手向けのAIサーバーが主力のひとつです。2026年11月の月次売上は3,702億台湾ドルで、前年の同じ月より91.9%増。会社が台湾証券取引所に出した備考欄の理由は「製品構成の変更」(原文: 產品組合變更)のみで、中身の説明はありません。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
+ {id:'barrylam',name:'バリー・ラム(林百里)',kind:'p',from:1988,founder:1,role:'創業者・会長',desc:'創業者で会長。会社の経営陣のページで「Founder & Chairman」と確認。',src:['qt_exec']},
+ {id:'ccleung',name:'C.C.リョン(梁次震)',kind:'p',from:2025,role:'副会長兼社長',desc:'副会長(Vice Chairman)兼社長(President)。会社の経営陣のページで確認。',src:['qt_exec']}
+],[
+ {a:'quanta',b:'nvidia',k:'link',label:'NVIDIAの発表にラム会長がコメント(2024/6)',since:2024,d:'2024年6月2日のNVIDIAの発表(コンピューター業界各社とAIの工場・データセンターを作る)に、Quantaのバリー・ラム会長の「QuantaはNVIDIAとともにこの旅に加わる」というコメントが載った。ただし同じ発表のシステム納入メーカーの一覧にはQuantaの名前はない。取引の中身は公式の書類では確かめられていない。(2026/12/29、NVIDIAの発表で確認)',src:['nv_comp24']}
+],{EN:{barrylam:'Barry Lam',ccleung:'C.C. Leung'},WEB:{quanta:'https://www.quantatw.com'},WIKI:{quanta:'https://en.wikipedia.org/wiki/Quanta_Computer'}});
+
+DATA.mediatek=mk('mediatek','MediaTek(聯發科)',[
+ {id:'mediatek',name:'MediaTek(聯發科技)',kind:'c',from:1997,desc:'台湾の半導体設計の大手(台湾証券取引所 2454)。スマホ向けチップが主力で、データセンター向けのAIチップにも広げています。2025年10月、NVIDIAのAIパソコン「DGX Spark」のチップ(GB10)を共同で設計したと発表。2026年11月の月次売上は715億台湾ドルで、前年の同じ月より52.5%増。会社の備考欄の説明は「主にデータセンターのAIアクセラレーター(ASIC)の売上が初めて大きく立ち上がったため」(原文の訳。顧客名は書かれていません)。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
+ {id:'mktsai',name:'ミンカイ・ツァイ(蔡明介)',kind:'p',from:1997,role:'会長',desc:'会長(Chairman)。2026年の株主総会の招集資料で確認。',src:['mt_agm26']},
+ {id:'ricktsai',name:'リック・ツァイ(蔡力行)',kind:'p',from:2018,role:'CEO',desc:'CEO(最高経営責任者)。2026年の株主総会の招集資料で確認。',src:['mt_agm26']}
+],[
+ {a:'mediatek',b:'nvidia',k:'deal',label:'GB10チップを共同設計',since:2025,d:'MediaTekの発表(2025年10月14日)。NVIDIAのAIパソコン「DGX Spark」に使うGB10 Grace Blackwell Superchipを、NVIDIAと組んで設計。20コアのArm CPUなどを担当し、10月15日に販売が始まった。(2026/12/29、MediaTekの発表で確認)',src:['mt_gb10']}
+],{EN:{mktsai:'Ming-Kai Tsai',ricktsai:'Rick Tsai'},WEB:{mediatek:'https://www.mediatek.com'},WIKI:{mediatek:'https://en.wikipedia.org/wiki/MediaTek'}});
+
+DATA.wistron=mk('wistron','Wistron(緯創)',[
+ {id:'wistron',name:'Wistron(緯創資通)',kind:'c',from:2001,desc:'台湾のPC・サーバーの受託製造の大手(台湾証券取引所 3231)。NVIDIAのAIサーバーを米国で作る工場を、テキサス州に持ちます。2026年11月の月次売上は5,609億台湾ドルで、前年の同じ月より99.9%増。会社の備考欄の理由は「顧客の需要が増え、前年の同じ時期より伸びたため」(原文の訳)。(2026/12/29、台湾証券取引所のオープンデータで確認)',src:['tw_open']},
+ {id:'simonlin',name:'サイモン・リン(林憲銘)',kind:'p',from:2024,role:'会長兼CSO',desc:'会長(Chairman)兼最高戦略責任者(CSO)。役員の一覧(任期2024/5/30〜)で確認。',src:['ws_gov']},
+ {id:'jefflin',name:'ジェフ・リン(Jeff Lin)',kind:'p',from:2024,role:'社長兼CEO',desc:'社長(President)兼CEO、取締役。役員の一覧(任期2024/5/30〜)で確認。',src:['ws_gov']}
+],[
+ {a:'wistron',b:'nvidia',k:'deal',label:'テキサス州でNVIDIAのAIサーバーを製造',since:2025,d:'2025年4月14日のNVIDIAの発表で、テキサス州(当時はダラスと説明)にWistronの製造工場を作る計画。2026年7月21日のNVIDIAの発表では、フォートワースの工場が開所し、GB300 Grace Blackwell Ultraを作り、今後Vera Rubinも作る。投資額は7億ドル。(2026/12/29、NVIDIAの発表で確認)',src:['fx_nvtx','ws_ftw']}
+],{EN:{simonlin:'Simon Lin',jefflin:'Jeff Lin'},WEB:{wistron:'https://www.wistron.com'},WIKI:{wistron:'https://en.wikipedia.org/wiki/Wistron'}});
+
 DATA.minimax=mk('minimax','MiniMax',[
  {id:'minimax',name:'MiniMax',kind:'c',from:2021,desc:'上海のAIスタートアップ(2021年創業)。文章・音声・動画のAIモデルと、対話アプリTalkieなどを作ります。2026年1月9日に香港証券取引所に上場し、46億香港ドルを調達。初日に株価が約2倍になりました。'},
  {id:'yan',name:'ヤン・ジュンジエ(閻俊杰)',kind:'p',from:2021,founder:1,role:'創業者 / CEO',desc:'創業者でCEO。元SenseTimeの副総裁。'},
@@ -36229,10 +36261,14 @@ Object.assign(COMPANIES,{
  tencent:{name:'Tencent',min:1998,note:CN},
  huawei:{name:'Huawei(Ascend)',min:1987,note:CN+'Ascendの中身は分解調査会社TechInsightsの報告を伝えた報道に基づきます。'},
  minimax:{name:'MiniMax',min:2021,note:CN+'持ち分は上場時の報道の数字です。'},
- smic:{name:'SMIC(中芯国際)',min:2013,note:CN+'2026年12月7日に追加。株主・経営陣・子会社は2025年の年次報告書(HKEX、2026/4/8)で確認。Huaweiとの取引など顧客の話は会社の書類にはなく、報道ベースです。'}
+ smic:{name:'SMIC(中芯国際)',min:2013,note:CN+'2026年12月7日に追加。株主・経営陣・子会社は2025年の年次報告書(HKEX、2026/4/8)で確認。Huaweiとの取引など顧客の話は会社の書類にはなく、報道ベースです。'},
+ foxconn:{name:'Foxconn(鴻海)',min:1974,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
+ quanta:{name:'Quanta Computer(廣達)',min:1988,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
+ mediatek:{name:'MediaTek(聯發科)',min:1997,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'},
+ wistron:{name:'Wistron(緯創)',min:2001,note:'2026年12月29日に追加。経営陣は会社の公式資料、AI企業との関係は両社の公式の発表で確認できた分だけを載せています(報道だけのものは載せていません)。月次売上は台湾証券取引所のオープンデータです。'}
 });
 })();
-Object.assign(ALIAS,Object.fromEntries(Object.entries({oklo:'oklo',terrapower:'terrapower',kairos:'kairos',xenergy:'xenergy',cfs:'cfs',talen:'talen',tensorwave:'tensorwave',sbenergy:'sbenergy',iren:'iren',applieddigital:'applieddigital',alibaba:'alibaba',tencent:'tencent',huawei:'huawei',minimax:'minimax',smic:'smic',amazon:'us_AMZN',google:'us_GOOGL',coreweave:'st_coreweave',apple:'us_AAPL',amd:'us_AMD'}).filter(([k,v])=>COMPANIES[v]&&!ALIAS[k])));
+Object.assign(ALIAS,Object.fromEntries(Object.entries({oklo:'oklo',terrapower:'terrapower',kairos:'kairos',xenergy:'xenergy',cfs:'cfs',talen:'talen',tensorwave:'tensorwave',sbenergy:'sbenergy',iren:'iren',applieddigital:'applieddigital',alibaba:'alibaba',tencent:'tencent',huawei:'huawei',minimax:'minimax',smic:'smic',foxconn:'foxconn',quanta:'quanta',mediatek:'mediatek',wistron:'wistron',amazon:'us_AMZN',google:'us_GOOGL',coreweave:'st_coreweave',apple:'us_AAPL',amd:'us_AMD'}).filter(([k,v])=>COMPANIES[v]&&!ALIAS[k])));
 // 上で足した会社の線を、相手の会社の図にも出す(例: Metaの図 → Oklo・TerraPower)
 function applyBack(c,d){
   const ids=new Set(d.N.map(n=>n.id));
@@ -36473,6 +36509,18 @@ Object.assign(DS,{
  cn_yao:['Bloomberg(2025/12/17)','https://www.bloomberg.com/news/articles/2025-12-17/tencent-appoints-former-openai-researcher-its-chief-ai-scientist'],
  sm_ar25:['SMIC 2025年 年次報告書(HKEX、2026/4/8)。主要株主・経営陣・子会社・重要な取引','https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040801181.pdf','f'],
  cn_hwroad:['TrendForce(2025/9/18)','https://www.trendforce.com/news/2025/09/18/news-huawei-unveils-ascend-950-with-in-house-hbm-in-2026-touts-superpod-to-rival-nvidia/'],
+ fx_gov:['Hon Hai 会社統治報告書(2026/5/23)。役員の欄','https://image.honhai.com/upload/202605/financy_by_year/Two-_Corporate_Governance_Report_20260523_7530.pdf','f'],
+ fx_oai:['OpenAI「OpenAI and Foxconn collaborate to strengthen U.S. manufacturing across the AI supply chain」(2025/11/20)','https://openai.com/index/openai-and-foxconn-collaborate/','o'],
+ fx_oaif:['Hon Hai(Foxconn)プレスリリース(2025/11/21)','https://www.foxconn.com/en-us/press-center/press-releases/latest-news/1905','o'],
+ fx_nvtx:['NVIDIA「NVIDIA to Manufacture American-Made AI Supercomputers in US for First Time」(2025/4/14)','https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/','o'],
+ fx_nv24:['NVIDIA「Computer Industry Joins NVIDIA to Build AI Factories and Data Centers」(2024/6/2)','https://nvidianews.nvidia.com/news/computer-industry-ai-factories-data-centers','o'],
+ nv_comp24:['NVIDIA「Computer Industry Joins NVIDIA to Build AI Factories and Data Centers」(2024/6/2)。Quantaのラム会長のコメント','https://nvidianews.nvidia.com/news/computer-industry-ai-factories-data-centers','o'],
+ qt_exec:['Quanta Computer 経営陣のページ(2026/12/29に確認)','https://www.quantatw.com/quanta/english/about/executives.aspx','o'],
+ mt_gb10:['MediaTek「Newly-Launched NVIDIA DGX Spark Features GB10 Superchip Co-Designed by MediaTek」(2025/10/14)','https://www.mediatek.com/press-room/newly-launched-nvidia-dgx-spark-features-gb10-superchip-co-designed-by-mediatek','o'],
+ mt_agm26:['MediaTek 2026年 株主総会の招集資料(会長・CEOの欄)','https://www.mediatek.com/hubfs/MediaTek%20Assets/Pdfs/Shareholder%20Meetings/Meeting-Agenda/Meeting%20Agenda_2026.pdf','f'],
+ ws_gov:['Wistron 役員の一覧(第10期取締役会。任期2024/5/30〜)','https://esg.wistron.com/uploads/files/shares/en/DirectorsProfessionalQualificationsAndIndependentStatus.pdf','f'],
+ ws_ftw:['NVIDIA「Built in Fort Worth: Wistron Opens Advanced Manufacturing Plant to Produce NVIDIA AI Systems」(2026/7/21)','https://blogs.nvidia.com/blog/wistron-manufacturing-texas/','o'],
+ tw_open:['台湾証券取引所 上場会社の月次売上(オープンデータ。備考欄は会社が提出。2026年11月分)','https://openapi.twse.com.tw/v1/opendata/t187ap05_L','f'],
  cn_910c:['Notebookcheck / TechInsights(2025/10/3)','https://www.notebookcheck.net/TSMC-die-and-Samsung-memory-confirmed-in-Huawei-910C-set-to-replace-Nvidia-AI-chips.1130790.0.html'],
  cn_glmimg:['The Register(2026/1/15)','https://www.theregister.com/2026/01/15/zhipu_glm_image_huawei_hardware/'],
  cn_hui:['Caixin Global(2026/3/10)','https://www.caixinglobal.com/2026-03-10/in-profile-the-alibaba-engineer-behind-qwen-who-walked-away-102421613.html'],
@@ -38731,7 +38779,7 @@ function renderPersonPanel(){
  ['新興・関連企業',['tml','ssi','mistral','perplexity','cohere','scale','databricks','hf']],
  ['プロダクト・SaaS企業',['twitter','notion','figma','stripe','canva','cursor','slack']],
  ['モビリティ・デリバリー',['uber','doordash','waymo','newmo','go','demaecan']],
- ['半導体',['tsmc','jasm','asml','samsung','skhynix','us_AMD','us_AVGO','us_MU','us_INTC','jp_8035','jp_6857','smic'].filter(k=>COMPANIES[k])],
+ ['半導体',['tsmc','jasm','asml','samsung','skhynix','us_AMD','us_AVGO','us_MU','us_INTC','jp_8035','jp_6857','smic','mediatek','foxconn','quanta','wistron'].filter(k=>COMPANIES[k])],
  ['電力・データセンター',['st_coreweave','st_crusoe','st_lambda','tensorwave','sbenergy','iren','applieddigital','us_EQIX','us_NEE','us_CEG','talen','oklo','terrapower','kairos','xenergy','cfs','st_helion'].filter(k=>COMPANIES[k])],
  ['中国のAI企業',['st_deepseek','st_moonshot','st_zhipu','minimax','alibaba','tencent','st_bytedance','huawei'].filter(k=>COMPANIES[k])],
  ['日本の企業',['sakana','softbank','pfn','pksha','rakuten','ly','mercari','boost']],

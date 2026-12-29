@@ -163,6 +163,12 @@ def main():
         tsmc_monthly.main(U)
     except Exception as e:
         print('TSMC月次は今回は見られませんでした:', e)
+    # 台湾の会社(鴻海・Quanta・MediaTek・Wistron)の月次売上(2026/12/29追加)。失敗しても止めない
+    try:
+        import twse_monthly
+        twse_monthly.main()
+    except Exception as e:
+        print('台湾の月次売上は今回は見られませんでした:', e)
     # 売上ペースの新しい公式発表の候補(2026/12/24追加)。失敗しても開示ウォッチは止めない
     try:
         import runrate_watch
