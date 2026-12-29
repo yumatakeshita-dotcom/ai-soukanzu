@@ -200,10 +200,13 @@
   function intentOf(q){
     const has=re=>re.test(q);
     if(!/[぀-ヿ㐀-鿿]/.test(q)&&/[A-Za-z]{3,}/.test(q)){   /* 英語の質問(画面を英語などにしたとき) */
+      if(/who (sold|exited|dumped)|sold (its|their|his|her) (stake|shares)|former (shareholders?|investors?)|past (shareholders?|investors?)/i.test(q))return 'in_invest';
+      if(/(which|what) companies (does|did|has) .* (invest|buy|bought|hold|own)|(does|did) .* (invest|put money)|portfolio|investments? of/i.test(q))return 'out_invest';
       if(/shareholder|investors? (in|of)|who (invests?|invested|funds?|funded|owns?|backs?|backed)|backed by|funded by|owned by|stakeholders?|cap table|(major|top) holders?/i.test(q))return 'in_invest';
       if(/stake|holding|ownership|% of|percent/i.test(q))return 'holding';
       if(/invest|where does .* (put|hold)|acquir|bought|owns?\b/i.test(q))return 'out_invest';
       if(/moved|move from|left|joined|poach|hired|departed|from .* to /i.test(q))return 'move';
+      if(/ex-|former employees?|alumni|who (works?|worked) (at|for)|who left/i.test(q))return 'move';
       if(/ceo|founder|executive|board|director|members?|team|staff|employees/i.test(q))return 'member';
       if(/deal|partner|contract|supplier|customer|cloud|compute|gpu|chips?\b/i.test(q))return 'deal';
       if(/sue|lawsuit|conflict|rival|dispute/i.test(q))return 'conflict';
