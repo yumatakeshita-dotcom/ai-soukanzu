@@ -343,6 +343,23 @@ def hold_rows():
         return [('OK', '取り込みの確認待ち', '(読めませんでした: %s)' % str(ex)[:60])]
 
 
+def gemini_refused_rows():
+    """検索つきのGemini呼び出しが3日続けて断られたら「注意」(2026/12/30追加)。読むだけ。履歴は scripts/gemini_history.py の数え方と同じ"""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'scripts'))
+        import gemini_history as gh
+        g = gh.grounded_429_by_date()
+        jst = datetime.timezone(datetime.timedelta(hours=9))
+        t = datetime.datetime.now(jst).date()
+        days = [(t - datetime.timedelta(days=i)).isoformat() for i in range(1, 4)]
+        n = sum(1 for d in days if g.get(d))
+        if n == 3:
+            return [('注意', 'Geminiの検索つき', '直近3日続けて断られました(無料枠切れ)。ウェブ検索で代わりに調べる日です。上限は上げません')]
+        return [('OK', 'Geminiの検索つき', '直近3日のうち断られた日は%d日' % n)]
+    except Exception as ex:
+        return [('OK', 'Geminiの検索つき', '(読めませんでした: %s)' % str(ex)[:60])]
+
+
 def publish_rows():
     """共有リンクへの出し忘れの確認(2026/12/29追加)。新しい定期タスクは作らず、見張り役の中で動かす。読むだけ。
     index.html が読み込む data/*.js と index.html が、最後に出した記録(inbox/publish/published.json)と同じかを見る。
@@ -553,6 +570,7 @@ def main():
     rows += hold_rows()
     rows += revlines_rows()
     rows += delist_rows()
+    rows += gemini_refused_rows()
     rows += publish_rows()
     rows += ask_test_rows()
     md = to_md(now, rows)
