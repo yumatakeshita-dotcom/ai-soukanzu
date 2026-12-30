@@ -202,6 +202,15 @@ function htOutHtml(){
     const nm=(typeof COMPANIES!=='undefined'&&COMPANIES[r[0]])?COMPANIES[r[0]].name:r[0];
     return `<tr><td data-l="持っている会社"><b>${esc(nm)}</b></td><td data-l="相手・時点・割合"><b>${esc(r[1])}</b> ${esc(r[2])}<div class="ht-s">${esc(r[3])}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')+'</tbody></table>')+(auto.length?`<details${htSel?' open':''}><summary class="ht-h"><b>図にある出資の線(公式・開示・本人の出典があるもの。${auto.length}件)</b></summary><p class="note">割合は、公式の出典がある線に書いてあるときだけ出しています。出ていないものは「割合は公表なし」です(報道の数字は並べていません)。未上場の会社への出資は、この欄が主になります。</p><table class="ht"><thead><tr><th>持っている会社</th><th>相手・割合・時点</th><th>出典</th></tr></thead><tbody>${auto.map(r=>{const src=r.src.map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');const nm0=(COMPANIES[r.co]||{}).name||r.co;return `<tr><td data-l="持っている会社"><b>${esc(nm0)}</b></td><td data-l="相手・割合・時点"><b>${esc(r.name)}</b> ${esc(r.pct)}${r.since?' ('+esc(r.since)+'年から)':''}<div class="ht-s">${esc(r.label)}。${esc(r.d)}</div></td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('')}</tbody></table></details>`:'');
 }
+/* 同じ運用会社が別の名前で並んでいる行を結び付ける(行は消さない。同じ会社の中で別名の行があるときだけ、小さな注記を付ける)。足すだけ */
+const HT_SAME=[['vanguard','vanguardgroup','vanguardcapitalmanagement','vanguardportfoliomanagement'],['blackrock','blackrockinc'],['statestreet','statestreetcorporation'],['capitalresearchglobalinvestors','capitalresearchandmanagementcompany'],['fmr','fmrllc','fidelity']];
+const htSameKey=h=>{const n=htN(h).replace(/(inc|llc|corporation|corp|company)$/,'');const g=HT_SAME.findIndex(a=>a.some(w=>htN(w).replace(/(inc|llc|corporation|corp|company)$/,'')===n));return g};
+function htSameNote(c,r){
+  const g=htSameKey(r.holder);if(g<0)return '';
+  const o=c.rows.filter(x=>x!==r&&x.holder!==r.holder&&htSameKey(x.holder)===g).map(x=>x.holder);
+  if(!o.length)return '';
+  return '<div class="ht-s" style="opacity:.8">同じ運用会社グループの別名の行: '+[...new Set(o)].map(kkEsc).join('、')+'(行は消さず、別の届け出として並べています)</div>';
+}
 function htRender(){
   const esc=kkEsc,L=htCollect();
   const list=L.filter(c=>!htSel||c.key===htSel);
@@ -210,7 +219,7 @@ function htRender(){
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
   const tbl=c=>`<h3 class="ht-h">${esc(c.name)}</h3><table class="ht"><thead><tr><th>株主</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>`+c.rows.map(r=>{
     const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');
-    return `<tr><td data-l="株主"><b>${esc(r.holder)}</b></td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('')+'</tbody></table>';
+    return `<tr><td data-l="株主"><b>${esc(r.holder)}</b>${htSameNote(c,r)}</td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('')+'</tbody></table>';
   const mbtn=(m,lb)=>`<button type="button" data-hm="${m}" aria-pressed="${htMode===m}">${lb}</button>`;
   FEEDEL.innerHTML=`<style>
 .ht{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}.ht th,.ht td{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
