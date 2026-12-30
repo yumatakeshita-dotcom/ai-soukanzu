@@ -326,7 +326,7 @@ function htSameNote(c,r){
 }
 
 /* 国・年金の基金(2026/12/30追加): 大株主の表に載っている国の機関・年金基金を、表に書かれた名前のとおりにまとめる。別名を同じものとして結びつけない(「GOVERNMENT OF NORWAY」と「ノルウェー政府」は別の書き方として別々に出す) */
-const HT_FUND_RE=/norway|ノルウェー|california state teachers|new york state common|teacher retirement system|public employees retirement system|national pension|国民年金|年金積立金|government of|qatar|abu dhabi|kuwait|temasek|gic private|public investment|canada pension|calpers|california public|財務大臣|経済産業大臣|財務省|日本銀行|預金保険|政策投資銀行|産業革新|sovereign/i;
+const HT_FUND_RE=/norway|ノルウェー|canada pension plan|ontario teachers|public sector pension|alberta investment|mubadala|temasek|wisconsin investment|california state teachers|new york state common|teacher retirement system|public employees retirement system|national pension|国民年金|年金積立金|government of|qatar|abu dhabi|kuwait|temasek|gic private|public investment|canada pension|calpers|california public|財務大臣|経済産業大臣|財務省|日本銀行|預金保険|政策投資銀行|産業革新|sovereign/i;
 function htRenderFund(){
   const esc=kkEsc,by={};
   htCollect().forEach(c=>c.rows.forEach(r=>{if(HT_FUND_RE.test(r.holder)){(by[r.holder]=by[r.holder]||[]).push({c,r})}}));
@@ -337,7 +337,7 @@ function htRenderFund(){
       const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
       return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('');
     return `<h3 class="ht-h">${esc(g.n)} <span class="meta">${g.rows.length}社</span></h3><table class="ht"><thead><tr><th>会社</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>${rows}</tbody></table>`}).join('');
-  return `<p class="note">大株主の表に載っている国の機関・年金基金・政府を、<b>表に書かれた名前のとおり</b>にまとめました。同じ基金が別の書き方(英語・日本語・国ごとの呼び名)で載っていても、同じものとは決めつけず、別々に並べています(取り違えを避けるため)。件数の多い順です。</p>${body||'<p>まだありません</p>'}`;
+  return `<p class="note">大株主の表に載っている国の機関・年金基金・政府を、<b>表に書かれた名前のとおり</b>にまとめました。<b>米国の州の年金(13F由来)の割合は目安</b>です(13Fの四半期末の株数÷会社の最新の発行済み株数で、日付が違い、5%を超える大株主の届け出ではありません)。同じ基金が別の書き方(英語・日本語・国ごとの呼び名)で載っていても、同じものとは決めつけず、別々に並べています(取り違えを避けるため)。件数の多い順です。</p>${body||'<p>まだありません</p>'}`;
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();

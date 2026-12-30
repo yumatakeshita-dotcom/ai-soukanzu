@@ -9,7 +9,10 @@ UA=os.environ.get('SEC_UA')
 if not UA:sys.exit('SEC_UA がありません')
 FUNDS={'CalPERS':(919079,'California Public Employees Retirement System'),'CalSTRS':(1081019,'California State Teachers Retirement System'),
  'NYSCRF':(810265,'New York State Common Retirement Fund'),'TRS Texas':(796848,'Teacher Retirement System of Texas'),
- 'WSIB':(943712,'Washington State Investment Board'),'SWIB':(854157,'State of Wisconsin Investment Board'),'OPERS':(1007280,'Public Employees Retirement System of Ohio')}
+ 'WSIB':(943712,'Washington State Investment Board'),'SWIB':(854157,'State of Wisconsin Investment Board'),'OPERS':(1007280,'Public Employees Retirement System of Ohio'),
+ 'CPPIB':(1283718,'Canada Pension Plan Investment Board'),'OTPP':(937567,'Ontario Teachers Pension Plan Board'),'PSP':(1396318,'Public Sector Pension Investment Board'),
+ 'AIMCo':(1463559,'Alberta Investment Management Corp'),'QIA':(1441449,'Qatar Investment Authority'),'Mubadala':(1704268,'Mubadala Investment Co PJSC'),
+ 'NPS':(1608046,'National Pension Service'),'Temasek':(1021944,'Temasek Holdings (Private) Ltd'),'Kuwait':(933491,'Kuwait Investment Authority')}
 def get(u):
     for _ in range(3):
         r=subprocess.run(['curl','-s','-m','50','-A',UA,u],capture_output=True)
@@ -26,7 +29,7 @@ out={}
 for fk,(fc,fn) in FUNDS.items():
     sub=json.loads(get('https://data.sec.gov/submissions/CIK%010d.json'%fc))['filings']['recent']
     i=next((j for j,f in enumerate(sub['form']) if f=='13F-HR'),None)
-    if i is None:continue
+    if i is None:print(fk,'13Fなし');continue
     acc=sub['accessionNumber'][i];rep=sub['reportDate'][i];fd=sub['filingDate'][i]
     idx=get('https://www.sec.gov/Archives/edgar/data/%d/%s/'%(fc,acc.replace('-','')))
     xs=re.findall(rb'href="(/Archives/edgar/data/[^"]+\.xml)"',idx);doc=None
@@ -34,7 +37,7 @@ for fk,(fc,fn) in FUNDS.items():
         if b'primary_doc' in x:continue
         doc=x.decode();break
     if not doc:print(fk,'no infotable',acc);continue
-    X=get('https://www.sec.gov'+doc);X=re.sub(rb' xmlns(:\w+)?="[^"]+"',b'',X);X=re.sub(rb'<(/?)\w+:',rb'<\1',X);X=re.sub(rb' \w+:\w+="[^"]*"',b'',X)
+    X=get('https://www.sec.gov'+doc);X=re.sub(rb'\sxmlns(:\w+)?="[^"]+"',b'',X);X=re.sub(rb'<(/?)\w+:',rb'<\1',X);X=re.sub(rb'\s\w+:\w+="[^"]*"',b'',X)
     sh={}
     for it in ET.fromstring(X).iter('infoTable'):
         n=nm(it.findtext('nameOfIssuer') or '');v=it.find('shrsOrPrnAmt');t=(v.findtext('sshPrnamtType') if v is not None else '')
