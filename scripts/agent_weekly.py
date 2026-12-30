@@ -235,6 +235,48 @@ def build(days):
             'seed': seed, 'other_files': other, 'seen_by_day': seen}
 
 
+def moves_self_section(days=14):
+    """引き抜き調査の候補のうち、本人のXの出典がまだ無いものと、「本人」の印の件数(読むだけ。2026/12/30追加)"""
+    import re as _re
+    start = (TODAY - datetime.timedelta(days=days)).isoformat()
+    miss, have, seen = [], 0, set()
+    for f in sorted(glob.glob(os.path.join(INBOX, 'moves', '*.json'))):
+        b = os.path.basename(f)
+        if b[:10] < start:
+            continue
+        try:
+            d = json.load(open(f, encoding='utf-8'))
+        except Exception:
+            continue
+        for it in d.get('items') or []:
+            if not isinstance(it, dict):
+                continue
+            nm = it.get('name_ja') or it.get('name_en') or ''
+            if not nm or nm in seen:
+                continue
+            seen.add(nm)
+            urls = [x[1] for x in (it.get('src') or []) if len(x) > 1]
+            if any(_re.match(r'https?://(www\.)?(x|twitter)\.com/', u) for u in urls):
+                have += 1
+            else:
+                miss.append((nm, it.get('to', ''), it.get('confidence', ''), b[:10]))
+    try:
+        idx = open(os.path.join(ROOT, 'site', 'index.html'), encoding='utf-8').read()
+        a = idx.index('/*XV_PPL_START*/'); z = idx.index('/*XV_PPL_END*/')
+        xv = len(_re.findall(r"^\s*\['", idx[a:z], _re.M))
+        a2 = idx.index('const VERIFY_PPL=['); allv = len(_re.findall(r"^\s*\['[^']+','", idx[a2:a2 + 400000], _re.M))
+    except Exception:
+        xv = allv = None
+    L = ['', f'## 本人のXの出典がまだ無い移籍(直近{days}日、引き抜き調査の候補)', '',
+         f'候補 {len(seen)} 人のうち、本人のXの出典あり {have} 人、なし {len(miss)} 人。「本人」の印の件数(VERIFY_PPL): '
+         f'Xで確かめた分 {xv} 件 / 全体 {allv} 件。']
+    for nm, to, cf, d in miss[:40]:
+        L.append(f'- {nm} → {to}({cf}、{d})')
+    if len(miss) > 40:
+        L.append(f'- ほか {len(miss) - 40} 人')
+    return L
+
+
 def to_md(res):
     L = [f"# 係ごとの件数(週次) {res['today']}", '',
          f"期間: {res['start']} 〜 {res['today']}({res['days']}日)。`python3 scripts/agent_weekly.py` で作る。",
@@ -246,6 +288,10 @@ def to_md(res):
     if res['seed']:
         L += ['', '初回の拾い(過去の inbox から、1回だけ): ' + '、'.join(f'{k} {v}件' for k, v in sorted(res['seed'].items()))]
     L += ['', '※ 目安は直近7日の件数だけから機械的に出した案。最後は人が決める。']
+    try:
+        L += moves_self_section()
+    except Exception as e:
+        L += ['', f'(本人のXの出典の一覧は作れませんでした: {e})']
     return '\n'.join(L) + '\n'
 
 
