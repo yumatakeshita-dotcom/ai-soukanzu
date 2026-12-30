@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-31",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "quote",
+   "p": "リサ・スー(AMD)",
+   "en": "Lisa Su",
+   "t": "MITの卒業式で、大学院の研究を振り返り「実験の多くは期待どおりにいかなかった。だから調整して、またやった」",
+   "note": "2026年のMIT卒業式での演説(MIT公式サイトの全文)から。同じ演説で「最初の実験、あるいは5回目の実験がうまくいかなくても続ける」ことをMITが教えてくれた、とも話している。",
+   "q": "Most of them didn’t work the way we expected. So, we adjusted. And tried again.",
+   "y": "2026",
+   "cf": "o",
+   "chk": "o",
+   "asof": "2026/12/31",
+   "src": [
+    [
+     "MIT公式「Commencement address by Lisa Su」",
+     "https://news.mit.edu/2026/commencement-address-lisa-su-0528"
+    ]
+   ],
+   "link": "amd"
+  },
+  {
+   "cat": "quote",
+   "p": "サム・アルトマン(OpenAI)",
+   "en": "Sam Altman",
+   "t": "2023年の解任騒動を「善意の人たちによるガバナンスの大きな失敗。自分も含めて」と振り返った",
+   "note": "2025年1月の本人のブログ「Reflections」の一節。「違うやり方をしていればと思う」とも書いている。",
+   "q": "The whole event was, in my opinion, a big failure of governance by well-meaning people, myself included.",
+   "y": "2025",
+   "cf": "s",
+   "chk": "o",
+   "asof": "2026/12/31",
+   "src": [
+    [
+     "Sam Altman本人のブログ「Reflections」",
+     "https://blog.samaltman.com/reflections"
+    ]
+   ],
+   "link": "openai"
+  }
+ ],
+ "notes": "どちらもページを開いて原文を確認(chk=o)。アルトマンの「Reflections」は12/11に別の一節(解任の様子)で使用済みだが、今回の一節は別の内容。リサ・スーのYahoo記事の引用は大学名が確認できず外した。"
+}
