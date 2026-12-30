@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-30",
+ "kind": "moves",
+ "scope": "past",
+ "items": [
+  {
+   "name_en": "Greg Brockman",
+   "name_ja": "グレッグ・ブロックマン",
+   "from": "Stripe(CTO)",
+   "to": "(未定。のち2015年末にOpenAIを共同創業しCTO)",
+   "role": "StripeのCTOを退社",
+   "date": "2015-05-06",
+   "note": "本人のブログ「Leaving Stripe」。Business Insiderも同日報道",
+   "src": [
+    [
+     "本人のブログ「Leaving Stripe」(2015-05-06)",
+     "https://blog.gregbrockman.com/leaving-stripe"
+    ],
+    [
+     "Business Insider(2015-05-06)",
+     "https://www.businessinsider.com/stripes-cto-greg-brockman-is-leaving-the-company-2015-5"
+    ]
+   ],
+   "confidence": "本人の発言"
+  },
+  {
+   "name_en": "Dario Amodei",
+   "name_ja": "ダリオ・アモデイ",
+   "from": "Google(Google Brain)",
+   "to": "OpenAI(研究者・のち研究ディレクター)",
+   "role": "OpenAIに入社",
+   "date": "2016-08-16",
+   "note": "OpenAI公式の「Team update」(2016-08-16)の新規採用の一覧に記載。前職はGoogle Brainと書いてある",
+   "src": [
+    [
+     "OpenAI公式「Team update」(2016-08-16)",
+     "https://openai.com/index/team-update-august"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "name_en": "Chris Olah",
+   "name_ja": "クリス・オラ",
+   "from": "OpenAI(技術スタッフ・解釈可能性チームのリード)",
+   "to": "(新しい取り組み。のちAnthropicを共同創業)",
+   "role": "OpenAIを退社",
+   "date": "2021-01-01",
+   "note": "本人がXで「OpenAIから離れ新しいことを始める」と投稿(日付はXの表示)。OpenAI公式の組織変更の発表を引用している",
+   "src": [
+    [
+     "本人のX(2021-01-01)",
+     "https://x.com/ch402/status/1344798317364932608"
+    ],
+    [
+     "OpenAI公式「Organizational update」(2020-12-29)",
+     "https://openai.com/index/organizational-update"
+    ]
+   ],
+   "confidence": "本人の発言"
+  },
+  {
+   "name_en": "Jan Leike",
+   "name_ja": "ヤン・ライケ",
+   "from": "DeepMind(技術的AI安全チーム、2016〜2020)",
+   "to": "OpenAI(アラインメントチーム)",
+   "role": "OpenAIに入社",
+   "date": "2021-01",
+   "note": "本人の公式サイトに「2021年1月にOpenAIに入社」、DeepMindには2016〜2020年と記載。日は未確認",
+   "src": [
+    [
+     "本人の公式サイト jan.leike.name",
+     "https://jan.leike.name/publications.html"
+    ]
+   ],
+   "confidence": "本人の発言"
+  }
+ ],
+ "notes": "2023-01より前のさかのぼり第4弾(人名指定)"
+}
