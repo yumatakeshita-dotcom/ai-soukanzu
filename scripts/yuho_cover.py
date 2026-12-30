@@ -27,6 +27,7 @@ def one(c):
             try:tx=pg.extract_text() or ''
             except Exception:continue
             k=tx.find('【発行済株式】')
+            if k<0 and '事業年度末現在発行数' in tx:k=tx.find('事業年度末現在発行数')
             if k>=0:
                 blk=re.sub(r'\s+',' ',tx[k:k+900]);mm=re.search(r'普通株式 ([\d,]{6,}) ([\d,]{6,})',blk)
                 if mm:sh=[mm.group(1),mm.group(2)];break
