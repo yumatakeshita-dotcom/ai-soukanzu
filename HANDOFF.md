@@ -21,8 +21,8 @@ Claude Code側のコマンド: 終了時 `/handoff`、開始時 `/resume`（2026
 1. 未マージの下書きPRの扱いを決める: 古いもの #57 Stripe課金、#42 お金の流れv5、#37 Gemini Notebook連携、#10 有料サービス案(いずれも11月)。新しいもの #765 Xのいいね・保存(12/30)、#220 シンガポール月次、#219 薄さ係週次深掘り、#187 OpenAI資金調達、#170 スマホ表示、#169 動画・音声の手がかり優先。（Muse向き: 各PRの中身レビューと要約）
 2. 取締役が未入力の会社の委任状リサーチ続き(21位以降、残り約107社・12/12時点)。委任状は data.sec.gov の submissions から取り直す(/tmpは消える)。（Muse向き）
 3. 引き抜き調査の続き: さかのぼり2023-03以前、McCoy・Chughtaiの2媒体目、METR・Encodeの独立した図。（Muse向き）
-4. コリソン氏のMicrosoft取締役就任(12/8総会の8-K項目5.07)が出たか確認し、出ていれば scripts/board_links.js の MANUAL を直して `node scripts/board_links.js --apply`。（Muse向き: 8-K確認まで）
-5. 共有リンクのアーティファクトへの公開漏れ確認: safetyorg.js、ux_url.js、ux_search.js、ux_home.js、compare.js、export.js、investsrc.js など、site/data/ に足したファイルが公開側の files に入っているか。(Claude Code側の作業)
+4. (完了 2026-12-30) コリソン氏はMicrosoft 8-K(2026/12/9、項目5.07)で選任(賛成99.70%)と確認、board_links.js と index.html に出典を足した。テリ・リストも再選。
+5. (確認済み 2026-12-30: 記録と違うのは毎朝更新の index.html・backlog.js・finds.js だけ)共有リンクのアーティファクトへの公開漏れ確認: safetyorg.js、ux_url.js、ux_search.js、ux_home.js、compare.js、export.js、investsrc.js など、site/data/ に足したファイルが公開側の files に入っているか。(Claude Code側の作業)
 
 ## 決めたこと・約束ごと
 - データは足すだけで消さない。ファイルの削除・上書きは確認する
@@ -32,6 +32,7 @@ Claude Code側のコマンド: 終了時 `/handoff`、開始時 `/resume`（2026
 - Museとの分担: リサーチ・下調べ・大量の読み込み・下書き作成はMuse、PCでしかできない実行(取り込み・公開)はClaude Code。区切りごとにこのファイルで引き継ぐ
 
 ## 注意点・ハマりどころ
+- `node scripts/board_links.js --apply` を2026/12/30に動かしたら index.html から約990行(HOLDNEWなど)が消えた。そのまま push しない。差分を見て、必要な数行だけ手で足した。原因は未調査
 - index.html は約7.5MB。全体を読まず目印で探す
 - site/data/ のファイルを足す・変えたら共有リンクのアーティファクトにも公開
 - 毎朝の更新でSEO・法的ページの印が消えたら `python3 scripts/seo.py` / `scripts/legal.py`

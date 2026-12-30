@@ -16,7 +16,8 @@ const MANUAL=[
   ['Amazon 投資家向けサイト 取締役の紹介(ウェンデル・ウィークス)','https://ir.aboutamazon.com/officers-and-directors/person-details/default.aspx?ItemId=23163ac5-9ede-4917-ad81-8c152448be62','o']],
  ['figma','us_NOW','ビル・マクダーモット','Bill McDermott','Figma 取締役(2025年6月〜)','ServiceNow 会長兼CEO(取締役会の議長)','bd_figma',
   ['Figma 投資家向けサイト 取締役会(ビル・マクダーモット)','http://investor.figma.com/governance/board-of-directors/default.aspx','o']],
- ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役','Stripe 社長・共同創業者・取締役','bd_msft26',null],
+ ['msft','stripe','ジョン・コリソン','John Collison','Microsoft 取締役(2026年12月の株主総会で選任、賛成99.70%)','Stripe 社長・共同創業者・取締役','bd_msft26_agm',
+  ['Microsoft 8-K 株主総会の結果(項目5.07、2026/12/9提出)','https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm','f']],
  // ---- 2026/12/7 追加: 時価総額12位以降も含む米国の会社。人物の他社の役職は、各社の委任状説明書(SEC DEF 14A)・目論見書の本文で確認したもの。
  // 末尾の文は確かめた範囲(片方の会社の書類だけのものは、その旨を書く)。
  ['inventec','quanta','リン・ワンワン','Lin Wan-Wan','Inventec 独立取締役(2026年の議事録の現任の取締役の欄)','Quanta Computer 独立取締役','iv_agm26',null,'Inventecの議事録とQuantaの公式サイト(2025/6/13〜独立取締役、林琬琬)で、経歴が同じ。議事録は英語表記のみで、同じ人とは名前と経歴の一致で判断'],
