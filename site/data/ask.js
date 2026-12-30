@@ -386,6 +386,13 @@
       if(L.length){FACTS.push({h:'最近の人の動き'});L.forEach(o=>FACTS.push({n:o.x.p[0],t:o.d}));
         return {html:`<p class="ask-who"><b>${cn.length?esc(ents[0].name)+(dir==='fr'?'からの':dir==='to'?'への':'に関する'):''}最近の人の動き(調査の新着、日付が新しい順)</b></p><p class="ask-note">調査タスクが集めた候補のうち、日付が説明に書いてあるものだけを新しい順に出しています。日付は説明に書いてある日で、先の発効日のものも含みます。確かさの印と出典つきです。</p><ul>${L.map(o=>{const x=o.x,sr=(x.s||[])[0];return `<li><small>${esc(o.d)}</small> <b>${esc(x.p[0])}</b>${x.fr?`(${esc(x.fr)} → ${esc(x.to||'')})`:` → ${esc(x.to||'')}`} ${esc(x.r||'')} ${typeof cfBadge==='function'&&x.c?cfBadge(x.c):''}${sr?`<small class="ask-src">出典: <a href="${esc(sr[1])}" target="_blank" rel="noopener">${esc(sr[0])}</a></small>`:''}</li>`}).join('')}</ul>`,ok:true,facts:FACTS.slice(0)}}
     }
+    /* 人の移籍の流れ: 人の名前+「移籍・経歴・どこ」の質問は、調査の新着(FINDLINKS)にある、その人の動きを日付の古い順に最初に並べる(日付が説明に書いてあるものだけ。そのあとにいつもの答え) */
+    if(ents.length===1&&!opt.ents&&ents[0].node.t==='p'&&/移籍|経歴|流れ|どこ(?:に|へ|で)|転職|キャリア|辞め/.test(q)&&typeof FINDLINKS!=='undefined'){
+      const nm=[ents[0].name,ents[0].en].filter(Boolean).map(x=>String(x).toLowerCase());
+      const T=FINDLINKS.filter(x=>x.k==='move'&&x.p&&nm.some(n=>String(x.p[0]||'').toLowerCase()===n||String(x.p[1]||'').toLowerCase()===n)).map(x=>({x,d:((String(x.d||'').match(/(\d{4}-\d{2}-\d{2})/g)||[]).slice(-1)[0]||'')})).filter(o=>o.d).sort((a,b)=>a.d.localeCompare(b.d));
+      if(T.length){FACTS.push({h:'移籍の流れ'});T.forEach(o=>FACTS.push({n:o.x.p[0],t:o.d}));
+        fz+=`<h4>移籍の流れ(日付の古い順)<span>${T.length}件</span></h4><p class="ask-note">調査の新着のうち、日付が説明に書いてあるものだけを並べています。日付のないものは、下の一覧にあります。</p><ul>${T.map(o=>{const x=o.x,sr=(x.s||[])[0];return `<li><small>${esc(o.d)}</small> ${x.fr?esc(x.fr)+' → ':'→ '}<b>${esc(x.to||'')}</b> ${esc(x.r||'')} ${typeof cfBadge==='function'&&x.c?cfBadge(x.c):''}${sr?`<small class="ask-src">出典: <a href="${esc(sr[1])}" target="_blank" rel="noopener">${esc(sr[0])}</a></small>`:''}</li>`}).join('')}</ul>`}
+    }
     if(!ents.length){const nr=nearNames(q);return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+(nr.length?`<p class="ask-note">近い名前の候補:</p><div class="ask-ex">${nr.map(x=>`<button type="button" data-q="${esc(x+'について教えて')}">${esc(x)}</button>`).join('')}</div>`:'')+exHtml(),ok:false,noent:true,facts:[]}}
     /* 「Googleの利益」は決算を出しているAlphabetとして探す */
     if(ents.length===1&&/売上|利益|決算|増収|減収|増益|減益|赤字|黒字|業績/.test(q)&&/google|グーグル/i.test(q)&&!(typeof EARN!=='undefined'&&EARN[ents[0].node.code])){const al=findEntities('Alphabet');if(al.length){ents=[al[0]];fz=`<p class="ask-note">決算を出しているのは親会社の「Alphabet」なので、Alphabetとして探しました。</p>`}}
