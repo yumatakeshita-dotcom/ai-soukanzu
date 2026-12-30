@@ -51,6 +51,12 @@ function showHoldTl(q){
   if(typeof q==='string')htSel=q;else{const hp=(location.hash||'').slice(1).split('/');if(hp[0]==='hold'&&hp[1]){try{htSel=decodeURIComponent(hp.slice(1).join('/'))}catch(e){}}}
   htRender();
 }
+const HT_GUIDE='<details class="note" style="margin:8px 0"><summary><b>画面の使い方と、数字の読み方</b></summary><ul>'
++'<li><b>割合は何の割合か</b>: 「議決権」と書いてあるものは議決権の割合。「A種」「B種」「Class B」などは、その種類の株だけの割合で、議決権や発行済み株式全体の割合ではありません。何も書いていないものは、出典の表のとおり発行済み株式に対する割合です(分母は出典の表による)。「株式1%未満」は割合が小さく数字を出していない行で、株数は説明にあります。</li>'
++'<li><b>いつ時点か</b>: 「○年○月○日現在」はその表の基準日です。説明の「(2026/12/30、出典で確かめた…)」の日付は、このサイトで確かめた日で、持ち分の時点とは別です。Form 4の行の「取引後」は、その取引の日の保有数です。</li>'
++'<li><b>Form 4は保有数で、割合ではありません</b>: 米国の役員・取締役の届け出(Form 4)の、株の種類と直接保有・間接保有(信託・配偶者・退職金口座など)の区分ごとの株数です。合計の持ち分や発行済み株式に対する割合ではないので、割合のランキングには出ません。前の行との差は計算で、株式分割をまたぐかは確かめていません(変化が大きいときは差を出しません)。取引コード F(税金の源泉の差し引き)・M(オプションの行使)は売り買いではありません。</li>'
++'<li><b>画面</b>: 「会社ごとの表」=会社を選んで株主を見る。「会社どうしの比べ」=2社を並べる。「載った・消えた」=表に新しく載った・消えた株主(消えた=売ったとは限りません)。「人ごと」=人の持ち分を会社をまたいで見る。「個人の持ち分ランキング」=割合がわかる行の大きい順(業種・国で絞れる)。「確かめた割合」=会社ごとの、公式・開示で確かめた行の割合。</li>'
++'<li><b>確かさ</b>: 行の出典に付く印(開示・公式・本人・報道・推定)のうち、一番確かなものが行の確かさです。報道だけの数字は「報道ベース」と書いてあります。</li></ul></details>';
 const HT_VG='<p class="note" style="border-left:3px solid var(--deal);padding-left:8px"><b>Vanguardの名義が変わっているところ:</b> 「表から消えた」「0%」と書いてある Vanguard は、売って減ったのではありません。2026年1月12日の社内再編で、保有分が Vanguard Capital Management など別の名義に分かれて報告されるようになったためです(<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm" target="_blank" rel="noopener">Metaの2026年の委任状</a>の説明)。名義が変わったあとの割合は、別の行を見てください。</p>';
 function htAsofDate(t){if(!t)return null;let m;
   if(m=t.match(/(\d{4})\/(\d{1,2})\/(\d{1,2})/))return new Date(+m[1],m[2]-1,+m[3]);
@@ -333,6 +339,7 @@ function htRender(){
 @media(max-width:640px){.ht,.ht thead,.ht tbody,.ht tr,.ht td{display:block;width:100%}.ht thead{display:none}.ht tr{border-top:1px solid var(--line);padding:6px 0}.ht td{border:0;padding:3px 0}.ht td::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute,var(--fg));opacity:.7}}
 </style>
 <p class="note">会社ごとに、大株主の持ち分の移り変わりを表にしました。「今の持ち分」は最新の開示、「過去の持ち分」は今は載っていない分、「時点」は年ごとの数字の比べです。どれも公式の資料で確かめたものだけで、出典も付けています。株数が同じで割合だけ変わっているときは、分母(発行済み株式数)の違いです。</p>
+${HT_GUIDE}
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
 <div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}${mbtn('top','個人の持ち分ランキング')}${mbtn('cf','確かめた割合')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
