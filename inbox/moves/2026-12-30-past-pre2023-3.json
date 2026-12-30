@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-30",
+ "kind": "moves",
+ "scope": "past",
+ "items": [
+  {
+   "name_en": "Geoffrey Hinton",
+   "name_ja": "ジェフリー・ヒントン",
+   "from": "トロント大学(教授)",
+   "to": "Google(DNNresearch買収にともない、大学と兼務)",
+   "role": "Googleに加わる(トロント大学の教授と兼務)",
+   "date": "2013-03-12",
+   "note": "トロント大学の公式発表。Hintonと学生のSutskever・KrizhevskyのスタートアップDNNresearchをGoogleが買収。WIREDはGoogleが3人を採用したと報じた",
+   "src": [
+    [
+     "トロント大学公式ニュース(2013-03-12)",
+     "https://www.utoronto.ca/news/google-acquires-u-t-neural-networks-company"
+    ],
+    [
+     "WIRED(2013-03-13)",
+     "https://www.wired.com/2013/03/google-hinton"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "name_en": "Andrej Karpathy",
+   "name_ja": "アンドレイ・カルパシー",
+   "from": "Tesla(AI部門ディレクター)",
+   "to": "(未定。のち2023年にOpenAIへ復帰)",
+   "role": "Teslaを退社",
+   "date": "2022-07-13",
+   "note": "本人がXで退社を発表。CNBCも同日報道",
+   "src": [
+    [
+     "本人のX(2022-07-13)",
+     "https://x.com/karpathy/status/1547332300186066944"
+    ],
+    [
+     "CNBC(2022-07-13)",
+     "https://www.cnbc.com/2022/07/13/tesla-ai-leader-andrej-karpathy-announces-hes-leaving-the-company.html"
+    ]
+   ],
+   "confidence": "本人の発言"
+  },
+  {
+   "name_en": "Andrej Karpathy",
+   "name_ja": "アンドレイ・カルパシー",
+   "from": "スタンフォード大学(博士課程)",
+   "to": "OpenAI(研究科学者・創設メンバー)",
+   "role": "OpenAIの創設メンバーの研究科学者(2015〜2017)",
+   "date": "2015",
+   "note": "本人の公式サイトに2015〜2017年にOpenAIの研究科学者・創設メンバーと記載。月は本文で確かめられていない",
+   "src": [
+    [
+     "本人の公式サイト karpathy.ai/about",
+     "https://karpathy.ai/about"
+    ]
+   ],
+   "confidence": "本人の発言"
+  }
+ ],
+ "notes": "2023-01より前のさかのぼり第3弾(人名指定)。Hassabis(DeepMind)は会社の買収(2014-01)でCEO継続のため人の動きには入れない"
+}
