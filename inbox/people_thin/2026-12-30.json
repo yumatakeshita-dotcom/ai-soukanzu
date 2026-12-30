@@ -1,0 +1,749 @@
+{
+ "date": "2026-12-30",
+ "total": 6338,
+ "thin": 5912,
+ "method": "薄さ=説明文・経歴の行・出典の少なさ(3点以上)。知名度=主要なAI・半導体の図の数×5+その他の図×1.5+線の数×0.7+ニュース見出し(上限30)×2+肩書き3+Wikidata2",
+ "top": [
+  {
+   "key": "Sualeh Asif",
+   "name": "スアレー・アシフ",
+   "en": "Sualeh Asif",
+   "thin": 5,
+   "why": [
+    "説明文が短い(49字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 45.4,
+   "desc": 49,
+   "career": 0,
+   "personal": 2,
+   "src": 0,
+   "news": 18,
+   "edges": 2,
+   "companies": [
+    "cursor"
+   ],
+   "role": "共同創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Liang Wenfeng",
+   "name": "リャン・ウェンフォン",
+   "en": "Liang Wenfeng",
+   "thin": 4,
+   "why": [
+    "説明文が短い(36字)",
+    "経歴の行が0"
+   ],
+   "fame": 38.6,
+   "desc": 36,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 15,
+   "edges": 3,
+   "companies": [
+    "st_deepseek"
+   ],
+   "role": "創業者 / CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Neel Nanda",
+   "name": "ニール・ナンダ",
+   "en": "Neel Nanda",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(116字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 36.4,
+   "desc": 116,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 15,
+   "edges": 2,
+   "companies": [
+    "gdm"
+   ],
+   "role": "解釈可能性チームの責任者を退き、独立の評価機関METRへ",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Chamath Palihapitiya",
+   "name": "チャマス・パリハピティヤ",
+   "en": "Chamath Palihapitiya",
+   "thin": 5,
+   "why": [
+    "説明文が短い(33字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 25.2,
+   "desc": 33,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 10,
+   "edges": 1,
+   "companies": [
+    "vc_socialcapital"
+   ],
+   "role": "創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Junichi Miyakawa",
+   "name": "宮川潤一",
+   "en": "Junichi Miyakawa",
+   "thin": 3,
+   "why": [
+    "説明文がやや短い(75字)",
+    "経歴の行が0"
+   ],
+   "fame": 22.2,
+   "desc": 75,
+   "career": 0,
+   "personal": 4,
+   "src": 0,
+   "news": 0,
+   "edges": 6,
+   "companies": [
+    "paypay",
+    "sbcorp",
+    "softbank"
+   ],
+   "role": "ソフトバンク(通信)社長",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Yash Patil",
+   "name": "ヤシュ・パティル",
+   "en": "Yash Patil",
+   "thin": 5,
+   "why": [
+    "説明文が短い(10字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 21.4,
+   "desc": 10,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 6,
+   "edges": 2,
+   "companies": [
+    "appliedcompute"
+   ],
+   "role": "共同創業者 / CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Brian McCarthy",
+   "name": "ブライアン・マッカーシー",
+   "en": "Brian McCarthy",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(97字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 18.0,
+   "desc": 97,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 0,
+   "edges": 5,
+   "companies": [
+    "cursor",
+    "openai",
+    "us_SPCX"
+   ],
+   "role": "世界営業担当VP(新設)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Hunter Harrison",
+   "name": "ハンター・ハリソン",
+   "en": "Hunter Harrison",
+   "thin": 5,
+   "why": [
+    "説明文が短い(39字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 16.5,
+   "desc": 39,
+   "career": 0,
+   "personal": 3,
+   "src": 0,
+   "news": 0,
+   "edges": 10,
+   "companies": [
+    "us_CNI",
+    "us_CP",
+    "us_CSX"
+   ],
+   "role": "元CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Ismail Elmas",
+   "name": "イスマイル・エルマス",
+   "en": "Ismail Elmas",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(135字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 16.4,
+   "desc": 135,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 0,
+   "edges": 7,
+   "companies": [
+    "cursor",
+    "openai",
+    "us_SPCX"
+   ],
+   "role": "欧州・中東・アフリカ(EMEA)営業担当VP(ミュンヘン拠点)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Jony Ive",
+   "name": "Jony Ive",
+   "en": "Jony Ive",
+   "thin": 4,
+   "why": [
+    "説明文が短い(40字)",
+    "経歴の行が0"
+   ],
+   "fame": 16.1,
+   "desc": 40,
+   "career": 0,
+   "personal": 2,
+   "src": 0,
+   "news": 3,
+   "edges": 3,
+   "companies": [
+    "aq_io",
+    "us_AAPL"
+   ],
+   "role": "創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "C. C. Wei",
+   "name": "C.C.ウェイ(魏哲家)",
+   "en": "C. C. Wei",
+   "thin": 3,
+   "why": [
+    "説明文がやや短い(61字)",
+    "経歴の行が0"
+   ],
+   "fame": 16.1,
+   "desc": 61,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 3,
+   "edges": 3,
+   "companies": [
+    "tsmc"
+   ],
+   "role": "会長兼CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Dave Dugan",
+   "name": "デイブ・デュガン",
+   "en": "Dave Dugan",
+   "thin": 3,
+   "why": [
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 195,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 0,
+   "edges": 4,
+   "companies": [
+    "meta",
+    "openai"
+   ],
+   "role": "広告事業の責任者(COOのBrad Lightcapに報告)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Mike Liberatore",
+   "name": "マイク・リベラトーレ",
+   "en": "Mike Liberatore",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(119字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 119,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 0,
+   "edges": 4,
+   "companies": [
+    "openai",
+    "xai"
+   ],
+   "role": "Business Finance Officer(AIインフラ担当)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Guillaume Lample",
+   "name": "ギヨーム・ランプル",
+   "en": "Guillaume Lample",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(137字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 137,
+   "career": 0,
+   "personal": 4,
+   "src": 0,
+   "news": 0,
+   "edges": 4,
+   "companies": [
+    "meta",
+    "mistral"
+   ],
+   "role": "チーフサイエンティスト / 共同創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Timothée Lacroix",
+   "name": "ティモテ・ラクロワ",
+   "en": "Timothée Lacroix",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(134字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 134,
+   "career": 0,
+   "personal": 3,
+   "src": 0,
+   "news": 0,
+   "edges": 4,
+   "companies": [
+    "meta",
+    "mistral"
+   ],
+   "role": "CTO / 共同創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Ross Nordeen",
+   "name": "ロス・ノルディーン",
+   "en": "Ross Nordeen",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(131字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 131,
+   "career": 0,
+   "personal": 2,
+   "src": 0,
+   "news": 0,
+   "edges": 4,
+   "companies": [
+    "anthropic",
+    "xai"
+   ],
+   "role": "元共同創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Laurent Solly",
+   "name": "Laurent Solly",
+   "en": "Laurent Solly",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(139字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 139,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 0,
+   "edges": 4,
+   "companies": [
+    "amilabs",
+    "meta"
+   ],
+   "role": "COO(元Meta欧州担当VP)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Steve Angel",
+   "name": "スティーブ・エンジェル",
+   "en": "Steve Angel",
+   "thin": 5,
+   "why": [
+    "説明文が短い(42字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.8,
+   "desc": 42,
+   "career": 0,
+   "personal": 3,
+   "src": 0,
+   "news": 0,
+   "edges": 9,
+   "companies": [
+    "us_CSX",
+    "us_GEV",
+    "us_LIN"
+   ],
+   "role": "会長",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "David Sacks",
+   "name": "David Sacks",
+   "en": "David Sacks",
+   "thin": 3,
+   "why": [
+    "説明文がやや短い(71字)",
+    "経歴の行が0"
+   ],
+   "fame": 15.4,
+   "desc": 71,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 4,
+   "edges": 2,
+   "companies": [
+    "aq_vivaengage",
+    "un_sourcegraph"
+   ],
+   "role": "取締役(SEC Form D 2020-03-13 の届け出に記載)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Doug McMillon",
+   "name": "ダグ・マクミロン",
+   "en": "Doug McMillon",
+   "thin": 5,
+   "why": [
+    "説明文が短い(20字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.3,
+   "desc": 20,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 3,
+   "edges": 4,
+   "companies": [
+    "us_WMT"
+   ],
+   "role": "元CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Mukesh Bansal",
+   "name": "Mukesh Bansal",
+   "en": "Mukesh Bansal",
+   "thin": 5,
+   "why": [
+    "説明文が短い(34字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.2,
+   "desc": 34,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 4,
+   "edges": 1,
+   "companies": [
+    "un_curefit"
+   ],
+   "role": "創業者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Fumiaki Koizumi",
+   "name": "小泉文明",
+   "en": "Fumiaki Koizumi",
+   "thin": 4,
+   "why": [
+    "説明文が短い(59字)",
+    "経歴の行が0"
+   ],
+   "fame": 15.1,
+   "desc": 59,
+   "career": 0,
+   "personal": 2,
+   "src": 0,
+   "news": 0,
+   "edges": 3,
+   "companies": [
+    "antlers",
+    "mercari"
+   ],
+   "role": "代表執行役",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Ryosuke Sakaue",
+   "name": "坂上亮介",
+   "en": "Ryosuke Sakaue",
+   "thin": 5,
+   "why": [
+    "説明文が短い(39字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.1,
+   "desc": 39,
+   "career": 0,
+   "personal": 2,
+   "src": 0,
+   "news": 0,
+   "edges": 3,
+   "companies": [
+    "demaecan",
+    "ly"
+   ],
+   "role": "取締役",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Yoshimitsu Goto",
+   "name": "後藤芳光",
+   "en": "Yoshimitsu Goto",
+   "thin": 4,
+   "why": [
+    "説明文が短い(43字)",
+    "経歴の行が0"
+   ],
+   "fame": 15.1,
+   "desc": 43,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 0,
+   "edges": 3,
+   "companies": [
+    "paypay",
+    "softbank"
+   ],
+   "role": "取締役 / CFO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Alex Clavel",
+   "name": "アレックス・クラベル",
+   "en": "Alex Clavel",
+   "thin": 5,
+   "why": [
+    "説明文が短い(57字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.1,
+   "desc": 57,
+   "career": 0,
+   "personal": 3,
+   "src": 0,
+   "news": 0,
+   "edges": 3,
+   "companies": [
+    "softbank",
+    "visionfund"
+   ],
+   "role": "ファンド運用会社CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Sandy Weill",
+   "name": "サンディ・ワイル",
+   "en": "Sandy Weill",
+   "thin": 5,
+   "why": [
+    "説明文が短い(44字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 15.1,
+   "desc": 44,
+   "career": 0,
+   "personal": 3,
+   "src": 0,
+   "news": 0,
+   "edges": 8,
+   "companies": [
+    "us_C",
+    "us_JPM",
+    "us_TRV"
+   ],
+   "role": "関係者",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "麻野 耕司",
+   "name": "麻野 耕司",
+   "en": "",
+   "thin": 5,
+   "why": [
+    "説明文が短い(19字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 14.7,
+   "desc": 19,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 3,
+   "edges": 1,
+   "companies": [
+    "abeja"
+   ],
+   "role": "社外取締役",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "Alex Karp",
+   "name": "アレックス・カープ",
+   "en": "Alex Karp",
+   "thin": 4,
+   "why": [
+    "説明文が短い(10字)",
+    "経歴の行が0"
+   ],
+   "fame": 14.6,
+   "desc": 10,
+   "career": 0,
+   "personal": 1,
+   "src": 0,
+   "news": 3,
+   "edges": 3,
+   "companies": [
+    "us_PLTR"
+   ],
+   "role": "共同創業者 / CEO",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "John Lagerling",
+   "name": "ジョン・ラガリング",
+   "en": "John Lagerling",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(78字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 14.4,
+   "desc": 78,
+   "career": 0,
+   "personal": 2,
+   "src": 0,
+   "news": 0,
+   "edges": 2,
+   "companies": [
+    "mercari",
+    "mercariUS"
+   ],
+   "role": "米国戦略(2017年)",
+   "skipped": false,
+   "profile": false
+  },
+  {
+   "key": "松田千恵子",
+   "name": "松田千恵子",
+   "en": "",
+   "thin": 4,
+   "why": [
+    "説明文がやや短い(81字)",
+    "経歴の行が0",
+    "出典・外部リンクなし"
+   ],
+   "fame": 14.0,
+   "desc": 81,
+   "career": 0,
+   "personal": 0,
+   "src": 0,
+   "news": 0,
+   "edges": 5,
+   "companies": [
+    "jp_2503",
+    "jp_3099",
+    "jp_3407",
+    "jp_7013",
+    "jp_8015"
+   ],
+   "role": "取締役",
+   "skipped": false,
+   "profile": false
+  }
+ ],
+ "all_thin_count": 5912
+}
