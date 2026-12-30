@@ -1,7 +1,7 @@
 // 大株主の推移(メニュー「大株主の推移」、2026/12/29追加)。
 // データは持たず、開いたときに各社の図の出資の線(説明に【過去の持ち分】【時点】の記載があるもの)を集め、
 // 会社ごとに「株主の名前・今の持ち分か過去の持ち分か・時点と割合・出典」を表にする。足すときは図の線の説明に足すだけ(EDGE_NOTES など)。
-let htSel='',htMode='co',htWin='',htSort='',htQ='',htPp='',htPmin='',htTag='',htCty='';
+let htFs='n',htSel='',htMode='co',htWin='',htSort='',htQ='',htPp='',htPmin='',htTag='',htCty='';
 let htCache=null;
 const HT_BOILER=/会社の開示資料の大株主の表に載っている株主。比率は出典のとおり。/g;
 function htCollect(){
@@ -330,14 +330,17 @@ const HT_FUND_RE=/norway|ノルウェー|canada pension plan|ontario teachers|pu
 function htRenderFund(){
   const esc=kkEsc,by={};
   htCollect().forEach(c=>c.rows.forEach(r=>{if(HT_FUND_RE.test(r.holder)){(by[r.holder]=by[r.holder]||[]).push({c,r})}}));
-  const groups=Object.keys(by).map(n=>({n,rows:by[n]})).sort((a,b)=>b.rows.length-a.rows.length||(a.n<b.n?-1:1));
+  const mx=g=>Math.max(0,...g.rows.map(x=>x.r.pct||0));const groups=Object.keys(by).map(n=>({n,rows:by[n]})).sort(htFs==='p'?((a,b)=>mx(b)-mx(a)||(a.n<b.n?-1:1)):htFs==='a'?((a,b)=>a.n<b.n?-1:1):((a,b)=>b.rows.length-a.rows.length||(a.n<b.n?-1:1)));
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
   const body=groups.map(g=>{
     const rows=g.rows.slice().sort((a,b)=>(b.r.pct||0)-(a.r.pct||0)).map(({c,r})=>{
       const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
       return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('');
-    return `<h3 class="ht-h">${esc(g.n)} <span class="meta">${g.rows.length}社</span></h3><table class="ht"><thead><tr><th>会社</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>${rows}</tbody></table>`}).join('');
-  return `<p class="note">大株主の表に載っている国の機関・年金基金・政府を、<b>表に書かれた名前のとおり</b>にまとめました。<b>米国の州の年金(13F由来)の割合は目安</b>です(13Fの四半期末の株数÷会社の最新の発行済み株数で、日付が違い、5%を超える大株主の届け出ではありません)。同じ基金が別の書き方(英語・日本語・国ごとの呼び名)で載っていても、同じものとは決めつけず、別々に並べています(取り違えを避けるため)。件数の多い順です。</p>${body||'<p>まだありません</p>'}`;
+    const rr=rows.match(/<tr>[\s\S]*?<\/tr>/g)||[],th='<table class="ht"><thead><tr><th>会社</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>';
+    const top=rr.slice(0,10).join(''),rest=rr.slice(10).join('');
+    return `<h3 class="ht-h">${esc(g.n)} <span class="meta">${g.rows.length}社(割合の大きい上位10社を表示)</span></h3>${th}${top}</tbody></table>`+(rest?`<details><summary>残り${rr.length-10}社を見る</summary>${th}${rest}</tbody></table></details>`:'')}).join('');
+  const fb=(m,lb)=>`<button type="button" data-fs="${m}" aria-pressed="${htFs===m}">${lb}</button>`;
+  return `<p class="note">大株主の表に載っている国の機関・年金基金・政府を、<b>表に書かれた名前のとおり</b>にまとめました。<b>米国の州の年金(13F由来)の割合は目安</b>です(13Fの四半期末の株数÷会社の最新の発行済み株数で、日付が違い、5%を超える大株主の届け出ではありません)。同じ基金が別の書き方(英語・日本語・国ごとの呼び名)で載っていても、同じものとは決めつけず、別々に並べています(取り違えを避けるため)。並べ方: ${fb('n','社数の多い順')}${fb('p','割合の大きい順')}${fb('a','名前順')}</p>${body||'<p>まだありません</p>'}`;
 }
 function htRender(){
   const esc=kkEsc,L=htCollect();
@@ -365,7 +368,7 @@ ${HT_VG}
 <div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htMode==='top'?htRenderTop():htMode==='cf'?htRenderCf():htMode==='fund'?htRenderFund():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
-  FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
+  FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));FEEDEL.querySelectorAll('button[data-fs]').forEach(b=>b.addEventListener('click',()=>{htFs=b.dataset.fs;htRender()}));
   const hpp=document.getElementById('htpp');if(hpp)hpp.addEventListener('keydown',e=>{if(e.key==='Enter'){htPp=hpp.value;htRender();setTimeout(()=>{const x=document.getElementById('htpp');if(x)x.focus()},0)}});
   const hgt=document.getElementById('httag');if(hgt)hgt.addEventListener('change',e=>{htTag=e.target.value;htRender()});
   const hcf=document.getElementById('htcfs');if(hcf)hcf.addEventListener('change',e=>{htCfSort=e.target.value;htRender()});
