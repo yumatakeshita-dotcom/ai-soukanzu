@@ -361,8 +361,10 @@
         return `<li><small>${esc(u.d)}</small> ${cf?`<b class="ask-tag ask-hist">${esc(cf)}</b> `:'<b class="ask-tag ask-past">確かさの記録なし</b> '}${esc(u.t)}${sr}</li>`}).join('')}</ul>`}catch(e){return ''}}
 
   /* ---- 答えを作る(opt: AIが読み取った名前の並びと種類) ---- */
+  /* 2026/12/30: 英字の名前が「姓 名」の順で聞かれたとき(例: Altman Sam)、図に「名 姓」の人がいれば入れ替えて探す(人の名前だけ。会社名は入れ替えない) */
+  function swapEnOrder(q){try{const I=index();return String(q).replace(/\b([A-Za-z][A-Za-z.'-]{1,})\s+([A-Za-z][A-Za-z.'-]{1,})\b/g,(m,a,b)=>{const k1=nz(a+' '+b),k2=nz(b+' '+a);if(I.m.has(k1))return m;const hit=I.m.get(k2);return hit&&hit.some(i=>G.nodes[i].t==='p')?b+' '+a:m})}catch(e){return q}}
   function answer(q,opt){
-    index();FACTS=[];BADGEINV=false;opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
+    q=swapEnOrder(q);index();FACTS=[];BADGEINV=false;opt=opt||{};FLT=parseFilter(q);FLTSTAT=null;HIST=/推移|変化|時点ごと|いつから|過去と今|増減|経緯/.test(q);
     /* 「三菱UFJ銀行」の「銀行」のように、業種の言葉が会社名の一部のときは、業種の条件にしない(名前を優先) */
     let keepRaw=false;if(FLT.some(x=>x.t==='ind')){const raw=findEntities(q);const rm=x=>x.t==='ind'&&raw.some(e=>new RegExp(INDRE[x.v][0]+'|'+INDRE[x.v][1]).test(e.name+' '+(e.en||'')));if(FLT.some(rm)){FLT=FLT.filter(x=>!rm(x));keepRaw=true}}
     let ents=opt.ents||findEntities(!keepRaw&&FLT.length?stripFilterWords(q):q);let intent=opt.intent||intentOf(q);let fz='';
