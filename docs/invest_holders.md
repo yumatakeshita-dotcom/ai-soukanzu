@@ -279,3 +279,6 @@
 ## 続き72(2026/12/30)
 - 異体字の別名(德永俊昭・髙橋英丈・喜㔟陽一・髙田芳樹・髙橋秀仁)を質問欄の別名に足した(図の名前は変えていない)。
 - 米国の残りの会社のうち、委任状(DEF 14A)の株主の表で表の日付・列を確かめられた29社・76人の役員・取締役の持ち分を足した(出典キー pr26_<ティッカー>_exec、1%以上は割合つき、それ未満は「1%未満」)。表の日付や列が読み取れなかった会社(Western Digital・Datadog・Howmet・Texas Instruments・Stryker・Synopsys・Bank of America・Welltower・KKRなど)は足していない。
+
+## 続き73(2026/12/30)
+- 「大株主の推移」に「人ごと」の画面を足した(`holdtl.js` の `htPeople`/`htRenderPpl`)。図の「人」の点が大株主・役員として載っている行を、人ごとに会社をまたいでまとめる(データは持たない)。名前で探す・1%以上だけに絞れる。画面の見本は /mnt/project-files/screens/hold_people_pc.png・hold_people_sp.png。
