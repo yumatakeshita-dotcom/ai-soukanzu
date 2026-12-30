@@ -126,7 +126,7 @@ function htRenderCf(){
     const n={'公式':0,'開示':0,'本人':0,'報道':0,'推定':0,'なし':0};
     const weak=[];
     const ds=[];let nod=0;const nd=z=>{const q=z.split('/');return q[0]+'/'+q[1].padStart(2,'0')+'/'+q[2].padStart(2,'0')};
-    c.rows.forEach(r=>{const m=(r.raw||'').match(/\((\d{4}\/\d{1,2}\/\d{1,2})、[^)]{0,40}(?:確かめた|確認)/g);if(!m){nod++;return}ds.push(m.map(z=>nd(z.match(/\d{4}\/\d{1,2}\/\d{1,2}/)[0])).sort().pop())});
+    c.rows.forEach(r=>{const m=(r.raw||'').match(/\((\d{4}\/\d{1,2}\/\d{1,2})(?:、[^)]{0,40})?(?:確かめた|確認)/g);if(!m){nod++;return}ds.push(m.map(z=>nd(z.match(/\d{4}\/\d{1,2}\/\d{1,2}/)[0])).sort().pop())});
     ds.sort();
     c.rows.forEach(r=>{const c0=(typeof cfOf==='function'?cfOf(r.src.filter(x=>typeof DS!=='undefined'&&DS[x])):'');const k={f:'開示',o:'公式',s:'本人',r:'報道',e:'推定'}[c0]||'なし';n[k]++;if(k!=='開示'&&k!=='公式')weak.push({h:r.holder,k,l:r.label||''})});
     const tot=c.rows.length,ok=n['公式']+n['開示'];
