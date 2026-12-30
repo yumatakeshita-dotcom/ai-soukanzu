@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-30",
+ "kind": "deep",
+ "note": "人物0人の上場2社",
+ "items": [
+  {
+   "company_en": "Super Micro Computer",
+   "company_key": "smci",
+   "what": "10-Kの署名欄の役員",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Charles Liang",
+     "role": "President, Chief Executive Officer and Chairman of the Board(SEC 10-K 2026-08-31 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Super Micro Computer 10-K 2026-08-31(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/"
+      ]
+     ]
+    },
+    {
+     "name": "David Weigand",
+     "role": "Senior Vice President, Chief Financial Officer(SEC 10-K 2026-08-31 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Super Micro Computer 10-K 2026-08-31(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/"
+      ]
+     ]
+    },
+    {
+     "name": "Kenneth Cheung",
+     "role": "Senior Vice President, Chief Accounting Officer(SEC 10-K 2026-08-31 提出の署名欄に記載)",
+     "prev": "",
+     "src": [
+      [
+       "Super Micro Computer 10-K 2026-08-31(SEC)",
+       "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Super Micro Computer 10-K 2026-08-31(SEC)",
+     "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "company_en": "ルネサスエレクトロニクス",
+   "company_key": "renesas",
+   "what": "有価証券報告書の役員一覧",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "柴田 英利",
+     "role": "取締役 代表執行役社長兼CEO(2025年12月期の有価証券報告書の提出日現在の役員一覧に記載)",
+     "prev": "",
+     "src": [
+      [
+       "ルネサスエレクトロニクス 有価証券報告書(kabutore.biz転記)",
+       "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=6723"
+      ]
+     ]
+    },
+    {
+     "name": "岩崎 二郎",
+     "role": "取締役(2025年12月期の有価証券報告書の提出日現在の役員一覧に記載)",
+     "prev": "",
+     "src": [
+      [
+       "ルネサスエレクトロニクス 有価証券報告書(kabutore.biz転記)",
+       "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=6723"
+      ]
+     ]
+    },
+    {
+     "name": "山本 昇",
+     "role": "取締役(2025年12月期の有価証券報告書の提出日現在の役員一覧に記載)",
+     "prev": "",
+     "src": [
+      [
+       "ルネサスエレクトロニクス 有価証券報告書(kabutore.biz転記)",
+       "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=6723"
+      ]
+     ]
+    },
+    {
+     "name": "平野 拓也",
+     "role": "社外取締役(2025年12月期の有価証券報告書の提出日現在の役員一覧に記載)",
+     "prev": "",
+     "src": [
+      [
+       "ルネサスエレクトロニクス 有価証券報告書(kabutore.biz転記)",
+       "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=6723"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "ルネサスエレクトロニクス 有価証券報告書(kabutore.biz転記)",
+     "https://www.kabutore.biz/genzaikabuka/yakuin.html?code=6723"
+    ]
+   ],
+   "confidence": "開示"
+  }
+ ]
+}
