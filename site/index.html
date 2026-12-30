@@ -41132,14 +41132,16 @@ const RECHECK=[
 ];
 function applyRecheck(c,d){
   const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
-  RECHECK.forEach(([co,h,k])=>{
+  RECHECK.forEach(([co,h,k,dt])=>{
     if(c!==co)return;
+    dt=dt||'2026/12/30';
     const n=d.N.find(x=>nmz(x.name)===nmz(h));if(!n)return;
     d.E.forEach(e=>{
-      if(e.a!==n.id||e.b!==d.center||e.rc)return;
-      if(/\(\d{4}\/\d{1,2}\/\d{1,2}、[^)]{0,40}(?:確かめた|確認)/.test(e.d||''))return;
+      if(e.a!==n.id||e.b!==d.center)return;
+      if((e.d||'').includes('('+dt+'、出典を開き直して'))return;
+      if(dt==='2026/12/30'&&/\(\d{4}\/\d{1,2}\/\d{1,2}、[^)]{0,40}(?:確かめた|確認)/.test(e.d||''))return;
       if(!(e.src||[]).includes(k))return;
-      e.d=(e.d||'')+' (2026/12/30、出典を開き直して確認。説明の数字は出典の表と同じ。確かめた日であり表の基準日ではない)';e.rc=1;
+      e.d=(e.d||'')+' ('+dt+'、出典を開き直して確認。説明の数字は出典の表と同じ。確かめた日であり表の基準日ではない)';e.rc=1;
     });
   });
 }
