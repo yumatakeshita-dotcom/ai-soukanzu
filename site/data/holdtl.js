@@ -24,7 +24,7 @@ function htCollect(){
         const head=p.slice(0,i),body=p.slice(i+1).trim();
         segs.push({k:/^過去の持ち分/.test(head)?'過去':'時点',t:(/^過去の持ち分。/.test(head)?head.replace(/^過去の持ち分。?/,'')+' ':'')+body});
       });
-      (by[k]=by[k]||{key:k,name:COMPANIES[k].name,en:((d.EN||{})[d.center])||'',rows:[]}).rows.push({person:holder.kind==='p',holder:holder.name,en:((d.EN||{})[e.a])||'',label:e.label||'',src:(e.src||[]).slice(),segs});
+      (by[k]=by[k]||{key:k,name:COMPANIES[k].name,en:((d.EN||{})[d.center])||'',rows:[]}).rows.push({person:holder.kind==='p',holder:holder.name,en:((d.EN||{})[e.a])||'',label:e.label||'',src:(e.src||[]).slice(),segs,raw:t});
     });
   });
   htCache=Object.values(by).sort((a,b)=>b.rows.length-a.rows.length);
@@ -125,15 +125,18 @@ function htRenderCf(){
   const esc=kkEsc;const rows=htCollect().map(c=>{
     const n={'公式':0,'開示':0,'本人':0,'報道':0,'推定':0,'なし':0};
     const weak=[];
+    const ds=[];let nod=0;const nd=z=>{const q=z.split('/');return q[0]+'/'+q[1].padStart(2,'0')+'/'+q[2].padStart(2,'0')};
+    c.rows.forEach(r=>{const m=(r.raw||'').match(/\((\d{4}\/\d{1,2}\/\d{1,2})、[^)]{0,40}(?:確かめた|確認)/g);if(!m){nod++;return}ds.push(m.map(z=>nd(z.match(/\d{4}\/\d{1,2}\/\d{1,2}/)[0])).sort().pop())});
+    ds.sort();
     c.rows.forEach(r=>{const c0=(typeof cfOf==='function'?cfOf(r.src.filter(x=>typeof DS!=='undefined'&&DS[x])):'');const k={f:'開示',o:'公式',s:'本人',r:'報道',e:'推定'}[c0]||'なし';n[k]++;if(k!=='開示'&&k!=='公式')weak.push({h:r.holder,k,l:r.label||''})});
     const tot=c.rows.length,ok=n['公式']+n['開示'];
-    return {c,n,tot,ok,weak,ratio:tot?ok/tot:0}}).filter(x=>x.tot>0);
+    return {c,n,tot,ok,weak,nod,last:ds.length?ds[ds.length-1]:'',first:ds.length?ds[0]:'',ratio:tot?ok/tot:0}}).filter(x=>x.tot>0);
   const open=x=>x.n['報道']+x.n['推定']+x.n['なし'];
-  rows.sort(htCfSort==='n'?(a,b)=>b.tot-a.tot:htCfSort==='todo'?(a,b)=>open(b)-open(a)||a.ratio-b.ratio||b.tot-a.tot:(a,b)=>b.ratio-a.ratio||b.tot-a.tot);
+  rows.sort(htCfSort==='n'?(a,b)=>b.tot-a.tot:htCfSort==='todo'?(a,b)=>open(b)-open(a)||a.ratio-b.ratio||b.tot-a.tot:htCfSort==='old'?(a,b)=>(a.first||'0000').localeCompare(b.first||'0000')||b.tot-a.tot:(a,b)=>b.ratio-a.ratio||b.tot-a.tot);
   const all=rows.reduce((a,x)=>(a.t+=x.tot,a.o+=x.ok,a),{t:0,o:0});
-  const sel=`<label>並べ方 <select id="htcfs" aria-label="並べ方"><option value="ratio"${htCfSort==='ratio'?' selected':''}>公式・開示の割合が高い順</option><option value="n"${htCfSort==='n'?' selected':''}>行の数が多い順</option><option value="todo"${htCfSort==='todo'?' selected':''}>報道・推定・出典なしの行が多い順(確かめる順番の目安)</option></select></label>`;
-  const body=rows.map(x=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(x.c.key)}" data-hc="${esc(x.c.key)}">${esc(x.c.name)}</a>${x.weak.length?`<details><summary class="meta">確かめていない行(${x.weak.length})</summary><ul>${x.weak.map(w=>`<li>${esc(w.h)} <span class="ht-b">${esc(w.k)}</span> <span class="meta">${esc(w.l)}</span></li>`).join('')}</ul></details>`:''}</td><td data-l="行の数">${x.tot}</td><td data-l="公式・開示で確かめた割合"><b>${Math.round(x.ratio*100)}%</b> <span class="meta">(${x.ok}/${x.tot})</span></td><td data-l="内訳">公式${x.n['公式']}・開示${x.n['開示']}・本人${x.n['本人']}・報道${x.n['報道']}・推定${x.n['推定']}・出典なし${x.n['なし']}</td></tr>`).join('');
-  return `<div class="htbar">${sel}</div><p class="note">大株主の表に載っている行(株主・役員の持ち分)を、会社ごとに数えました。行の確かさは、その行の出典のうち一番確かなものです(公式・開示=会社や取引所・監督当局の資料、本人=本人の発信、報道、推定)。全体では ${all.t.toLocaleString()} 行のうち ${all.o.toLocaleString()} 行(${all.t?Math.round(all.o/all.t*100):0}%)が公式・開示で確かめた行です。出典のない行は「出典なし」に数えます。この表の行は、公式・開示の資料で確かめて足したものが中心なので、割合は高く出ます(確かめていない数字は、この表には入れていません)。</p><table class="ht ht-ne"><thead><tr><th>会社</th><th>行の数</th><th>公式・開示で確かめた割合</th><th>内訳</th></tr></thead><tbody>${body}</tbody></table>`;
+  const sel=`<label>並べ方 <select id="htcfs" aria-label="並べ方"><option value="ratio"${htCfSort==='ratio'?' selected':''}>公式・開示の割合が高い順</option><option value="n"${htCfSort==='n'?' selected':''}>行の数が多い順</option><option value="todo"${htCfSort==='todo'?' selected':''}>報道・推定・出典なしの行が多い順(確かめる順番の目安)</option><option value="old"${htCfSort==='old'?' selected':''}>こちらが出典を確かめた日が古い順(見直しの目安)</option></select></label>`;
+  const body=rows.map(x=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(x.c.key)}" data-hc="${esc(x.c.key)}">${esc(x.c.name)}</a>${x.weak.length?`<details><summary class="meta">確かめていない行(${x.weak.length})</summary><ul>${x.weak.map(w=>`<li>${esc(w.h)} <span class="ht-b">${esc(w.k)}</span> <span class="meta">${esc(w.l)}</span></li>`).join('')}</ul></details>`:''}</td><td data-l="行の数">${x.tot}</td><td data-l="公式・開示で確かめた割合"><b>${Math.round(x.ratio*100)}%</b> <span class="meta">(${x.ok}/${x.tot})</span></td><td data-l="こちらが出典を確かめた日">${x.last?`最後 ${esc(x.last)}<br>最も古い行 ${esc(x.first)}`:'記載なし'}${x.nod?`<br><span class="meta">日付の記載がない行 ${x.nod}</span>`:''}</td><td data-l="内訳">公式${x.n['公式']}・開示${x.n['開示']}・本人${x.n['本人']}・報道${x.n['報道']}・推定${x.n['推定']}・出典なし${x.n['なし']}</td></tr>`).join('');
+  return `<div class="htbar">${sel}</div><p class="note">大株主の表に載っている行(株主・役員の持ち分)を、会社ごとに数えました。行の確かさは、その行の出典のうち一番確かなものです(公式・開示=会社や取引所・監督当局の資料、本人=本人の発信、報道、推定)。全体では ${all.t.toLocaleString()} 行のうち ${all.o.toLocaleString()} 行(${all.t?Math.round(all.o/all.t*100):0}%)が公式・開示で確かめた行です。出典のない行は「出典なし」に数えます。「こちらが出典を確かめた日」は、表の基準日(「○年○月○日現在」)ではなく、このサイトで出典のページを開いて確かめた日です(説明の「(2026/12/30、出典で確かめた…)」の日付。日付が書いていない行は数えません)。この表の行は、公式・開示の資料で確かめて足したものが中心なので、割合は高く出ます(確かめていない数字は、この表には入れていません)。</p><table class="ht ht-ne"><thead><tr><th>会社</th><th>行の数</th><th>公式・開示で確かめた割合</th><th>こちらが出典を確かめた日</th><th>内訳</th></tr></thead><tbody>${body}</tbody></table>`;
 }
 /* 人ごとの持ち分(2026/12/30追加): 図の「人」の点が大株主・役員として載っている行を、人ごとにまとめて、会社をまたいで並べる。データは持たない */
 function htPeople(){

@@ -575,7 +575,7 @@
     if(!ents.length)return null;
     return {ents,intent:INTENTS.indexOf(j.intent)>=0?j.intent:'summary'};
   }
-  window.__askTest={IND,cfRatio,trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs,
+  window.__askTest={IND,CWORDS,cfRatio,trAsk,answer,aiParse,findEntities,index,intentOf,attrOf,attrs,
     /* 向きの確認(試験用): 除いた線の数、除かずに残った「名義が出資先」「VCとの逆向きの組」の数 */
     revCheck:()=>{index();const inv=G.edges.filter(e=>isInvRaw(e)),key={};inv.forEach(e=>{key[e.a+'>'+e.b]=1});const hs=e=>!!(e.src&&e.src.length);
       const keep=inv.filter(e=>!e.rv&&!hs(e));

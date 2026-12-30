@@ -214,6 +214,9 @@ function invariants(html){
  /* 業種の印と質問欄の対応(2026/12/30追加): hq.js の業種の印(tags)が、質問欄の業種の一覧(IND)に無いと、その業種で絞れず全部が出てしまう。印を足したときの取りこぼしを見つける */
  try{const ic=await pg.evaluate(()=>{const tags=new Set();(typeof HQ!=='undefined'?HQ:[]).forEach(r=>(r[4]||[]).forEach(t=>tags.add(t)));const ind=window.__askTest.IND||[];return {miss:[...tags].filter(t=>!ind.includes(t)&&t!=='AI'&&t!=='半導体'),n:tags.size}});
   if(ic.miss.length){bad++;hard++;console.log('NG  業種の印が質問欄の業種の一覧にない(その業種で聞くと絞られず全部が出ます): '+ic.miss.join('、'))}else console.log('OK  業種の印('+ic.n+'種類)がすべて質問欄の業種の一覧にある')}catch(e){bad++;hard++;console.log('NG  業種の印の対応の確認でエラー: '+e.message)}
+ /* 国の印と質問欄の対応(2026/12/30追加): hq.js の国が質問欄の国の一覧(CWORDS)に無いと、「○○の企業」と聞いても国で絞られない */
+ try{const cc=await pg.evaluate(()=>{const cs=new Set();(typeof HQ!=='undefined'?HQ:[]).forEach(r=>{if(r[1])cs.add(r[1])});const known=(window.__askTest.CWORDS||[]).map(w=>w[0]);return {miss:[...cs].filter(c=>!known.includes(c)),n:cs.size}});
+  if(cc.miss.length){bad++;hard++;console.log('NG  国の印が質問欄の国の一覧にない(その国で聞いても絞られません): '+cc.miss.join('、'))}else console.log('OK  国の印('+cc.n+'か国)がすべて質問欄の国の一覧にある')}catch(e){bad++;hard++;console.log('NG  国の印の対応の確認でエラー: '+e.message)}
  /* 株主と出資先の向き(2026/12/29追加): 名義(信託口・カストディ)や出資者(VC)が「出資先」に出ていないか。除いた線は理由つきで別に出る */
  try{const rc=await pg.evaluate(()=>{const c=window.__askTest.revCheck();const r=window.__askTest.answer('ソフトバンクグループの出資先');const d=document.createElement('div');d.innerHTML=r.html;
    const hs=[...d.querySelectorAll('h4')];const cut=hs.find(h=>/向きが逆の可能性/.test(h.textContent));let before=r.html,after='';if(cut){const i=r.html.indexOf(cut.outerHTML);before=r.html.slice(0,i);after=r.html.slice(i)}
