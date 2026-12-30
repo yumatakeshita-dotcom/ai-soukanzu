@@ -167,6 +167,7 @@ def main():
     try:
         import subprocess as _sp
         _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'form4_weekly.py'), '--apply'], timeout=1500)
+        _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'form4_codes.py'), '--apply'], timeout=1500)
     except Exception as e:
         print('Form 4の更新は今回は見られませんでした:', e)
     # 台湾の会社(鴻海・Quanta・MediaTek・Wistron)の月次売上(2026/12/29追加)。失敗しても止めない
