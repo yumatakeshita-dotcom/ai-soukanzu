@@ -302,15 +302,19 @@
     const holdOnly=/大株主の表|株主の表で|株主表で|大株主.{0,6}確かめ/.test(q);let holdCut=0;
     if(holdOnly&&!/__skip__/.test(q)){const HS=new Set();holdAll().forEach(c=>{if(c.rows&&c.rows.length){HS.add(nz(c.name));if(c.en)HS.add(nz(c.en))}});
       const k=rows.filter(r=>HS.has(nz(r.n.n))||(r.n.en&&HS.has(nz(r.n.en))));holdCut=rows.length-k.length;rows.length=0;k.forEach(r=>rows.push(r))}
+    /* 2026/12/30: 「大株主の割合が大きい順」と聞かれたら、大株主の表にある一番大きい割合(今の持ち分の段の最初の%)で並べる。表にない会社は後ろ */
+    const byPct=/(大株主|株主|持ち?分)の?割合(?:が|の)?大きい順|割合が大きい順|割合の大きい順/.test(q);
+    if(byPct){const best=new Map();holdAll().forEach(c=>c.rows.forEach(r=>{const cur=segsOf(r).find(x=>x.k==='今'&&/%|％/.test(x.t))||segsOf(r).find(x=>x.k==='時点'&&/%|％/.test(x.t));const m=cur&&String(cur.t).match(/(\d+(?:\.\d+)?)\s*[%％]/);if(!m)return;const v=parseFloat(m[1]);[nz(c.name),c.en?nz(c.en):''].filter(Boolean).forEach(k=>{if(!best.has(k)||best.get(k).v<v)best.set(k,{v,h:r.holder})})}));
+      rows.forEach(r=>{const b=best.get(nz(r.n.n))||(r.n.en&&best.get(nz(r.n.en)));if(b){r.pct=b.v;r.pcth=b.h}})}
     const byNew=/直近|最近|新しい順|新着|いつ/.test(q.normalize('NFKC'));
     /* 2026/12/30: 「公式で確かめた出資だけ」と聞かれたら、公式・開示で確かめた出資者がいる会社だけに絞り、その数の多い順に並べる(絞って外した数は注記で出す) */
     const offOnly=/公式で確かめ|公式・開示で確かめ|公式だけ|確かめた出資だけ|確かめた出資者だけ|開示で確かめ/.test(q);let offCut=0;
     if(offOnly){const k=rows.filter(r=>r.sure>0);offCut=rows.length-k.length;rows.length=0;k.forEach(r=>rows.push(r))}
-    rows.sort((x,y)=>(offOnly&&!byNew?y.sure-x.sure:0)||(byNew?String(y.lat).localeCompare(String(x.lat)):0)||(offOnly?y.sure-x.sure:0)||y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
+    rows.sort((x,y)=>(byPct?(y.pct||0)-(x.pct||0):0)||(offOnly&&!byNew?y.sure-x.sure:0)||(byNew?String(y.lat).localeCompare(String(x.lat)):0)||(offOnly?y.sure-x.sure:0)||y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
     FACTS.push({h:'条件に当てはまる会社の一覧'});
-    let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。${byNew?'直近の出資の日付が新しい順(日付の記載がある会社が先)':'出資者の多い順'})</small></p>`+fltNote();
+    let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。${byPct?'大株主の表の一番大きい割合の大きい順(表にない会社は後ろ)':byNew?'直近の出資の日付が新しい順(日付の記載がある会社が先)':'出資者の多い順'})</small></p>`+fltNote();
     if(!rows.length)return {html:h+'<p>条件に当てはまると確かめられた会社は、データにありません。</p>'+(holdOnly?`<p class="ask-note">開示書類の大株主の表に載っている会社だけに絞りました(外した会社 ${holdCut}社は、大株主の表がデータにありません)。</p>`:''),ok:true,facts:FACTS.slice(0)};
-    h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small>${r.lat?` <small>直近の出資の記録: ${r.lat}</small>`:''}</li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
+    h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small>${r.lat?` <small>直近の出資の記録: ${r.lat}</small>`:''}${r.pct?` <small>大株主の表で一番大きい割合: ${r.pct}%(${esc(r.pcth)})</small>`:''}</li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
     h+=`<p class="ask-note">国・業種・AIの印がある会社だけを対象にしています(上の数のとおり、印がない会社は含まれていません。推測で当てはめていません)。出資者の数は、相関図にある出資の線から数えたもので、記録がまだ少ない会社は少なく出ます。</p>`;
     if(holdOnly)h+=`<p class="ask-note">開示書類の大株主の表に載っている会社だけに絞りました(外した会社 ${holdCut}社は、大株主の表がデータにありません)。</p>`;
     if(offOnly)h+=`<p class="ask-note">公式・開示で確かめた出資者がいる会社だけに絞りました(外した会社 ${offCut}社は、出資者がいても公式・開示では確かめられていません)。</p>`;
@@ -366,10 +370,10 @@
       let rest=q.normalize('NFKC');[ents[0].name,ents[0].en,ents[0].key].filter(Boolean).forEach(x=>{rest=rest.split(x).join('　')});
       const f2=fuzzyEntities(rest).filter(e=>e.node!==ents[0].node);if(f2.length&&/と|&|・|vs|VS|の関係|のつながり|共通/.test(q)){ents=[ents[0],f2[0]].sort((a,b)=>q.indexOf(a.via||a.name)-q.indexOf(b.via||b.name));fz=`<p class="ask-note">「${esc(f2[0].via)}」は「${esc(f2[0].name)}」として探しました。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
-    if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q)&&!/大株主の表|株主の表で|株主表で/.test(q))return namelessAnswer(q,intent);
+    if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q)&&!/大株主の表|株主の表で|株主表で|割合が大きい順|割合の大きい順/.test(q))return namelessAnswer(q,intent);
     if(!ents.length&&!opt.ents&&/足した履歴|最近足した内容|何を足した|更新履歴/.test(q)){FACTS.push({h:'最近足した内容'});return {html:`<p class="ask-who"><b>最近足した内容(新しい順)</b></p><ul>${RECENT.map(r=>`<li>${esc(r.d)} ${esc(r.ja)}${r.n?`(会社${r.n}社${r.s?`・出典${r.s}件`:''})`:''}</li>`).join('')}</ul><p class="ask-note">足した内容の記録は、足すたびに先頭に増えます(消しません)。</p>`,ok:true,facts:FACTS.slice(0)}}
     if(!ents.length&&!opt.ents&&FLT.length&&/一覧|リスト|どんな|どこ|どれ|教えて|ある\?|ありますか|知りたい|企業は|会社は/.test(q.normalize('NFKC')))return listAnswer(q);
-    if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
+    if(!ents.length){const nr=nearNames(q);return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+(nr.length?`<p class="ask-note">近い名前の候補:</p><div class="ask-ex">${nr.map(x=>`<button type="button" data-q="${esc(x+'について教えて')}">${esc(x)}</button>`).join('')}</div>`:'')+exHtml(),ok:false,noent:true,facts:[]}}
     if(intent==='holding')intent=ents[0].node.t==='p'?'out_invest':'in_invest';
     const wantIn=intent==='in_invest',wantOut=intent==='out_invest',wantMove=intent==='move',wantMem=intent==='member',wantDeal=intent==='deal',wantFight=intent==='conflict';
     const A=ents[0],B=ents[1];
@@ -555,6 +559,14 @@
     if(NOTE_SB&&k===NOTE_SB.ja&&NOTE_SB[lg])return NOTE_SB[lg];
     if(NOTE_DL&&k.startsWith(NOTE_DLH.ja)){const body=k.slice(NOTE_DLH.ja.length);const d=NOTE_DL.find(x=>x[4].ja+NOTE_DLS.ja===body);if(d&&d[4][lg])return NOTE_DLH[lg]+d[4][lg]+NOTE_DLS[lg]}
     return null}
+  /* 2026/12/30: 名前が見つからなかったとき、質問と3文字以上の同じ並びがある点の名前を、つながりの多い順に3つまで出す(推測で答えず、候補を出すだけ) */
+  const NEAR_STOP=/について|教えて|ください|ですか|でしょうか|株主|出資|投資|会社|企業|どこ|だれ|誰|とは|って|何|どんな|いくつ|いつ|つながり|関係|してる|している|いる|ある|です|ます/g;
+  function nearNames(q){try{const t=nz(String(q).replace(NEAR_STOP,' ')).replace(/[?？!！。、]/g,'');if(t.length<3)return[];
+    const parts=String(q).replace(NEAR_STOP,' ').split(/[\s?？!！。、,]+/).map(nz).filter(x=>x.length>=3);if(!parts.length)return[];
+    const sc=[];G.nodes.forEach((n,i)=>{if(n.t==='i')return;const nm=nz(n.n);if(nm.length<3)return;let best=0;
+      parts.forEach(pt=>{for(let L=Math.min(pt.length,nm.length);L>=3&&L>best;L--){let hit=false;for(let a=0;a+L<=pt.length&&!hit;a++){if(nm.indexOf(pt.substr(a,L))>=0)hit=true}if(hit){best=L;break}}});
+      if(best>=3)sc.push([best,(G.adj[i]||[]).length,n.n])});
+    sc.sort((x,y)=>y[0]-x[0]||y[1]-x[1]);const out=[],seen=new Set();sc.forEach(x=>{if(out.length<3&&!seen.has(nz(x[2]))){seen.add(nz(x[2]));out.push(x[2])}});return out}catch(e){return[]}}
   function exHtml(){return `<p class="ask-note">例:</p><div class="ask-ex">${(LG()==='ja'?EX:EXEN).map(x=>`<button type="button" data-q="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
 
 
@@ -572,7 +584,7 @@
 '「会社の出資だけ」と聞かれたので、本人の出資は省いています(聞き直すと本人の分も見られます)。':"You asked for company investments only, so the person's own investments are left out (ask again to see them).",'「本人だけ」と聞かれたので、本人が経営する会社の出資は省いています(省いた分は「会社の出資だけ」と聞くと出ます)。':"You asked for the person's own investments only, so investments by companies they run are left out (ask for 'company investments only' to see them).",   '最近の動き':'Recent activity','本体の「毎日の更新記録」にあるものです(新しい順)。':"From the site's daily update log (newest first).",
    '本体の「毎日の更新記録」とニュースの見出しにあるものです(新しい順)。氏名が入っている記事・見出しだけを出しています(姓だけの場合は、同じ姓の別の人が図にいなくて、所属先の会社名も同じ見出しにあるものだけ。別の人を混ぜないため)。見出しは報道ベースです。':"From the site's daily update log and news headlines (newest first). Only items that contain the person's name (surname-only matches are used only when no other person with that surname is on the map and the person's company is in the same headline, so different people are not mixed up). Headlines are press-based.",
    '時点の記載なし':'No date','(出典に年の記載なし)':'(source gives no year)','向きが逆の可能性があるため除いた行':'Rows left out because the direction may be reversed','出典がなく、向きが逆(相手が出資者・株主の側)かもしれない線です。答えの一覧には入れていません。元のデータは消していません。':'These lines have no source and may point the wrong way (the other party may be the investor or shareholder). They are left out of the list above. The original data is not deleted.','相手は株主名簿の名義(信託口・カストディなど)で、出資先ではなく株主側の記載の可能性があります':'The other party is a shareholder-register nominee (trust or custody account), so this may be on the shareholder side, not an investee','逆の向きに出典つきの線があり、この向きには出典がありません':'A sourced line exists in the opposite direction; this direction has no source','逆の向きの線もあり、相手が出資者(VC)の側とみられます':'A line also exists in the opposite direction; the other party looks like the investor (VC)','相手が出資者(VC)の側とみられ、この向きには出典がありません':'The other party looks like the investor (VC) and this direction has no source','(出典を確かめ中)':'(source being checked)','出典の記録なし':'No source on record','確かさの記録なし':'No confidence mark on record','出典:':'Source:','時点の記載':'Dated in text',
-   '保有・買収':'Held / acquired','出資':'Investment','買収':'Acquisition','在籍':'Members','移籍':'Moves','つながり':'Links','対立':'Conflict','取引':'Deals','取引・提携':'Deals & partnerships','出身':'Origin','共通の相手':'Common counterparties','共通の大株主':'Common major shareholders','開示書類の大株主の表に、2社とも同じ名前で載っている株主です(信託口・カストディなどの名義は除いています)。':'Shareholders listed under the same name in both companies\' major-shareholder tables (filings). Trust-account and custody names are excluded.','と':'and','のつながり':' — links',
+   '保有・買収':'Held / acquired','出資':'Investment','買収':'Acquisition','在籍':'Members','移籍':'Moves','つながり':'Links','対立':'Conflict','取引':'Deals','取引・提携':'Deals & partnerships','出身':'Origin','共通の相手':'Common counterparties','近い名前の候補:':'Did you mean:','共通の大株主':'Common major shareholders','開示書類の大株主の表に、2社とも同じ名前で載っている株主です(信託口・カストディなどの名義は除いています)。':'Shareholders listed under the same name in both companies\' major-shareholder tables (filings). Trust-account and custody names are excluded.','と':'and','のつながり':' — links',
    '日付':'Date','株数':'Shares','割合':'Share','種類':'Type','記載なし':'n/a','今':'Now','時点':'As of','過去':'Past','今の持ち分':'Current holding','過去の持ち分の記載1件':'1 past holding noted','本人':'Self','公式':'Official','開示':'Filing','報道':'Press',
    '「出資の一覧」で全部見る':'See all in “Investments”','相関図を開く':'Open the map','「2社の共通のつながり」で詳しく見る':'See details in “Common ground of two companies”',
    '印がない会社を見る':'Show companies without marks','条件に当てはまる会社への出資者':'Investors in companies matching the condition','条件に当てはまる会社の出資先':'Investments by companies matching the condition','(データにある国・業種の印で絞っています)':'(filtered by the country / industry marks in the data)',
@@ -594,7 +606,7 @@
     '今も持っているかは未確認':'是否仍持有未确认','本人が今も持っているかは未確認':'本人是否仍持有未确认',
     '過去(買収・売却などで終わったとみられるもの)':'过去(似已因收购、出售等结束)','本人の過去(買収・売却などで終わったとみられるもの)':'本人过去(似已结束)',
 '「会社の出資だけ」と聞かれたので、本人の出資は省いています(聞き直すと本人の分も見られます)。':"您问的是“仅公司的投资”,因此省略了本人的投资(再次提问即可查看)。",'「本人だけ」と聞かれたので、本人が経営する会社の出資は省いています(省いた分は「会社の出資だけ」と聞くと出ます)。':"您问的是“仅本人”,因此省略了本人经营的公司的投资(提问“仅公司的投资”即可查看)。",    '最近の動き':'近期动态','時点の記載なし':'无时点记载','出典の記録なし':'无来源记录','確かさの記録なし':'无可信度标记','出典:':'来源:','時点の記載':'文中的时点',
-    '保有・買収':'持有/收购','出資':'投资','買収':'收购','在籍':'成员','移籍':'人员流动','つながり':'关联','対立':'对立','取引':'交易','取引・提携':'交易与合作','出身':'出身','共通の相手':'共同对象','共通の大株主':'共同大股东','開示書類の大株主の表に、2社とも同じ名前で載っている株主です(信託口・カストディなどの名義は除いています)。':'在两家公司披露文件的大股东表中以同一名称出现的股东(已排除信托账户、托管名义)。',
+    '保有・買収':'持有/收购','出資':'投资','買収':'收购','在籍':'成员','移籍':'人员流动','つながり':'关联','対立':'对立','取引':'交易','取引・提携':'交易与合作','出身':'出身','共通の相手':'共同对象','近い名前の候補:':'相近的名称:','共通の大株主':'共同大股东','開示書類の大株主の表に、2社とも同じ名前で載っている株主です(信託口・カストディなどの名義は除いています)。':'在两家公司披露文件的大股东表中以同一名称出现的股东(已排除信托账户、托管名义)。',
     '日付':'日期','株数':'股数','割合':'比例','種類':'类型','記載なし':'无记载','今':'现在','時点':'时点','過去':'过去','今の持ち分':'目前持股','本人':'本人','公式':'官方','開示':'披露','報道':'报道',
     '出資先:':'投资对象:','出資元:':'投资方:','うまく答えられませんでした。名前を変えて聞いてみてください。':'未能回答。请换个名称再问。','AIで質問を読み取っています…':'AI正在理解问题…',
     '「出資の一覧」で全部見る':'在“投资一览”中查看全部','相関図を開く':'打开关系图'},
@@ -606,7 +618,7 @@
     '今も持っているかは未確認':'현재도 보유 중인지 미확인','本人が今も持っているかは未確認':'본인이 현재도 보유 중인지 미확인',
     '過去(買収・売却などで終わったとみられるもの)':'과거(인수·매각 등으로 끝난 것으로 보임)','本人の過去(買収・売却などで終わったとみられるもの)':'본인의 과거(끝난 것으로 보임)',
 '「会社の出資だけ」と聞かれたので、本人の出資は省いています(聞き直すと本人の分も見られます)。':"'회사의 투자만'으로 물으셔서 본인의 투자는 생략했습니다(다시 물으면 볼 수 있습니다).",'「本人だけ」と聞かれたので、本人が経営する会社の出資は省いています(省いた分は「会社の出資だけ」と聞くと出ます)。':"'본인만'으로 물으셔서 본인이 경영하는 회사의 투자는 생략했습니다('회사의 투자만'으로 물으면 볼 수 있습니다).",    '最近の動き':'최근 동향','時点の記載なし':'시점 기재 없음','出典の記録なし':'출처 기록 없음','確かさの記録なし':'신뢰도 표시 없음','出典:':'출처:','時点の記載':'본문의 시점',
-    '保有・買収':'보유·인수','出資':'투자','買収':'인수','在籍':'구성원','移籍':'이직','つながり':'연결','対立':'대립','取引':'거래','取引・提携':'거래·제휴','出身':'출신','共通の相手':'공통 상대','共通の大株主':'공통 대주주','開示書類の大株主の表に、2社とも同じ名前で載っている株主です(信託口・カストディなどの名義は除いています)。':'두 회사의 공시 대주주 표에 같은 이름으로 실린 주주입니다(신탁계좌·수탁 명의는 제외).',
+    '保有・買収':'보유·인수','出資':'투자','買収':'인수','在籍':'구성원','移籍':'이직','つながり':'연결','対立':'대립','取引':'거래','取引・提携':'거래·제휴','出身':'출신','共通の相手':'공통 상대','近い名前の候補:':'비슷한 이름:','共通の大株主':'공통 대주주','開示書類の大株主の表に、2社とも同じ名前で載っている株主です(信託口・カストディなどの名義は除いています)。':'두 회사의 공시 대주주 표에 같은 이름으로 실린 주주입니다(신탁계좌·수탁 명의는 제외).',
     '日付':'날짜','株数':'주식 수','割合':'비율','種類':'종류','記載なし':'기재 없음','今':'현재','時点':'시점','過去':'과거','今の持ち分':'현재 지분','本人':'본인','公式':'공식','開示':'공시','報道':'보도',
     '出資先:':'투자처:','出資元:':'투자자:','うまく答えられませんでした。名前を変えて聞いてみてください。':'답하지 못했습니다. 이름을 바꿔 다시 물어보세요.','AIで質問を読み取っています…':'AI가 질문을 읽고 있습니다…',
     '「出資の一覧」で全部見る':'“투자 목록”에서 전체 보기','相関図を開く':'상관도 열기'},
