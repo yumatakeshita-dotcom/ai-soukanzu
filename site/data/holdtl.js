@@ -1,7 +1,7 @@
 // 大株主の推移(メニュー「大株主の推移」、2026/12/29追加)。
 // データは持たず、開いたときに各社の図の出資の線(説明に【過去の持ち分】【時点】の記載があるもの)を集め、
 // 会社ごとに「株主の名前・今の持ち分か過去の持ち分か・時点と割合・出典」を表にする。足すときは図の線の説明に足すだけ(EDGE_NOTES など)。
-let htSel='',htMode='co',htWin='',htSort='',htQ='',htPp='',htPmin='';
+let htSel='',htMode='co',htWin='',htSort='',htQ='',htPp='',htPmin='',htTag='',htCty='';
 let htCache=null;
 const HT_BOILER=/会社の開示資料の大株主の表に載っている株主。比率は出典のとおり。/g;
 function htCollect(){
@@ -143,21 +143,38 @@ function htRenderPpl(){
 
 /* 個人(役員・創業者)の持ち分の大きい順(2026/12/30追加): 図の「人」の点で、割合がわかる行だけを割合の大きい順に並べる。何の割合か(種類・議決権)と時点を行ごとに書く */
 function htTopVal(r){
-  const lb=r.label||'';
+  const lb=(r.label||'').replace(/\d+(?:\.\d+)?%未満/g,'');
   const cls=lb.match(/((?:[ABC]種株式?|Class [ABC]|クラス[ABC]))\s*(\d+(?:\.\d+)?)%/),vote=lb.match(/議決権\s*(\d+(?:\.\d+)?)%/),plain=lb.match(/(\d+(?:\.\d+)?)%/);
   if(vote)return {v:parseFloat(vote[1]),b:'議決権の割合'+(cls?'(同じ行に '+cls[1]+' だけの割合 '+cls[2]+'% の記載あり)':'')};
   if(cls)return {v:parseFloat(cls[2]),b:'種類限定の割合('+cls[1].replace('Class ','')+'だけ。議決権や発行済み株式全体ではない)'};
   if(plain)return {v:parseFloat(plain[1]),b:'発行済み株式に対する割合(出典の表のとおり)'};
   return null;
 }
+
+/* 会社の業種・国の印(hq.js の HQ。公式ページ・開示で確かめたものだけ)。名前が合う会社だけに付く。印のない会社は「印なし」 */
+function htHq(){
+  if(htHq.c)return htHq.c;const m={};
+  (typeof HQ!=='undefined'?HQ:[]).forEach(r=>{m[htN(r[0])]={cty:r[1]||'',tags:r[4]||[]}});
+  return htHq.c=m;
+}
+function htHqOf(r){
+  const m=htHq();let c=COMPANIES[r.key];const cand=[r.co,c&&c.name,r.key];
+  for(const x of cand){const h=m[htN(x)];if(h)return h}
+  const nm=htN(r.co);for(const k in m){if(k.length>=4&&(nm.startsWith(k)||k.startsWith(nm)&&nm.length>=4))return m[k]}
+  return null;
+}
+function htTopFilter(){
+  const hq=typeof HQ!=='undefined'?HQ:[];const tags=[...new Set(hq.flatMap(r=>r[4]||[]))].sort(),ctys=[...new Set(hq.map(r=>r[1]).filter(Boolean))].sort();
+  return `<label>業種 <select id="httag" aria-label="業種"><option value="">すべて</option>${tags.map(t=>`<option value="${kkEsc(t)}"${htTag===t?' selected':''}>${kkEsc(t)}</option>`).join('')}</select></label> <label>国 <select id="htcty" aria-label="国"><option value="">すべて</option>${ctys.map(t=>`<option value="${kkEsc(t)}"${htCty===t?' selected':''}>${kkEsc(t)}</option>`).join('')}</select></label>`;
+}
 function htRenderTop(){
   const esc=kkEsc,out=[];
-  htPeople().forEach(p=>p.rows.forEach(r=>{if(r.past)return;const t=htTopVal(r);if(t&&t.v>0)out.push({p,r,t})}));
+  let nohq=0;htPeople().forEach(p=>p.rows.forEach(r=>{if(r.past)return;const t=htTopVal(r);if(!(t&&t.v>0))return;if(htTag||htCty){const h=htHqOf(r);if(!h){nohq++;return}if(htTag&&!h.tags.includes(htTag))return;if(htCty&&h.cty!==htCty)return}out.push({p,r,t})}));
   out.sort((a,b)=>b.t.v-a.t.v);
   const rows=out.slice(0,150).map(({p,r,t})=>{
     const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
     return `<tr><td data-l="人"><b>${esc(p.name)}</b>${p.en?`<div class="meta">${esc(p.en)}</div>`:''}</td><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="割合"><b>${t.v}%</b></td><td data-l="何の割合"><div class="ht-s">${esc(t.b)}</div><div class="ht-s meta">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):((m=>m?esc(m[1]):'<span class="meta">出典を見てください</span>')((r.label||'').match(/[（(]([^()（）]*20\d\d[^()（）]*)[)）]/)))}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
-  return `<p class="note"><b>個人(創業者・社長・役員など)の持ち分を、割合の大きい順に並べました。</b>割合は出典の表のとおりで、<b>何の割合か(発行済み株式全体か、A種株など一部の種類だけか)と、いつ時点かは行ごとに違います</b>。たとえばバフェットの38.4%は、Berkshire の A種株だけの割合です。会社どうしで単純に比べないでください。行の見出しに割合が書いてある行だけを入れ、割合のない行・今は載っていない過去の持ち分は入れていません(${out.length}行)。</p><table class="ht"><thead><tr><th>人</th><th>会社</th><th>割合</th><th>何の割合</th><th>時点</th><th>出典</th></tr></thead><tbody>${rows}</tbody></table>`;
+  return `<div class="htbar">${htTopFilter()}</div>${(htTag||htCty)?`<p class="note">業種・国の印(公式ページや開示で確かめたもの)がある会社だけに絞っています。印のない会社 ${nohq}行は含めていません。</p>`:''}<p class="note"><b>個人(創業者・社長・役員など)の持ち分を、割合の大きい順に並べました。</b>割合は出典の表のとおりで、<b>何の割合か(発行済み株式全体か、A種株など一部の種類だけか)と、いつ時点かは行ごとに違います</b>。たとえばバフェットの38.4%は、Berkshire の A種株だけの割合です。会社どうしで単純に比べないでください。行の見出しに割合が書いてある行だけを入れ、割合のない行・今は載っていない過去の持ち分は入れていません(${out.length}行)。</p><table class="ht"><thead><tr><th>人</th><th>会社</th><th>割合</th><th>何の割合</th><th>時点</th><th>出典</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function htRenderCmp(){
   if(htSort==='chg')return `<div class="htbar">${htSortSel()}</div>`+htRenderChg();
@@ -285,6 +302,8 @@ ${HT_VG}
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
   const hpp=document.getElementById('htpp');if(hpp)hpp.addEventListener('keydown',e=>{if(e.key==='Enter'){htPp=hpp.value;htRender();setTimeout(()=>{const x=document.getElementById('htpp');if(x)x.focus()},0)}});
+  const hgt=document.getElementById('httag');if(hgt)hgt.addEventListener('change',e=>{htTag=e.target.value;htRender()});
+  const hgc=document.getElementById('htcty');if(hgc)hgc.addEventListener('change',e=>{htCty=e.target.value;htRender()});
   const hpm=document.getElementById('htpmin');if(hpm)hpm.addEventListener('change',e=>{htPmin=e.target.value;htRender()});
   const hs2=document.getElementById('htsort');if(hs2)hs2.addEventListener('change',e=>{htSort=e.target.value;htRender()});
   const hw=document.getElementById('htwin');if(hw)hw.addEventListener('change',e=>{htWin=e.target.value;htRender()});
