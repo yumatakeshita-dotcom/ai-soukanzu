@@ -378,10 +378,13 @@
     if(!ents.length&&!opt.ents&&FLT.length&&/一覧|リスト|どんな|どこ|どれ|教えて|ある\?|ありますか|知りたい|企業は|会社は/.test(q.normalize('NFKC')))return listAnswer(q);
     if(!ents.length&&!opt.ents&&FLT.length&&q.length<=22)return listAnswer(q);
     /* 2026/12/30: 名前なしの「最近の移籍・引き抜き」は、調査の新着(FINDLINKS)の人の動きを日付の新しい順に出す。日付は説明の「、2026-07-31」の形のものだけ */
-    if(!ents.length&&!opt.ents&&!FLT.length&&/移籍|引き抜き|転職|入社|退社|就任|退任/.test(q)&&/最近|直近|新しい|新着|今週|今月/.test(q)&&typeof FINDLINKS!=='undefined'){
-      const L=FINDLINKS.filter(x=>x.k==='move'&&x.p&&x.p[0]).map(x=>({x,d:((String(x.d||'').match(/(\d{4}-\d{2}-\d{2})/g)||[]).slice(-1)[0]||'')})).filter(o=>o.d).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,12);
+    if((!ents.length||(ents.length===1&&ents[0].node.t!=='p'))&&!opt.ents&&!FLT.length&&/移籍|引き抜き|転職|入社|退社|就任|退任/.test(q)&&/最近|直近|新しい|新着|今週|今月/.test(q)&&typeof FINDLINKS!=='undefined'){
+      /* 会社が指定されたとき(「OpenAIから」「Anthropicへ」)は、その会社が出身側・移籍先側に書いてある動きだけ。向きは「から・出身・辞め」=出身側、「へ・に移・入社・加わ」=移籍先側 */
+      const cn=ents.length?[ents[0].name,ents[0].en].filter(Boolean).map(x=>String(x).toLowerCase()):[];const hasC=x=>cn.length&&cn.some(c=>x&&String(x).toLowerCase().indexOf(c)>=0);
+      const dir=/から|出身|辞め|去|離れ/.test(q)?'fr':/へ|に移|入社|加わ|参加|採用|行っ/.test(q)?'to':'';
+      const L=FINDLINKS.filter(x=>x.k==='move'&&x.p&&x.p[0]).filter(x=>!cn.length||(dir==='fr'?hasC(x.fr):dir==='to'?hasC(x.to):(hasC(x.fr)||hasC(x.to)))).map(x=>({x,d:((String(x.d||'').match(/(\d{4}-\d{2}-\d{2})/g)||[]).slice(-1)[0]||'')})).filter(o=>o.d).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,12);
       if(L.length){FACTS.push({h:'最近の人の動き'});L.forEach(o=>FACTS.push({n:o.x.p[0],t:o.d}));
-        return {html:`<p class="ask-who"><b>最近の人の動き(調査の新着、日付が新しい順)</b></p><p class="ask-note">調査タスクが集めた候補のうち、日付が説明に書いてあるものだけを新しい順に出しています。日付は説明に書いてある日で、先の発効日のものも含みます。確かさの印と出典つきです。</p><ul>${L.map(o=>{const x=o.x,sr=(x.s||[])[0];return `<li><small>${esc(o.d)}</small> <b>${esc(x.p[0])}</b>${x.fr?`(${esc(x.fr)} → ${esc(x.to||'')})`:` → ${esc(x.to||'')}`} ${esc(x.r||'')} ${typeof cfBadge==='function'&&x.c?cfBadge(x.c):''}${sr?`<small class="ask-src">出典: <a href="${esc(sr[1])}" target="_blank" rel="noopener">${esc(sr[0])}</a></small>`:''}</li>`}).join('')}</ul>`,ok:true,facts:FACTS.slice(0)}}
+        return {html:`<p class="ask-who"><b>${cn.length?esc(ents[0].name)+(dir==='fr'?'からの':dir==='to'?'への':'に関する'):''}最近の人の動き(調査の新着、日付が新しい順)</b></p><p class="ask-note">調査タスクが集めた候補のうち、日付が説明に書いてあるものだけを新しい順に出しています。日付は説明に書いてある日で、先の発効日のものも含みます。確かさの印と出典つきです。</p><ul>${L.map(o=>{const x=o.x,sr=(x.s||[])[0];return `<li><small>${esc(o.d)}</small> <b>${esc(x.p[0])}</b>${x.fr?`(${esc(x.fr)} → ${esc(x.to||'')})`:` → ${esc(x.to||'')}`} ${esc(x.r||'')} ${typeof cfBadge==='function'&&x.c?cfBadge(x.c):''}${sr?`<small class="ask-src">出典: <a href="${esc(sr[1])}" target="_blank" rel="noopener">${esc(sr[0])}</a></small>`:''}</li>`}).join('')}</ul>`,ok:true,facts:FACTS.slice(0)}}
     }
     if(!ents.length){const nr=nearNames(q);return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+(nr.length?`<p class="ask-note">近い名前の候補:</p><div class="ask-ex">${nr.map(x=>`<button type="button" data-q="${esc(x+'について教えて')}">${esc(x)}</button>`).join('')}</div>`:'')+exHtml(),ok:false,noent:true,facts:[]}}
     /* 「Googleの利益」は決算を出しているAlphabetとして探す */
@@ -389,11 +392,19 @@
     /* 2026/12/30: 売上・利益・決算の質問は、会社の決算資料を読んで足してある「売上・利益の増減と理由」(data/earnings.js の EARN)をそのまま出す。理由が書いていないものは「説明なし」のまま。AIは文章を作らない */
     if(ents.length===1&&/売上|利益|決算|増収|減収|増益|減益|赤字|黒字|業績/.test(q)&&typeof EARN!=='undefined'&&ents[0].node.code&&EARN[ents[0].node.code]){
       const E=EARN[ents[0].node.code],A0=ents[0];
+      const hd=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;
       const cfT=c=>typeof cfBadge==='function'?cfBadge({o:'公式',f:'開示',r:'報道',s:'本人'}[c]||c):'';
       FACTS.push({h:'決算'});E.rows.forEach(r=>FACTS.push({n:r[0],t:E.p}));
-      const rows=E.rows.filter(r=>!/^【月次】/.test(r[0])||/月次|月/.test(q));
-      const hd=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;
-      return {html:fz+hd(A0)+`<h4>売上・利益の増減と理由<span>${esc(E.p)}</span></h4><p class="ask-note">会社の決算資料に書いてある数字と理由です。会社が理由を書いていないものは「説明なし」と出しています(推測では書きません)。</p><ul>${rows.slice(0,14).map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[1])}${r[2]?`(前年 ${esc(r[2])})`:''} ${esc(r[3]||'')}<br><small>${esc(r[4]||'')}</small></li>`).join('')}</ul>${rows.length>14?`<p class="ask-note">ほか${rows.length-14}行あります(会社の概要に全部あります)。</p>`:''}<p class="ask-src">出典: ${(E.src||[]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a> ${cfT(x[2])}`).join(' ・ ')}</p>`,ok:true,facts:FACTS.slice(0)};
+      let rows=E.rows.filter(r=>!/^【月次】/.test(r[0])||/月次|月/.test(q));
+      /* 絞り込み: 「減った項目だけ」「増えた項目だけ」「利益だけ」「売上だけ」(足りない行を作らない・元の行は変えない) */
+      let enote='';const n0=rows.length;
+      if(/減っ|減少|下がっ|マイナス|悪化|減益|減収/.test(q)&&/だけ|のみ|項目|どれ/.test(q))rows=rows.filter(r=>/^[−\-▲△]/.test(String(r[3]||'').trim()));
+      else if(/増え|増加|上がっ|プラス|増益|増収/.test(q)&&/だけ|のみ|項目|どれ/.test(q))rows=rows.filter(r=>/^[+＋]/.test(String(r[3]||'').trim()));
+      if(/利益だけ|利益のみ|利益の/.test(q)&&!/売上/.test(q))rows=rows.filter(r=>/利益|損益/.test(r[0]));
+      else if(/売上だけ|売上のみ/.test(q))rows=rows.filter(r=>/売上|収益/.test(r[0]));
+      if(rows.length!==n0)enote=`<p class="ask-note">質問の条件で絞っています(${n0}行のうち${rows.length}行)。${/減っ|減少|下がっ|マイナス|悪化|減益|減収|増え|増加|上がっ|プラス|増益|増収/.test(q)?'増減の欄が「+」「−」で始まる行だけを数えています。':''}</p>`;
+      if(!rows.length)return {html:fz+hd(A0)+`<p>条件に当てはまる行は、この会社の決算(${esc(E.p)})にはありませんでした。絞らずに聞くと全部の行を出します。</p>`,ok:true,facts:FACTS.slice(0)};
+      return {html:fz+hd(A0)+`<h4>売上・利益の増減と理由<span>${esc(E.p)}</span></h4><p class="ask-note">会社の決算資料に書いてある数字と理由です。会社が理由を書いていないものは「説明なし」と出しています(推測では書きません)。</p>${enote}<ul>${rows.slice(0,14).map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[1])}${r[2]?`(前年 ${esc(r[2])})`:''} ${esc(r[3]||'')}<br><small>${esc(r[4]||'')}</small></li>`).join('')}</ul>${rows.length>14?`<p class="ask-note">ほか${rows.length-14}行あります(会社の概要に全部あります)。</p>`:''}<p class="ask-src">出典: ${(E.src||[]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a> ${cfT(x[2])}`).join(' ・ ')}</p>`,ok:true,facts:FACTS.slice(0)};
     }
     /* 決算を出していない会社でも、公式発表の「売上ペース(年換算)」があれば、決算の売上とは別物と断って出す(data/runrate.js) */
     if(ents.length===1&&/売上|収益|業績|run.?rate|ランレート|年換算/i.test(q)&&typeof RUNRATE!=='undefined'&&ents[0].node.code&&RUNRATE[ents[0].node.code]&&!(typeof EARN!=='undefined'&&EARN[ents[0].node.code])){
