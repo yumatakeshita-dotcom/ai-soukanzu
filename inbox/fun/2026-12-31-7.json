@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-31",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "quote",
+   "p": "サンダー・ピチャイ(Google)",
+   "en": "Sundar Pichai",
+   "t": "Geminiの画像生成の問題を、社員あてのメモで「完全に受け入れられない。私たちが間違えた」と認めた",
+   "note": "2024年2月の社員あてメモ(NBCニュースが全文の一部を引用)。画像に歴史的な不正確さがあり、利用者に不快感を与え偏りを示した、と書いている。「完璧なAIはないが、Googleへの期待は高い」とも続けた。",
+   "q": "that’s completely unacceptable and we got it wrong",
+   "y": "2024",
+   "cf": "r",
+   "chk": "o",
+   "asof": "2026/12/31",
+   "src": [
+    [
+     "NBC News「Google CEO tells employees Gemini AI blunder is ‘unacceptable’」",
+     "https://www.nbcnews.com/tech/tech-news/google-ceo-tells-employees-gemini-ai-blunder-unacceptable-rcna140926"
+    ]
+   ],
+   "link": "google"
+  },
+  {
+   "cat": "quote",
+   "p": "ダリオ・アモデイ(Anthropic)",
+   "en": "Dario Amodei",
+   "t": "エッセイ「Machines of Loving Grace」で、「AIのほうが上手にできるからその仕事に意味がない、と考えるのはまちがいだ」と書いた",
+   "note": "本人のエッセイの『仕事と意味』の節から。「世界で一番の人はほとんどいないが、多くの人はそれを気にしていない」とも書いている。",
+   "q": "I think it is very likely a mistake to believe that tasks you undertake are meaningless simply because an AI could do them better.",
+   "y": "2024",
+   "cf": "s",
+   "chk": "o",
+   "asof": "2026/12/31",
+   "src": [
+    [
+     "Dario Amodei本人のエッセイ「Machines of Loving Grace」",
+     "https://www.darioamodei.com/essay/machines-of-loving-grace"
+    ]
+   ],
+   "link": "anthropic"
+  }
+ ],
+ "notes": "どちらもページを開いて原文を確認(chk=o)。ピチャイはNBCの引用(社員メモの一部)。ピチャイのスタンフォード卒業式の発言はFortuneの本文を開いて確かめていないため外した。"
+}
