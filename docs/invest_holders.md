@@ -290,3 +290,7 @@
 
 ## 続き75(2026/12/30)
 - 「大株主の推移」に「個人の持ち分ランキング」を足した(`holdtl.js` の `htRenderTop`/`htTopVal`)。図の「人」の点の行のうち、行の見出しに割合が書いてあるものを大きい順に並べる(上位150行)。割合は**議決権**があればそれ、なければ **A種株など種類限定**、なければ発行済み株式に対する割合の順で選び、「何の割合か」と時点を行ごとに書く(例: バフェットの38.4%はA種株だけ。ザッカーバーグは議決権60.6%で、B種株だけの99.8%も併記)。見出しに割合のない行は入れない。画面の見本は /mnt/project-files/screens/hold_top_pc.png・hold_top_sp.png。
+
+## 続き76(2026/12/30)
+- 米国の残りの会社を1社ずつ表を読んで足した12社(委任状の株主の表。見出し・日付・列を確認): Johnson & Johnson 8人(2026/2/24)・Visa 11人(A種、2026/12/1)・AbbVie 13人(2026/3/6)・Caterpillar 3人(2026/1/1)・Citigroup 3人(2026/3/23)・Union Pacific 3人(2026/3/13)・Medtronic 1人(2026/8/5)・UPS 3人(A種+B種、2026/3/2)・UnitedHealth 3人(2026/4/2)・PepsiCo 2人(2026/2/26)・Moderna 4人(ベンセル7.6%ほか、2026/3/9)・SLB 2人(2026/1/31)。
+- 読んで見送った会社: 表の日付や列が確かめられない・複数の表が並ぶ会社(Walmart・P&G・Mastercard・Morgan Stanley・Boeing・McDonald's・Wells Fargo・Lockheed・Stryker・HCA・GD・NEE・Linde・Northrop・WDCなど)。
