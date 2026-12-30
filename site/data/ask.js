@@ -297,12 +297,16 @@
         const a=attrOf(n.n,n);rows.push({n,i,inv:inv.size,sure:sure.size,lat,c:[...a.c].join('・')})}
       else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
     const byNew=/直近|最近|新しい順|新着|いつ/.test(q.normalize('NFKC'));
-    rows.sort((x,y)=>(byNew?String(y.lat).localeCompare(String(x.lat)):0)||y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
+    /* 2026/12/30: 「公式で確かめた出資だけ」と聞かれたら、公式・開示で確かめた出資者がいる会社だけに絞り、その数の多い順に並べる(絞って外した数は注記で出す) */
+    const offOnly=/公式で確かめ|公式・開示で確かめ|公式だけ|確かめた出資だけ|確かめた出資者だけ|開示で確かめ/.test(q);let offCut=0;
+    if(offOnly){const k=rows.filter(r=>r.sure>0);offCut=rows.length-k.length;rows.length=0;k.forEach(r=>rows.push(r))}
+    rows.sort((x,y)=>(offOnly?y.sure-x.sure:0)||(byNew?String(y.lat).localeCompare(String(x.lat)):0)||y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
     FACTS.push({h:'条件に当てはまる会社の一覧'});
     let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。${byNew?'直近の出資の日付が新しい順(日付の記載がある会社が先)':'出資者の多い順'})</small></p>`+fltNote();
     if(!rows.length)return {html:h+'<p>条件に当てはまると確かめられた会社は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
     h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small>${r.lat?` <small>直近の出資の記録: ${r.lat}</small>`:''}</li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
     h+=`<p class="ask-note">国・業種・AIの印がある会社だけを対象にしています(上の数のとおり、印がない会社は含まれていません。推測で当てはめていません)。出資者の数は、相関図にある出資の線から数えたもので、記録がまだ少ない会社は少なく出ます。</p>`;
+    if(offOnly)h+=`<p class="ask-note">公式・開示で確かめた出資者がいる会社だけに絞りました(外した会社 ${offCut}社は、出資者がいても公式・開示では確かめられていません)。</p>`;
     return {html:h,ok:true,facts:FACTS.slice(0)};
   }
 
@@ -356,6 +360,7 @@
       const f2=fuzzyEntities(rest).filter(e=>e.node!==ents[0].node);if(f2.length&&/と|&|・|vs|VS|の関係|のつながり|共通/.test(q)){ents=[ents[0],f2[0]].sort((a,b)=>q.indexOf(a.via||a.name)-q.indexOf(b.via||b.name));fz=`<p class="ask-note">「${esc(f2[0].via)}」は「${esc(f2[0].name)}」として探しました。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
+    if(!ents.length&&!opt.ents&&/足した履歴|最近足した内容|何を足した|更新履歴/.test(q)){FACTS.push({h:'最近足した内容'});return {html:`<p class="ask-who"><b>最近足した内容(新しい順)</b></p><ul>${RECENT.map(r=>`<li>${esc(r.d)} ${esc(r.ja)}</li>`).join('')}</ul><p class="ask-note">足した内容の記録は、足すたびに先頭に増えます(消しません)。</p>`,ok:true,facts:FACTS.slice(0)}}
     if(!ents.length&&!opt.ents&&FLT.length&&/一覧|リスト|どんな|どこ|どれ|教えて|ある\?|ありますか|知りたい|企業は|会社は/.test(q.normalize('NFKC')))return listAnswer(q);
     if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
     if(intent==='holding')intent=ents[0].node.t==='p'?'out_invest':'in_invest';
