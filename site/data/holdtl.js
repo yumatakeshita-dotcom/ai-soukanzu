@@ -333,12 +333,14 @@ function htRenderFund(){
   const mx=g=>Math.max(0,...g.rows.map(x=>x.r.pct||0));const groups=Object.keys(by).map(n=>({n,rows:by[n]})).sort(htFs==='p'?((a,b)=>mx(b)-mx(a)||(a.n<b.n?-1:1)):htFs==='a'?((a,b)=>a.n<b.n?-1:1):((a,b)=>b.rows.length-a.rows.length||(a.n<b.n?-1:1)));
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
   const body=groups.map(g=>{
-    const rows=g.rows.slice().sort((a,b)=>(b.r.pct||0)-(a.r.pct||0)).map(({c,r})=>{
+    const pv0=x=>x.r.pct||parseFloat(((x.r.label||'').match(/([0-9.]+)%/)||[])[1])||0;const rows=g.rows.slice().sort((a,b)=>pv0(b)-pv0(a)).map(({c,r})=>{
       const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
       return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('');
     const rr=rows.match(/<tr>[\s\S]*?<\/tr>/g)||[],th='<table class="ht"><thead><tr><th>会社</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>';
     const top=rr.slice(0,10).join(''),rest=rr.slice(10).join('');
-    return `<h3 class="ht-h">${esc(g.n)} <span class="meta">${g.rows.length}社(割合の大きい上位10社を表示)</span></h3>${th}${top}</tbody></table>`+(rest?`<details><summary>残り${rr.length-10}社を見る</summary>${th}${rest}</tbody></table></details>`:'')}).join('');
+    const pv=x=>x.r.pct||parseFloat(((x.r.label||'').match(/([0-9.]+)%/)||[])[1])||0;const bs=g.rows.filter(x=>pv(x)>0).slice().sort((a,b)=>pv(b)-pv(a)).slice(0,10),bm=Math.max(0.0001,...bs.map(pv));
+    const bars=bs.length?`<div class="ht-bars" aria-label="割合の大きい上位${bs.length}社の棒グラフ">${bs.map(x=>`<div class="ht-bar"><span class="ht-bn">${esc(x.c.name)}</span><span class="ht-bt"><i style="width:${Math.max(2,pv(x)/bm*100).toFixed(1)}%"></i></span><span class="ht-bv">${pv(x)}%${/13F/.test(x.r.label||'')?'(目安)':''}</span></div>`).join('')}</div>`:'';
+    return `<h3 class="ht-h">${esc(g.n)} <span class="meta">${g.rows.length}社(割合の大きい上位10社を表示)</span></h3>${bars}${th}${top}</tbody></table>`+(rest?`<details><summary>残り${rr.length-10}社を見る</summary>${th}${rest}</tbody></table></details>`:'')}).join('');
   const fb=(m,lb)=>`<button type="button" data-fs="${m}" aria-pressed="${htFs===m}">${lb}</button>`;
   return `<p class="note">大株主の表に載っている国の機関・年金基金・政府を、<b>表に書かれた名前のとおり</b>にまとめました。<b>米国の州の年金(13F由来)の割合は目安</b>です(13Fの四半期末の株数÷会社の最新の発行済み株数で、日付が違い、5%を超える大株主の届け出ではありません)。同じ基金が別の書き方(英語・日本語・国ごとの呼び名)で載っていても、同じものとは決めつけず、別々に並べています(取り違えを避けるため)。並べ方: ${fb('n','社数の多い順')}${fb('p','割合の大きい順')}${fb('a','名前順')}</p>${body||'<p>まだありません</p>'}`;
 }
@@ -352,7 +354,7 @@ function htRender(){
     const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>{const c2=dsCf(k);return `<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>${c2?' '+cfBadge(c2):''}`}).join('<br>');
     return `<tr><td data-l="株主"><b>${esc(r.holder)}</b>${htSameNote(c,r)}</td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('')+'</tbody></table>';
   const mbtn=(m,lb)=>`<button type="button" data-hm="${m}" aria-pressed="${htMode===m}">${lb}</button>`;
-  FEEDEL.innerHTML=`<style>
+  FEEDEL.innerHTML=`<style>.ht-bars{margin:6px 0 10px}.ht-bar{display:grid;grid-template-columns:minmax(80px,30%) 1fr 84px;gap:8px;align-items:center;font-size:12px;margin:2px 0}.ht-bn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ht-bt{background:var(--line,#ddd);border-radius:3px;height:8px;display:block;overflow:hidden}.ht-bt i{display:block;height:100%;background:var(--active,#2a6)}.ht-bv{text-align:right}
 .ht{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}.ht th,.ht td{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
 .ht-ne{table-layout:auto}.ht-ne th:nth-child(n){width:auto}.ht th:nth-child(1){width:16%}.ht th:nth-child(3){width:30%}.ht-h{margin:16px 0 6px;font-size:15px}.ht-s{margin:0 0 6px}
 .ht-b{display:inline-block;font-size:11px;padding:0 6px;border-radius:8px;border:1px solid var(--line);white-space:nowrap}
