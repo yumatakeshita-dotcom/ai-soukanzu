@@ -1,37 +1,38 @@
 {
  "prev_failed": [],
  "failed": [],
- "total": 96,
+ "total": 127,
  "nodate": {
   "イーロン・マスクが投資している企業": [
    0,
    15
   ],
   "孫正義の出資先": [
-   6,
+   4,
    31
   ],
   "ソフトバンクグループの出資先": [
-   14,
-   53
+   13,
+   60
   ],
   "NVIDIAの出資先": [
-   2,
+   1,
    42
   ],
   "OpenAIの株主": [
-   1,
+   0,
    19
   ],
   "Microsoftの出資先": [
-   9,
-   40
+   6,
+   37
   ],
   "Anthropicの株主": [
-   5,
+   3,
    38
   ]
  },
- "nodate_sum": 37,
- "nodate_all": 238
+ "nodate_sum": 27,
+ "nodate_all": 242,
+ "prev_nodate_sum": 37
 }
