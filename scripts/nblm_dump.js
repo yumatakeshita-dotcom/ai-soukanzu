@@ -3,7 +3,7 @@
 // 読むだけ。サイトのファイルは変えない。顔写真(data:)は書き出さない。2026/11/19追加
 const {chromium}=require('playwright');const fs=require('fs'),path=require('path'),vm=require('vm');
 const OUT=process.argv[2]||'/tmp/nblm_dump.json';const SITE=path.join(__dirname,'..','site');
-(async()=>{const b=await chromium.launch();const p=await b.newPage();
+(async()=>{const b=await chromium.launch(process.env.PW_CHROMIUM?{executablePath:process.env.PW_CHROMIUM}:{});const p=await b.newPage();
 await p.goto('file://'+path.join(SITE,'index.html'),{waitUntil:'load',timeout:180000});await p.waitForTimeout(4000);
 const r=await p.evaluate(()=>{
  const strip=o=>JSON.parse(JSON.stringify(o,(k,v)=>typeof v==='string'&&v.startsWith('data:')?undefined:v));
