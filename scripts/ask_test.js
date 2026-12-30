@@ -96,7 +96,8 @@ const CASES=[
  ['中国のAI企業に出資している会社',{has:['国=中国 かつ AI企業']}],
  ['米国の金融企業に出資しているのは誰',{has:['国=米国 かつ 金融の企業']}],
  ['日本の金融企業に出資しているのは誰',{has:['国=日本 かつ 金融の企業']}],
-  ['日本の食品企業の一覧を教えて',{has:['国=日本 かつ 食品の企業','当てはまる 8件']}],
+  ['ジョン・ファーナーの保有株数',{has:['保有数(割合ではない)','合計の持ち分や発行済み株式に対する割合ではない']}],
+ ['日本の食品企業の一覧を教えて',{has:['国=日本 かつ 食品の企業','当てはまる 8件']}],
   ['日本の運輸企業の一覧を教えて',{has:['国=日本 かつ 運輸の企業']}],
   ['日本の建設企業の一覧',{has:['国=日本 かつ 建設の企業'],not:['当てはまる 223件']}],
   ['日本の精密機器企業の一覧',{has:['国=日本 かつ 精密機器の企業']}],
@@ -210,6 +211,9 @@ function invariants(html){
    f('<h4>今の持ち分(公式・開示で確かめたもの)</h4><ul><li><span class="ask-nm">B社</span> 報道<small class="ask-src ask-none">出典の記録なし</small></li></ul>').length,
    f('<h4>過去(買収・売却などで終わったとみられるもの)</h4><ul><li><span class="ask-nm">C社</span> 持ち分あり</li></ul>').length]},[invariants.toString().replace(/^function invariants/,'function')]);
  if(!(selfErr[0]>0&&selfErr[1]>0&&selfErr[2]>0)){bad++;hard++;console.log('NG  試験の自己確認: 間違った答えを見つけられていない '+selfErr.join(','))}else console.log('OK  試験の自己確認(間違った答えを見つけられる)');
+ /* 業種の印と質問欄の対応(2026/12/30追加): hq.js の業種の印(tags)が、質問欄の業種の一覧(IND)に無いと、その業種で絞れず全部が出てしまう。印を足したときの取りこぼしを見つける */
+ try{const ic=await pg.evaluate(()=>{const tags=new Set();(typeof HQ!=='undefined'?HQ:[]).forEach(r=>(r[4]||[]).forEach(t=>tags.add(t)));const ind=window.__askTest.IND||[];return {miss:[...tags].filter(t=>!ind.includes(t)&&t!=='AI'&&t!=='半導体'),n:tags.size}});
+  if(ic.miss.length){bad++;hard++;console.log('NG  業種の印が質問欄の業種の一覧にない(その業種で聞くと絞られず全部が出ます): '+ic.miss.join('、'))}else console.log('OK  業種の印('+ic.n+'種類)がすべて質問欄の業種の一覧にある')}catch(e){bad++;hard++;console.log('NG  業種の印の対応の確認でエラー: '+e.message)}
  /* 株主と出資先の向き(2026/12/29追加): 名義(信託口・カストディ)や出資者(VC)が「出資先」に出ていないか。除いた線は理由つきで別に出る */
  try{const rc=await pg.evaluate(()=>{const c=window.__askTest.revCheck();const r=window.__askTest.answer('ソフトバンクグループの出資先');const d=document.createElement('div');d.innerHTML=r.html;
    const hs=[...d.querySelectorAll('h4')];const cut=hs.find(h=>/向きが逆の可能性/.test(h.textContent));let before=r.html,after='';if(cut){const i=r.html.indexOf(cut.outerHTML);before=r.html.slice(0,i);after=r.html.slice(i)}
