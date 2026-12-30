@@ -123,6 +123,8 @@ def to_md(now, n, rows):
     L = [f'# 品質チェックの記録 {now:%Y-%m-%d %H:%M}(日本時間)', '',
          f'**結果: ' + ('問題あり' if prob else ('注意あり' if warn else 'すべて順調')) + f'**(まだサイトに入っていない候補 {n} 件 / 問題 {len(prob)} / 注意 {len(warn)} / 情報 {sum(r[0]=="情報" for r in rows)} / 確認待ち {sum(r[0]=="確認待ち" for r in rows)})', '',
          '取り込み(9:13)は止めません。この記録は知らせるだけで、inbox/ のファイルは書き換えていません。', '']
+    if not rows:
+        return '\n'.join(L[:3]) + '\n(指摘なし)\n'
     if rows:
         L += ['| 判定 | ファイル | 項目 | ひとこと |', '|---|---|---|---|']
         for r in sorted(rows, key=lambda r: ['問題', '注意', '確認待ち', '情報'].index(r[0])):
@@ -185,6 +187,16 @@ def weekly(now, d):
     L += [f'- {k}: {v} 件' for k, v in sorted(cnt.items())] or ['- 指摘なし']
     if dups:
         L += ['', '重複(情報)が多かったファイル:'] + [f'- {k}: {v} 件' for k, v in sorted(dups.items(), key=lambda x: -x[1])[:5]]
+    # 前の週のまとめとの差(件数)
+    prev = sorted(f for f in glob.glob(os.path.join(d, 'weekly-*.md')) if f != out)
+    if prev:
+        pc = {}
+        for line in open(prev[-1], encoding='utf-8'):
+            m = re.match(r'- (問題|注意|情報|確認待ち): (\d+) 件', line)
+            if m:
+                pc[m.group(1)] = int(m.group(2))
+        diffs = [f'{k} {cnt.get(k,0)-pc.get(k,0):+d}' for k in ['問題', '注意', '情報', '確認待ち'] if cnt.get(k, 0) != pc.get(k, 0)]
+        L += ['', f'前回({os.path.basename(prev[-1])[7:17]})との差: ' + (' / '.join(diffs) or '変わらず')]
     L += agent_lines(now, d)
     open(out, 'w', encoding='utf-8').write('\n'.join(L) + '\n')
     print('保存:', os.path.relpath(out, ROOT))
@@ -198,7 +210,7 @@ def main():
     ap.add_argument('--weekly', action='store_true', help='週のまとめも作る(月曜は自動)')
     a = ap.parse_args()
     now = datetime.datetime.now(JST)
-    n, rows = check(now.date(), a.urls, a.budget)
+    n, rows = check(now.date(), a.urls, a.budget)  # 候補が少なければ開く数も自然に少なくなる(上限は最大値)
     md = to_md(now, n, rows)
     print(md)
     if not a.no_write:
