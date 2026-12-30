@@ -113,6 +113,20 @@ function htRenderNe(){
   return `<p class="note"><b>「表から消えた」は「売った」ではありません。</b>理由を4つに分けて書いています。</p>${leg}<table class="ht ht-ne"><thead><tr><th>会社</th><th>株主</th><th>種類</th><th>前</th><th>今</th><th>ひとこと</th></tr></thead><tbody>${rows}</tbody></table>${salesH}${pend}`;
 }
 
+/* 会社ごとの「確かめた割合」(2026/12/30追加): 大株主の表の行のうち、出典が公式・開示・本人・報道・推定・出典なしのどれかを会社ごとに数える。データは持たず、開いたときに集める。行の確かさは、その行の出典のうち一番確かなもの */
+let htCfSort='ratio';
+function htRenderCf(){
+  const esc=kkEsc;const rows=htCollect().map(c=>{
+    const n={'公式':0,'開示':0,'本人':0,'報道':0,'推定':0,'なし':0};
+    c.rows.forEach(r=>{const c0=(typeof cfOf==='function'?cfOf(r.src.filter(x=>typeof DS!=='undefined'&&DS[x])):'');const k={f:'開示',o:'公式',s:'本人',r:'報道',e:'推定'}[c0]||'なし';n[k]++});
+    const tot=c.rows.length,ok=n['公式']+n['開示'];
+    return {c,n,tot,ok,ratio:tot?ok/tot:0}}).filter(x=>x.tot>0);
+  rows.sort(htCfSort==='n'?(a,b)=>b.tot-a.tot:(a,b)=>b.ratio-a.ratio||b.tot-a.tot);
+  const all=rows.reduce((a,x)=>(a.t+=x.tot,a.o+=x.ok,a),{t:0,o:0});
+  const sel=`<label>並べ方 <select id="htcfs" aria-label="並べ方"><option value="ratio"${htCfSort==='ratio'?' selected':''}>公式・開示の割合が高い順</option><option value="n"${htCfSort==='n'?' selected':''}>行の数が多い順</option></select></label>`;
+  const body=rows.map(x=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(x.c.key)}" data-hc="${esc(x.c.key)}">${esc(x.c.name)}</a></td><td data-l="行の数">${x.tot}</td><td data-l="公式・開示で確かめた割合"><b>${Math.round(x.ratio*100)}%</b> <span class="meta">(${x.ok}/${x.tot})</span></td><td data-l="内訳">公式${x.n['公式']}・開示${x.n['開示']}・本人${x.n['本人']}・報道${x.n['報道']}・推定${x.n['推定']}・出典なし${x.n['なし']}</td></tr>`).join('');
+  return `<div class="htbar">${sel}</div><p class="note">大株主の表に載っている行(株主・役員の持ち分)を、会社ごとに数えました。行の確かさは、その行の出典のうち一番確かなものです(公式・開示=会社や取引所・監督当局の資料、本人=本人の発信、報道、推定)。全体では ${all.t.toLocaleString()} 行のうち ${all.o.toLocaleString()} 行(${all.t?Math.round(all.o/all.t*100):0}%)が公式・開示で確かめた行です。出典のない行は「出典なし」に数えます。この表の行は、公式・開示の資料で確かめて足したものが中心なので、割合は高く出ます(確かめていない数字は、この表には入れていません)。</p><table class="ht ht-ne"><thead><tr><th>会社</th><th>行の数</th><th>公式・開示で確かめた割合</th><th>内訳</th></tr></thead><tbody>${body}</tbody></table>`;
+}
 /* 人ごとの持ち分(2026/12/30追加): 図の「人」の点が大株主・役員として載っている行を、人ごとにまとめて、会社をまたいで並べる。データは持たない */
 function htPeople(){
   const m={};
@@ -320,13 +334,14 @@ function htRender(){
 <p class="note">会社ごとに、大株主の持ち分の移り変わりを表にしました。「今の持ち分」は最新の開示、「過去の持ち分」は今は載っていない分、「時点」は年ごとの数字の比べです。どれも公式の資料で確かめたものだけで、出典も付けています。株数が同じで割合だけ変わっているときは、分母(発行済み株式数)の違いです。</p>
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
-<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}${mbtn('top','個人の持ち分ランキング')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htMode==='top'?htRenderTop():htRenderCmp()}</div>`;
+<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}${mbtn('top','個人の持ち分ランキング')}${mbtn('cf','確かめた割合')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htMode==='top'?htRenderTop():htMode==='cf'?htRenderCf():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
   const hpp=document.getElementById('htpp');if(hpp)hpp.addEventListener('keydown',e=>{if(e.key==='Enter'){htPp=hpp.value;htRender();setTimeout(()=>{const x=document.getElementById('htpp');if(x)x.focus()},0)}});
   const hgt=document.getElementById('httag');if(hgt)hgt.addEventListener('change',e=>{htTag=e.target.value;htRender()});
+  const hcf=document.getElementById('htcfs');if(hcf)hcf.addEventListener('change',e=>{htCfSort=e.target.value;htRender()});
   const hgc=document.getElementById('htcty');if(hgc)hgc.addEventListener('change',e=>{htCty=e.target.value;htRender()});
   const hpm=document.getElementById('htpmin');if(hpm)hpm.addEventListener('change',e=>{htPmin=e.target.value;htRender()});
   const hs2=document.getElementById('htsort');if(hs2)hs2.addEventListener('change',e=>{htSort=e.target.value;htRender()});
