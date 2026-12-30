@@ -19,9 +19,9 @@ def table(doc):
         if i == 0: head = t[:400]
         if not tab and '大株主の状況' in t and '所有株式数' in t:
             tab = t
-        m = re.search(r'株式分割|株式併合', t)
-        if m and not split: split = t[max(0, m.start() - 60):m.start() + 160]
-        if tab and i > 25 and split: break
+        for m in re.finditer(r'(?:当社は|当社は、)\s*(\d{4})年\s*(\d{1,2})月\s*(\d{1,2})日[^。]{0,30}?(?:普通株式)?1株\s*(?:に)?\s*つき\s*(\d+)\s*株', t):
+            split += ' ' + '%s年%s月%s日付で普通株式1株につき%s株の割合で株式分割' % m.groups()
+        if tab and i > 30: break
     return head, tab, split
 
 def pairs(tab):
@@ -49,9 +49,9 @@ def run(code, rows):
     med = statistics.median(ratios)
     fac = 1; splitnote = ''
     if not (0.93 <= med <= 1.07):
-        m = re.search(r'(\d{4})年(\d{1,2})月(\d{1,2})日[^。]{0,30}普通株式1株(?:に)?つき(\d+)株の割合で株式分割', s1 + ' ' + s2) or re.search(r'(\d{4})年(\d{1,2})月(\d{1,2})日[^。]{0,30}普通株式1株(?:に)?つき(\d+)株の割合で株式分割', (s1 or '').replace(' ', ''))
+        m = re.search(r'(\d{4})年(\d{1,2})月(\d{1,2})日付で普通株式1株につき(\d+)株の割合で株式分割', s1 + ' ' + s2)
         n = int(m.group(4)) if m else 0
-        if n and abs(med - n) <= 0.05 * n:
+        if n and abs(med - n) <= 0.08 * n:
             fac = n; splitnote = '(%s/%s/%sの株式分割で1株が%d株になったため、前の数字を%d倍にして比べました)' % (m.group(1), m.group(2), m.group(3), n, n)
         else:
             return {'verdict': 'split?', 'ratio': round(med, 3), 'split': s1 or s2}

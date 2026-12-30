@@ -324,6 +324,21 @@ function htSameNote(c,r){
   if(!o.length)return '';
   return '<div class="ht-s" style="opacity:.8">同じ運用会社グループの別名の行: '+[...new Set(o)].map(kkEsc).join('、')+'(行は消さず、別の届け出として並べています)</div>';
 }
+
+/* 国・年金の基金(2026/12/30追加): 大株主の表に載っている国の機関・年金基金を、表に書かれた名前のとおりにまとめる。別名を同じものとして結びつけない(「GOVERNMENT OF NORWAY」と「ノルウェー政府」は別の書き方として別々に出す) */
+const HT_FUND_RE=/norway|ノルウェー|national pension|国民年金|年金積立金|government of|qatar|abu dhabi|kuwait|temasek|gic private|public investment|canada pension|calpers|california public|財務大臣|経済産業大臣|財務省|日本銀行|預金保険|政策投資銀行|産業革新|sovereign/i;
+function htRenderFund(){
+  const esc=kkEsc,by={};
+  htCollect().forEach(c=>c.rows.forEach(r=>{if(HT_FUND_RE.test(r.holder)){(by[r.holder]=by[r.holder]||[]).push({c,r})}}));
+  const groups=Object.keys(by).map(n=>({n,rows:by[n]})).sort((a,b)=>b.rows.length-a.rows.length||(a.n<b.n?-1:1));
+  const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
+  const body=groups.map(g=>{
+    const rows=g.rows.slice().sort((a,b)=>(b.r.pct||0)-(a.r.pct||0)).map(({c,r})=>{
+      const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
+      return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('');
+    return `<h3 class="ht-h">${esc(g.n)} <span class="meta">${g.rows.length}社</span></h3><table class="ht"><thead><tr><th>会社</th><th>時点・割合</th><th>出典</th></tr></thead><tbody>${rows}</tbody></table>`}).join('');
+  return `<p class="note">大株主の表に載っている国の機関・年金基金・政府を、<b>表に書かれた名前のとおり</b>にまとめました。同じ基金が別の書き方(英語・日本語・国ごとの呼び名)で載っていても、同じものとは決めつけず、別々に並べています(取り違えを避けるため)。件数の多い順です。</p>${body||'<p>まだありません</p>'}`;
+}
 function htRender(){
   const esc=kkEsc,L=htCollect();
   const list=L.filter(c=>!htSel||c.key===htSel);
@@ -346,8 +361,8 @@ function htRender(){
 ${HT_GUIDE}
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
-<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}${mbtn('top','個人の持ち分ランキング')}${mbtn('cf','確かめた割合')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htMode==='top'?htRenderTop():htMode==='cf'?htRenderCf():htRenderCmp()}</div>`;
+<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}${mbtn('top','個人の持ち分ランキング')}${mbtn('cf','確かめた割合')}${mbtn('fund','国・年金の基金')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htMode==='top'?htRenderTop():htMode==='cf'?htRenderCf():htMode==='fund'?htRenderFund():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));
