@@ -296,6 +296,10 @@
         let lat='';(G.adj[i]||[]).forEach(([k,ei])=>{const e=G.edges[ei];if(e.b!==i||!(e.k==='invest'||e.k==='invest2')||e.rv)return;[...String((e.ed||'')+' '+(e.l||'')).matchAll(/(20\d\d)-(\d\d)-(\d\d)/g)].forEach(m=>{const d=m[1]+'-'+m[2]+'-'+m[3];if(d>lat)lat=d})});
         const a=attrOf(n.n,n);rows.push({n,i,inv:inv.size,sure:sure.size,lat,c:[...a.c].join('・')})}
       else if(j==='no')FLTSTAT.no++;else FLTSTAT.unk.push(n.n)});
+    /* 2026/12/30: 「大株主の表で確かめた」と聞かれたら、開示書類の大株主の表(htCollect)に載っている会社だけに絞る */
+    const holdOnly=/大株主の表|株主の表で|株主表で|大株主.{0,6}確かめ/.test(q);let holdCut=0;
+    if(holdOnly&&!/__skip__/.test(q)){const HS=new Set();holdAll().forEach(c=>{if(c.rows&&c.rows.length){HS.add(nz(c.name));if(c.en)HS.add(nz(c.en))}});
+      const k=rows.filter(r=>HS.has(nz(r.n.n))||(r.n.en&&HS.has(nz(r.n.en))));holdCut=rows.length-k.length;rows.length=0;k.forEach(r=>rows.push(r))}
     const byNew=/直近|最近|新しい順|新着|いつ/.test(q.normalize('NFKC'));
     /* 2026/12/30: 「公式で確かめた出資だけ」と聞かれたら、公式・開示で確かめた出資者がいる会社だけに絞り、その数の多い順に並べる(絞って外した数は注記で出す) */
     const offOnly=/公式で確かめ|公式・開示で確かめ|公式だけ|確かめた出資だけ|確かめた出資者だけ|開示で確かめ/.test(q);let offCut=0;
@@ -303,9 +307,10 @@
     rows.sort((x,y)=>(offOnly&&!byNew?y.sure-x.sure:0)||(byNew?String(y.lat).localeCompare(String(x.lat)):0)||(offOnly?y.sure-x.sure:0)||y.inv-x.inv||y.sure-x.sure||G.adj[y.i].length-G.adj[x.i].length||String(x.n.n).localeCompare(String(y.n.n),'ja'));
     FACTS.push({h:'条件に当てはまる会社の一覧'});
     let h=`<p class="ask-who"><b>条件に当てはまる会社の一覧</b> <small>(印のある会社${rows.length}社。${byNew?'直近の出資の日付が新しい順(日付の記載がある会社が先)':'出資者の多い順'})</small></p>`+fltNote();
-    if(!rows.length)return {html:h+'<p>条件に当てはまると確かめられた会社は、データにありません。</p>',ok:true,facts:FACTS.slice(0)};
+    if(!rows.length)return {html:h+'<p>条件に当てはまると確かめられた会社は、データにありません。</p>'+(holdOnly?`<p class="ask-note">開示書類の大株主の表に載っている会社だけに絞りました(外した会社 ${holdCut}社は、大株主の表がデータにありません)。</p>`:''),ok:true,facts:FACTS.slice(0)};
     h+=`<ul>${rows.slice(0,30).map(r=>{FACTS.push({h:r.n.n});return `<li><b>${esc(r.n.n)}</b>${r.c?` <small>(${esc(r.c)})</small>`:''} <small>出資者 ${r.inv}社${r.inv?`(うち公式・開示で確かめた ${r.sure}社)`:'(相関図にまだ記録なし)'}</small>${r.lat?` <small>直近の出資の記録: ${r.lat}</small>`:''}</li>`}).join('')}</ul>${rows.length>30?`<p class="ask-note">ほか${rows.length-30}社。会社の名前を入れて聞くと、出資者や出資先を出します。</p>`:''}`;
     h+=`<p class="ask-note">国・業種・AIの印がある会社だけを対象にしています(上の数のとおり、印がない会社は含まれていません。推測で当てはめていません)。出資者の数は、相関図にある出資の線から数えたもので、記録がまだ少ない会社は少なく出ます。</p>`;
+    if(holdOnly)h+=`<p class="ask-note">開示書類の大株主の表に載っている会社だけに絞りました(外した会社 ${holdCut}社は、大株主の表がデータにありません)。</p>`;
     if(offOnly)h+=`<p class="ask-note">公式・開示で確かめた出資者がいる会社だけに絞りました(外した会社 ${offCut}社は、出資者がいても公式・開示では確かめられていません)。</p>`;
     return {html:h,ok:true,facts:FACTS.slice(0)};
   }
@@ -359,8 +364,8 @@
       let rest=q.normalize('NFKC');[ents[0].name,ents[0].en,ents[0].key].filter(Boolean).forEach(x=>{rest=rest.split(x).join('　')});
       const f2=fuzzyEntities(rest).filter(e=>e.node!==ents[0].node);if(f2.length&&/と|&|・|vs|VS|の関係|のつながり|共通/.test(q)){ents=[ents[0],f2[0]].sort((a,b)=>q.indexOf(a.via||a.name)-q.indexOf(b.via||b.name));fz=`<p class="ask-note">「${esc(f2[0].via)}」は「${esc(f2[0].name)}」として探しました。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
-    if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q))return namelessAnswer(q,intent);
-    if(!ents.length&&!opt.ents&&/足した履歴|最近足した内容|何を足した|更新履歴/.test(q)){FACTS.push({h:'最近足した内容'});return {html:`<p class="ask-who"><b>最近足した内容(新しい順)</b></p><ul>${RECENT.map(r=>`<li>${esc(r.d)} ${esc(r.ja)}${r.n?`(会社${r.n}社)`:''}</li>`).join('')}</ul><p class="ask-note">足した内容の記録は、足すたびに先頭に増えます(消しません)。</p>`,ok:true,facts:FACTS.slice(0)}}
+    if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q)&&!/大株主の表|株主の表で|株主表で/.test(q))return namelessAnswer(q,intent);
+    if(!ents.length&&!opt.ents&&/足した履歴|最近足した内容|何を足した|更新履歴/.test(q)){FACTS.push({h:'最近足した内容'});return {html:`<p class="ask-who"><b>最近足した内容(新しい順)</b></p><ul>${RECENT.map(r=>`<li>${esc(r.d)} ${esc(r.ja)}${r.n?`(会社${r.n}社${r.s?`・出典${r.s}件`:''})`:''}</li>`).join('')}</ul><p class="ask-note">足した内容の記録は、足すたびに先頭に増えます(消しません)。</p>`,ok:true,facts:FACTS.slice(0)}}
     if(!ents.length&&!opt.ents&&FLT.length&&/一覧|リスト|どんな|どこ|どれ|教えて|ある\?|ありますか|知りたい|企業は|会社は/.test(q.normalize('NFKC')))return listAnswer(q);
     if(!ents.length)return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+exHtml(),ok:false,noent:true,facts:[]};
     if(intent==='holding')intent=ents[0].node.t==='p'?'out_invest':'in_invest';
@@ -530,8 +535,8 @@
   function asofNote(html){const d=typeof LAST_CHECK!=='undefined'?LAST_CHECK:'';return `${cfRatio(html)}<p class="ask-note ask-asof">データの時点: 相関図の記録は${d}時点(サイトの最終確認日)です。各行の「時点」は、その出資・数字が確かめられた日で、サイトの更新日とは別です。</p>${latestChk(html)}${recentNote()}`}
   /* 2026/12/30: この答えの行のうち、出典で確かめた日が一番新しいものを一言で出す(行に「(日付、出典で確認」と書いてあるものだけ) */
   /* 2026/12/30: 直近で足した内容を一言で出す(手で足すだけ。古いものは消さず、新しい1件を先頭に足す) */
-  const RECENT=[{d:'2026/12/30',n:7,ja:'日本のAI・ロボット企業(Mujin・TURING・Telexistence・Flyle・JAPAN AI・Black AIなど)の出資と役員',tr:{en:'investments and executives of Japanese AI and robotics companies (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI and others)',zh:'日本AI与机器人企业(Mujin、TURING、Telexistence、Flyle、JAPAN AI、Black AI等)的出资与高管',ko:'일본 AI·로봇 기업(Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI 등)의 출자와 임원',es:'inversiones y directivos de empresas japonesas de IA y robótica (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI y otras)',fr:'investissements et dirigeants d\'entreprises japonaises d\'IA et de robotique (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI, etc.)',de:'Beteiligungen und Führungskräfte japanischer KI- und Robotikfirmen (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI u. a.)'}}];
-  const RECT={ja:r=>`最近足した内容: ${r.d} ${r.ja}${r.n?`(会社${r.n}社)`:''}。`,en:r=>`Recently added: ${r.d} ${r.tr.en}${r.n?` (${r.n} companies)`:''}.`,zh:r=>`最近新增:${r.d} ${r.tr.zh}${r.n?`(${r.n}家公司)`:''}。`,ko:r=>`최근 추가: ${r.d} ${r.tr.ko}${r.n?` (${r.n}개 회사)`:''}.`,es:r=>`Añadido recientemente: ${r.d} ${r.tr.es}${r.n?` (${r.n} empresas)`:''}.`,fr:r=>`Ajouté récemment : ${r.d} ${r.tr.fr}${r.n?` (${r.n} entreprises)`:''}.`,de:r=>`Kürzlich ergänzt: ${r.d} ${r.tr.de}${r.n?` (${r.n} Firmen)`:''}.`};
+  const RECENT=[{d:'2026/12/30',n:7,s:21,ja:'日本のAI・ロボット企業(Mujin・TURING・Telexistence・Flyle・JAPAN AI・Black AIなど)の出資と役員',tr:{en:'investments and executives of Japanese AI and robotics companies (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI and others)',zh:'日本AI与机器人企业(Mujin、TURING、Telexistence、Flyle、JAPAN AI、Black AI等)的出资与高管',ko:'일본 AI·로봇 기업(Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI 등)의 출자와 임원',es:'inversiones y directivos de empresas japonesas de IA y robótica (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI y otras)',fr:'investissements et dirigeants d\'entreprises japonaises d\'IA et de robotique (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI, etc.)',de:'Beteiligungen und Führungskräfte japanischer KI- und Robotikfirmen (Mujin, TURING, Telexistence, Flyle, JAPAN AI, Black AI u. a.)'}}];
+  const RECT={ja:r=>`最近足した内容: ${r.d} ${r.ja}${r.n?`(会社${r.n}社${r.s?`・出典${r.s}件`:''})`:''}。`,en:r=>`Recently added: ${r.d} ${r.tr.en}${r.n?` (${r.n} companies${r.s?`, ${r.s} sources`:''})`:''}.`,zh:r=>`最近新增:${r.d} ${r.tr.zh}${r.n?`(${r.n}家公司${r.s?`,出处${r.s}条`:''})`:''}。`,ko:r=>`최근 추가: ${r.d} ${r.tr.ko}${r.n?` (${r.n}개 회사${r.s?`, 출처 ${r.s}건`:''})`:''}.`,es:r=>`Añadido recientemente: ${r.d} ${r.tr.es}${r.n?` (${r.n} empresas${r.s?`, ${r.s} fuentes`:''})`:''}.`,fr:r=>`Ajouté récemment : ${r.d} ${r.tr.fr}${r.n?` (${r.n} entreprises${r.s?`, ${r.s} sources`:''})`:''}.`,de:r=>`Kürzlich ergänzt: ${r.d} ${r.tr.de}${r.n?` (${r.n} Firmen${r.s?`, ${r.s} Quellen`:''})`:''}.`};
   function recentNote(){const r=RECENT[0];return r?`<p class="ask-note ask-recent">${RECT.ja(r)}</p>`:''}
   function latestChk(html){const ds=[...String(html).matchAll(/(\d{4}\/\d{2}\/\d{2})、出典で確認/g)].map(m=>m[1]).sort();if(!ds.length)return '';
     return `<p class="ask-note ask-asof2">この答えの行で、出典を確かめた日が一番新しいのは${ds[ds.length-1]}です(${ds.length}行)。</p>`}
