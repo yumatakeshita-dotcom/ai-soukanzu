@@ -286,3 +286,4 @@
 ## 続き74(2026/12/30)
 - 米国の残りの会社の役員の持ち分(委任状DEF 14Aの株主の表で、見出し・日付・列を読んで確かめたものだけ): Eli Lilly 11人、Berkshire(A種株・B種株、バフェット38.4%ほか)11人、Disney 3人、Starbucks 2人、Texas Instruments 3人、JPMorgan 13人、Merck 3人、Chevron 10人、American Express 2人、KKR 4人(ロバーツ9.41%・クラビス9.11%・ヌタル2.38%・ベイ2.07%)、Palo Alto Networks 2人、Applied Materials 2人。出典キー pr26_<ティッカー>_exec。
 - 足していない会社(表の日付や列が確かめられなかった): Stryker(Brownは5%超の表だが時点が不明)・Howmet・Equinix(表の日付が見つからず)・Monster・Hilton・Walmart・P&G・Visa・Mastercard・ABBVなど。数字の取り違えを避けるため、読めた表だけを足している。
+- 続き74の追加: Capital One 2人(2026/2/18現在)・Williams 2人(2026/2/24現在)・Prologis 3人(2026/3/6現在、モガダム0.46%)。残りの約90社は、表の日付・列が自動では読めず(報酬の表と混ざる)、1社ずつ表を読む必要がある。読めたものから足す。
