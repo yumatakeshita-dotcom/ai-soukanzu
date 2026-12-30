@@ -235,6 +235,8 @@
       if(/deal|partner|contract|supplier|customer|cloud|compute|gpu|chips?\b/i.test(q))return 'deal';
       if(/sue|lawsuit|conflict|rival|dispute/i.test(q))return 'conflict';
       return 'summary'}
+    /* 2026/12/30: 「日本生命が大株主の会社は?」「みずほ銀行が大株主として載っている会社」は、その株主が載っている会社の一覧(out) */
+    if(has(/が(?:大株主|株主)(?:として載っている|になっている|として)?の?(?:会社|企業)/)&&!has(/誰が|何が/))return 'out_invest';
     /* 「トヨタ自動車が出資している企業は?」は、トヨタの出資先(out)。「OpenAIに出資している企業は?」(in)とは「が」と「に」で分ける */
     if(has(/(?:[^誰何]|^)が(?:出資|投資)(?:して|し)(?:いる|た)(?:企業|会社|先|人)/)&&!has(/(?:に|へ)(?:出資|投資)|誰が|何が/))return 'out_invest';
     if(has(/株主|出資者|投資家|出資を受|投資を受|誰が(出資|投資)|出資されて|出資している(企業|会社|人)は|どこから出資|出資元|大株主/))return 'in_invest';
@@ -650,7 +652,7 @@
     const fab=document.createElement('button');fab.id='ask-fab';fab.type='button';fab.textContent='💬 質問する';fab.setAttribute('aria-expanded','false');fab.setAttribute('aria-controls','ask-box');
     const box=document.createElement('section');box.id='ask-box';box.hidden=true;box.setAttribute('aria-label','質問欄');
     box.innerHTML=`<header><b>相関図に質問する</b><button type="button" id="ask-x" aria-label="閉じる">閉じる</button></header>
-<div id="ask-log" aria-live="polite"><p>相関図のデータだけから答えます。載っていないことは「載っていません」と答えます(AIの記憶では補いません)。</p>${exHtml()}</div>
+<div id="ask-log" aria-live="polite"><p>相関図のデータだけから答えます。載っていないことは「載っていません」と答えます(AIの記憶では補いません)。</p>${exHtml()}${recentNote()}</div>
 <form id="ask-form"><input id="ask-in" type="text" placeholder="例: イーロン・マスクが投資している企業" autocomplete="off" aria-label="質問"><button id="ask-go" type="submit">聞く</button></form>
 <div class="ask-foot">事実は相関図のデータから出しています。AIは質問の読み取りだけで、答えの文章は書きません。「過去」は説明が過去・売却などの線です。</div>`;
     document.body.appendChild(fab);document.body.appendChild(box);
