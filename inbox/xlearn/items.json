@@ -1434,6 +1434,30 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-29"
+  },
+  {
+   "id": "2026-12-04-microsoft-sico-gui",
+   "kind": "新モデル",
+   "company": "Microsoft",
+   "date": "2026-12-04",
+   "title_en": "Sico-GUI (0.8B/2B/4B/9B): Android GUI agent models (Hugging Face model card)",
+   "title_ja": "Microsoftがスマホ(Android)の画面を見て操作する小型モデル Sico-GUI を公開。9Bで、AndroidWorldの成功率が61.5%",
+   "translation_ja": "Hugging Faceのモデルカード(Microsoft)より:「Sico-GUI-9Bは、Android向けのマルチモーダルなGUIエージェントです。スクリーンショットでスマホを観察し、タップ・入力・スクロールなどの構造化された操作を出して、ユーザーの代わりに作業を最後までこなします。Qwen3.5-9Bを、データとモデルを交互に育てる『共進化』7ラウンドで微調整しました。」リリース日は2026年12月4日、ライセンスはMIT、文脈は最大262,144トークンと書かれています。",
+   "what_ja": "スマホの操作を自動化する研究用モデルです。AndroidWorld(116タスク)の成功率は、元のQwen3.5と比べて 0.8B:12.4→29.0、2B:12.1→41.1、4B:37.4→54.3、9B:45.4→61.5(%、3回の平均。モデルカードの数字で、Microsoft自身の測定。第三者の検証は未確認)。学習は8基のNVIDIA H20で計4.5日、最終ラウンドの学習例は89,577件と書かれています。注意点として、評価はAndroidWorldだけで実機での性能は未確認、画面を読み違えたり未完了を完了と報告したりすることがあると明記されています。",
+   "howto": [
+    "Hugging Face の microsoft/Sico-GUI-9B(ほか 0.8B・2B・4B)から重みを入手できる(MITライセンス)",
+    "`pip install \"vllm==0.24.0\"` のあと `vllm serve microsoft/Sico-GUI-9B` で、OpenAI互換のAPIとして動かせる(モデルカード)",
+    "Androidのエミュレータやスマホで動かす手順(ADB設定など)は、公式の Sico-GUI harness(github.com/microsoft/Sico)にある"
+   ],
+   "howto_note": "動かすには9Bモデルが載るGPUとPythonの環境が必要で、一般の利用者向けではありません。モデルカードは、本物のアカウントや支払い情報のある端末では人の見守りなしに使わないこと、エミュレータなどの隔離環境で動かすことを勧めています。Microsoftのニュース記事としての発表は未確認(モデルカードのみ確認)。",
+   "sources": [
+    [
+     "Hugging Face モデルカード(Microsoft) Sico-GUI-9B",
+     "https://huggingface.co/microsoft/Sico-GUI-9B"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-30"
   }
  ]
 }
