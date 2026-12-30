@@ -119,7 +119,7 @@ function htPeople(){
   htCollect().forEach(c=>c.rows.forEach(r=>{
     if(!r.person)return;
     const cur=r.segs.find(x=>x.k==='今')||r.segs[0];if(!cur)return;
-    const pm=cur.t.match(/(\d+(?:\.\d+)?)%/),sm=(r.label||'').match(/(\d+(?:\.\d+)?)%/);
+    const pm=cur.t.match(/(\d+(?:\.\d+)?)%/),sm=(r.label||'').replace(/\d+(?:\.\d+)?%未満/g,'').match(/(\d+(?:\.\d+)?)%/);
     const pct=pm?parseFloat(pm[1]):sm?parseFloat(sm[1]):null;
     const dm=cur.t.match(/([A-Z][a-z]+ \d{1,2}, \d{4}|\d{4}年\d{1,2}月\d{1,2}日|\d{4}\/\d{1,2}\/\d{1,2})現在/)||(r.label||'').match(/(\d{4}\/\d{1,2}\/\d{1,2})/);
     const k=htN(r.holder);
@@ -134,11 +134,14 @@ function htRenderPpl(){
   const q=htN(htPp);if(q)L=L.filter(p=>htN(p.name+' '+p.en).includes(q));
   const sel=`<label>人を探す <input id="htpp" type="search" value="${esc(htPp)}" placeholder="例: 孫正義 / Jensen Huang" style="max-width:100%"></label> <label>絞り込み <select id="htpmin" aria-label="絞り込み"><option value="">すべて(${tot}人)</option><option value="1"${htPmin==='1'?' selected':''}>1%以上の持ち分がある人だけ</option></select></label>`;
   const rows=L.slice(0,200).map(p=>{
-    const lines=p.rows.sort((a,b)=>(b.pct||0)-(a.pct||0)).map(r=>{
+    const mx={};p.rows.forEach(r=>{mx[r.key]=Math.max(mx[r.key]||0,r.pct||0)});
+    const f4=r=>/^Form 4の保有数/.test(r.label||'');
+    const lines=p.rows.sort((a,b)=>(mx[b.key]-mx[a.key])||(a.key<b.key?-1:a.key>b.key?1:0)||(f4(a)-f4(b))||(b.pct||0)-(a.pct||0)).map(r=>{
+      const kind=f4(r)?'<span class="ht-b" style="border-color:var(--deal);color:var(--deal)">Form 4の保有数</span> <span class="meta">株数だけ。合計の持ち分・割合ではない</span>':(r.pct!=null?'<span class="ht-b">委任状・年次報告書などの割合</span>':'');
       const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
-      return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="持ち分"><b>${r.pct==null?'割合の記載なし':r.pct>=1||r.pct===0?r.pct+'%':r.pct+'%'}</b>${r.past?' <span class="ht-b ht-past">過去</span>':''}<div class="ht-s">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):'<span class="meta">出典に書いてある時点を見てください</span>'}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
+      return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="持ち分">${kind?kind+'<br>':''}<b>${r.pct==null?(f4(r)?'':'割合の記載なし'):r.pct>=1||r.pct===0?r.pct+'%':r.pct+'%'}</b>${r.past?' <span class="ht-b ht-past">過去</span>':''}<div class="ht-s">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):'<span class="meta">出典に書いてある時点を見てください</span>'}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
     return `<h3 class="ht-h">${esc(p.name)}${p.en?` <span class="meta">${esc(p.en)}</span>`:''} <span class="meta">${p.rows.length}社</span></h3><table class="ht ht-ne"><thead><tr><th>会社</th><th>持ち分</th><th>時点</th><th>出典</th></tr></thead><tbody>${lines}</tbody></table>`}).join('');
-  return `<div class="htbar">${sel}</div><p class="note">図の「人」の点が、大株主や役員として載っている行を、人ごとにまとめました(会社をまたいで、持ち分の大きい順)。役員の「1%未満」は、割合が小さいため数字を出していない行です(株数は説明にあります)。${L.length>200?'先頭の200人を出しています。名前で探せます。':''}</p>`+(rows||'<p>合う人はまだいません。</p>');
+  return `<div class="htbar">${sel}</div><p class="note">図の「人」の点が、大株主や役員として載っている行を、人ごとにまとめました(会社をまたいで、持ち分の大きい順)。同じ会社の中では、委任状・年次報告書などの割合の行の次に、Form 4の保有数(直接・間接ごとの株数。割合ではない)の行を並べ、行ごとに時点を出しています。役員の「1%未満」は、割合が小さいため数字を出していない行です(株数は説明にあります)。${L.length>200?'先頭の200人を出しています。名前で探せます。':''}</p>`+(rows||'<p>合う人はまだいません。</p>');
 }
 
 /* 個人(役員・創業者)の持ち分の大きい順(2026/12/30追加): 図の「人」の点で、割合がわかる行だけを割合の大きい順に並べる。何の割合か(種類・議決権)と時点を行ごとに書く */
