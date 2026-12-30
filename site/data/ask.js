@@ -9,7 +9,7 @@
   const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const nz=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）'’"“”「」\-_]/g,'');
   /* よく使う呼び名(足すだけ) */
-  const ALIAS={'马斯克':'イーロン・マスク','埃隆·马斯克':'イーロン・マスク','奥特曼':'サム・アルトマン','黄仁勋':'ジェンスン・フアン','英伟达':'NVIDIA','软银':'ソフトバンクグループ','孙正义':'孫正義','微软':'Microsoft','谷歌':'Google','亚马逊':'Amazon','台积电':'TSMC','三星':'Samsung','머스크':'イーロン・マスク','일론 머스크':'イーロン・マスク','올트먼':'サム・アルトマン','엔비디아':'NVIDIA','소프트뱅크':'ソフトバンクグループ','손정의':'孫正義','마이크로소프트':'Microsoft','구글':'Google','삼성':'Samsung','サムスン':'Samsung','サムスン電子':'Samsung','PFN':'Preferred Networks','ピーエフエヌ':'Preferred Networks','マスク':'イーロン・マスク','イーロンマスク':'イーロン・マスク','elon':'Elon Musk','musk':'Elon Musk','アルトマン':'サム・アルトマン','フアン':'ジェンスン・フアン','ジェンスンフアン':'ジェンスン・フアン','ジェンスンファン':'ジェンスン・フアン','ジェンスン':'ジェンスン・フアン','孫正義':'孫正義','ソフバン':'ソフトバンクグループ','エヌビディア':'NVIDIA','オープンai':'OpenAI','オープンエーアイ':'OpenAI','アンソロピック':'Anthropic','グーグル':'Google','マイクロソフト':'Microsoft','アマゾン':'Amazon','テスラ':'Tesla','アップル':'Apple','アリババ':'Alibaba','ティール':'ピーター・ティール','ザッカーバーグ':'マーク・ザッカーバーグ','ベゾス':'ジェフ・ベゾス','イーロン':'イーロン・マスク','ムラティ':'ミラ・ムラティ','メタ':'Meta','スペースx':'SpaceX','エックスエーアイ':'xAI'};
+  const ALIAS={'鴻海':'Foxconn(鴻海)','ホンハイ':'Foxconn(鴻海)','hon hai':'Foxconn(鴻海)','孫さん':'孫正義','孫氏':'孫正義','孫社長':'孫正義','孫会長':'孫正義','马斯克':'イーロン・マスク','埃隆·马斯克':'イーロン・マスク','奥特曼':'サム・アルトマン','黄仁勋':'ジェンスン・フアン','英伟达':'NVIDIA','软银':'ソフトバンクグループ','孙正义':'孫正義','微软':'Microsoft','谷歌':'Google','亚马逊':'Amazon','台积电':'TSMC','三星':'Samsung','머스크':'イーロン・マスク','일론 머스크':'イーロン・マスク','올트먼':'サム・アルトマン','엔비디아':'NVIDIA','소프트뱅크':'ソフトバンクグループ','손정의':'孫正義','마이크로소프트':'Microsoft','구글':'Google','삼성':'Samsung','サムスン':'Samsung','サムスン電子':'Samsung','PFN':'Preferred Networks','ピーエフエヌ':'Preferred Networks','マスク':'イーロン・マスク','イーロンマスク':'イーロン・マスク','elon':'Elon Musk','musk':'Elon Musk','アルトマン':'サム・アルトマン','フアン':'ジェンスン・フアン','ジェンスンフアン':'ジェンスン・フアン','ジェンスンファン':'ジェンスン・フアン','ジェンスン':'ジェンスン・フアン','孫正義':'孫正義','ソフバン':'ソフトバンクグループ','エヌビディア':'NVIDIA','オープンai':'OpenAI','オープンエーアイ':'OpenAI','アンソロピック':'Anthropic','グーグル':'Google','マイクロソフト':'Microsoft','アマゾン':'Amazon','テスラ':'Tesla','アップル':'Apple','アリババ':'Alibaba','ティール':'ピーター・ティール','ザッカーバーグ':'マーク・ザッカーバーグ','ベゾス':'ジェフ・ベゾス','イーロン':'イーロン・マスク','ムラティ':'ミラ・ムラティ','メタ':'Meta','スペースx':'SpaceX','エックスエーアイ':'xAI'};
   const EX=['イーロン・マスクが投資している企業を教えて','OpenAIの株主は誰?','Anthropicに出資している企業は?','NVIDIAが出資している先','サム・アルトマンの取引・つながり','OpenAIからAnthropicへ移った人は?'];
   let G=null,IDX=null,busy=false,FACTS=[],NOFACT=false;
   const ASK_API='https://kigyo-ask.yuma-takeshita.workers.dev/ask';
@@ -374,8 +374,34 @@
     if(!ents.length&&!opt.ents){const f=fuzzyEntities(parseFilter(q).length?stripFilterWords(q):q);if(f.length){ents=f;fz=`<p class="ask-note">${f.map(e=>`「${esc(e.via)}」は「${esc(e.name)}」として探しました`).join('、')}。違うときは正式な名前で聞いてください。</p>`}}
     if(!ents.length&&!opt.ents&&FLT.length&&/出資|投資|株主/.test(q)&&!/大株主の表|株主の表で|株主表で|割合が大きい順|割合の大きい順/.test(q))return namelessAnswer(q,intent);
     if(!ents.length&&!opt.ents&&/足した履歴|最近足した内容|何を足した|更新履歴/.test(q)){FACTS.push({h:'最近足した内容'});return {html:`<p class="ask-who"><b>最近足した内容(新しい順)</b></p><ul>${RECENT.map(r=>`<li>${esc(r.d)} ${esc(r.ja)}${r.n?`(会社${r.n}社${r.s?`・出典${r.s}件`:''})`:''}</li>`).join('')}</ul><p class="ask-note">足した内容の記録は、足すたびに先頭に増えます(消しません)。</p>`,ok:true,facts:FACTS.slice(0)}}
+    if(!ents.length&&!opt.ents&&!FLT.length&&/資金調達|調達した|出資した|出資の新着/.test(q)&&/最近|直近|新しい|新着|今/.test(q))return listAnswer(q+' 直近の調達が新しい順');
     if(!ents.length&&!opt.ents&&FLT.length&&/一覧|リスト|どんな|どこ|どれ|教えて|ある\?|ありますか|知りたい|企業は|会社は/.test(q.normalize('NFKC')))return listAnswer(q);
+    if(!ents.length&&!opt.ents&&FLT.length&&q.length<=22)return listAnswer(q);
+    /* 2026/12/30: 名前なしの「最近の移籍・引き抜き」は、調査の新着(FINDLINKS)の人の動きを日付の新しい順に出す。日付は説明の「、2026-07-31」の形のものだけ */
+    if(!ents.length&&!opt.ents&&!FLT.length&&/移籍|引き抜き|転職|入社|退社|就任|退任/.test(q)&&/最近|直近|新しい|新着|今週|今月/.test(q)&&typeof FINDLINKS!=='undefined'){
+      const L=FINDLINKS.filter(x=>x.k==='move'&&x.p&&x.p[0]).map(x=>({x,d:((String(x.d||'').match(/(\d{4}-\d{2}-\d{2})/g)||[]).slice(-1)[0]||'')})).filter(o=>o.d).sort((a,b)=>b.d.localeCompare(a.d)).slice(0,12);
+      if(L.length){FACTS.push({h:'最近の人の動き'});L.forEach(o=>FACTS.push({n:o.x.p[0],t:o.d}));
+        return {html:`<p class="ask-who"><b>最近の人の動き(調査の新着、日付が新しい順)</b></p><p class="ask-note">調査タスクが集めた候補のうち、日付が説明に書いてあるものだけを新しい順に出しています。日付は説明に書いてある日で、先の発効日のものも含みます。確かさの印と出典つきです。</p><ul>${L.map(o=>{const x=o.x,sr=(x.s||[])[0];return `<li><small>${esc(o.d)}</small> <b>${esc(x.p[0])}</b>${x.fr?`(${esc(x.fr)} → ${esc(x.to||'')})`:` → ${esc(x.to||'')}`} ${esc(x.r||'')} ${typeof cfBadge==='function'&&x.c?cfBadge(x.c):''}${sr?`<small class="ask-src">出典: <a href="${esc(sr[1])}" target="_blank" rel="noopener">${esc(sr[0])}</a></small>`:''}</li>`}).join('')}</ul>`,ok:true,facts:FACTS.slice(0)}}
+    }
     if(!ents.length){const nr=nearNames(q);return {html:`<p>質問の中に、相関図にある会社・人の名前が見つかりませんでした。名前(例:OpenAI、イーロン・マスク、NVIDIA)を入れて聞いてみてください。</p>`+(nr.length?`<p class="ask-note">近い名前の候補:</p><div class="ask-ex">${nr.map(x=>`<button type="button" data-q="${esc(x+'について教えて')}">${esc(x)}</button>`).join('')}</div>`:'')+exHtml(),ok:false,noent:true,facts:[]}}
+    /* 「Googleの利益」は決算を出しているAlphabetとして探す */
+    if(ents.length===1&&/売上|利益|決算|増収|減収|増益|減益|赤字|黒字|業績/.test(q)&&/google|グーグル/i.test(q)&&!(typeof EARN!=='undefined'&&EARN[ents[0].node.code])){const al=findEntities('Alphabet');if(al.length){ents=[al[0]];fz=`<p class="ask-note">決算を出しているのは親会社の「Alphabet」なので、Alphabetとして探しました。</p>`}}
+    /* 2026/12/30: 売上・利益・決算の質問は、会社の決算資料を読んで足してある「売上・利益の増減と理由」(data/earnings.js の EARN)をそのまま出す。理由が書いていないものは「説明なし」のまま。AIは文章を作らない */
+    if(ents.length===1&&/売上|利益|決算|増収|減収|増益|減益|赤字|黒字|業績/.test(q)&&typeof EARN!=='undefined'&&ents[0].node.code&&EARN[ents[0].node.code]){
+      const E=EARN[ents[0].node.code],A0=ents[0];
+      const cfT=c=>typeof cfBadge==='function'?cfBadge({o:'公式',f:'開示',r:'報道',s:'本人'}[c]||c):'';
+      FACTS.push({h:'決算'});E.rows.forEach(r=>FACTS.push({n:r[0],t:E.p}));
+      const rows=E.rows.filter(r=>!/^【月次】/.test(r[0])||/月次|月/.test(q));
+      const hd=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;
+      return {html:fz+hd(A0)+`<h4>売上・利益の増減と理由<span>${esc(E.p)}</span></h4><p class="ask-note">会社の決算資料に書いてある数字と理由です。会社が理由を書いていないものは「説明なし」と出しています(推測では書きません)。</p><ul>${rows.slice(0,14).map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[1])}${r[2]?`(前年 ${esc(r[2])})`:''} ${esc(r[3]||'')}<br><small>${esc(r[4]||'')}</small></li>`).join('')}</ul>${rows.length>14?`<p class="ask-note">ほか${rows.length-14}行あります(会社の概要に全部あります)。</p>`:''}<p class="ask-src">出典: ${(E.src||[]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a> ${cfT(x[2])}`).join(' ・ ')}</p>`,ok:true,facts:FACTS.slice(0)};
+    }
+    /* 決算を出していない会社でも、公式発表の「売上ペース(年換算)」があれば、決算の売上とは別物と断って出す(data/runrate.js) */
+    if(ents.length===1&&/売上|収益|業績|run.?rate|ランレート|年換算/i.test(q)&&typeof RUNRATE!=='undefined'&&ents[0].node.code&&RUNRATE[ents[0].node.code]&&!(typeof EARN!=='undefined'&&EARN[ents[0].node.code])){
+      const R=RUNRATE[ents[0].node.code],A0=ents[0];FACTS.push({h:'売上ペース'});R.rows.forEach(r=>FACTS.push({n:r[0],t:r[3]}));
+      const hd=e=>`<p class="ask-who"><b>${esc(e.name)}</b>${e.en?` <small>${esc(e.en)}</small>`:''} <small>(${kindOf(e.node)}・つながり${edgesOf(e).length}本)</small></p>`;
+      return {html:fz+hd(A0)+`<h4>売上ペース(公式発表・決算ではありません)<span>${R.rows.length}件</span></h4><p class="ask-note">会社が公式発表で出した「年換算の売上ペース」です。決算の売上・利益ではありません。決算の増減と理由は、この会社にはまだ載っていません。</p><ul>${R.rows.map(r=>`<li><b>${esc(r[0])}</b> ${esc(r[1])} ${esc(r[2])}・${esc(r[3])}発表<br><small>${esc(r[4])}</small></li>`).join('')}</ul><p class="ask-src">出典: ${(R.src||[]).map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' ・ ')} <b class="ask-tag">公式</b></p>`,ok:true,facts:FACTS.slice(0)};
+    }
+    if(ents.length===1&&/売上|利益|決算|増収|減収|増益|減益|赤字|黒字|業績/.test(q)&&ents[0].node.t==='c'&&!(typeof EARN!=='undefined'&&EARN[ents[0].node.code])&&!/出資|株主|投資/.test(q))fz+=`<p class="ask-note">「${esc(ents[0].name)}」の売上・利益の増減と理由は、相関図にまだ載っていません(決算が公開されていない会社や、まだ決算資料を読めていない会社です)。つながりの情報を出します。</p>`;
     if(intent==='holding')intent=ents[0].node.t==='p'?'out_invest':'in_invest';
     const wantIn=intent==='in_invest',wantOut=intent==='out_invest',wantMove=intent==='move',wantMem=intent==='member',wantDeal=intent==='deal',wantFight=intent==='conflict';
     const A=ents[0],B=ents[1];
