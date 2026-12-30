@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "d": "2026-12-30",
+   "time": "19:15",
+   "market": "TDnet(日本)",
+   "code": "8316",
+   "co": "三井住友フィナンシャルグループ",
+   "key": "jp_8316",
+   "title": "YES BANK Limited株式の追加取得および三井住友銀行のインド拠点との合併を通じた連結子会社化について",
+   "cat": "買収",
+   "url": "https://www.release.tdnet.info/inbs/140120261224502804.pdf",
+   "checks": {
+    "PDFが開ける": true,
+    "会社を確認": true,
+    "日付が合う": true,
+    "内容が合う": true
+   },
+   "cf": "開示",
+   "snippet": "【NEWS RELEASE】 2026 年 12 月 30 日 各 位 株式会社三井住友フィナンシャルグループ （コード番号：8316） 株式会社三井住友銀行 YES BANK Limited 株式の追加取得および三井住友銀行のインド拠点との合併を通じた 連結子会社化について 株式会社三井住友フィナンシャルグループ（執行役社長グループ CEO：中島 達、以下、当社 グループを総称して「SMBC グループ」）の連結子会社である株式会社三井住友銀行（頭取 CEO： 福留 朗裕、以下、 「三井住友銀行」 ）は、持分法適用会社である YES BANK Limited（CEO：Vinay Tonse、 以下、「YES BANK」）との間で、YES BANK の株式追加取得および三井住友銀行のムンバイ支店・ ニューデリー出",
+   "import": "手動(表題から相手が決められない)"
+  }
+ ],
+ "date": "2026-12-31",
+ "kind": "ir",
+ "rejected": [
+  {
+   "co": "Li Auto(理想汽車)",
+   "title": "UPDATE ON DISCLOSEABLE TRANSACTION\nPARTIAL EXERCISE OF SUBSCRIPTION RIGHT BY INVESTOR",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100005.pdf",
+   "why": "確かめで落ちた: 日付が合う"
+  }
+ ]
+}
