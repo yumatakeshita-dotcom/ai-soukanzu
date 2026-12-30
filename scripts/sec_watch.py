@@ -176,6 +176,12 @@ def main():
         _sp2.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hold_reopen.py'), '--apply'], timeout=1500)
     except Exception as e:
         print('大株主の開き直しは今回は見られませんでした:', e)
+    # GPIFの新しい保有全銘柄Excelの知らせ(2026/12/30追加。読むだけ・失敗しても止めない)
+    try:
+        import gpif_watch
+        gpif_watch.main()
+    except Exception as e:
+        print('GPIFの確認は今回は見られませんでした:', e)
     # 日本の会社の新しい有価証券報告書・半期報告書の知らせ(2026/12/30追加。読むだけ・失敗しても止めない)
     try:
         import hold_newdoc
