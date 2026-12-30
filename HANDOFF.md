@@ -20,7 +20,7 @@ Claude Code側のコマンド: 終了時 `/handoff`、開始時 `/resume`（2026
 ## 次にやること（優先順）
 1. 未マージの下書きPRの扱いを決める: 古いもの #57 Stripe課金、#42 お金の流れv5、#37 Gemini Notebook連携、#10 有料サービス案(いずれも11月)。新しいもの #765 Xのいいね・保存(12/30)、#220 シンガポール月次、#219 薄さ係週次深掘り、#187 OpenAI資金調達、#170 スマホ表示、#169 動画・音声の手がかり優先。（Muse向き: 各PRの中身レビューと要約）
 2. (2026/12/30確認: 米国上場の会社(us_)で人物0〜1人の会社は0社。残りの0〜1人は vc 656・買収済み 122・未上場など 125社で、別スレッド「人物0人の会社に公式ページから」の担当。`node scripts/people_gap_dump.js` で一覧) 取締役が未入力の会社の委任状リサーチ続き(21位以降、残り約107社・12/12時点)。委任状は data.sec.gov の submissions から取り直す(/tmpは消える)。（Muse向き）
-3. 引き抜き調査の続き: さかのぼり2023-03以前、McCoy・Chughtaiの2媒体目、METR・Encodeの独立した図。（Muse向き）
+3. (完了 2026-12-30) 引き抜きのさかのぼりは2023-01まで済み(backfill.txt)。McCoy・Chughtai・Barnes(METR)・Revanur(Encode)は inbox/moves/2026-12-30-safetyorg.json で2媒体目・本人ページまで確認済み。2023-01より前は必要になったら人名指定で
 4. (完了 2026-12-30) コリソン氏はMicrosoft 8-K(2026/12/9、項目5.07)で選任(賛成99.70%)と確認、board_links.js と index.html に出典を足した。テリ・リストも再選。
 5. (確認済み 2026-12-30: 記録と違うのは毎朝更新の index.html・backlog.js・finds.js だけ)共有リンクのアーティファクトへの公開漏れ確認: safetyorg.js、ux_url.js、ux_search.js、ux_home.js、compare.js、export.js、investsrc.js など、site/data/ に足したファイルが公開側の files に入っているか。(Claude Code側の作業)
 
