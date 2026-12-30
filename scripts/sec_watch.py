@@ -163,6 +163,12 @@ def main():
         tsmc_monthly.main(U)
     except Exception as e:
         print('TSMC月次は今回は見られませんでした:', e)
+    # 米国の役員のForm 4(保有数)の毎週の更新(2026/12/30追加。足すだけ。site/index.html の /*F4W_START*/ の間。失敗しても止めない)
+    try:
+        import subprocess as _sp
+        _sp.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'form4_weekly.py'), '--apply'], timeout=1500)
+    except Exception as e:
+        print('Form 4の更新は今回は見られませんでした:', e)
     # 台湾の会社(鴻海・Quanta・MediaTek・Wistron)の月次売上(2026/12/29追加)。失敗しても止めない
     try:
         import twse_monthly

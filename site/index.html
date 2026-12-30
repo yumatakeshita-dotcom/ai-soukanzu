@@ -40798,6 +40798,22 @@ function applyBoard(c,d){
   });
 }
 /*BOARD_END*/
+/*F4W_START*/
+/* Form 4の毎週の更新(2026/12/30追加。scripts/form4_weekly.py が足すだけ。前の行は消さない。手で直さない) */
+const F4NEW=[
+];
+/*F4W_DS*/
+function applyF4New(c,d){
+  const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
+  F4NEW.forEach(([co,h,xl,xd,xs,xy])=>{
+    if(c!==co)return;
+    let n=d.N.find(x=>nmz(x.name)===nmz(h)||nmz(x.name).startsWith(nmz(h)));
+    if(!n)return;
+    if(d.E.some(e=>e.a===n.id&&e.b===d.center&&e.label===xl))return;
+    d.E.push({a:n.id,b:d.center,k:'invest',label:xl,since:xy||2026,d:xd,src:(xs||[]).slice(),bl:1})
+  });
+}
+/*F4W_END*/
 /*POWER_START*/
 // ===== 電力会社とAI企業の契約(2026/12/7追加)。出典のページを開いて確かめた線だけ =====
 Object.assign(DS,{
@@ -40817,7 +40833,7 @@ BIGLINKS.push(
  ['msft','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']]
 );
 /*POWER_END*/
-Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);applyHoldOut(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);applyInvSrc(c,d);d.N.forEach(n=>{
+Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);applyF4New(c,d);applyHoldOut(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);applyInvSrc(c,d);d.N.forEach(n=>{
   if(JA[n.name])n.name=JA[n.name];
   const k=d.EN[n.id];if(!k)return;
   if(!d.PH[n.id]){const p=GL.ph[k]||(OUT[k]&&OUT[k].img)||(PHX[k]&&PHX[k].i);if(p)d.PH[n.id]=p}
