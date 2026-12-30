@@ -126,7 +126,7 @@ function htRenderCf(){
     const n={'公式':0,'開示':0,'本人':0,'報道':0,'推定':0,'なし':0};
     const weak=[];
     const ds=[];let nod=0;const nd=z=>{const q=z.split('/');return q[0]+'/'+q[1].padStart(2,'0')+'/'+q[2].padStart(2,'0')};
-    c.rows.forEach(r=>{const m=(r.raw||'').match(/\((\d{4}\/\d{1,2}\/\d{1,2})(?:、[^)]{0,40})?(?:確かめた|確認)/g);if(!m){nod++;return}ds.push(m.map(z=>nd(z.match(/\d{4}\/\d{1,2}\/\d{1,2}/)[0])).sort().pop())});
+    c.rows.forEach(r=>{const m=(r.raw||'').match(/\((\d{4}\/\d{1,2}\/\d{1,2})(?:、.{0,140}?)?(?:確かめた|確認)/g);if(!m){nod++;return}ds.push(m.map(z=>nd(z.match(/\d{4}\/\d{1,2}\/\d{1,2}/)[0])).sort().pop())});
     ds.sort();
     c.rows.forEach(r=>{const c0=(typeof cfOf==='function'?cfOf(r.src.filter(x=>typeof DS!=='undefined'&&DS[x])):'');const k={f:'開示',o:'公式',s:'本人',r:'報道',e:'推定'}[c0]||'なし';n[k]++;if(k!=='開示'&&k!=='公式')weak.push({h:r.holder,k,l:r.label||''})});
     const tot=c.rows.length,ok=n['公式']+n['開示'];
@@ -332,7 +332,10 @@ function htRenderFund(){
   htCollect().forEach(c=>c.rows.forEach(r=>{if(HT_FUND_RE.test(r.holder)){(by[r.holder]=by[r.holder]||[]).push({c,r})}}));
   const mx=g=>Math.max(0,...g.rows.map(x=>x.r.pct||0));const groups=Object.keys(by).map(n=>({n,rows:by[n]})).sort(htFs==='p'?((a,b)=>mx(b)-mx(a)||(a.n<b.n?-1:1)):htFs==='a'?((a,b)=>a.n<b.n?-1:1):((a,b)=>b.rows.length-a.rows.length||(a.n<b.n?-1:1)));
   const badge=k=>`<span class="ht-b ht-${k==='今'?'now':k==='過去'?'past':'pt'}">${k==='今'?'今の持ち分':k==='過去'?'過去の持ち分':'時点'}</span>`;
-  const body=groups.map(g=>{
+  const ov={};Object.keys(by).forEach(h=>by[h].forEach(({c,r})=>{(ov[c.key]=ov[c.key]||{c,h:{}}).h[h]=r}));
+  const ovl=Object.values(ov).filter(o=>Object.keys(o.h).length>=2).sort((a,b)=>Object.keys(b.h).length-Object.keys(a.h).length||(a.c.name<b.c.name?-1:1));
+  const ovHtml=ovl.length?`<h3 class="ht-h">複数の基金・政府が持つ会社 <span class="meta">${ovl.length}社</span></h3><details><summary>一覧を開く(基金の数の多い順。名前は表に書かれたとおりで、別名の同一視はしていません)</summary><table class="ht"><thead><tr><th>会社</th><th>持っている基金・政府</th></tr></thead><tbody>${ovl.map(o=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(o.c.key)}" data-hc="${esc(o.c.key)}">${esc(o.c.name)}</a></td><td data-l="基金">${Object.keys(o.h).length}件: ${Object.keys(o.h).map(h=>esc(h)).join('、')}</td></tr>`).join('')}</tbody></table></details>`:'';
+  const body=ovHtml+groups.map(g=>{
     const pv0=x=>x.r.pct||parseFloat(((x.r.label||'').match(/([0-9.]+)%/)||[])[1])||0;const rows=g.rows.slice().sort((a,b)=>pv0(b)-pv0(a)).map(({c,r})=>{
       const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
       return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(c.key)}" data-hc="${esc(c.key)}">${esc(c.name)}</a></td><td data-l="時点・割合">${r.segs.map(s=>`<div class="ht-s">${badge(s.k)} ${esc(s.t)}</div>`).join('')}</td><td data-l="出典" class="ht-src">${src}</td></tr>`}).join('');
