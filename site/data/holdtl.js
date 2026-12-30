@@ -121,9 +121,10 @@ function htRenderCf(){
     c.rows.forEach(r=>{const c0=(typeof cfOf==='function'?cfOf(r.src.filter(x=>typeof DS!=='undefined'&&DS[x])):'');const k={f:'開示',o:'公式',s:'本人',r:'報道',e:'推定'}[c0]||'なし';n[k]++});
     const tot=c.rows.length,ok=n['公式']+n['開示'];
     return {c,n,tot,ok,ratio:tot?ok/tot:0}}).filter(x=>x.tot>0);
-  rows.sort(htCfSort==='n'?(a,b)=>b.tot-a.tot:(a,b)=>b.ratio-a.ratio||b.tot-a.tot);
+  const open=x=>x.n['報道']+x.n['推定']+x.n['なし'];
+  rows.sort(htCfSort==='n'?(a,b)=>b.tot-a.tot:htCfSort==='todo'?(a,b)=>open(b)-open(a)||a.ratio-b.ratio||b.tot-a.tot:(a,b)=>b.ratio-a.ratio||b.tot-a.tot);
   const all=rows.reduce((a,x)=>(a.t+=x.tot,a.o+=x.ok,a),{t:0,o:0});
-  const sel=`<label>並べ方 <select id="htcfs" aria-label="並べ方"><option value="ratio"${htCfSort==='ratio'?' selected':''}>公式・開示の割合が高い順</option><option value="n"${htCfSort==='n'?' selected':''}>行の数が多い順</option></select></label>`;
+  const sel=`<label>並べ方 <select id="htcfs" aria-label="並べ方"><option value="ratio"${htCfSort==='ratio'?' selected':''}>公式・開示の割合が高い順</option><option value="n"${htCfSort==='n'?' selected':''}>行の数が多い順</option><option value="todo"${htCfSort==='todo'?' selected':''}>報道・推定・出典なしの行が多い順(確かめる順番の目安)</option></select></label>`;
   const body=rows.map(x=>`<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(x.c.key)}" data-hc="${esc(x.c.key)}">${esc(x.c.name)}</a></td><td data-l="行の数">${x.tot}</td><td data-l="公式・開示で確かめた割合"><b>${Math.round(x.ratio*100)}%</b> <span class="meta">(${x.ok}/${x.tot})</span></td><td data-l="内訳">公式${x.n['公式']}・開示${x.n['開示']}・本人${x.n['本人']}・報道${x.n['報道']}・推定${x.n['推定']}・出典なし${x.n['なし']}</td></tr>`).join('');
   return `<div class="htbar">${sel}</div><p class="note">大株主の表に載っている行(株主・役員の持ち分)を、会社ごとに数えました。行の確かさは、その行の出典のうち一番確かなものです(公式・開示=会社や取引所・監督当局の資料、本人=本人の発信、報道、推定)。全体では ${all.t.toLocaleString()} 行のうち ${all.o.toLocaleString()} 行(${all.t?Math.round(all.o/all.t*100):0}%)が公式・開示で確かめた行です。出典のない行は「出典なし」に数えます。この表の行は、公式・開示の資料で確かめて足したものが中心なので、割合は高く出ます(確かめていない数字は、この表には入れていません)。</p><table class="ht ht-ne"><thead><tr><th>会社</th><th>行の数</th><th>公式・開示で確かめた割合</th><th>内訳</th></tr></thead><tbody>${body}</tbody></table>`;
 }
