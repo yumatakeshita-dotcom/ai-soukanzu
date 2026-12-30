@@ -123,7 +123,7 @@ function htPeople(){
     const pct=pm?parseFloat(pm[1]):sm?parseFloat(sm[1]):null;
     const dm=cur.t.match(/([A-Z][a-z]+ \d{1,2}, \d{4}|\d{4}年\d{1,2}月\d{1,2}日|\d{4}\/\d{1,2}\/\d{1,2})現在/)||(r.label||'').match(/(\d{4}\/\d{1,2}\/\d{1,2})/);
     const k=htN(r.holder);
-    (m[k]=m[k]||{name:r.holder,en:r.en||'',rows:[]}).rows.push({co:c.name,key:c.key,label:r.label,pct,asof:dm?dm[1]:'',past:r.segs.some(x=>x.k==='過去')&&!r.segs.some(x=>x.k==='今'),src:r.src});
+    (m[k]=m[k]||{name:r.holder,en:r.en||'',rows:[]}).rows.push({co:c.name,key:c.key,label:r.label,pct,asof:dm?dm[1]:'',past:r.segs.some(x=>x.k==='過去')&&!r.segs.some(x=>x.k==='今'),src:r.src,txt:r.segs.map(x=>x.t).join(' ')});
   }));
   return Object.values(m).sort((a,b)=>b.rows.length-a.rows.length||Math.max(0,...b.rows.map(r=>r.pct||0))-Math.max(0,...a.rows.map(r=>r.pct||0)));
 }
@@ -139,6 +139,25 @@ function htRenderPpl(){
       return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="持ち分"><b>${r.pct==null?'割合の記載なし':r.pct>=1||r.pct===0?r.pct+'%':r.pct+'%'}</b>${r.past?' <span class="ht-b ht-past">過去</span>':''}<div class="ht-s">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):'<span class="meta">出典に書いてある時点を見てください</span>'}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
     return `<h3 class="ht-h">${esc(p.name)}${p.en?` <span class="meta">${esc(p.en)}</span>`:''} <span class="meta">${p.rows.length}社</span></h3><table class="ht ht-ne"><thead><tr><th>会社</th><th>持ち分</th><th>時点</th><th>出典</th></tr></thead><tbody>${lines}</tbody></table>`}).join('');
   return `<div class="htbar">${sel}</div><p class="note">図の「人」の点が、大株主や役員として載っている行を、人ごとにまとめました(会社をまたいで、持ち分の大きい順)。役員の「1%未満」は、割合が小さいため数字を出していない行です(株数は説明にあります)。${L.length>200?'先頭の200人を出しています。名前で探せます。':''}</p>`+(rows||'<p>合う人はまだいません。</p>');
+}
+
+/* 個人(役員・創業者)の持ち分の大きい順(2026/12/30追加): 図の「人」の点で、割合がわかる行だけを割合の大きい順に並べる。何の割合か(種類・議決権)と時点を行ごとに書く */
+function htTopVal(r){
+  const lb=r.label||'';
+  const cls=lb.match(/((?:[ABC]種株式?|Class [ABC]|クラス[ABC]))\s*(\d+(?:\.\d+)?)%/),vote=lb.match(/議決権\s*(\d+(?:\.\d+)?)%/),plain=lb.match(/(\d+(?:\.\d+)?)%/);
+  if(vote)return {v:parseFloat(vote[1]),b:'議決権の割合'+(cls?'(同じ行に '+cls[1]+' だけの割合 '+cls[2]+'% の記載あり)':'')};
+  if(cls)return {v:parseFloat(cls[2]),b:'種類限定の割合('+cls[1].replace('Class ','')+'だけ。議決権や発行済み株式全体ではない)'};
+  if(plain)return {v:parseFloat(plain[1]),b:'発行済み株式に対する割合(出典の表のとおり)'};
+  return null;
+}
+function htRenderTop(){
+  const esc=kkEsc,out=[];
+  htPeople().forEach(p=>p.rows.forEach(r=>{if(r.past)return;const t=htTopVal(r);if(t&&t.v>0)out.push({p,r,t})}));
+  out.sort((a,b)=>b.t.v-a.t.v);
+  const rows=out.slice(0,150).map(({p,r,t})=>{
+    const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
+    return `<tr><td data-l="人"><b>${esc(p.name)}</b>${p.en?`<div class="meta">${esc(p.en)}</div>`:''}</td><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="割合"><b>${t.v}%</b></td><td data-l="何の割合"><div class="ht-s">${esc(t.b)}</div><div class="ht-s meta">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):((m=>m?esc(m[1]):'<span class="meta">出典を見てください</span>')((r.label||'').match(/[（(]([^()（）]*20\d\d[^()（）]*)[)）]/)))}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
+  return `<p class="note"><b>個人(創業者・社長・役員など)の持ち分を、割合の大きい順に並べました。</b>割合は出典の表のとおりで、<b>何の割合か(発行済み株式全体か、A種株など一部の種類だけか)と、いつ時点かは行ごとに違います</b>。たとえばバフェットの38.4%は、Berkshire の A種株だけの割合です。会社どうしで単純に比べないでください。行の見出しに割合が書いてある行だけを入れ、割合のない行・今は載っていない過去の持ち分は入れていません(${out.length}行)。</p><table class="ht"><thead><tr><th>人</th><th>会社</th><th>割合</th><th>何の割合</th><th>時点</th><th>出典</th></tr></thead><tbody>${rows}</tbody></table>`;
 }
 function htRenderCmp(){
   if(htSort==='chg')return `<div class="htbar">${htSortSel()}</div>`+htRenderChg();
@@ -260,8 +279,8 @@ function htRender(){
 <p class="note">会社ごとに、大株主の持ち分の移り変わりを表にしました。「今の持ち分」は最新の開示、「過去の持ち分」は今は載っていない分、「時点」は年ごとの数字の比べです。どれも公式の資料で確かめたものだけで、出典も付けています。株数が同じで割合だけ変わっているときは、分母(発行済み株式数)の違いです。</p>
 ${HT_VG}
 <div class="htbar"><label>株主・会社を探す <input id="htq" type="search" value="${esc(htQ)}" placeholder="例: トヨタ / Toyota / 柳井 / Vanguard" style="max-width:100%"></label></div>
-<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
-<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htRenderCmp()}</div>`;
+<div class="htbar"><span class="htm">${mbtn('co','会社ごとの表')}${mbtn('cmp','会社どうしの比べ')}${mbtn('ne','載った・消えた')}${mbtn('ppl','人ごと')}${mbtn('top','個人の持ち分ランキング')}</span> ${htMode==='co'?`<label>会社 <select id="htsel" aria-label="会社を選ぶ">${opts}</select></label>`:''}</div>
+<div id="htbody">${htQ?htSearchHtml(htQ):htMode==='co'?((list.map(tbl).join('')||(htSel?'':'<p>まだありません</p>'))+htOutHtml()):htMode==='ne'?htRenderNe():htMode==='ppl'?htRenderPpl():htMode==='top'?htRenderTop():htRenderCmp()}</div>`;
   const hq=document.getElementById('htq');const bindCopy=()=>{const b=document.getElementById('htcopy');if(!b)return;b.addEventListener('click',async()=>{const st=document.getElementById('htcopyst');try{await navigator.clipboard.writeText(htLastTxt);st.textContent='コピーしました'}catch(e){const ta=document.createElement('textarea');ta.value=htLastTxt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');st.textContent='コピーしました'}catch(x){st.textContent='コピーできませんでした'}ta.remove()}})};bindCopy();if(hq)hq.addEventListener('input',e=>{htQ=e.target.value.trim();const body=document.getElementById('htbody');body.innerHTML=htQ?htSearchHtml(htQ):'';if(!htQ){htRender();document.getElementById('htq').focus()}else{bindHc();bindCopy()}});
   function bindHc(){FEEDEL.querySelectorAll('a[data-hc]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();htQ='';htSel=a.dataset.hc;htMode='co';htRender()}))}
   FEEDEL.querySelectorAll('button[data-hm]').forEach(b=>b.addEventListener('click',()=>{htMode=b.dataset.hm;htRender()}));

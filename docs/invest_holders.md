@@ -287,3 +287,6 @@
 - 米国の残りの会社の役員の持ち分(委任状DEF 14Aの株主の表で、見出し・日付・列を読んで確かめたものだけ): Eli Lilly 11人、Berkshire(A種株・B種株、バフェット38.4%ほか)11人、Disney 3人、Starbucks 2人、Texas Instruments 3人、JPMorgan 13人、Merck 3人、Chevron 10人、American Express 2人、KKR 4人(ロバーツ9.41%・クラビス9.11%・ヌタル2.38%・ベイ2.07%)、Palo Alto Networks 2人、Applied Materials 2人。出典キー pr26_<ティッカー>_exec。
 - 足していない会社(表の日付や列が確かめられなかった): Stryker(Brownは5%超の表だが時点が不明)・Howmet・Equinix(表の日付が見つからず)・Monster・Hilton・Walmart・P&G・Visa・Mastercard・ABBVなど。数字の取り違えを避けるため、読めた表だけを足している。
 - 続き74の追加: Capital One 2人(2026/2/18現在)・Williams 2人(2026/2/24現在)・Prologis 3人(2026/3/6現在、モガダム0.46%)。残りの約90社は、表の日付・列が自動では読めず(報酬の表と混ざる)、1社ずつ表を読む必要がある。読めたものから足す。
+
+## 続き75(2026/12/30)
+- 「大株主の推移」に「個人の持ち分ランキング」を足した(`holdtl.js` の `htRenderTop`/`htTopVal`)。図の「人」の点の行のうち、行の見出しに割合が書いてあるものを大きい順に並べる(上位150行)。割合は**議決権**があればそれ、なければ **A種株など種類限定**、なければ発行済み株式に対する割合の順で選び、「何の割合か」と時点を行ごとに書く(例: バフェットの38.4%はA種株だけ。ザッカーバーグは議決権60.6%で、B種株だけの99.8%も併記)。見出しに割合のない行は入れない。画面の見本は /mnt/project-files/screens/hold_top_pc.png・hold_top_sp.png。
