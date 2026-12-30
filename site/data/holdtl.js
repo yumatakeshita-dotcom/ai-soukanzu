@@ -127,6 +127,25 @@ function htPeople(){
   }));
   return Object.values(m).sort((a,b)=>b.rows.length-a.rows.length||Math.max(0,...b.rows.map(r=>r.pct||0))-Math.max(0,...a.rows.map(r=>r.pct||0)));
 }
+/* Form 4の行の新しい順と増減(2026/12/30追加): 同じ人・同じ会社で、同じ株の種類・同じ直接/間接の区分どうしだけを、前の行(取引の日付が古いもの)と比べる。株式分割をまたぐかは確かめていないので、変化が大きい(1.5倍超・2/3未満)ときは増減を出さない */
+function htF4Date(r){const m=(r.label||'').match(/最新(\d{4}\/\d{2}\/\d{2})/);return m?m[1]:''}
+function htF4Items(r){const o={};const re=/(直接|間接(?:\(([^)]*)\))?) ([\d,]+)株\[([^、\]]*)、(\d{4}\/\d{2}\/\d{2})の取引後\]/g;let m;const t=(r.txt||'').split('内訳:').pop();
+  while((m=re.exec(t)))o[m[4]+'|'+(m[1][0]==='直'?'D':'I')+'|'+(m[2]||'')]={n:parseInt(m[3].replace(/,/g,''),10),d:m[5],k:m[1]};return o}
+function htF4Delta(rows){
+  const out=new Map(),by={};
+  rows.forEach(r=>{if(/^Form 4の保有数/.test(r.label||''))(by[r.key]=by[r.key]||[]).push(r)});
+  Object.values(by).forEach(L=>{L.sort((a,b)=>htF4Date(a).localeCompare(htF4Date(b)));
+    for(let i=1;i<L.length;i++){
+      const nw=htF4Items(L[i]);const parts=[],big=[];
+      for(let j=i-1;j>=0;j--){const old=htF4Items(L[j]);
+        Object.keys(nw).forEach(k=>{if(!old[k]||nw[k].d<=old[k].d||nw[k].done)return;nw[k].done=1;
+          const dd=nw[k].n-old[k].n,ra=old[k].n?nw[k].n/old[k].n:0;
+          if(old[k].n&&(ra>1.5||ra<2/3))big.push(nw[k].k+'('+old[k].d+'→'+nw[k].d+')');
+          else if(dd!==0)parts.push(nw[k].k+' '+(dd>0?'+':'')+dd.toLocaleString()+'株('+old[k].d+'→'+nw[k].d+')');});}
+      const txt=[];if(parts.length)txt.push('前の保有数との差(同じ株の種類・同じ区分どうし。計算): '+parts.join('、')+'。株式分割をまたぐかは確かめていません');
+      if(big.length)txt.push('変化が大きいため増減は出していません(株式分割・信託の移動などの可能性。確かめていません): '+big.join('、'));
+      if(txt.length)out.set(L[i],txt.join(' / '))}});
+  return out}
 function htRenderPpl(){
   const esc=kkEsc;let L=htPeople();
   const tot=L.length;
@@ -136,10 +155,12 @@ function htRenderPpl(){
   const rows=L.slice(0,200).map(p=>{
     const mx={};p.rows.forEach(r=>{mx[r.key]=Math.max(mx[r.key]||0,r.pct||0)});
     const f4=r=>/^Form 4の保有数/.test(r.label||'');
-    const lines=p.rows.sort((a,b)=>(mx[b.key]-mx[a.key])||(a.key<b.key?-1:a.key>b.key?1:0)||(f4(a)-f4(b))||(b.pct||0)-(a.pct||0)).map(r=>{
+    const lines0=p.rows.sort((a,b)=>(mx[b.key]-mx[a.key])||(a.key<b.key?-1:a.key>b.key?1:0)||(f4(a)-f4(b))||(f4(a)?htF4Date(b).localeCompare(htF4Date(a)):0)||(b.pct||0)-(a.pct||0));
+    const dl=htF4Delta(lines0);
+    const lines=lines0.map(r=>{
       const kind=f4(r)?'<span class="ht-b" style="border-color:var(--deal);color:var(--deal)">Form 4の保有数</span> <span class="meta">株数だけ。合計の持ち分・割合ではない</span>':(r.pct!=null?'<span class="ht-b">委任状・年次報告書などの割合</span>':'');
       const src=r.src.filter(k=>typeof DS!=='undefined'&&DS[k]).map(k=>`<a href="${esc(DS[k][1])}" target="_blank" rel="noopener">${esc(DS[k][0])}</a>`).join('<br>');
-      return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="持ち分">${kind?kind+'<br>':''}<b>${r.pct==null?(f4(r)?'':'割合の記載なし'):r.pct>=1||r.pct===0?r.pct+'%':r.pct+'%'}</b>${r.past?' <span class="ht-b ht-past">過去</span>':''}<div class="ht-s">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):'<span class="meta">出典に書いてある時点を見てください</span>'}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
+      return `<tr><td data-l="会社"><a href="#hold/${encodeURIComponent(r.key)}" data-hc="${esc(r.key)}">${esc(r.co)}</a></td><td data-l="持ち分">${kind?kind+'<br>':''}${dl.get(r)?'<div class="ht-s">'+esc(dl.get(r))+'</div>':''}<b>${r.pct==null?(f4(r)?'':'割合の記載なし'):r.pct>=1||r.pct===0?r.pct+'%':r.pct+'%'}</b>${r.past?' <span class="ht-b ht-past">過去</span>':''}<div class="ht-s">${esc(r.label||'')}</div></td><td data-l="時点">${r.asof?esc(r.asof)+(/現在/.test(r.asof)?'':'現在'):'<span class="meta">出典に書いてある時点を見てください</span>'}</td><td data-l="出典" class="ht-src">${src||'<span class="meta">出典の記録なし</span>'}</td></tr>`}).join('');
     return `<h3 class="ht-h">${esc(p.name)}${p.en?` <span class="meta">${esc(p.en)}</span>`:''} <span class="meta">${p.rows.length}社</span></h3><table class="ht ht-ne"><thead><tr><th>会社</th><th>持ち分</th><th>時点</th><th>出典</th></tr></thead><tbody>${lines}</tbody></table>`}).join('');
   return `<div class="htbar">${sel}</div><p class="note">図の「人」の点が、大株主や役員として載っている行を、人ごとにまとめました(会社をまたいで、持ち分の大きい順)。同じ会社の中では、委任状・年次報告書などの割合の行の次に、Form 4の保有数(直接・間接ごとの株数。割合ではない)の行を並べ、行ごとに時点を出しています。役員の「1%未満」は、割合が小さいため数字を出していない行です(株数は説明にあります)。${L.length>200?'先頭の200人を出しています。名前で探せます。':''}</p>`+(rows||'<p>合う人はまだいません。</p>');
 }

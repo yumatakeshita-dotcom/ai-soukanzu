@@ -44,15 +44,26 @@ def fetch(k,cik,since):
                 key=(hit[0],title,di,note)
                 if key not in res or d>res[key][0]:res[key]=(d,float(sh),acc,fd)
     return [[*kk,*v] for kk,v in res.items()]
+INGEST='--ingest' in sys.argv
+ING={}
+if INGEST:
+    d=sys.argv[sys.argv.index('--ingest')+1]
+    import glob
+    for fn in glob.glob(d+'/k_*.json'):
+        ING[re.search(r'k_(us_\w+)\.json',fn).group(1)]=json.load(open(fn))
 def main():
     apply='--apply' in sys.argv;only=[a for a in sys.argv[1:] if a.startswith('us_')]
+    if INGEST:only=list(ING)
     if '--only' in sys.argv:only=[sys.argv[sys.argv.index('--only')+1]]
     S=json.load(open(ST));since=S['since'];today=time.strftime('%Y-%m-%d')
+    if INGEST:
+        M=json.load(open(sys.argv[sys.argv.index('--meta')+1]))
+        for k in ING:S['cik'].setdefault(k,M[k][3])
     rows='';ds={};n=0
     for k,cik in S['cik'].items():
         if only and k not in only:continue
         cur={tuple(r[:4]):r for r in S['rows'].get(k,[])}
-        new=fetch(k,cik,since);changed=set()
+        new=ING.get(k) if INGEST else fetch(k,cik,since);changed=set()
         for r in new:
             kk=tuple(r[:4])
             if not re.search(r'(?i)common|ordinary|class [abc]',r[1] or ''):continue
