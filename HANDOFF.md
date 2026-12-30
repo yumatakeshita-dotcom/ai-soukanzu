@@ -32,7 +32,7 @@ Claude Code側のコマンド: 終了時 `/handoff`、開始時 `/resume`（2026
 - Museとの分担: リサーチ・下調べ・大量の読み込み・下書き作成はMuse、PCでしかできない実行(取り込み・公開)はClaude Code。区切りごとにこのファイルで引き継ぐ
 
 ## 注意点・ハマりどころ
-- `node scripts/board_links.js --apply` を2026/12/30に動かしたら index.html から約990行(HOLDNEWなど)が消えた。そのまま push しない。差分を見て、必要な数行だけ手で足した。原因は未調査
+- `board_links.js --apply` が index.html の約990行(HOLDNEWなど、BOARDLINKSとapplyBoardのあいだに他の作業が足した部分)を消す問題は2026/12/30に直した(その部分を残して書く)
 - index.html は約7.5MB。全体を読まず目印で探す
 - site/data/ のファイルを足す・変えたら共有リンクのアーティファクトにも公開
 - 毎朝の更新でSEO・法的ページの印が消えたら `python3 scripts/seo.py` / `scripts/legal.py`

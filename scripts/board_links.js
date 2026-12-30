@@ -124,6 +124,10 @@ console.log('日本の会社の組み合わせ',pairs.size,'件 / 人',[...by.va
 if(!APPLY){L.slice(0,200).forEach(x=>console.log(x[0],x[1],x[3]));await Promise.resolve();return}
 
 const q=s=>JSON.stringify(s);
+let h=fs.readFileSync(HTML,'utf8');
+// 2026/12/30: BOARDLINKS と applyBoard のあいだに他の作業(HOLDNEW など)が書いた部分があれば、そのまま残す
+let KEEP='';
+{const m=h.match(/\/\*BOARD_START\*\/[\s\S]*?\nconst BOARDLINKS=\[\n[\s\S]*?\n\];\n([\s\S]*?)function applyBoard\(/);if(m)KEEP=m[1]}
 const block=`/*BOARD_START*/
 // ===== 取締役の兼任(会社どうしの線、2026/11/29追加) =====
 // scripts/board_links.js が作る。手で直さない(直すときは scripts/board_links.js の MANUAL か、元の人物の役職を直して作り直す)
@@ -134,7 +138,7 @@ ${MANUAL.filter(m=>m[7]).map(m=>` ${m[6]}:${q(m[7])}`).concat(Object.entries(EXT
 const BOARDLINKS=[
 ${L.map(x=>' '+q(x)).join(',\n')}
 ];
-function applyBoard(c,d){
+${KEEP}function applyBoard(c,d){
   const ids=new Set(d.N.map(n=>n.id));
   BOARDLINKS.forEach(([A,B,k,label,y,desc,src])=>{
     if(c!==A&&c!==B)return;const o=c===A?B:A;if(!COMPANIES[o])return;
@@ -147,7 +151,6 @@ function applyBoard(c,d){
   });
 }
 /*BOARD_END*/`;
-let h=fs.readFileSync(HTML,'utf8');
 const re=/\/\*BOARD_START\*\/[\s\S]*?\/\*BOARD_END\*\//;
 if(re.test(h))h=h.replace(re,()=>block);
 else{const mk="Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();";
