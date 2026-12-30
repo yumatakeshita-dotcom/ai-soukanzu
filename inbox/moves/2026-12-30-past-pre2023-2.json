@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-30",
+ "kind": "moves",
+ "scope": "past",
+ "items": [
+  {
+   "name_en": "Yann LeCun",
+   "name_ja": "ヤン・ルカン",
+   "from": "ニューヨーク大学(教授・データサイエンスセンター所長)",
+   "to": "Facebook(新設のAI研究所の所長)",
+   "role": "AI研究所の所長に就任(NYUの教授は非常勤で継続)",
+   "date": "2013-12-09",
+   "note": "本人がFacebookで発表し、会社がWIREDに確認。NYUの発表では勤務開始は2014-01-01。Metaの公式プロフィールにも2013年12月に入社と記載",
+   "src": [
+    [
+     "本人のFacebook投稿(2013-12-09)",
+     "https://www.facebook.com/yann.lecun/posts/big-news-todayfacebook-has-created-a-new-research-laboratory-with-the-ambitiousl/10151728212367143"
+    ],
+    [
+     "NYU公式ニュース(2013年12月)",
+     "https://www.nyu.edu/about/news-publications/news/2013/december/courants-lecun-to-lead-facebooks-new-artificial-intelligence-group-.html"
+    ],
+    [
+     "WIRED(2013-12-09)",
+     "https://www.wired.com/2013/12/facebook-yann-lecun"
+    ]
+   ],
+   "confidence": "本人の発言"
+  },
+  {
+   "name_en": "Ilya Sutskever",
+   "name_ja": "イリヤ・サツケバー",
+   "from": "Google(研究科学者)",
+   "to": "OpenAI(研究ディレクター)",
+   "role": "OpenAIの創業時に研究ディレクター",
+   "date": "2015-12-11",
+   "note": "OpenAI公式の創設の発表に研究ディレクターと記載。TechCrunchは発表時点でGoogleの研究科学者と報じた",
+   "src": [
+    [
+     "OpenAI公式「Introducing OpenAI」(2015-12-11)",
+     "https://openai.com/blog/introducing-openai"
+    ],
+    [
+     "TechCrunch(2015-12-11)",
+     "https://techcrunch.com/2015/12/11/non-profit-openai-launches-with-backing-from-elon-musk-and-sam-altman"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "2023-01より前のさかのぼり第2弾(人名指定)。DeepMindのGoogle買収(2014-01)は会社どうしの出来事のため人の動きには入れない"
+}
