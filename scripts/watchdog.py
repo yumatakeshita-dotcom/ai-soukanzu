@@ -343,6 +343,30 @@ def hold_rows():
         return [('OK', '取り込みの確認待ち', '(読めませんでした: %s)' % str(ex)[:60])]
 
 
+def holdage_rows():
+    """大株主の「確かめた日」(出典を開いて確かめた日。表の基準日ではない)が90日より古い会社の数を1行にする(2026/12/30追加)。読むだけ。
+    scripts/hold_age.js が各社の一番新しい確かめた日を出す。日付のない会社は別に数える。古い会社があれば「注意」"""
+    try:
+        r = subprocess.run(['node', os.path.join(ROOT, 'scripts', 'hold_age.js')], cwd=ROOT, capture_output=True, text=True, timeout=200)
+        data = json.loads(r.stdout.strip().splitlines()[-1])
+        jst = datetime.timezone(datetime.timedelta(hours=9))
+        today = datetime.datetime.now(jst).date()
+        old = []; nod = 0
+        for key, name, n, last in data:
+            if not last:
+                nod += 1; continue
+            age = (today - datetime.date.fromisoformat(last)).days
+            if age > 90:
+                old.append((age, name))
+        old.sort(reverse=True)
+        msg = '全%d社のうち、確かめた日が90日より古い会社は%d社、確かめた日の記載がない会社は%d社' % (len(data), len(old), nod)
+        if old:
+            msg += '(古い順: ' + '・'.join('%s %d日' % (nm, a) for a, nm in old[:5]) + ')'
+        return [('注意' if old else 'OK', '大株主の確かめた日', msg + '。大株主の推移の「確かめた割合」で並べ替えて確認できます')]
+    except Exception as ex:
+        return [('OK', '大株主の確かめた日', '(読めませんでした: %s)' % str(ex)[:60])]
+
+
 def gemini_refused_rows():
     """検索つきのGemini呼び出しが3日続けて断られたら「注意」(2026/12/30追加)。読むだけ。履歴は scripts/gemini_history.py の数え方と同じ"""
     try:
@@ -568,6 +592,7 @@ def main():
     rows = evaluate(now)
     rows += stopped_agents(now)
     rows += hold_rows()
+    rows += holdage_rows()
     rows += revlines_rows()
     rows += delist_rows()
     rows += gemini_refused_rows()

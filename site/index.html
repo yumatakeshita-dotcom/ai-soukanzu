@@ -41073,6 +41073,77 @@ function applyF4Codes(c,d){
     for(const k of Object.keys(F4CODES)){const q=k.split('|');if(q[0]===c&&q[2]===m[1]&&nmz(q[1])===nmz(n.name)){e.d=(e.d||'')+' '+F4CODES[k];e.f4c=1;break}}
   });
 }
+/*RC_START*/
+/* 日付のなかった行の出典の開き直し(2026/12/30追加。scripts/recheck_sources.py の結果。足すだけ・元の説明は変えない)。[会社, 株主, 出典キー]: 出典のページを開いて、説明の株数が株主の名前の近くに載っていることを確かめた */
+const RECHECK=[
+ ['us_LLY','Lilly Endowment','lly_p26'],
+ ['us_LLY','BlackRock','lly_p26'],
+ ['us_LLY','The PNC Financial Services Group','lly_p26'],
+ ['us_KO','Berkshire Hathaway','ko_p26'],
+ ['us_KO','Berkshire Hathaway','ko_proxy'],
+ ['us_CVX','Berkshire Hathaway','cvx_p26'],
+ ['us_WMT','Walton Enterprises, LLC','wmt_p26'],
+ ['us_WMT','Walton Family Holdings Trust','wmt_p26'],
+ ['us_PG','BlackRock','pg_p26'],
+ ['us_CSCO','Vanguard Capital Management','csco_p26'],
+ ['jp_9602','阪急阪神ホールディングス','za_9602'],
+ ['jp_2801','有限会社くしがた','yr_2801'],
+ ['jp_2801','公益財団法人野田産業科学研究所','yr_2801'],
+ ['jp_9697','辻本春弘','yy_9697'],
+ ['jp_9697','辻本良三','yy_9697'],
+ ['jp_7203','デンソー','yv_7203'],
+ ['us_CRM','BlackRock','crm_p26'],
+ ['us_CRM','State Street','crm_p26'],
+ ['kakao','MAXIMO PTE. LTD.','kk_br24'],
+ ['jp_7182','日本郵政','yu_7182'],
+ ['jp_6981','日本生命保険相互会社','yv_6981'],
+ ['jp_6981','明治安田生命保険相互会社','yv_6981'],
+ ['jp_6981','京都銀行','yv_6981'],
+ ['jp_4543','第一生命保険','zb_4543'],
+ ['jp_4543','明治安田生命保険相互会社','zb_4543'],
+ ['jp_4543','公益財団法人テルモ生命科学振興財団','zb_4543'],
+ ['jp_9104','三井住友銀行','zf_9104'],
+ ['jp_9104','三井住友海上火災保険','zf_9104'],
+ ['jp_9104','野村證券','zf_9104'],
+ ['jp_7181','日本郵政','yp_7181'],
+ ['jp_9147','朝日生命保険相互会社','zc_9147'],
+ ['jp_9147','NX持株会','zc_9147'],
+ ['jp_9147','損害保険ジャパン','zc_9147'],
+ ['quanta','Cianyu Investment(Quantaの筆頭株主)','qt_ar25'],
+ ['inventec','Fulltime Investment','iv_ar25'],
+ ['umc','Capital Tip Customized Taiwan Select High Dividend ETF','um_20f25'],
+ ['umc','Cathay Sustainability High Dividend ETF','um_20f25'],
+ ['umc','Hsun Chieh Investment','um_20f25'],
+ ['jp_7011','明治安田生命保険相互会社','yx_7011'],
+ ['jp_7011','三菱重工持株会','yx_7011'],
+ ['jp_6361','日本生命保険相互会社','yp_6361'],
+ ['jp_6525','Qatar Holding LLC','zh_6525'],
+ ['jp_8053','Berkshire Hathaway','bk_ar25'],
+ ['jp_8053','住友生命保険相互会社','sc_hk26'],
+ ['deltaelec','DEICO International','dl_ar25'],
+ ['deltaelec','DELTRON Holding','dl_ar25'],
+ ['lenovo','Legend Holdings(聯想控股)','lv_ar25'],
+ ['jp_8058','Berkshire Hathaway','bk_ar25'],
+ ['jp_8001','Berkshire Hathaway','bk_ar25'],
+ ['jp_8031','Berkshire Hathaway','bk_ar25'],
+ ['jp_8002','Berkshire Hathaway','bk_ar25'],
+ ['jp_2413','ソニーグループ','ze_2413'],
+ ['xenergy','Amazon','xe_g_am']
+];
+function applyRecheck(c,d){
+  const nmz=x=>String(x||'').normalize('NFKC').toLowerCase().replace(/[\s　\.\,・()（）]/g,'');
+  RECHECK.forEach(([co,h,k])=>{
+    if(c!==co)return;
+    const n=d.N.find(x=>nmz(x.name)===nmz(h));if(!n)return;
+    d.E.forEach(e=>{
+      if(e.a!==n.id||e.b!==d.center||e.rc)return;
+      if(/\(\d{4}\/\d{1,2}\/\d{1,2}、[^)]{0,40}(?:確かめた|確認)/.test(e.d||''))return;
+      if(!(e.src||[]).includes(k))return;
+      e.d=(e.d||'')+' (2026/12/30、出典を開き直して確認。説明の数字は出典の表と同じ。確かめた日であり表の基準日ではない)';e.rc=1;
+    });
+  });
+}
+/*RC_END*/
 /*POWER_START*/
 // ===== 電力会社とAI企業の契約(2026/12/7追加)。出典のページを開いて確かめた線だけ =====
 Object.assign(DS,{
@@ -41092,7 +41163,7 @@ BIGLINKS.push(
  ['msft','us_DUK','deal','清浄エネルギー料金(ACE)の覚書',2024,'2024年5月、Duke Energyが、Amazon・Google・Microsoft・Nucorと、ノースカロライナ州・サウスカロライナ州で大口の顧客が新しい原子力などの清浄エネルギーを支える「ACE料金」をつくる覚書(MOU)を結んだと発表。覚書の段階で、料金制度は州の規制当局の承認が必要です。',['dg_dukace']]
 );
 /*POWER_END*/
-Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);applyF4New(c,d);applyF4Codes(c,d);applyHoldOut(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);applyInvSrc(c,d);d.N.forEach(n=>{
+Object.keys(DATA).forEach(c=>{const f=RAW[c];DATA[c]=()=>{const d=f();applyLegacy(c,d);applyDeals(c,d);applyUses(c,d);applyFinds(c,d);applyBig(c,d);applyBoard(c,d);applyHoldNew(c,d);applyF4New(c,d);applyF4Codes(c,d);applyHoldOut(c,d);if(typeof applyFun==='function')applyFun(c,d);applyVerifyPpl(c,d);applyInvSrc(c,d);applyEdgeNotes(c,d);applyBack(c,d);applyInvSrc(c,d);applyRecheck(c,d);d.N.forEach(n=>{
   if(JA[n.name])n.name=JA[n.name];
   const k=d.EN[n.id];if(!k)return;
   if(!d.PH[n.id]){const p=GL.ph[k]||(OUT[k]&&OUT[k].img)||(PHX[k]&&PHX[k].i);if(p)d.PH[n.id]=p}
