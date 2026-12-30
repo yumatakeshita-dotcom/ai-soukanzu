@@ -326,7 +326,7 @@ function htSameNote(c,r){
 }
 
 /* 国・年金の基金(2026/12/30追加): 大株主の表に載っている国の機関・年金基金を、表に書かれた名前のとおりにまとめる。別名を同じものとして結びつけない(「GOVERNMENT OF NORWAY」と「ノルウェー政府」は別の書き方として別々に出す) */
-const HT_FUND_RE=/norway|ノルウェー|national pension|国民年金|年金積立金|government of|qatar|abu dhabi|kuwait|temasek|gic private|public investment|canada pension|calpers|california public|財務大臣|経済産業大臣|財務省|日本銀行|預金保険|政策投資銀行|産業革新|sovereign/i;
+const HT_FUND_RE=/norway|ノルウェー|california state teachers|new york state common|teacher retirement system|public employees retirement system|national pension|国民年金|年金積立金|government of|qatar|abu dhabi|kuwait|temasek|gic private|public investment|canada pension|calpers|california public|財務大臣|経済産業大臣|財務省|日本銀行|預金保険|政策投資銀行|産業革新|sovereign/i;
 function htRenderFund(){
   const esc=kkEsc,by={};
   htCollect().forEach(c=>c.rows.forEach(r=>{if(HT_FUND_RE.test(r.holder)){(by[r.holder]=by[r.holder]||[]).push({c,r})}}));

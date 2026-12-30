@@ -176,6 +176,12 @@ def main():
         _sp2.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hold_reopen.py'), '--apply'], timeout=1500)
     except Exception as e:
         print('大株主の開き直しは今回は見られませんでした:', e)
+    # 日本の会社の新しい有価証券報告書・半期報告書の知らせ(2026/12/30追加。読むだけ・失敗しても止めない)
+    try:
+        import hold_newdoc
+        hold_newdoc.main(600)
+    except Exception as e:
+        print('新しい報告書の確認は今回は見られませんでした:', e)
     # 台湾の会社(鴻海・Quanta・MediaTek・Wistron)の月次売上(2026/12/29追加)。失敗しても止めない
     try:
         import twse_monthly
