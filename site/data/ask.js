@@ -561,9 +561,11 @@
     return null}
   /* 2026/12/30: 名前が見つからなかったとき、質問と3文字以上の同じ並びがある点の名前を、つながりの多い順に3つまで出す(推測で答えず、候補を出すだけ) */
   const NEAR_STOP=/について|教えて|ください|ですか|でしょうか|株主|出資|投資|会社|企業|どこ|だれ|誰|とは|って|何|どんな|いくつ|いつ|つながり|関係|してる|している|いる|ある|です|ます/g;
-  function nearNames(q){try{const t=nz(String(q).replace(NEAR_STOP,' ')).replace(/[?？!！。、]/g,'');if(t.length<3)return[];
-    const parts=String(q).replace(NEAR_STOP,' ').split(/[\s?？!！。、,]+/).map(nz).filter(x=>x.length>=3);if(!parts.length)return[];
-    const sc=[];G.nodes.forEach((n,i)=>{if(n.t==='i')return;const nm=nz(n.n);if(nm.length<3)return;let best=0;
+  /* 2026/12/30: 表記ゆれ(ィ/イ・ェ/エ・ヴ/ブ・長音・ハイフン・全角半角・大文字小文字)をそろえて比べる */
+  const nzv=x=>nz(x).replace(/[ーｰ‐‑–—−]/g,'').replace(/ィ/g,'イ').replace(/ェ/g,'エ').replace(/ヴ/g,'ブ').replace(/ゥ/g,'ウ').replace(/ォ/g,'オ').replace(/ャ/g,'ヤ').replace(/ュ/g,'ユ').replace(/ョ/g,'ヨ');
+  function nearNames(q){try{const t=nzv(String(q).replace(NEAR_STOP,' ')).replace(/[?？!！。、]/g,'');if(t.length<3)return[];
+    const parts=String(q).replace(NEAR_STOP,' ').split(/[\s?？!！。、,]+/).map(nzv).filter(x=>x.length>=3);if(!parts.length)return[];
+    const sc=[];G.nodes.forEach((n,i)=>{if(n.t==='i')return;const nm=nzv(n.n);if(nm.length<3)return;let best=0;
       parts.forEach(pt=>{for(let L=Math.min(pt.length,nm.length);L>=3&&L>best;L--){let hit=false;for(let a=0;a+L<=pt.length&&!hit;a++){if(nm.indexOf(pt.substr(a,L))>=0)hit=true}if(hit){best=L;break}}});
       if(best>=3)sc.push([best,(G.adj[i]||[]).length,n.n])});
     sc.sort((x,y)=>y[0]-x[0]||y[1]-x[1]);const out=[],seen=new Set();sc.forEach(x=>{if(out.length<3&&!seen.has(nz(x[2]))){seen.add(nz(x[2]));out.push(x[2])}});return out}catch(e){return[]}}
