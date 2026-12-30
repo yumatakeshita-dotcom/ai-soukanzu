@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-30",
+ "kind": "moves",
+ "scope": "past",
+ "items": [
+  {
+   "name_en": "Dario Amodei",
+   "name_ja": "ダリオ・アモデイ",
+   "from": "OpenAI(研究担当VP)",
+   "to": "(新しい研究プロジェクト。のちのAnthropic)",
+   "role": "OpenAIを退社",
+   "date": "2020-12-29",
+   "note": "OpenAI公式の組織変更の発表。数人の同僚と、製品開発より研究に重きを置く新しいプロジェクトを始めると記載。会社名はこの発表には書かれていない",
+   "src": [
+    [
+     "OpenAI公式「Organizational update from OpenAI」(2020-12-29)",
+     "https://openai.com/index/organizational-update"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "name_en": "Bret Taylor",
+   "name_ja": "ブレット・テイラー",
+   "from": "Salesforce(副会長・共同CEO)",
+   "to": "(起業に戻る。のちのSierra)",
+   "role": "退任を発表(退任日は2023-01-31)",
+   "date": "2022-11-30",
+   "note": "Salesforceの公式発表とSECへの臨時報告書(8-K)。「起業家としての原点に戻る」と本人のコメント。Twitterの取締役は買収完了後に退いた(CNBC)",
+   "src": [
+    [
+     "Salesforce公式プレスリリース(2022-11-30)",
+     "https://www.salesforce.com/news/press-releases/2022/11/30/bret-taylor-to-step-down-as-salesforce-vice-chair-and-co-ceo"
+    ],
+    [
+     "SEC 8-K(2022-11-30)",
+     "https://www.sec.gov/Archives/edgar/data/1108524/000110852422000059/crm-20221130.htm"
+    ]
+   ],
+   "confidence": "開示"
+  },
+  {
+   "name_en": "Mustafa Suleyman",
+   "name_ja": "ムスタファ・スレイマン",
+   "from": "Google(AIプロダクト管理・AI政策担当VP)",
+   "to": "Greylock Partners(ベンチャーパートナー)",
+   "role": "Googleを退社しGreylockへ",
+   "date": "2022-01-20",
+   "note": "Greylock公式の歓迎の発表(2022-01-20)。のちに2022-03にReid Hoffmanらと Inflection AI を共同創業しCEO(CNBC 2022-03-08)",
+   "src": [
+    [
+     "Greylock公式「Welcome, Mustafa Suleyman」(2022-01-20)",
+     "http://greylock.com/firm-news/welcome-mustafa-suleyman"
+    ],
+    [
+     "CNBC(2022-03-08)",
+     "https://www.cnbc.com/2022/03/08/reid-hoffman-has-set-up-a-new-ai-company-with-deepminds-co-founder.html"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ],
+ "notes": "2023-01より前のさかのぼり(人名指定)。3人とも公式発表で日付・役職を確認"
+}
