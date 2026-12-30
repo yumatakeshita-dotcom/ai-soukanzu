@@ -282,3 +282,7 @@
 
 ## 続き73(2026/12/30)
 - 「大株主の推移」に「人ごと」の画面を足した(`holdtl.js` の `htPeople`/`htRenderPpl`)。図の「人」の点が大株主・役員として載っている行を、人ごとに会社をまたいでまとめる(データは持たない)。名前で探す・1%以上だけに絞れる。画面の見本は /mnt/project-files/screens/hold_people_pc.png・hold_people_sp.png。
+
+## 続き74(2026/12/30)
+- 米国の残りの会社の役員の持ち分(委任状DEF 14Aの株主の表で、見出し・日付・列を読んで確かめたものだけ): Eli Lilly 11人、Berkshire(A種株・B種株、バフェット38.4%ほか)11人、Disney 3人、Starbucks 2人、Texas Instruments 3人、JPMorgan 13人、Merck 3人、Chevron 10人、American Express 2人、KKR 4人(ロバーツ9.41%・クラビス9.11%・ヌタル2.38%・ベイ2.07%)、Palo Alto Networks 2人、Applied Materials 2人。出典キー pr26_<ティッカー>_exec。
+- 足していない会社(表の日付や列が確かめられなかった): Stryker(Brownは5%超の表だが時点が不明)・Howmet・Equinix(表の日付が見つからず)・Monster・Hilton・Walmart・P&G・Visa・Mastercard・ABBVなど。数字の取り違えを避けるため、読めた表だけを足している。
