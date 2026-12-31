@@ -20,13 +20,21 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 .foot{font-size:12px;color:var(--muted)}
 </style></head><body><div class="wrap">
 <h1>英語のAI新着 日本語解説</h1>
-<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/30 / 出典つきのものだけ載せています。</p>
+<p class="lead">XなどでAI会社が流す英語の新プロジェクト・新機能を、日本語に訳して「何ができるか」「試し方」をまとめます。更新: 2026/12/31 / 出典つきのものだけ載せています。</p>
 <details class="paste"><summary>気になる投稿を貼って、訳・解説してもらう</summary>
 <p class="lead">投稿のURLか本文を貼ると、Claude/ChatGPTに渡す依頼文ができます。コピーして貼り付けてください(このページ自体は翻訳できないため)。</p>
 <textarea id="pin" rows="4" placeholder="https://x.com/... または英語の本文"></textarea>
 <button id="mk">依頼文を作ってコピー</button><pre id="out" hidden></pre></details>
 <div class="bar" id="bar"></div>
 <div id="list">
+<article class="card" data-co="Microsoft">
+<div class="meta"><span class="co">Microsoft</span><span class="kind">新モデル</span><span>2026-12-27</span><span class="cf cf-公式">公式</span></div>
+<h2>Microsoftが動画から3次元の形・カメラの動き・点の軌跡を求めるモデル MoGe-4D を公開</h2><p class="en">microsoft/MoGe-4D (Hugging Face model card)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Hugging Faceのモデルカード(Microsoft)より:「MoGe-4Dは、RGB動画または順不同の画像集から、密な4D再構成とトラッキングを行います。実寸(メートル)の3D形状、カメラのパラメータ、密な3D軌跡を推定します。技術報告では複数の変種を評価しており、このリポジトリはDINOv2で初期化した文脈エンコーダで学習した版の重みです。」重みのライセンスは CC BY-NC 4.0(非商用)と書かれています。</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>普通の動画から、場面の立体形状・カメラの位置や向き・動くものの3次元の軌跡をまとめて推定するモデルです。公開日はHugging Face上の作成日で2026年12月27日。性能の数字はこの確認では読んでおらず未確認です。非商用ライセンスなので、仕事で使う場合は条件の確認が必要です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Face の microsoft/MoGe-4D から重みを入手できる</li><li>インストール・Python API・コマンド例は公式GitHub(microsoft/MoGe-4D)に書かれている(モデルカードの案内)</li></ol><p class="note">動かすには開発環境が必要です。具体的な手順はGitHubの説明を参照(この確認では未読)。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/microsoft/MoGe-4D" rel="noopener" target="_blank">Hugging Face モデルカード(Microsoft)</a><a href="https://arxiv.org/abs/2611.32198" rel="noopener" target="_blank">技術報告(モデルカードのリンク)</a></div>
+</article>
 <article class="card" data-co="OpenAI">
 <div class="meta"><span class="co">OpenAI</span><span class="kind">新機能</span><span>2026-12-22</span><span class="cf cf-公式">公式</span></div>
 <h2>OpenAIが金融向け「ChatGPT for Financial Services」を更新(GPT-6.3 Astra対応・企業の絞り込み機能など)</h2><p class="en">The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</p>
@@ -50,6 +58,14 @@ blockquote{border-left:3px solid var(--line);padding-left:12px;color:var(--fg)}o
 <details open><summary>何ができる?(解説)</summary><p>小さなモデルを大きなモデルに近い精度で動かすための仕組みです。1回のループから4回のループにすると、公式の数字で AIME25(数学の試験問題)が74.8から94.6、SWE-bench Verified(コード修正)が47.1から65.5に上がるとされています。ループを増やすと、答えを出すのに書き出す文字数が減る場合があり、2ループでは多くのテストで『1問を解くコスト』が1ループより下がるとも書かれています。これらはNVIDIA自身の測定で、第三者の検証は未確認です。形式は BF16・NVFP4・GGUF が出ています(モデルカードの記載)。</p></details>
 <details open><summary>試し方・使い方</summary><ol><li>Hugging Face の nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16(ほか NVFP4・GGUF)から重みを入手できる。ゲートなしで公開されている(Hugging Faceの表示)</li><li>ループ回数は1〜4を、リクエストごとに選べる(モデルカード)。実際の使い方のコードはモデルカードとNVIDIAの解説ページを参照</li></ol><p class="note">手元で動かすにはモデルを扱える開発環境が必要です。モデルカードには『Best For: 小さな容量での汎用の推論』とあります。NVIDIAのニュースとしての公式発表の有無は未確認です(研究ブログとモデルカードのみ確認)。</p></details>
 <div class="src"><b>元の出典:</b> <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16" rel="noopener" target="_blank">Hugging Face モデルカード(NVIDIA)</a><a href="https://research.nvidia.com/labs/nemotron/dory2.0/" rel="noopener" target="_blank">NVIDIA Research 解説ブログ</a></div>
+</article>
+<article class="card" data-co="Tencent">
+<div class="meta"><span class="co">Tencent</span><span class="kind">新モデル</span><span>2026-12-22</span><span class="cf cf-公式">公式</span></div>
+<h2>Tencentが、1枚の顔写真と音声から口の動きが合うアバター動画をリアルタイム生成する Joi C1-Avatar を公開</h2><p class="en">Joi C1-Avatar: Real-Time Streaming Avatars on a Single Consumer GPU (Hugging Face model card)</p>
+<details open><summary>日本語訳(元の投稿・告知)</summary><blockquote>Hugging Faceのモデルカード(Tencent)より:「このリポジトリは、コンシューマー向けGPU(RTX 4090 24GB、RTX 50シリーズ16GB以上)向けの Joi C1-Avatar Turbo の推論用重みを公開しています。MiniMax H3を基にし、1枚の肖像・音声・任意の動きの指示から、口の動きが合ったリアルタイムのストリーミングと長時間のライブ配信に対応します。」</blockquote></details>
+<details open><summary>何ができる?(解説)</summary><p>モデルカードの表では、Turbo版は RTX 4090 や50シリーズ(16GB以上)1枚で 360p→540p、29fpsのリアルタイム生成とされています(Tencent自身の記載で、第三者の検証は未確認)。標準版はH800/H100/H200で360p→720pで、オープンソース公開されているのはTurbo版です。ライセンスは独自(minimax-h3-community)で、利用条件はLICENSEの確認が必要です。</p></details>
+<details open><summary>試し方・使い方</summary><ol><li>Hugging Face の tencent/Joi-C1-Avatar から重みを入手できる</li><li>推論コードは公式GitHub(Tencent/Joi-C1-Avatar)、デモは joi.qq.com にあると書かれている</li></ol><p class="note">RTX 4090などのGPUが必要です。動画生成の悪用(なりすまし)には注意が必要ですが、モデルカードのその点の記載は未確認です。</p></details>
+<div class="src"><b>元の出典:</b> <a href="https://huggingface.co/tencent/Joi-C1-Avatar" rel="noopener" target="_blank">Hugging Face モデルカード(Tencent)</a><a href="https://arxiv.org/abs/2612.35768" rel="noopener" target="_blank">技術報告(モデルカードのリンク)</a></div>
 </article>
 <article class="card" data-co="Anthropic">
 <div class="meta"><span class="co">Anthropic</span><span class="kind">新モデル</span><span>2026-12-21</span><span class="cf cf-公式">公式</span></div>

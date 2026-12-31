@@ -5,3 +5,6 @@
 2026-12-29	HF-API zai-org	https://huggingface.co/api/models?author=zai-org&sort=createdAt&direction=-1&limit=8	HTTP Error 429: Too Many Requests
 2026-12-30	Perplexity	https://www.perplexity.ai/hub/blog	HTTP Error 403: Forbidden / curl 403
 2026-12-30	Stability AI	https://stability.ai/news	HTTP Error 429: Too Many Requests / curl 429
+2026-12-31	Perplexity	https://www.perplexity.ai/hub/blog	HTTP Error 403: Forbidden / curl 403
+2026-12-31	Stability AI	https://stability.ai/news	HTTP Error 429: Too Many Requests / curl 429
+2026-12-31	HF-API deepseek-ai	https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=8	HTTP Error 429: Too Many Requests

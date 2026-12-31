@@ -1,0 +1,61 @@
+{
+ "new": [
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/LingYu-Robotics/lingyu-real-world-robotics-dataset-v110-47-tasks",
+   "text": "LingYu Real-World Robotics Dataset V1.1.0 — 47 Tasks & Long-Horizon Demonstrations LingYu-Robotics • about 19 hours ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/bezzam/audio-2026",
+   "text": "Open audio AI 2026 in 42 releases, and what's next bezzam • about 13 hours ago • 4"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/ngxson/make-your-own-rag",
+   "text": "Code a simple RAG from scratch ngxson • Oct 29, 2024 • 404"
+  },
+  {
+   "company": "HuggingFace",
+   "url": "https://huggingface.co/blog/AicoLink/dedicated-ui-grounding-and-low-latency-interaction",
+   "text": "Dedicated UI Grounding and Low-Latency Interaction in AI Phone Agents AicoLink • 9 days ago • 2"
+  },
+  {
+   "company": "GitHub",
+   "url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "text": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
+  },
+  {
+   "company": "Microsoft AI",
+   "url": "https://microsoft.ai/news/mai-2026-year-in-review/",
+   "text": "Frontier intelligence, without the frontier price tag"
+  },
+  {
+   "company": "HF:microsoft",
+   "url": "https://huggingface.co/microsoft/MoGe-4D",
+   "text": "microsoft/MoGe-4D (作成 2026-12-27)"
+  },
+  {
+   "company": "HF:tencent",
+   "url": "https://huggingface.co/tencent/Joi-C1-Avatar",
+   "text": "tencent/Joi-C1-Avatar (作成 2026-12-22)"
+  }
+ ],
+ "failed": [
+  [
+   "Perplexity",
+   "https://www.perplexity.ai/hub/blog",
+   "HTTP Error 403: Forbidden / curl 403"
+  ],
+  [
+   "Stability AI",
+   "https://stability.ai/news",
+   "HTTP Error 429: Too Many Requests / curl 429"
+  ],
+  [
+   "HF-API deepseek-ai",
+   "https://huggingface.co/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=8",
+   "HTTP Error 429: Too Many Requests"
+  ]
+ ]
+}

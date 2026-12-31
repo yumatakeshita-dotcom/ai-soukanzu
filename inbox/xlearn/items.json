@@ -1458,6 +1458,60 @@
    ],
    "confidence": "公式",
    "checked": "2026-12-30"
+  },
+  {
+   "id": "2026-12-27-microsoft-moge-4d",
+   "kind": "新モデル",
+   "company": "Microsoft",
+   "date": "2026-12-27",
+   "title_en": "microsoft/MoGe-4D (Hugging Face model card)",
+   "title_ja": "Microsoftが動画から3次元の形・カメラの動き・点の軌跡を求めるモデル MoGe-4D を公開",
+   "translation_ja": "Hugging Faceのモデルカード(Microsoft)より:「MoGe-4Dは、RGB動画または順不同の画像集から、密な4D再構成とトラッキングを行います。実寸(メートル)の3D形状、カメラのパラメータ、密な3D軌跡を推定します。技術報告では複数の変種を評価しており、このリポジトリはDINOv2で初期化した文脈エンコーダで学習した版の重みです。」重みのライセンスは CC BY-NC 4.0(非商用)と書かれています。",
+   "what_ja": "普通の動画から、場面の立体形状・カメラの位置や向き・動くものの3次元の軌跡をまとめて推定するモデルです。公開日はHugging Face上の作成日で2026年12月27日。性能の数字はこの確認では読んでおらず未確認です。非商用ライセンスなので、仕事で使う場合は条件の確認が必要です。",
+   "howto": [
+    "Hugging Face の microsoft/MoGe-4D から重みを入手できる",
+    "インストール・Python API・コマンド例は公式GitHub(microsoft/MoGe-4D)に書かれている(モデルカードの案内)"
+   ],
+   "howto_note": "動かすには開発環境が必要です。具体的な手順はGitHubの説明を参照(この確認では未読)。",
+   "sources": [
+    [
+     "Hugging Face モデルカード(Microsoft)",
+     "https://huggingface.co/microsoft/MoGe-4D"
+    ],
+    [
+     "技術報告(モデルカードのリンク)",
+     "https://arxiv.org/abs/2611.32198"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "2026-12-22-tencent-joi-c1-avatar",
+   "kind": "新モデル",
+   "company": "Tencent",
+   "date": "2026-12-22",
+   "title_en": "Joi C1-Avatar: Real-Time Streaming Avatars on a Single Consumer GPU (Hugging Face model card)",
+   "title_ja": "Tencentが、1枚の顔写真と音声から口の動きが合うアバター動画をリアルタイム生成する Joi C1-Avatar を公開",
+   "translation_ja": "Hugging Faceのモデルカード(Tencent)より:「このリポジトリは、コンシューマー向けGPU(RTX 4090 24GB、RTX 50シリーズ16GB以上)向けの Joi C1-Avatar Turbo の推論用重みを公開しています。MiniMax H3を基にし、1枚の肖像・音声・任意の動きの指示から、口の動きが合ったリアルタイムのストリーミングと長時間のライブ配信に対応します。」",
+   "what_ja": "モデルカードの表では、Turbo版は RTX 4090 や50シリーズ(16GB以上)1枚で 360p→540p、29fpsのリアルタイム生成とされています(Tencent自身の記載で、第三者の検証は未確認)。標準版はH800/H100/H200で360p→720pで、オープンソース公開されているのはTurbo版です。ライセンスは独自(minimax-h3-community)で、利用条件はLICENSEの確認が必要です。",
+   "howto": [
+    "Hugging Face の tencent/Joi-C1-Avatar から重みを入手できる",
+    "推論コードは公式GitHub(Tencent/Joi-C1-Avatar)、デモは joi.qq.com にあると書かれている"
+   ],
+   "howto_note": "RTX 4090などのGPUが必要です。動画生成の悪用(なりすまし)には注意が必要ですが、モデルカードのその点の記載は未確認です。",
+   "sources": [
+    [
+     "Hugging Face モデルカード(Tencent)",
+     "https://huggingface.co/tencent/Joi-C1-Avatar"
+    ],
+    [
+     "技術報告(モデルカードのリンク)",
+     "https://arxiv.org/abs/2612.35768"
+    ]
+   ],
+   "confidence": "公式",
+   "checked": "2026-12-31"
   }
  ]
 }
