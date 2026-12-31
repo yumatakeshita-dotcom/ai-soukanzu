@@ -80,5 +80,15 @@
   },
   "queue_total": 868,
   "stuck": []
+ },
+ {
+  "d": "2027-01-01",
+  "queue": {
+   "done": 98,
+   "checked": 734,
+   "unverified": 37
+  },
+  "queue_total": 869,
+  "stuck": []
  }
 ]
