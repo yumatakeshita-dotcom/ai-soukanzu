@@ -1,4 +1,11 @@
 # 共有リンクに出す対象(見張り役が毎朝書く。出したあと publish_record.py --confirm)
+記録なし: data/gpiftl.js
+記録なし: data/gpiftlus.js
+記録なし: data/p13q.js
+記録なし: data/p13tl.js
 中身が違う: index.html
 中身が違う: data/backlog.js
 中身が違う: data/finds.js
+中身が違う: data/holdtl.js
+中身が違う: data/investsrc.js
+中身が違う: data/revlines.js
