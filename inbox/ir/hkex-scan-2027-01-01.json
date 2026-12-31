@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "d": "2026-12-31",
+   "time": "20:22",
+   "market": "HKEX(香港)",
+   "code": "02590",
+   "co": "GEEKPLUS-W",
+   "title": "SUPPLEMENTAL ANNOUNCEMENT CONNECTED TRANSACTION INVESTMENT IN A CONNECTED ENTITY",
+   "hk_cat": "Announcements and Notices - [Connected Transaction]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101953.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 6
+   },
+   "snippet": "(the “Announcement”) in relation to the investment by Beijing Geekplus, a wholly-owned subsidiary of the Company, by way of subscription for 20% of the enlarged registered capital of Beijing Shenyi. Unless otherwise defined, capitalised terms used in this announcement have the same meanings as in the Announcement. The Board wishes to provide further informat",
+   "import": "手動(相手の名前(CONNECTED ENTITY)が本文に2回以上出てこない)"
+  },
+  {
+   "d": "2026-12-31",
+   "time": "06:31",
+   "market": "HKEX(香港)",
+   "code": "02887",
+   "co": "GLORYSOFT",
+   "title": "GLOBAL OFFERING",
+   "hk_cat": "Listing Documents - [Offer for Subscription]",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123100029.pdf",
+   "cf": "開示",
+   "ai_hits": {
+    "company": 0,
+    "word": 813
+   },
+   "snippet": "cialist Technology Companies carry high investment risks including risks of share price volatility and inflated valuation due to the difficulty in valuing such companies. Investors should fully understand the investment risks of a Specialist Technology Company and the risks disclosed by our Company before making their investment decisions. ATTENTION We have ",
+   "import": "手動(表題から相手が決められない)"
+  }
+ ],
+ "skipped": [
+  {
+   "co": "COASTAL GL",
+   "title": "JOINT ANNOUNCEMENT FURTHER DELAY IN DESPATCH OF THE COMPOSITE DOCUMENT IN RELATION TO THE MANDATORY CONDITIONAL CASH OFFER BY QUAM SECURITIES LIMITED FOR AND ON BEHALF OF DEEP WATER STRATEGY LIMITED TO ACQUIRE ALL THE ISSUED SHARES OF COASTAL GREENLAND LIMITED (OTHER THAN THOSE ALREADY OWNED OR AGREED TO BE ACQUIRED BY DEEP WATER STRATEGY LIMITED AND MR. CAO AND PARTIES ACTING IN CONCERT WITH ANY OF THEM)",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102307.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "CALB",
+   "title": "CONNECTED AND DISCLOSEABLE TRANSACTION CAPITAL INJECTION IN HEFEI COMPANY",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123102159.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "CHALCO",
+   "title": "OVERSEAS REGULATORY ANNOUNCEMENT - INDICATIVE ANNOUNCEMENT ON CHANGE IN EQUITY INTERESTS OF CONTROLLING SHAREHOLDER AND ITS PARTIES ACTING IN CONCERT REACHING THE 1% THRESHOLD",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101997.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "LOPAL TECH",
+   "title": "VOLUNTARY ANNOUNCEMENT ANNOUNCEMENT IN RELATION TO THE PROGRESS OF ACQUISITION OF ASSETS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101949.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "CHINA JINMAO",
+   "title": "DISCLOSEABLE TRANSACTION ACQUISITION OF 70% EQUITY INTERESTS IN XI'AN BAOMAO",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101921.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "TONGDAO LIEPIN",
+   "title": "DISCLOSEABLE TRANSACTION SUBSCRIPTIONS OF WEALTH MANAGEMENT PRODUCTS",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101546.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "CHEN LIN EDU",
+   "title": "VOLUNTARY ANNOUNCEMENT UPDATE ON ENTERING INTO AN ACQUISITION FRAMEWORK AGREEMENT IN RELATION TO A POSSIBLE ACQUISITION",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101250.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "FORGAME",
+   "title": "DISCLOSABLE TRANSACTION ACQUISITIONS OF LISTED SECURITIES",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101136.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  },
+  {
+   "co": "JIAXING GAS",
+   "title": "VERY SUBSTANTIAL ACQUISITION IN RELATION TO PROPOSED ACQUISITION OF EQUIPMENT FOR GAS-FIRED POWER GENERATION PROJECT EXTENSION OF LONG STOP DATE UNDER THE PURCHASE AGREEMENT",
+   "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1231/2026123101120.pdf",
+   "why": "本文にAI企業名・AI系の語がない(または少ない)"
+  }
+ ],
+ "date": "2027-01-01",
+ "kind": "ir-scan-hkex",
+ "list_rows": 936,
+ "shortlist": 11,
+ "not_opened_over_limit": 0,
+ "retry_queued": 0
+}
