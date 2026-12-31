@@ -1,0 +1,27 @@
+{
+ "date": "2027-01-01",
+ "kind": "vc",
+ "items": [
+  {
+   "lp": "CDP Venture Capital(アンカー、2,500万ユーロ。デジタル移行ファンド経由)、Smart Capital(350万ユーロ。Milano Finanza報道)",
+   "fund": "Levante II",
+   "gp": "Levante Capital(Smart Capitalと共同で組成)",
+   "size": "ファーストクローズ4,070万ユーロ、目標6,000万ユーロ(目標額)",
+   "startup": "",
+   "date": "2026-12-30",
+   "note": "イタリアの産業テック向け。欧州12〜15社に投資予定。AI専業ではない",
+   "src": [
+    [
+     "Teleborsa(2026-12-30)",
+     "https://www.teleborsa.it/News/2026/12/30/levante-ii-primo-closing-a-40-7-milioni-di-euro-con-cdp-venture-capital-e-smart-capital-67.html"
+    ],
+    [
+     "FundsPeople Italia(2026-12-30)",
+     "https://fundspeople.com/it/levante-ii-primo-closing-a-407-milioni-con-cdp-venture-capital-anchor-investor/"
+    ]
+   ],
+   "confidence": "報道"
+  }
+ ],
+ "notes": "追加の回(金)。探した範囲: 英日のファンド組成・LP出資の検索、a16z・Thrive・Lightspeed・General Catalyst(新しい発表なし。a16zは協議報道のみ)。日本はAlto(12-25で記録済み)、丹青社(2026-03)、DGDV3号(2024-05)は古い・重複で除外。Smart Capital公式PDFはクラウドから開けず本文未確認(Teleborsa・FundsPeopleの本文で金額とCDPを確認、Smartの350万ユーロは検索要約のみ)。Xの対象アカウント(vc付き)173件、記事から確かめたX投稿は0件。さかのぼりは火曜の回のみ(今回は進めず)。"
+}
