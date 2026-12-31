@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-31",
+ "kind": "deep",
+ "note": "未上場の経営陣",
+ "items": [
+  {
+   "company_en": "Paxos",
+   "company_key": "un_paxos",
+   "what": "公式ページの経営陣記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Walter Hessert",
+     "role": "Head of Strategy(公式ページに記載、2026/12/31確認)",
+     "prev": "",
+     "src": [
+      [
+       "Paxos Our leadership(公式、2026/12/31確認)",
+       "https://paxos.com/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Derek Gottfrid",
+     "role": "Head of Product and Engineering(公式ページに記載、2026/12/31確認)",
+     "prev": "",
+     "src": [
+      [
+       "Paxos Our leadership(公式、2026/12/31確認)",
+       "https://paxos.com/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Leighton Dellinger",
+     "role": "General Counsel(公式ページに記載、2026/12/31確認)",
+     "prev": "",
+     "src": [
+      [
+       "Paxos Our leadership(公式、2026/12/31確認)",
+       "https://paxos.com/about/"
+      ]
+     ]
+    },
+    {
+     "name": "Charlie Phelps",
+     "role": "Chief Compliance Officer(公式ページに記載、2026/12/31確認)",
+     "prev": "",
+     "src": [
+      [
+       "Paxos Our leadership(公式、2026/12/31確認)",
+       "https://paxos.com/about/"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Paxos Our leadership(公式、2026/12/31確認)",
+     "https://paxos.com/about/"
+    ]
+   ],
+   "confidence": "公式"
+  },
+  {
+   "company_en": "Nexthink",
+   "company_key": "un_nexthink",
+   "what": "公式ページの経営陣記載",
+   "date": "2026-01-01",
+   "people": [
+    {
+     "name": "Samuele Gantner",
+     "role": "Chief Product Officer(公式ページに記載、2026/12/31確認)",
+     "prev": "",
+     "src": [
+      [
+       "Nexthink Leadership(公式、2026/12/31確認)",
+       "https://www.nexthink.com/company/leadership"
+      ]
+     ]
+    },
+    {
+     "name": "Vedant Sampath",
+     "role": "Chief Technology Officer(公式ページに記載、2026/12/31確認)",
+     "prev": "",
+     "src": [
+      [
+       "Nexthink Leadership(公式、2026/12/31確認)",
+       "https://www.nexthink.com/company/leadership"
+      ]
+     ]
+    }
+   ],
+   "src": [
+    [
+     "Nexthink Leadership(公式、2026/12/31確認)",
+     "https://www.nexthink.com/company/leadership"
+    ]
+   ],
+   "confidence": "公式"
+  }
+ ]
+}
