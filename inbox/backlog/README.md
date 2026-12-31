@@ -1,8 +1,8 @@
 # 過去の動画・番組の手がかり 確認の進み具合
 
-更新: 2026-12-30
+更新: 2026-12-31
 
-checked 733 / done 98 / unverified 37
+checked 734 / done 98 / unverified 37
 
 - todo=まだ確かめていない / done=確かめて inbox/moves・money に入れた / checked=確かめたが入れない / unverified=確かめられない(理由つき)
 - リスト: `inbox/backlog/queue.json`(足すだけ)。道具: `scripts/media_backlog.py`
@@ -26,7 +26,7 @@ checked 733 / done 98 / unverified 37
 - 2026-09-25 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-28 再確認: OpenAI評価額1.2兆ドルは2026/9のFT・Reuters系の初期協議報道のみ。成立・規模・主導者なし(直近の確定は2026/3の$1,220億調達・評価額$8,520億)
 - 2026-09-17 TBPN「Snap Launches SPECS, Paramount Eyes Nashville Offices, OpenAI Explores」: 2026-12-28 再確認: OpenAI評価額1.2兆ドルは2026/9のFT・Reuters系の初期協議報道のみ。成立・規模・主導者なし(直近の確定は2026/3の$1,220億調達・評価額$8,520億)
 - 2026-09-10 20VC「20VC: Jensen Huang Declares AGI Has Arrived | GPT Astra and Fable 5.1 」: 2026-12-28 再確認: Anthropic×Decartの買収中止はBloomberg系の複数報道で確認(協議の撤回で成立した取引ではないため入れない)。Index×Townは報道なし(ポッドキャストのみ)
-- 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-24再確認: Nvidia→Perplexity出資は協議段階の報道のみ(2026/8、Reuters経由)。成立の報道なし
+- 2026-08-24 NewsPicks Daily Briefing「【8月25日】PayPayが賭ける「波乱の取引所」 ほか」: 2026-12-31 再確認: 2026/12/14にPerplexity CEOが35B評価額のラウンド完了とNvidiaの支援を発表(複数報道)。ただしNvidia側の公式確認・金額なし。出資の成立は一次で未確認
 - 2026-08-14 All-In「Anthropic's $2T IPO, Zuck's AI Manifesto, Nvidia's $500B AI Bet, Grok'」: 2026-12-28 再確認: 「$2兆のIPO」は確認できず。実際はS-1機密提出(2026/6/1)・評価額$9,650億(別件として既存)
 - 2026-08-12 TBPN「Kushner and Iger Buy The Lakers, Grok 4.6 Launch, NVIDIA Nemotron | Da」: レイカーズ売却は対象外、他は説明文だけでは具体的な動きが特定できない
 - 2026-07-27 TBPN「HackingFace, Science Funding, Travis Kalanick Joins, New Apple Gear」: 2026-12-29 再確認: Kalanickは2026年にAtomsを創業・CEO(SF Standard 4/29)。就任・加入の動きは見つからず
