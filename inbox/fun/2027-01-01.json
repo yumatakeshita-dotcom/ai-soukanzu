@@ -1,0 +1,25 @@
+{
+ "date": "2027-01-01",
+ "kind": "fun",
+ "items": [
+  {
+   "cat": "quote",
+   "p": "イーロン・マスク(Tesla)",
+   "en": "Elon Musk",
+   "t": "Model 3の生産が苦しかった時期に、自分のXで「自動化のやりすぎは私の間違いだった。人間は過小評価されている」と認めた",
+   "note": "2018年4月13日、Teslaの工場の自動化について、本人が自分の投稿で「やりすぎは間違いだった。正確には私の間違い」と書いた。投稿の本文と日付をX公式の埋め込みで確かめた。",
+   "q": "Yes, excessive automation at Tesla was a mistake. To be precise, my mistake. Humans are underrated.",
+   "y": "2018",
+   "cf": "s",
+   "chk": "o",
+   "asof": "2027/01/01",
+   "src": [
+    [
+     "イーロン・マスク本人のX(2018/04/13)",
+     "https://x.com/elonmusk/status/984882630947753984"
+    ]
+   ]
+  }
+ ],
+ "notes": "今日の欄=quote(金)。Geminiは枠切れ(1回試して429)。WebSearchで探し、本人のXの投稿を x_check.py で開いて原文確認(chk=o)。外したもの: ファンの『痛みと苦しみ』・アルトマンの『Reflections』・ザッカーバーグの『Move fast』などは既出。ザッカーバーグのBeacon(2007)おわびは about.fb.com のページが本文を返さず確認できず外した。"
+}
