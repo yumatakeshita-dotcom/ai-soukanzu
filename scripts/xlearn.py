@@ -59,6 +59,17 @@ def find(days, n):
     json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('候補', len(data.get('items', [])), '件 →', path)
 
+# Hugging Faceのブログは個人の投稿が多いので、公式の組織(と、組織名のない本家の記事)だけ拾う(2027/1/1追加)
+HF_BLOG_OFFICIAL = {'huggingface', 'moonshotai', 'deepseek-ai', 'Qwen', 'mistralai', 'meta-llama', 'google', 'microsoft', 'nvidia', 'tencent', 'zai-org', 'openai', 'ibm-granite', 'anthropic', 'allenai', 'stabilityai', 'CohereLabs', 'apple', 'ByteDance-Seed'}
+def hf_blog_ok(href):
+    u = urllib.parse.urlparse(href)
+    if u.netloc != 'huggingface.co' or not u.path.startswith('/blog/'): return True
+    parts = [x for x in u.path.split('/') if x][1:]
+    return len(parts) <= 1 or parts[0] in HF_BLOG_OFFICIAL
+
+# 読めない会社は、大手報道で確かめるための検索語を新着ファイルに添える(読むだけ・推測しない。2027/1/1追加)
+PRESS_QUERY = {'Perplexity': 'Perplexity new model OR feature announcement', 'Stability AI': 'Stability AI new model release', 'HF-API zai-org': 'Z.ai GLM new model release', 'HF-API moonshotai': 'Moonshot Kimi new model release'}
+
 HF_ORGS = ['moonshotai', 'deepseek-ai', 'Qwen', 'mistralai', 'meta-llama', 'google', 'microsoft', 'nvidia', 'tencent', 'zai-org', 'openai', 'ibm-granite']
 
 def hf_scan(seen, known, first, new, fail):
@@ -106,6 +117,7 @@ def scan():
             if len(txt) < 25 or urllib.parse.urlparse(href).netloc != urllib.parse.urlparse(url).netloc or href == url: continue
             if href in seen: continue
             seen.add(href)
+            if not hf_blog_ok(href): continue
             if not first and href not in known: new.append({'company': co, 'url': href, 'text': txt[:200]})
     open(seen_p, 'w', encoding='utf-8').write('\n'.join(sorted(seen)) + '\n')
     hf_scan(seen, known, first, new, fail)
@@ -117,7 +129,7 @@ def scan():
     if new:
         path = os.path.join(D, f'new-{today}.json'); k = 2
         while os.path.exists(path): path = os.path.join(D, f'new-{today}-{k}.json'); k += 1
-        json.dump({'new': new, 'failed': fail}, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump({'new': new, 'failed': fail, 'press_check': [{'source': c, 'query': PRESS_QUERY[c]} for c, u, e in fail if c in PRESS_QUERY]}, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('初回: 既存の記事を「見た」として記録だけしました' if first else f'新着 {len(new)} 件', '/ 読めなかった', len(fail), fail)
 
 def load():

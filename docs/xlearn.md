@@ -18,3 +18,4 @@
   - Geminiが使えない日の検索語の例: `new AI model release 日付`、`<会社名> new model official announcement 日付`、`<会社名> huggingface new model 日付`。出てきた集計サイトは手がかりだけにし、公式ページを自分で開いて確かめたものだけ載せる。
   - Xの本人投稿での確かめ: ログインなしでは `x_check.py @名前`(プロフィール一覧)は読めず、投稿の埋め込みしか確かめられない。投稿のURLが分かっている場合だけ `python3 scripts/x_check.py 投稿URL` を使う。URLが分からなければ使わない。
 - 2026/12/29: `scan` が Hugging Face の公式API(models?author=、12組織・1組織4秒あけ)も見る。429で読めない組織は `inbox/xlearn/scan_failed.log` に記録するだけ(無理に回避しない)。sources.txt に Anthropic のdocs、DeepMind、Cognition、Mistral docs を足した(読めなければ同じログに記録)。scan の候補は発表日と内容を、HFのモデルカード・公式ページを開いて確かめてから載せる。
+- 2027/1/1: `scan` は、Hugging Faceのブログの新着を公式の組織(`HF_BLOG_OFFICIAL`)と本家の記事だけに絞る(個人の投稿は拾わない。seen.txt には記録)。読めなかった会社(Perplexity・Stability AI・zai-org・Moonshot)は、新着ファイルの `press_check` に報道で調べる検索語が出る。毎回それをWebSearchで調べ、大手報道で発表日と内容が確かめられたら、公式の別ページ(X本人投稿など)も開いて確かめたものだけ載せる(確かさは「報道」)。確かめられなければ載せない。
