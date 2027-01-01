@@ -206,6 +206,8 @@ def main():
             print(f'  {kind}: {n}')
     write_hold(held, today)
     print(f'保留(品質チェックで取り込まなかった): 今回 {len(held)}件')  # 毎朝の報告に出す(2026/12/28追加)
+    for h in held[:5]:  # 理由を1行ずつ添える(2027/1/1追加)
+        print(f"  ・{h['kind']} {h['title'][:40]}: {h['reason']}")
     exectl_auto.report(exectl_auto.build())
     fun_merge.report(*fun_merge.build())
     # ニュースの見出し(トップの「最近のニュース」)も毎回足す。2026/11/20追加(11/13から止まっていたため)
