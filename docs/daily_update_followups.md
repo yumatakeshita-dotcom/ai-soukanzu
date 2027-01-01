@@ -82,3 +82,5 @@
 - 対策: 毎朝の更新は、手順3(ニュース検索)の最初に必ず `python3 scripts/pending_list.py` を実行し、出た行を1件ずつ検索して `--touch` する。見張り役(watchdog.py)が3日止まると注意を出すので、出たらその日のうちに確認する。定期タスクの本文にも、この1行を足すのがよい(本文の変更は持ち主の定期タスク設定側)。
 - 2026/12/28の確認結果: 対中チップ輸出規制法案(署名の報道なし)、Anthropicのチップ融資(約170億ドル・Nvidia保証は確認できず。見つかったのはApollo・Blackstoneの約350億ドル・Broadcom/Google保証の別件報道のみ)、中国の対抗措置(具体策の公式発表なし)、Anthropic×Decart(8月の協議報道のみ、確定なし)。いずれも状況は変わらず、最終確認だけ更新した。
 - 2026/12/29: data/safetyorg.js を共有リンクに公開済み。以後の毎朝の公開も artifact_publish_plan.py の出力(違うファイル全部)をそのまま使い、index.html と同じ回で出す(新しい data/*.js を出し忘れない)。
+
+- 2027/1/1追加: 毎日の取り込み後、共有リンクとmainのずれは `scripts/artifact_sha_check.py 保存したlist_files.json --gate` で比べる(すでにある道具。公開の前に実行)。`check.js` の「人材の流れ」は2社の一覧が空でも止まらない。`merge_inbox.py` は保留の理由を5件まで1行ずつ出す。
