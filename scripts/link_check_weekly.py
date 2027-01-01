@@ -31,3 +31,18 @@ hp = "inbox/linkcheck/history.json"
 h = json.load(open(hp, encoding="utf-8")) if os.path.exists(hp) else []
 h = [x for x in h if x["date"] != str(today)] + [{"date": str(today), "checked": len(res), "dead": len(dead)}]
 json.dump(sorted(h, key=lambda x: x["date"]), open(hp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+# 媒体(ドメイン)ごとの切れやすさの累計(2027/1/1追加。足すだけ)。inbox/linkcheck/domains.json
+from urllib.parse import urlparse
+dp = "inbox/linkcheck/domains.json"
+dm = json.load(open(dp, encoding="utf-8")) if os.path.exists(dp) else {}
+seen = dm.setdefault("_weeks", [])
+if str(today) not in seen:
+    seen.append(str(today))
+    for u, st in res:
+        d = urlparse(u).netloc.lower().removeprefix("www.")
+        e = dm.setdefault(d, {"checked": 0, "dead": 0, "err": 0})
+        e["checked"] += 1
+        if st in (404, 410): e["dead"] += 1
+        elif st == "err": e["err"] += 1
+    json.dump(dm, open(dp, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

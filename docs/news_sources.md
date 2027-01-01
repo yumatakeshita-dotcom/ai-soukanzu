@@ -28,3 +28,7 @@ Bloomberg、FT、WSJ、The Information、Business Insider、Fortune、Nikkei Asi
 - 一部だけ: toyokeizai.net(RSSは200。記事は途中までで会員向けの続きあり)
 - 読めない(許可リストから外してよい): news.crunchbase.com(11/24は403。11/21は読めたので、また読めるか数日見る)、venturebeat.com(429)、www.axios.com(403)、www.cnbc.com(403)、www.reuters.com(401)、www.businesswire.com(接続できない)、www.scmp.com(記事は403)
 - 許可が反映されたあとの確認なので、この表は反映済みの結果。
+
+## 元記事リンクの切れやすさ(2027/1/1から)
+- 月曜の週1確認(`scripts/link_check_weekly.py`)が、媒体(ドメイン)ごとの調べた数・切れ(404・410)・開けない(err)を `inbox/linkcheck/domains.json` に足していく(足すだけ)。
+- `python3 scripts/link_domain_report.py` で、調べた数が5件以上かつ3割以上が切れ・開けない媒体を出す(読むだけ)。十分な数がたまったら、ここに「切れやすい媒体」として足す。まだ記録は始まったばかり(初回は次の月曜)。
