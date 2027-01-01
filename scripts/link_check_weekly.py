@@ -25,3 +25,9 @@ with open(f"inbox/linkcheck/{today}.md", "w", encoding="utf-8") as f:
     f.write(f"# リンク確認 {today}\n調べた {len(res)} 件 / 404・410 {len(dead)} 件(見出しは消さない。印だけ)\n\n")
     for u, s in dead: f.write(f"- [切れ {s}] {u}\n")
 print(len(res), "件中 切れ", len(dead))
+
+# 週ごとの記録(2027/1/1追加。足すだけ・同じ日は置き換え)。見張り役(watchdog.py)が読む
+hp = "inbox/linkcheck/history.json"
+h = json.load(open(hp, encoding="utf-8")) if os.path.exists(hp) else []
+h = [x for x in h if x["date"] != str(today)] + [{"date": str(today), "checked": len(res), "dead": len(dead)}]
+json.dump(sorted(h, key=lambda x: x["date"]), open(hp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

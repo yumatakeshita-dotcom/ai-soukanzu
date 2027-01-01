@@ -432,6 +432,28 @@ def delist_rows():
         return [('OK', '上場廃止の照合', '(読めませんでした: %s)' % str(ex)[:60])]
 
 
+def linkcheck_rows():
+    """ニュース元記事リンクの週1確認の結果(2027/1/1追加)。inbox/linkcheck/history.json の最新の週を読むだけ。
+    10日以上記録がなければ注意。切れた件数が前の週より2倍以上に増えたときも注意"""
+    try:
+        import datetime
+        hp = os.path.join(ROOT, 'inbox', 'linkcheck', 'history.json')
+        h = json.load(open(hp, encoding='utf-8'))
+        if not h:
+            return [('OK', 'リンク確認(週1)', '(記録はまだありません)')]
+        last = h[-1]
+        d = datetime.date.fromisoformat(last['date'])
+        age = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date() - d).days
+        msg = '%s: %d件中 切れ %d件' % (last['date'], last['checked'], last['dead'])
+        if age > 10:
+            return [('注意', 'リンク確認(週1)', '最後の確認が%d日前です(%s)。月曜の回が動いていません' % (age, msg))]
+        if len(h) >= 2 and h[-2]['dead'] >= 3 and last['dead'] >= 2 * h[-2]['dead']:
+            return [('注意', 'リンク確認(週1)', '%s。前の週(%d件)から倍以上に増えました。inbox/linkcheck/ を見てください' % (msg, h[-2]['dead']))]
+        return [('OK', 'リンク確認(週1)', msg)]
+    except Exception as ex:
+        return [('OK', 'リンク確認(週1)', '(読めませんでした: %s)' % str(ex)[:60])]
+
+
 def revlines_rows():
     """向きが逆の疑いの線の一覧(site/data/revlines.js)を毎朝作り直し、変わったかを1行にする(2026/12/29追加)。新しい定期タスクは作らない。
     scripts/rev_export.js(自動で作るファイルなので、書き換えてよい。元の相関図のデータは変えない)。変わったら共有リンクにも公開が必要(注意で知らせる)。
@@ -595,6 +617,7 @@ def main():
     rows += holdage_rows()
     rows += revlines_rows()
     rows += delist_rows()
+    rows += linkcheck_rows()
     rows += gemini_refused_rows()
     rows += publish_rows()
     rows += ask_test_rows()
