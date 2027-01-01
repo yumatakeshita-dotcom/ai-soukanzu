@@ -52,3 +52,7 @@
 ## 新しい手がかりが0件の回の使い方(2026/12/28追加)
 - 新しい手がかりが0件の回は、最後に確かめてから7日以上たった未確認(unverified)を、古い順に10件まで見直す。`python3 scripts/media_backlog.py recheck --force` で候補が出る。
 - WebSearchで公式・複数の報道を確かめ、確認できたものだけ通常どおり inbox/money・moves に足して `done`。できないものは `mark ID unverified "日付 再確認: 理由"` で理由を更新して残す(消さない)。定期タスクの時刻・回数は変えない。
+
+## 手がかりが少ない日の自動見直しと週まとめ回の除外(2027/1/1追加)
+- 新しい手がかり(todo)が3件以下の回は、足りない分を `python3 scripts/media_backlog.py recheck --force` の未確認の見直しで補い、合計10件まで確かめる(足すだけ・消さない)
+- `noise_reason` に、週・年のまとめ・予想の回(Biggest … of 2027・Which Tech CEO・predictions for など)の題名を除く条件を足した。人の動きを思わせる題名は今までどおり残す

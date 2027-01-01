@@ -86,6 +86,8 @@ def noise_reason(title, words, newnames):
     # 普通の動詞は説明文にあるだけ(題名にない)なら外れ。題名にあるもの(「Join OpenAI」など)は残す
     if ws and ws <= GENERIC_WORDS and not any(re.search(r"\b" + w + r"\b", title, re.I) for w in ws) and not md.join_move(title):
         return "普通の動詞(buy・leave・left・join)が説明文にあるだけで、題名に移籍・出資の言葉なし"
+    if re.search(r"\bIPO Floodgates|Which (?:Major )?Tech CEO|Biggest \w+ of 20\d\d|predictions? for 20\d\d|year in review|weekly recap|this week in", title, re.I):
+        return "週・年のまとめ・予想の回で、具体的な移籍・出資・買収の題名ではない(2027/1/1追加)"
     if (title.startswith("20VC:") or title.count(" | ") >= 2) and " | " in title and not newnames:
         return "複数の話題のまとめ回で、題名の名前はすべて相関図にすでにある(新しい名前なし)"
     return None
